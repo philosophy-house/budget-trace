@@ -11313,7 +11313,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "R8",
       "fyLabel": "令和8年度 当初予算",
       "population": 352717,
@@ -11561,7 +11864,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "R7",
       "fyLabel": "令和7年度 当初予算",
       "population": 352717,
@@ -11809,7 +12415,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "R6",
       "fyLabel": "令和6年度 当初予算",
       "population": 352717,
@@ -12057,7 +12966,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "R5",
       "fyLabel": "令和5年度 当初予算",
       "population": 352717,
@@ -12305,7 +13517,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "R4",
       "fyLabel": "令和4年度 当初予算",
       "population": 352717,
@@ -12553,7 +14068,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "R3",
       "fyLabel": "令和3年度 当初予算",
       "population": 352717,
@@ -12801,7 +14619,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "R2",
       "fyLabel": "令和2年度 当初予算",
       "population": 352717,
@@ -13049,7 +15170,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "R1",
       "fyLabel": "令和1年度 当初予算",
       "population": 352717,
@@ -13297,7 +15721,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H30",
       "fyLabel": "平成30年度 当初予算",
       "population": 352717,
@@ -13539,7 +16266,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H29",
       "fyLabel": "平成29年度 当初予算",
       "population": 352717,
@@ -13781,7 +16811,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H28",
       "fyLabel": "平成28年度 当初予算",
       "population": 352717,
@@ -14035,7 +17368,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H27",
       "fyLabel": "平成27年度 当初予算",
       "population": 352717,
@@ -14277,7 +17913,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H26",
       "fyLabel": "平成26年度 当初予算",
       "population": 352717,
@@ -14519,7 +18458,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H25",
       "fyLabel": "平成25年度 当初予算",
       "population": 352717,
@@ -14761,7 +19003,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H24",
       "fyLabel": "平成24年度 当初予算",
       "population": 352717,
@@ -15003,7 +19548,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H23",
       "fyLabel": "平成23年度 当初予算",
       "population": 352717,
@@ -15245,7 +20093,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H22",
       "fyLabel": "平成22年度 当初予算",
       "population": 352717,
@@ -15487,7 +20638,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H21",
       "fyLabel": "平成21年度 当初予算",
       "population": 352717,
@@ -15729,7 +21183,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H20",
       "fyLabel": "平成20年度 当初予算",
       "population": 352717,
@@ -15971,7 +21728,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H19",
       "fyLabel": "平成19年度 当初予算",
       "population": 352717,
@@ -16207,7 +22267,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H18",
       "fyLabel": "平成18年度 当初予算",
       "population": 352717,
@@ -16443,7 +22806,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H17",
       "fyLabel": "平成17年度 当初予算",
       "population": 352717,
@@ -16679,7 +23345,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H16",
       "fyLabel": "平成16年度 当初予算",
       "population": 352717,
@@ -16921,7 +23890,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H15",
       "fyLabel": "平成15年度 当初予算",
       "population": 352717,
@@ -17145,7 +24417,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H14",
       "fyLabel": "平成14年度 当初予算",
       "population": 352717,
@@ -17369,7 +24944,310 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "prefName": "東京都",
       "isPref": false,
       "projects": [],
-      "execution": [],
+      "execution": [
+        {
+          "fy": "R6",
+          "basis": "確定",
+          "fyLabel": "令和6年度（決算・確定値）",
+          "asOf": "令和6年度決算（確定値）",
+          "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+          "population": null,
+          "revenueBudgetTotalOku": 1951.75696,
+          "revenueSettledTotalOku": 1901.37549271,
+          "expenditureBudgetTotalOku": 1951.75696,
+          "expenditureSettledTotalOku": 1841.95725502,
+          "revenue": [
+            {
+              "name": "特別区税",
+              "budgetOku": 552.94972,
+              "settledOku": 551.4016823,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方譲与税",
+              "budgetOku": 5.21996,
+              "settledOku": 5.1709,
+              "ratePct": 99.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "利子割交付金",
+              "budgetOku": 1.8218,
+              "settledOku": 2.73156,
+              "ratePct": 149.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "配当割交付金",
+              "budgetOku": 10.77426,
+              "settledOku": 14.0944,
+              "ratePct": 130.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "budgetOku": 11.14294,
+              "settledOku": 20.60351,
+              "ratePct": 184.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方消費税交付金",
+              "budgetOku": 133.98403,
+              "settledOku": 137.89103,
+              "ratePct": 102.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "自動車取得税交付金",
+              "budgetOku": 0.00001,
+              "settledOku": 0.01745391,
+              "ratePct": 174539.1,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "環境性能割交付金",
+              "budgetOku": 1.51825,
+              "settledOku": 1.88217797,
+              "ratePct": 124,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "地方特例交付金",
+              "budgetOku": 15.30541,
+              "settledOku": 15.30541,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区交付金",
+              "budgetOku": 308.23751,
+              "settledOku": 332.24027,
+              "ratePct": 107.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "budgetOku": 0.34006,
+              "settledOku": 0.33918,
+              "ratePct": 99.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "分担金及び負担金",
+              "budgetOku": 17.3224,
+              "settledOku": 16.41174622,
+              "ratePct": 94.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "使用料及び手数料",
+              "budgetOku": 46.50111,
+              "settledOku": 46.45503663,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "国庫支出金",
+              "budgetOku": 303.51581,
+              "settledOku": 297.35784338,
+              "ratePct": 98,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "都支出金",
+              "budgetOku": 211.40389,
+              "settledOku": 199.70753608,
+              "ratePct": 94.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "財産収入",
+              "budgetOku": 19.85778,
+              "settledOku": 19.83371999,
+              "ratePct": 99.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "寄附金",
+              "budgetOku": 11.33764,
+              "settledOku": 11.09265851,
+              "ratePct": 97.8,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰入金",
+              "budgetOku": 163.59926,
+              "settledOku": 94.38726726,
+              "ratePct": 57.7,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "繰越金",
+              "budgetOku": 46.95533,
+              "settledOku": 46.95532803,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "諸収入",
+              "budgetOku": 33.97979,
+              "settledOku": 35.49678243,
+              "ratePct": 104.5,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            },
+            {
+              "name": "特別区債",
+              "budgetOku": 55.99,
+              "settledOku": 52,
+              "ratePct": 92.9,
+              "ref": "000434904.pdf#p1",
+              "refLabel": "款別予算決算対照表 p.1"
+            }
+          ],
+          "expenditure": [
+            {
+              "name": "議会費",
+              "budgetOku": 7.77127,
+              "settledOku": 7.52472467,
+              "ratePct": 96.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "総務費",
+              "budgetOku": 228.18586,
+              "settledOku": 203.50913876,
+              "ratePct": 89.2,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "地域振興費",
+              "budgetOku": 87.01927,
+              "settledOku": 83.34545151,
+              "ratePct": 95.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "文化観光産業費",
+              "budgetOku": 111.88055,
+              "settledOku": 87.80453835,
+              "ratePct": 78.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "福祉費",
+              "budgetOku": 465.73458,
+              "settledOku": 450.19413131,
+              "ratePct": 96.7,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "子ども家庭費",
+              "budgetOku": 357.03491,
+              "settledOku": 344.65235625,
+              "ratePct": 96.5,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "健康費",
+              "budgetOku": 191.95507,
+              "settledOku": 182.04282024,
+              "ratePct": 94.8,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "環境清掃費",
+              "budgetOku": 96.22836,
+              "settledOku": 94.35875779,
+              "ratePct": 98.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "土木費",
+              "budgetOku": 119.37967,
+              "settledOku": 111.14807263,
+              "ratePct": 93.1,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "教育費",
+              "budgetOku": 210.37001,
+              "settledOku": 203.97520175,
+              "ratePct": 97,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "公債費",
+              "budgetOku": 27.0819,
+              "settledOku": 26.97343176,
+              "ratePct": 99.6,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "諸支出金",
+              "budgetOku": 46.44576,
+              "settledOku": 46.42863,
+              "ratePct": 100,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            },
+            {
+              "name": "予備費",
+              "budgetOku": 2.66975,
+              "settledOku": 0,
+              "ratePct": 0,
+              "ref": "000434904.pdf#p2",
+              "refLabel": "款別予算決算対照表 p.2"
+            }
+          ],
+          "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+          "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+          "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+          "evidence": [
+            {
+              "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+              "type": "PDF",
+              "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+              "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+              "source": "www.city.shinjuku.lg.jp",
+              "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+            }
+          ]
+        }
+      ],
       "fy": "H13",
       "fyLabel": "平成13年度 当初予算",
       "population": 352717,
@@ -156771,7 +164649,310 @@ export const MUNI_BUDGETS: Record<string, MuniBudget> = {
     "prefName": "東京都",
     "isPref": false,
     "projects": [],
-    "execution": [],
+    "execution": [
+      {
+        "fy": "R6",
+        "basis": "確定",
+        "fyLabel": "令和6年度（決算・確定値）",
+        "asOf": "令和6年度決算（確定値）",
+        "asOfNote": "出納整理後の決算確定値。予算現額は補正・繰越を含むため当初予算とは一致しません",
+        "population": null,
+        "revenueBudgetTotalOku": 1951.75696,
+        "revenueSettledTotalOku": 1901.37549271,
+        "expenditureBudgetTotalOku": 1951.75696,
+        "expenditureSettledTotalOku": 1841.95725502,
+        "revenue": [
+          {
+            "name": "特別区税",
+            "budgetOku": 552.94972,
+            "settledOku": 551.4016823,
+            "ratePct": 99.7,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "地方譲与税",
+            "budgetOku": 5.21996,
+            "settledOku": 5.1709,
+            "ratePct": 99.1,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "利子割交付金",
+            "budgetOku": 1.8218,
+            "settledOku": 2.73156,
+            "ratePct": 149.9,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "配当割交付金",
+            "budgetOku": 10.77426,
+            "settledOku": 14.0944,
+            "ratePct": 130.8,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "株式等譲渡所得割交付金",
+            "budgetOku": 11.14294,
+            "settledOku": 20.60351,
+            "ratePct": 184.9,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "地方消費税交付金",
+            "budgetOku": 133.98403,
+            "settledOku": 137.89103,
+            "ratePct": 102.9,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "自動車取得税交付金",
+            "budgetOku": 0.00001,
+            "settledOku": 0.01745391,
+            "ratePct": 174539.1,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "環境性能割交付金",
+            "budgetOku": 1.51825,
+            "settledOku": 1.88217797,
+            "ratePct": 124,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "地方特例交付金",
+            "budgetOku": 15.30541,
+            "settledOku": 15.30541,
+            "ratePct": 100,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "特別区交付金",
+            "budgetOku": 308.23751,
+            "settledOku": 332.24027,
+            "ratePct": 107.8,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "交通安全対策特別交付金",
+            "budgetOku": 0.34006,
+            "settledOku": 0.33918,
+            "ratePct": 99.7,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "分担金及び負担金",
+            "budgetOku": 17.3224,
+            "settledOku": 16.41174622,
+            "ratePct": 94.7,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "使用料及び手数料",
+            "budgetOku": 46.50111,
+            "settledOku": 46.45503663,
+            "ratePct": 99.9,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "国庫支出金",
+            "budgetOku": 303.51581,
+            "settledOku": 297.35784338,
+            "ratePct": 98,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "都支出金",
+            "budgetOku": 211.40389,
+            "settledOku": 199.70753608,
+            "ratePct": 94.5,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "財産収入",
+            "budgetOku": 19.85778,
+            "settledOku": 19.83371999,
+            "ratePct": 99.9,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "寄附金",
+            "budgetOku": 11.33764,
+            "settledOku": 11.09265851,
+            "ratePct": 97.8,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "繰入金",
+            "budgetOku": 163.59926,
+            "settledOku": 94.38726726,
+            "ratePct": 57.7,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "繰越金",
+            "budgetOku": 46.95533,
+            "settledOku": 46.95532803,
+            "ratePct": 100,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "諸収入",
+            "budgetOku": 33.97979,
+            "settledOku": 35.49678243,
+            "ratePct": 104.5,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          },
+          {
+            "name": "特別区債",
+            "budgetOku": 55.99,
+            "settledOku": 52,
+            "ratePct": 92.9,
+            "ref": "000434904.pdf#p1",
+            "refLabel": "款別予算決算対照表 p.1"
+          }
+        ],
+        "expenditure": [
+          {
+            "name": "議会費",
+            "budgetOku": 7.77127,
+            "settledOku": 7.52472467,
+            "ratePct": 96.8,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "総務費",
+            "budgetOku": 228.18586,
+            "settledOku": 203.50913876,
+            "ratePct": 89.2,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "地域振興費",
+            "budgetOku": 87.01927,
+            "settledOku": 83.34545151,
+            "ratePct": 95.8,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "文化観光産業費",
+            "budgetOku": 111.88055,
+            "settledOku": 87.80453835,
+            "ratePct": 78.5,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "福祉費",
+            "budgetOku": 465.73458,
+            "settledOku": 450.19413131,
+            "ratePct": 96.7,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "子ども家庭費",
+            "budgetOku": 357.03491,
+            "settledOku": 344.65235625,
+            "ratePct": 96.5,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "健康費",
+            "budgetOku": 191.95507,
+            "settledOku": 182.04282024,
+            "ratePct": 94.8,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "環境清掃費",
+            "budgetOku": 96.22836,
+            "settledOku": 94.35875779,
+            "ratePct": 98.1,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "土木費",
+            "budgetOku": 119.37967,
+            "settledOku": 111.14807263,
+            "ratePct": 93.1,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "教育費",
+            "budgetOku": 210.37001,
+            "settledOku": 203.97520175,
+            "ratePct": 97,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "公債費",
+            "budgetOku": 27.0819,
+            "settledOku": 26.97343176,
+            "ratePct": 99.6,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "諸支出金",
+            "budgetOku": 46.44576,
+            "settledOku": 46.42863,
+            "ratePct": 100,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          },
+          {
+            "name": "予備費",
+            "budgetOku": 2.66975,
+            "settledOku": 0,
+            "ratePct": 0,
+            "ref": "000434904.pdf#p2",
+            "refLabel": "款別予算決算対照表 p.2"
+          }
+        ],
+        "sourceTitle": "令和6年度 新宿区一般会計款別予算決算対照表",
+        "sourceUrl": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+        "originUrl": "https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+        "sourceLocalUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+        "evidence": [
+          {
+            "title": "令和6年度 新宿区一般会計款別予算決算対照表",
+            "type": "PDF",
+            "url": "https://web.archive.org/web/20250912092934/https://www.city.shinjuku.lg.jp/content/000434904.pdf",
+            "localUrl": "/sources/shinjuku-kessan-taisho-r6/000434904.pdf",
+            "source": "www.city.shinjuku.lg.jp",
+            "thumb": "000434904.pdf ・ sha256 5dd5d54de2c825d5… ・ 2026-07-23 取得"
+          }
+        ]
+      }
+    ],
     "fy": "R8",
     "fyLabel": "令和8年度 当初予算",
     "population": 352717,
