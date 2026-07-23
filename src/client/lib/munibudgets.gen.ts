@@ -32048,6 +32048,466 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
       "isPref": false,
       "projects": [],
       "execution": [],
+      "fy": "R2",
+      "fyLabel": "令和2年度 当初予算",
+      "population": 216084,
+      "populationLabel": "住民基本台帳人口（総務省 令和6年度決算）",
+      "totalOku": 1037,
+      "prevTotalOku": 995,
+      "yoyLabel": "+4.2%",
+      "prevBasis": "当初",
+      "prevNote": "",
+      "revenue": [
+        {
+          "name": "特別区交付金",
+          "v": 276,
+          "prevV": 280,
+          "yoy": -1.4
+        },
+        {
+          "name": "特別区税",
+          "v": 225.41314,
+          "prevV": 222.51163,
+          "yoy": 1.3
+        },
+        {
+          "name": "国庫支出金",
+          "v": 223.02196,
+          "prevV": 215.30634,
+          "yoy": 3.6
+        },
+        {
+          "name": "都支出金",
+          "v": 85.15255,
+          "prevV": 80.69191,
+          "yoy": 5.5
+        },
+        {
+          "name": "地方消費税交付金",
+          "v": 58.76683,
+          "prevV": 46.91596,
+          "yoy": 25.3
+        },
+        {
+          "name": "繰入金",
+          "v": 56.90071,
+          "prevV": 34.0966,
+          "yoy": 66.9
+        },
+        {
+          "name": "使用料及び手数料",
+          "v": 35.38387,
+          "prevV": 38.55009,
+          "yoy": -8.2
+        },
+        {
+          "name": "諸収入",
+          "v": 32.83387,
+          "prevV": 32.12055,
+          "yoy": 2.2
+        },
+        {
+          "name": "その他",
+          "v": 43.52707,
+          "prevV": 44.80692,
+          "yoy": null,
+          "children": [
+            {
+              "name": "特別区債",
+              "v": 11.5,
+              "prevV": 20.1,
+              "yoy": -42.8
+            },
+            {
+              "name": "繰越金",
+              "v": 10,
+              "prevV": 0.00001,
+              "yoy": 99999900
+            },
+            {
+              "name": "分担金及び負担金",
+              "v": 6.66137,
+              "prevV": 8.62807,
+              "yoy": -22.8
+            },
+            {
+              "name": "財産収入",
+              "v": 4.296,
+              "prevV": 4.40162,
+              "yoy": -2.4
+            },
+            {
+              "name": "地方譲与税",
+              "v": 3.67939,
+              "prevV": 3.60922,
+              "yoy": 1.9
+            },
+            {
+              "name": "配当割交付金",
+              "v": 2.40756,
+              "prevV": 2.50022,
+              "yoy": -3.7
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "v": 1.33062,
+              "prevV": 1.5974,
+              "yoy": -16.7
+            },
+            {
+              "name": "地方特例交付金",
+              "v": 1.1825,
+              "prevV": 0.96081,
+              "yoy": 23.1
+            },
+            {
+              "name": "環境性能割交付金",
+              "v": 0.85632,
+              "prevV": 0.3249,
+              "yoy": 163.6
+            },
+            {
+              "name": "利子割交付金",
+              "v": 0.70056,
+              "prevV": 0.73627,
+              "yoy": -4.9
+            },
+            {
+              "name": "寄附金",
+              "v": 0.66861,
+              "prevV": 0.67981,
+              "yoy": -1.6
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "v": 0.24414,
+              "prevV": 0.2572,
+              "yoy": -5.1
+            },
+            {
+              "name": "（自動車取得税交付金）",
+              "v": 0,
+              "prevV": 1.01139,
+              "yoy": -100
+            }
+          ]
+        }
+      ],
+      "expenditure": [
+        {
+          "name": "民生費",
+          "v": 361.37881,
+          "prevV": 358.4964,
+          "yoy": 0.8
+        },
+        {
+          "name": "教育費",
+          "v": 237.04187,
+          "prevV": 230.56602,
+          "yoy": 2.8
+        },
+        {
+          "name": "総務費",
+          "v": 139.0941,
+          "prevV": 109.26594,
+          "yoy": 27.3
+        },
+        {
+          "name": "衛生費",
+          "v": 89.74736,
+          "prevV": 86.83256,
+          "yoy": 3.4
+        },
+        {
+          "name": "諸支出金",
+          "v": 80.91999,
+          "prevV": 81.86864,
+          "yoy": -1.2
+        },
+        {
+          "name": "土木費",
+          "v": 67.86509,
+          "prevV": 70.99049,
+          "yoy": -4.4
+        },
+        {
+          "name": "産業経済費",
+          "v": 35.39712,
+          "prevV": 33.23628,
+          "yoy": 6.5
+        },
+        {
+          "name": "文化観光費",
+          "v": 17.18045,
+          "prevV": 15.42018,
+          "yoy": 11.4
+        },
+        {
+          "name": "議会費",
+          "v": 6.87521,
+          "prevV": 6.82349,
+          "yoy": 0.8
+        },
+        {
+          "name": "予備費",
+          "v": 1.5,
+          "prevV": 1.5,
+          "yoy": 0
+        }
+      ],
+      "sourceTitle": "令和2年度 台東区予算案のポイント 一般会計予算款別予算額（歳入・歳出）",
+      "sourceUrl": "https://www.city.taito.lg.jp/kusei/zaisei/yosan/tousyo/point/2yosanannopointo.files/2gaisansho_sainyuu.pdf",
+      "originUrl": "https://www.city.taito.lg.jp/kusei/zaisei/yosan/tousyo/point/2yosanannopointo.files/2gaisansho_sainyuu.pdf",
+      "sourceLocalUrl": "/sources/taito-kanbetsu-r2/2gaisansho_sainyuu.pdf",
+      "pagesLabel": "款別歳入歳出",
+      "evidence": [
+        {
+          "title": "令和2年度 台東区予算案のポイント 一般会計予算款別予算額（歳入・歳出）",
+          "type": "PDF",
+          "url": "https://www.city.taito.lg.jp/kusei/zaisei/yosan/tousyo/point/2yosanannopointo.files/2gaisansho_sainyuu.pdf",
+          "localUrl": "/sources/taito-kanbetsu-r2/2gaisansho_sainyuu.pdf",
+          "source": "www.city.taito.lg.jp",
+          "thumb": "2gaisansho_sainyuu.pdf ・ sha256 c6cb1fdb5489dd96… ・ 2026-07-23 取得"
+        }
+      ]
+    },
+    {
+      "muniCode": "131067",
+      "muniName": "台東区",
+      "prefName": "東京都",
+      "isPref": false,
+      "projects": [],
+      "execution": [],
+      "fy": "H31",
+      "fyLabel": "平成31年度 当初予算",
+      "population": 216084,
+      "populationLabel": "住民基本台帳人口（総務省 令和6年度決算）",
+      "totalOku": 995,
+      "prevTotalOku": 1006,
+      "yoyLabel": "-1.1%",
+      "prevBasis": "当初",
+      "prevNote": "",
+      "revenue": [
+        {
+          "name": "特別区交付金",
+          "v": 280,
+          "prevV": 287,
+          "yoy": -2.4
+        },
+        {
+          "name": "特別区税",
+          "v": 222.51163,
+          "prevV": 214.45866,
+          "yoy": 3.8
+        },
+        {
+          "name": "国庫支出金",
+          "v": 215.30634,
+          "prevV": 221.67918,
+          "yoy": -2.9
+        },
+        {
+          "name": "都支出金",
+          "v": 80.69191,
+          "prevV": 77.50846,
+          "yoy": 4.1
+        },
+        {
+          "name": "地方消費税交付金",
+          "v": 46.91596,
+          "prevV": 47.46282,
+          "yoy": -1.2
+        },
+        {
+          "name": "使用料及び手数料",
+          "v": 38.55009,
+          "prevV": 37.35492,
+          "yoy": 3.2
+        },
+        {
+          "name": "繰入金",
+          "v": 34.0966,
+          "prevV": 30.38814,
+          "yoy": 12.2
+        },
+        {
+          "name": "諸収入",
+          "v": 32.12055,
+          "prevV": 31.4712,
+          "yoy": 2.1
+        },
+        {
+          "name": "その他",
+          "v": 44.806920000000005,
+          "prevV": 58.67662,
+          "yoy": null,
+          "children": [
+            {
+              "name": "特別区債",
+              "v": 20.1,
+              "prevV": 24.5,
+              "yoy": -18
+            },
+            {
+              "name": "分担金及び負担金",
+              "v": 8.62807,
+              "prevV": 8.30697,
+              "yoy": 3.9
+            },
+            {
+              "name": "財産収入",
+              "v": 4.40162,
+              "prevV": 4.26192,
+              "yoy": 3.3
+            },
+            {
+              "name": "地方譲与税",
+              "v": 3.60922,
+              "prevV": 3.39588,
+              "yoy": 6.3
+            },
+            {
+              "name": "配当割交付金",
+              "v": 2.50022,
+              "prevV": 2.12306,
+              "yoy": 17.8
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "v": 1.5974,
+              "prevV": 1.46725,
+              "yoy": 8.9
+            },
+            {
+              "name": "自動車取得税交付金",
+              "v": 1.01139,
+              "prevV": 2.11811,
+              "yoy": -52.3
+            },
+            {
+              "name": "地方特例交付金",
+              "v": 0.96081,
+              "prevV": 0.89216,
+              "yoy": 7.7
+            },
+            {
+              "name": "利子割交付金",
+              "v": 0.73627,
+              "prevV": 0.66257,
+              "yoy": 11.1
+            },
+            {
+              "name": "寄附金",
+              "v": 0.67981,
+              "prevV": 0.67831,
+              "yoy": 0.2
+            },
+            {
+              "name": "環境性能割交付金",
+              "v": 0.3249,
+              "prevV": 0,
+              "yoy": null
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "v": 0.2572,
+              "prevV": 0.27039,
+              "yoy": -4.9
+            },
+            {
+              "name": "繰越金",
+              "v": 0.00001,
+              "prevV": 10,
+              "yoy": -100
+            }
+          ]
+        }
+      ],
+      "expenditure": [
+        {
+          "name": "民生費",
+          "v": 358.4964,
+          "prevV": 366.16999,
+          "yoy": -2.1
+        },
+        {
+          "name": "教育費",
+          "v": 230.56602,
+          "prevV": 234.24692,
+          "yoy": -1.6
+        },
+        {
+          "name": "総務費",
+          "v": 109.26594,
+          "prevV": 103.71731,
+          "yoy": 5.3
+        },
+        {
+          "name": "衛生費",
+          "v": 86.83256,
+          "prevV": 87.38348,
+          "yoy": -0.6
+        },
+        {
+          "name": "諸支出金",
+          "v": 81.86864,
+          "prevV": 81.81126,
+          "yoy": 0.1
+        },
+        {
+          "name": "土木費",
+          "v": 70.99049,
+          "prevV": 69.72863,
+          "yoy": 1.8
+        },
+        {
+          "name": "産業経済費",
+          "v": 33.23628,
+          "prevV": 34.77611,
+          "yoy": -4.4
+        },
+        {
+          "name": "文化観光費",
+          "v": 15.42018,
+          "prevV": 20.22706,
+          "yoy": -23.8
+        },
+        {
+          "name": "議会費",
+          "v": 6.82349,
+          "prevV": 6.43924,
+          "yoy": 6
+        },
+        {
+          "name": "予備費",
+          "v": 1.5,
+          "prevV": 1.5,
+          "yoy": 0
+        }
+      ],
+      "sourceTitle": "平成31年度 台東区予算案のポイント 一般会計予算款別予算額（歳入・歳出）",
+      "sourceUrl": "https://www.city.taito.lg.jp/kusei/zaisei/yosan/tousyo/point/31yosanannopointo.files/31gaisannshosainyuu.pdf",
+      "originUrl": "https://www.city.taito.lg.jp/kusei/zaisei/yosan/tousyo/point/31yosanannopointo.files/31gaisannshosainyuu.pdf",
+      "sourceLocalUrl": "/sources/taito-kanbetsu-h31/31gaisannshosainyuu.pdf",
+      "pagesLabel": "款別歳入歳出",
+      "evidence": [
+        {
+          "title": "平成31年度 台東区予算案のポイント 一般会計予算款別予算額（歳入・歳出）",
+          "type": "PDF",
+          "url": "https://www.city.taito.lg.jp/kusei/zaisei/yosan/tousyo/point/31yosanannopointo.files/31gaisannshosainyuu.pdf",
+          "localUrl": "/sources/taito-kanbetsu-h31/31gaisannshosainyuu.pdf",
+          "source": "www.city.taito.lg.jp",
+          "thumb": "31gaisannshosainyuu.pdf ・ sha256 6b161500831a5650… ・ 2026-07-23 取得"
+        }
+      ]
+    },
+    {
+      "muniCode": "131067",
+      "muniName": "台東区",
+      "prefName": "東京都",
+      "isPref": false,
+      "projects": [],
+      "execution": [],
       "fy": "H30",
       "fyLabel": "平成30年度 当初予算",
       "population": 216084,
@@ -32710,6 +33170,230 @@ export const MUNI_BUDGET_YEARS: Record<string, MuniBudget[]> = {
           "localUrl": "/sources/taito-kanbetsu-h28/30gaisansyo.pdf",
           "source": "www.city.taito.lg.jp",
           "thumb": "30gaisansyo.pdf ・ sha256 33dca081afac593c… ・ 2026-07-17 取得"
+        }
+      ]
+    },
+    {
+      "muniCode": "131067",
+      "muniName": "台東区",
+      "prefName": "東京都",
+      "isPref": false,
+      "projects": [],
+      "execution": [],
+      "fy": "H27",
+      "fyLabel": "平成27年度 当初予算",
+      "population": 216084,
+      "populationLabel": "住民基本台帳人口（総務省 令和6年度決算）",
+      "totalOku": 941,
+      "prevTotalOku": 952,
+      "yoyLabel": "-1.2%",
+      "prevBasis": "当初",
+      "prevNote": "",
+      "revenue": [
+        {
+          "name": "特別区交付金",
+          "v": 284,
+          "prevV": 287,
+          "yoy": -1
+        },
+        {
+          "name": "国庫支出金",
+          "v": 213.45495,
+          "prevV": 219.90739,
+          "yoy": -2.9
+        },
+        {
+          "name": "特別区税",
+          "v": 192.46985,
+          "prevV": 188.28025,
+          "yoy": 2.2
+        },
+        {
+          "name": "都支出金",
+          "v": 67.69974,
+          "prevV": 65.73854,
+          "yoy": 3
+        },
+        {
+          "name": "地方消費税交付金",
+          "v": 56.77682,
+          "prevV": 41.03821,
+          "yoy": 38.4
+        },
+        {
+          "name": "使用料及び手数料",
+          "v": 37.65853,
+          "prevV": 33.50192,
+          "yoy": 12.4
+        },
+        {
+          "name": "諸収入",
+          "v": 29.32512,
+          "prevV": 28.59808,
+          "yoy": 2.5
+        },
+        {
+          "name": "繰入金",
+          "v": 23.71728,
+          "prevV": 30.60171,
+          "yoy": -22.5
+        },
+        {
+          "name": "その他",
+          "v": 35.897710000000004,
+          "prevV": 57.33390000000001,
+          "yoy": null,
+          "children": [
+            {
+              "name": "特別区債",
+              "v": 10,
+              "prevV": 20.98,
+              "yoy": -52.3
+            },
+            {
+              "name": "分担金及び負担金",
+              "v": 6.90457,
+              "prevV": 9.09946,
+              "yoy": -24.1
+            },
+            {
+              "name": "財産収入",
+              "v": 4.25603,
+              "prevV": 4.07033,
+              "yoy": 4.6
+            },
+            {
+              "name": "配当割交付金",
+              "v": 3.49967,
+              "prevV": 1.98843,
+              "yoy": 76
+            },
+            {
+              "name": "地方譲与税",
+              "v": 3.4992,
+              "prevV": 3.53047,
+              "yoy": -0.9
+            },
+            {
+              "name": "利子割交付金",
+              "v": 2.57941,
+              "prevV": 2.83798,
+              "yoy": -9.1
+            },
+            {
+              "name": "株式等譲渡所得割交付金",
+              "v": 2.15577,
+              "prevV": 1.62608,
+              "yoy": 32.6
+            },
+            {
+              "name": "地方特例交付金",
+              "v": 1.00332,
+              "prevV": 1.02185,
+              "yoy": -1.8
+            },
+            {
+              "name": "自動車取得税交付金",
+              "v": 0.99214,
+              "prevV": 1.20166,
+              "yoy": -17.4
+            },
+            {
+              "name": "寄附金",
+              "v": 0.68811,
+              "prevV": 0.64611,
+              "yoy": 6.5
+            },
+            {
+              "name": "交通安全対策特別交付金",
+              "v": 0.31948,
+              "prevV": 0.33153,
+              "yoy": -3.6
+            },
+            {
+              "name": "繰越金",
+              "v": 0.00001,
+              "prevV": 10,
+              "yoy": -100
+            }
+          ]
+        }
+      ],
+      "expenditure": [
+        {
+          "name": "民生費",
+          "v": 359.72201,
+          "prevV": 367.54454,
+          "yoy": -2.1
+        },
+        {
+          "name": "教育費",
+          "v": 154.46113,
+          "prevV": 141.22518,
+          "yoy": 9.4
+        },
+        {
+          "name": "総務費",
+          "v": 121.90166,
+          "prevV": 137.50171,
+          "yoy": -11.3
+        },
+        {
+          "name": "諸支出金",
+          "v": 108.66121,
+          "prevV": 107.59507,
+          "yoy": 1
+        },
+        {
+          "name": "衛生費",
+          "v": 78.05852,
+          "prevV": 77.89273,
+          "yoy": 0.2
+        },
+        {
+          "name": "土木費",
+          "v": 61.11862,
+          "prevV": 61.64946,
+          "yoy": -0.9
+        },
+        {
+          "name": "産業経済費",
+          "v": 34.30726,
+          "prevV": 36.39777,
+          "yoy": -5.7
+        },
+        {
+          "name": "文化観光費",
+          "v": 13.97059,
+          "prevV": 14.09921,
+          "yoy": -0.9
+        },
+        {
+          "name": "議会費",
+          "v": 7.299,
+          "prevV": 6.59433,
+          "yoy": 10.7
+        },
+        {
+          "name": "予備費",
+          "v": 1.5,
+          "prevV": 1.5,
+          "yoy": 0
+        }
+      ],
+      "sourceTitle": "平成27年度 台東区予算案のポイント 一般会計予算款別予算額（歳入・歳出）",
+      "sourceUrl": "https://www.city.taito.lg.jp/kusei/zaisei/yosan/tousyo/point/27yosananpoint.files/sainyuu.pdf",
+      "originUrl": "https://www.city.taito.lg.jp/kusei/zaisei/yosan/tousyo/point/27yosananpoint.files/sainyuu.pdf",
+      "sourceLocalUrl": "/sources/taito-kanbetsu-h27/sainyuu.pdf",
+      "pagesLabel": "款別歳入歳出",
+      "evidence": [
+        {
+          "title": "平成27年度 台東区予算案のポイント 一般会計予算款別予算額（歳入・歳出）",
+          "type": "PDF",
+          "url": "https://www.city.taito.lg.jp/kusei/zaisei/yosan/tousyo/point/27yosananpoint.files/sainyuu.pdf",
+          "localUrl": "/sources/taito-kanbetsu-h27/sainyuu.pdf",
+          "source": "www.city.taito.lg.jp",
+          "thumb": "sainyuu.pdf ・ sha256 6e15328f0cbdb837… ・ 2026-07-23 取得"
         }
       ]
     }
