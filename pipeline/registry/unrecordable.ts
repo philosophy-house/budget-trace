@@ -4096,6 +4096,44 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.oda.lg.jp/ohda_city/city_organization/25/32/303/1731/",
     checkedOn: "2026-11-26", ref: "docs/data-sources.md §13-129",
   },
+  // ==== 第122巡（2026-12-03・docs §13-140）====
+  {
+    // 大河原町（043214）R8〜R2。年度ごとの一般会計予算書のページ（/2583.htm から R8 /8088.htm … R2 /3318.htm）に分冊で載る総括（歳入・歳出の各1ページ）が、
+    //   どの年度もフォント0・画像0（Producer は DocuWorks／Microsoft Print To PDF）で pdftotext が0字。画像で見ると表は健全（R8 歳入合計 12,923,206 千円・前年度列は当初）。
+    //   事項別明細・第1表も同じく文字なし。広報の予算特集も輪郭化・画像化。予算執行状況は補正後の額で前年度列が無い。
+    code: "043214", name: "大河原町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["broken-text-layer"],
+    reason: "当初予算書の款別の表（歳入歳出予算事項別明細書の総括）は掲載されているが、どの年度も文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://www.town.ogawara.miyagi.jp/2583.htm",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
+  {
+    // 幕別町（016438）R5・R2。款別予算額の資料（2ページの PDF）は現行サイトにも Wayback（/chosei/zaisei/* の CDX 134件）にも無い。
+    //   代わりの予算書（議会の議案資料 R5i-yosann.pdf・20200227-R02ippan.pdf）は総括の歳入1枚目（物理 p.18）の文字がアウトライン化されていてテキスト層が無い（p.19 以降はある）。
+    code: "016438", name: "幕別町", dataset: "budget", fiscalYears: ["R5", "R2"],
+    categories: ["broken-text-layer"],
+    reason: "款別の予算額の資料がウェブに残っておらず、予算書の款別の表（総括）の歳入のページは文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://www.town.makubetsu.lg.jp/chosei/choseiunei/yosan/3902.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
+  {
+    // 仙北市（052159）R7。予算書（議案 250225_gian_02.pdf・差し替え版 _02_2.pdf）は225ページ中96ページ（第1表 p.6〜11・総括と歳入明細 p.14〜36）の文字が輪郭化
+    //   （pdffonts は CID TrueType 1つ・pdfimages 0件・スキャンではない）。画像で見ると表は健全。「当初予算案の概要」は歳出が性質別で款別ではない。
+    code: "052159", name: "仙北市", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["broken-text-layer"],
+    reason: "当初予算書の款別の表（総括）のページは、文字が図形として書き出されていて、文字の情報が入っていない。当初予算案の概要は歳出が性質別の表だけで、款別の表が無い。",
+    url: "https://www.city.semboku.akita.jp/government/assembly/gian.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
+  {
+    // 仙北市（052159）R2。予算書（2002_gian_*）は現行サイトで 404・WARP に捕捉なし（Wayback は偵察中に IA が停止して未確認）。
+    //   概要（/government/information/documents/1_R2yosannogaiyo.pdf）は歳出が性質別。
+    code: "052159", name: "仙北市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "当初予算書がウェブに残っていない。当初予算の概要は歳出が性質別の表だけで、款別の表が無い。",
+    url: "https://www.city.semboku.akita.jp/government/assembly/gian.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
   // ==== 第121巡（2026-12-03・docs §13-139）====
   {
     // いちき串木野市（462195）R3・R2。「当初予算の概要」r3tousyo.pdf・2020tousyoyosan.pdf はキヤノン複合機（Canon iR-ADV 6560）のスキャンでフォント0。予算書はウェブに無い。

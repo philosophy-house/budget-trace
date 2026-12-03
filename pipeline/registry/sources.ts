@@ -824,6 +824,12 @@ const NAYORO_LICENSE = "© 2009 Nayoro city. All rights reserved.";
 //   （本文を書くと open に誤分類される。岩手県の共同オープンデータポータルに二戸市の予算は0件）
 const NINOHE_LICENSE =
   "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf";
+// 幕別町: 「著作権について」（/chosei/choseiunei/johokokai/3905.html・確認日 2026-12-03）の制限の文。オープンデータのカタログに予算・財政は無い。
+const MAKUBETSU_LICENSE =
+  "ホームページに掲載されている写真、イラスト、音声、動画、記事等は、著作権法で保護されており、原則として著作権は、幕別町もしくは、幕別町に情報提供していただいた提供元に帰属します。私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、動画、記事などは、無断で複製・転用することはできません。使用許諾は、必ずそれぞれのページを所管する担当課にご確認ください（担当課は、それぞれのページ下部に記載しています）。";
+// 仙北市: サイトポリシー（/policy.html・確認日 2026-12-03）の「著作権について」。オープンデータは1件（地域年齢別人口）で予算0件。
+const SEMBOKU_LICENSE =
+  "「仙北市ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「仙北市ウェブサイト」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。";
 // ---- 第122巡のライセンス原文ここまで ----
 // ---- 第109巡（2026-11-12・docs/data-sources.md §13-125）のライセンス原文 ----
 const MIYAMA_LICENSE =
@@ -37557,6 +37563,77 @@ export const SOURCES: SourceEntry[] = [
       revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
       amountIntIndex: 0, prevIntIndex: 1,
       expenditureHeaderExtra: "臨時財政対策債|普通交付税|特別交付税",
+    },
+  } satisfies SourceEntry)),
+  // 幕別町（北海道中川郡・団体コード 016438 ＝ 総務省 R6.json から実引き）。政策推進課「当初予算の概要」（/chosei/choseiunei/yosan/3902.html）の
+  //   「令和N年度一般会計歳入歳出款別予算額」2ページの PDF。p.1 が歳入、p.2 が歳出（R7 以前は p.2 に町税の内訳表が続く）。千円。歳入23行・歳出13款。
+  //   ⚠ ランディングページは最新年度だけを載せる（R7・R6 のファイルは現行サーバーに残り、Wayback の写しと sha256 一致）。R4・R3 は Wayback の写しだけ。
+  //   R5・R2 は款別の資料が Wayback にも無く、予算書は総括の歳入1枚目の文字がアウトライン化 ⇒ unrecordable.ts。
+  //   ⚠ 歳入は -layout だと款名が3行に割れ、款「国有提供施設等所在市町村助成交付金」の下段が落ちる（金額行の先頭「300」がカンマ無しで款番号に読まれる。Σ差0）
+  //     ⇒ 歳入だけ textSource raw ＋ revenueHeaderExtra（raw にすると款1 が「金額金額金額町税」になるため）。
+  //   R8 の廃止款は「◎ 自動車税環境性能割交付金 0 / 20,000 皆減」⇒ kanNamePrefixStrip。「寄付金」は原典の表記。
+  // 前年度列は当初（R8↔R7・R7↔R6・R4↔R3 で全款一致。R6 の前年度＝R5 予算書の総括、R3 の前年度＝R2 予算書の総括とも一致）。
+  //   骨格予算: R5（広報まくべつ No.855 2023年4月号）⇒ skeleton-budgets.ts。R6 の資料は B＝R5 当初（骨格）と C＝R5 6月補正後の2列を持つ。
+  //   パーサは B を採るが、本文の「補正後予算額」で自動判定が「補正後」と誤るので prevBasis "当初" を明示し prevNote。
+  // ライセンス: 「無断で複製・転用することはできません」で要許可。リンク（3908.html）は「原則として自由です。事前のご連絡は必要ありません。」⇒ `noDeepLink` なし。
+  ...([
+    ["R8", "https://www.town.makubetsu.lg.jp/assets/images/makubetsu/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E6%AD%B3%E5%85%A5%E6%AD%B3%E5%87%BA%E6%AC%BE%E5%88%A5%E4%BA%88%E7%AE%97%E9%A1%8D.pdf"],
+    ["R7", "https://www.town.makubetsu.lg.jp/assets/images/makubetsu/r7kanbetsusoukatu.pdf"],
+    ["R6", "https://www.town.makubetsu.lg.jp/chosei/zaisei/files/R6kanbetsuyosangaku.pdf"],
+    ["R4", "https://web.archive.org/web/20220619102308id_/https://www.town.makubetsu.lg.jp/chosei/zaisei/files/r4kanbetsusoukatu.pdf"],
+    ["R3", "https://web.archive.org/web/20211228225839id_/https://www.town.makubetsu.lg.jp/chosei/zaisei/files/r3kanbetsusoukatu.pdf"],
+  ] as const).map(([fy, url]) => ({
+    id: `makubetsu-kanbetsu-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 幕別町 一般会計歳入歳出款別予算額`,
+    publisher: "幕別町",
+    url,
+    landingPage: "https://www.town.makubetsu.lg.jp/chosei/choseiunei/yosan/3902.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "幕別町（一般会計・団体コード016438）",
+    license: MAKUBETSU_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 1, expenditurePage: 2,
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      textSource: { revenue: "raw" as const }, revenueHeaderExtra: "^金額$", kanNamePrefixStrip: "◎",
+      ...(fy === "R6" ? {
+        prevBasis: "当初" as const,
+        prevNote: "前年度（令和5年度）の当初予算は、4月の統一地方選挙のため義務的経費が中心の骨格予算として編成されている（広報まくべつ No.855 2023年4月号「令和５年度予算は、４月に行われる統一地方選挙のため、義務的経費が中心の骨格予算となりますが」）。ここでの前年度額はその骨格予算の当初額で、6月補正後の額ではない。",
+      } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 仙北市（秋田県・団体コード 052159 ＝ 総務省 R6.json から実引き）。市議会「議案」ページに出る当初予算議案の
+  //   「各会計予算 附・予算に関する説明書」の「一般会計予算に関する説明書 Ⅰ 歳入歳出予算事項別明細書 １ 総括」。千円。歳入21款・歳出14款。
+  //   R8・R6・R5 は物理 p.14（歳入）・p.15（歳出）、R4・R3 は p.15・p.16（物理＝印字）。
+  //   ⚠ 議案ページ（/government/assembly/gian.html）は最新の会期の分しか載せず、過去の会期のファイルはどこからもリンクされていないが生きている。
+  //   ファイル名は会期の番号で年度ごとに違う。R4 は _1（ModDate 2022-02-14）と _2（同 02-28）があり総括の数値は同じ。2022-03-08 の議案ページの魚拓がリンクしていた _2 を採る。
+  //   R7 の予算書は初版・差し替え版とも総括を含む96ページの文字が輪郭化（テキストなし）、R2 の予算書は 404・WARP に無い ⇒ unrecordable.ts。
+  //   ⚠ 「当初予算案の概要」p.6/7 は Σ差0 で通るが、歳出が性質別（人件費・物件費…）で「款」ではない（R2〜R8 とも）⇒ 代用しない。
+  // 前年度列は当初（R6→R5→R4→R3 で全款一致。R8 の前年度列は R7 予算書の総括の画像・R7 概要の歳入と一致。R3 の前年度合計 21,460,000 は R2 概要・広報の R2 当初と一致）。
+  //   骨格予算なし（全年度の予算書・概要に「骨格」「肉付」0件。R7 は市長選の年だが概要は政策を盛り込んだ通常の編成）。R8 は 3/17 原案可決（議会だより82号）。
+  // ライセンス: 「無断で複製・転用することはできません」で要許可。
+  //   リンク「…リンクをする場合はトップページへお願いします。事前の連絡は必要ありませんが、リンクを行った場合はリンク元のＵＲＬをご連絡ください。」＝依頼形＋事後連絡（高島・佐渡と同じ）⇒ `noDeepLink` なし。
+  ...([
+    ["R8", "20260218_2.pdf", 14],
+    ["R6", "2402_gian_03.pdf", 14],
+    ["R5", "2302_gian_03.pdf", 14],
+    ["R4", "2202_gian_02_2.pdf", 15],
+    ["R3", "2102_gian_03.pdf", 15],
+  ] as const).map(([fy, file, rp]) => ({
+    id: `semboku-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 仙北市各会計予算 附・予算に関する説明書（一般会計 歳入歳出予算事項別明細書 総括）`,
+    publisher: "仙北市",
+    url: `https://www.city.semboku.akita.jp/government/assembly/documents/${file}`,
+    landingPage: "https://www.city.semboku.akita.jp/government/assembly/gian.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "仙北市（一般会計・団体コード052159）",
+    license: SEMBOKU_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "総括", expenditureHeading: "(歳出)",
     },
   } satisfies SourceEntry)),
   // ---- 第122巡ここまで ----

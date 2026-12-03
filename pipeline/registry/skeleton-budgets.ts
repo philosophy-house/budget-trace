@@ -466,4 +466,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "052060", name: "男鹿市", fy: "R3", evidence: "「令和3年度当初予算の概要」（material/files/group/4/R3GAIYOU.pdf）p.3「本予算は、市長改選期にあたることから骨格予算とすることを基本方針とし」（2026-12-03 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-140" },
   { code: "012211", name: "名寄市", fy: "R8", evidence: "「令和8年度予算査定を終えて」（/section/zaisei/prkeql0000041oeu-att/prkeql0000046210.pdf）「なお、令和8年度は、市長選挙が行われる年度であることから、当初予算では義務的経費や継続事業が中心となる骨格予算での予算編成となりました。」（2026-12-03 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-140" },
   { code: "012211", name: "名寄市", fy: "R4", evidence: "「令和4年度予算編成について」（/section/zaisei/prkeql000002qogz-att/prkeql000002qovw.pdf）「なお、令和 4 年度予算は骨格予算編成となるが、全体事業量を把握する必要があるため、通年ベースの予算要求とする。」・R5 の概要の注記「令和４年度は肉付け予算後の額です」（2026-12-03 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-140" },
+  { code: "016438", name: "幕別町", fy: "R5", evidence: "広報まくべつ No.855 2023年4月号「令和５年度予算は、４月に行われる統一地方選挙のため、義務的経費が中心の骨格予算となりますが」・R6 の款別予算額の資料に「令和５年度６月補正後予算額Ｃ」の列（2026-12-03 に偵察で確認）。R5 そのものは収録できない（unrecordable.ts）", ref: "docs/data-sources.md §13-140" },
+  { code: "016438", name: "幕別町", fy: "R1", evidence: "広報まくべつ No.819 2020年4月号「※令和元年度は町長選挙が４月に行われたことにより、当初予算は義務的経費が中心の骨格予算であったため、各種政策予算を盛り込んだ６月補正予算（第２回町議会定例会議決）後の予算額と比較しています。」（R2 は未収録）", ref: "docs/data-sources.md §13-140" },
 ];

@@ -4210,6 +4210,14 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `ninohe-yosan-gaiyo-${fy}`, muniCode: "032131", muniName: "二戸市", prefName: "岩手県", isPref: false,
     })),
+    // 幕別町は R5・R2 が収録できない（R5 骨格 ⇒ R6 に prevNote）
+    ...(["r8", "r7", "r6", "r4", "r3"] as const).map((fy) => ({
+      srcId: `makubetsu-kanbetsu-yosan-${fy}`, muniCode: "016438", muniName: "幕別町", prefName: "北海道", isPref: false,
+    })),
+    // 仙北市は R7（総括が輪郭化）・R2（予算書なし）が収録できない
+    ...(["r8", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `semboku-yosansho-${fy}`, muniCode: "052159", muniName: "仙北市", prefName: "秋田県", isPref: false,
+    })),
     // ---- 第122巡ここまで ----
     // ---- 第112巡（2026-11-26・§13-129） ----
     // 播磨町は R8〜R5 が予算概要・R4〜R2 が歳入・歳出別ファイルの款別集計表
