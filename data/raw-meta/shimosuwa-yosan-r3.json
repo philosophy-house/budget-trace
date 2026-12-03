@@ -1,0 +1,12 @@
+{
+  "sourceId": "shimosuwa-yosan-r3",
+  "files": [
+    {
+      "filename": "yosan.pdf",
+      "sha256": "eb4947ed4a11c5448741501508cc38be2a1ece42c08c3cd7b103470d3b574668",
+      "bytes": 350498,
+      "fetchedAt": "2026-12-03T12:24:12.707Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20210512/20210512190645/https://www.town.shimosuwa.lg.jp/www/contents/1001000000478/simple/yosan.pdf"
+    }
+  ]
+}
