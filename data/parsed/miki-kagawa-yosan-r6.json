@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "miki-kagawa-yosan-r6",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T07:09:51.744Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R6",
+  "account": "一般会計",
+  "revenueTotal": 13872000,
+  "expenditureTotal": 13872000,
+  "prevRevenueTotal": 11590000,
+  "prevExpenditureTotal": 11590000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 2808533,
+      "prevAmount": 2754043,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 79000,
+      "prevAmount": 77000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 1800,
+      "prevAmount": 2000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 18000,
+      "prevAmount": 17000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 13000,
+      "prevAmount": 13000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 40000,
+      "prevAmount": 35000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 600000,
+      "prevAmount": 550000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 19000,
+      "prevAmount": 21000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "自動車取得税交付金",
+      "amount": 1,
+      "prevAmount": 0,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 7000,
+      "prevAmount": 7000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 25000,
+      "prevAmount": 20000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 2580000,
+      "prevAmount": 2480000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2500,
+      "prevAmount": 2500,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 67309,
+      "prevAmount": 80765,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 165611,
+      "prevAmount": 160004,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 1478133,
+      "prevAmount": 1299578,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "県支出金",
+      "amount": 1150837,
+      "prevAmount": 1036842,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 12277,
+      "prevAmount": 12174,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 232001,
+      "prevAmount": 552001,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 1813454,
+      "prevAmount": 1788579,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 50000,
+      "prevAmount": 50000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 716744,
+      "prevAmount": 185714,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 1991800,
+      "prevAmount": 445800,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 123316,
+      "prevAmount": 126225,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 2197028,
+      "prevAmount": 2514938,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 4368096,
+      "prevAmount": 4087732,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 1011301,
+      "prevAmount": 1068157,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林水産業費",
+      "amount": 564609,
+      "prevAmount": 494360,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 123018,
+      "prevAmount": 131407,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 327003,
+      "prevAmount": 338133,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 498273,
+      "prevAmount": 409555,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 3851581,
+      "prevAmount": 1561114,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "災害復旧費",
+      "amount": 80,
+      "prevAmount": 5120,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 797695,
+      "prevAmount": 843259,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "miki_kagawa_yosan_r6.pdf",
+        "page": 1
+      }
+    }
+  ]
+}

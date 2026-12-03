@@ -1,0 +1,15 @@
+{
+  "sourceId": "miki-kagawa-yosan-r2",
+  "files": [
+    {
+      "filename": "miki_kagawa_yosan_r2.pdf",
+      "sha256": "7e495c5edbf069986e15a0222373f7fed62cbf8f7aba8333033c9813adad843d",
+      "bytes": 96391,
+      "fetchedAt": "2026-12-03T07:09:45.880Z",
+      "fetchedFrom": "https://www.town.miki.lg.jp/download/?t=LD&id=1340&fid=30798",
+      "transform": [
+        "ext:.pdf"
+      ]
+    }
+  ]
+}

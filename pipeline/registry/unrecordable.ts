@@ -3651,6 +3651,56 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://warp.ndl.go.jp/20260810/20260808204729/https://www.town.agui.lg.jp/soshiki/1-5-1-0-0_3.html",
     checkedOn: "2026-11-26", ref: "docs/data-sources.md §13-133",
   },
+  // ==== 第120巡（2026-12-03・docs §13-138）==================================================
+  {
+    // 相生市（282081）R5〜R2。R8〜R6 は当初予算編成概要で収録済み。R5 19585・R4 19586・R3 16146・R2 14595（attachment）はフォント0の画像だけ。
+    code: "282081", name: "相生市", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "予算書は市のサイトに無く、当初予算編成概要は紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.city.aioi.lg.jp/soshiki/zaisei/yosan.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-138",
+  },
+  {
+    // 五條市（292079）R3・R2。R8〜R4 は予算に関する説明書で収録済み。r03_yosan.pdf・reiwa2nenndoyosan.pdf は8ページの「予算の概要」。
+    code: "292079", name: "五條市", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "公開されているのは「予算の概要」だけで、歳入が「諸収入等」「交付金等」のように複数の款をまとめた10の区分になっていて、款ごとの額になっていない。予算に関する説明書は国立国会図書館の保存（2022年3月）の年度ページにも無い。",
+    url: "https://www.city.gojo.lg.jp/shisei_soshiki/zaisei/7/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-138",
+  },
+  {
+    // 東かがわ市（372072）R7〜R2。R8 は予算書で収録済み。概要（R8yosanngaiyou.pdf ほか・R3・R2 は WARP）の款別表に kofu-yosansho を当てると
+    //   「歳入 計 行が見つかりません」で throw（R7〜R2 の6年度とも同じ構造で実測）。
+    code: "372072", name: "東かがわ市", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "予算書はこの年度には公表されていない。代わりの「当初予算 主要施策概要説明資料」の款別の表は、合計の行が表の先頭にあり、自主財源・依存財源の小計や縦書きの見出し・構成比が款名の頭に混ざるため、こちらの読み取りの仕組みがまだ扱えない。",
+    url: "https://www.higashikagawa.jp/shiseijoho/gyozaisei/zaisei_yosan_kessan/1/2589.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-138",
+  },
+  {
+    // 宇陀市（292125）R7。予算書 7995.pdf は原案（22,650,000）。修正前後表 8056.pdf は変わった4款だけ（修正後 22,598,950）。
+    code: "292125", name: "宇陀市", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["format-mismatch"],
+    reason: "一般会計当初予算は議会で修正して可決された。公開されている予算書は修正前の原案で、修正前後の表には修正した款の行しか無く、修正後の款別の全体は翌年度の予算書の前年度の列にしか無い。",
+    url: "https://www.city.uda.lg.jp/soshiki/8/3589.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-138",
+  },
+  {
+    // 高梁市（332097）R5〜R2。R8〜R6 は予算書で収録済み。R5 56027_184925・R4 50640_166044・R3 45358_145066・R2 39729_124600（/uploaded/life/…_misc.pdf）。
+    code: "332097", name: "高梁市", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["broken-text-layer"],
+    reason: "予算書の総括表の款名が図形として描かれていて、テキストとして取り出せない（令和3年度は予算書全体に文字の情報が無い）。令和3年度の予算概要は歳出だけ読めるが、歳入の表は会計別の表と同じページで小計を挟み、款別の額を取り出せない。",
+    url: "https://www.city.takahashi.lg.jp/site/zaisei/yosan.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-138",
+  },
+  {
+    // 新宮市（和歌山・302074）R5〜R2。R8〜R6 は予算書で収録済み。/info/2280 の初回捕捉（WARP）は 2024-03。Wayback の CDX は接続拒否で見ていない。
+    code: "302074", name: "新宮市", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "当初予算書を載せるページは令和6年度から始まっていて、それより前の予算書は市のウェブサイトに無い。財政状況の公表は円グラフで前年度との比較が無く、広報の予算特集も款がそろわない。",
+    url: "https://www.city.shingu.lg.jp/info/2280",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-138",
+  },
   // ==== 第110巡（2026-11-26・docs §13-127）==================================================
   {
     // 紫波町（033219）R7・R6。R8・R5〜R2 は同じ予算書の総括で収録済み。R7 は歳入の款名22件が ToUnicode の無い MS-Mincho のグリフ番号のまま（金額は読めて Σ差0 で通る）、
