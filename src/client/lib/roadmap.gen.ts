@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 950,
+  "budgetCount": 958,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6613,
-  "fileCount": 9318,
-  "archivedCount": 4902,
+  "sourceCount": 6653,
+  "fileCount": 9358,
+  "archivedCount": 4912,
   "licenseOpen": 151,
-  "licensePermission": 6365,
+  "licensePermission": 6405,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -845,6 +845,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "倶知安町",
+      "code": "014001",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "遠軽町",
       "code": "015555",
       "years": 7,
@@ -907,6 +913,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "一関市",
       "code": "032093",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "陸前高田市",
+      "code": "032107",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2089,6 +2101,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "長泉町",
       "code": "223425",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "小山町",
+      "code": "223441",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3467,6 +3485,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "みなかみ町",
+      "code": "104493",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
+    },
+    {
       "name": "羽生市",
       "code": "112160",
       "years": 6,
@@ -4047,6 +4071,12 @@ export const ROADMAP_PROGRESS = {
       "code": "432164",
       "years": 6,
       "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "御船町",
+      "code": "434418",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
     },
     {
       "name": "日田市",
@@ -4817,6 +4847,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "えびの市",
+      "code": "452092",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
       "name": "指宿市",
       "code": "462101",
       "years": 4,
@@ -5185,6 +5221,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "沼津市",
       "code": "222038",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "森町",
+      "code": "224618",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },

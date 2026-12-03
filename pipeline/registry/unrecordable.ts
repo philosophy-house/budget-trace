@@ -5337,4 +5337,102 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
   },
   // ---- 第133巡ここまで ----
+  // ==== 第137巡（2026-12-03・docs §13-155）====
+  {
+    // 門川町（454214）。財政のページ（/administration/finance/）に予算の項目が1件も無く、サイト内検索でも予算書・説明書・概要は出ない。
+    //   款別に近いのは「広報かどがわ」5月号の「財政事情の公表」（R2〜R8 で同じ型）だけで、前年度との比較は主な目的別経費8款・万円単位、全款は当年度の円グラフだけ。
+    code: "454214", name: "門川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の「財政事情の公表」は前年度との比較が主な8つの款だけで万円単位に丸められ、款がすべて載るのは当年度の円グラフだけ。",
+    url: "https://www.town.kadogawa.lg.jp/administration/finance/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+  {
+    // まんのう町（374067）。町のサイト（2024年ごろ CMS を入れ替え）に予算書・当初予算の概要が無い。旧サイトの「当初予算の概要」は H30・H27 だけ（Wayback）。
+    //   款別は「広報まんのう」5月号だけで、歳出の目的別は当年度のみの円グラフ、歳入は性質別の並び（利子割・配当割を1行に統合）・億/万の表記。R6 号は文字層なし。
+    code: "374067", name: "まんのう町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。款別が載っているのは広報紙の記事だけで、歳出の款別に前年度の列が無く、金額は億・万の表記に丸められている。",
+    url: "https://www.town.manno.lg.jp/site/kouhonoheya/list65-78.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+  {
+    // みなかみ町（104493）R8。R7〜R3 は予算書の総括で収録済み。R8 は議会で修正可決（原案 15,440,000 ⇒ 15,379,500）。
+    //   年度ページに載るのは原案（01_1_…ippan.pdf・Σ差0 で静かに通る）と見え消しの「修正可決反映版」（01_3_…shuuseihaneiban.pdf・前年度列が割れる）と修正案（スキャン）だけ。
+    code: "104493", name: "みなかみ町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["parser-unsupported"],
+    reason: "議会で修正して可決された予算で、掲載されているのは原案の予算書と、原案の数字に取消線を引いて修正後の数字を重ねた参考の予算書だけのため、修正後の額だけを取り出せない。",
+    url: "https://www.town.minakami.gunma.jp/politics/07zaisei/kessan/2026-0318-0953-27.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+
+  {
+    // 森町（静岡・224618）R6・R5。R8・R7 は当初予算（案）概要で収録済み。R6・R5 の概要と説明書は、字がベクタの線に変換されていて文字層が無い（画像も無い）。
+    code: "224618", name: "森町", dataset: "budget", fiscalYears: ["R6", "R5"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の当初予算概要と予算説明書は、文字が図形の線に変換されていて、文字のデータが入っていない。",
+    url: "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/zaisei/1587.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+  {
+    // 森町（静岡・224618）R4〜R2。概要は複合機のスキャン画像、説明書の総括は字がベクタの線に変換されていて文字層が無い。
+    code: "224618", name: "森町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["scanned-image", "broken-text-layer"],
+    reason: "この年度の当初予算概要は紙をスキャンした画像で、予算説明書は文字が図形の線に変換されていて、どちらにも文字のデータが入っていない。",
+    url: "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/zaisei/1587.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+  {
+    // 余市町（014087）R8。R7 は予算書の総括で収録済み。R8 の予算書（R8ippanntousyo.pdf）は全頁スキャン。参考資料（R8sankosiryo.pdf）p.7 の款別表は
+    //   文字が90°回転して置かれ、歳入・歳出がページの上下（y 方向）に並ぶ。パーサの切り出しは x 方向だけなので分けられない。
+    code: "014087", name: "余市町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["parser-unsupported", "scanned-image"],
+    reason: "予算書は紙をスキャンした画像。予算参考資料の款別表は文字があるが、横向きに組まれた表で歳入と歳出が上下に並び、こちらの抽出処理が両者を分けられない。",
+    url: "https://www.town.yoichi.hokkaido.jp/chousei/jouhou/zaisei/kakukaikeiyosan.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+  {
+    // 余市町（014087）R6。予算書（R6_ippankaikei_tousyo.pdf）は全頁スキャン。当初予算概要（R6tousyoyosangaiyou.pdf）は「17億3,528」のような億・万の表記。
+    code: "014087", name: "余市町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["scanned-image", "format-mismatch"],
+    reason: "予算書は紙をスキャンした画像。当初予算概要は文字があるが、金額が億・万の表記に丸められていて千円単位の款別の表が無い。",
+    url: "https://www.town.yoichi.hokkaido.jp/chousei/jouhou/zaisei/kakukaikeiyosan.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+  {
+    // 余市町（014087）R5〜R2。予算書・参考資料はウェブに出ていない（WARP の各会計予算のページは 2024-07 が最初）。予算説明書・当初予算概要は億・万の表記。
+    code: "014087", name: "余市町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書はウェブに掲載されていない。予算説明書は金額が億・万の表記に丸められていて千円単位の款別の表が無い。",
+    url: "https://www.town.yoichi.hokkaido.jp/chousei/jouhou/zaisei/yosannituite.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+  {
+    // えびの市（452092）R4。R8〜R5 は予算書の総括で収録済み。R4 の予算書はウェブに出ていない（2022〜2023 年の新サイトに予算書のページ自体が無い・WARP の索引で確認）。
+    //   「令和4年度わかりやすい予算書」は億・万円の図解で、款別の表も前年度の比較も無い。
+    code: "452092", name: "えびの市", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書はウェブに掲載されていない。「わかりやすい予算書」は億・万円の図解で、款別の表と前年度との比較が無い。",
+    url: "https://www.city.ebino.lg.jp/gyosei_shisei/zaisei/1784.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+  {
+    // えびの市（452092）R3・R2。旧サイトの「一般会計予算の状況」（1ページの PDF・WARP）だけ。歳入と歳出（目的別・性質別）が左右に並び、構成比の列が交互に入る。
+    //   款名が略称（地方税・地方債など）で、目的別の側に合計行が無い。kofu-yosansho は throw する（R3 で実測）。
+    code: "452092", name: "えびの市", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "この年度の資料は1ページに歳入と歳出を左右に並べた表で、款の名前が略され、歳出の目的別に合計の行が無く、こちらの抽出処理が対応していない。",
+    url: "https://www.city.ebino.lg.jp/gyosei_shisei/zaisei/1784.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+  {
+    // 御船町（434418）R2。R8〜R3 は予算書の総括で収録済み（R7〜R3 は Wayback・WARP）。発行元は年度ページを最新の1年度分しか残さず、
+    //   現行サイト・Wayback・WARP の財政係の一覧（2020-06・2020-09・2021-03・2022-03）のどれにも R2 の当初予算書が無い。
+    code: "434418", name: "御船町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算書は、町のウェブサイトにも、インターネットアーカイブ・国立国会図書館の保存にも見当たらない（町は最新の1年度分だけを掲載している）。",
+    url: "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=2&class_id=2013",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
+  // ---- 第137巡ここまで ----
 ];

@@ -825,6 +825,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "052159": "semboku",
   "062090": "nagai",
   "032140": "hachimantai",
+  // 第137巡（2026-12-03・§13-155）
+  "032107": "rikuzentakata",
+  "104493": "minakami",
+  "224618": "mori-shizuoka", // ⚠ 北海道森町 013455 とは別団体
+  "223441": "oyama-shizuoka", // ⚠ 栃木県小山市 092088 が "oyama"
+  "014001": "kutchan",
+  "014087": "yoichi",
+  "452092": "ebino",
+  "434418": "mifune",
   // 第127巡（2026-12-03・§13-145）
   "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本の美里町とは別団体
   "012238": "nemuro",
