@@ -4184,7 +4184,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   {
     // 豊能町（273210）。予算の年度ページ（R8〜H24）の一般会計予算書「諸表・歳入」は7年度とも複合機のスキャン（Apeos・Canon）で、pdftotext で0字。
     //   事項別明細書の総括（前年度列あり）は画像としてはある。当初予算説明資料もスキャンで0字。財政事情の公表は予算現額（繰越を含む）だけで前年度比較が無い。
-    //   広報とよの5月号の円グラフは款をまとめて「その他」にしている。R6・R4・R2 は議会修正があり、掲載の予算書は原案（修正は別紙・スキャン）。
+    //   広報とよの5月号の円グラフは款をまとめて「その他」にしている。R6・R4・R2 は議会修正があり、R6 の予算書は原案に手書きの見え消し訂正が入った版、R4・R2 の予算書は原案で修正は別紙（スキャン）。
     code: "273210", name: "豊能町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["scanned-image"],
     reason: "当初予算書が全年度、紙をスキャンした画像で、文字の情報が入っていない。財政事情の公表と広報は款別の当初額と前年度額がそろわない。",
@@ -4225,7 +4225,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   Wayback の CDX は調査時点で応答せず、WARP は未確認。
     code: "183229", name: "永平寺町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "当初予算書・款別の予算表がウェブに掲載されていない。広報の予算の記事は財源別と性質別の図だけで、款別の表と前年度の額が無い。",
+    reason: "当初予算書・款別の予算表が町の公式サイトと町議会のサイトに掲載されていない。広報の予算の記事は財源別と性質別の図だけで、款別の表と前年度の額が無い。",
     url: "https://www.town.eiheiji.lg.jp/dept/1000/000053/index.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
   },
