@@ -5036,8 +5036,8 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `rikuzentakata-yosansho-${fy}`, muniCode: "032107", muniName: "陸前高田市", prefName: "岩手県", isPref: false,
     })),
-    // みなかみ町は予算書の総括（5年度。R8 は議会修正の見え消し・R2 はパーサ待ち）
-    ...(["r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+    // みなかみ町は予算書の総括（6年度。R8 は議会修正の見え消し）
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `minakami-yosansho-${fy}`, muniCode: "104493", muniName: "みなかみ町", prefName: "群馬県", isPref: false,
     })),
     // 森町（静岡県）は当初予算（案）概要（2年度）

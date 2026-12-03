@@ -77,11 +77,6 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度",
         "reason": "議会で修正して可決された予算で、掲載されているのは原案の予算書と、原案の数字に取消線を引いて修正後の数字を重ねた参考の予算書だけのため、修正後の額だけを取り出せない。",
         "checkedOn": "2026-12-03"
-      },
-      {
-        "fyLabel": "令和2年度",
-        "reason": "資料は他の年度と同じ形だが、廃止された款の行に付いた空の括弧を、こちらの抽出処理が取り除けず款の名前に残ってしまう。",
-        "checkedOn": "2026-12-03"
       }
     ]
   },

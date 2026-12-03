@@ -52927,6 +52927,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright © Minakami Town All Rights Reserved.",
     "target": "file"
   },
+  "/sources/minakami-yosansho-r2/R02-toshoyosan-ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minakami.gunma.jp/politics/07zaisei/kessan/files/R02-toshoyosan-ippan.pdf",
+    "license": "Copyright © Minakami Town All Rights Reserved.",
+    "target": "file"
+  },
   "/sources/mori-shizuoka-yosan-gaiyou-r8/reiwa8nendotousyoyosangaiyou.pdf": {
     "mode": "origin",
     "href": "https://www.town.morimachi.shizuoka.jp/material/files/group/4/reiwa8nendotousyoyosangaiyou.pdf",
