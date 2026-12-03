@@ -1,0 +1,15 @@
+{
+  "sourceId": "susaki-yosansho-r4",
+  "files": [
+    {
+      "filename": "susaki_yosansho_r4.pdf",
+      "sha256": "7e54a2174e3298c7815ed25afadc018f0dd78c86ee6417c417133cdb94b46825",
+      "bytes": 1363748,
+      "fetchedAt": "2026-12-03T12:23:23.154Z",
+      "fetchedFrom": "https://www.city.susaki.lg.jp/download/?t=LD&id=3962&fid=21265",
+      "transform": [
+        "ext:.pdf"
+      ]
+    }
+  ]
+}
