@@ -4317,4 +4317,51 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
   },
   // ---- 第119巡ここまで ----
+  // ==== 第125巡（2026-12-03・docs §13-143）====
+  {
+    // 石井町（363413）。町のサイトの記事一覧（924件・2011年〜）に題名に「予算」を含む記事が0件。議会の「会議結果」も議案名の一覧だけ。
+    //   当初予算の款別に近いのは「広報いしい」5月号の「石井町一般会計当初予算概要」の円グラフだけ（前年度の列なし・歳出は「議会費等」に統合・歳入は財源7区分）。
+    code: "363413", name: "石井町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。款別に近いものは広報紙の円グラフの記事だけで、前年度の列が無く、歳出は議会費などがまとめられ、歳入は款ではなく財源の区分で示されている。",
+    url: "https://www.town.ishii.lg.jp/docs/koho-ishii/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
+  },
+  {
+    // 三好市（徳島県・362085）。財政のページ（/shisei/zaisei/）に予算の項目が無い（Wayback の 2019-12・2022-04 の写しにも無い）。
+    //   予算の資料は「市報みよし」4月号の当初予算特集（2ページ）だけで、歳出は性質別・歳入は8区分・万円単位・前年度は増減率だけ（R2〜R8 の4月号で確認）。
+    code: "362085", name: "三好市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "市のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の当初予算の特集は、歳出が款別でなく性質別で、歳入も8つの区分にまとめられ、金額は万円単位で前年度の額の列が無い。",
+    url: "https://www.miyoshi.i-tokushima.jp/shisei/zaisei/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
+  },
+  {
+    // 香美市（392120）R6〜R2。R8・R7 は予算書の総括で収録済み。年度ページ /soshiki/6/<西暦>yosan-tosho.html は 2025・2026 だけで、2024 以前は 404。
+    //   WARP の財政係のページ（2020〜2024 の各9月）にも当初予算へのリンクが無い。「当初予算」の説明資料（R6 43409 ほか）は画像だけで万円単位・前年度額なし。
+    code: "392120", name: "香美市", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書が、市のウェブサイトにも国立国会図書館の保存にも見当たらない（予算書の公表は令和7年度から）。",
+    url: "https://www.city.kami.lg.jp/soshiki/6/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
+  },
+  {
+    // 綾川町（373877）R7〜R2。R8 は予算書の総括で収録済み（予算書の公表は R8 から）。「綾川町の財政」の R7 以前の節は「当初予算の概要」（2ページ）だけで、
+    //   歳入は交付金9款を「各種交付金」に合算・歳出は性質別と款別の1人あたり額・前年度は総額の増減率だけ。
+    code: "373877", name: "綾川町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "この年度の予算書は公表されていない。代わりの「当初予算の概要」は、歳入の交付金がまとめられ、歳出は款ごとの額ではなく町民1人あたりの額で、前年度の額の列も無い。",
+    url: "https://www.town.ayagawa.lg.jp/docs/2011070500015/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
+  },
+  {
+    // 美作市（332151）R5〜R2。R8〜R6 は予算書の総括で収録済み。予算書の年度ページ（6137.html）は WARP の初回収集（2024-03-05）で R6 だけ。
+    //   予算概要（3732.html・R3 以前は WARP）は歳入を6区分（市税・譲与税交付金・地方交付税・国県支出金・市債・その他）に集約し、款別の表は本年度額だけ。
+    code: "332151", name: "美作市", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書は公表されていない。代わりの「予算概要」は、歳入が6つの区分にまとめられ、款ごとの表には前年度の額の列が無い。",
+    url: "https://www.city.mimasaka.lg.jp/shisei/keikaku/zaisei/3732.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
+  },
+  // ---- 第125巡ここまで ----
 ];
