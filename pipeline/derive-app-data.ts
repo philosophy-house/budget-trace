@@ -4962,6 +4962,41 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kumano-hiroshima-yosansho-${fy}`, muniCode: "343072", muniName: "熊野町", prefName: "広島県", isPref: false,
     })),
     // ---- 第125巡ここまで ----
+    // ---- 第134巡（2026-12-03・§13-152） ----
+    // 須崎市は予算書の総括（R8〜R3・R2 は予算書が画像）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `susaki-yosansho-${fy}`, muniCode: "392065", muniName: "須崎市", prefName: "高知県", isPref: false,
+    })),
+    // 広川町（福岡）は R7・R6・R4〜R2（R8 は未掲載・R5 はスキャンで骨格）
+    ...(["r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hirokawa-fukuoka-yosansho-${fy}`, muniCode: "405442", muniName: "広川町", prefName: "福岡県", isPref: false,
+    })),
+    // 遠賀町は1枚ものの当初予算（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `onga-tosho-yosan-${fy}`, muniCode: "403849", muniName: "遠賀町", prefName: "福岡県", isPref: false,
+    })),
+    // 枕崎市は予算書の総括（R5 だけ議会修正後の「あらまし」）
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `makurazaki-yosansho-${fy}`, muniCode: "462047", muniName: "枕崎市", prefName: "鹿児島県", isPref: false,
+    })),
+    { srcId: "makurazaki-yosan-aramashi-r5", muniCode: "462047", muniName: "枕崎市", prefName: "鹿児島県", isPref: false },
+    // さつま町は R8〜R5（R7 骨格）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `satsumacho-yosansho-${fy}`, muniCode: "463922", muniName: "さつま町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 愛南町は予算書の総括（R8〜R3）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `ainan-yosansho-${fy}`, muniCode: "385069", muniName: "愛南町", prefName: "愛媛県", isPref: false,
+    })),
+    // 有田町（佐賀）は款別の1枚もの（R8〜R3・R8・R4 骨格）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `arita-saga-kanbetsu-${fy}`, muniCode: "414018", muniName: "有田町", prefName: "佐賀県", isPref: false,
+    })),
+    // 国富町は R8・R7（予算書の公表は R7 から）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `kunitomi-yosansho-${fy}`, muniCode: "453820", muniName: "国富町", prefName: "宮崎県", isPref: false,
+    })),
+    // ---- 第134巡ここまで ----
     // ---- 第130巡（2026-12-03・§13-148） ----
     // 愛荘町は当初予算概要（R8〜R5・R8 骨格。R4・R3 はスキャン、R2 は前年度欄の「-」で見送り）
     ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
