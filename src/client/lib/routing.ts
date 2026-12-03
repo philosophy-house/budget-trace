@@ -581,6 +581,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "452084": "saito",
   "422070": "hirado",
   "412104": "kanzaki", // 佐賀県神埼市（兵庫県神崎郡・千葉県神崎町とは別）
+  // 第132巡（2026-12-03・§13-150）
+  "113468": "kawajima", // 埼玉県川島町
+  "064289": "shonai", // 山形県庄内町
+  "143669": "kaisei",
+  "203611": "shimosuwa", // ⚠ 諏訪市 202061 は別
+  "012289": "fukagawa", // 北海道深川市
+  "012122": "rumoi",
+  "074471": "aizumisato",
+  "016616": "kushiro-cho", // ⚠ 釧路市 012068 は "kushiro"
   // 第126巡（2026-12-03・§13-144）
   "422126": "saikai",
   "462241": "isa",
@@ -623,6 +632,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "244422": "meiwa-mie", // ⚠ 群馬県明和町 105228 とは別団体（未収録）
   "173657": "uchinada",
   "233617": "oguchi",
+  // 第129巡（2026-12-03・§13-147）
+  "163422": "nyuzen",
+  "172049": "wajima",
+  "212172": "hida",
+  "184233": "echizen-cho", // ⚠ 越前市 182095 が "echizen"
+  "214035": "ono-gifu", // ⚠ 福井県大野市 182052 が "ono-fukui"・兵庫県小野市 282189 が "ono-hyogo"
+  "182061": "katsuyama",
+  "234460": "mihama-aichi", // ⚠ 福井県美浜町 184420・和歌山県美浜町 303810 とは別団体（未収録）
+  "172073": "hakui",
   "362051": "yoshinogawa",
   "332127": "setouchi", // ⚠ 鹿児島県瀬戸内町 465259 とは別団体（瀬戸内町は未収録）
   "322067": "yasugi",
@@ -773,6 +791,16 @@ const MUNI_SLUGS: Record<string, string> = {
   "052159": "semboku",
   "062090": "nagai",
   "032140": "hachimantai",
+  // 第127巡（2026-12-03・§13-145）
+  "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本の美里町とは別団体
+  "012238": "nemuro",
+  "016926": "nakashibetsu",
+  "052141": "nikaho",
+  "063819": "takahata",
+  "044458": "kami-miyagi", // ⚠ 香美市 392120 が "kami-kochi"・兵庫県香美町 285854 とは別団体
+  "074616": "nishigo",
+  "012190": "mombetsu",
+  "016101": "shinhidaka",
   // 第114巡
   "343048": "kaita",
   "404471": "chikuzen",
