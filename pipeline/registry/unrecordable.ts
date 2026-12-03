@@ -4152,6 +4152,130 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.hachimantai.lg.jp/soshiki/kizai/11066.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
   },
+  // ==== 第126巡（2026-12-03・docs §13-144）====
+  {
+    // 三股町（453412）。財政のカテゴリ（/categories/index/zaisei）は財政状況の公表・財務書類などだけで、予算書・予算の概要が無い。
+    //   Wayback の CDX（upload/file/* 4,878件・旧サイト uploads/kfm/ を含む）にも予算書の URL は一度も現れない。
+    //   財政状況の公表は年度途中・最終の補正後で前年度列が無く款もまとめてある。広報みまた4月号は財源別と性質別だけ（目的別＝款別が無い）。
+    code: "453412", name: "三股町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "当初予算書・予算の概要がウェブに掲載されていない。広報の予算の記事は財源別と性質別だけで、款別の表と前年度の額が無い。",
+    url: "https://www.town.mimata.lg.jp/categories/index/zaisei",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-144",
+  },
+  {
+    // 西海市（422126）R2。「令和２年度 当初予算の概要」R2tousho.pdf は全ページ CCITT の画像（ApeosPort で作成）で、pdftotext の出力は 23 バイト。
+    code: "422126", name: "西海市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "当初予算の概要が紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.city.saikai.nagasaki.jp/shisei/shinoseisaku/3/8/2469.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-144",
+  },
+  {
+    // 国東市（442143）R4・R3・R2。財政課の年度ページは R5（zaiseiyosan.html）からで、zaiseiyosan04/03/02.html は 404。
+    //   WARP の財政課の一覧（2020-06〜2023-06 の捕捉）にも予算のページが無い。Wayback・広報くにさき・議会の議案は未確認。
+    code: "442143", name: "国東市", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "当初予算書がウェブに掲載されていない（財政課の予算のページは令和5年度から）。",
+    url: "https://www.city.kunisaki.oita.jp/soshiki/zaisei/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-144",
+  },
+  {
+    // 上天草市（432121）R4。予算書（/dl?q=…・6.4MB）は CCITT の 300dpi スキャンで文字層が無い。財政事情の歳入表は財源区分別で款別でない（荒尾と同じ型）。
+    code: "432121", name: "上天草市", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["scanned-image"],
+    reason: "当初予算書が紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.city.kamiamakusa.kumamoto.jp/q/aview/33/13970.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-144",
+  },
+  {
+    // 上天草市（432121）R2。「予算について」の年度一覧は R3 から。WARP の 2021-06 の捕捉も R3 だけ、2020-06 の一覧に予算書のページ自体が無い。
+    code: "432121", name: "上天草市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "当初予算書がウェブに掲載されていない。財政事情の公表の歳入は財源の区分別で、款別になっていない。",
+    url: "https://www.city.kamiamakusa.kumamoto.jp/q/aview/33/13970.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-144",
+  },
+  {
+    // 嬉野市（412091）R8。予算書（/var/rev0/0052/0796/12649104111.pdf・38.9MB・398頁）はフォント0のスキャン。
+    //   財政状況の公表（R8.11）の「令和８年度 嬉野市予算の状況」に款別の当初予算額はあるが前年度の列が無い。
+    code: "412091", name: "嬉野市", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["scanned-image"],
+    reason: "当初予算書が紙をスキャンした画像で、文字の情報が入っていない。財政状況の公表の款別の表には前年度の額が無い。",
+    url: "https://www.city.ureshino.lg.jp/shisei/zaisei/_21076.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-144",
+  },
+  // ==== 第123巡（2026-12-03・docs §13-141）====
+  {
+    // 邑楽町（105252）R4〜R2。現行の予算ページは「予算カード」（R4yosancard.pdf・R3yosancard.pdf・R02yosanca-do.pdf）だけで、款別の予算額・伸率・構成比はあるが前年度額の列が無い。
+    //   Wayback の CDX（/s004/*・PDF）にも R4 以前の当初予算書は無い（予算カードと財務書類だけ）。
+    code: "105252", name: "邑楽町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "当初予算の資料が「予算カード」だけで、款別の前年度の予算額の列が無い（伸び率だけ）。予算書は町のウェブサイトにも Internet Archive（Wayback Machine）の保存にも見当たらない（国立国会図書館の保存は未確認）。",
+    url: "https://www.town.ora.gunma.jp/s004/060/070/030/2017-0306-yosan.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-141",
+  },
+  {
+    // 野木町（093645）R5〜R3。当初予算書・予算書附属資料とも DocuWorks／eDocument の出力で、フォントも画像も無く字がベクタ図形（R5 予算書は 440ページすべて0字）。
+    //   R3 の附属資料は歳入の p.6 だけ文字があり、歳出の p.7 には無い。
+    code: "093645", name: "野木町", dataset: "budget", fiscalYears: ["R5", "R4", "R3"],
+    categories: ["broken-text-layer"],
+    reason: "予算書も予算書附属資料も、文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://www.town.nogi.lg.jp/cyousei/zaisei/page001351.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-141",
+  },
+  {
+    // 境町（茨城県・085464）R8・R6。一般会計予算書（1775644724_doc_20_0.pdf・1711593703_doc_20_0.pdf）は全ページが ABBYY 等のスキャン画像でテキスト層が無い。予算概要などほかの資料は無い。
+    code: "085464", name: "境町", dataset: "budget", fiscalYears: ["R8", "R6"],
+    categories: ["scanned-image"],
+    reason: "予算書が紙をスキャンした画像で、文字の情報が入っていない。予算の概要などほかの資料はウェブに無い。",
+    url: "https://www.town.ibaraki-sakai.lg.jp/page/page000673.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-141",
+  },
+  {
+    // 境町（茨城県・085464）R2。現行の URL（1585623565_doc_18_0.pdf）は 404、WARP（2021-04-05）の写しはスキャン画像（ilovepdf・テキスト層なし）。
+    code: "085464", name: "境町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "予算書は町のサイトから消えていて、国立国会図書館の保存に残る写しは紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://warp.ndl.go.jp/20210406/20210405142501/https://www.town.ibaraki-sakai.lg.jp/page/page000673.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-141",
+  },
+  {
+    // 加茂市（152099）R4・R3。全会計を1冊にした当初予算書（R4当初予算書.pdf など・約430ページ）は Illustrator に貼ったグレースケールの画像で、テキスト層は仕切りとノンブルだけ。
+    //   当初予算の概要も R4 は文字なし、R3 は DocuCentre のスキャン。
+    code: "152099", name: "加茂市", dataset: "budget", fiscalYears: ["R4", "R3"],
+    categories: ["scanned-image"],
+    reason: "予算書も予算の概要も紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.city.kamo.niigata.jp/docs/33560.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-141",
+  },
+  {
+    // 加茂市（152099）R2。予算書は R4・R3 と同じくスキャン画像。概要は文字があるが、歳入が「譲与税」「各種交付金」にまとめた自主財源／依存財源の並びで款単位でない。
+    code: "152099", name: "加茂市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image", "format-mismatch"],
+    reason: "予算書は紙をスキャンした画像で、文字の情報が入っていない。予算の概要は文字が読めるが、歳入がいくつかの款をまとめた区分で載っていて、款別の表にならない。",
+    url: "https://www.city.kamo.niigata.jp/docs/33560.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-141",
+  },
+  {
+    // 湯河原町（143847）R6。当初予算書（21767_28474_misc.pdf）しか無く、ToUnicode が欠けて数字・漢字が化ける。decodeGarble の文字マップに無い「ⓒ」（構成百分比の「百」の位置）で throw し、
+    //   さらに見開き（revenueSpread）の経路が復号を通らない。記者発表資料は R7 以降しか見つからない。歳出は復号で12款が取れ、歳入も手元の復号では R5 当初・R7 の前年度列と全款一致する。
+    code: "143847", name: "湯河原町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["broken-text-layer", "parser-unsupported"],
+    reason: "予算書の文字の情報が化けていて（文字の対応表が欠けている）、こちらの抽出処理の復号がこの資料の化け方と表の形にまだ対応していない。",
+    url: "https://www.town.yugawara.kanagawa.jp/soshiki/11/21767.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-141",
+  },
+  {
+    // 湯河原町（143847）R3・R2。万円の HTML（R3 /soshiki/11/1463.html 歳入・1460.html 歳出、R2 は WARP の旧サイト zaimu40.html・zaimu12.html）だけ。
+    //   新 CMS（2022年〜）より前は予算書の PDF を載せていなかったとみられる。R3 の歳入は自主財源・依存財源の順に並べ替えてある。
+    code: "143847", name: "湯河原町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "当初予算はウェブページに万円単位で丸めた表があるだけで、千円単位の款別の表（予算書）がウェブにも保存サービスにも見当たらない。",
+    url: "https://www.town.yugawara.kanagawa.jp/soshiki/11/1463.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-141",
+  },
+  // ---- 第123巡ここまで ----
   // ==== 第121巡（2026-12-03・docs §13-139）====
   {
     // いちき串木野市（462195）R3・R2。「当初予算の概要」r3tousyo.pdf・2020tousyoyosan.pdf はキヤノン複合機（Canon iR-ADV 6560）のスキャンでフォント0。予算書はウェブに無い。
