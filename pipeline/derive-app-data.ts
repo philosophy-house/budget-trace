@@ -4664,6 +4664,40 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `omaezaki-yosansho-${fy}`, muniCode: "222232", muniName: "御前崎市", prefName: "静岡県", isPref: false,
     })),
     // ---- 第115巡ここまで ----
+    // ---- 第132巡（2026-12-03・§13-150） ----
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kawajima-tosyo-gaiyou-${fy}`, muniCode: "113468", muniName: "川島町", prefName: "埼玉県", isPref: false,
+    })),
+    // 庄内町は R8 だけ（R7・R6 は見開きの金額ページが全角数字でパーサ待ち・R5 以前はウェブに無い）
+    { srcId: "shonai-yosansho-r8", muniCode: "064289", muniName: "庄内町", prefName: "山形県", isPref: false },
+    // 開成町の R4〜R2 は予算書の総括にテキスト層が無く概要
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `kaisei-yosansho-${fy}`, muniCode: "143669", muniName: "開成町", prefName: "神奈川県", isPref: false,
+    })),
+    ...(["r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kaisei-yosan-gaiyou-${fy}`, muniCode: "143669", muniName: "開成町", prefName: "神奈川県", isPref: false,
+    })),
+    // 下諏訪町の R6・R2 は款15 に別の文字列が重なり款番号が落ちる・R4・R3 は WARP から
+    ...(["r8", "r7", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `shimosuwa-yosan-${fy}`, muniCode: "203611", muniName: "下諏訪町", prefName: "長野県", isPref: false,
+    })),
+    // 深川市の R2 は WARP から
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `fukagawa-yosan-gaiyou-${fy}`, muniCode: "012289", muniName: "深川市", prefName: "北海道", isPref: false,
+    })),
+    // 留萌市は R4・R8 骨格・R8 と R2 は化け（decodeGarble）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `rumoi-yosansho-${fy}`, muniCode: "012122", muniName: "留萌市", prefName: "北海道", isPref: false,
+    })),
+    // 会津美里町は R7・R6 が WARP から・R5 以前は予算書がウェブに無い・R8 の前年度列は組替後
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `aizumisato-yosansho-${fy}`, muniCode: "074471", muniName: "会津美里町", prefName: "福島県", isPref: false,
+    })),
+    // 釧路町は R6・R5 の予算の概要が公表されていない
+    ...(["r8", "r7", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kushirocho-yosan-gaiyo-${fy}`, muniCode: "016616", muniName: "釧路町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第132巡ここまで ----
     // ---- 第126巡（2026-12-03・§13-144） ----
     // 西海市は R3・R7 骨格・R8 の前年度列は肉付け後・R2 はスキャン
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
@@ -4826,6 +4860,38 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `oguchi-gaiyou-${fy}`, muniCode: "233617", muniName: "大口町", prefName: "愛知県", isPref: false,
     })),
     // ---- 第124巡ここまで ----
+    // ---- 第129巡（2026-12-03・§13-147） ----
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nyuzen-yosan-${fy}`, muniCode: "163422", muniName: "入善町", prefName: "富山県", isPref: false,
+    })),
+    // 輪島市は R4・R6 骨格 ⇒ R7 に prevNote。R5 は3行組でパーサが読めない
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `wajima-yosan-shiryou-${fy}`, muniCode: "172049", muniName: "輪島市", prefName: "石川県", isPref: false,
+    })),
+    // 飛騨市は R8〜R3 が概要、R2 が予算書（概要の款名が壊れる）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `hida-yosan-gaiyou-${fy}`, muniCode: "212172", muniName: "飛騨市", prefName: "岐阜県", isPref: false,
+    })),
+    { srcId: "hida-yosansho-r2", muniCode: "212172", muniName: "飛騨市", prefName: "岐阜県", isPref: false },
+    // 越前町は R7 骨格 ⇒ R8 に prevNote。R6 以前は予算書の掲載が無い
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `echizen-cho-yosansho-${fy}`, muniCode: "184233", muniName: "越前町", prefName: "福井県", isPref: false,
+    })),
+    // 大野町（岐阜県）の R8 は文字がアウトライン化。R3・R2 は Wayback から
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ono-gifu-yosan-gaiyou-${fy}`, muniCode: "214035", muniName: "大野町", prefName: "岐阜県", isPref: false,
+    })),
+    // 勝山市の R4・R3 は WARP から。R2 は予算書の掲載が無い
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `katsuyama-yosansho-${fy}`, muniCode: "182061", muniName: "勝山市", prefName: "福井県", isPref: false,
+    })),
+    // 美浜町（愛知県）は R8 だけ（WARP から。過年度はテキスト層が無い）
+    { srcId: "mihama-aichi-yosansho-r8", muniCode: "234460", muniName: "美浜町", prefName: "愛知県", isPref: false },
+    // 羽咋市の R7〜R2 は WARP から
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hakui-yosan-setsumei-${fy}`, muniCode: "172073", muniName: "羽咋市", prefName: "石川県", isPref: false,
+    })),
+    // ---- 第129巡ここまで ----
     // ---- 第119巡（2026-12-03・§13-137） ----
     // 潮来市は R6（歳入総括の欠落）・R4（文字層なし）・R2（化け字）が収録できない
     ...(["r8", "r7", "r5", "r3"] as const).map((fy) => ({
@@ -4896,6 +4962,41 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kumano-hiroshima-yosansho-${fy}`, muniCode: "343072", muniName: "熊野町", prefName: "広島県", isPref: false,
     })),
     // ---- 第125巡ここまで ----
+    // ---- 第134巡（2026-12-03・§13-152） ----
+    // 須崎市は予算書の総括（R8〜R3・R2 は予算書が画像）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `susaki-yosansho-${fy}`, muniCode: "392065", muniName: "須崎市", prefName: "高知県", isPref: false,
+    })),
+    // 広川町（福岡）は R7・R6・R4〜R2（R8 は未掲載・R5 はスキャンで骨格）
+    ...(["r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hirokawa-fukuoka-yosansho-${fy}`, muniCode: "405442", muniName: "広川町", prefName: "福岡県", isPref: false,
+    })),
+    // 遠賀町は1枚ものの当初予算（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `onga-tosho-yosan-${fy}`, muniCode: "403849", muniName: "遠賀町", prefName: "福岡県", isPref: false,
+    })),
+    // 枕崎市は予算書の総括（R5 だけ議会修正後の「あらまし」）
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `makurazaki-yosansho-${fy}`, muniCode: "462047", muniName: "枕崎市", prefName: "鹿児島県", isPref: false,
+    })),
+    { srcId: "makurazaki-yosan-aramashi-r5", muniCode: "462047", muniName: "枕崎市", prefName: "鹿児島県", isPref: false },
+    // さつま町は R8〜R5（R7 骨格）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `satsumacho-yosansho-${fy}`, muniCode: "463922", muniName: "さつま町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 愛南町は予算書の総括（R8〜R3）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `ainan-yosansho-${fy}`, muniCode: "385069", muniName: "愛南町", prefName: "愛媛県", isPref: false,
+    })),
+    // 有田町（佐賀）は款別の1枚もの（R8〜R3・R8・R4 骨格）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `arita-saga-kanbetsu-${fy}`, muniCode: "414018", muniName: "有田町", prefName: "佐賀県", isPref: false,
+    })),
+    // 国富町は R8・R7（予算書の公表は R7 から）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `kunitomi-yosansho-${fy}`, muniCode: "453820", muniName: "国富町", prefName: "宮崎県", isPref: false,
+    })),
+    // ---- 第134巡ここまで ----
     // ---- 第130巡（2026-12-03・§13-148） ----
     // 愛荘町は当初予算概要（R8〜R5・R8 骨格。R4・R3 はスキャン、R2 は前年度欄の「-」で見送り）
     ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
