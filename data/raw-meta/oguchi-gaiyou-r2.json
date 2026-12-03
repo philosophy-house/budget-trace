@@ -1,0 +1,12 @@
+{
+  "sourceId": "oguchi-gaiyou-r2",
+  "files": [
+    {
+      "filename": "2020gaiyou.pdf",
+      "sha256": "a89ef70bb7358c412ad1f31495d4bdcd4e753e16711cfdab09dd2a70bde680bb",
+      "bytes": 1187200,
+      "fetchedAt": "2026-12-03T09:13:19.382Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260513/20260510185058id_/https://www.town.oguchi.lg.jp/secure/14562/2020gaiyou.pdf"
+    }
+  ]
+}
