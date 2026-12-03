@@ -3776,6 +3776,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "checkedOn": "2026-12-03"
       }
     ]
+  },
+  "016616": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和5年度",
+        "reason": "当初予算の概要・予算書が町のウェブサイトに掲載されていない（国立国会図書館の保存は未確認）。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
   }
 };
 

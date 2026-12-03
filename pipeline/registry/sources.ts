@@ -1163,6 +1163,11 @@ const RUMOI_LICENSE =
 //   リンクの条項はサイトに無い ⇒ `noDeepLink` なし。
 const AIZUMISATO_LICENSE =
   "本サイトに掲載されている文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として会津美里町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、会津美里町の許可なく本サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。";
+// 釧路町「リンク・著作権・免責事項」（/sitepolicy/・確認日 2026-12-03）の著作権の2文。オープンデータ（/opendata/・CC BY 4.0）は
+//   「このページからリンクする情報」に限っていて掲載7件に予算・財政は無い ⇒ 及ばない。
+//   リンクはトップページを「原則自由」としつつ「リンクを張ることを希望される場合には…申請してください…許可又は不許可の決定通知書を送付」＝申請制（御前崎型）⇒ `noDeepLink`。
+const KUSHIROCHO_LICENSE =
+  "釧路町ホームページに掲載された写真や音楽、映像、文章、サイトのデザインも含め、すべての情報は釧路町もしくは原著作者が所有しています。ホームページに掲載されている記事・写真等の「私的使用のための複製」や「引用」など法律で定められた場合を除き、複製・転用等をすることはできません。";
 // ---- 第132巡のライセンス原文ここまで ----
 // ---- 第126巡（2026-12-03・docs/data-sources.md §13-144）のライセンス原文 ----
 const SAIKAI_LICENSE =
@@ -39076,6 +39081,39 @@ export const SOURCES: SourceEntry[] = [
       revenuePage: rp, expenditurePage: rp + 1, revenueHeading: "総括",
       expenditureHeading: "国県支出金地方債その他", expenditureHeaderExtra: "一般財源",
       ...(prevNote ? { prevNote } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 釧路町（北海道釧路郡・団体コード 016616 ＝ 総務省 R6.json から実引き。⚠ 釧路市 012068 とは別団体）。千円。
+  //   財政課「予算の概要」の物理 p.3（印字 2）「歳入歳出事項別集計」に（歳 入）（歳 出）が上下に並ぶ ⇒ samePage・合計ラベル「合計」。
+  //   ⚠ 表題「歳入歳出事項別集計」と列見出し「款 … 前年対比」が款1 に付き、Σ差0 のまま「歳入歳出事項別集計款前年対比町税」「款前年対比議会費」になる ⇒ HeaderExtra。
+  //   歳入22款（R2 は廃止款「— 自動車取得税交付金 0 / 10,000」を含め23）・歳出13款（款12「給与費」が独立）。
+  //   ⚠ https は TLS が落ちる（unrecognized_name）⇒ http。R4・R3・R2 の記事ページは削除済み（ソフト404）で PDF だけが /data/<記事ID>/01.pdf に残る ⇒ landingPage は Wayback の捕捉。
+  //   R6・R5 は予算の概要を公表していない（財政課の記事一覧の Wayback 2024-04-22・2025-03-18 に記事が無い）⇒ unrecordable.ts。
+  // 前年度列は「当初予算額」（R8↔R7・R4↔R3・R3↔R2 で全款一致。R7 の前年度列は R6 の資料が無く照合できない）。
+  //   どの年度の概要にも「骨格」「肉付」「修正」は0件（町長の任期は11月14日起算）。R8 は議会で原案可決。
+  ...([
+    ["R8", "264626040216", "http://www.town.kushiro.lg.jp/information/20401/00031/264626040216.html"],
+    ["R7", "252427190214", "http://www.town.kushiro.lg.jp/information/20401/00031/252427190214.html"],
+    ["R4", "222507370415", "https://web.archive.org/web/20220408084115/http://www.town.kushiro.lg.jp/information/20401/00031/222507370415.html"],
+    ["R3", "214805510411", "https://web.archive.org/web/20210421192821/http://www.town.kushiro.lg.jp/information/20401/00031/214805510411.html"],
+    ["R2", "202729040611", "https://web.archive.org/web/20200630110934/http://www.town.kushiro.lg.jp/information/20401/00031/202729040611.html"],
+  ] as const).map(([fy, dataId, landing]) => ({
+    id: `kushirocho-yosan-gaiyo-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 釧路町予算の概要（歳入歳出事項別集計）`,
+    publisher: "釧路町",
+    url: `http://www.town.kushiro.lg.jp/data/${dataId}/01.pdf`,
+    landingPage: landing,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "釧路町（一般会計・団体コード016616）",
+    license: KUSHIROCHO_LICENSE,
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 3, samePage: true,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      revenueHeaderExtra: "前年対比|事項別集計", expenditureHeaderExtra: "前年対比",
     },
   } satisfies SourceEntry)),
   // ---- 第132巡ここまで ----

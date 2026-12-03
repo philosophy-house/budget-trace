@@ -589,6 +589,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "012289": "fukagawa", // 北海道深川市
   "012122": "rumoi",
   "074471": "aizumisato",
+  "016616": "kushiro-cho", // ⚠ 釧路市 012068 は "kushiro"
   // 第126巡（2026-12-03・§13-144）
   "422126": "saikai",
   "462241": "isa",
