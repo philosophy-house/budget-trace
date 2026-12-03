@@ -1,0 +1,12 @@
+{
+  "sourceId": "kumano-hiroshima-yosansho-r6",
+  "files": [
+    {
+      "filename": "R06tousho.pdf",
+      "sha256": "94031f22a19739d4fb729656126af8313b9d857e2f1a0663c300aaf6b684c416",
+      "bytes": 4765732,
+      "fetchedAt": "2026-12-03T09:14:40.881Z",
+      "fetchedFrom": "https://www.town.kumano.lg.jp/material/files/group/5/R06tousho.pdf"
+    }
+  ]
+}

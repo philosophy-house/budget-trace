@@ -471,4 +471,7 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "282251", name: "朝来市", fy: "R3", evidence: "「令和3年度予算編成基本方針」（uploaded/attachment/5174.pdf）p.1「令和３年度当初予算は４月25日に市長選挙が実施されることから「通常予算」ではなく、「骨格予算」として編成しておりますので」（2026-12-03 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-137" },
   { code: "182087", name: "あわら市", fy: "R8", evidence: "「令和８年度 あわら市当初予算のポイント」（/mokuteki/cityinfo/cityinfo0201/p000069_d/fil/049.pdf）p.1「令和８年１月に市長選挙が行われたため、令和８年度当初予算は「骨格予算」を基本としていますが、…」（2026-12-03 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-137" },
   { code: "182087", name: "あわら市", fy: "R4", evidence: "「令和４年度 当初予算のポイント」（/mokuteki/cityinfo/cityinfo0201/p000069_d/fil/038.pdf）p.1「令和４年１月に市長選挙が行われたため、「骨格予算」を基本としつつ、芦原温泉駅周辺整備、道の駅整備のほか、人口減少対策など継続的に取り組むべき事業を計上した予算となっています。」（2026-12-03 に発行元から取得して pdftotext で照合）。あわら市の R4 は未収録（予算書がウェブに無い）", ref: "docs/data-sources.md §13-137" },
+  // 第125巡（2026-12-03・docs/data-sources.md §13-143）
+  { code: "332151", name: "美作市", fy: "R8", evidence: "「令和8年度予算概要」（/material/files/group/7/R8_gaiyou.pdf）p.4「しかしながら、市長選挙を控えていることから当初予算は骨格予算として編成しており、人件費、扶助費等の義務的経費及び継続的事業に関する経費については必要額を通年ベースで計上し、政策的な経費は補正予算で計上することとしています。」（2026-12-03 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-143" },
+  { code: "332151", name: "美作市", fy: "R4", evidence: "「令和4年度予算概要」（/material/files/group/7/R04.pdf）「３月に市長選挙を控えていることから、当初予算については骨格予算とし、政策的なものについては補正予算で追加計上することとしております。」・「令和5年度予算概要」に「骨格編成となった前年度」（2026-12-03 に発行元から取得して pdftotext で照合）。美作市の R4・R5 は未収録（予算書がウェブに無い）", ref: "docs/data-sources.md §13-143" },
 ];
