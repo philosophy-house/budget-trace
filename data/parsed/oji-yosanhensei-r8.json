@@ -1,0 +1,380 @@
+{
+  "docType": "budget-book",
+  "sourceId": "oji-yosanhensei-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T09:11:59.544Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 11389000,
+  "expenditureTotal": 11389000,
+  "prevRevenueTotal": 12086000,
+  "prevExpenditureTotal": 12086000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 3282178,
+      "prevAmount": 3190286,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 54679,
+      "prevAmount": 54088,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 15889,
+      "prevAmount": 2850,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 61034,
+      "prevAmount": 47838,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 88501,
+      "prevAmount": 75192,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 46169,
+      "prevAmount": 40525,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 606585,
+      "prevAmount": 534455,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "自動車税環境性能割交付金",
+      "amount": 208,
+      "prevAmount": 9533,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 32665,
+      "prevAmount": 18578,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税交付金",
+      "amount": 2783000,
+      "prevAmount": 2662000,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2216,
+      "prevAmount": 2469,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 41658,
+      "prevAmount": 33032,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 280025,
+      "prevAmount": 284117,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 1774820,
+      "prevAmount": 2053098,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 951130,
+      "prevAmount": 973773,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 112393,
+      "prevAmount": 67935,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 51970,
+      "prevAmount": 51460,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 287273,
+      "prevAmount": 527401,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 10,
+      "prevAmount": 10,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 299097,
+      "prevAmount": 384360,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 617500,
+      "prevAmount": 1073000,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 95026,
+      "prevAmount": 99540,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1488220,
+      "prevAmount": 1475507,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 4163699,
+      "prevAmount": 3928931,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 816555,
+      "prevAmount": 843998,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林商工費",
+      "amount": 281820,
+      "prevAmount": 332826,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "土木費",
+      "amount": 1160567,
+      "prevAmount": 1620473,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "消防費",
+      "amount": 709191,
+      "prevAmount": 621200,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "教育費",
+      "amount": 1647827,
+      "prevAmount": 2131703,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "災害復旧費",
+      "amount": 20,
+      "prevAmount": 20,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "公債費",
+      "amount": 976055,
+      "prevAmount": 981782,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "諸支出金",
+      "amount": 20,
+      "prevAmount": 20,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "予備費",
+      "amount": 50000,
+      "prevAmount": 50000,
+      "locator": {
+        "file": "R8nennyosanhenseigaiyo.pdf",
+        "page": 6
+      }
+    }
+  ]
+}
