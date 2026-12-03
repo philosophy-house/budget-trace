@@ -4885,6 +4885,83 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kumano-hiroshima-yosansho-${fy}`, muniCode: "343072", muniName: "熊野町", prefName: "広島県", isPref: false,
     })),
     // ---- 第125巡ここまで ----
+    // ---- 第130巡（2026-12-03・§13-148） ----
+    // 愛荘町は当初予算概要（R8〜R5・R8 骨格。R4・R3 はスキャン、R2 は前年度欄の「-」で見送り）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `aisho-yosangaiyo-${fy}`, muniCode: "254258", muniName: "愛荘町", prefName: "滋賀県", isPref: false,
+    })),
+    // 美祢市は予算の概要及び主要事業一覧（7年度・R6・R2 骨格）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `mine-yosan-gaiyou-${fy}`, muniCode: "352136", muniName: "美祢市", prefName: "山口県", isPref: false,
+    })),
+    // 御坊市は予算の概要（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `gobo-yosan-gaiyou-${fy}`, muniCode: "302058", muniName: "御坊市", prefName: "和歌山県", isPref: false,
+    })),
+    // 養父市は予算書の総括（7年度・R8 は債務負担行為だけの議会修正）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yabu-yosansho-${fy}`, muniCode: "282227", muniName: "養父市", prefName: "兵庫県", isPref: false,
+    })),
+    // 江津市は予算のあらまし及び事業の概要の総括表（7年度・R8・R4 骨格的予算）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `gotsu-yosan-aramashi-${fy}`, muniCode: "322075", muniName: "江津市", prefName: "島根県", isPref: false,
+    })),
+    // いの町は予算書の総括（R8〜R5・予算書の掲載は R5 から）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `ino-kochi-yosansho-${fy}`, muniCode: "393860", muniName: "いの町", prefName: "高知県", isPref: false,
+    })),
+    // 日野町（滋賀）は当初予算の概要（R8・R7 は計数資料、R6〜R3 は概要表）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `hino-shiga-yosan-gaiyou-${fy}`, muniCode: "253839", muniName: "日野町", prefName: "滋賀県", isPref: false,
+    })),
+    // 三郷町（奈良）は予算案の概要（R6〜R3・R6 は町長不在時の編成。R8・R7 は概要がスキャン）
+    ...(["r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `sango-nara-yosan-gaiyou-${fy}`, muniCode: "293431", muniName: "三郷町", prefName: "奈良県", isPref: false,
+    })),
+    // ---- 第130巡ここまで ----
+    // ---- 第128巡（2026-12-03・§13-146） ----
+    // 吉岡町は予算書の総括（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yoshioka-gunma-yosansho-${fy}`, muniCode: "103454", muniName: "吉岡町", prefName: "群馬県", isPref: false,
+    })),
+    // 横芝光町は当初予算の概要（6年度）＋ R6 だけ予算書の総括
+    ...(["r8", "r7", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yokoshibahikari-gaiyou-${fy}`, muniCode: "124109", muniName: "横芝光町", prefName: "千葉県", isPref: false,
+    })),
+    { srcId: "yokoshibahikari-yosansho-r6", muniCode: "124109", muniName: "横芝光町", prefName: "千葉県", isPref: false },
+    // 昭和町（山梨）は予算書の総括（6年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `showa-yamanashi-yosansho-${fy}`, muniCode: "193844", muniName: "昭和町", prefName: "山梨県", isPref: false,
+    })),
+    // 益子町は予算書の総括（4年度）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `mashiko-yosansho-${fy}`, muniCode: "093424", muniName: "益子町", prefName: "栃木県", isPref: false,
+    })),
+    // 八千代町（茨城）は予算書の総括（6年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `yachiyo-ibaraki-yosansho-${fy}`, muniCode: "085219", muniName: "八千代町", prefName: "茨城県", isPref: false,
+    })),
+    // 酒々井町は予算書の総括（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shisui-yosansho-${fy}`, muniCode: "123226", muniName: "酒々井町", prefName: "千葉県", isPref: false,
+    })),
+    // 栄町（千葉）は予算書の総括（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `sakae-chiba-yosansho-${fy}`, muniCode: "123293", muniName: "栄町", prefName: "千葉県", isPref: false,
+    })),
+    // 飯山市は予算書の総括（4年度・R8・R6 は修正後）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `iiyama-yosansho-${fy}`, muniCode: "202134", muniName: "飯山市", prefName: "長野県", isPref: false,
+    })),
+    // 滑川町（埼玉）は一般会計予算の概要（5年度）
+    ...(["r8", "r7", "r6", "r5", "r3"] as const).map((fy) => ({
+      srcId: `namegawa-yosan-gaiyou-${fy}`, muniCode: "113417", muniName: "滑川町", prefName: "埼玉県", isPref: false,
+    })),
+    // 軽井沢町は予算書の総括（R8・R7。予算書は文字化けを復号して読む）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `karuizawa-yosansho-${fy}`, muniCode: "203211", muniName: "軽井沢町", prefName: "長野県", isPref: false,
+    })),
+    // ---- 第128巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `yuzawa-yosansho-${fy}`, muniCode: "052078", muniName: "湯沢市", prefName: "秋田県", isPref: false,

@@ -190,4 +190,12 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第125巡: 大竹市は著作権・利用条件の条項がサイトに無く、フッターだけ（サイトポリシーはリンクと免責だけ）
   { who: "大竹市", license: "Copyright (c) 2016 Otake City. All rights reserved." },
   { who: "香美市", license: "「香美市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として香美市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
+  // 第128巡（2026-12-03・docs/data-sources.md §13-146）: 飯山市は著作権・利用条件の条項がサイトに無く、フッターだけ（リンクのページは直接リンクを認める）
+  { who: "飯山市", license: "Copyright (c) Iiyama City. All Rights Reserved." },
+  // 第130巡（2026-12-03・docs/data-sources.md §13-148）: 美祢市は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "美祢市", license: "Copyright (c) 2020 Mine City. All Rights Reserved." },
+  // 第130巡: いの町は著作権・利用条件の条項がサイトに無くフッターだけ。オープンデータ利用規約（CC BY）が予算書に及ぶかは割れるので要許可へ倒す（§13-148）
+  { who: "いの町", license: "© INO TOWN All Rights Reserved" },
+  // 第130巡: 日野町（滋賀）は権利の所在だけで許諾の述語が無い（豊田・富山と同型）
+  { who: "日野町", license: "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。" },
 ];
