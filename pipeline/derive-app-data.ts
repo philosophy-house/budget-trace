@@ -4585,6 +4585,49 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `omaezaki-yosansho-${fy}`, muniCode: "222232", muniName: "御前崎市", prefName: "静岡県", isPref: false,
     })),
     // ---- 第115巡ここまで ----
+    // ---- 第123巡（2026-12-03・§13-141） ----
+    // 邑楽町の R4〜R2 は予算カード（前年度額の列なし）だけ
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `ora-yosansho-${fy}`, muniCode: "105252", muniName: "邑楽町", prefName: "群馬県", isPref: false,
+    })),
+    // 野木町の R5〜R3 は予算書・附属資料とも文字が図形。R6 は予算書本体、ほかは附属資料
+    ...(["r8", "r7", "r6", "r2"] as const).map((fy) => ({
+      srcId: `nogi-tosho-yosan-${fy}`, muniCode: "093645", muniName: "野木町", prefName: "栃木県", isPref: false,
+    })),
+    // 境町（茨城県）の R8・R6・R2 は予算書がスキャン画像
+    ...(["r7", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `sakai-ibaraki-yosansho-${fy}`, muniCode: "085464", muniName: "境町", prefName: "茨城県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nasu-town-yosan-gaiyou-${fy}`, muniCode: "094072", muniName: "那須町", prefName: "栃木県", isPref: false,
+    })),
+    // 那須烏山市 R3 は議会修正後の版
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nasukarasuyama-yosan-gaiyou-${fy}`, muniCode: "092151", muniName: "那須烏山市", prefName: "栃木県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `omachi-yosan-gaiyou-${fy}`, muniCode: "202126", muniName: "大町市", prefName: "長野県", isPref: false,
+    })),
+    // 箕輪町 R3 は説明書の数字が化けるので予算（案）の概要
+    ...(["r8", "r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `minowa-yosan-setsumeisho-${fy}`, muniCode: "203831", muniName: "箕輪町", prefName: "長野県", isPref: false,
+    })),
+    { srcId: "minowa-yosan-gaiyou-r3", muniCode: "203831", muniName: "箕輪町", prefName: "長野県", isPref: false },
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tateyama-toyama-yosan-setsumei-${fy}`, muniCode: "163236", muniName: "立山町", prefName: "富山県", isPref: false,
+    })),
+    // 加茂市の R4・R3 はスキャン画像、R2 は予算書がスキャンで概要の歳入が款単位でない
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `kamo-yosansho-${fy}`, muniCode: "152099", muniName: "加茂市", prefName: "新潟県", isPref: false,
+    })),
+    // 湯河原町は R8・R7 が記者発表資料、R5・R4 が予算書（R7・R4 は WARP）。R6 は予算書の文字化けでパーサ未対応
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `yugawara-yosan-gaiyou-${fy}`, muniCode: "143847", muniName: "湯河原町", prefName: "神奈川県", isPref: false,
+    })),
+    ...(["r5", "r4"] as const).map((fy) => ({
+      srcId: `yugawara-yosansho-${fy}`, muniCode: "143847", muniName: "湯河原町", prefName: "神奈川県", isPref: false,
+    })),
+    // ---- 第123巡ここまで ----
     // ---- 第121巡（2026-12-03・§13-139） ----
     // いちき串木野市の R3・R2 は概要がスキャン画像
     ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
