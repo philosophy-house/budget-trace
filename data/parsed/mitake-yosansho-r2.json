@@ -3,7 +3,7 @@
   "sourceId": "mitake-yosansho-r2",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-03T14:15:24.288Z",
+  "parsedAt": "2026-12-03T14:25:12.781Z",
   "unit": "thousandYen",
   "fiscalYear": "R2",
   "account": "一般会計",
@@ -12,6 +12,7 @@
   "prevRevenueTotal": 9705000,
   "prevExpenditureTotal": 9705000,
   "prevBasis": "当初",
+  "prevNote": "前年度（平成31年度）の当初予算は骨格予算です（「平成31年度予算案」の発表資料に「未来に備えた骨格予算」とあります）。前年当初比は、この骨格予算との比較です。",
   "facts": [
     {
       "side": "revenue",
