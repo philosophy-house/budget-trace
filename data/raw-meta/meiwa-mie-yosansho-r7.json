@@ -1,0 +1,12 @@
+{
+  "sourceId": "meiwa-mie-yosansho-r7",
+  "files": [
+    {
+      "filename": "r7tousho.pdf",
+      "sha256": "2db4502b48c3ef61db078a571e35184156f2b440011f3e0bd7a66dc559de9b49",
+      "bytes": 1695200,
+      "fetchedAt": "2026-12-03T09:11:02.354Z",
+      "fetchedFrom": "https://www.town.meiwa.mie.jp/material/files/group/46/r7tousho.pdf"
+    }
+  ]
+}
