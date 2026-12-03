@@ -4376,6 +4376,100 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.ureshino.lg.jp/shisei/zaisei/_21076.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-144",
   },
+  // ==== 第136巡（2026-12-03・docs §13-154）====
+  {
+    // 吉見町（113476）R7・R4・R3・R2。R7 の予算書は全214ページが JPEG 画像、R4（KONICA MINOLTA）・R3（Canon iR-ADV）・R2 は複合機のスキャン。
+    code: "113476", name: "吉見町", dataset: "budget", fiscalYears: ["R7", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "当初予算書は掲載されているが、紙を読み取った画像（R7 はページ全体が画像）で、文字の情報が入っていない。",
+    url: "https://www.town.yoshimi.saitama.jp/soshiki/jichi_zaisei/15/yosan/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // 吉見町（113476）R6。予算書（R6ippann.pdf）の総括の表は文字が図形として描かれ（画像は0枚）、取れるのはノンブルだけ。ほかのページは ToUnicode が無く化ける。
+    code: "113476", name: "吉見町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["broken-text-layer"],
+    reason: "当初予算書の款別の表（歳入歳出予算事項別明細書の総括）は掲載されているが、文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://www.town.yoshimi.saitama.jp/soshiki/jichi_zaisei/15/yosan/3941.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // 多久市（412040）R3。予算書（16997.pdf・2021年の旧版 11265.pdf も）は全380ページの文字が図形で、画像も0枚。予算構成比（11266）の歳出は性質別だけ。
+    code: "412040", name: "多久市", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["broken-text-layer"],
+    reason: "当初予算書は掲載されているが、文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://www.city.taku.lg.jp/soshiki/18/26816.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // 基山町（413411）R4。予算説明書（3_3861_14768）・予算書（3_3861_14767）はスキャン画像。しかも当初予算は議会で修正可決されており（議案第１３号の修正案）、説明書は修正前の原案。
+    //   修正後の款別の額は年度記事 kiji0033887 の HTML 表にある（R5 の前年度列と一致）が、HTML 表を読むパーサが無い。
+    code: "413411", name: "基山町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["scanned-image", "format-mismatch"],
+    reason: "当初予算書・予算説明書は紙を読み取った画像で、文字の情報が入っていない。また、当初予算は議会で修正可決されたが、掲載されている説明書は修正前の原案。",
+    url: "https://www.town.kiyama.lg.jp/kiji0033861/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // 七ヶ浜町（044041）R5・R4。R5 は予算書・予算提案理由ともスキャン（CCITT 300dpi）、R4 は「2.各種会計予算参考資料.pdf」（Apeos でスキャン）しか見つからない。
+    code: "044041", name: "七ケ浜町", dataset: "budget", fiscalYears: ["R5", "R4"],
+    categories: ["scanned-image"],
+    reason: "当初予算書（R4 は予算参考資料）は掲載されているが、紙を読み取った画像で、文字の情報が入っていない。",
+    url: "https://www.shichigahama.com/benricho/joho/admin4-040-11820.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // 七ヶ浜町（044041）R3・R2。予算書の掲載ページは R5 からで、Web 検索でも見つからない。WARP の最初の捕捉は 2025-10。
+    code: "044041", name: "七ケ浜町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["no-material"],
+    reason: "当初予算書・予算の概要がウェブに見つからない（予算書の掲載は令和5年度から）。",
+    url: "https://www.shichigahama.com/benricho/joho/admin4-040-11820.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // 大井町（143626）R8。一般会計予算は町議会で修正可決（総務費 1,244,584→1,224,584・予備費 28,984→48,984 千円・総額不変）。
+    //   概要・予算書とも修正前の原案のまま。修正案 PDF（/uploaded/attachment/18729.pdf）は2款の差し替えを書いた文書で款別の表ではない。
+    code: "143626", name: "大井町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["format-mismatch"],
+    reason: "当初予算は町議会で修正可決されたが、掲載されている予算の概要・予算書は修正前の原案で、修正後の款別の表が無い。",
+    url: "https://www.town.oi.kanagawa.jp/soshiki/4/yosan-gaiyou.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // 志賀町（石川・173843）R8〜R2。町サイトの「予算・決算」は「現在、掲載されている情報はありません。」。予算書・予算の概要は旧サイト（Wayback の CDX 44,032 URL）にも無い。
+    //   広報しか（毎年4月号）の予算特集は款別の当年度額と構成比の円グラフで、小さい款は「その他」にまとめ、前年度の款別額が無い。
+    code: "173843", name: "志賀町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "当初予算書・予算の概要はウェブに掲載されていない。広報の予算特集は款別の円グラフで、一部の款を「その他」にまとめており、前年度の款別の額が無い。",
+    url: "https://www.town.shika.lg.jp/life/7/24/94/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // 美幌町（015431）R7。予算書（7944.pdf）の第1表・総括のページは文字が図形で、画像も0枚（p.21 を画像にして総括表であることは確認）。単独の「予算説明資料」（7731.pdf）はスキャン。
+    code: "015431", name: "美幌町", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["broken-text-layer"],
+    reason: "当初予算書の款別の表（歳入歳出予算事項別明細書の総括）は掲載されているが、文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://www.town.bihoro.hokkaido.jp/page/1458.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // 美幌町（015431）R6・R5。予算書（2426.pdf・2433.pdf）の明細書の部分は画像。R6 の予算説明資料（2428.pdf）は性質別・節別・事業別で款別の前年度比較が無く、R5 の説明資料は掲載されていない（WARP の 2023-04・2023-07 にも無い）。
+    code: "015431", name: "美幌町", dataset: "budget", fiscalYears: ["R6", "R5"],
+    categories: ["scanned-image", "format-mismatch"],
+    reason: "当初予算書の款別の表は画像で、文字の情報が入っていない。予算説明資料は、款別の前年度との比較表が無い（令和5年度は掲載されていない）。",
+    url: "https://www.town.bihoro.hokkaido.jp/page/1458.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // 美幌町（015431）R2。旧サイトの予算説明資料（R2bihorotownshiryou2.pdf・Wayback）は、款「国有提供施設等所在／市町村助成交付金」の名前2行のあとに金額だけの行があり、
+    //   パーサがその 326 を款番号として読んで歳入の Σ が割れる（ゲートで止まる）。既存オプション（textSource raw・kanNameContinues・amountsAboveName）では読めない。予算書の明細書は画像。
+    code: "015431", name: "美幌町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "予算説明資料の款別の表は健全だが、一部の款の名前と金額が別の行に分かれて印字されていて、こちらの抽出処理がこの並びに対応していない。",
+    url: "https://web.archive.org/web/20210921075859/http://www.town.bihoro.hokkaido.jp/docs/2012113000011/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  // ---- 第136巡ここまで ----
   // ==== 第123巡（2026-12-03・docs §13-141）====
   {
     // 邑楽町（105252）R4〜R2。現行の予算ページは「予算カード」（R4yosancard.pdf・R3yosancard.pdf・R02yosanca-do.pdf）だけで、款別の予算額・伸率・構成比はあるが前年度額の列が無い。
