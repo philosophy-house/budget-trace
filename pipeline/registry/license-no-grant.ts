@@ -158,6 +158,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "名寄市", license: "© 2009 Nayoro city. All rights reserved." },
   // 二戸市は PDL1.0 の「重要情報」1.4 が .pdf を適用外にする（平川・日出町と同じ型）
   { who: "二戸市", license: "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf" },
+  // 第127巡（2026-12-03・docs/data-sources.md §13-145）: にかほ市は権利の所在だけ（秋田市と同じ型）
+  { who: "根室市", license: "Copyright (c) Nemuro City All Rights Reserved." },
+  { who: "にかほ市", license: "このホームページから発信する情報の内容の著作権は、にかほ市に属します。" },
   // 第126巡（2026-12-03・docs/data-sources.md §13-144）: 西海（宇陀と同文）・国東（杵築と同文）は権利の所在だけ、豊前・中城村は著作権の条項が無くフッターだけ
   { who: "西海市", license: "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、西海市または著作権を有する第三者の財産であり、著作権によって保護されています。" },
   { who: "国東市", license: "「国東市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として国東市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
@@ -186,6 +189,14 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第125巡: 大竹市は著作権・利用条件の条項がサイトに無く、フッターだけ（サイトポリシーはリンクと免責だけ）
   { who: "大竹市", license: "Copyright (c) 2016 Otake City. All rights reserved." },
   { who: "香美市", license: "「香美市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として香美市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
+  // 第128巡（2026-12-03・docs/data-sources.md §13-146）: 飯山市は著作権・利用条件の条項がサイトに無く、フッターだけ（リンクのページは直接リンクを認める）
+  { who: "飯山市", license: "Copyright (c) Iiyama City. All Rights Reserved." },
+  // 第130巡（2026-12-03・docs/data-sources.md §13-148）: 美祢市は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "美祢市", license: "Copyright (c) 2020 Mine City. All Rights Reserved." },
+  // 第130巡: いの町は著作権・利用条件の条項がサイトに無くフッターだけ。オープンデータ利用規約（CC BY）が予算書に及ぶかは割れるので要許可へ倒す（§13-148）
+  { who: "いの町", license: "© INO TOWN All Rights Reserved" },
+  // 第130巡: 日野町（滋賀）は権利の所在だけで許諾の述語が無い（豊田・富山と同型）
+  { who: "日野町", license: "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。" },
   // 第133巡（2026-12-03・docs/data-sources.md §13-151）: 著作権・利用条件の条項がサイトに無く、フッターだけ
   { who: "神戸町（岐阜県）", license: "Copyright © GODO TOWN All Rights Reserved." },
   { who: "多可町", license: "Copyright © 2026 Taka Town All Rights Reserved." },
