@@ -739,6 +739,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "152277": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和5年度・令和3年度・令和2年度",
+        "reason": "当初予算資料は原典としては健全だが、こちらの読み取りでは歳出の款の名前の文字の順番が入れ替わってしまい、正しく読める方法ではまだ表を切り分けられない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "162019": {
     "budget": [
       {
@@ -763,6 +772,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和2年度",
         "reason": "令和2年度は予算に関する説明書が掲載されておらず、掲載されていた概要などの資料も発行元から消えて、魚拓にも残っていない。",
         "checkedOn": "2026-10-26"
+      }
+    ]
+  },
+  "162094": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度",
+        "reason": "市のウェブサイトに載っている予算の概要・予算書・説明資料のどれもが画像として作られた PDF で、文字の情報が入っていない（国立国会図書館の保存に別の版があるかは確かめていない）。",
+        "checkedOn": "2026-12-03"
       }
     ]
   },
@@ -817,6 +835,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和2年度",
         "reason": "款別の総括のうち、廃止された款（自動車取得税交付金）の行が金額と款名で別々の行に割れていて、こちらの抽出処理では前年度の額を読めない（前年度の合計が4,000万円合わなくなる）。",
         "checkedOn": "2026-10-22"
+      }
+    ]
+  },
+  "182087": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "この年度の予算書が、市のウェブサイトにも国立国会図書館の保存にも見当たらない。広報用の「当初予算の概要」は万円単位で款がまとめてあり、款別の表にならない。",
+        "checkedOn": "2026-12-03"
       }
     ]
   },
@@ -984,6 +1011,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "213411": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度・令和6年度・令和5年度",
+        "reason": "予算書が紙をスキャンした画像で、文字の情報が入っていない。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の予算書が、町のウェブサイトにも国立国会図書館の保存にも見当たらない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "222054": {
     "budget": [
       {
@@ -1017,6 +1058,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和5年度・令和4年度・令和3年度・令和2年度・平成31年度・平成29年度・平成28年度",
         "reason": "当初予算説明資料の総括も同年度の予算書もスキャン画像で、文字が1字も取り出せない（埋め込みフォント0・可読文字0を実測）。同じ年度ページにある「当初予算の概要」は性質別・財源別だけで款別の表を持たないので代わりにならない。画像を目で読めば数字は取れるが、機械での抽出はできない。",
         "checkedOn": "2026-09-11"
+      }
+    ]
+  },
+  "222224": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "当初予算資料は原典としては健全だが、廃止された款の行の書き方（款の名前が金額の行の上下に分かれる）を、こちらの読み取りの仕組みがまだ扱えない。",
+        "checkedOn": "2026-12-03"
       }
     ]
   },
@@ -2747,6 +2797,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "082147": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "予算書も予算の概要も紙をスキャンした画像で、文字の情報が入っていない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "082198": {
     "budget": [
       {
@@ -2762,6 +2821,25 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "平成31年度・平成30年度・平成29年度",
         "reason": "平成31年度は「予算の概要」（24p・埋め込みフォント48）の款別総括ページ（p.5・p.8）のテキスト層が化けて款名が出ない（pdftotext で款番号と金額の一部だけが残り款名は空・化け字）。平成30・29年度は「予算の概要」（22p/21p）も「一般会計」の予算書（191p/187p）もpdftotext が約20〜190字（改ページのみ）・埋め込みフォント0のスキャン画像。",
         "checkedOn": "2026-09-10"
+      }
+    ]
+  },
+  "082236": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度",
+        "reason": "市のウェブサイトに掲載された予算書のファイルから、歳入の総括のページが抜けている（国立国会図書館の保存も同じファイル）。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和4年度",
+        "reason": "予算書の総括の文字が図形として描かれていて、文字の情報が入っていない。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和2年度",
+        "reason": "予算書の総括の文字が化けていて（文字の対応表が入っていない）、歳入のページは数字を正しく戻せない。",
+        "checkedOn": "2026-12-03"
       }
     ]
   },
