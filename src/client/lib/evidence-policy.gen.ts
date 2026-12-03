@@ -33013,6 +33013,36 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "美幌町ホームページに掲載されている文章、写真等に関する諸権利は原則として美幌町に帰属しています。ただし、一部の写真の著作権などについては原著作者が所有しています。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当課にご相談ください。",
     "target": "page"
   },
+  "/sources/mitake-yosansho-r8/toshoR8.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260601165515id_/https://www.town.mitake.lg.jp/wp-content/uploads/toshoR8.pdf",
+    "license": "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/mitake-yosansho-r5/R5yosan-HP.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240712064322id_/https://www.town.mitake.lg.jp/wp-content/uploads/R5yosan-HP.pdf",
+    "license": "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/mitake-yosansho-r4/5c829adbe1dffc83b4d6b8c1a7f719bb.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240712065810id_/https://www.town.mitake.lg.jp/wp-content/uploads/5c829adbe1dffc83b4d6b8c1a7f719bb.pdf",
+    "license": "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/mitake-yosansho-r3/2012-ippan.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240712085912id_/https://www.town.mitake.lg.jp/wp-content/uploads/2012-ippan.pdf",
+    "license": "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/mitake-yosansho-r2/zaiseiR2ippann.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260207143412id_/https://www.town.mitake.lg.jp/wp-content/uploads/zaiseiR2ippann.pdf",
+    "license": "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
   "/sources/ora-yosansho-r8/R8ippan.pdf": {
     "mode": "origin",
     "href": "https://www.town.ora.gunma.jp/s004/R8ippan.pdf",

@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 958,
+  "budgetCount": 959,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6653,
-  "fileCount": 9358,
-  "archivedCount": 4912,
+  "sourceCount": 6658,
+  "fileCount": 9363,
+  "archivedCount": 4917,
   "licenseOpen": 151,
-  "licensePermission": 6405,
+  "licensePermission": 6410,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4305,6 +4305,12 @@ export const ROADMAP_PROGRESS = {
       "code": "213616",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "御嵩町",
+      "code": "215210",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
     },
     {
       "name": "浜松市",
