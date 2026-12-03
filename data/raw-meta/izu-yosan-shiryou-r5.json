@@ -1,0 +1,12 @@
+{
+  "sourceId": "izu-yosan-shiryou-r5",
+  "files": [
+    {
+      "filename": "siryou.pdf",
+      "sha256": "8eda15cac471797768faa0d131548d4cbdba65faf6ac8971ce76d076b839a894",
+      "bytes": 627651,
+      "fetchedAt": "2026-12-03T07:11:10.236Z",
+      "fetchedFrom": "https://www.city.izu.shizuoka.jp/material/files/group/4/siryou.pdf"
+    }
+  ]
+}
