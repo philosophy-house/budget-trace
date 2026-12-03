@@ -5183,4 +5183,63 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-148",
   },
   // ---- 第130巡ここまで ----
+  // ---- 第133巡（2026-12-03・docs/data-sources.md §13-151） ----
+  {
+    // 北方町（岐阜県・214213）R8〜R2。予算のページ（/soshiki/seisakuzaisei/1/7/3/2/）は毎年の「わかりやすい予算説明書」だけで、
+    //   款の額は p.5 の積み上げ棒グラフのラベル（当年度・万円・議会費や農林水産業費などは「その他」）、前年度は構成比％だけ。議会だより5月号・広報も同じグラフ。
+    //   R4〜R2 の年度ページの款別グラフは PNG 画像。岐阜県の「市町村当初予算の概要」は普通会計で一般会計と一致しない。
+    code: "214213", name: "北方町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "町が公開している予算の資料は住民向けの「わかりやすい予算説明書」だけで、款ごとの額はグラフの目盛りに万円単位で書かれているだけ（小さな款は「その他」にまとめられている）。款ごとの前年度の額も、款を足し合わせて確かめられる合計の行も無い。",
+    url: "https://www.town.kitagata.gifu.jp/soshiki/seisakuzaisei/1/7/3/2/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
+  },
+  {
+    // 下田市（静岡県・222194）R8・R7。予算関係資料（/category/080601yosan/147783.html）の予算書・予算説明資料は全ページが JBIG2 スキャン＋ABBYY FineReader の OCR
+    //   （「2, 797, 598」と桁が割れ、△ が A・土木費 が ±木費・款1 が ! に化ける）。市統計書は歳出こそ款別だが、歳入は性質別（款を組み替えて「その他」に集約）。
+    //   R6 以前は現行サイトに無く、Wayback の写しは未確認なので載せていない。
+    code: "222194", name: "下田市", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["scanned-image"],
+    reason: "予算書と予算説明資料が紙をスキャンして文字を読み取らせたもので、金額が桁の途中で切れたり記号が別の字に化けたりしている。文字のきれいな市の統計書は、歳出は款ごとだが、歳入が款ごとになっていない。",
+    url: "https://www.city.shimoda.shizuoka.jp/category/080601yosan/147783.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
+  },
+  {
+    // 福崎町（兵庫県・284432）R8。R7〜R2 は広報ふくさき4月号の款別比較表で収録済み。R8 の4月号（202604-2.pdf・分割版 0611.pdf）は文字が図形に変換されていて
+    //   pdffonts 0・全文で79字。同じ号のテキスト版（6250/11.txt）は配当割交付金と株式等譲渡所得割交付金の前年度の額が入れ替わり、前年度の合計が 3,800 千円ずれる。
+    code: "284432", name: "福崎町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の広報の予算の表は文字を図形に変換した状態で作られていて、数字を取り出せない。同じ号のテキスト版には書き写しの誤りがあり（前年度の額が2つの款で入れ替わっている）、代わりに使えない。町は予算書をウェブに載せていない。",
+    url: "https://www.town.fukusaki.hyogo.jp/0000001828.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
+  },
+  {
+    // 与謝野町（京都府・264652）R7〜R3。R8 は当初予算資料・R2 は予算書の総括で収録済み。R7（154MB）・R6・R5 の予算書は款別のページの文字が図形で描かれていて
+    //   テキストも画像も取れない。R4・R3 の予算書はスキャン。記者発表資料は R7・R6 が万円の円グラフ、R5・R4 がスキャン。R8 と同型の「当初予算資料」は R8 と H31 だけ。
+    code: "264652", name: "与謝野町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3"],
+    categories: ["broken-text-layer", "scanned-image"],
+    reason: "この年度の予算書は、款ごとの表のページの文字が図形として描かれているか、紙をスキャンした画像で、数字を取り出せない。代わりの記者発表資料は万円単位の円グラフか、スキャンした画像。",
+    url: "https://www.town.yosano.lg.jp/administration/financial-management/budget/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
+  },
+  {
+    // 白浜町（和歌山県・304018）R7〜R5。R8 は予算書の総括で収録済み。現行の年度ページは R8 だけで、R6 予算書（group/1/01R06ippanyosansho.pdf）・
+    //   R5 予算書（ikkrwebBrowse/…/group/10/R05ippannkaikei.pdf）・R7 概要（group/7/R07tousyogaiyou.pdf）は現行サイトで 404。WARP の timemap に捕捉はあるが
+    //   白浜町の写しは館内限定公開で、館外からは 403。Wayback に捕捉は無い。R7 は予算書のファイル名が分からず、WARP で捕捉を確かめられたのは概要だけ。
+    code: "304018", name: "白浜町", dataset: "budget", fiscalYears: ["R7", "R6", "R5"],
+    categories: ["no-material"],
+    reason: "この年度の予算の資料は町のウェブサイトから消えている。国立国会図書館の保存で見つかった写し（令和6年度・令和5年度は予算書、令和7年度は予算の概要）は館内でしか見られない（インターネットからは開けない）。",
+    url: "https://www.town.shirahama.wakayama.jp/soshiki/somu/zaisei/gyomu/zausei_joukyo/1450338309144.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
+  },
+  {
+    // 白浜町（和歌山県・304018）R4〜R2。当時の年度ページ（旧系統 /gyousei/zaisei/1452760032627.html の Wayback 2022-05・2022-11・2023-04）には
+    //   「一般会計等当初予算」（R04tousyo.pdf ほか・11ページ）しか無く、文章と主な事業（万円）だけで款別の表が無い。
+    code: "304018", name: "白浜町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "この年度は予算書がウェブに載っておらず、載っていた「一般会計等当初予算」は文章と主な事業の紹介だけで、款ごとの額の表が無い。",
+    url: "https://www.town.shirahama.wakayama.jp/soshiki/somu/zaisei/gyomu/zausei_joukyo/1450338309144.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
+  },
+  // ---- 第133巡ここまで ----
 ];
