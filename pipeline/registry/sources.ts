@@ -65128,7 +65128,7 @@ export const SOURCES: SourceEntry[] = [
   //   適用されています。」＝open。旧サイトの「リンク、免責事項、著作権」（WARP 2021-09〜2026-03 で確認）は「…無断で複製・転用することはできません。」。
   //   R7〜R2 は旧サイトの「当初予算の状況」（WARP の最終捕捉 2026-03-05）に載っていた ⇒ 掲載時点の旧規約の原文で書いた（志木 R2・昭島と同じ扱い）。
   //   ⚠ R8 は人の判断待ちで収録していない: 旧サイトの最終捕捉の一覧は R7 までで、新サイトの R8 年度ページ（/13/4/5/3/7172.html・見開き版 reiwa8tousyo.pdf p.9/10）の
-  //   更新日は 2026-04-02 ＝新サイトで初めて掲載された見込みで、その場合は PDL1.0（open）。昭島 R8（§13-58）と同じ型。リンクは新旧とも「原則…トップページを設定してください」＝§11h 第2群 ⇒ `noDeepLink`。
+  //   更新日は 2026-04-02 ＝新サイトで初めて掲載された見込み。確かめられれば §13-59（昭島 R8）どおり PDL1.0 で open、確かめられなければ燕 R3・R2 と同じく要許可。リンクは新旧とも「原則…トップページを設定してください」＝§11h 第2群 ⇒ `noDeepLink`。
   ...([
     ["R7", "https://www.town.kumano.lg.jp/material/files/group/5/R07tousho.pdf", "https://www.town.kumano.lg.jp/13/4/5/3/4159.html", 9],
     ["R6", "https://www.town.kumano.lg.jp/material/files/group/5/R06tousho.pdf", "https://www.town.kumano.lg.jp/13/4/5/3/4161.html", 9],
