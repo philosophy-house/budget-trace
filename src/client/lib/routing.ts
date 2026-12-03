@@ -635,7 +635,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "213616": "tarui",
   "212156": "yamagata-gifu", // ⚠ 山形市 062014 が "yamagata"
   "303666": "aridagawa",
-  "302040": "arida", // ⚠ 佐賀県有田町 414018 とは別団体（未収録）
+  "302040": "arida", // ⚠ 佐賀県有田町 414018 が "arita"
   "292087": "gose", // ⚠ 新潟県五泉市 152188 が "gosen"
   "294250": "oji",
   "244422": "meiwa-mie", // ⚠ 群馬県明和町 105228 とは別団体（未収録）
@@ -743,6 +743,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "213411": "yoro",
   "282251": "asago",
   "182087": "awara",
+  // 第134巡（2026-12-03・§13-152）
+  "392065": "susaki",
+  "405442": "hirokawa-fukuoka", // ⚠ 和歌山県広川町 303623 とは別団体（未収録）
+  "403849": "onga",
+  "462047": "makurazaki",
+  "463922": "satsuma", // ⚠ 薩摩川内市 462152 が "satsumasendai"
+  "385069": "ainan",
+  "414018": "arita", // ⚠ 和歌山県有田市 302040 が "arida"
+  "453820": "kunitomi",
   // 第128巡（2026-12-03・§13-146）
   "103454": "yoshioka",
   "124109": "yokoshibahikari",
