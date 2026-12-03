@@ -4621,6 +4621,34 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `omaezaki-yosansho-${fy}`, muniCode: "222232", muniName: "御前崎市", prefName: "静岡県", isPref: false,
     })),
     // ---- 第115巡ここまで ----
+    // ---- 第131巡（2026-12-03・§13-149） ----
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yonabaru-yosansho-${fy}`, muniCode: "473481", muniName: "与那原町", prefName: "沖縄県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `matsuura-yosan-gaiyou-${fy}`, muniCode: "422088", muniName: "松浦市", prefName: "長崎県", isPref: false,
+    })),
+    // 豊後高田市は R3・R7 骨格・R3・R2 は予算書がウェブに無い
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `bungotakada-yosan-setsumeisho-${fy}`, muniCode: "442097", muniName: "豊後高田市", prefName: "大分県", isPref: false,
+    })),
+    // 竹田市は R7 骨格・R5〜R2 は予算書がウェブに無い
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `taketa-yosansho-${fy}`, muniCode: "442089", muniName: "竹田市", prefName: "大分県", isPref: false,
+    })),
+    // 白石町（佐賀）は R8・R7 の予算書が Type3 で文字が取れず、最新年度は R6
+    ...(["r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shiroishi-saga-yosansho-${fy}`, muniCode: "414255", muniName: "白石町", prefName: "佐賀県", isPref: false,
+    })),
+    // 砥部町は R7 骨格
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tobe-yosansho-${fy}`, muniCode: "384020", muniName: "砥部町", prefName: "愛媛県", isPref: false,
+    })),
+    // 水俣市は R8 骨格・R4 は WARP から・R3・R2 は予算書がウェブに無い
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `minamata-yosansho-${fy}`, muniCode: "432059", muniName: "水俣市", prefName: "熊本県", isPref: false,
+    })),
+    // ---- 第131巡ここまで ----
     // ---- 第126巡（2026-12-03・§13-144） ----
     // 西海市は R3・R7 骨格・R8 の前年度列は肉付け後・R2 はスキャン
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({

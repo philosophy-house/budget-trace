@@ -4152,6 +4152,67 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.hachimantai.lg.jp/soshiki/kizai/11066.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
   },
+  // ==== 第131巡（2026-12-03・docs §13-149）====
+  {
+    // 福智町（406104）R8〜R2。「令和N年度当初予算」（/material/files/group/4/R8yosan.pdf ほか）の款別表は、合計の行にラベルが無く表の先頭（款1 の上）にある。
+    //   kofu-yosansho に totalNoLabel を当てると7年度とも「款行が1件も抽出できませんでした」で throw（偵察が実測。合計行より下を款として読まない）。
+    //   偵察がスクラッチの複製で opt-in の分岐（合計行の探索を見出しの後ろに限り、款を合計行の次から空行まで読む）を試すと7年度とも Σ差0・款名クリーン。
+    code: "406104", name: "福智町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "当初予算の款別の表は、合計の行に名前が無く、しかも表のいちばん上（各款より前）にあるため、こちらの読み取りの仕組みがまだ扱えない。",
+    url: "https://www.town.fukuchi.lg.jp/tyousei/gyouzaisei/zaisei/1544.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
+  },
+  {
+    // 豊後高田市（442097）R3・R2。年度ページ（/soshiki/3/2923.html・2570.html）の添付は広報の抜粋だけ。R3（5533.pdf）は画像だけの PDF、
+    //   R2（5092.pdf）は主要施策と円グラフで款別の前年度額が無い。旧サイト（2022年10月以前）は WARP が 403（混雑）・Wayback が一時停止で未確認。
+    code: "442097", name: "豊後高田市", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書・予算に関する説明書がウェブに掲載されていない。年度ページにあるのは広報の抜粋だけで、令和3年度は画像だけ、令和2年度は款別の前年度の額が無い。",
+    url: "https://www.city.bungotakada.oita.jp/life/4/36/115/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
+  },
+  {
+    // 高鍋町（454010）。町政情報「財政」（/choseijoho/keikaku_seisaku/2053.html）と財政経営課の配下は財務書類・財政状況資料集・健全化判断比率などだけで、
+    //   予算書・予算の概要が無い（偵察がサイトを 315 ページ辿って確認）。WARP（waid/11716）の 2018-06・2020-03 の写しにも予算のページが無い。
+    //   Wayback の CDX（/material/files/ 3,065件・2026-12-03）にも予算書の URL は無い（当たるのは消費税の使途 2023yosan_shouhizei.pdf だけ）。
+    //   広報たかなべ5月号の予算の記事は款別が円グラフの画像（0.1億円単位）で前年度の額が無い。議会だよりは総額と主な新規事業だけ。
+    code: "454010", name: "高鍋町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "当初予算書・予算の概要がウェブに掲載されていない。広報の予算の記事は款別の額がグラフの画像だけで、前年度の額が無い。",
+    url: "https://www.town.takanabe.lg.jp/choseijoho/keikaku_seisaku/2053.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
+  },
+  {
+    // 竹田市（442089）R5〜R2。予算書がウェブに無く（財政課の年度ページは概要だけ・議会の議案ページは令和6年から）、
+    //   当初予算説明資料（概要。R5 R5_toushoyosangaiyousho.pdf・R4 R4tousyoyosan.pdf・R3/R2 は WARP）の歳入表は地方譲与税・地方交付税の内訳行の間に
+    //   「2款」「11款」の印が浮く。R6 の概要（同じ様式）に kofu-yosansho を当てると、-layout は Σ −1,002,340、raw は款2・款11 が抜け、kanNoless は Σ +7,968,596（偵察が実測）。
+    //   Wayback は一時停止で旧サイトの予算書の有無は未確認。
+    code: "442089", name: "竹田市", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material", "parser-unsupported"],
+    reason: "この年度の予算書がウェブに掲載されていない。代わりの当初予算の概要の歳入の表は、款の番号が内訳の行のあいだに置かれていて、こちらの読み取りの仕組みがまだ扱えない。",
+    url: "https://www.city.taketa.oita.jp/shisei_machizukuri/zaisei/1/7/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
+  },
+  {
+    // 白石町（佐賀県・414255）R8・R7。一般会計予算書（R8 /var/rev0/0036/7434/12610213100.pdf・R7 /var/rev0/0035/9942/12531317307.pdf）の
+    //   第1表と事項別明細書の総括が Type3 フォント（Custom エンコード・ToUnicode なし・pdffonts で確認）。WARP の写しも sha256 が同じで別の版は無い。
+    //   主要事項内容説明書に款別の表は無く、広報白石4月号の款別表は歳入を9区分にまとめている。
+    code: "414255", name: "白石町", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["broken-text-layer"],
+    reason: "一般会計予算書の款別の総括のページは、文字の形だけが埋め込まれた書体で作られていて、文字を取り出せない。広報の款別の表は歳入をまとめた区分で載せていて、款別になっていない。",
+    url: "https://www.town.shiroishi.lg.jp/chousei_machi/zaisei/yosan_shiryou/_8444.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
+  },
+  {
+    // 水俣市（432059）R3・R2。予算一覧（list00415）は R8〜R5 だけで、R4 は WARP から取れた。WARP の list00415 の 2020-06・2021-03・2021-06・2022-03 の写しに
+    //   載っているのは「予算編成方針」だけで、予算書が初めて載ったのは R4（2022年）。議会の議案ページ・広報・Wayback（一時停止）は未確認。
+    code: "432059", name: "水俣市", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の概要がウェブに掲載されていない（予算のページに当時載っていたのは予算編成方針だけ）。",
+    url: "https://www.city.minamata.lg.jp/list00415.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
+  },
   // ==== 第126巡（2026-12-03・docs §13-144）====
   {
     // 三股町（453412）。財政のカテゴリ（/categories/index/zaisei）は財政状況の公表・財務書類などだけで、予算書・予算の概要が無い。
