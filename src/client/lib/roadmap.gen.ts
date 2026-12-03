@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 905,
+  "budgetCount": 913,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6372,
-  "fileCount": 9071,
-  "archivedCount": 4885,
+  "sourceCount": 6414,
+  "fileCount": 9113,
+  "archivedCount": 4890,
   "licenseOpen": 151,
-  "licensePermission": 6124,
+  "licensePermission": 6166,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -779,6 +779,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "留萌市",
+      "code": "012122",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "稚内市",
       "code": "012149",
       "years": 7,
@@ -805,6 +811,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "滝川市",
       "code": "012254",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "深川市",
+      "code": "012289",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1343,6 +1355,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "川島町",
+      "code": "113468",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "上里町",
       "code": "113859",
       "years": 7,
@@ -1627,6 +1645,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "大磯町",
       "code": "143413",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "開成町",
+      "code": "143669",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3959,6 +3983,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（5年度）"
     },
     {
+      "name": "釧路町",
+      "code": "016616",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
+    },
+    {
       "name": "弘前市",
       "code": "022021",
       "years": 5,
@@ -4101,6 +4131,12 @@ export const ROADMAP_PROGRESS = {
       "code": "202193",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "下諏訪町",
+      "code": "203611",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
     },
     {
       "name": "垂井町",
@@ -4647,6 +4683,12 @@ export const ROADMAP_PROGRESS = {
       "code": "062073",
       "years": 3,
       "range": "R4〜R8（3年度）"
+    },
+    {
+      "name": "会津美里町",
+      "code": "074471",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
     },
     {
       "name": "富岡市",
