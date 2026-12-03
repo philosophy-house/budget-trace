@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "nanae-yosan-gaiyou-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T07:15:09.933Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 10940000,
+  "expenditureTotal": 10940000,
+  "prevRevenueTotal": 12000000,
+  "prevExpenditureTotal": 12000000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 2648293,
+      "prevAmount": 2953142,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 112358,
+      "prevAmount": 124558,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割等交付金",
+      "amount": 6300,
+      "prevAmount": 9500,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "法人事業税交付金",
+      "amount": 27400,
+      "prevAmount": 12000,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "地方消費税交付金",
+      "amount": 598800,
+      "prevAmount": 637300,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 5000,
+      "prevAmount": 8000,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "自動車取得税交付金",
+      "amount": 18400,
+      "prevAmount": 32200,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 155839,
+      "prevAmount": 17000,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 3320000,
+      "prevAmount": 3350000,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 3320,
+      "prevAmount": 3300,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 148397,
+      "prevAmount": 146827,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 223121,
+      "prevAmount": 227138,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 1609379,
+      "prevAmount": 1545374,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "道支出金",
+      "amount": 1094628,
+      "prevAmount": 1124876,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 31845,
+      "prevAmount": 39552,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 100004,
+      "prevAmount": 30004,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 37106,
+      "prevAmount": 1,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 160510,
+      "prevAmount": 164328,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 629300,
+      "prevAmount": 1564900,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 105436,
+      "prevAmount": 103695,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 491453,
+      "prevAmount": 438140,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 4026377,
+      "prevAmount": 3997722,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 881939,
+      "prevAmount": 810346,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 39305,
+      "prevAmount": 39305,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 75678,
+      "prevAmount": 323542,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 178434,
+      "prevAmount": 160567,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1041388,
+      "prevAmount": 1058793,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 608271,
+      "prevAmount": 1441689,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 643329,
+      "prevAmount": 767286,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "災害復旧費",
+      "amount": 1500,
+      "prevAmount": 1500,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 1320645,
+      "prevAmount": 1331749,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "職員費",
+      "amount": 1516245,
+      "prevAmount": 1520666,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 10000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "r3yosan.pdf",
+        "page": 2
+      }
+    }
+  ]
+}
