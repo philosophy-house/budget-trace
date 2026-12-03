@@ -4633,10 +4633,10 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   {
     // 白浜町（和歌山県・304018）R7〜R5。R8 は予算書の総括で収録済み。現行の年度ページは R8 だけで、R6 予算書（group/1/01R06ippanyosansho.pdf）・
     //   R5 予算書（ikkrwebBrowse/…/group/10/R05ippannkaikei.pdf）・R7 概要（group/7/R07tousyogaiyou.pdf）は現行サイトで 404。WARP の timemap に捕捉はあるが
-    //   白浜町の写しは館内限定公開で、館外からは 403。Wayback に捕捉は無い。R7 予算書はファイル名も分からない。
+    //   白浜町の写しは館内限定公開で、館外からは 403。Wayback に捕捉は無い。R7 は予算書のファイル名が分からず、WARP で捕捉を確かめられたのは概要だけ。
     code: "304018", name: "白浜町", dataset: "budget", fiscalYears: ["R7", "R6", "R5"],
     categories: ["no-material"],
-    reason: "この年度の予算書は町のウェブサイトから消えていて、国立国会図書館の保存には残っているが館内でしか見られない（インターネットからは開けない）。",
+    reason: "この年度の予算の資料は町のウェブサイトから消えている。国立国会図書館の保存で見つかった写し（令和6年度・令和5年度は予算書、令和7年度は予算の概要）は館内でしか見られない（インターネットからは開けない）。",
     url: "https://www.town.shirahama.wakayama.jp/soshiki/somu/zaisei/gyomu/zausei_joukyo/1450338309144.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
   },
