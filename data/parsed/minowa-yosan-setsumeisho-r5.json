@@ -1,0 +1,380 @@
+{
+  "docType": "budget-book",
+  "sourceId": "minowa-yosan-setsumeisho-r5",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T09:10:59.976Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R5",
+  "account": "一般会計",
+  "revenueTotal": 12394000,
+  "expenditureTotal": 12394000,
+  "prevRevenueTotal": 10917000,
+  "prevExpenditureTotal": 10917000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 3408010,
+      "prevAmount": 3206517,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 116200,
+      "prevAmount": 116300,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 2000,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 15000,
+      "prevAmount": 13000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 10000,
+      "prevAmount": 15000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 66000,
+      "prevAmount": 50000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 684000,
+      "prevAmount": 630000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方特例交付金",
+      "amount": 39000,
+      "prevAmount": 32000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "地方交付税",
+      "amount": 2500000,
+      "prevAmount": 2300000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2000,
+      "prevAmount": 2000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "分担金及び負担金",
+      "amount": 123962,
+      "prevAmount": 117578,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "使用料及び手数料",
+      "amount": 48665,
+      "prevAmount": 47892,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "国庫支出金",
+      "amount": 1287755,
+      "prevAmount": 745712,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "県支出金",
+      "amount": 552793,
+      "prevAmount": 646167,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "財産収入",
+      "amount": 7946,
+      "prevAmount": 7574,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "寄附金",
+      "amount": 300003,
+      "prevAmount": 200003,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰入金",
+      "amount": 791766,
+      "prevAmount": 716504,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "繰越金",
+      "amount": 300000,
+      "prevAmount": 300000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "諸収入",
+      "amount": 420400,
+      "prevAmount": 428353,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 23,
+      "kanName": "町債",
+      "amount": 1708500,
+      "prevAmount": 1329400,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 104468,
+      "prevAmount": 102900,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 2726859,
+      "prevAmount": 2055558,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 2928371,
+      "prevAmount": 2792272,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 1413751,
+      "prevAmount": 1270304,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 546675,
+      "prevAmount": 580175,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 541049,
+      "prevAmount": 538995,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1006641,
+      "prevAmount": 974890,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 406104,
+      "prevAmount": 422726,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1817568,
+      "prevAmount": 1095394,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 3000,
+      "prevAmount": 111840,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 869514,
+      "prevAmount": 941946,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 30000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "03yosansetsumei_86927329.pdf",
+        "page": 8
+      }
+    }
+  ]
+}

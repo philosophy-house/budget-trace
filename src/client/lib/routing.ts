@@ -591,6 +591,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "412091": "ureshino",
   "432148": "aso",
   "422100": "iki",
+  // 第123巡（2026-12-03・§13-141）
+  "105252": "ora",
+  "093645": "nogi",
+  "085464": "sakai-ibaraki", // ⚠ 大阪府堺市 271403 が "sakai"・福井県坂井市が "sakai-fukui"
+  "094072": "nasu", // ⚠ 那須塩原市 092134 は "nasushiobara"
+  "092151": "nasukarasuyama",
+  "202126": "omachi", // 長野県大町市（佐賀県大町町 414239 とは別団体）
+  "203831": "minowa",
+  "163236": "tateyama", // 富山県立山町（千葉県館山市 122050 は "tateyama-chiba"）
+  "152099": "kamo",
+  "143847": "yugawara",
   // 第121巡（2026-12-03・§13-139）
   "462195": "ichikikushikino",
   "402257": "ukiha",
