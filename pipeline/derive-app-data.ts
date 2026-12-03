@@ -4737,6 +4737,52 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mizumaki-tosho-yosan-${fy}`, muniCode: "403822", muniName: "水巻町", prefName: "福岡県", isPref: false,
     })),
     // ---- 第121巡ここまで ----
+    // ---- 第124巡（2026-12-03・§13-142） ----
+    // 東員町は H31・R5 骨格 ⇒ R2・R6 に prevNote
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `toin-yosansho-${fy}`, muniCode: "243248", muniName: "東員町", prefName: "三重県", isPref: false,
+    })),
+    // 垂井町の R3・R2 は WARP の写しがスキャン
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `tarui-yosansho-${fy}`, muniCode: "213616", muniName: "垂井町", prefName: "岐阜県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yamagata-gifu-yosan-gaiyou-${fy}`, muniCode: "212156", muniName: "山県市", prefName: "岐阜県", isPref: false,
+    })),
+    // 有田川町の R2 は現行サイトに無い
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `aridagawa-yosansho-${fy}`, muniCode: "303666", muniName: "有田川町", prefName: "和歌山県", isPref: false,
+    })),
+    // 有田市は R8〜R6 が説明書、R5〜R3 が概要（説明書が画像）
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `arida-yosansetsumei-${fy}`, muniCode: "302040", muniName: "有田市", prefName: "和歌山県", isPref: false,
+    })),
+    ...(["r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `arida-yosan-gaiyou-${fy}`, muniCode: "302040", muniName: "有田市", prefName: "和歌山県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `gose-yosan-gaiyou-${fy}`, muniCode: "292087", muniName: "御所市", prefName: "奈良県", isPref: false,
+    })),
+    // 王寺町の R5〜R2 は広報誌の特集だけ
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `oji-yosanhensei-${fy}`, muniCode: "294250", muniName: "王寺町", prefName: "奈良県", isPref: false,
+    })),
+    // 明和町（三重県）は R6 骨格 ⇒ R7 に prevNote
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `meiwa-mie-yosansho-${fy}`, muniCode: "244422", muniName: "明和町", prefName: "三重県", isPref: false,
+    })),
+    // 内灘町は R3・R6・R7 骨格 ⇒ R4・R7・R8 に prevNote
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `uchinada-yosansetsumei-${fy}`, muniCode: "173657", muniName: "内灘町", prefName: "石川県", isPref: false,
+    })),
+    // 大口町は WARP から。R3・R2 は概要
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `oguchi-yosansho-${fy}`, muniCode: "233617", muniName: "大口町", prefName: "愛知県", isPref: false,
+    })),
+    ...(["r3", "r2"] as const).map((fy) => ({
+      srcId: `oguchi-gaiyou-${fy}`, muniCode: "233617", muniName: "大口町", prefName: "愛知県", isPref: false,
+    })),
+    // ---- 第124巡ここまで ----
     // ---- 第119巡（2026-12-03・§13-137） ----
     // 潮来市は R6（歳入総括の欠落）・R4（文字層なし）・R2（化け字）が収録できない
     ...(["r8", "r7", "r5", "r3"] as const).map((fy) => ({
