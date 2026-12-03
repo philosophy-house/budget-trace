@@ -1,0 +1,12 @@
+{
+  "sourceId": "shimosuwa-yosan-r5",
+  "files": [
+    {
+      "filename": "tousyo.pdf",
+      "sha256": "bc377f5a4a2179986bdc4ac4e389e0c75aab79b883a30de44c7ee7c3784942f3",
+      "bytes": 1228948,
+      "fetchedAt": "2026-12-03T12:24:11.417Z",
+      "fetchedFrom": "https://www.town.shimosuwa.lg.jp/www/contents/1001000000478/simple/tousyo.pdf"
+    }
+  ]
+}

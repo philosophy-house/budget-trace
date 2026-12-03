@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "kiyama-yosan-setsumei-r5",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T13:03:27.156Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R5",
+  "account": "一般会計",
+  "revenueTotal": 7973104,
+  "expenditureTotal": 7973104,
+  "prevRevenueTotal": 7769491,
+  "prevExpenditureTotal": 7769491,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 2431611,
+      "prevAmount": 2380169,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 56828,
+      "prevAmount": 58103,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 563,
+      "prevAmount": 1166,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 8661,
+      "prevAmount": 5702,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 6881,
+      "prevAmount": 9388,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 30534,
+      "prevAmount": 30113,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 299815,
+      "prevAmount": 268652,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 3828,
+      "prevAmount": 3959,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 6695,
+      "prevAmount": 6996,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 1123512,
+      "prevAmount": 1104733,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2292,
+      "prevAmount": 2459,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 23631,
+      "prevAmount": 32596,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 132121,
+      "prevAmount": 130986,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 1048627,
+      "prevAmount": 1053297,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 562764,
+      "prevAmount": 547324,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 4702,
+      "prevAmount": 2456,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 903801,
+      "prevAmount": 903001,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 970359,
+      "prevAmount": 806123,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 15000,
+      "prevAmount": 15000,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 123668,
+      "prevAmount": 242860,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 217211,
+      "prevAmount": 164408,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 101766,
+      "prevAmount": 96662,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1860067,
+      "prevAmount": 1872782,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 2846188,
+      "prevAmount": 2678881,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 686272,
+      "prevAmount": 740900,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 7835,
+      "prevAmount": 26482,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 96439,
+      "prevAmount": 108783,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 189032,
+      "prevAmount": 267440,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 517716,
+      "prevAmount": 402192,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 280889,
+      "prevAmount": 282739,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 766451,
+      "prevAmount": 631746,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 8488,
+      "prevAmount": 30407,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 596446,
+      "prevAmount": 602707,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 56,
+      "prevAmount": 21,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 15459,
+      "prevAmount": 27749,
+      "locator": {
+        "file": "3_4532_19047_up_terx3byd.pdf",
+        "page": 3
+      }
+    }
+  ]
+}
