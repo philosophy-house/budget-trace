@@ -93,7 +93,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
     "budget": [
       {
         "fyLabel": "令和4年度・令和3年度・令和2年度",
-        "reason": "当初予算の資料が「予算カード」だけで、款別の前年度の予算額の列が無い（伸び率だけ）。予算書はウェブにも保存サービスにも見当たらない。",
+        "reason": "当初予算の資料が「予算カード」だけで、款別の前年度の予算額の列が無い（伸び率だけ）。予算書は町のウェブサイトにも Internet Archive（Wayback Machine）の保存にも見当たらない（国立国会図書館の保存は未確認）。",
         "checkedOn": "2026-12-03"
       }
     ]
