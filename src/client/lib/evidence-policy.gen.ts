@@ -33421,6 +33421,258 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "本サイトに掲載の文章、画像などの著作権は、備前市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
     "target": "file"
   },
+  "/sources/yonabaru-yosansho-r8/6089.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yonabaru.okinawa.jp/uploaded/attachment/6089.pdf",
+    "license": "与那原町ホームページの情報については、原則として与那原町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
+  },
+  "/sources/yonabaru-yosansho-r7/4747.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yonabaru.okinawa.jp/uploaded/attachment/4747.pdf",
+    "license": "与那原町ホームページの情報については、原則として与那原町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
+  },
+  "/sources/yonabaru-yosansho-r6/3414.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yonabaru.okinawa.jp/uploaded/attachment/3414.pdf",
+    "license": "与那原町ホームページの情報については、原則として与那原町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
+  },
+  "/sources/yonabaru-yosansho-r5/1701.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yonabaru.okinawa.jp/uploaded/attachment/1701.pdf",
+    "license": "与那原町ホームページの情報については、原則として与那原町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
+  },
+  "/sources/yonabaru-yosansho-r4/273.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yonabaru.okinawa.jp/uploaded/attachment/273.pdf",
+    "license": "与那原町ホームページの情報については、原則として与那原町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
+  },
+  "/sources/yonabaru-yosansho-r3/263.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yonabaru.okinawa.jp/uploaded/attachment/263.pdf",
+    "license": "与那原町ホームページの情報については、原則として与那原町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
+  },
+  "/sources/yonabaru-yosansho-r2/248.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yonabaru.okinawa.jp/uploaded/attachment/248.pdf",
+    "license": "与那原町ホームページの情報については、原則として与那原町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
+  },
+  "/sources/matsuura-yosan-gaiyou-r8/reiwa8nendo_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city-matsuura.jp/material/files/group/4/reiwa8nendo_toushoyosan.pdf",
+    "license": "松浦市公式ウェブサイトで提供するすべてのコンテンツ（情報・文章・画像など)については、原則として松浦市に帰属します。 一部の画像等の著作権は、原著作者が所有しています。松浦市公式ウェブサイト上の文書・画像等の無断使用・転載は禁止します。掲載してある画像等の使用については、各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/matsuura-yosan-gaiyou-r7/7tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city-matsuura.jp/material/files/group/4/7tousyo.pdf",
+    "license": "松浦市公式ウェブサイトで提供するすべてのコンテンツ（情報・文章・画像など)については、原則として松浦市に帰属します。 一部の画像等の著作権は、原著作者が所有しています。松浦市公式ウェブサイト上の文書・画像等の無断使用・転載は禁止します。掲載してある画像等の使用については、各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/matsuura-yosan-gaiyou-r6/6tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city-matsuura.jp/material/files/group/4/6tousyo.pdf",
+    "license": "松浦市公式ウェブサイトで提供するすべてのコンテンツ（情報・文章・画像など)については、原則として松浦市に帰属します。 一部の画像等の著作権は、原著作者が所有しています。松浦市公式ウェブサイト上の文書・画像等の無断使用・転載は禁止します。掲載してある画像等の使用については、各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/matsuura-yosan-gaiyou-r5/reiwa5tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city-matsuura.jp/material/files/group/4/reiwa5tousyo.pdf",
+    "license": "松浦市公式ウェブサイトで提供するすべてのコンテンツ（情報・文章・画像など)については、原則として松浦市に帰属します。 一部の画像等の著作権は、原著作者が所有しています。松浦市公式ウェブサイト上の文書・画像等の無断使用・転載は禁止します。掲載してある画像等の使用については、各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/matsuura-yosan-gaiyou-r4/reiwa4nendoyosannsyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city-matsuura.jp/material/files/group/4/reiwa4nendoyosannsyo.pdf",
+    "license": "松浦市公式ウェブサイトで提供するすべてのコンテンツ（情報・文章・画像など)については、原則として松浦市に帰属します。 一部の画像等の著作権は、原著作者が所有しています。松浦市公式ウェブサイト上の文書・画像等の無断使用・転載は禁止します。掲載してある画像等の使用については、各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/matsuura-yosan-gaiyou-r3/reiwa3nenndoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city-matsuura.jp/material/files/group/4/reiwa3nenndoyosan.pdf",
+    "license": "松浦市公式ウェブサイトで提供するすべてのコンテンツ（情報・文章・画像など)については、原則として松浦市に帰属します。 一部の画像等の著作権は、原著作者が所有しています。松浦市公式ウェブサイト上の文書・画像等の無断使用・転載は禁止します。掲載してある画像等の使用については、各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/matsuura-yosan-gaiyou-r2/reiwa2nenndotousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city-matsuura.jp/material/files/group/4/reiwa2nenndotousyoyosan.pdf",
+    "license": "松浦市公式ウェブサイトで提供するすべてのコンテンツ（情報・文章・画像など)については、原則として松浦市に帰属します。 一部の画像等の著作権は、原著作者が所有しています。松浦市公式ウェブサイト上の文書・画像等の無断使用・転載は禁止します。掲載してある画像等の使用については、各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/bungotakada-yosan-setsumeisho-r8/12655.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.bungotakada.oita.jp/uploaded/attachment/12655.pdf",
+    "license": "豊後高田市公式ホームページ（https://www.city.bungotakada.oita.jp/　以下、「当サイト」とします）から発信するコンテンツの著作権は豊後高田市に帰属します。",
+    "target": "file"
+  },
+  "/sources/bungotakada-yosan-setsumeisho-r7/10981.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.bungotakada.oita.jp/uploaded/attachment/10981.pdf",
+    "license": "豊後高田市公式ホームページ（https://www.city.bungotakada.oita.jp/　以下、「当サイト」とします）から発信するコンテンツの著作権は豊後高田市に帰属します。",
+    "target": "file"
+  },
+  "/sources/bungotakada-yosan-setsumeisho-r6/8953.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.bungotakada.oita.jp/uploaded/attachment/8953.pdf",
+    "license": "豊後高田市公式ホームページ（https://www.city.bungotakada.oita.jp/　以下、「当サイト」とします）から発信するコンテンツの著作権は豊後高田市に帰属します。",
+    "target": "file"
+  },
+  "/sources/bungotakada-yosan-setsumeisho-r5/7017.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.bungotakada.oita.jp/uploaded/attachment/7017.pdf",
+    "license": "豊後高田市公式ホームページ（https://www.city.bungotakada.oita.jp/　以下、「当サイト」とします）から発信するコンテンツの著作権は豊後高田市に帰属します。",
+    "target": "file"
+  },
+  "/sources/bungotakada-yosan-setsumeisho-r4/6530.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.bungotakada.oita.jp/uploaded/attachment/6530.pdf",
+    "license": "豊後高田市公式ホームページ（https://www.city.bungotakada.oita.jp/　以下、「当サイト」とします）から発信するコンテンツの著作権は豊後高田市に帰属します。",
+    "target": "file"
+  },
+  "/sources/taketa-yosansho-r8/14_ippanR8tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.taketa.oita.jp/material/files/group/4/14_ippanR8tousho.pdf",
+    "license": "Copyright (c) 2021 Taketa city. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taketa-yosansho-r7/10_ippanR7tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.taketa.oita.jp/material/files/group/4/10_ippanR7tousho.pdf",
+    "license": "Copyright (c) 2021 Taketa city. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taketa-yosansho-r6/R613.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.taketa.oita.jp/material/files/group/26/R613.pdf",
+    "license": "Copyright (c) 2021 Taketa city. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/shiroishi-saga-yosansho-r6/124321165640.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiroishi.lg.jp/var/rev0/0033/0621/124321165640.pdf",
+    "license": "白石町ホームページに掲載しているすべてのページ（文章・画像・イラストなど)は、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。白石町ホームページに掲載したページ、プログラムにかかわる著作権は、特別の断りがない限り白石町が保有します。白石町ホームページに掲載した社名・商品名などの名称は、一般に関係各社の商標・登録商標です。",
+    "target": "file"
+  },
+  "/sources/shiroishi-saga-yosansho-r5/123324132434.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiroishi.lg.jp/var/rev0/0030/2584/123324132434.pdf",
+    "license": "白石町ホームページに掲載しているすべてのページ（文章・画像・イラストなど)は、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。白石町ホームページに掲載したページ、プログラムにかかわる著作権は、特別の断りがない限り白石町が保有します。白石町ホームページに掲載した社名・商品名などの名称は、一般に関係各社の商標・登録商標です。",
+    "target": "file"
+  },
+  "/sources/shiroishi-saga-yosansho-r4/122310111728.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiroishi.lg.jp/var/rev0/0028/2660/122310111728.pdf",
+    "license": "白石町ホームページに掲載しているすべてのページ（文章・画像・イラストなど)は、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。白石町ホームページに掲載したページ、プログラムにかかわる著作権は、特別の断りがない限り白石町が保有します。白石町ホームページに掲載した社名・商品名などの名称は、一般に関係各社の商標・登録商標です。",
+    "target": "file"
+  },
+  "/sources/shiroishi-saga-yosansho-r3/12131111440.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiroishi.lg.jp/var/rev0/0026/1608/12131111440.pdf",
+    "license": "白石町ホームページに掲載しているすべてのページ（文章・画像・イラストなど)は、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。白石町ホームページに掲載したページ、プログラムにかかわる著作権は、特別の断りがない限り白石町が保有します。白石町ホームページに掲載した社名・商品名などの名称は、一般に関係各社の商標・登録商標です。",
+    "target": "file"
+  },
+  "/sources/shiroishi-saga-yosansho-r2/12039141827.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiroishi.lg.jp/var/rev0/0023/9888/12039141827.pdf",
+    "license": "白石町ホームページに掲載しているすべてのページ（文章・画像・イラストなど)は、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。白石町ホームページに掲載したページ、プログラムにかかわる著作権は、特別の断りがない限り白石町が保有します。白石町ホームページに掲載した社名・商品名などの名称は、一般に関係各社の商標・登録商標です。",
+    "target": "file"
+  },
+  "/sources/tobe-yosansho-r8/r8-ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/zaisei_kansa/5/2553.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/tobe-yosansho-r7/r7ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/zaisei_kansa/5/2553.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/tobe-yosansho-r6/ippan0gou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/zaisei_kansa/5/2553.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/tobe-yosansho-r5/26646.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/zaisei_kansa/5/2553.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/tobe-yosansho-r4/24578.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/zaisei_kansa/5/2553.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/tobe-yosansho-r3/22477.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/zaisei_kansa/5/2553.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/tobe-yosansho-r2/20331.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/zaisei_kansa/5/2553.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/minamata-yosansho-r8/3_4412_up_qd5a26pu.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.minamata.lg.jp/kiji0034412/3_4412_up_qd5a26pu.pdf",
+    "license": "ウェブサイトに掲載されている文書、写真、イラスト、画像等　の著作権は、水俣市に帰属します。また、一部の写真、イラスト、画像等の著作権は、原著作者が所有しています。これらの情報は「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することはできません。著作物の利用に当たり、水俣市の許諾を必要とされる場合は、各ページの「お問い合わせ先」にある著作物の所管部署に、問い合わせ先が不明の場合は水俣市市長公室広報広聴係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/minamata-yosansho-r7/3_4158_22041_up_r4d2mt0s.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.minamata.lg.jp/kiji0034158/3_4158_22041_up_r4d2mt0s.pdf",
+    "license": "ウェブサイトに掲載されている文書、写真、イラスト、画像等　の著作権は、水俣市に帰属します。また、一部の写真、イラスト、画像等の著作権は、原著作者が所有しています。これらの情報は「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することはできません。著作物の利用に当たり、水俣市の許諾を必要とされる場合は、各ページの「お問い合わせ先」にある著作物の所管部署に、問い合わせ先が不明の場合は水俣市市長公室広報広聴係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/minamata-yosansho-r6/3_3671_17825_up_iwmjql3y.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.minamata.lg.jp/kiji0033671/3_3671_17825_up_iwmjql3y.pdf",
+    "license": "ウェブサイトに掲載されている文書、写真、イラスト、画像等　の著作権は、水俣市に帰属します。また、一部の写真、イラスト、画像等の著作権は、原著作者が所有しています。これらの情報は「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することはできません。著作物の利用に当たり、水俣市の許諾を必要とされる場合は、各ページの「お問い合わせ先」にある著作物の所管部署に、問い合わせ先が不明の場合は水俣市市長公室広報広聴係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/minamata-yosansho-r5/3_3216_up_xdlaeqs4.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.minamata.lg.jp/kiji0033216/3_3216_up_xdlaeqs4.pdf",
+    "license": "ウェブサイトに掲載されている文書、写真、イラスト、画像等　の著作権は、水俣市に帰属します。また、一部の写真、イラスト、画像等の著作権は、原著作者が所有しています。これらの情報は「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することはできません。著作物の利用に当たり、水俣市の許諾を必要とされる場合は、各ページの「お問い合わせ先」にある著作物の所管部署に、問い合わせ先が不明の場合は水俣市市長公室広報広聴係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/minamata-yosansho-r4/3_2699_10233_up_v8yuqtg6.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20221208/20221207184106/https://www.city.minamata.lg.jp/kiji0032699/3_2699_10233_up_v8yuqtg6.pdf",
+    "license": "ウェブサイトに掲載されている文書、写真、イラスト、画像等　の著作権は、水俣市に帰属します。また、一部の写真、イラスト、画像等の著作権は、原著作者が所有しています。これらの情報は「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することはできません。著作物の利用に当たり、水俣市の許諾を必要とされる場合は、各ページの「お問い合わせ先」にある著作物の所管部署に、問い合わせ先が不明の場合は水俣市市長公室広報広聴係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/etajima-yosansho-r6/R6_yosansho.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20250504043719id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/10051/3/R6_yosansho.pdf",
+    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/etajima-yosansho-r5/yosansyo.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20230413113930id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/9320/3/yosansyo.pdf",
+    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/etajima-yosansho-r4/R4_ty_03_ippan_etc.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220325020537id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/8741/3/R4_ty_03_ippan_etc.pdf",
+    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています。",
+    "target": "file"
+  },
   "/sources/kawajima-tosyo-gaiyou-r8/R8_tousyoyosanngaiyou.pdf": {
     "mode": "origin",
     "href": "https://www.town.kawajima.saitama.jp/secure/14748/R8_tousyoyosanngaiyou.pdf",
