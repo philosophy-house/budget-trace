@@ -1,0 +1,19 @@
+{
+  "sourceId": "ginan-yosan-jokyo-r8",
+  "files": [
+    {
+      "filename": "再度令和8年度歳入予算.pdf",
+      "sha256": "3ea5b02266e0948f86db14190705e01c5909386730518ee1e0d206489eb2db51",
+      "bytes": 136868,
+      "fetchedAt": "2026-12-03T07:12:58.136Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/%E5%86%8D%E5%BA%A6%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97.pdf"
+    },
+    {
+      "filename": "令和8年度歳出予算.pdf",
+      "sha256": "12f1e2eb2bd7d99aa950db484beddbf4ff5b183b30706ff32a676f76882b01a3",
+      "bytes": 100839,
+      "fetchedAt": "2026-12-03T07:12:58.537Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E6%AD%B3%E5%87%BA%E4%BA%88%E7%AE%97.pdf"
+    }
+  ]
+}
