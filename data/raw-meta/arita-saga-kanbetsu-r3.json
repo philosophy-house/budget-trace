@@ -1,0 +1,19 @@
+{
+  "sourceId": "arita-saga-kanbetsu-r3",
+  "files": [
+    {
+      "filename": "3_1977_4_60471d6468abf6J523tBG.pdf",
+      "sha256": "90a55aea344006b23c3e1fdeba7f9fb1f550176dab1dba340f0b260bd066f9b4",
+      "bytes": 86414,
+      "fetchedAt": "2026-12-03T12:23:05.297Z",
+      "fetchedFrom": "https://www.town.arita.lg.jp/kiji0031977/3_1977_4_60471d6468abf6J523tBG.pdf"
+    },
+    {
+      "filename": "3_1977_5_60471d6460b77MecVcMhH.pdf",
+      "sha256": "178ea64e5ae36a6fb6bb4cb4d574f14142f0ceec8eb4a73b34d55db83524728d",
+      "bytes": 76357,
+      "fetchedAt": "2026-12-03T12:23:05.719Z",
+      "fetchedFrom": "https://www.town.arita.lg.jp/kiji0031977/3_1977_5_60471d6460b77MecVcMhH.pdf"
+    }
+  ]
+}
