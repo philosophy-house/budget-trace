@@ -154,6 +154,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第112巡（2026-11-26）: 著作権・利用条件の条項がサイトに無く、フッターだけ（サイトポリシー /0000000844.html はリンクの条項だけ）
   { who: "綾部市", license: "Copyright Ayabe City All rights reserved." },
   { who: "小松島市", license: "Copyright © Komatsushima City All rights reserved." },
+  // 第122巡（2026-12-03・docs/data-sources.md §13-140）: 名寄市は本体サイトに著作権のページが無くフッターだけ
+  { who: "名寄市", license: "© 2009 Nayoro city. All rights reserved." },
+  // 二戸市は PDL1.0 の「重要情報」1.4 が .pdf を適用外にする（平川・日出町と同じ型）
+  { who: "二戸市", license: "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf" },
   // 第121巡（2026-12-03・docs/data-sources.md §13-139）
   { who: "杵築市", license: "「杵築市公式ウェブサイト」に掲載されている情報（文書、写真、イラストなど）は原則として杵築市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
   { who: "宮若市", license: "この宮若市公式ホームぺージに掲載されている情報（文書や画像等の各ファイル）及びその内容に関する諸権利は、特にその記載がない限り宮若市に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。" },

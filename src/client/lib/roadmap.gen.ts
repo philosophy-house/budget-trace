@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 825,
+  "budgetCount": 830,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 5935,
-  "fileCount": 8630,
+  "sourceCount": 5970,
+  "fileCount": 8669,
   "archivedCount": 4605,
   "licenseOpen": 150,
-  "licensePermission": 5688,
+  "licensePermission": 5723,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -785,6 +785,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "名寄市",
+      "code": "012211",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "千歳市",
       "code": "012246",
       "years": 7,
@@ -845,6 +851,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "おいらせ町",
+      "code": "024121",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "宮古市",
       "code": "032026",
       "years": 7,
@@ -863,6 +875,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "遠野市",
+      "code": "032085",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "一関市",
       "code": "032093",
       "years": 7,
@@ -871,6 +889,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "釜石市",
       "code": "032115",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "二戸市",
+      "code": "032131",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -937,6 +961,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "大館市",
       "code": "052043",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "男鹿市",
+      "code": "052060",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },

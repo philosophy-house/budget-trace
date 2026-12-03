@@ -31645,6 +31645,240 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "本サイトで提供する文書、画像等の各ファイル及びその内容に関する諸権利は、原則として宇土市に帰属します。一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載を禁止します。",
     "target": "page"
   },
+  "/sources/oirase-yosansho-r8/26454.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oirase.aomori.jp/soshiki/1240/reiwa8nendo.html",
+    "license": "町ホームページから発信するコンテンツ（文書・画像で構成された閲覧可能な情報）の著作権は、おいらせ町に属します。また、町ホームページの内容の全部または一部について、おいらせ町に無断で改編を行うことは禁止します。※私的使用または引用等著作法上認められた行為として、出所を明示することにより、引用できることとします。",
+    "target": "page"
+  },
+  "/sources/oirase-yosansho-r7/24129.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oirase.aomori.jp/soshiki/1240/reiwa7nendo.html",
+    "license": "町ホームページから発信するコンテンツ（文書・画像で構成された閲覧可能な情報）の著作権は、おいらせ町に属します。また、町ホームページの内容の全部または一部について、おいらせ町に無断で改編を行うことは禁止します。※私的使用または引用等著作法上認められた行為として、出所を明示することにより、引用できることとします。",
+    "target": "page"
+  },
+  "/sources/oirase-yosansho-r6/21428.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oirase.aomori.jp/soshiki/1240/reiwa6nendo.html",
+    "license": "町ホームページから発信するコンテンツ（文書・画像で構成された閲覧可能な情報）の著作権は、おいらせ町に属します。また、町ホームページの内容の全部または一部について、おいらせ町に無断で改編を行うことは禁止します。※私的使用または引用等著作法上認められた行為として、出所を明示することにより、引用できることとします。",
+    "target": "page"
+  },
+  "/sources/oirase-yosansho-r5/18439.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oirase.aomori.jp/soshiki/1240/reiwa5nendo.html",
+    "license": "町ホームページから発信するコンテンツ（文書・画像で構成された閲覧可能な情報）の著作権は、おいらせ町に属します。また、町ホームページの内容の全部または一部について、おいらせ町に無断で改編を行うことは禁止します。※私的使用または引用等著作法上認められた行為として、出所を明示することにより、引用できることとします。",
+    "target": "page"
+  },
+  "/sources/oirase-yosansho-r4/15472.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oirase.aomori.jp/soshiki/1240/reiwa4nendo.html",
+    "license": "町ホームページから発信するコンテンツ（文書・画像で構成された閲覧可能な情報）の著作権は、おいらせ町に属します。また、町ホームページの内容の全部または一部について、おいらせ町に無断で改編を行うことは禁止します。※私的使用または引用等著作法上認められた行為として、出所を明示することにより、引用できることとします。",
+    "target": "page"
+  },
+  "/sources/oirase-yosansho-r3/12596.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oirase.aomori.jp/soshiki/1240/reiwa3nendo.html",
+    "license": "町ホームページから発信するコンテンツ（文書・画像で構成された閲覧可能な情報）の著作権は、おいらせ町に属します。また、町ホームページの内容の全部または一部について、おいらせ町に無断で改編を行うことは禁止します。※私的使用または引用等著作法上認められた行為として、出所を明示することにより、引用できることとします。",
+    "target": "page"
+  },
+  "/sources/oirase-yosansho-r2/12598.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oirase.aomori.jp/soshiki/1240/reiwa2nendo.html",
+    "license": "町ホームページから発信するコンテンツ（文書・画像で構成された閲覧可能な情報）の著作権は、おいらせ町に属します。また、町ホームページの内容の全部または一部について、おいらせ町に無断で改編を行うことは禁止します。※私的使用または引用等著作法上認められた行為として、出所を明示することにより、引用できることとします。",
+    "target": "page"
+  },
+  "/sources/tono-yosansho-r8/20260316-100428.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,82479,c,html/82479/20260316-100428.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-yosansho-r7/20250305-183940.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,79006,c,html/79006/20250305-183940.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-yosansho-r7/20250305-184026.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,79006,c,html/79006/20250305-184026.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-yosansho-r6/20240303-160205.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,75605,c,html/75605/20240303-160205.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-yosansho-r6/20240303-160244.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,75605,c,html/75605/20240303-160244.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-yosansho-r5/20230314-183118.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,71144,c,html/71144/20230314-183118.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-yosansho-r5/20230314-183642.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,71144,c,html/71144/20230314-183642.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-yosansho-r4/20220319-164211.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,65777,c,html/65777/20220319-164211.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-yosansho-r4/20220319-164229.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,65777,c,html/65777/20220319-164229.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-yosansho-r3/20210317-114520.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,58112,c,html/58112/20210317-114520.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-yosansho-r2/20200316-193923.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.iwate.jp/index.cfm/43,51582,c,html/51582/20200316-193923.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/oga-tousho-gaiyou-r8/R8gauyou0610.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.oga.akita.jp/material/files/group/4/R8gauyou0610.pdf",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/oga-tousho-gaiyou-r7/R7tousyoyosannnogaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.oga.akita.jp/material/files/group/4/R7tousyoyosannnogaiyo.pdf",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/oga-tousho-gaiyou-r6/R6tosyoyosannnogaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.oga.akita.jp/material/files/group/4/R6tosyoyosannnogaiyo.pdf",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/oga-tousho-gaiyou-r5/R5tousyoyosanngaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.oga.akita.jp/material/files/group/4/R5tousyoyosanngaiyou.pdf",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/oga-tousho-gaiyou-r4/R4tousyogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.oga.akita.jp/material/files/group/4/R4tousyogaiyou.pdf",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/oga-tousho-gaiyou-r3/R3GAIYOU.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.oga.akita.jp/material/files/group/4/R3GAIYOU.pdf",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/oga-tousho-gaiyou-r2/20200319-154847.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.oga.akita.jp/material/files/group/4/20200319-154847.pdf",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/nayoro-yosan-gaiyou-r8/prkeql000004625p.pdf": {
+    "mode": "origin",
+    "href": "http://www.city.nayoro.lg.jp/section/zaisei/prkeql0000041oeu-att/prkeql000004625p.pdf",
+    "license": "© 2009 Nayoro city. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nayoro-yosan-gaiyou-r7/prkeql000003tsv3.pdf": {
+    "mode": "origin",
+    "href": "http://www.city.nayoro.lg.jp/section/zaisei/prkeql000003ph9g-att/prkeql000003tsv3.pdf",
+    "license": "© 2009 Nayoro city. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nayoro-yosan-gaiyou-r6/prkeql000003id1z.pdf": {
+    "mode": "origin",
+    "href": "http://www.city.nayoro.lg.jp/section/zaisei/prkeql000003dwuj-att/prkeql000003id1z.pdf",
+    "license": "© 2009 Nayoro city. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nayoro-yosan-gaiyou-r5/prkeql0000035hmg.pdf": {
+    "mode": "origin",
+    "href": "http://www.city.nayoro.lg.jp/section/zaisei/prkeql0000031awh-att/prkeql0000035hmg.pdf",
+    "license": "© 2009 Nayoro city. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nayoro-yosan-gaiyou-r4/prkeql000002tx41.pdf": {
+    "mode": "origin",
+    "href": "http://www.city.nayoro.lg.jp/section/zaisei/prkeql000002qogz-att/prkeql000002tx41.pdf",
+    "license": "© 2009 Nayoro city. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nayoro-yosan-gaiyou-r3/prkeql000002i1zo.pdf": {
+    "mode": "origin",
+    "href": "http://www.city.nayoro.lg.jp/section/zaisei/prkeql000002e8f7-att/prkeql000002i1zo.pdf",
+    "license": "© 2009 Nayoro city. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nayoro-yosan-gaiyou-r2/prkeql0000027dgl.pdf": {
+    "mode": "origin",
+    "href": "http://www.city.nayoro.lg.jp/section/zaisei/prkeql0000023nyj-att/prkeql0000027dgl.pdf",
+    "license": "© 2009 Nayoro city. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/ninohe-yosan-gaiyo-r8/R8-tousyo-gaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/zaisei/pdf/yosan-kouhyo-r08/R8-tousyo-gaiyo.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-yosan-gaiyo-r7/R7yosan-gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/zaisei/pdf/yosan-kouhyo/r07/R7yosan-gaiyou.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-yosan-gaiyo-r6/R6yosan-gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/zaisei/pdf/yosan-kouhyo/r06/R6yosan-gaiyou.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-yosan-gaiyo-r5/R5yosan-gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/zaisei/pdf/yosan-kouhyo/r05/R5yosan-gaiyou.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-yosan-gaiyo-r4/r4yosan-gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/zaisei/pdf/yosan-kouhyo/r04/r4yosan-gaiyou.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-yosan-gaiyo-r3/r3yosan-gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/zaisei/pdf/yosan-kouhyo/r03/r3yosan-gaiyou.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-yosan-gaiyo-r2/r02-tousyo-gaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/zaisei/pdf/yosan-kouhyo/r02/r02-tousyo-gaiyo.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
   "/sources/sue-yosansho-r8/R8yosan.pdf": {
     "mode": "origin",
     "href": "https://www.town.sue.fukuoka.jp/material/files/group/91/R8yosan.pdf",
