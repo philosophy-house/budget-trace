@@ -3,7 +3,7 @@
   "sourceId": "miyaki-yosansho-r7",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-03T07:13:33.339Z",
+  "parsedAt": "2026-12-03T07:24:00.204Z",
   "unit": "thousandYen",
   "fiscalYear": "R7",
   "account": "一般会計",
@@ -12,6 +12,7 @@
   "prevRevenueTotal": 14798851,
   "prevExpenditureTotal": 14798851,
   "prevBasis": "当初",
+  "prevNote": "本年度（令和7年度）の当初予算は骨格予算（みやき町「令和7年度予算」のページに「義務的経費（…）や毎年の行政運営に必要不可欠な経費、継続的な実施が必要な経費及び 4～6 月中の契約締結が必要な経費等を計上した骨格予算となっています。」と明記）。前年度との比較は、この骨格予算と前年度の当初予算との比較になる。",
   "facts": [
     {
       "side": "revenue",

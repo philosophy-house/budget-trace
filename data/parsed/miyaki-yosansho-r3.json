@@ -3,7 +3,7 @@
   "sourceId": "miyaki-yosansho-r3",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-03T07:13:36.646Z",
+  "parsedAt": "2026-12-03T07:24:01.440Z",
   "unit": "thousandYen",
   "fiscalYear": "R3",
   "account": "一般会計",
@@ -12,6 +12,7 @@
   "prevRevenueTotal": 15885379,
   "prevExpenditureTotal": 15885379,
   "prevBasis": "当初",
+  "prevNote": "本年度（令和3年度）の当初予算は骨格予算（みやき町議会 令和3年第2回定例会の一般質問「骨格予算でスタートしました令和３年度の当初予算」）。前年度との比較は、この骨格予算と前年度の当初予算との比較になる。",
   "facts": [
     {
       "side": "revenue",

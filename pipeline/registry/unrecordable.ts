@@ -4072,7 +4072,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-139",
   },
   {
-    // 対馬市（422096）R3・R2。議会の「議案及び審議結果」の令和2・3年は審議結果の PDF だけで予算書が無い。財政課の「対馬市のしごと」は画像だけで款別の前年度比較も無い。Wayback の CDX（group/2）にも無い。WARP は未確認。
+    // 対馬市（422096）R3・R2。議会の「議案及び審議結果」の令和2・3年は審議結果の PDF だけで予算書が無い。財政課の「対馬市のしごと」は画像だけで款別の前年度比較も無い。Wayback の CDX（group/2）にも無い。議会の一覧ページの WARP の捕捉は 2026-06 以降だけ（現行と同じ）で、旧サイトの URL での捕捉は未確認（次に対馬を触る巡で当てる）。
     code: "422096", name: "対馬市", dataset: "budget", fiscalYears: ["R3", "R2"],
     categories: ["no-material"],
     reason: "当初予算書がウェブに掲載されていない（議会のページは審議結果だけ）。",

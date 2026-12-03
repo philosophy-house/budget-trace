@@ -3,7 +3,7 @@
   "sourceId": "kashima-saga-yosan-setsumei-r8",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-03T07:11:11.203Z",
+  "parsedAt": "2026-12-03T07:24:02.685Z",
   "unit": "thousandYen",
   "fiscalYear": "R8",
   "account": "一般会計",
@@ -12,7 +12,7 @@
   "prevRevenueTotal": 16575000,
   "prevExpenditureTotal": 16575000,
   "prevBasis": "当初",
-  "prevNote": "本年度（令和8年度）の当初予算は骨格予算（発行元の記者会見資料に「【骨格予算】令和8年度予算は、市長改選期のため、義務的経費や継続的事業、既に決定している事業を中心に計上。」と明記）。前年度との比較は、この骨格予算と前年度の当初予算との比較になる。",
+  "prevNote": "本年度（令和8年度）の当初予算は骨格予算（発行元の予算説明資料に「市長改選期であるため、義務的経費や継続的事業、既に決定されている事業を中心に計上」、記者会見資料に「【骨格予算】」と明記）。前年度との比較は、この骨格予算と前年度の当初予算との比較になる。",
   "facts": [
     {
       "side": "revenue",
