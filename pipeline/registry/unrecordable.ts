@@ -4046,4 +4046,85 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.oda.lg.jp/ohda_city/city_organization/25/32/303/1731/",
     checkedOn: "2026-11-26", ref: "docs/data-sources.md §13-129",
   },
+  // ---- 第119巡（2026-12-03） ----
+  {
+    // 潮来市（082236）R6。R8・R7・R5・R3 は予算書の総括で収録済み。R6 は予算書が分割 PDF で、1-2 のファイル（1711004325_doc_200_0.pdf）は
+    //   債務負担行為の重複・説明書の扉・歳出総括（印字12）だけ。歳入総括（印字11）はどのファイルにも無い（WARP 2024-04-12 の写しも同じ sha256）。
+    code: "082236", name: "潮来市", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["no-material"],
+    reason: "市のウェブサイトに掲載された予算書のファイルから、歳入の総括のページが抜けている（国立国会図書館の保存も同じファイル）。",
+    url: "https://www.city.itako.lg.jp/shisei/gyousei-zaisei/yosan/page007523.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
+  },
+  {
+    // 潮来市（082236）R4。総括の PDF（1647501255_doc_200_0.pdf）は pdftotext でページ番号しか出ない（文字がアウトライン化。画像に描くと表は見える）。
+    code: "082236", name: "潮来市", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["broken-text-layer"],
+    reason: "予算書の総括の文字が図形として描かれていて、文字の情報が入っていない。",
+    url: "https://www.city.itako.lg.jp/shisei/gyousei-zaisei/yosan/page006346.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
+  },
+  {
+    // 潮来市（082236）R2。総括の PDF（1584332162_doc_200_0.pdf）は MS-Mincho Identity-H で ToUnicode が無い。decodeGarble で p.1 は戻るが、
+    //   歳入 p.2 は数字が行をまたいで割れていて「文字マップ外の化け字（U+99）」で throw する。
+    code: "082236", name: "潮来市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["broken-text-layer"],
+    reason: "予算書の総括の文字が化けていて（文字の対応表が入っていない）、歳入のページは数字を正しく戻せない。",
+    url: "https://www.city.itako.lg.jp/shisei/gyousei-zaisei/yosan/page004984.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
+  },
+  {
+    // 高萩市（082147）R2。R8〜R3 は予算書の総括で収録済み。R2 の予算書・概要・一覧表・補足資料はすべて複合機のスキャン（DocuCentre-VI C6671）で、
+    //   予算書（1583990884_doc_9_1.pdf）は 177 ページで pdftotext が 177 文字。
+    code: "082147", name: "高萩市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "予算書も予算の概要も紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.city.takahagi.ibaraki.jp/gyousei/zaisei/page001564.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
+  },
+  {
+    // 胎内市（152277）R6・R5・R3・R2。R8・R7・R4 は当初予算資料で収録済み。同じ「目的別分類表」の様式だが、pdftotext -layout で歳出の款名の字順が入れ替わる
+    //   （`支諸出金`・`害災復旧費`）まま Σ差0 で通る。-raw では正しく読めるが samePage の分割で合計行が拾えず throw する。予算書はスキャン画像で代わりにならない。
+    code: "152277", name: "胎内市", dataset: "budget", fiscalYears: ["R6", "R5", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "当初予算資料は原典としては健全だが、こちらの読み取りでは歳出の款の名前の文字の順番が入れ替わってしまい、正しく読める方法ではまだ表を切り分けられない。",
+    url: "https://www.city.tainai.niigata.jp/gyose/zaise/yosankessan.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
+  },
+  {
+    // 小矢部市（162094）R7。R8・R6〜R2 は「予算の概要」で収録済み。R7（年度ページ 1006975）の概要・予算書・予算概要説明書・記者発表資料は
+    //   すべて Microsoft Print To PDF で作られた画像（テキスト層なし。予算概要説明書の款別は図だけ）。
+    code: "162094", name: "小矢部市", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["scanned-image"],
+    reason: "予算の概要・予算書・説明資料のどれもが画像として作られた PDF で、文字の情報が入っていない。",
+    url: "https://www.city.oyabe.toyama.jp/shiseijyouhou/1001787/1001798/1006975.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
+  },
+  {
+    // 伊豆市（222224）R2。R8〜R3 は当初予算資料で収録済み。R2（01020201_pdf_202032_rad3B00D.pdf）は同じ様式だが、廃止款「自動車取得税交付金」の行が
+    //   款番号欄 `-`・款名が金額行の上下に割れる形で、既存パーサが拾えず前年度 Σ が −35,000 ずれる（dashAsZero・abolishedKanNames でも届かない）。
+    code: "222224", name: "伊豆市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "当初予算資料は原典としては健全だが、廃止された款の行の書き方（款の名前が金額の行の上下に分かれる）を、こちらの読み取りの仕組みがまだ扱えない。",
+    url: "https://www.city.izu.shizuoka.jp/soshiki/1005/6/1/3/186.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
+  },
+  {
+    // 養老町（213411）R7・R6・R5。R8・R4・R3 は予算書の総括で収録済み。R7（7.pdf）・R6（r6ippan-tousyo.pdf）・R5（r5ippan.pdf）は 1bit CCITT のスキャン（pdftotext はページ数ぶんのバイトだけ）。
+    //   R5 は旧サイトの WARP の写し（R5ippan.pdf）もスキャン。
+    code: "213411", name: "養老町", dataset: "budget", fiscalYears: ["R7", "R6", "R5"],
+    categories: ["scanned-image"],
+    reason: "予算書が紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.town.yoro.gifu.jp/government/administration/1002453/1002455.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
+  },
+  {
+    // 養老町（213411）R2。旧サイトの予算書ページ（/docs/2021050700021/）は 2021-05 に作られ、WARP の最初の写し（2021-05-13）から R3 しか無い。
+    code: "213411", name: "養老町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書が、町のウェブサイトにも国立国会図書館の保存にも見当たらない。",
+    url: "https://www.town.yoro.gifu.jp/government/administration/1002453/1002455.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
+  },
+  // ---- 第119巡ここまで ----
 ];

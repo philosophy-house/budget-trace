@@ -1,0 +1,19 @@
+{
+  "sourceId": "ginan-yosan-jokyo-r2",
+  "files": [
+    {
+      "filename": "R2sainyu.pdf",
+      "sha256": "4fd125d368a72cdb671a0ae05f893b3d55f419b693b701ba155448bb9a74fae5",
+      "bytes": 53455,
+      "fetchedAt": "2026-12-03T07:13:06.998Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/R2sainyu.pdf"
+    },
+    {
+      "filename": "R2saisyutu.pdf",
+      "sha256": "75448ec2c0206ea440d6936564f6a57593d526ab47e0cc301bfdaf9c83c89182",
+      "bytes": 36083,
+      "fetchedAt": "2026-12-03T07:13:07.362Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/R2saisyutu.pdf"
+    }
+  ]
+}
