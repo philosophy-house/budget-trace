@@ -4882,6 +4882,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
       srcId: `hino-shiga-yosan-gaiyou-${fy}`, muniCode: "253839", muniName: "日野町", prefName: "滋賀県", isPref: false,
     })),
+    // 三郷町（奈良）は予算案の概要（R6〜R3・R6 は町長不在時の編成。R8・R7 は概要がスキャン）
+    ...(["r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `sango-nara-yosan-gaiyou-${fy}`, muniCode: "293431", muniName: "三郷町", prefName: "奈良県", isPref: false,
+    })),
     // ---- 第130巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

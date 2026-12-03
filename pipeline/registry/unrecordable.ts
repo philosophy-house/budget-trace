@@ -4637,5 +4637,15 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.ino.kochi.jp/chosei/choseikeikaku/10716/",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-148",
   },
+  {
+    // 三郷町（奈良・293431）R8・R7。R6〜R3 は予算案の概要で収録済み。R8（attachment/10646）・R7（9051・発行元から消えて Wayback 20250318 にだけある）の概要は
+    //   iLovePDF の画像だけでテキスト層が無い。予算書（10645・9050）の総括は文字が二重に描かれ、歳入が見開き（款名と本年度が p.16・前年度と比較が p.17）で
+    //   全角数字のため、revenueSpread でも throw する（歳出は visibleTextOnly で読める）。
+    code: "293431", name: "三郷町", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["scanned-image", "parser-unsupported"],
+    reason: "この年度の「予算案の概要」は紙をスキャンした画像で、文字のデータが入っていない。予算書のほうは、歳入の表が左右2ページに分かれ全角の数字で書かれていて、こちらの抽出処理が読めない。",
+    url: "https://www.town.sango.nara.jp/life/5/37/145/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-148",
+  },
   // ---- 第130巡ここまで ----
 ];
