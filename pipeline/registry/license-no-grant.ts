@@ -148,4 +148,6 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第112巡（2026-11-26）: 著作権・利用条件の条項がサイトに無く、フッターだけ（サイトポリシー /0000000844.html はリンクの条項だけ）
   { who: "綾部市", license: "Copyright Ayabe City All rights reserved." },
   { who: "小松島市", license: "Copyright © Komatsushima City All rights reserved." },
+  // 第119巡（2026-12-03）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ（「このサイトについて」は使い方の案内だけ）
+  { who: "養老町", license: "Copyright © Yoro town. All rights reserved." },
 ];
