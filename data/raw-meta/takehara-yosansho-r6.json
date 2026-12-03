@@ -1,0 +1,12 @@
+{
+  "sourceId": "takehara-yosansho-r6",
+  "files": [
+    {
+      "filename": "6tousho.pdf",
+      "sha256": "5eca219602a61f78cad506b0566b75bafd927b8e2ad2dc0b186a9d555cef76ba",
+      "bytes": 5700022,
+      "fetchedAt": "2026-12-03T09:08:11.434Z",
+      "fetchedFrom": "https://www.city.takehara.lg.jp/material/files/group/4/6tousho.pdf"
+    }
+  ]
+}

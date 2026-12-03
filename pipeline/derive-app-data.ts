@@ -4742,6 +4742,35 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `awara-yosansho-${fy}`, muniCode: "182087", muniName: "あわら市", prefName: "福井県", isPref: false,
     })),
     // ---- 第119巡ここまで ----
+    // ---- 第125巡（2026-12-03・§13-143） ----
+    // 北島町は当初予算の概要（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kitajima-yosan-gaiyou-${fy}`, muniCode: "364029", muniName: "北島町", prefName: "徳島県", isPref: false,
+    })),
+    // 竹原市は予算書の総括（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `takehara-yosansho-${fy}`, muniCode: "342033", muniName: "竹原市", prefName: "広島県", isPref: false,
+    })),
+    // 香美市は R8・R7 だけ（予算書の公表は R7 から）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `kami-kochi-yosansho-${fy}`, muniCode: "392120", muniName: "香美市", prefName: "高知県", isPref: false,
+    })),
+    // 綾川町は R8 だけ（予算書の公表は R8 から）
+    { srcId: "ayagawa-yosansho-r8", muniCode: "373877", muniName: "綾川町", prefName: "香川県", isPref: false },
+    // 美作市は R8〜R6（予算書の公表は R6 から）。R8 骨格
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `mimasaka-yosansho-${fy}`, muniCode: "332151", muniName: "美作市", prefName: "岡山県", isPref: false,
+    })),
+    // 大竹市は R8〜R6 が予算書・R4 が当初予算の概要（R5・R3・R2 は予算書の文字が壊れ、概要はスキャン）
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `otake-yosansho-${fy}`, muniCode: "342114", muniName: "大竹市", prefName: "広島県", isPref: false,
+    })),
+    { srcId: "otake-yosan-gaiyou-r4", muniCode: "342114", muniName: "大竹市", prefName: "広島県", isPref: false },
+    // 熊野町（広島）は予算書の総括（R7〜R2・R3・R2 は WARP）。R8 はライセンスの人の判断待ち
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kumano-hiroshima-yosansho-${fy}`, muniCode: "343072", muniName: "熊野町", prefName: "広島県", isPref: false,
+    })),
+    // ---- 第125巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `yuzawa-yosansho-${fy}`, muniCode: "052078", muniName: "湯沢市", prefName: "秋田県", isPref: false,

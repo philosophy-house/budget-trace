@@ -1,0 +1,12 @@
+{
+  "sourceId": "kumano-hiroshima-yosansho-r3",
+  "files": [
+    {
+      "filename": "R3yosannsyo.pdf",
+      "sha256": "98c2f5f0216cb0ebd581117b284eb547473e52b245c7dc73f76e6ee2f1d692f9",
+      "bytes": 5696057,
+      "fetchedAt": "2026-12-03T09:14:49.598Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20210611/20210611043149/https://www.town.kumano.hiroshima.jp/www/contents/1615185242599/files/R3yosannsyo.pdf"
+    }
+  ]
+}

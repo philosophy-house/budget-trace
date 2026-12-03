@@ -1,0 +1,12 @@
+{
+  "sourceId": "kumano-hiroshima-yosansho-r4",
+  "files": [
+    {
+      "filename": "R4yosannsyo.pdf",
+      "sha256": "99c45c3d0b218960972bbe1ad0784b4c6e0436c4a0c1a8453ddc364c2de5ebc4",
+      "bytes": 5305663,
+      "fetchedAt": "2026-12-03T09:14:48.123Z",
+      "fetchedFrom": "https://www.town.kumano.lg.jp/material/files/group/5/R4yosannsyo.pdf"
+    }
+  ]
+}
