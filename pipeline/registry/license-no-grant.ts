@@ -162,6 +162,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "豊後高田市", license: "豊後高田市公式ホームページ（https://www.city.bungotakada.oita.jp/　以下、「当サイト」とします）から発信するコンテンツの著作権は豊後高田市に帰属します。" },
   // 竹田市はサイトポリシーに著作権・リンクの条項が無くフッターだけ（豊前・中城村と同じ型）
   { who: "竹田市", license: "Copyright (c) 2021 Taketa city. All Rights Reserved." },
+  // 第132巡（2026-12-03・docs/data-sources.md §13-150）: 開成町は著作権・利用規約のページが無くフッターだけ、
+  //   留萌市は「著作権者の事前の許諾無しに…できません」で許諾制だが「許諾無しに」が判定の語彙に当たらない
+  { who: "開成町", license: "© 2025 Kaisei Town All Right Reserved." },
+  { who: "留萌市", license: "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。" },
   // 第127巡（2026-12-03・docs/data-sources.md §13-145）: にかほ市は権利の所在だけ（秋田市と同じ型）
   { who: "根室市", license: "Copyright (c) Nemuro City All Rights Reserved." },
   { who: "にかほ市", license: "このホームページから発信する情報の内容の著作権は、にかほ市に属します。" },

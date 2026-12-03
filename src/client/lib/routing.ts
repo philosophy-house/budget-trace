@@ -590,6 +590,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "384020": "tobe",
   "432059": "minamata",
   "342157": "etajima",
+  // 第132巡（2026-12-03・§13-150）
+  "113468": "kawajima", // 埼玉県川島町
+  "064289": "shonai", // 山形県庄内町
+  "143669": "kaisei",
+  "203611": "shimosuwa", // ⚠ 諏訪市 202061 は別
+  "012289": "fukagawa", // 北海道深川市
+  "012122": "rumoi",
+  "074471": "aizumisato",
+  "016616": "kushiro-cho", // ⚠ 釧路市 012068 は "kushiro"
   // 第126巡（2026-12-03・§13-144）
   "422126": "saikai",
   "462241": "isa",

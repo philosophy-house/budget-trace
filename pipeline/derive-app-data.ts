@@ -4696,6 +4696,40 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `etajima-yosansho-${fy}`, muniCode: "342157", muniName: "江田島市", prefName: "広島県", isPref: false,
     })),
     // ---- 第131巡ここまで ----
+    // ---- 第132巡（2026-12-03・§13-150） ----
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kawajima-tosyo-gaiyou-${fy}`, muniCode: "113468", muniName: "川島町", prefName: "埼玉県", isPref: false,
+    })),
+    // 庄内町は R8 だけ（R7・R6 は見開きの金額ページが全角数字でパーサ待ち・R5 以前はウェブに無い）
+    { srcId: "shonai-yosansho-r8", muniCode: "064289", muniName: "庄内町", prefName: "山形県", isPref: false },
+    // 開成町の R4〜R2 は予算書の総括にテキスト層が無く概要
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `kaisei-yosansho-${fy}`, muniCode: "143669", muniName: "開成町", prefName: "神奈川県", isPref: false,
+    })),
+    ...(["r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kaisei-yosan-gaiyou-${fy}`, muniCode: "143669", muniName: "開成町", prefName: "神奈川県", isPref: false,
+    })),
+    // 下諏訪町の R6・R2 は款15 に別の文字列が重なり款番号が落ちる・R4・R3 は WARP から
+    ...(["r8", "r7", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `shimosuwa-yosan-${fy}`, muniCode: "203611", muniName: "下諏訪町", prefName: "長野県", isPref: false,
+    })),
+    // 深川市の R2 は WARP から
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `fukagawa-yosan-gaiyou-${fy}`, muniCode: "012289", muniName: "深川市", prefName: "北海道", isPref: false,
+    })),
+    // 留萌市は R4・R8 骨格・R8 と R2 は化け（decodeGarble）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `rumoi-yosansho-${fy}`, muniCode: "012122", muniName: "留萌市", prefName: "北海道", isPref: false,
+    })),
+    // 会津美里町は R7・R6 が WARP から・R5 以前は予算書がウェブに無い・R8 の前年度列は組替後
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `aizumisato-yosansho-${fy}`, muniCode: "074471", muniName: "会津美里町", prefName: "福島県", isPref: false,
+    })),
+    // 釧路町は R6・R5 の予算の概要が公表されていない
+    ...(["r8", "r7", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kushirocho-yosan-gaiyo-${fy}`, muniCode: "016616", muniName: "釧路町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第132巡ここまで ----
     // ---- 第126巡（2026-12-03・§13-144） ----
     // 西海市は R3・R7 骨格・R8 の前年度列は肉付け後・R2 はスキャン
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
