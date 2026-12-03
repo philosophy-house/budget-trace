@@ -4682,6 +4682,11 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6"] as const).map((fy) => ({
       srcId: `mimasaka-yosansho-${fy}`, muniCode: "332151", muniName: "美作市", prefName: "岡山県", isPref: false,
     })),
+    // 大竹市は R8〜R6 が予算書・R4 が当初予算の概要（R5・R3・R2 は予算書の文字が壊れ、概要はスキャン）
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `otake-yosansho-${fy}`, muniCode: "342114", muniName: "大竹市", prefName: "広島県", isPref: false,
+    })),
+    { srcId: "otake-yosan-gaiyou-r4", muniCode: "342114", muniName: "大竹市", prefName: "広島県", isPref: false },
     // ---- 第125巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

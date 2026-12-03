@@ -4363,5 +4363,14 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.mimasaka.lg.jp/shisei/keikaku/zaisei/3732.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
   },
+  {
+    // 大竹市（342114）R5・R3・R2。R8〜R6 は予算書・R4 は当初予算の概要で収録済み。予算書（R5yosansyo・R3yosansyo・R2yosan）の総括表は
+    //   グリフの箱が横に重なり、pdftotext が金額を桁の途中で割る（-bbox で「5,1」「3」「2,0」「35」の4語）⇒ throw。概要（R5・R3・R2 yosangaiyou）は全ページがスキャン。
+    code: "342114", name: "大竹市", dataset: "budget", fiscalYears: ["R5", "R3", "R2"],
+    categories: ["broken-text-layer", "scanned-image"],
+    reason: "予算書の文字の情報が壊れていて、金額が桁の途中で切れて読み取れない。代わりの「当初予算の概要」は紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.city.otake.hiroshima.jp/soshiki/somu/kikakuzaisei/gyomu/14/1455884602187.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
+  },
   // ---- 第125巡ここまで ----
 ];

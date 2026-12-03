@@ -65068,6 +65068,56 @@ export const SOURCES: SourceEntry[] = [
         : {}),
     },
   } satisfies SourceEntry)),
+  // 大竹市（広島県・団体コード 342114 ＝ 総務省 R6.json から実引き）。「大竹市予算書並びに予算説明書（一般・特別会計）」の
+  //   「歳入歳出予算事項別明細書 １ 総括」。千円（表の右上に明記）。歳入21款・歳出13款で別ページ。R8・R6 は物理 p.19・p.20、R7 だけ p.20・p.21。
+  //   ⚠ 歳出の財源内訳の列見出しが款1 に付き「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る ⇒ expenditureHeaderExtra。
+  //   前年度列は当初（R8↔R7・R7↔R6 で34款一致・R6 の前年度列は R5 予算書の当年度と一致）。表紙は R8 議案第２号・R7 第１号・R6 第３号。「骨格」「修正」0件。
+  //   ⚠ R8・R6 の PDF は Last-Modified が 2026-07-16（年度ページの更新は 2026-02-25）。差し替えの前の版は未確認（R6 は R7 の前年度列と全款一致）。
+  //   R5・R3・R2 の予算書と R4 の予算書は総括表のグリフの箱が重なり金額が桁の途中で割れる（throw）。R5・R3・R2 の概要はスキャン ⇒ unrecordable.ts。
+  // ライセンス: 著作権・利用条件の条項がサイトに無く、フッターの帰属表示だけ ⇒ license-no-grant.ts で要許可。オープンデータポータルの大竹市41件に予算・財政は0件。
+  //   リンク（サイトポリシー）「…これらに該当しないホームページについては、基本的にリンクフリーとします。」⇒ `noDeepLink` は立てない。
+  ...([
+    ["R8", "R8yosansho.pdf", 19],
+    ["R7", "R7_toshoyosan.pdf", 20],
+    ["R6", "R6yosansho.pdf", 19],
+  ] as const).map(([fy, file, rp]) => ({
+    id: `otake-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 大竹市予算書並びに予算説明書（一般会計 歳入歳出予算事項別明細書 総括）`,
+    publisher: "大竹市",
+    url: `https://www.city.otake.hiroshima.jp/material/files/group/3/${file}`,
+    landingPage: "https://www.city.otake.hiroshima.jp/soshiki/somu/kikakuzaisei/gyomu/14/1455884602187.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "大竹市（一般会計・団体コード342114）",
+    license: "Copyright (c) 2016 Otake City. All rights reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      expenditureHeaderExtra: "一般財源|国県支出金",
+    },
+  } satisfies SourceEntry)),
+  // 大竹市 R4: 予算書は総括表のグリフが重なって読めないので「令和４年度当初予算の概要」の「Ⅱ 一般会計当初予算の概要」を使う。
+  //   歳入は物理 p.5（印字 ‐4‐）の右半分、歳出は p.6（印字 ‐5‐）の左半分（右半分は性質別）⇒ CropX。千円。列は [4年度, 構成比, 3年度, 増減額, 増減率]。
+  //   歳入に番号なしの廃止款「自動車取得税交付金」（0／1）。当年度合計 15,176,832 は予算書第１条の総額と、前年度合計 15,563,577 は R3 予算書第１条と一致 ⇒ 当初。
+  {
+    id: "otake-yosan-gaiyou-r4",
+    title: "令和4年度 大竹市当初予算の概要（一般会計 歳入予算・歳出予算（目的別内訳））",
+    publisher: "大竹市",
+    url: "https://www.city.otake.hiroshima.jp/material/files/group/3/R4yosangaiyoh.pdf",
+    landingPage: "https://www.city.otake.hiroshima.jp/soshiki/somu/kikakuzaisei/gyomu/14/1477026271907.html",
+    kind: "pdf",
+    fiscalYear: "R4",
+    scope: "大竹市（一般会計・団体コード342114）",
+    license: "Copyright (c) 2016 Otake City. All rights reserved.",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 5, expenditurePage: 6,
+      revenueHeading: "歳入予算(一般会計)", expenditureHeading: "(一般会計)（目的別内訳）",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      revenueCropX: { from: 425, to: 842 }, expenditureCropX: { from: 0, to: 415 },
+    },
+  },
   // ---- 第125巡ここまで ----
 ];
 
