@@ -581,6 +581,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "452084": "saito",
   "422070": "hirado",
   "412104": "kanzaki", // 佐賀県神埼市（兵庫県神崎郡・千葉県神崎町とは別）
+  // 第131巡（2026-12-03・§13-149）
+  "473481": "yonabaru",
+  "422088": "matsuura",
+  "442097": "bungotakada",
+  "442089": "taketa",
+  "414255": "shiroishi-saga", // ⚠ 宮城県白石市 042064 が "shiroishi-miyagi"
+  "384020": "tobe",
+  "432059": "minamata",
   // 第126巡（2026-12-03・§13-144）
   "422126": "saikai",
   "462241": "isa",
@@ -748,7 +756,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "343048": "kaita",
   "404471": "chikuzen",
   "093017": "kaminokawa",
-  "042064": "shiroishi-miyagi", // ⚠ 佐賀県白石町 414255 とは別団体（白石町は未収録）
+  "042064": "shiroishi-miyagi", // ⚠ 佐賀県白石町 414255（"shiroishi-saga"）とは別団体
   "113859": "kamisato",
   "083020": "ibarakimachi", // ⚠ 大阪府茨木市 272116 とは別団体
   "283819": "inami-hyogo", // ⚠ 和歌山県印南町 303909 とは別団体（印南町は未収録）
