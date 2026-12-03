@@ -4076,6 +4076,48 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r3", "r2"] as const).map((fy) => ({
       srcId: `agui-yosansho-${fy}`, muniCode: "234419", muniName: "阿久比町", prefName: "愛知県", isPref: false,
     })),
+    // ---- 第120巡（2026-12-03・§13-138） ----
+    // 相生市は当初予算編成概要（R5〜R2 はスキャン画像）
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `aioi-yosan-gaiyou-${fy}`, muniCode: "282081", muniName: "相生市", prefName: "兵庫県", isPref: false,
+    })),
+    // 五條市は予算に関する説明書（R3・R2 は概要だけで歳入が集約）
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `gojo-yosan-setsumeisho-${fy}`, muniCode: "292079", muniName: "五條市", prefName: "奈良県", isPref: false,
+    })),
+    // 宇陀市は R7 が議会修正で原案しか無く未収録。R6 骨格・R2 は否決後の6月の本予算
+    ...(["r8", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `uda-yosansho-${fy}`, muniCode: "292125", muniName: "宇陀市", prefName: "奈良県", isPref: false,
+    })),
+    // 新宮市（和歌山）は予算書の掲載が R6 から
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `shingu-wakayama-yosansho-${fy}`, muniCode: "302074", muniName: "新宮市", prefName: "和歌山県", isPref: false,
+    })),
+    // 東かがわ市は R8 が初めて公表された予算書（R7 以前の概要はパーサ未対応）
+    ...(["r8"] as const).map((fy) => ({
+      srcId: `higashikagawa-yosansho-${fy}`, muniCode: "372072", muniName: "東かがわ市", prefName: "香川県", isPref: false,
+    })),
+    // 三木町（香川）は1ページの一般会計歳入歳出予算（左右の切り出し）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `miki-kagawa-yosan-${fy}`, muniCode: "373419", muniName: "三木町", prefName: "香川県", isPref: false,
+    })),
+    // 美馬市は予算（等）の概要の総括表。R2 骨格 ⇒ R2・R3 に prevNote
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `mima-yosan-gaiyou-${fy}`, muniCode: "362077", muniName: "美馬市", prefName: "徳島県", isPref: false,
+    })),
+    // 安芸高田市は当初予算資料。R2 骨格・R3 の前年度列は肉付け後・R4〜R6 は議会修正後の版
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `akitakata-yosan-shiryou-${fy}`, muniCode: "342149", muniName: "安芸高田市", prefName: "広島県", isPref: false,
+    })),
+    // 高梁市は予算書（R5〜R2 は総括の款名がアウトライン）
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `takahashi-yosansho-${fy}`, muniCode: "332097", muniName: "高梁市", prefName: "岡山県", isPref: false,
+    })),
+    // 新見市は予算書の総括
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `niimi-yosansho-${fy}`, muniCode: "332101", muniName: "新見市", prefName: "岡山県", isPref: false,
+    })),
+    // ---- 第120巡ここまで ----
     // ---- 第110巡（2026-11-26・§13-127） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `isumi-yosan-gaiyou-${fy}`, muniCode: "122386", muniName: "いすみ市", prefName: "千葉県", isPref: false,
