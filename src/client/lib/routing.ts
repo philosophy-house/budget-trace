@@ -730,6 +730,8 @@ const MUNI_SLUGS: Record<string, string> = {
   "302058": "gobo",
   "282227": "yabu",
   "322075": "gotsu",
+  "393860": "ino",
+  "253839": "hino-shiga", // ⚠ 東京都日野市 132128 が "hino"・鳥取県日野町 314021 とは別団体
   "083411": "tokaimura", // ⚠ 愛知県東海市 232220 が "tokai"
   "162043": "uozu",
   "406210": "kanda",

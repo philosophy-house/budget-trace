@@ -51222,5 +51222,197 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20210611/20210611024144/https://www.town.kumano.hiroshima.jp/www/contents/1584082013166/index.html",
     "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
+  },
+  "/sources/aisho-yosangaiyo-r8/r08_toushoyosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aisho.shiga.jp/soshiki/keiei/4/11/yosan/14956.html",
+    "license": "愛荘町が運営するホームページ（以下、「ホームページ」という）に掲載されている個々の情報（文字、写真、イラスト等）は愛荘町（以下、「当町」）著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されます。ホームページの内容の全部または一部については、適宜の方法で出所を明示することにより、私的使用または引用等著作権法上認められた行為として、引用、転載、複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。ホームページの内容の全部または一部について、当町に無断で改変を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/aisho-yosangaiyo-r7/reiwa7nendotousyoyosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aisho.shiga.jp/soshiki/keiei/4/11/yosan/13527.html",
+    "license": "愛荘町が運営するホームページ（以下、「ホームページ」という）に掲載されている個々の情報（文字、写真、イラスト等）は愛荘町（以下、「当町」）著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されます。ホームページの内容の全部または一部については、適宜の方法で出所を明示することにより、私的使用または引用等著作権法上認められた行為として、引用、転載、複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。ホームページの内容の全部または一部について、当町に無断で改変を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/aisho-yosangaiyo-r6/reiwa6nendotousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aisho.shiga.jp/soshiki/keiei/4/11/yosan/11502.html",
+    "license": "愛荘町が運営するホームページ（以下、「ホームページ」という）に掲載されている個々の情報（文字、写真、イラスト等）は愛荘町（以下、「当町」）著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されます。ホームページの内容の全部または一部については、適宜の方法で出所を明示することにより、私的使用または引用等著作権法上認められた行為として、引用、転載、複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。ホームページの内容の全部または一部について、当町に無断で改変を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/aisho-yosangaiyo-r5/r5tousyoyosanngaiyou1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aisho.shiga.jp/soshiki/keiei/4/11/yosan/10132.html",
+    "license": "愛荘町が運営するホームページ（以下、「ホームページ」という）に掲載されている個々の情報（文字、写真、イラスト等）は愛荘町（以下、「当町」）著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されます。ホームページの内容の全部または一部については、適宜の方法で出所を明示することにより、私的使用または引用等著作権法上認められた行為として、引用、転載、複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。ホームページの内容の全部または一部について、当町に無断で改変を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/mine-yosan-gaiyou-r8/R8yosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www2.city.mine.lg.jp/material/files/group/62/R8yosangaiyou.pdf",
+    "license": "Copyright (c) 2020 Mine City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mine-yosan-gaiyou-r7/R7yosannnogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www2.city.mine.lg.jp/material/files/group/62/R7yosannnogaiyou.pdf",
+    "license": "Copyright (c) 2020 Mine City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mine-yosan-gaiyou-r6/r6yosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www2.city.mine.lg.jp/material/files/group/62/r6yosangaiyou.pdf",
+    "license": "Copyright (c) 2020 Mine City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mine-yosan-gaiyou-r5/R5yosanngaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www2.city.mine.lg.jp/material/files/group/62/R5yosanngaiyou.pdf",
+    "license": "Copyright (c) 2020 Mine City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mine-yosan-gaiyou-r4/R4yosangaiyou5.pdf": {
+    "mode": "origin",
+    "href": "https://www2.city.mine.lg.jp/material/files/group/62/R4yosangaiyou5.pdf",
+    "license": "Copyright (c) 2020 Mine City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mine-yosan-gaiyou-r3/R3yosangaiyou2.pdf": {
+    "mode": "origin",
+    "href": "https://www2.city.mine.lg.jp/material/files/group/3/R3yosangaiyou2.pdf",
+    "license": "Copyright (c) 2020 Mine City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mine-yosan-gaiyou-r2/R2yosangaiyou2.pdf": {
+    "mode": "origin",
+    "href": "https://www2.city.mine.lg.jp/material/files/group/3/R2yosangaiyou2.pdf",
+    "license": "Copyright (c) 2020 Mine City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/gobo-yosan-gaiyou-r8/R8_yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gobo.lg.jp/sosiki/somu/zaisei/tanto/zaisei/yosansyo/8725.html",
+    "license": "当サイトに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として御坊市に帰属し、国際条約・法律等によって保護されています(一部の画像等の著作権は、原著作者が所有しています)。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、御坊市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/gobo-yosan-gaiyou-r7/r7_tousyoyosanngaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gobo.lg.jp/sosiki/somu/zaisei/tanto/zaisei/yosansyo/8296.html",
+    "license": "当サイトに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として御坊市に帰属し、国際条約・法律等によって保護されています(一部の画像等の著作権は、原著作者が所有しています)。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、御坊市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/gobo-yosan-gaiyou-r6/R6yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gobo.lg.jp/sosiki/somu/zaisei/tanto/zaisei/yosansyo/4998.html",
+    "license": "当サイトに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として御坊市に帰属し、国際条約・法律等によって保護されています(一部の画像等の著作権は、原著作者が所有しています)。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、御坊市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/gobo-yosan-gaiyou-r5/R5_yosangaiyo1.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gobo.lg.jp/sosiki/somu/zaisei/tanto/zaisei/yosansyo/1676940482331.html",
+    "license": "当サイトに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として御坊市に帰属し、国際条約・法律等によって保護されています(一部の画像等の著作権は、原著作者が所有しています)。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、御坊市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/gobo-yosan-gaiyou-r4/R4_yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gobo.lg.jp/sosiki/somu/zaisei/tanto/zaisei/yosansyo/1644909041998.html",
+    "license": "当サイトに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として御坊市に帰属し、国際条約・法律等によって保護されています(一部の画像等の著作権は、原著作者が所有しています)。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、御坊市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/gobo-yosan-gaiyou-r3/R3_yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gobo.lg.jp/sosiki/somu/zaisei/tanto/zaisei/yosansyo/1615967570112.html",
+    "license": "当サイトに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として御坊市に帰属し、国際条約・法律等によって保護されています(一部の画像等の著作権は、原著作者が所有しています)。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、御坊市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/gobo-yosan-gaiyou-r2/R2_yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gobo.lg.jp/sosiki/somu/zaisei/tanto/zaisei/yosansyo/1616034760162.html",
+    "license": "当サイトに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として御坊市に帰属し、国際条約・法律等によって保護されています(一部の画像等の著作権は、原著作者が所有しています)。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、御坊市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yabu-yosansho-r8/R8ippankaikeiYosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yabu.hyogo.jp/soshiki/kikakusomu/somuzaisei/2/4/13608.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は養父市に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/yabu-yosansho-r7/R7ippankaikeiYosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yabu.hyogo.jp/soshiki/kikakusomu/somuzaisei/2/4/12430.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は養父市に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/yabu-yosansho-r6/R6ippankaikeiYosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yabu.hyogo.jp/soshiki/kikakusomu/somuzaisei/2/4/11427.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は養父市に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/yabu-yosansho-r5/R5ippankaikeiYosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yabu.hyogo.jp/soshiki/kikakusomu/somuzaisei/2/4/10380.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は養父市に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/yabu-yosansho-r4/R4ippankaikeiYosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yabu.hyogo.jp/soshiki/kikakusomu/somuzaisei/2/4/9263.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は養父市に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/yabu-yosansho-r3/R3ippankaikeiyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yabu.hyogo.jp/soshiki/kikakusomu/somuzaisei/2/4/8028.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は養父市に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/yabu-yosansho-r2/R2ippankaikeiyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yabu.hyogo.jp/soshiki/kikakusomu/somuzaisei/2/4/6310.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は養父市に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/gotsu-yosan-aramashi-r8/20659.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/20659.pdf",
+    "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
+    "target": "file"
+  },
+  "/sources/gotsu-yosan-aramashi-r7/20586.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/20586.pdf",
+    "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
+    "target": "file"
+  },
+  "/sources/gotsu-yosan-aramashi-r6/16303.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/16303.pdf",
+    "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
+    "target": "file"
+  },
+  "/sources/gotsu-yosan-aramashi-r5/16281.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/16281.pdf",
+    "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
+    "target": "file"
+  },
+  "/sources/gotsu-yosan-aramashi-r4/12883.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/12883.pdf",
+    "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
+    "target": "file"
+  },
+  "/sources/gotsu-yosan-aramashi-r3/11231.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/11231.pdf",
+    "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
+    "target": "file"
+  },
+  "/sources/gotsu-yosan-aramashi-r2/9001.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/9001.pdf",
+    "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
+    "target": "file"
   }
 };

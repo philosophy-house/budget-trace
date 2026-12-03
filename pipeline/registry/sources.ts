@@ -66932,6 +66932,103 @@ export const SOURCES: SourceEntry[] = [
       ...(prevNote ? { prevNote } : {}),
     },
   } satisfies SourceEntry)),
+  // いの町（高知県吾川郡・団体コード 393860 ＝ 総務省 R6.json から実引き。町のオープンデータ一覧 CSV の「039386」は別物）。
+  //   「いの町一般会計予算」（予算書）の「歳入歳出予算事項別明細書 1.総括」。千円。歳入21款（物理 p.13〜14 にまたがる）・歳出13款（p.15）。印字 1〜3。
+  //   ⚠ 歳出の財源内訳の表頭が款1 に付く（「一般財源国庫支出金県支出金地方債その他議会費」のまま Σ差0）⇒ expenditureHeaderExtra。
+  //   前年度列は当初（R8↔R7・R7↔R6・R6↔R5 で34款全一致・財政事情 R8.6〜R6.6 の「当初予算の概況」の総額とも一致）。「骨格」「肉付」0件。
+  //   ⚠ R4〜R2 は予算書がウェブに無い（掲載は R5 から）⇒ unrecordable.ts。財政事情の公表（6月版）にも款別＋前年度の表があるが R6.6 からで単位が円
+  //     （kofu-yosansho の unit に円が無く、Σ差0 のまま1000倍で静かに通る）⇒ 使わない。
+  // ライセンス: ⚠ 割れている。サイトに著作権・利用条件のページは無く、フッター「© INO TOWN All Rights Reserved」だけ。
+  //   一方「いの町オープンデータ利用規約」（PDF・R2.12.1 制定）は本文で適用範囲を「http://www.town.ino.kochi.jp/以下のウェブページ」とし CC BY を掲げるが、
+  //   規約を載せた HTML はオープンデータに絞った言い方で、オープンデータ一覧の7件に予算・財政は無い。
+  //   ⇒ open の誤りだけ取り返しがつかないので、フッターの原文を license-no-grant.ts に載せて要許可へ倒す（open とするかは人の判断待ち・§13-148）。
+  //   リンクの条項は無い ⇒ `noDeepLink` は立てない。
+  ...([
+    ["R8", "post18546_1", "15266"],
+    ["R7", "post16179_1", "13609"],
+    ["R6", "post13896_1", "12027"],
+    ["R5", "post12058_1", "10718"],
+  ] as const).map(([fy, file, page]) => ({
+    id: `ino-kochi-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 いの町一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "いの町",
+    url: `https://www.town.ino.kochi.jp/pdf/${file}.pdf`,
+    landingPage: `https://www.town.ino.kochi.jp/chosei/choseikeikaku/${page}/`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "いの町（一般会計・団体コード393860）",
+    license: "© INO TOWN All Rights Reserved",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: 13, to: 14 }, expenditurePage: 15,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      expenditureHeaderExtra: "一般財|国庫支出金",
+    },
+  } satisfies SourceEntry)),
+  // 日野町（滋賀県蒲生郡・団体コード 253839 ＝ 総務省 R6.json から実引き）— 鳥取県日野郡日野町（314021）・東京都日野市とは別団体。
+  //   「令和N年度当初予算の概要」（表紙「（未定稿）」＝議決前の案。翌年度の前年度列と全款一致）。千円。歳入22款・歳出13款。
+  //   ⚠ 表の型が2系統: R8・R7 は巻末の「各会計予算計数資料」の一般会計予算【歳入】【歳出】（R8 p.25/26・R7 p.27/28）。
+  //     列は [当年度当初(A), 一般財源, 前年度当初(B), 一般財源, 前年度3月補正後現計(C), 増減…] ⇒ 前年度は (B)＝添字2。
+  //     ⚠ HeaderExtra が無いと款1 が「左のうち左のうち後現計額町税」・款3 が「内訳利子割交付金」で Σ差0 のまま通る（縦書きの「内／訳」とヘッダ行の混入）。
+  //     R7 は内数の行「うち臨時財政対策債」も落とす（無いと前年度Σが +28,000 ずれる）。
+  //   R6〜R3 は計数資料が無く、本文「４．一般会計歳入・歳出概要」の表（款番号なし・[当年度, 構成比, 前年度, 構成比, 増減額, 伸び率]）。
+  //     歳入の款名に自主財源の印「※」⇒ kanNameSuffixStrip。歳出表は R5〜R3 が字間空白入りで -layout だと数字が割れる ⇒ 歳出だけ raw。
+  //     raw では表の前に説明文が来るので説明文の行を語彙（、。円万％）で落とす ⚠ 語彙頼みで脆い（偵察で R7 の概要表に当てると破れた）。新しい年度に流用しない。
+  //   ⚠ 起債の款名は R8・R7 が「町債」（計数資料）、R6〜R3 が「地方債」（概要表）— どちらも原典の印字。
+  //   前年度列は当初（R8↔R7〜R4↔R3 の5組で全款一致）。R7 の「当初補正予算（第1号）」9,235千円は R8 の前年度列に入っていない（10,650,000）。
+  //   「骨格」「肉付」0件。議会修正の記述なし。R2・R1 は年度ページが無い（予算カテゴリは H24〜H30・R3〜R8）⇒ 理由が特定できないので unrecordable には書かない。
+  // ライセンス: 「著作権・セキュリティ」（/site_policy/0000000004.html）は権利の所在だけで許諾の述語が無い（豊田・富山と同型）⇒ license-no-grant.ts で要許可。
+  //   オープンデータは BODIK のカタログ（59件）に限る規約で、予算・財政は0件。リンク「日野町ホームページへのリンクは自由です。ただし、…フレーム内の表示はご遠慮ください。」
+  //   ＝原則フリー（フレーム埋め込みのみ禁止）⇒ `noDeepLink` は立てない。
+  ...([
+    ["R8", "0000008/8534/R8gaiyou.pdf", "0000008534", 25],
+    ["R7", "0000008/8184/R7.gaiyou.pdf", "0000008184", 27],
+  ] as const).map(([fy, path, page, rp]) => ({
+    id: `hino-shiga-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 日野町当初予算の概要（各会計予算計数資料 一般会計予算 歳入・歳出）`,
+    publisher: "日野町",
+    url: `https://www.town.shiga-hino.lg.jp/cmsfiles/contents/${path}`,
+    landingPage: `https://www.town.shiga-hino.lg.jp/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "日野町（一般会計・団体コード253839）",
+    license: "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "歳 入", expenditureHeading: "歳 出",
+      expenditureTotalLabel: "歳出合計（目的別）",
+      amountIntIndex: 0, prevIntIndex: 2,
+      revenueHeaderExtra: "左のうち|^内$|^訳$|うち臨時財政対策債",
+      expenditureHeaderExtra: "左のうち",
+    },
+  } satisfies SourceEntry)),
+  ...([
+    ["R6", "0000007/7289/2.R6gaiyou.pdf", "0000007289", 5, 8, "layout"],
+    ["R5", "0000006/6959/R5giunsiri.pdf", "0000006959", 5, 8, "raw"],
+    ["R4", "0000006/6277/R4.tousho.gaiyou.pdf", "0000006277", 4, 7, "raw"],
+    ["R3", "0000005/5559/R3yosannnogaiyou.pdf", "0000005559", 4, 7, "raw"],
+  ] as const).map(([fy, path, page, rp, ep, ts]) => ({
+    id: `hino-shiga-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 日野町当初予算${fy === "R6" ? "" : "案"}の概要（一般会計歳入・歳出概要）`,
+    publisher: "日野町",
+    url: `https://www.town.shiga-hino.lg.jp/cmsfiles/contents/${path}`,
+    landingPage: `https://www.town.shiga-hino.lg.jp/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "日野町（一般会計・団体コード253839）",
+    license: "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: ep,
+      revenueHeading: "一般会計歳入概要", expenditureHeading: "一般会計歳出概要",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      kanNoless: true, kanNolessUpperOnly: true,
+      kanNameSuffixStrip: { revenue: "※$" },
+      expenditureHeaderExtra: ts === "raw" ? "^目的別|、|。|円|万|％" : "^目的別",
+      ...(ts === "raw" ? { textSource: { expenditure: "raw" as const } } : {}),
+    },
+  } satisfies SourceEntry)),
   // ---- 第130巡ここまで ----
 ];
 

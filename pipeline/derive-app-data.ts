@@ -4874,6 +4874,14 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `gotsu-yosan-aramashi-${fy}`, muniCode: "322075", muniName: "江津市", prefName: "島根県", isPref: false,
     })),
+    // いの町は予算書の総括（R8〜R5・予算書の掲載は R5 から）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `ino-kochi-yosansho-${fy}`, muniCode: "393860", muniName: "いの町", prefName: "高知県", isPref: false,
+    })),
+    // 日野町（滋賀）は当初予算の概要（R8・R7 は計数資料、R6〜R3 は概要表）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `hino-shiga-yosan-gaiyou-${fy}`, muniCode: "253839", muniName: "日野町", prefName: "滋賀県", isPref: false,
+    })),
     // ---- 第130巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
