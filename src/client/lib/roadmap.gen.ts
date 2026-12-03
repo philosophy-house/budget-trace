@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 942,
+  "budgetCount": 950,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6573,
-  "fileCount": 9278,
-  "archivedCount": 4900,
+  "sourceCount": 6613,
+  "fileCount": 9318,
+  "archivedCount": 4902,
   "licenseOpen": 151,
-  "licensePermission": 6325,
+  "licensePermission": 6365,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1019,6 +1019,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "美郷町",
+      "code": "054348",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "鶴岡市",
       "code": "062031",
       "years": 7,
@@ -1357,6 +1363,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "毛呂山町",
       "code": "113263",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "嵐山町",
+      "code": "113425",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3569,6 +3581,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "大井町",
+      "code": "143626",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
+    },
+    {
       "name": "長岡市",
       "code": "152021",
       "years": 6,
@@ -3983,10 +4001,22 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "多久市",
+      "code": "412040",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "嬉野市",
       "code": "412091",
       "years": 6,
       "range": "R2〜R7（6年度）"
+    },
+    {
+      "name": "基山町",
+      "code": "413411",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
     },
     {
       "name": "有田町",
@@ -4805,6 +4835,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（4年度）"
     },
     {
+      "name": "美幌町",
+      "code": "015431",
+      "years": 3,
+      "range": "R3〜R8（3年度）"
+    },
+    {
+      "name": "七ケ浜町",
+      "code": "044041",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "利府町",
       "code": "044067",
       "years": 3,
@@ -5085,6 +5127,12 @@ export const ROADMAP_PROGRESS = {
       "code": "112143",
       "years": 2,
       "range": "R6〜R8（2年度）"
+    },
+    {
+      "name": "吉見町",
+      "code": "113476",
+      "years": 2,
+      "range": "R5〜R8（2年度）"
     },
     {
       "name": "宮代町",
