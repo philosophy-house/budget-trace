@@ -773,6 +773,16 @@ const MUNI_SLUGS: Record<string, string> = {
   "052159": "semboku",
   "062090": "nagai",
   "032140": "hachimantai",
+  // 第127巡（2026-12-03・§13-145）
+  "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本の美里町とは別団体
+  "012238": "nemuro",
+  "016926": "nakashibetsu",
+  "052141": "nikaho",
+  "063819": "takahata",
+  "044458": "kami-miyagi", // ⚠ 香美市 392120 が "kami-kochi"・兵庫県香美町 285854 とは別団体
+  "074616": "nishigo",
+  "012190": "mombetsu",
+  "016101": "shinhidaka",
   // 第114巡
   "343048": "kaita",
   "404471": "chikuzen",
