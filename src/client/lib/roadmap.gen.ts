@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 794,
+  "budgetCount": 795,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 5788,
-  "fileCount": 8475,
-  "archivedCount": 4600,
+  "sourceCount": 5792,
+  "fileCount": 8479,
+  "archivedCount": 4603,
   "licenseOpen": 150,
-  "licensePermission": 5541,
+  "licensePermission": 5545,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4063,6 +4063,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "大川市",
       "code": "402125",
+      "years": 4,
+      "range": "R3〜R8（4年度）"
+    },
+    {
+      "name": "水巻町",
+      "code": "403822",
       "years": 4,
       "range": "R3〜R8（4年度）"
     },

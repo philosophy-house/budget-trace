@@ -34267,6 +34267,30 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright(c)2021 Tsushima city. All Rights Reserved.",
     "target": "file"
   },
+  "/sources/mizumaki-tosho-yosan-r8/1.R7yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/1.R7yosan.pdf",
+    "license": "このページは水巻町のオフィシャルホームページになります。著作権は水巻町に属し、法律で認められた場合を除き、このウェブサイトに掲載の記事・写真・図表などの無断転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/mizumaki-tosho-yosan-r7/1.R7yosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20250608/20250607104041id_/https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/1.R7yosan.pdf",
+    "license": "このページは水巻町のオフィシャルホームページになります。著作権は水巻町に属し、法律で認められた場合を除き、このウェブサイトに掲載の記事・写真・図表などの無断転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/mizumaki-tosho-yosan-r6/1.R6yosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240607/20240607030947id_/https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/1.R6yosan.pdf",
+    "license": "このページは水巻町のオフィシャルホームページになります。著作権は水巻町に属し、法律で認められた場合を除き、このウェブサイトに掲載の記事・写真・図表などの無断転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/mizumaki-tosho-yosan-r3/ippannkaikeitousho.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210613/20210612084757id_/https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/ippannkaikeitousho.pdf",
+    "license": "このページは水巻町のオフィシャルホームページになります。著作権は水巻町に属し、法律で認められた場合を除き、このウェブサイトに掲載の記事・写真・図表などの無断転載を禁止します。",
+    "target": "file"
+  },
   "/sources/sumoto-yosan-gaiyo-r8/20310.pdf": {
     "mode": "origin",
     "href": "https://www.city.sumoto.lg.jp/uploaded/attachment/20310.pdf",

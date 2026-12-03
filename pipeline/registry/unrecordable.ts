@@ -4079,4 +4079,21 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.tsushima.nagasaki.jp/gyousei/soshiki/gikaijimukyoku/gikai/gian-shingikekka/index.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-139",
   },
+  {
+    // 水巻町（403822）R5・R4。予算ページは最新年度だけを載せ、WARP の捕捉（R5＝2023-06 の R4ippannkaikei.pdf・R4＝2022-06 の同名）しか無い。
+    //   R5 は ToUnicode が Latin-1 帯へ写り、別々の字が同じ字に潰れる（decodeGarble でも throw）。R4 は ToUnicode CMap に 0〜9 のエントリが無く、金額・款番号が全部消える。
+    code: "403822", name: "水巻町", dataset: "budget", fiscalYears: ["R5", "R4"],
+    categories: ["broken-text-layer"],
+    reason: "当初予算の資料（A4 1枚）は残っているが、文字の情報が壊れている（令和5年度は款名の漢字が別の字に化け、令和4年度は数字が抜け落ちている）。予算書はウェブに無い。",
+    url: "https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/20210526152510.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-139",
+  },
+  {
+    // 水巻町（403822）R2。旧 CMS の HTML の表（WARP 2020-09 の /gyosei/kaikei/kik_01a.html）だけで PDF は無い。款別の当年度・前年度は揃っていて、R3 の前年度列と全款一致する。
+    code: "403822", name: "水巻町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "当初予算の款別の表はウェブページ（HTML）の表として載っていて原典は健全だが、こちらの抽出処理が HTML の表に対応していない。",
+    url: "https://warp.ndl.go.jp/20200912/20200911195954/https://www.town.mizumaki.lg.jp/gyosei/kaikei/kik_01a.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-139",
+  },
 ];
