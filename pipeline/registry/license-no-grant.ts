@@ -158,6 +158,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "名寄市", license: "© 2009 Nayoro city. All rights reserved." },
   // 二戸市は PDL1.0 の「重要情報」1.4 が .pdf を適用外にする（平川・日出町と同じ型）
   { who: "二戸市", license: "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf" },
+  // 第131巡（2026-12-03・docs/data-sources.md §13-149）: 豊後高田は権利の所在だけ（国東と同じ型）
+  { who: "豊後高田市", license: "豊後高田市公式ホームページ（https://www.city.bungotakada.oita.jp/　以下、「当サイト」とします）から発信するコンテンツの著作権は豊後高田市に帰属します。" },
+  // 竹田市はサイトポリシーに著作権・リンクの条項が無くフッターだけ（豊前・中城村と同じ型）
+  { who: "竹田市", license: "Copyright (c) 2021 Taketa city. All Rights Reserved." },
   // 第132巡（2026-12-03・docs/data-sources.md §13-150）: 開成町は著作権・利用規約のページが無くフッターだけ、
   //   留萌市は「著作権者の事前の許諾無しに…できません」で許諾制だが「許諾無しに」が判定の語彙に当たらない
   { who: "開成町", license: "© 2025 Kaisei Town All Right Reserved." },
