@@ -186,4 +186,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第125巡: 大竹市は著作権・利用条件の条項がサイトに無く、フッターだけ（サイトポリシーはリンクと免責だけ）
   { who: "大竹市", license: "Copyright (c) 2016 Otake City. All rights reserved." },
   { who: "香美市", license: "「香美市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として香美市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
+  // 第134巡（2026-12-03・docs/data-sources.md §13-152）: 須崎市・さつま町は著作権・利用条件の条項がサイトに無く、フッターだけ（須崎のリンクのページはリンクの条項だけ）
+  { who: "須崎市", license: "Copyright （C） Susaki City All Rights Reserved" },
+  { who: "さつま町", license: "Copyright (C) Satsuma Town Allright Reserved." },
 ];
