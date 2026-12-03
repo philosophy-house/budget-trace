@@ -50682,5 +50682,185 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.oguchi.lg.jp/2383.htm",
     "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
     "target": "page"
+  },
+  "/sources/kitajima-yosan-gaiyou-r8/R8当初予算.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitajima.lg.jp/fs/6/3/1/6/1/3/_/R8%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97.pdf",
+    "license": "北島町ホームページに掲載されているコンテンツについて、「私的使用のための複製」「引用」など著作権法上認められた場合を除き、北島町の許可なく複製・転用・販売することはできません。",
+    "target": "file"
+  },
+  "/sources/kitajima-yosan-gaiyou-r7/R7当初予算.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitajima.lg.jp/fs/5/9/7/5/8/2/_/R7%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97.pdf",
+    "license": "北島町ホームページに掲載されているコンテンツについて、「私的使用のための複製」「引用」など著作権法上認められた場合を除き、北島町の許可なく複製・転用・販売することはできません。",
+    "target": "file"
+  },
+  "/sources/kitajima-yosan-gaiyou-r6/R6当初予算HP掲載.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitajima.lg.jp/fs/5/6/4/4/2/8/_/R6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97HP%E6%8E%B2%E8%BC%89.pdf",
+    "license": "北島町ホームページに掲載されているコンテンツについて、「私的使用のための複製」「引用」など著作権法上認められた場合を除き、北島町の許可なく複製・転用・販売することはできません。",
+    "target": "file"
+  },
+  "/sources/kitajima-yosan-gaiyou-r5/R5当初予算HP掲載.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitajima.lg.jp/fs/5/3/0/8/8/6/_/R5%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97HP%E6%8E%B2%E8%BC%89.pdf",
+    "license": "北島町ホームページに掲載されているコンテンツについて、「私的使用のための複製」「引用」など著作権法上認められた場合を除き、北島町の許可なく複製・転用・販売することはできません。",
+    "target": "file"
+  },
+  "/sources/kitajima-yosan-gaiyou-r4/R4____HP__.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitajima.lg.jp/fs/4/9/5/7/3/6/_/R4____HP__.pdf",
+    "license": "北島町ホームページに掲載されているコンテンツについて、「私的使用のための複製」「引用」など著作権法上認められた場合を除き、北島町の許可なく複製・転用・販売することはできません。",
+    "target": "file"
+  },
+  "/sources/kitajima-yosan-gaiyou-r3/R3_____HP___.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitajima.lg.jp/fs/4/2/1/2/4/4/_/R3_____HP___.pdf",
+    "license": "北島町ホームページに掲載されているコンテンツについて、「私的使用のための複製」「引用」など著作権法上認められた場合を除き、北島町の許可なく複製・転用・販売することはできません。",
+    "target": "file"
+  },
+  "/sources/kitajima-yosan-gaiyou-r2/R2____.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitajima.lg.jp/fs/4/2/1/2/4/3/_/R2____.pdf",
+    "license": "北島町ホームページに掲載されているコンテンツについて、「私的使用のための複製」「引用」など著作権法上認められた場合を除き、北島町の許可なく複製・転用・販売することはできません。",
+    "target": "file"
+  },
+  "/sources/ayagawa-yosansho-r8/R8tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ayagawa.lg.jp/docs/2011070500015/",
+    "license": "綾川町ホームページで提供するすべての情報（文章・画像・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、綾川町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/takehara-yosansho-r8/R8tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takehara.lg.jp/material/files/group/4/R8tousho.pdf",
+    "license": "当サイトに掲載されている情報は原則として竹原市に帰属します。また、一部の画像等の著作権は、原著作者が所有します。当サイト上の情報を、許可なく複製・無断使用・転載・販売・改変・印刷配布する行為等、私的利用の範囲や、引用など著作権法上認められる場合を除き、禁止します。",
+    "target": "file"
+  },
+  "/sources/takehara-yosansho-r7/7tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takehara.lg.jp/material/files/group/4/7tousho.pdf",
+    "license": "当サイトに掲載されている情報は原則として竹原市に帰属します。また、一部の画像等の著作権は、原著作者が所有します。当サイト上の情報を、許可なく複製・無断使用・転載・販売・改変・印刷配布する行為等、私的利用の範囲や、引用など著作権法上認められる場合を除き、禁止します。",
+    "target": "file"
+  },
+  "/sources/takehara-yosansho-r6/6tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takehara.lg.jp/material/files/group/4/6tousho.pdf",
+    "license": "当サイトに掲載されている情報は原則として竹原市に帰属します。また、一部の画像等の著作権は、原著作者が所有します。当サイト上の情報を、許可なく複製・無断使用・転載・販売・改変・印刷配布する行為等、私的利用の範囲や、引用など著作権法上認められる場合を除き、禁止します。",
+    "target": "file"
+  },
+  "/sources/takehara-yosansho-r5/05tousyoyosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takehara.lg.jp/material/files/group/4/05tousyoyosansho.pdf",
+    "license": "当サイトに掲載されている情報は原則として竹原市に帰属します。また、一部の画像等の著作権は、原著作者が所有します。当サイト上の情報を、許可なく複製・無断使用・転載・販売・改変・印刷配布する行為等、私的利用の範囲や、引用など著作権法上認められる場合を除き、禁止します。",
+    "target": "file"
+  },
+  "/sources/takehara-yosansho-r4/04tousyoyosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takehara.lg.jp/material/files/group/4/04tousyoyosansho.pdf",
+    "license": "当サイトに掲載されている情報は原則として竹原市に帰属します。また、一部の画像等の著作権は、原著作者が所有します。当サイト上の情報を、許可なく複製・無断使用・転載・販売・改変・印刷配布する行為等、私的利用の範囲や、引用など著作権法上認められる場合を除き、禁止します。",
+    "target": "file"
+  },
+  "/sources/takehara-yosansho-r3/03tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takehara.lg.jp/material/files/group/4/03tousyoyosan.pdf",
+    "license": "当サイトに掲載されている情報は原則として竹原市に帰属します。また、一部の画像等の著作権は、原著作者が所有します。当サイト上の情報を、許可なく複製・無断使用・転載・販売・改変・印刷配布する行為等、私的利用の範囲や、引用など著作権法上認められる場合を除き、禁止します。",
+    "target": "file"
+  },
+  "/sources/takehara-yosansho-r2/02tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takehara.lg.jp/material/files/group/4/02tousyoyosan.pdf",
+    "license": "当サイトに掲載されている情報は原則として竹原市に帰属します。また、一部の画像等の著作権は、原著作者が所有します。当サイト上の情報を、許可なく複製・無断使用・転載・販売・改変・印刷配布する行為等、私的利用の範囲や、引用など著作権法上認められる場合を除き、禁止します。",
+    "target": "file"
+  },
+  "/sources/kami-kochi-yosansho-r8/50198.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kami.lg.jp/soshiki/6/2026yosan-tosho.html",
+    "license": "「香美市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として香美市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kami-kochi-yosansho-r7/47164.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kami.lg.jp/soshiki/6/2025yosan-tosho.html",
+    "license": "「香美市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として香美市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/mimasaka-yosansho-r8/R8_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.mimasaka.lg.jp/material/files/group/7/R8_tousyo.pdf",
+    "license": "本サイト上のコンテンツは、美作市およびその他団体ならびに第三者が有する著作権により保護されております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用等を希望される方は、各ページに記載されている担当所属へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/mimasaka-yosansho-r7/R7_toushyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.mimasaka.lg.jp/material/files/group/7/R7_toushyo.pdf",
+    "license": "本サイト上のコンテンツは、美作市およびその他団体ならびに第三者が有する著作権により保護されております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用等を希望される方は、各ページに記載されている担当所属へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/mimasaka-yosansho-r6/tousyoyosannR06.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.mimasaka.lg.jp/material/files/group/7/tousyoyosannR06.pdf",
+    "license": "本サイト上のコンテンツは、美作市およびその他団体ならびに第三者が有する著作権により保護されております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用等を希望される方は、各ページに記載されている担当所属へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/otake-yosansho-r8/R8yosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.otake.hiroshima.jp/material/files/group/3/R8yosansho.pdf",
+    "license": "Copyright (c) 2016 Otake City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/otake-yosansho-r7/R7_toshoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.otake.hiroshima.jp/material/files/group/3/R7_toshoyosan.pdf",
+    "license": "Copyright (c) 2016 Otake City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/otake-yosansho-r6/R6yosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.otake.hiroshima.jp/material/files/group/3/R6yosansho.pdf",
+    "license": "Copyright (c) 2016 Otake City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/otake-yosan-gaiyou-r4/R4yosangaiyoh.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.otake.hiroshima.jp/material/files/group/3/R4yosangaiyoh.pdf",
+    "license": "Copyright (c) 2016 Otake City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kumano-hiroshima-yosansho-r7/R07tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumano.lg.jp/13/4/5/3/4159.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r6/R06tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumano.lg.jp/13/4/5/3/4161.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r5/R05toushoo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumano.lg.jp/13/4/5/3/4162.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r4/R4yosannsyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumano.lg.jp/13/4/5/3/4160.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r3/R3yosannsyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210611/20210611024144/https://www.town.kumano.hiroshima.jp/www/contents/1615185242599/index.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r2/R02yosansyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210611/20210611024144/https://www.town.kumano.hiroshima.jp/www/contents/1584082013166/index.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
   }
 };
