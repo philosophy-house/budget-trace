@@ -3,7 +3,7 @@
   "sourceId": "arita-saga-kanbetsu-r8",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-03T12:22:58.813Z",
+  "parsedAt": "2026-12-03T12:33:57.263Z",
   "unit": "thousandYen",
   "fiscalYear": "R8",
   "account": "一般会計",
@@ -12,6 +12,7 @@
   "prevRevenueTotal": 13390000,
   "prevExpenditureTotal": 13390000,
   "prevBasis": "当初",
+  "prevNote": "本年度（令和8年度）の当初予算は骨格予算（発行元の令和8年度予算のページに「今年度は「骨格予算」による編成を行っているため、政策的予算については計上されていないものがあります。」と明記）。前年度との比較は、この骨格予算と前年度の当初予算との比較になる。",
   "facts": [
     {
       "side": "revenue",

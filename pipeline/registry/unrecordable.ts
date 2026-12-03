@@ -4633,6 +4633,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   {
     // さつま町（463922）R4〜R2。R8〜R5 は予算書の総括で収録済み。
     //   R4 の予算書（r04-0tousyo.pdf）の総括ページは ToUnicode が欠けた化けで、decodeGarble の文字マップに無い漢字が多く throw する。
+    //   R4 の当初予算（案）の概要（r04-0tousyogaiyou.pdf）は歳出の費目別（p.8）には前年度列があるが、歳入は自主・依存財源の区分だけで款別の前年度列が無く、代わりにならない。
     //   R3（r03-0tousyo.pdf）の総括ページは文字が図形化されていてフォントもテキストも無い。R2 の予算書（旧サイト documents/r02-0tousyo.pdf）は現行サイトで 404、Wayback に写しが無い。
     code: "463922", name: "さつま町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
     categories: ["broken-text-layer", "no-material"],
@@ -4662,7 +4663,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 国富町（453820）R6〜R2。R8・R7 は予算書の総括で収録済み（予算書の公表は R7 から。2025-05 の財政情報の索引に予算書のページが無い）。
     //   R6 以前は「財政状況 予算と決算」（page000740）の1枚ものの「一般会計予算」だけで、款別の当年度額と構成比だけ（前年度の列が無い）。
     code: "453820", name: "国富町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
-    categories: ["format-mismatch"],
+    categories: ["no-material", "format-mismatch"],
     reason: "この年度の予算書が町のウェブサイトに掲載されていない。代わりの1枚ものの「一般会計予算」は款ごとの当年度の額と構成比だけで、前年度の額が無い。",
     url: "https://www.town.kunitomi.miyazaki.jp/main/administration/finance_info/",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-152",
