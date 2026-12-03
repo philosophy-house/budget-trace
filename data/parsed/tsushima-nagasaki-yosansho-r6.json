@@ -3,7 +3,7 @@
   "sourceId": "tsushima-nagasaki-yosansho-r6",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-03T07:13:39.132Z",
+  "parsedAt": "2026-12-03T07:24:02.066Z",
   "unit": "thousandYen",
   "fiscalYear": "R6",
   "account": "一般会計",
@@ -12,6 +12,7 @@
   "prevRevenueTotal": 32667000,
   "prevExpenditureTotal": 32667000,
   "prevBasis": "当初",
+  "prevNote": "本年度（令和6年度）の当初予算は骨格予算（「対馬市のしごと」令和6年度版に「令和6年度の一般会計当初予算は、編成時期が市長改選の時期であったため、骨格予算として編成されました」と明記）。前年度との比較は、この骨格予算と前年度の当初予算との比較になる。",
   "facts": [
     {
       "side": "revenue",
