@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 861,
+  "budgetCount": 870,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6135,
-  "fileCount": 8830,
-  "archivedCount": 4621,
+  "sourceCount": 6191,
+  "fileCount": 8890,
+  "archivedCount": 4626,
   "licenseOpen": 151,
-  "licensePermission": 5887,
+  "licensePermission": 5943,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -785,6 +785,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "名寄市",
+      "code": "012211",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "千歳市",
       "code": "012246",
       "years": 7,
@@ -845,6 +851,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "おいらせ町",
+      "code": "024121",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "宮古市",
       "code": "032026",
       "years": 7,
@@ -863,6 +875,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "遠野市",
+      "code": "032085",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "一関市",
       "code": "032093",
       "years": 7,
@@ -871,6 +889,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "釜石市",
       "code": "032115",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "二戸市",
+      "code": "032131",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -937,6 +961,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "大館市",
       "code": "052043",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "男鹿市",
+      "code": "052060",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3149,6 +3179,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "八幡平市",
+      "code": "032140",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "矢巾町",
       "code": "033227",
       "years": 6,
@@ -3797,6 +3833,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R7（5年度）"
     },
     {
+      "name": "幕別町",
+      "code": "016438",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
+    },
+    {
       "name": "弘前市",
       "code": "022021",
       "years": 5,
@@ -3831,6 +3873,18 @@ export const ROADMAP_PROGRESS = {
       "code": "052132",
       "years": 5,
       "range": "R3〜R8（5年度）"
+    },
+    {
+      "name": "仙北市",
+      "code": "052159",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
+    },
+    {
+      "name": "長井市",
+      "code": "062090",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
     },
     {
       "name": "東根市",
