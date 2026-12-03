@@ -4102,7 +4102,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   Wayback の CDX（/s004/*・PDF）にも R4 以前の当初予算書は無い（予算カードと財務書類だけ）。
     code: "105252", name: "邑楽町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
     categories: ["format-mismatch"],
-    reason: "当初予算の資料が「予算カード」だけで、款別の前年度の予算額の列が無い（伸び率だけ）。予算書はウェブにも保存サービスにも見当たらない。",
+    reason: "当初予算の資料が「予算カード」だけで、款別の前年度の予算額の列が無い（伸び率だけ）。予算書は町のウェブサイトにも Internet Archive（Wayback Machine）の保存にも見当たらない（国立国会図書館の保存は未確認）。",
     url: "https://www.town.ora.gunma.jp/s004/060/070/030/2017-0306-yosan.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-141",
   },
