@@ -4689,4 +4689,85 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
   },
   // ---- 第125巡ここまで ----
+  // ==== 第128巡（2026-12-03・docs §13-146）====
+  {
+    // 益子町（093424）R4。R8〜R5 は予算書の総括で収録済み。R4 の予算書（page003350）は Producer pdfpdfpdf.com のスキャン画像（CCITT 600dpi）で pdftotext の出力が0文字。
+    code: "093424", name: "益子町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.town.mashiko.lg.jp/page/dir003535.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
+  },
+  {
+    // 益子町（093424）R3・R2。当初予算書の一覧（dir003535）は R4〜R8 の5年度だけ。Wayback の CDX（dir003535・page000897・dir000040）は0件。WARP は未確認。
+    code: "093424", name: "益子町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書が町のウェブサイトに見当たらない（予算書の一覧は令和4年度から）。",
+    url: "https://www.town.mashiko.lg.jp/page/dir003535.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
+  },
+  {
+    // 八千代町（茨城・085219）R2。R8〜R3 は予算書の総括で収録済み。R2 の予算書（1583137517_doc_140_0.pdf）は MS-Mincho 系の CID フォントに ToUnicode が無く、
+    //   pdftotext -layout が全面文字化けで数字0件（pdffonts の uni=no）。年度ページ（page004587）のリンク先はこの1本だけ。
+    code: "085219", name: "八千代町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算書は文字の情報が壊れていて、金額を1つも読み取れない。",
+    url: "https://www.town.ibaraki-yachiyo.lg.jp/page/page004587.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
+  },
+  {
+    // 昭和町（山梨・193844）R2。R8〜R3 は予算書の総括で収録済み。R2 の年度ページ（/soshiki/4/1516.html）は総括表・事業概要・性質別分析表だけで、
+    //   予算書も款別の表も無い（R2 の款別は R3 予算書の前年度列にしか無い）。Wayback・WARP は未確認。
+    code: "193844", name: "昭和町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度のページに予算書も款別の資料も載っていない（総額の表と事業の概要、性質別の表だけ）。",
+    url: "https://www.town.showa.yamanashi.jp/soshiki/4/1516.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
+  },
+  {
+    // 飯山市（202134）R4〜R2。R8〜R5 は予算書の総括で収録済み。R4 以前の予算書（R4_toushoyosansho.pdf など）は 404。
+    //   「当初予算の概要」p.5 の歳出は議決の款と違う目的別13区分（労働費を商工費・教育費から切り出す。R8 は 7,673＋12,668＝20,341 で一致）で、
+    //   予算書の12款と混ぜると年度の境で労働費が出たり消えたりする。
+    code: "202134", name: "飯山市", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書が市のウェブサイトに見当たらない。代わりの「当初予算の概要」は、歳出を議決された款とは違う区分（労働費を商工費・教育費から切り出したもの）で示している。",
+    url: "https://www.city.iiyama.nagano.jp/soshiki/kikakuzaisei/zaisei/zaiseijyoukyou/yosan.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
+  },
+  {
+    // 滑川町（埼玉・113417）R4。R8〜R5・R3 は「一般会計予算の概要」で収録済み。R4 の予算概要（r4yosanngaiyou.pdf）・予算書・補正（第1号）はどれもスキャン（テキスト層0文字）。
+    code: "113417", name: "滑川町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算の概要・予算書は紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.town.namegawa.saitama.jp/choseijoho/gyozaisei/zaisei_yosan_kessan/1409.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
+  },
+  {
+    // 滑川町（埼玉・113417）R2。財政等の状況のページ（1409.html）の予算概要・予算書は R3〜R8 だけ（2021-03 ごろの CMS 移行より前の資料が無い）。
+    //   Wayback の 1409.html の最古は 2024-06。WARP は 403 で未確認。
+    code: "113417", name: "滑川町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算の資料が町のウェブサイトに見当たらない（掲載は令和3年度から）。",
+    url: "https://www.town.namegawa.saitama.jp/choseijoho/gyozaisei/zaisei_yosan_kessan/1409.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
+  },
+  {
+    // 軽井沢町（203211）R6。R8・R7 は予算書の総括で収録済み。R6 の予算書（/uploaded/attachment/3730.pdf・311ページ）は OmniPage で作った CCITT のスキャン画像で、
+    //   テキストは押印の「３１９議決」だけ。
+    code: "203211", name: "軽井沢町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.town.karuizawa.lg.jp/page/2199.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
+  },
+  {
+    // 軽井沢町（203211）R5〜R2。R5 は骨格予算で、公表は「当初予算について」の会計別の総額1枚（一般会計 155億円）だけ。R4 以前は旧サイト（Wayback 2023-05）でも
+    //   「予算のあらまし」だけで予算書の掲載が無い。あらましは款別の表が無い（R5 は6月の肉付け後の額）。
+    code: "203211", name: "軽井沢町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書が町のウェブサイトに見当たらない。代わりの「予算のあらまし」には款ごとの表が無い。令和5年度の当初予算は会計ごとの総額だけが公表されている（あらましの令和5年度の額は6月の肉付け後のもの）。",
+    url: "https://www.town.karuizawa.lg.jp/page/1961.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
+  },
+  // ---- 第128巡ここまで ----
 ];
