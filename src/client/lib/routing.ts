@@ -659,7 +659,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "052116": "katagami",
   "143014": "hayama",
   "212181": "motosu",
-  "162060": "namerikawa", // ⚠ 埼玉県滑川町 113417 とは別団体（滑川町は未収録）
+  "162060": "namerikawa", // ⚠ 埼玉県滑川町 113417（"namegawa"）とは別団体
   "282278": "shiso",
   "152251": "uonuma",
   "152081": "ojiya",
@@ -725,6 +725,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "385069": "ainan",
   "414018": "arita", // ⚠ 和歌山県有田市 302040 が "arida"
   "453820": "kunitomi",
+  // 第128巡（2026-12-03・§13-146）
+  "103454": "yoshioka",
+  "124109": "yokoshibahikari",
+  "193844": "showa-yamanashi", // ⚠ 群馬県昭和村 104485・福島県昭和村 074462 とは別団体
+  "093424": "mashiko",
+  "085219": "yachiyo-ibaraki", // ⚠ 千葉県八千代市 122211 が "yachiyo"
+  "123226": "shisui",
+  "123293": "sakae-chiba", // ⚠ 長野県栄村 206024 とは別団体
+  "202134": "iiyama",
+  "113417": "namegawa", // ⚠ 富山県滑川市 162060 が "namerikawa"
+  "203211": "karuizawa",
   // 第125巡（2026-12-03）
   "364029": "kitajima",
   "342033": "takehara",

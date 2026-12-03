@@ -189,4 +189,6 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第134巡（2026-12-03・docs/data-sources.md §13-152）: 須崎市・さつま町は著作権・利用条件の条項がサイトに無く、フッターだけ（須崎のリンクのページはリンクの条項だけ）
   { who: "須崎市", license: "Copyright （C） Susaki City All Rights Reserved" },
   { who: "さつま町", license: "Copyright (C) Satsuma Town Allright Reserved." },
+  // 第128巡（2026-12-03・docs/data-sources.md §13-146）: 飯山市は著作権・利用条件の条項がサイトに無く、フッターだけ（リンクのページは直接リンクを認める）
+  { who: "飯山市", license: "Copyright (c) Iiyama City. All Rights Reserved." },
 ];
