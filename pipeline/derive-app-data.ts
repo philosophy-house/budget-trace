@@ -4853,6 +4853,28 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kumano-hiroshima-yosansho-${fy}`, muniCode: "343072", muniName: "熊野町", prefName: "広島県", isPref: false,
     })),
     // ---- 第125巡ここまで ----
+    // ---- 第130巡（2026-12-03・§13-148） ----
+    // 愛荘町は当初予算概要（R8〜R5・R8 骨格。R4・R3 はスキャン、R2 は前年度欄の「-」で見送り）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `aisho-yosangaiyo-${fy}`, muniCode: "254258", muniName: "愛荘町", prefName: "滋賀県", isPref: false,
+    })),
+    // 美祢市は予算の概要及び主要事業一覧（7年度・R6・R2 骨格）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `mine-yosan-gaiyou-${fy}`, muniCode: "352136", muniName: "美祢市", prefName: "山口県", isPref: false,
+    })),
+    // 御坊市は予算の概要（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `gobo-yosan-gaiyou-${fy}`, muniCode: "302058", muniName: "御坊市", prefName: "和歌山県", isPref: false,
+    })),
+    // 養父市は予算書の総括（7年度・R8 は債務負担行為だけの議会修正）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yabu-yosansho-${fy}`, muniCode: "282227", muniName: "養父市", prefName: "兵庫県", isPref: false,
+    })),
+    // 江津市は予算のあらまし及び事業の概要の総括表（7年度・R8・R4 骨格的予算）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `gotsu-yosan-aramashi-${fy}`, muniCode: "322075", muniName: "江津市", prefName: "島根県", isPref: false,
+    })),
+    // ---- 第130巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `yuzawa-yosansho-${fy}`, muniCode: "052078", muniName: "湯沢市", prefName: "秋田県", isPref: false,

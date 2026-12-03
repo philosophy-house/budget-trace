@@ -724,6 +724,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "332151": "mimasaka",
   "342114": "otake",
   "343072": "kumano-hiroshima", // ⚠ 三重県熊野市 242128 とは別団体
+  // 第130巡（2026-12-03）
+  "254258": "aisho",
+  "352136": "mine",
+  "302058": "gobo",
+  "282227": "yabu",
+  "322075": "gotsu",
   "083411": "tokaimura", // ⚠ 愛知県東海市 232220 が "tokai"
   "162043": "uozu",
   "406210": "kanda",
