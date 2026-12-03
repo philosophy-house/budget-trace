@@ -52854,5 +52854,203 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.sango.nara.jp/uploaded/attachment/3451.pdf",
     "license": "本サイト上の情報については、原則として三郷町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
     "target": "file"
+  },
+  "/sources/rikuzentakata-yosansho-r8/R8_tousyo_.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/material/files/group/6/R8_tousyo_.pdf",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "file"
+  },
+  "/sources/rikuzentakata-yosansho-r7/r7_yosan_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/material/files/group/6/r7_yosan_ippan.pdf",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "file"
+  },
+  "/sources/rikuzentakata-yosansho-r6/R6yosannippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/material/files/group/6/R6yosannippann.pdf",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "file"
+  },
+  "/sources/rikuzentakata-yosansho-r5/R5_tousyo_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/material/files/group/6/R5_tousyo_yosan.pdf",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "file"
+  },
+  "/sources/rikuzentakata-yosansho-r4/R4_yosan_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/material/files/group/6/R4_yosan_ippan.pdf",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "file"
+  },
+  "/sources/rikuzentakata-yosansho-r3/2021-ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/material/files/group/6/2021-ippan.pdf",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "file"
+  },
+  "/sources/rikuzentakata-yosansho-r2/01-ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/material/files/group/6/01-ippan.pdf",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "file"
+  },
+  "/sources/minakami-yosansho-r7/20250314_toushoyosan_ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minakami.gunma.jp/politics/07zaisei/kessan/files/20250314_toushoyosan_ippann.pdf",
+    "license": "Copyright © Minakami Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/minakami-yosansho-r6/20240314_tousyoyosan_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minakami.gunma.jp/politics/07zaisei/kessan/files/20240314_tousyoyosan_ippan.pdf",
+    "license": "Copyright © Minakami Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/minakami-yosansho-r5/R5_tousyoyosansyo_ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minakami.gunma.jp/politics/07zaisei/kessan/files/R5_tousyoyosansyo_ippann.pdf",
+    "license": "Copyright © Minakami Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/minakami-yosansho-r4/r04_toshoyosan-ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minakami.gunma.jp/politics/07zaisei/kessan/files/r04_toshoyosan-ippan.pdf",
+    "license": "Copyright © Minakami Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/minakami-yosansho-r3/r03_toshoyosan-ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minakami.gunma.jp/politics/07zaisei/kessan/files/r03_toshoyosan-ippan.pdf",
+    "license": "Copyright © Minakami Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-shizuoka-yosan-gaiyou-r8/reiwa8nendotousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.morimachi.shizuoka.jp/material/files/group/4/reiwa8nendotousyoyosangaiyou.pdf",
+    "license": "2019 © Morimachi.",
+    "target": "file"
+  },
+  "/sources/mori-shizuoka-yosan-gaiyou-r7/reiwa7nenndotousyoyosanngaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.morimachi.shizuoka.jp/material/files/group/4/reiwa7nenndotousyoyosanngaiyou.pdf",
+    "license": "2019 © Morimachi.",
+    "target": "file"
+  },
+  "/sources/oyama-shizuoka-yosansho-r8/3772.pdf": {
+    "mode": "origin",
+    "href": "https://www.fuji-oyama.jp/page/1040.html",
+    "license": "「小山町公式ホームページ」に掲載している文章、画像等の著作権は、小山町もしくは小山町に情報提供いただいている提供元に帰属します。「小山町公式ホームページ」で掲載している文章、画像等の全てのコンテンツについて、権利者の許可なく複製、転用、販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/oyama-shizuoka-yosansho-r7/1179.pdf": {
+    "mode": "origin",
+    "href": "https://www.fuji-oyama.jp/page/1040.html",
+    "license": "「小山町公式ホームページ」に掲載している文章、画像等の著作権は、小山町もしくは小山町に情報提供いただいている提供元に帰属します。「小山町公式ホームページ」で掲載している文章、画像等の全てのコンテンツについて、権利者の許可なく複製、転用、販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/oyama-shizuoka-yosansho-r6/1192.pdf": {
+    "mode": "origin",
+    "href": "https://www.fuji-oyama.jp/page/1040.html",
+    "license": "「小山町公式ホームページ」に掲載している文章、画像等の著作権は、小山町もしくは小山町に情報提供いただいている提供元に帰属します。「小山町公式ホームページ」で掲載している文章、画像等の全てのコンテンツについて、権利者の許可なく複製、転用、販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/oyama-shizuoka-yosansho-r5/1206.pdf": {
+    "mode": "origin",
+    "href": "https://www.fuji-oyama.jp/page/1040.html",
+    "license": "「小山町公式ホームページ」に掲載している文章、画像等の著作権は、小山町もしくは小山町に情報提供いただいている提供元に帰属します。「小山町公式ホームページ」で掲載している文章、画像等の全てのコンテンツについて、権利者の許可なく複製、転用、販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/oyama-shizuoka-yosansho-r4/1221.pdf": {
+    "mode": "origin",
+    "href": "https://www.fuji-oyama.jp/page/1040.html",
+    "license": "「小山町公式ホームページ」に掲載している文章、画像等の著作権は、小山町もしくは小山町に情報提供いただいている提供元に帰属します。「小山町公式ホームページ」で掲載している文章、画像等の全てのコンテンツについて、権利者の許可なく複製、転用、販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/oyama-shizuoka-yosansho-r3/1236.pdf": {
+    "mode": "origin",
+    "href": "https://www.fuji-oyama.jp/page/1040.html",
+    "license": "「小山町公式ホームページ」に掲載している文章、画像等の著作権は、小山町もしくは小山町に情報提供いただいている提供元に帰属します。「小山町公式ホームページ」で掲載している文章、画像等の全てのコンテンツについて、権利者の許可なく複製、転用、販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/oyama-shizuoka-yosansho-r2/1251.pdf": {
+    "mode": "origin",
+    "href": "https://www.fuji-oyama.jp/page/1040.html",
+    "license": "「小山町公式ホームページ」に掲載している文章、画像等の著作権は、小山町もしくは小山町に情報提供いただいている提供元に帰属します。「小山町公式ホームページ」で掲載している文章、画像等の全てのコンテンツについて、権利者の許可なく複製、転用、販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/kutchan-yosansho-r8/ippannkaikei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kutchan.hokkaido.jp/file/contents/5779/80012/ippannkaikei.pdf",
+    "license": "当サイトに掲載されている文章、写真等に関する諸権利は原則として倶知安町に帰属しています。ただし、一部の写真の著作権などについては原著作者が所有しています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。著作権法上、認められた場合を除き、無断で複製・転用することはできません。また、当サイトの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/kutchan-yosansho-r7/ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kutchan.hokkaido.jp/file/contents/5784/80196/ippann.pdf",
+    "license": "当サイトに掲載されている文章、写真等に関する諸権利は原則として倶知安町に帰属しています。ただし、一部の写真の著作権などについては原著作者が所有しています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。著作権法上、認められた場合を除き、無断で複製・転用することはできません。また、当サイトの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/kutchan-yosansho-r6/reiwa6ippannkaikeiyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kutchan.hokkaido.jp/file/contents/5785/80225/reiwa6ippannkaikeiyosann.pdf",
+    "license": "当サイトに掲載されている文章、写真等に関する諸権利は原則として倶知安町に帰属しています。ただし、一部の写真の著作権などについては原著作者が所有しています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。著作権法上、認められた場合を除き、無断で複製・転用することはできません。また、当サイトの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/kutchan-yosansho-r5/R5ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kutchan.hokkaido.jp/file/contents/5766/79865/R5ippan.pdf",
+    "license": "当サイトに掲載されている文章、写真等に関する諸権利は原則として倶知安町に帰属しています。ただし、一部の写真の著作権などについては原著作者が所有しています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。著作権法上、認められた場合を除き、無断で複製・転用することはできません。また、当サイトの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/kutchan-yosansho-r4/ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220707/20220706061423/https://www.town.kutchan.hokkaido.jp/file/contents/645/45306/ippan.pdf",
+    "license": "当サイトに掲載されている文章、写真等に関する諸権利は原則として倶知安町に帰属しています。ただし、一部の写真の著作権などについては原著作者が所有しています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。著作権法上、認められた場合を除き、無断で複製・転用することはできません。また、当サイトの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/kutchan-yosansho-r3/R3ippann.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210708/20210707143659/https://www.town.kutchan.hokkaido.jp/file/contents/645/45306/R3ippann.pdf",
+    "license": "当サイトに掲載されている文章、写真等に関する諸権利は原則として倶知安町に帰属しています。ただし、一部の写真の著作権などについては原著作者が所有しています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。著作権法上、認められた場合を除き、無断で複製・転用することはできません。また、当サイトの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/kutchan-yosansho-r2/R2ippannkaikei.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200724/20200723162852/https://www.town.kutchan.hokkaido.jp/file/contents/645/37608/R2ippannkaikei.pdf",
+    "license": "当サイトに掲載されている文章、写真等に関する諸権利は原則として倶知安町に帰属しています。ただし、一部の写真の著作権などについては原著作者が所有しています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。著作権法上、認められた場合を除き、無断で複製・転用することはできません。また、当サイトの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/yoichi-yosansho-r7/R7ippannkaikeitousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoichi.hokkaido.jp/chousei/jouhou/zaisei/kakukaikeiyosan.html",
+    "license": "余市町ホームページに掲載されている文章、写真等に関する諸権利は余市町またはコンテンツ提供者に帰属しています。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ず各ページお問い合わせ先か広報統計係にご相談ください。",
+    "target": "page"
+  },
+  "/sources/ebino-yosansho-r8/2ippankaikeiyosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ebino.lg.jp/material/files/group/4/2ippankaikeiyosansho.pdf",
+    "license": "えびの市ホームページに掲載する文書・画像・図面などのファイルおよびその内容に関する諸権利は、原則としてホームページ作成者であるえびの市に帰属する。ただし、利用者から投稿された文章や画像などを掲載する場合は、特に定めのない限り投稿者が諸権利を有する。他者が著作権等の権利を有することが明らかである著作物等を掲載する場合には、必ずホームページへの利用について使用許諾を得、第三者による複製・引用等に関しての注釈（使用許諾条件等）を明記すること。また、人物の画像を使用する場合には、肖像権を侵害しないこと。これらのデータの無断使用は禁止するものとする。",
+    "target": "file"
+  },
+  "/sources/ebino-yosansho-r7/202501.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ebino.lg.jp/material/files/group/4/202501.pdf",
+    "license": "えびの市ホームページに掲載する文書・画像・図面などのファイルおよびその内容に関する諸権利は、原則としてホームページ作成者であるえびの市に帰属する。ただし、利用者から投稿された文章や画像などを掲載する場合は、特に定めのない限り投稿者が諸権利を有する。他者が著作権等の権利を有することが明らかである著作物等を掲載する場合には、必ずホームページへの利用について使用許諾を得、第三者による複製・引用等に関しての注釈（使用許諾条件等）を明記すること。また、人物の画像を使用する場合には、肖像権を侵害しないこと。これらのデータの無断使用は禁止するものとする。",
+    "target": "file"
+  },
+  "/sources/ebino-yosansho-r6/R6ippann2.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20241207/20241206211501/https://www.city.ebino.lg.jp/material/files/group/4/R6ippann2.pdf",
+    "license": "えびの市ホームページに掲載する文書・画像・図面などのファイルおよびその内容に関する諸権利は、原則としてホームページ作成者であるえびの市に帰属する。ただし、利用者から投稿された文章や画像などを掲載する場合は、特に定めのない限り投稿者が諸権利を有する。他者が著作権等の権利を有することが明らかである著作物等を掲載する場合には、必ずホームページへの利用について使用許諾を得、第三者による複製・引用等に関しての注釈（使用許諾条件等）を明記すること。また、人物の画像を使用する場合には、肖像権を侵害しないこと。これらのデータの無断使用は禁止するものとする。",
+    "target": "file"
+  },
+  "/sources/ebino-yosansho-r5/R5ippann.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20241207/20241206211730/https://www.city.ebino.lg.jp/material/files/group/4/R5ippann.pdf",
+    "license": "えびの市ホームページに掲載する文書・画像・図面などのファイルおよびその内容に関する諸権利は、原則としてホームページ作成者であるえびの市に帰属する。ただし、利用者から投稿された文章や画像などを掲載する場合は、特に定めのない限り投稿者が諸権利を有する。他者が著作権等の権利を有することが明らかである著作物等を掲載する場合には、必ずホームページへの利用について使用許諾を得、第三者による複製・引用等に関しての注釈（使用許諾条件等）を明記すること。また、人物の画像を使用する場合には、肖像権を侵害しないこと。これらのデータの無断使用は禁止するものとする。",
+    "target": "file"
   }
 };

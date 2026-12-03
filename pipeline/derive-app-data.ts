@@ -5031,6 +5031,34 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `sango-nara-yosan-gaiyou-${fy}`, muniCode: "293431", muniName: "三郷町", prefName: "奈良県", isPref: false,
     })),
     // ---- 第130巡ここまで ----
+    // ---- 第137巡（2026-12-03・§13-155） ----
+    // 陸前高田市は予算書の総括（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `rikuzentakata-yosansho-${fy}`, muniCode: "032107", muniName: "陸前高田市", prefName: "岩手県", isPref: false,
+    })),
+    // みなかみ町は予算書の総括（5年度。R8 は議会修正の見え消し・R2 はパーサ待ち）
+    ...(["r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `minakami-yosansho-${fy}`, muniCode: "104493", muniName: "みなかみ町", prefName: "群馬県", isPref: false,
+    })),
+    // 森町（静岡県）は当初予算（案）概要（2年度）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `mori-shizuoka-yosan-gaiyou-${fy}`, muniCode: "224618", muniName: "森町", prefName: "静岡県", isPref: false,
+    })),
+    // 小山町（静岡県）は予算書の総括（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `oyama-shizuoka-yosansho-${fy}`, muniCode: "223441", muniName: "小山町", prefName: "静岡県", isPref: false,
+    })),
+    // 倶知安町は予算書の総括（7年度。R4〜R2 は WARP）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kutchan-yosansho-${fy}`, muniCode: "014001", muniName: "倶知安町", prefName: "北海道", isPref: false,
+    })),
+    // 余市町は R7 の予算書の総括だけ
+    { srcId: "yoichi-yosansho-r7", muniCode: "014087", muniName: "余市町", prefName: "北海道", isPref: false },
+    // えびの市は予算書の総括（4年度。R6・R5 は WARP）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `ebino-yosansho-${fy}`, muniCode: "452092", muniName: "えびの市", prefName: "宮崎県", isPref: false,
+    })),
+    // ---- 第137巡ここまで ----
     // ---- 第128巡（2026-12-03・§13-146） ----
     // 吉岡町は予算書の総括（7年度）
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
