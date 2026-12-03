@@ -39028,7 +39028,7 @@ export const SOURCES: SourceEntry[] = [
   // 美郷町（秋田県仙北郡・団体コード 054348 ＝ 総務省 R6.json から実引き。島根 324485・宮崎 454311 とは別団体）。
   //   三郷市が "misato"、美里町（宮城）が "misato-miyagi" なので、id・スラグは misato-akita。
   //   『美郷町財政報告書（N年6月）』（13p）の「１ 歳入及び歳出の予算状況（１）一般会計」。歳入 p.4・歳出（目的別）p.5（7年度とも同じ）。千円・款番号なし ⇒ kanNoless。
-  //   歳入21款（R3 は自動車取得税交付金を含む22款）・歳出14款。原典の款名は「負担金及び分担金」「寄付金」（一般の呼び方と逆・字違いだが原典どおり）。
+  //   歳入21款（R3 は自動車取得税交付金を含む22款・R2 は法人事業税交付金が無く自動車取得税交付金がある21款）・歳出14款。原典の款名は「負担金及び分担金」「寄付金」（一般の呼び方と逆・字違いだが原典どおり）。
   //   ⚠ p.6 は性質別、p.7 以降は前年度下半期の執行状況（特別会計を含む）なので、ページを取り違えない。
   // 前年度列は当初（R8↔R7 … R3↔R2 で全款一致・R2 の前年度合計は R1 の当年度と一致）。「骨格」「肉付」「修正」の語は7年度とも0件。
   // ライセンス: 「無断で複製・転用することはできません」で要許可。リンクは「原則として自由」でトップページに限る条項は無い ⇒ `noDeepLink` は立てない。
@@ -39153,14 +39153,15 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry,
   ...([
-    ["R4", "20220428083850", "setsumeishiryo.pdf"],
-    ["R3", "20210921084644", "reiwasansetumeisiryou.pdf"],
-  ] as const).map(([fy, ts, file]) => ({
+    // [年度, ファイルの捕捉, ファイル名, 掲載ページ（その年度の資料が載っている写し。Wayback の 2022-04 の写しはまだ R4 が載る前なので、R4 は WARP）]
+    ["R4", "20220428083850", "setsumeishiryo.pdf", "https://warp.ndl.go.jp/20230407/20230407092520/http://www.town.bihoro.hokkaido.jp/docs/2012113000011/"],
+    ["R3", "20210921084644", "reiwasansetumeisiryou.pdf", "https://web.archive.org/web/20211229055508/http://www.town.bihoro.hokkaido.jp/docs/2012113000011/"],
+  ] as const).map(([fy, ts, file, landingPage]) => ({
     id: `bihoro-yosan-setsumei-${fy.toLowerCase()}`,
     title: `${eraYear(fy)}年度 美幌町各会計予算説明資料（一般会計歳入総括表・歳出目的別総括表）`,
     publisher: "美幌町",
     url: `https://web.archive.org/web/${ts}id_/http://www.town.bihoro.hokkaido.jp/docs/2012113000011/files/${file}`,
-    landingPage: "https://web.archive.org/web/20220428083850/http://www.town.bihoro.hokkaido.jp/docs/2012113000011/",
+    landingPage,
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "美幌町（一般会計・団体コード015431）",

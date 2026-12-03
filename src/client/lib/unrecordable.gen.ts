@@ -269,7 +269,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
     "budget": [
       {
         "fyLabel": "令和7年度・令和4年度・令和3年度・令和2年度",
-        "reason": "当初予算書は掲載されているが、紙を読み取った画像（R7 はページ全体が画像）で、文字の情報が入っていない。",
+        "reason": "当初予算書は掲載されているが、ページ全体が画像（令和4年度以前は紙を読み取った画像）で、文字の情報が入っていない。",
         "checkedOn": "2026-12-03"
       },
       {

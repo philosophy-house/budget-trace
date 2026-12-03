@@ -4381,7 +4381,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 吉見町（113476）R7・R4・R3・R2。R7 の予算書は全214ページが JPEG 画像、R4（KONICA MINOLTA）・R3（Canon iR-ADV）・R2 は複合機のスキャン。
     code: "113476", name: "吉見町", dataset: "budget", fiscalYears: ["R7", "R4", "R3", "R2"],
     categories: ["scanned-image"],
-    reason: "当初予算書は掲載されているが、紙を読み取った画像（R7 はページ全体が画像）で、文字の情報が入っていない。",
+    reason: "当初予算書は掲載されているが、ページ全体が画像（令和4年度以前は紙を読み取った画像）で、文字の情報が入っていない。",
     url: "https://www.town.yoshimi.saitama.jp/soshiki/jichi_zaisei/15/yosan/index.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
   },

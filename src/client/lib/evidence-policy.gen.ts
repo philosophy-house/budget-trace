@@ -33003,13 +33003,13 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/bihoro-yosan-setsumei-r4/setsumeishiryo.pdf": {
     "mode": "archive",
-    "href": "https://web.archive.org/web/20220428083850/http://www.town.bihoro.hokkaido.jp/docs/2012113000011/",
+    "href": "https://warp.ndl.go.jp/20230407/20230407092520/http://www.town.bihoro.hokkaido.jp/docs/2012113000011/",
     "license": "美幌町ホームページに掲載されている文章、写真等に関する諸権利は原則として美幌町に帰属しています。ただし、一部の写真の著作権などについては原著作者が所有しています。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当課にご相談ください。",
     "target": "page"
   },
   "/sources/bihoro-yosan-setsumei-r3/reiwasansetumeisiryou.pdf": {
     "mode": "archive",
-    "href": "https://web.archive.org/web/20220428083850/http://www.town.bihoro.hokkaido.jp/docs/2012113000011/",
+    "href": "https://web.archive.org/web/20211229055508/http://www.town.bihoro.hokkaido.jp/docs/2012113000011/",
     "license": "美幌町ホームページに掲載されている文章、写真等に関する諸権利は原則として美幌町に帰属しています。ただし、一部の写真の著作権などについては原著作者が所有しています。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当課にご相談ください。",
     "target": "page"
   },
