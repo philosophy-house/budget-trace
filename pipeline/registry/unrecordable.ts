@@ -4130,7 +4130,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   概要（/government/information/documents/1_R2yosannogaiyo.pdf）は歳出が性質別。
     code: "052159", name: "仙北市", dataset: "budget", fiscalYears: ["R2"],
     categories: ["no-material"],
-    reason: "当初予算書がウェブに残っていない。当初予算の概要は歳出が性質別の表だけで、款別の表が無い。",
+    reason: "当初予算書が市のサイトから消えていて、国立国会図書館の保存（WARP）にも無い（Internet Archive は未確認）。当初予算の概要は歳出が性質別の表だけで、款別の表が無い。",
     url: "https://www.city.semboku.akita.jp/government/assembly/gian.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
   },
