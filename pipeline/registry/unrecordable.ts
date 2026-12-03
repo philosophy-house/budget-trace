@@ -4591,4 +4591,81 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
   },
   // ---- 第125巡ここまで ----
+  // ==== 第134巡（2026-12-03・docs §13-152）====
+  {
+    // 宿毛市（392081）。市の「財政」（/06/04/）は財政状況資料集・健全化判断比率・財務書類・交付金の活用事業だけで、予算書・予算の概要が無い。
+    //   議会の提出議案 PDF は件名の一覧だけ。Wayback の CDX（33,172 URL）にも予算の資料は0件。広報すくも5月号の予算特集は R6〜R8 が構成比（％）だけ、
+    //   R2・R3 は款をまとめた当年度額だけで前年度額は総額のみ。高知県の市町村当初予算の概要も総額と増減率だけ。
+    code: "392081", name: "宿毛市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "当初予算書・予算の概要が市のウェブサイトに掲載されていない。広報紙の予算の記事は款ごとの構成比（または款をまとめた額）だけで、款ごとの前年度の額が無い。",
+    url: "https://www.city.sukumo.kochi.jp/06/04/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-152",
+  },
+  {
+    // 宇多津町（373869）。「予算・財政」（/life/4/12/54/）は「財政関係資料の公表」（財務書類・財政状況資料集・地方消費税の使途）だけで、予算書・予算の概要が無い。
+    //   旧サイト（Wayback 20240114）の「予算・財政」も子ページは「財政」1つだけ。WARP は館内限定公開（403）。
+    //   当初予算は広報うたづ4月号の特集（R2〜R8）だけで、円グラフ（百万円・歳入は区分をまとめたもの・歳出は性質別）。款別の表も前年度の列も無い。
+    code: "373869", name: "宇多津町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに当初予算の資料（予算書・予算の概要）が無い。予算が載っているのは広報紙の記事だけで、円グラフで百万円単位、歳出は性質別で款別の表が無く、前年度の額も無い。",
+    url: "https://www.town.utazu.lg.jp/life/4/12/54/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-152",
+  },
+  {
+    // 須崎市（392065）R2。R8〜R3 は予算書の総括で収録済み。R2 の予算書（fid=17287）は全ページ画像でテキスト層が無い（pdftotext の出力0字）。
+    //   当初予算概要（fid=17288）の款別表は、歳入の末尾の当年度空欄の廃止款「自動車取得税交付金 / 11,000 / 皆減」で prevAfterBreakdown が throw する。
+    code: "392065", name: "須崎市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image", "parser-unsupported"],
+    reason: "予算書が紙をスキャンした画像で文字の情報が無い。代わりの当初予算概要は、廃止された款の行の並びを今の読み取りの仕組みが扱えない。",
+    url: "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=3962",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-152",
+  },
+  {
+    // 広川町（福岡・405442）R8・R5。R8 は 2026-12-03 時点で予算の一覧（/chosei/zaisei/4/index.html）に年度ページが無く、R8-ippanyosan.pdf は 404。
+    //   R5 の予算書（group/2/R5-1-0.pdf）は CCITT の画像だけでテキスト層が無い（作成ツールも空）。
+    code: "405442", name: "広川町", dataset: "budget", fiscalYears: ["R8", "R5"],
+    categories: ["no-material", "scanned-image"],
+    reason: "令和8年度の予算書は町のウェブサイトにまだ掲載されていない。令和5年度の予算書は紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.town.hirokawa.fukuoka.jp/chosei/zaisei/4/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-152",
+  },
+  {
+    // さつま町（463922）R4〜R2。R8〜R5 は予算書の総括で収録済み。
+    //   R4 の予算書（r04-0tousyo.pdf）の総括ページは ToUnicode が欠けた化けで、decodeGarble の文字マップに無い漢字が多く throw する。
+    //   R3（r03-0tousyo.pdf）の総括ページは文字が図形化されていてフォントもテキストも無い。R2 の予算書（旧サイト documents/r02-0tousyo.pdf）は現行サイトで 404、Wayback に写しが無い。
+    code: "463922", name: "さつま町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["broken-text-layer", "no-material"],
+    reason: "令和4年度・令和3年度の予算書は款別の表の文字の情報が壊れている（文字化け・文字が図形になっている）。令和2年度の予算書は町のウェブサイトから消えている。",
+    url: "https://www.satsuma-net.jp/machinosugata/zaisei/1/4380.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-152",
+  },
+  {
+    // 愛南町（385069）R2。R8〜R3 は予算書の総括で収録済み。R2 の年度ページ（tousyoyosan.html）・Wayback 2020-08 の版とも概要（files/2020-03.pdf）だけで、
+    //   概要の歳入は自主財源・依存財源の区分で款別でない。
+    code: "385069", name: "愛南町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書が町のウェブサイトに掲載されていない。代わりの当初予算の概要は、歳入が財源の区分ごとで款別になっていない。",
+    url: "https://www.town.ainan.ehime.jp/kurashi/chosei/yosanzaisei/yosan/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-152",
+  },
+  {
+    // 有田町（佐賀・414018）R2。歳入款別予算の末尾の皆減行「８自動車取得税交付金 0 / 9,000」に款番号8が振られ、「8 環境性能割交付金」と重なる。
+    //   validate の款番号重複で error（岩倉 R2 と同じ型）。款番号つきの皆減行を廃止款として読む指定は kofu-yosansho に無い。
+    code: "414018", name: "有田町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "歳入の表で、廃止された款と新しく設けられた款に同じ款番号が振られており、今の読み取りの仕組みでは款を区別できない。",
+    url: "https://www.town.arita.lg.jp/list00896.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-152",
+  },
+  {
+    // 国富町（453820）R6〜R2。R8・R7 は予算書の総括で収録済み（予算書の公表は R7 から。2025-05 の財政情報の索引に予算書のページが無い）。
+    //   R6 以前は「財政状況 予算と決算」（page000740）の1枚ものの「一般会計予算」だけで、款別の当年度額と構成比だけ（前年度の列が無い）。
+    code: "453820", name: "国富町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "この年度の予算書が町のウェブサイトに掲載されていない。代わりの1枚ものの「一般会計予算」は款ごとの当年度の額と構成比だけで、前年度の額が無い。",
+    url: "https://www.town.kunitomi.miyazaki.jp/main/administration/finance_info/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-152",
+  },
+  // ---- 第134巡ここまで ----
 ];
