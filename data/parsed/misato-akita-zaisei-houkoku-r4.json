@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "misato-akita-zaisei-houkoku-r4",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T13:03:29.475Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R4",
+  "account": "一般会計",
+  "revenueTotal": 11411034,
+  "expenditureTotal": 11411034,
+  "prevRevenueTotal": 11171749,
+  "prevExpenditureTotal": 11171749,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 1406048,
+      "prevAmount": 1412146,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 251030,
+      "prevAmount": 249230,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 940,
+      "prevAmount": 1100,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 2800,
+      "prevAmount": 2600,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 3300,
+      "prevAmount": 2500,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 18100,
+      "prevAmount": 7100,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 441000,
+      "prevAmount": 393000,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "自動車税環境性能割交付金",
+      "amount": 14000,
+      "prevAmount": 14000,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 14700,
+      "prevAmount": 12000,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 5389978,
+      "prevAmount": 5218274,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2400,
+      "prevAmount": 2500,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "負担金及び分担金",
+      "amount": 3438,
+      "prevAmount": 4126,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 143961,
+      "prevAmount": 146414,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 1020662,
+      "prevAmount": 889096,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "県支出金",
+      "amount": 852695,
+      "prevAmount": 971336,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 37974,
+      "prevAmount": 28450,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄付金",
+      "amount": 27050,
+      "prevAmount": 18050,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 172676,
+      "prevAmount": 323606,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 150000,
+      "prevAmount": 150000,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 437282,
+      "prevAmount": 385721,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 1021000,
+      "prevAmount": 940500,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 111167,
+      "prevAmount": 113796,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 1120053,
+      "prevAmount": 1105866,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 3305859,
+      "prevAmount": 3205645,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 899209,
+      "prevAmount": 818890,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "労働費",
+      "amount": 11218,
+      "prevAmount": 8578,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林水産業費",
+      "amount": 1141895,
+      "prevAmount": 1115545,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 615102,
+      "prevAmount": 457324,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 1320655,
+      "prevAmount": 1288036,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 504575,
+      "prevAmount": 548963,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 1291640,
+      "prevAmount": 1417462,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "災害復旧費",
+      "amount": 1136,
+      "prevAmount": 1111,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 1039928,
+      "prevAmount": 1051262,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "諸支出金",
+      "amount": 28597,
+      "prevAmount": 19271,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 20000,
+      "prevAmount": 20000,
+      "locator": {
+        "file": "R406zaisei.pdf",
+        "page": 5
+      }
+    }
+  ]
+}

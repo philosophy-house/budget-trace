@@ -4734,6 +4734,41 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `iki-yosansho-${fy}`, muniCode: "422100", muniName: "壱岐市", prefName: "長崎県", isPref: false,
     })),
     // ---- 第126巡ここまで ----
+    // ---- 第136巡（2026-12-03・§13-154） ----
+    // 吉見町は R8・R5 だけ（R7・R6・R4〜R2 は画像・図形）
+    ...(["r8", "r5"] as const).map((fy) => ({
+      srcId: `yoshimi-yosansho-${fy}`, muniCode: "113476", muniName: "吉見町", prefName: "埼玉県", isPref: false,
+    })),
+    // 多久市は R3 が図形化で読めない
+    ...(["r8", "r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `taku-yosansho-${fy}`, muniCode: "412040", muniName: "多久市", prefName: "佐賀県", isPref: false,
+    })),
+    // 基山町は R4 がスキャン（しかも議会修正前の原案）・R2 は骨格予算
+    ...(["r8", "r7", "r6", "r5", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kiyama-yosan-setsumei-${fy}`, muniCode: "413411", muniName: "基山町", prefName: "佐賀県", isPref: false,
+    })),
+    // 七ヶ浜町は R8〜R6（R5・R4 はスキャン・R3・R2 は資料なし）
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `shichigahama-yosansho-${fy}`, muniCode: "044041", muniName: "七ケ浜町", prefName: "宮城県", isPref: false,
+    })),
+    // 美郷町（秋田）は財政報告書（6月報告分）の当初予算の表（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `misato-akita-zaisei-houkoku-${fy}`, muniCode: "054348", muniName: "美郷町", prefName: "秋田県", isPref: false,
+    })),
+    // 大井町（神奈川）は R7〜R2（R8 は議会修正で原案しか無い）
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `oi-kanagawa-yosan-gaiyou-${fy}`, muniCode: "143626", muniName: "大井町", prefName: "神奈川県", isPref: false,
+    })),
+    // 嵐山町は予算書の総括（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ranzan-yosansho-${fy}`, muniCode: "113425", muniName: "嵐山町", prefName: "埼玉県", isPref: false,
+    })),
+    // 美幌町は R8（予算書）と R4・R3（旧サイトの予算説明資料・Wayback の写し）
+    ...(["r4", "r3"] as const).map((fy) => ({
+      srcId: `bihoro-yosan-setsumei-${fy}`, muniCode: "015431", muniName: "美幌町", prefName: "北海道", isPref: false,
+    })),
+    { srcId: "bihoro-yosansho-r8", muniCode: "015431", muniName: "美幌町", prefName: "北海道", isPref: false },
+    // ---- 第136巡ここまで ----
     // ---- 第123巡（2026-12-03・§13-141） ----
     // 邑楽町の R4〜R2 は予算カード（前年度額の列なし）だけ
     ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({

@@ -1,0 +1,413 @@
+{
+  "docType": "budget-book",
+  "sourceId": "bihoro-yosan-setsumei-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T13:06:08.691Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 11154038,
+  "expenditureTotal": 11154038,
+  "prevRevenueTotal": 14052310,
+  "prevExpenditureTotal": 14052310,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 2177009,
+      "prevAmount": 2211661,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 169663,
+      "prevAmount": 179022,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 2685,
+      "prevAmount": 2601,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 4585,
+      "prevAmount": 4045,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 3036,
+      "prevAmount": 1650,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 7759,
+      "prevAmount": 10500,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 418001,
+      "prevAmount": 426532,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "自動車取得税交付金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 9455,
+      "prevAmount": 26560,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国有提供施設等所在市町村助成交付金",
+      "amount": 321,
+      "prevAmount": 326,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 23267,
+      "prevAmount": 4731,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 3835000,
+      "prevAmount": 3895000,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2437,
+      "prevAmount": 2110,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 105173,
+      "prevAmount": 109216,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 288524,
+      "prevAmount": 294421,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 1036902,
+      "prevAmount": 1285120,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "道支出金",
+      "amount": 822097,
+      "prevAmount": 985216,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 35857,
+      "prevAmount": 36251,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 62004,
+      "prevAmount": 45004,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 702158,
+      "prevAmount": 1141149,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 471570,
+      "prevAmount": 467489,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 966534,
+      "prevAmount": 2913705,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 81431,
+      "prevAmount": 82068,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 952094,
+      "prevAmount": 3260568,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 2586970,
+      "prevAmount": 2539736,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 1154185,
+      "prevAmount": 1026882,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "労働費",
+      "amount": 25704,
+      "prevAmount": 25621,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林水産業費",
+      "amount": 639194,
+      "prevAmount": 866446,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 497175,
+      "prevAmount": 432665,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 1116850,
+      "prevAmount": 1069249,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 428359,
+      "prevAmount": 520537,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 758729,
+      "prevAmount": 1419167,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 992929,
+      "prevAmount": 905738,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "職員給与費",
+      "amount": 1919418,
+      "prevAmount": 1902633,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 1000,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "reiwasansetumeisiryou.pdf",
+        "page": 5
+      }
+    }
+  ]
+}

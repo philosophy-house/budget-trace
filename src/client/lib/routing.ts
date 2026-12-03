@@ -600,6 +600,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "412091": "ureshino",
   "432148": "aso",
   "422100": "iki",
+  // 第136巡（2026-12-03・§13-154）
+  "113476": "yoshimi",
+  "412040": "taku",
+  "413411": "kiyama",
+  "044041": "shichigahama",
+  "054348": "misato-akita", // ⚠ 三郷市 112372 が "misato"・美里町（宮城）が "misato-miyagi"。島根・宮崎の美郷町とは別団体
+  "143626": "oi",
+  "015431": "bihoro",
+  "113425": "ranzan",
   // 第123巡（2026-12-03・§13-141）
   "105252": "ora",
   "093645": "nogi",
