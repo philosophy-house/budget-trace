@@ -4384,6 +4384,93 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
   },
   // ---- 第127巡ここまで ----
+  // ==== 第135巡（2026-12-03・docs §13-153）====
+  {
+    // 平群町（293423）R6・R5。「当初予算案の概要」R6（attachment/9089.pdf）・R5（7278.pdf）は 200dpi の白黒スキャン（CCITT）で、pdftotext の出力は 47・40 バイト。
+    //   Wayback は4つの URL とも捕捉0件。同じ一覧の R8・R7・R4〜R2 はテキスト層があり収録済み。
+    code: "293423", name: "平群町", dataset: "budget", fiscalYears: ["R6", "R5"],
+    categories: ["scanned-image"],
+    reason: "当初予算案の概要が紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.town.heguri.nara.jp/soshiki/5/1834.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
+  },
+  {
+    // 北中城村（473278）R7。公開されている予算書（R7toushoyosan.pdf）は第1条の総額が 9,483,000 千円なのに、第1表・事項別明細書の合計が 9,482,856
+    //   （繰入金・予備費が 144 千円ずつ少ない）。R7 補正第1号の既定額・R7 の説明概要の款別予算一覧表・R8 の予算書の前年度列はどれも 9,483,000。
+    //   説明概要の款別予算一覧表は歳入・歳出が左右に並び前年度（R6）の列が先に来る様式で、既存の読み方に乗るかは試していない。
+    code: "473278", name: "北中城村", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["format-mismatch"],
+    reason: "公開されている当初予算書の事項別明細書の合計が、同じ予算書の第1条の総額（議決額）と144千円食い違う。",
+    url: "https://www.vill.kitanakagusuku.lg.jp/sonsei/zaisei/456.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
+  },
+  {
+    // 北中城村（473278）R3。予算書（r3tousho.pdf・10.9MB）は複合機（Canon iR-ADV C5560）のスキャンで、OCR の文字層が化ける
+    //   （「歳入合計」が「本 計」、3,400 が 8,400 など）。try-parse は「歳入合計 行が見つかりません」で throw。
+    code: "473278", name: "北中城村", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["scanned-image", "broken-text-layer"],
+    reason: "当初予算書が紙をスキャンした画像で、読み取りの文字が化けていて金額と合計行が読めない。",
+    url: "https://www.vill.kitanakagusuku.lg.jp/sonsei/zaisei/456.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
+  },
+  {
+    // 豊能町（273210）。予算の年度ページ（R8〜H24）の一般会計予算書「諸表・歳入」は7年度とも複合機のスキャン（Apeos・Canon）で、pdftotext で0字。
+    //   事項別明細書の総括（前年度列あり）は画像としてはある。当初予算説明資料もスキャンで0字。財政事情の公表は予算現額（繰越を含む）だけで前年度比較が無い。
+    //   広報とよの5月号の円グラフは款をまとめて「その他」にしている。R6・R4・R2 は議会修正があり、R6 の予算書は原案に手書きの見え消し訂正が入った版、R4・R2 の予算書は原案で修正は別紙（スキャン）。
+    code: "273210", name: "豊能町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "当初予算書が全年度、紙をスキャンした画像で、文字の情報が入っていない。財政事情の公表と広報は款別の当初額と前年度額がそろわない。",
+    url: "https://www.town.toyono.osaka.jp/gyousei/zaiseijoukyou/yosan/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
+  },
+  {
+    // 阿久根市（462063）R8・R7・R6・R3・R2。予算書は議会の各回ページ（第1回定例会の議案書）にあるが、総括表のページは文字を図形に変換した状態
+    //   （画像0枚・取り出せるのはページ番号だけ）。「当初予算の概要」（R4〜R8）は百万円・小数1桁で、歳入は「その他交付金」に款をまとめている。
+    //   財政事情（11月版）R4〜R8 は款別の当初予算額があるが前年度列が無い（郡上と同じ型）。
+    code: "462063", name: "阿久根市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R3", "R2"],
+    categories: ["broken-text-layer", "format-mismatch"],
+    reason: "当初予算書の総括表のページは文字を図形に変換して作られていて、文字として取り出せない。当初予算の概要は百万円単位で、歳入の款をまとめた表になっている。",
+    url: "https://www.city.akune.lg.jp/shiseijoho/zaisei/1517.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
+  },
+  {
+    // 阿久根市（462063）R5・R4。予算書（0501t_giansho06.pdf・0401t_giansho11.pdf）は全ページ CCITT のスキャンで、文字のあるページが0。
+    code: "462063", name: "阿久根市", dataset: "budget", fiscalYears: ["R5", "R4"],
+    categories: ["scanned-image", "format-mismatch"],
+    reason: "当初予算書が紙をスキャンした画像で、文字の情報が入っていない。当初予算の概要は百万円単位で、歳入の款をまとめた表になっている。",
+    url: "https://www.city.akune.lg.jp/shiseijoho/gikai/shigikaiteireikai_rinjikai/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
+  },
+  {
+    // みやこ町（406252）。財政情報のページは健全化判断比率・地方消費税交付金の使途・財務書類・財政状況資料集だけで、予算の項目が無い。
+    //   Wayback の CDX（town.miyako.lg.jp）にも予算書の URL は現れない。広報みやこ5月号の当初予算の概要は、歳出が款ごとの町民1人あたりの円、
+    //   歳入が万円に丸めた額と構成比だけで、款ごとの前年度額が無い。
+    code: "406252", name: "みやこ町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "当初予算書・款別の予算表がウェブに掲載されていない。広報の当初予算の概要は歳出が町民1人あたりの額だけで、款ごとの前年度額が無い。",
+    url: "https://www.town.miyako.lg.jp/genre/0010/0051/0011.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
+  },
+  {
+    // 永平寺町（183229）。サイトマップ・財政課の所属ページ（財政状況資料集・執行状況・財務書類など）・町議会のサイトに予算書・予算説明書が無い。
+    //   広報永平寺4月号の予算の記事は「歳入（財源別）」「歳出（性質別）」の万円単位の図だけで、目的別の款別表と前年度列が無い（R8〜R5 を確認）。
+    //   Wayback の CDX は調査時点で応答せず、WARP は未確認。
+    code: "183229", name: "永平寺町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "当初予算書・款別の予算表が町の公式サイトと町議会のサイトに掲載されていない。広報の予算の記事は財源別と性質別の図だけで、款別の表と前年度の額が無い。",
+    url: "https://www.town.eiheiji.lg.jp/dept/1000/000053/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
+  },
+  {
+    // 芽室町（016373）。「まちの予算と決算」の年度ページの「各会計集計結果」p.3（歳入内訳）・p.7（前年度当初予算との款別比較表）。
+    //   歳入は R8〜R3 が既存の読み方で通るが、歳出の行は当年度6列（総額・一般財源・消費的・一般財源・投資的・一般財源）と前年度6列が空欄で詰まって並び、
+    //   前年度の総額の位置が行ごとに変わる。既存の読み方では前年度に一般財源を読む（当年度 Σ は差0 のまま）。R2 は皆増・皆減の行でさらに崩れる。#495。
+    code: "016373", name: "芽室町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "原典は健全だが、歳出の表は空欄で列が詰まり前年度の額の位置が行ごとに変わるため、こちらの抽出処理が前年度の額を正しく読めない。",
+    url: "https://www.memuro.net/administration/soshiki/seisaku/yosan/yosan/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
+  },
   // ==== 第126巡（2026-12-03・docs §13-144）====
   {
     // 三股町（453412）。財政のカテゴリ（/categories/index/zaisei）は財政状況の公表・財務書類などだけで、予算書・予算の概要が無い。

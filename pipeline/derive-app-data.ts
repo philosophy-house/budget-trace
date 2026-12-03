@@ -4730,6 +4730,26 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kushirocho-yosan-gaiyo-${fy}`, muniCode: "016616", muniName: "釧路町", prefName: "北海道", isPref: false,
     })),
     // ---- 第132巡ここまで ----
+    // ---- 第135巡（2026-12-03・§13-153） ----
+    // 平群町の R6・R5 はスキャン
+    ...(["r8", "r7", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `heguri-yosan-gaiyou-${fy}`, muniCode: "293423", muniName: "平群町", prefName: "奈良県", isPref: false,
+    })),
+    // 北中城村の R7 は公開版の予算書が議決額と食い違う・R3 はスキャン
+    ...(["r8", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `kitanakagusuku-yosansho-${fy}`, muniCode: "473278", muniName: "北中城村", prefName: "沖縄県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `engaru-yosansho-${fy}`, muniCode: "015555", muniName: "遠軽町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tatsunomachi-yosansho-${fy}`, muniCode: "203823", muniName: "辰野町", prefName: "長野県", isPref: false,
+    })),
+    // 城里町の R8・R4 は当初予算が否決され臨時会で可決された版
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shirosato-yosan-setsumei-${fy}`, muniCode: "083101", muniName: "城里町", prefName: "茨城県", isPref: false,
+    })),
+    // ---- 第135巡ここまで ----
     // ---- 第126巡（2026-12-03・§13-144） ----
     // 西海市は R3・R7 骨格・R8 の前年度列は肉付け後・R2 はスキャン
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
