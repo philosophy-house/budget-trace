@@ -700,6 +700,8 @@ const MUNI_SLUGS: Record<string, string> = {
   "052060": "oga",
   "012211": "nayoro",
   "032131": "ninohe",
+  "016438": "makubetsu",
+  "052159": "semboku",
   // 第114巡
   "343048": "kaita",
   "404471": "chikuzen",
