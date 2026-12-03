@@ -20463,11 +20463,11 @@ validate は51ソースとも error 0・warning 0。パーサは触っていな�
 - **高萩 R2**（scanned-image）: 予算書・概要・一覧表・補足資料すべて複合機のスキャン（DocuCentre-VI C6671）。予算書（1583990884_doc_9_1.pdf）は177ページで pdftotext が177文字。
 - **胎内 R6・R5・R3・R2**（parser-unsupported）: 上の「`-layout` で款名の字順が入れ替わる」。予算書（R6 一般会計 226p）はスキャンで代わりにならない。
   直す案（未実装）: 側ごとの `-raw` を samePage でも使えるようにして合計行を金額で探す、または原典の字順で確かめた款名の対応表を年度ごとに書けるオプション。
-- **小矢部 R7**（scanned-image）: 概要・予算書・予算概要説明書・記者発表資料（202502kisyakaiken1.pdf）がすべて Microsoft Print To PDF の画像。WARP に 2025年春のテキスト層のある版があるかは未確認。
+- **小矢部 R7**（scanned-image）: 概要・予算書・予算概要説明書・記者発表資料（202502kisyakaiken1.pdf）がすべて Microsoft Print To PDF の画像。WARP に 2025年春のテキスト層のある版があるかは未確認（unrecordable.ts の理由にもそう書いた）。
 - **伊豆 R2**（parser-unsupported）: 廃止款「自動車取得税交付金」の行が款番号欄 `-`・款名が金額行の上下に割れる形で、前年度 Σ が −35,000 ずれる（`dashAsZero`・`abolishedKanNames` でも届かない）。
   URL は https://www.city.izu.shizuoka.jp/material/files/group/4/01020201_pdf_202032_rad3B00D.pdf（p.8/9・同じオプション）。
 - **養老町 R7・R6・R5**（scanned-image）: 1bit CCITT のスキャン（R7 7.pdf・R6 r6ippan-tousyo.pdf・R5 r5ippan.pdf。R5 は旧サイトの WARP の写しもスキャン）。**R2**（no-material）: 旧サイトの予算書ページの WARP の最初の写し（2021-05-13）から R3 しか無い。
-- **あわら R6〜R2**（no-material）: 予算書がウェブに載ったことが無い。「当初予算の概要」（R6 043.pdf〜R2 033.pdf）は万円単位の広報で款がまとめてある。
+- **あわら R6〜R2**（no-material）: 予算書が市のサイトにも WARP にも見当たらない（2026-12-03 時点）。「当初予算の概要」（R6 043.pdf〜R2 033.pdf）は万円単位の広報で款がまとめてある。
 
 #### ライセンス（2026-12-03 確認）
 

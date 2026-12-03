@@ -4096,7 +4096,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   すべて Microsoft Print To PDF で作られた画像（テキスト層なし。予算概要説明書の款別は図だけ）。
     code: "162094", name: "小矢部市", dataset: "budget", fiscalYears: ["R7"],
     categories: ["scanned-image"],
-    reason: "予算の概要・予算書・説明資料のどれもが画像として作られた PDF で、文字の情報が入っていない。",
+    reason: "市のウェブサイトに載っている予算の概要・予算書・説明資料のどれもが画像として作られた PDF で、文字の情報が入っていない（国立国会図書館の保存に別の版があるかは確かめていない）。",
     url: "https://www.city.oyabe.toyama.jp/shiseijyouhou/1001787/1001798/1006975.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
   },
@@ -4131,7 +4131,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   それより前の財政ページの WARP の一覧にも予算書は無い。「当初予算の概要」（R6 043.pdf〜R2 033.pdf）は万円単位の広報で、款をまとめた区分がある（千円で Σ が立たない）。
     code: "182087", name: "あわら市", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material"],
-    reason: "この年度の予算書が市のウェブサイトに載ったことが無い（国立国会図書館の保存にも無い）。広報用の「当初予算の概要」は万円単位で款がまとめてあり、款別の表にならない。",
+    reason: "この年度の予算書が、市のウェブサイトにも国立国会図書館の保存にも見当たらない。広報用の「当初予算の概要」は万円単位で款がまとめてあり、款別の表にならない。",
     url: "https://www.city.awara.lg.jp/mokuteki/cityinfo/cityinfo0201/p000069.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
   },
