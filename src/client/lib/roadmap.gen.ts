@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 929,
+  "budgetCount": 937,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6499,
-  "fileCount": 9204,
-  "archivedCount": 4894,
+  "sourceCount": 6542,
+  "fileCount": 9247,
+  "archivedCount": 4900,
   "licenseOpen": 151,
-  "licensePermission": 6251,
+  "licensePermission": 6294,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1739,6 +1739,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "上市町",
+      "code": "163228",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "立山町",
       "code": "163236",
       "years": 7,
@@ -1925,6 +1931,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "美濃市",
+      "code": "212075",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "瑞浪市",
       "code": "212083",
       "years": 7,
@@ -1981,6 +1993,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "岐南町",
       "code": "213021",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "神戸町",
+      "code": "213811",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2509,6 +2527,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "猪名川町",
       "code": "283011",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "多可町",
+      "code": "283657",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3641,6 +3665,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "揖斐川町",
+      "code": "214019",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "大野町",
       "code": "214035",
       "years": 6,
@@ -3795,6 +3825,12 @@ export const ROADMAP_PROGRESS = {
       "code": "282219",
       "years": 6,
       "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "福崎町",
+      "code": "284432",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
     },
     {
       "name": "大和高田市",
@@ -5101,6 +5137,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "名張市",
       "code": "242080",
+      "years": 2,
+      "range": "R2〜R8（2年度）"
+    },
+    {
+      "name": "与謝野町",
+      "code": "264652",
       "years": 2,
       "range": "R2〜R8（2年度）"
     },

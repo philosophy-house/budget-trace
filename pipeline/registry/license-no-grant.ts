@@ -216,4 +216,8 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "いの町", license: "© INO TOWN All Rights Reserved" },
   // 第130巡: 日野町（滋賀）は権利の所在だけで許諾の述語が無い（豊田・富山と同型）
   { who: "日野町", license: "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。" },
+  // 第133巡（2026-12-03・docs/data-sources.md §13-151）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  { who: "神戸町（岐阜県）", license: "Copyright © GODO TOWN All Rights Reserved." },
+  { who: "多可町", license: "Copyright © 2026 Taka Town All Rights Reserved." },
+  // ---- 第133巡ここまで ----
 ];
