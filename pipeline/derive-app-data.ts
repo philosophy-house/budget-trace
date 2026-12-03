@@ -4510,6 +4510,39 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `omaezaki-yosansho-${fy}`, muniCode: "222232", muniName: "御前崎市", prefName: "静岡県", isPref: false,
     })),
     // ---- 第115巡ここまで ----
+    // ---- 第121巡（2026-12-03・§13-139） ----
+    // いちき串木野市の R3・R2 は概要がスキャン画像
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `ichikikushikino-yosan-gaiyou-${fy}`, muniCode: "462195", muniName: "いちき串木野市", prefName: "鹿児島県", isPref: false,
+    })),
+    // うきは市は R2・R6 骨格 ⇒ R3・R7 に prevNote
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ukiha-yosansho-${fy}`, muniCode: "402257", muniName: "うきは市", prefName: "福岡県", isPref: false,
+    })),
+    // 鹿島市（佐賀県）は R4・R8 骨格・R5 の前年度列は肉付け後
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kashima-saga-yosan-setsumei-${fy}`, muniCode: "412074", muniName: "鹿島市", prefName: "佐賀県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kitsuki-tosho-yosan-${fy}`, muniCode: "442101", muniName: "杵築市", prefName: "大分県", isPref: false,
+    })),
+    // 宮若市 R4 は議会修正前の原案（R5 に prevNote）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `miyawaka-yosansho-${fy}`, muniCode: "402265", muniName: "宮若市", prefName: "福岡県", isPref: false,
+    })),
+    // 日出町の R6 は款別のページの文字が図形
+    ...(["r8", "r7", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hiji-yosansho-${fy}`, muniCode: "443417", muniName: "日出町", prefName: "大分県", isPref: false,
+    })),
+    // みやき町は R3・R7 骨格 ⇒ R4・R8 に prevNote
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `miyaki-yosansho-${fy}`, muniCode: "413461", muniName: "みやき町", prefName: "佐賀県", isPref: false,
+    })),
+    // 対馬市の R7 は画像だけの PDF・R3・R2 は予算書がウェブに無い
+    ...(["r8", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `tsushima-nagasaki-yosansho-${fy}`, muniCode: "422096", muniName: "対馬市", prefName: "長崎県", isPref: false,
+    })),
+    // ---- 第121巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `yuzawa-yosansho-${fy}`, muniCode: "052078", muniName: "湯沢市", prefName: "秋田県", isPref: false,
