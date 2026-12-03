@@ -4341,7 +4341,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   WARP の財政係のページ（2020〜2024 の各9月）にも当初予算へのリンクが無い。「当初予算」の説明資料（R6 43409 ほか）は画像だけで万円単位・前年度額なし。
     code: "392120", name: "香美市", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material"],
-    reason: "この年度の予算書が、市のウェブサイトにも国立国会図書館の保存にも見当たらない（予算書の公表は令和7年度から）。",
+    reason: "この年度の予算書が、市のウェブサイトにも国立国会図書館の保存にも見当たらない（市のサイトの予算書のページは令和7年度と令和8年度の2つだけ）。",
     url: "https://www.city.kami.lg.jp/soshiki/6/",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
   },
@@ -4359,7 +4359,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   予算概要（3732.html・R3 以前は WARP）は歳入を6区分（市税・譲与税交付金・地方交付税・国県支出金・市債・その他）に集約し、款別の表は本年度額だけ。
     code: "332151", name: "美作市", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "この年度の予算書は公表されていない。代わりの「予算概要」は、歳入が6つの区分にまとめられ、款ごとの表には前年度の額の列が無い。",
+    reason: "この年度の予算書が、市のウェブサイトにも国立国会図書館の保存にも見当たらない。代わりの「予算概要」は、歳入が6つの区分にまとめられ、款ごとの表には前年度の額の列が無い。",
     url: "https://www.city.mimasaka.lg.jp/shisei/keikaku/zaisei/3732.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
   },

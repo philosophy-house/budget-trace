@@ -1972,7 +1972,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
     "budget": [
       {
         "fyLabel": "令和5年度・令和4年度・令和3年度・令和2年度",
-        "reason": "この年度の予算書は公表されていない。代わりの「予算概要」は、歳入が6つの区分にまとめられ、款ごとの表には前年度の額の列が無い。",
+        "reason": "この年度の予算書が、市のウェブサイトにも国立国会図書館の保存にも見当たらない。代わりの「予算概要」は、歳入が6つの区分にまとめられ、款ごとの表には前年度の額の列が無い。",
         "checkedOn": "2026-12-03"
       }
     ]
@@ -2235,7 +2235,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
     "budget": [
       {
         "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
-        "reason": "この年度の予算書が、市のウェブサイトにも国立国会図書館の保存にも見当たらない（予算書の公表は令和7年度から）。",
+        "reason": "この年度の予算書が、市のウェブサイトにも国立国会図書館の保存にも見当たらない（市のサイトの予算書のページは令和7年度と令和8年度の2つだけ）。",
         "checkedOn": "2026-12-03"
       }
     ]
