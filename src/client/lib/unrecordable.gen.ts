@@ -1026,6 +1026,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "203611": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和2年度",
+        "reason": "款別の表の県支出金の行に別の見出しの文字が重なっていて款番号が読めず、こちらの抽出処理が対応していない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "212016": {
     "budget": [
       {
@@ -3421,6 +3430,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "064289": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度・令和6年度",
+        "reason": "予算書の歳入の見開きの金額が全角数字で書かれており、こちらの抽出処理が対応していない。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "当初予算書が町のウェブサイトに掲載されていない（予算資料のページは令和6年度から。国立国会図書館の保存は未確認）。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "052116": {
     "budget": [
       {
@@ -3613,6 +3636,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "074471": {
+    "budget": [
+      {
+        "fyLabel": "令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "当初予算書が町のウェブサイトに掲載されていない（予算書のページは令和6年度から）。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "010006": {
     "budget": [
       {
@@ -3668,12 +3700,30 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "012157": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度",
+        "reason": "当初予算書がウェブに掲載されていない。予算の概要（経営会議の資料）は歳出の款別はあるが、歳入は款ごとの一般財源の額だけで款別の総額が無い。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "012173": {
     "budget": [
       {
         "fyLabel": "令和2年度",
         "reason": "予算書は発行元のページが消えていて、ウェブの保存記録にも見つからなかった。代わりの当初予算案概要は、歳入の款別の表と同じページに地方交付税などの別の表があり、こちらの抽出がその表の合計を款別の表の合計と取り違えるため読めない。",
         "checkedOn": "2026-09-25"
+      }
+    ]
+  },
+  "012297": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "当初予算書・款別の予算の概要がウェブに掲載されていない。掲載されている事務事業別予算概要説明書は歳出の事業ごとの一覧で、款名と歳入が無い。",
+        "checkedOn": "2026-12-03"
       }
     ]
   },
@@ -3880,6 +3930,12 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "072141": [
+    "budget"
+  ],
+  "012157": [
+    "budget"
+  ],
+  "012297": [
     "budget"
   ],
   "012360": [

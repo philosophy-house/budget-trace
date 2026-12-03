@@ -1,0 +1,12 @@
+{
+  "sourceId": "shimosuwa-yosan-r4",
+  "files": [
+    {
+      "filename": "tousyo.pdf",
+      "sha256": "f90e538cca403bc3b76d4fa785f3a4e508eace7f3b0da71e71be8b013153fe2f",
+      "bytes": 220112,
+      "fetchedAt": "2026-12-03T12:24:11.982Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20220511/20220511030847/https://www.town.shimosuwa.lg.jp/www/contents/1001000000478/simple/tousyo.pdf"
+    }
+  ]
+}

@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 870,
+  "budgetCount": 877,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6191,
-  "fileCount": 8890,
-  "archivedCount": 4626,
+  "sourceCount": 6228,
+  "fileCount": 8927,
+  "archivedCount": 4631,
   "licenseOpen": 151,
-  "licensePermission": 5943,
+  "licensePermission": 5980,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -779,6 +779,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "留萌市",
+      "code": "012122",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "稚内市",
       "code": "012149",
       "years": 7,
@@ -799,6 +805,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "滝川市",
       "code": "012254",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "深川市",
+      "code": "012289",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1331,6 +1343,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "川島町",
+      "code": "113468",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "上里町",
       "code": "113859",
       "years": 7,
@@ -1597,6 +1615,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "大磯町",
       "code": "143413",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "開成町",
+      "code": "143669",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3965,6 +3989,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "下諏訪町",
+      "code": "203611",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
+    },
+    {
       "name": "垂井町",
       "code": "213616",
       "years": 5,
@@ -4467,6 +4497,12 @@ export const ROADMAP_PROGRESS = {
       "code": "062073",
       "years": 3,
       "range": "R4〜R8（3年度）"
+    },
+    {
+      "name": "会津美里町",
+      "code": "074471",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
     },
     {
       "name": "富岡市",

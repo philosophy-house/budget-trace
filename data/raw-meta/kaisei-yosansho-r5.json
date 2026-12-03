@@ -1,0 +1,12 @@
+{
+  "sourceId": "kaisei-yosansho-r5",
+  "files": [
+    {
+      "filename": "10ippan1.pdf",
+      "sha256": "4ae3218c828044a373ba17f97bcd8108ce93d2b1fa960a18b55624140f5069f0",
+      "bytes": 9383242,
+      "fetchedAt": "2026-12-03T12:24:30.145Z",
+      "fetchedFrom": "https://www.town.kaisei.kanagawa.jp/div/zaimu/pdf/R5yosan/10ippan1.pdf"
+    }
+  ]
+}
