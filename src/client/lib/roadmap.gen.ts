@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 786,
+  "budgetCount": 794,
   "councilCount": 474,
-  "latestFetchedAt": "2026-11-26",
+  "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 5738,
-  "fileCount": 8425,
+  "sourceCount": 5788,
+  "fileCount": 8475,
   "archivedCount": 4600,
   "licenseOpen": 150,
-  "licensePermission": 5491,
+  "licensePermission": 5541,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2663,6 +2663,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "うきは市",
+      "code": "402257",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "宮若市",
+      "code": "402265",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "嘉麻市",
       "code": "402273",
       "years": 7,
@@ -2741,6 +2753,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "鹿島市",
+      "code": "412074",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "みやき町",
+      "code": "413461",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "大村市",
       "code": "422053",
       "years": 7,
@@ -2803,6 +2827,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "中津市",
       "code": "442038",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "杵築市",
+      "code": "442101",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3497,6 +3527,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "日出町",
+      "code": "443417",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "都城市",
       "code": "452025",
       "years": 6,
@@ -3815,6 +3851,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "いちき串木野市",
+      "code": "462195",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "奄美市",
       "code": "462225",
       "years": 5,
@@ -4027,6 +4069,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "小城市",
       "code": "412082",
+      "years": 4,
+      "range": "R4〜R8（4年度）"
+    },
+    {
+      "name": "対馬市",
+      "code": "422096",
       "years": 4,
       "range": "R4〜R8（4年度）"
     },

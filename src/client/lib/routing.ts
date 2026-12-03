@@ -581,6 +581,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "452084": "saito",
   "422070": "hirado",
   "412104": "kanzaki", // 佐賀県神埼市（兵庫県神崎郡・千葉県神崎町とは別）
+  // 第121巡（2026-12-03・§13-139）
+  "462195": "ichikikushikino",
+  "402257": "ukiha",
+  "412074": "kashima-saga", // ⚠ 茨城県鹿嶋市 082228 が "kashima"
+  "442101": "kitsuki",
+  "402265": "miyawaka",
+  "443417": "hiji",
+  "413461": "miyaki",
+  "422096": "tsushima-nagasaki", // ⚠ 愛知県津島市 232084 が "tsushima"
   "362051": "yoshinogawa",
   "332127": "setouchi", // ⚠ 鹿児島県瀬戸内町 465259 とは別団体（瀬戸内町は未収録）
   "322067": "yasugi",

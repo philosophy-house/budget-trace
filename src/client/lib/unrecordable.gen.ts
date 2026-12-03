@@ -2246,6 +2246,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "422096": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度",
+        "reason": "予算書が画像だけの PDF で、文字の情報が入っていない。財政課の当初予算の資料は円グラフで、前年度の額が無い。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和3年度・令和2年度",
+        "reason": "当初予算書がウェブに掲載されていない（議会のページは審議結果だけ）。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "422118": {
     "budget": [
       {
@@ -2401,6 +2415,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "443417": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度",
+        "reason": "予算書も当初予算の概要も、款別の表のページの文字が図形として書き出されていて、文字の情報が入っていない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "452017": {
     "budget": [
       {
@@ -2466,6 +2489,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和2年度",
         "reason": "歳入の表の最後にある廃止された款（自動車取得税交付金）の行が、款番号の欄に 0 を置き、目印も「皆減」の語も持たない。こちらの抽出はこの書き方に対応しておらず、その行だけが落ちて前年度の歳入の合計が合わなくなる。",
         "checkedOn": "2026-09-25"
+      }
+    ]
+  },
+  "462195": {
+    "budget": [
+      {
+        "fyLabel": "令和3年度・令和2年度",
+        "reason": "当初予算の概要が紙をスキャンした画像で、文字の情報が入っていない。予算書はウェブに掲載されていない。",
+        "checkedOn": "2026-12-03"
       }
     ]
   },

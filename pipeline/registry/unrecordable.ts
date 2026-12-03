@@ -4046,4 +4046,37 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.oda.lg.jp/ohda_city/city_organization/25/32/303/1731/",
     checkedOn: "2026-11-26", ref: "docs/data-sources.md §13-129",
   },
+  // ==== 第121巡（2026-12-03・docs §13-139）====
+  {
+    // いちき串木野市（462195）R3・R2。「当初予算の概要」r3tousyo.pdf・2020tousyoyosan.pdf はキヤノン複合機（Canon iR-ADV 6560）のスキャンでフォント0。予算書はウェブに無い。
+    code: "462195", name: "いちき串木野市", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "当初予算の概要が紙をスキャンした画像で、文字の情報が入っていない。予算書はウェブに掲載されていない。",
+    url: "https://www.city.ichikikushikino.lg.jp/zaisei1/shise/yosan/yosan.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-139",
+  },
+  {
+    // 日出町（443417）R6。予算書 R6-4ippan.pdf（Producer「Microsoft: Print To PDF」）はフォント0・画像0で文字が図形。概要 R6-4gaiyou.pdf も款別の比較表（p.12〜13）は文字なし。
+    code: "443417", name: "日出町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["broken-text-layer"],
+    reason: "予算書も当初予算の概要も、款別の表のページの文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://www.town.hiji.lg.jp/gyoseijoho/zaisei/yosan/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-139",
+  },
+  {
+    // 対馬市（422096）R7。議会の議案ページの予算書 R7-1T-G14.pdf（15.6MB）はフォント0でテキスト層が無い。Wayback に同じ URL のテキスト版は無い。
+    code: "422096", name: "対馬市", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["scanned-image"],
+    reason: "予算書が画像だけの PDF で、文字の情報が入っていない。財政課の当初予算の資料は円グラフで、前年度の額が無い。",
+    url: "https://www.city.tsushima.nagasaki.jp/gyousei/soshiki/gikaijimukyoku/gikai/gian-shingikekka/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-139",
+  },
+  {
+    // 対馬市（422096）R3・R2。議会の「議案及び審議結果」の令和2・3年は審議結果の PDF だけで予算書が無い。財政課の「対馬市のしごと」は画像だけで款別の前年度比較も無い。Wayback の CDX（group/2）にも無い。WARP は未確認。
+    code: "422096", name: "対馬市", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["no-material"],
+    reason: "当初予算書がウェブに掲載されていない（議会のページは審議結果だけ）。",
+    url: "https://www.city.tsushima.nagasaki.jp/gyousei/soshiki/gikaijimukyoku/gikai/gian-shingikekka/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-139",
+  },
 ];
