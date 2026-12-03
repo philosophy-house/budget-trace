@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 806,
+  "budgetCount": 816,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 5838,
-  "fileCount": 8532,
-  "archivedCount": 4601,
+  "sourceCount": 5881,
+  "fileCount": 8576,
+  "archivedCount": 4602,
   "licenseOpen": 150,
-  "licensePermission": 5591,
+  "licensePermission": 5634,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -893,6 +893,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "角田市",
+      "code": "042081",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "多賀城市",
       "code": "042099",
       "years": 7,
@@ -937,6 +943,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "湯沢市",
       "code": "052078",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "鹿角市",
+      "code": "052094",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1267,6 +1279,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "毛呂山町",
       "code": "113263",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "小川町",
+      "code": "113433",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2993,6 +3011,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "矢巾町",
+      "code": "033227",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "潟上市",
       "code": "052116",
       "years": 6,
@@ -3599,6 +3623,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "七飯町",
+      "code": "013374",
+      "years": 5,
+      "range": "R2〜R7（5年度）"
+    },
+    {
       "name": "弘前市",
       "code": "022021",
       "years": 5,
@@ -3627,6 +3657,12 @@ export const ROADMAP_PROGRESS = {
       "code": "042072",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "北秋田市",
+      "code": "052132",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
     },
     {
       "name": "東根市",
@@ -4131,6 +4167,12 @@ export const ROADMAP_PROGRESS = {
       "code": "044067",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "上山市",
+      "code": "062073",
+      "years": 3,
+      "range": "R4〜R8（3年度）"
     },
     {
       "name": "富岡市",

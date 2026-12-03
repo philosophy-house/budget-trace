@@ -4451,6 +4451,39 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7"] as const).map((fy) => ({
       srcId: `nanyo-yosansho-${fy}`, muniCode: "062138", muniName: "南陽市", prefName: "山形県", isPref: false,
     })),
+    // ---- 第118巡（2026-12-03・§13-136） ----
+    // 大和町（宮城）は款別の予算資料をウェブに出しておらず、R3 の議会要覧だけ
+    { srcId: "taiwa-gikai-yoran-r3", muniCode: "044211", muniName: "大和町", prefName: "宮城県", isPref: false },
+    // 北秋田市の R5 は文字が輪郭化・R2 は資料なし
+    ...(["r8", "r7", "r6", "r4", "r3"] as const).map((fy) => ({
+      srcId: `kitaakita-yosansho-${fy}`, muniCode: "052132", muniName: "北秋田市", prefName: "秋田県", isPref: false,
+    })),
+    // 上山市の R6・R5・R3・R2 は款別集計表の市税の行が読めない（パーサ未対応）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `kaminoyama-yosansho-${fy}`, muniCode: "062073", muniName: "上山市", prefName: "山形県", isPref: false,
+    })),
+    { srcId: "kaminoyama-kanbetsu-r4", muniCode: "062073", muniName: "上山市", prefName: "山形県", isPref: false },
+    // 七飯町の R8 は議会修正後の款別が前年度列の無い資料だけ・R4 は政策予算（肉付け後）の数字だけ
+    ...(["r7", "r6", "r5", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nanae-yosan-gaiyou-${fy}`, muniCode: "013374", muniName: "七飯町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kazuno-tousho-gaiyou-${fy}`, muniCode: "052094", muniName: "鹿角市", prefName: "秋田県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kakuda-yosan-setsumei-${fy}`, muniCode: "042081", muniName: "角田市", prefName: "宮城県", isPref: false,
+    })),
+    // 矢巾町の R5 は文字が輪郭化
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yahaba-yosan-setsumei-${fy}`, muniCode: "033227", muniName: "矢巾町", prefName: "岩手県", isPref: false,
+    })),
+    // 松伏町は予算書の大半がスキャンで、概要は歳入の款名が壊れる（R5 の予算書だけテキスト）
+    { srcId: "matsubushi-yosansho-r5", muniCode: "114651", muniName: "松伏町", prefName: "埼玉県", isPref: false },
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ogawa-saitama-yosansho-${fy}`, muniCode: "113433", muniName: "小川町", prefName: "埼玉県", isPref: false,
+    })),
+    // 二宮町の R7 は予算書の数字が化ける・R6 以前は予算書なし（概要はパーサ未対応）
+    { srcId: "ninomiya-yosansho-r8", muniCode: "143421", muniName: "二宮町", prefName: "神奈川県", isPref: false },
     // ---- 第104巡（2026-11-12・§13-121） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `yoshinogawa-tousyo-yosan-gaiyou-${fy}`, muniCode: "362051", muniName: "吉野川市", prefName: "徳島県", isPref: false,

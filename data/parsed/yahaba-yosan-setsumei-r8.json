@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "yahaba-yosan-setsumei-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T07:12:56.255Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 11868500,
+  "expenditureTotal": 11868500,
+  "prevRevenueTotal": 11812500,
+  "prevExpenditureTotal": 11812500,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 4105202,
+      "prevAmount": 3994652,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 170674,
+      "prevAmount": 167507,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 9936,
+      "prevAmount": 1107,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 17348,
+      "prevAmount": 8454,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 7691,
+      "prevAmount": 3940,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 84701,
+      "prevAmount": 83469,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 962156,
+      "prevAmount": 858774,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 124,
+      "prevAmount": 12754,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 45093,
+      "prevAmount": 25578,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 2417575,
+      "prevAmount": 2107804,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2827,
+      "prevAmount": 3052,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 78987,
+      "prevAmount": 123337,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 79985,
+      "prevAmount": 77482,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 1796826,
+      "prevAmount": 1647570,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 1100924,
+      "prevAmount": 980282,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 14532,
+      "prevAmount": 14491,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 153054,
+      "prevAmount": 203054,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 431031,
+      "prevAmount": 926094,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 60000,
+      "prevAmount": 60000,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 90034,
+      "prevAmount": 68099,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 239800,
+      "prevAmount": 445000,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 125790,
+      "prevAmount": 129187,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1508758,
+      "prevAmount": 1949354,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 4718542,
+      "prevAmount": 4252197,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 941273,
+      "prevAmount": 957734,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 25753,
+      "prevAmount": 27825,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 645195,
+      "prevAmount": 546056,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 130189,
+      "prevAmount": 105850,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1049052,
+      "prevAmount": 1118064,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 391940,
+      "prevAmount": 395817,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1132315,
+      "prevAmount": 1134848,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 2200,
+      "prevAmount": 2200,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 1188492,
+      "prevAmount": 1184367,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 9000,
+      "prevAmount": 9000,
+      "locator": {
+        "file": "R8setumai.pdf",
+        "page": 3
+      }
+    }
+  ]
+}
