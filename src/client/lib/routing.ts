@@ -668,7 +668,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "052116": "katagami",
   "143014": "hayama",
   "212181": "motosu",
-  "162060": "namerikawa", // ⚠ 埼玉県滑川町 113417 とは別団体（滑川町は未収録）
+  "162060": "namerikawa", // ⚠ 埼玉県滑川町 113417（"namegawa"）とは別団体
   "282278": "shiso",
   "152251": "uonuma",
   "152081": "ojiya",
@@ -725,6 +725,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "213411": "yoro",
   "282251": "asago",
   "182087": "awara",
+  // 第128巡（2026-12-03・§13-146）
+  "103454": "yoshioka",
+  "124109": "yokoshibahikari",
+  "193844": "showa-yamanashi", // ⚠ 群馬県昭和村 104485・福島県昭和村 074462 とは別団体
+  "093424": "mashiko",
+  "085219": "yachiyo-ibaraki", // ⚠ 千葉県八千代市 122211 が "yachiyo"
+  "123226": "shisui",
+  "123293": "sakae-chiba", // ⚠ 長野県栄村 206024 とは別団体
+  "202134": "iiyama",
+  "113417": "namegawa", // ⚠ 富山県滑川市 162060 が "namerikawa"
+  "203211": "karuizawa",
   // 第125巡（2026-12-03）
   "364029": "kitajima",
   "342033": "takehara",
@@ -733,6 +744,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "332151": "mimasaka",
   "342114": "otake",
   "343072": "kumano-hiroshima", // ⚠ 三重県熊野市 242128 とは別団体
+  // 第130巡（2026-12-03）
+  "254258": "aisho",
+  "352136": "mine",
+  "302058": "gobo",
+  "282227": "yabu",
+  "322075": "gotsu",
+  "293431": "sango", // ⚠ 埼玉県三郷市 112372 が "misato"
+  "393860": "ino",
+  "253839": "hino-shiga", // ⚠ 東京都日野市 132128 が "hino"・鳥取県日野町 314021 とは別団体
   "083411": "tokaimura", // ⚠ 愛知県東海市 232220 が "tokai"
   "162043": "uozu",
   "406210": "kanda",
@@ -753,6 +773,16 @@ const MUNI_SLUGS: Record<string, string> = {
   "052159": "semboku",
   "062090": "nagai",
   "032140": "hachimantai",
+  // 第127巡（2026-12-03・§13-145）
+  "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本の美里町とは別団体
+  "012238": "nemuro",
+  "016926": "nakashibetsu",
+  "052141": "nikaho",
+  "063819": "takahata",
+  "044458": "kami-miyagi", // ⚠ 香美市 392120 が "kami-kochi"・兵庫県香美町 285854 とは別団体
+  "074616": "nishigo",
+  "012190": "mombetsu",
+  "016101": "shinhidaka",
   // 第114巡
   "343048": "kaita",
   "404471": "chikuzen",
