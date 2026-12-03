@@ -1825,7 +1825,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
   "294250": {
     "budget": [
       {
-        "fyLabel": "令和5年度・令和4年度・令和3年度・令和2年度",
+        "fyLabel": "令和4年度・令和3年度・令和2年度",
         "reason": "町のウェブサイトにあるのは広報誌の特集だけで、款ごとの前年度との比較が無い（款の一部は「その他」にまとめてある）。",
         "checkedOn": "2026-12-03"
       }

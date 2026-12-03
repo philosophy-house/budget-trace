@@ -4328,9 +4328,10 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-142",
   },
   {
-    // 王寺町（294250）R5〜R2。R8〜R6 は「予算編成概要」で収録済み。R5〜R2 の掲載物は広報誌「OSHIN」の特集（yosan05.pdf ほか）で、
+    // 王寺町（294250）R4〜R2。R8〜R6 は「予算編成概要」で収録済み。R5〜R2 の現行サイトの掲載物は広報誌「OSHIN」の特集（yosan05.pdf ほか）で、
     //   一般会計は総額と増減率、款別は万円単位の円グラフ（款の一部は「その他」）だけ。当初予算書はスキャン（R8・R7 で確認）。
-    code: "294250", name: "王寺町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    //   ⚠ R5 は載せない — Wayback の 2023-12-07 の 120.html に R5 の編成概要がリンクされているかを確かめられていない（理由が特定できていない）。
+    code: "294250", name: "王寺町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
     categories: ["format-mismatch"],
     reason: "町のウェブサイトにあるのは広報誌の特集だけで、款ごとの前年度との比較が無い（款の一部は「その他」にまとめてある）。",
     url: "https://www.town.oji.nara.jp/kakuka/somu/seisakusuishin/zaisei_jyouhou/120.html",
