@@ -178,6 +178,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "豊前市", license: "Copyright © Buzen City. All Rights Reserved." },
   { who: "中城村", license: "Copyright © Nakagusuku Village All Rights Reserved." },
   { who: "壱岐市", license: "Copyright(C)2024  Iki City. All Rights Reserved." },
+  // 第136巡（2026-12-03・docs/data-sources.md §13-154）: 吉見町・基山町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "吉見町", license: "Copyright (c) 2021 Yoshimi Town. All Rights Reserved." },
+  { who: "基山町", license: "© 2023 Kiyama Town." },
   // 第123巡（2026-12-03・docs/data-sources.md §13-141）: どちらも法定の範囲だけを認め、それ以外は届け出の依頼だけ（豊橋・大和町（宮城）と同じ型）
   { who: "立山町", license: "立山町ホームページに掲載されている個々の情報（文字、写真、広報紙など）の著作権は、立山町にあります。立山町ホームページの内容は、「私的使用のための複製」や「引用」等の著作権法上認められた場合に限り、出所を明示することで複製・引用・転載できます。なお、「私的使用のための複製」でない場合は、立山町ホームページ管理担当（DX推進室076-462-9969）まで届け出を行ってください。" },
   { who: "箕輪町", license: "箕輪町ホームページで提供する内容の著作権は、箕輪町が所有しています。各ページの編集著作権中、譲渡不可能な権利は、箕輪町からの委託により作成した業者が有しています。箕輪町ホームページの内容を転載・掲載する場合は、どのような形式・媒体を利用する場合でも企画振興課みのわの魅力発信室まで届け出を行なってください。" },
