@@ -1,0 +1,19 @@
+{
+  "sourceId": "ginan-yosan-jokyo-r7",
+  "files": [
+    {
+      "filename": "R7歳入予算.pdf",
+      "sha256": "c8e560fc23ba1363185959d06505cc65c8e6dda3ed958bcd73a12186c7862921",
+      "bytes": 308887,
+      "fetchedAt": "2026-12-03T07:12:59.728Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/R7%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97.pdf"
+    },
+    {
+      "filename": "R7歳出予算.pdf",
+      "sha256": "c9f7f652aa8c88ebce78cf582f35cb799cf8f5db076fd374d8d0e161b30101df",
+      "bytes": 273003,
+      "fetchedAt": "2026-12-03T07:13:00.176Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/R7%E6%AD%B3%E5%87%BA%E4%BA%88%E7%AE%97.pdf"
+    }
+  ]
+}

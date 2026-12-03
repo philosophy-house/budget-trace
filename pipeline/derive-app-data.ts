@@ -4552,6 +4552,47 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `omaezaki-yosansho-${fy}`, muniCode: "222232", muniName: "御前崎市", prefName: "静岡県", isPref: false,
     })),
     // ---- 第115巡ここまで ----
+    // ---- 第119巡（2026-12-03・§13-137） ----
+    // 潮来市は R6（歳入総括の欠落）・R4（文字層なし）・R2（化け字）が収録できない
+    ...(["r8", "r7", "r5", "r3"] as const).map((fy) => ({
+      srcId: `itako-yosansho-${fy}`, muniCode: "082236", muniName: "潮来市", prefName: "茨城県", isPref: false,
+    })),
+    // 高萩市は R2 以前がスキャン
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `takahagi-yosansho-${fy}`, muniCode: "082147", muniName: "高萩市", prefName: "茨城県", isPref: false,
+    })),
+    // 胎内市は R6・R5・R3・R2 が -layout で歳出の款名の字順が崩れる（パーサ未対応）
+    ...(["r8", "r7", "r4"] as const).map((fy) => ({
+      srcId: `tainai-yosan-shiryou-${fy}`, muniCode: "152277", muniName: "胎内市", prefName: "新潟県", isPref: false,
+    })),
+    // 小矢部市は R7 が画像 PDF
+    ...(["r8", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `oyabe-yosan-gaiyo-${fy}`, muniCode: "162094", muniName: "小矢部市", prefName: "富山県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `obama-tousho-gaiyou-${fy}`, muniCode: "182044", muniName: "小浜市", prefName: "福井県", isPref: false,
+    })),
+    // 伊豆市は R2 の廃止款の行がパーサ未対応
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `izu-yosan-shiryou-${fy}`, muniCode: "222224", muniName: "伊豆市", prefName: "静岡県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ginan-yosan-jokyo-${fy}`, muniCode: "213021", muniName: "岐南町", prefName: "岐阜県", isPref: false,
+    })),
+    // 養老町は R7・R6・R5 がスキャン
+    ...(["r8", "r4", "r3"] as const).map((fy) => ({
+      srcId: `yoro-yosansho-${fy}`, muniCode: "213411", muniName: "養老町", prefName: "岐阜県", isPref: false,
+    })),
+    // 朝来市は R3 骨格 ⇒ R4 に prevNote。R3 だけ予算書の総括
+    ...(["r8", "r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `asago-tousho-shiryou-${fy}`, muniCode: "282251", muniName: "朝来市", prefName: "兵庫県", isPref: false,
+    })),
+    { srcId: "asago-yosansho-r3", muniCode: "282251", muniName: "朝来市", prefName: "兵庫県", isPref: false },
+    // あわら市は R8・R7 だけ（R6 以前の予算書はウェブに無い）。R8 骨格
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `awara-yosansho-${fy}`, muniCode: "182087", muniName: "あわら市", prefName: "福井県", isPref: false,
+    })),
+    // ---- 第119巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `yuzawa-yosansho-${fy}`, muniCode: "052078", muniName: "湯沢市", prefName: "秋田県", isPref: false,
