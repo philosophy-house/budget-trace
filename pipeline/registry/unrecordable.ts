@@ -3670,7 +3670,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   },
   {
     // 東かがわ市（372072）R7〜R2。R8 は予算書で収録済み。概要（R8yosanngaiyou.pdf ほか・R3・R2 は WARP）の款別表に kofu-yosansho を当てると
-    //   「歳入 計 行が見つかりません」で throw（R7 で実測）。
+    //   「歳入 計 行が見つかりません」で throw（R7〜R2 の6年度とも同じ構造で実測）。
     code: "372072", name: "東かがわ市", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["parser-unsupported"],
     reason: "予算書はこの年度には公表されていない。代わりの「当初予算 主要施策概要説明資料」の款別の表は、合計の行が表の先頭にあり、自主財源・依存財源の小計や縦書きの見出し・構成比が款名の頭に混ざるため、こちらの読み取りの仕組みがまだ扱えない。",
