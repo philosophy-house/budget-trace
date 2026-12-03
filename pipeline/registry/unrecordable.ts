@@ -4096,6 +4096,62 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.oda.lg.jp/ohda_city/city_organization/25/32/303/1731/",
     checkedOn: "2026-11-26", ref: "docs/data-sources.md §13-129",
   },
+  // ==== 第122巡（2026-12-03・docs §13-140）====
+  {
+    // 大河原町（043214）R8〜R2。年度ごとの一般会計予算書のページ（/2583.htm から R8 /8088.htm … R2 /3318.htm）に分冊で載る総括（歳入・歳出の各1ページ）が、
+    //   どの年度もフォント0・画像0（Producer は DocuWorks／Microsoft Print To PDF）で pdftotext が0字。画像で見ると表は健全（R8 歳入合計 12,923,206 千円・前年度列は当初）。
+    //   事項別明細・第1表も同じく文字なし。広報の予算特集も輪郭化・画像化。予算執行状況は補正後の額で前年度列が無い。
+    code: "043214", name: "大河原町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["broken-text-layer"],
+    reason: "当初予算書の款別の表（歳入歳出予算事項別明細書の総括）は掲載されているが、どの年度も文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://www.town.ogawara.miyagi.jp/2583.htm",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
+  {
+    // 幕別町（016438）R5・R2。款別予算額の資料（2ページの PDF）は現行サイトにも Wayback（/chosei/zaisei/* の CDX 134件）にも無い。
+    //   代わりの予算書（議会の議案資料 R5i-yosann.pdf・20200227-R02ippan.pdf）は総括の歳入1枚目（物理 p.18）の文字がアウトライン化されていてテキスト層が無い（p.19 以降はある）。
+    code: "016438", name: "幕別町", dataset: "budget", fiscalYears: ["R5", "R2"],
+    categories: ["broken-text-layer"],
+    reason: "款別の予算額の資料がウェブに残っておらず、予算書の款別の表（総括）の歳入のページは文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://www.town.makubetsu.lg.jp/chosei/choseiunei/yosan/3902.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
+  {
+    // 仙北市（052159）R7。予算書（議案 250225_gian_02.pdf・差し替え版 _02_2.pdf）は225ページ中96ページ（第1表 p.6〜11・総括と歳入明細 p.14〜36）の文字が輪郭化
+    //   （pdffonts は CID TrueType 1つ・pdfimages 0件・スキャンではない）。画像で見ると表は健全。「当初予算案の概要」は歳出が性質別で款別ではない。
+    code: "052159", name: "仙北市", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["broken-text-layer"],
+    reason: "当初予算書の款別の表（総括）のページは、文字が図形として書き出されていて、文字の情報が入っていない。当初予算案の概要は歳出が性質別の表だけで、款別の表が無い。",
+    url: "https://www.city.semboku.akita.jp/government/assembly/gian.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
+  {
+    // 仙北市（052159）R2。予算書（2002_gian_*）は現行サイトで 404・WARP に捕捉なし（Wayback は偵察中に IA が停止して未確認）。
+    //   概要（/government/information/documents/1_R2yosannogaiyo.pdf）は歳出が性質別。
+    code: "052159", name: "仙北市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "当初予算書が市のサイトから消えていて、国立国会図書館の保存（WARP）にも無い（Internet Archive は未確認）。当初予算の概要は歳出が性質別の表だけで、款別の表が無い。",
+    url: "https://www.city.semboku.akita.jp/government/assembly/gian.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
+  {
+    // 長井市（062090）R4・R3。予算の一覧（現行 /event_shisei/gyoseiunei/2/3/index.html・WARP 2018〜2026 の旧サイト /administration_information/gyosei/3/3/ を含む）に一度も載らず、
+    //   ファイル名を約50通り当てても 404 か WARP に無し。同じフォルダの R4・R3 の地方消費税交付金の充当事業の PDF は生きている。広報ながい R4.4.1号・R3.4.1号の予算特集は万円の円グラフで前年度も無い。
+    code: "062090", name: "長井市", dataset: "budget", fiscalYears: ["R4", "R3"],
+    categories: ["no-material"],
+    reason: "当初予算の款別の資料が、市の予算のページにも国立国会図書館の保存（WARP）にも見つからない。広報の予算特集は円グラフで、款別の前年度の額が無い。",
+    url: "https://www.city.nagai.yamagata.jp/event_shisei/gyoseiunei/2/3/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
+  {
+    // 八幡平市（032140）R3。年度ページ /soshiki/kizai/11066.html・PDF attachment/10710.pdf（原本 1.87MB）は現行サイトで 404。Wayback の CDX は 2022-12-03 の1回だけが 200 で、
+    //   取得した中身は 1,048,576 バイトちょうどで切れていて開けない（pdfinfo・qpdf とも失敗）。WARP は館内限定公開で館外から取れない。
+    code: "032140", name: "八幡平市", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["no-material"],
+    reason: "当初予算書は市のサイトから消えていて、インターネット上に残る写しは途中で切れていて開けない。国立国会図書館の保存（WARP）は館内でしか見られない。",
+    url: "https://www.city.hachimantai.lg.jp/soshiki/kizai/11066.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
   // ==== 第126巡（2026-12-03・docs §13-144）====
   {
     // 三股町（453412）。財政のカテゴリ（/categories/index/zaisei）は財政状況の公表・財務書類などだけで、予算書・予算の概要が無い。
