@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 795,
+  "budgetCount": 796,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 5787,
-  "fileCount": 8481,
-  "archivedCount": 4600,
+  "sourceCount": 5789,
+  "fileCount": 8483,
+  "archivedCount": 4601,
   "licenseOpen": 150,
-  "licensePermission": 5540,
+  "licensePermission": 5542,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4323,6 +4323,12 @@ export const ROADMAP_PROGRESS = {
       "code": "172014",
       "years": 2,
       "range": "R4〜R5（2年度）"
+    },
+    {
+      "name": "あわら市",
+      "code": "182087",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
     },
     {
       "name": "沼津市",

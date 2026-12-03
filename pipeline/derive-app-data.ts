@@ -4546,6 +4546,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `asago-tousho-shiryou-${fy}`, muniCode: "282251", muniName: "朝来市", prefName: "兵庫県", isPref: false,
     })),
     { srcId: "asago-yosansho-r3", muniCode: "282251", muniName: "朝来市", prefName: "兵庫県", isPref: false },
+    // あわら市は R8・R7 だけ（R6 以前の予算書はウェブに無い）。R8 骨格
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `awara-yosansho-${fy}`, muniCode: "182087", muniName: "あわら市", prefName: "福井県", isPref: false,
+    })),
     // ---- 第119巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
