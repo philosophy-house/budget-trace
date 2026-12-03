@@ -67470,6 +67470,321 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第128巡ここまで ----
+  // ---- 第130巡（2026-12-03・docs/data-sources.md §13-148） ----
+  // 愛荘町（滋賀県愛知郡・団体コード 254258 ＝ 総務省 R6.json から実引き）。予算の年度ページ（/soshiki/keiei/4/11/yosan/）に1本ずつ置かれた
+  //   「当初予算概要」PDF の「歳入一覧表」「（２）歳出 目的別」。千円。歳入21款・歳出13款。款番号なし（kanNoless）。
+  //   列順は [前年度, 構成比, 当年度, 構成比, 増減額, 増減率] で、合計行だけ構成比が整数 100 ⇒ 款行と合計行で添字を分ける。
+  //   ⚠ 歳入の款名末尾に自主財源の印「★」⇒ stripChars（外すと「町税★」など8款が汚れたまま Σ差0 で通る）。
+  //   物理ページ: R8・R5 は p.8/p.10、R7・R6 は p.10/p.12（印字ページとのずれ +4）。
+  //   前年度列は当初（R8↔R7・R7↔R6・R6↔R5 で全款一致、R5 の前年度 11,094,000 は R8 概要の「当初予算規模の年度別推移」の R4 と一致）。
+  //   ⚠ R8 は骨格予算（概要 p.3）⇒ skeleton-budgets.ts・R8 に prevNote。R9 を収録するときは前年度列が肉付け後かを確かめる。
+  //   R4・R3 はスキャン画像（テキスト層なし）、R2 は歳入の法人事業税交付金の前年度欄が「-」で既存オプションでは前年度 Σ が割れる ⇒ unrecordable.ts。
+  // ライセンス: 「著作権・リンク・免責事項について」（/soshiki/mirai/5/849.html）。オープンデータのページは無い。
+  //   リンクは「愛荘町ホームページリンク設定事務等取扱要綱」第2条「トップページへのリンクを原則自由とする」＝トップページだけを自由とする文型（綾川・燕と同じ）⇒ `noDeepLink`。
+  ...([
+    ["R8", "r08_toushoyosangaiyo.pdf", "14956", 8, 10],
+    ["R7", "reiwa7nendotousyoyosangaiyo.pdf", "13527", 10, 12],
+    ["R6", "reiwa6nendotousyoyosangaiyou.pdf", "11502", 10, 12],
+    ["R5", "r5tousyoyosanngaiyou1.pdf", "10132", 8, 10],
+  ] as const).map(([fy, file, page, rp, ep]) => ({
+    id: `aisho-yosangaiyo-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 愛荘町当初予算概要（一般会計 歳入一覧表・歳出目的別）`,
+    publisher: "愛荘町",
+    url: `https://www.town.aisho.shiga.jp/material/files/group/6/${file}`,
+    landingPage: `https://www.town.aisho.shiga.jp/soshiki/keiei/4/11/yosan/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "愛荘町（一般会計・団体コード254258）",
+    license: "愛荘町が運営するホームページ（以下、「ホームページ」という）に掲載されている個々の情報（文字、写真、イラスト等）は愛荘町（以下、「当町」）著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されます。ホームページの内容の全部または一部については、適宜の方法で出所を明示することにより、私的使用または引用等著作権法上認められた行為として、引用、転載、複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。ホームページの内容の全部または一部について、当町に無断で改変を行うことはできません。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: ep,
+      revenueHeading: "歳入一覧表", expenditureHeading: "目的別",
+      revenueTotalLabel: "計", expenditureTotalLabel: "合計",
+      kanNoless: true,
+      amountIntIndex: 1, prevIntIndex: 0,
+      totalAmountIntIndex: 2, totalPrevIntIndex: 0,
+      stripChars: { revenue: "★" },
+      ...(fy === "R8"
+        ? { prevNote: "本年度（令和8年度）の当初予算は骨格予算です（「令和８年度当初予算概要」に「令和８年度当初予算は、町長選挙を踏まえ、骨格予算として継続事業および義務的経費を中心に編成を行い、新規事業や政策的経費は、肉付予算として、以後の補正予算により対応することとしました。」とあります）。前年当初比は、この骨格予算と前年度の当初予算との比較です。" }
+        : {}),
+    },
+  } satisfies SourceEntry)),
+  // 美祢市（山口県・団体コード 352136 ＝ 総務省 R6.json から実引き）。「予算の状況」（www2.city.mine.lg.jp/gyosei/gyozaisei/3866.html）の
+  //   「予算の概要及び主要事業一覧」（R8 は102ページ）。物理 p.6（印字 4）＝歳入の款別表、物理 p.10（印字 8）＝歳出【目的別分類】。千円。
+  //   R8〜R2 の7年度とも同じ様式・同じ物理ページ。ファイル名（group の番号を含む）に規則は無い。
+  //   歳入に款番号の無い廃止款の行がある（R8「環境性能割交付金」当年度0、R2「自動車取得税交付金」当年度0）。
+  //   前年度列は当初（列見出し「前年当初」・R8↔R7 … R2↔H31 の7組で全款一致）。
+  //   ⚠⚠ R6・R2・H31 は骨格予算（各年度の概要「予算編成の方針」・R8 概要 p.4 の注記「※骨格予算：平成14年度（旧美祢市）、令和元年度、令和２年度、令和６年度」）
+  //     ⇒ skeleton-budgets.ts。R6・R2 に本年度の prevNote、R7・R3 に前年度の prevNote（R2 は前年度 H31 も骨格）。
+  // ライセンス: 著作権・利用条件・リンクの条項がサイトに無く、全ページのフッターだけ ⇒ license-no-grant.ts で要許可。
+  //   山口県オープンデータカタログの美祢市27件に予算・財政は無い。リンクの条項が無い ⇒ `noDeepLink` は立てない。
+  ...([
+    ["R8", "62/R8yosangaiyou.pdf", null],
+    ["R7", "62/R7yosannnogaiyou.pdf",
+      "前年度（令和6年度）の当初予算は骨格予算です（「令和6年度予算の概要」に「本市の令和６年度の当初予算につきましては、４月に執行される美祢市長・美祢市議会議員一般選挙を控えて骨格予算を基本とした予算編成を行い、義務的経費のほか行政運営に必要不可欠な経費や継続的事業費について当初予算に予算を計上しています。」とあります）。ここでの前年度額はその骨格予算の当初額で、その後の肉付けを含みません。"],
+    ["R6", "62/r6yosangaiyou.pdf",
+      "本年度（令和6年度）の当初予算は骨格予算です（「令和6年度予算の概要」に「本市の令和６年度の当初予算につきましては、４月に執行される美祢市長・美祢市議会議員一般選挙を控えて骨格予算を基本とした予算編成を行い、義務的経費のほか行政運営に必要不可欠な経費や継続的事業費について当初予算に予算を計上しています。」とあります）。前年当初比は、この骨格予算と前年度の当初予算との比較です。"],
+    ["R5", "62/R5yosanngaiyou.pdf", null],
+    ["R4", "62/R4yosangaiyou5.pdf", null],
+    ["R3", "3/R3yosangaiyou2.pdf", "前年度（令和2年度）の当初予算は骨格予算です（「令和3年度予算の概要」の財政規模の推移の図の注記に「※ 骨格予算：平成14年度（旧美祢市）、令和元年度、令和２年度」とあります）。ここでの前年度額はその骨格予算の当初額で、その後の肉付けを含みません。"],
+    ["R2", "3/R2yosangaiyou2.pdf", "本年度（令和2年度）の当初予算は骨格予算で、前年度（令和元年度）の当初予算も骨格予算です（「令和2年度予算の概要」に「４月に執行される美祢市長・美祢市議会議員一般選挙を控えて骨格予算を基本とした予算編成を行い、義務的経費のほか行政運営に必要不可欠な経費や継続的事業費について当初予算に予算を計上しています。」、財政規模の推移の図の注記に「※ 骨格予算：平成14年度（旧美祢市）、令和元年度、令和２年度」とあります）。前年当初比は、骨格予算どうしの比較です。"],
+  ] as const).map(([fy, file, prevNote]) => ({
+    id: `mine-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 美祢市予算の概要及び主要事業一覧（一般会計 歳入・歳出目的別）`,
+    publisher: "美祢市",
+    url: `https://www2.city.mine.lg.jp/material/files/group/${file}`,
+    landingPage: "https://www2.city.mine.lg.jp/gyosei/gyozaisei/3866.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "美祢市（一般会計・団体コード352136）",
+    license: "Copyright (c) 2020 Mine City. All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 6, expenditurePage: 10,
+      revenueHeading: "（単位：千円、％）", expenditureHeading: "【目的別分類】",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      ...(prevNote ? { prevNote } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 御坊市（和歌山県・団体コード 302058 ＝ 総務省 R6.json から実引き）。財政課の「予算の概要」（各年2月）の「４．一般会計予算資料（１）款別予算額」。
+  //   歳入・歳出は別ページ（R8・R6 は p.9/p.10、R7・R5〜R2 は p.8/p.9）。千円。歳入21款（R2 は番号なしの廃止款「（自動車取得税交付金）」0 / 11,944 を含めて22行）・歳出14款。
+  //   ⚠ 予算のページが2系統ある。市政メニュー側 /sisei/zaisei/yosan/ は R6 で止まっている。正は組織側 /sosiki/somu/zaisei/tanto/zaisei/yosansyo/（R2 は「令和2年度以前」のまとめページ）。
+  //   前年度列は当初（R8↔R7 … R3↔R2 の6組で35款全件一致・R2↔H31 は新設款の前年度0だけが差）。R8 の総額 14,357,017 は予算書第1条と一致。
+  //   7年度の概要に「骨格」「肉付」は0件。
+  // ライセンス: 「著作権・リンクについて」（/sosiki/kikakuseisaku/hisyo/tanto/1383208598811.html）。オープンデータ（CC BY 4.0・BODIK 11件）に予算・財政は無い。
+  //   リンク「リンクを張る箇所については、トップページとしてください。」＝§11h 第2群 ⇒ `noDeepLink`。
+  ...([
+    ["R8", "8725", "R8_yosangaiyo", 9],
+    ["R7", "8296", "r7_tousyoyosanngaiyou", 8],
+    ["R6", "4998", "R6yosangaiyo", 9],
+    ["R5", "1676940482331", "R5_yosangaiyo1", 8],
+    ["R4", "1644909041998", "R4_yosangaiyo", 8],
+    ["R3", "1615967570112", "R3_yosangaiyo", 8],
+    ["R2", "1616034760162", "R2_yosangaiyo", 8],
+  ] as const).map(([fy, page, file, rp]) => ({
+    id: `gobo-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 御坊市予算の概要（一般会計 款別予算額）`,
+    publisher: "御坊市",
+    url: `https://www.city.gobo.lg.jp/material/files/group/7/${file}.pdf`,
+    landingPage: `https://www.city.gobo.lg.jp/sosiki/somu/zaisei/tanto/zaisei/yosansyo/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "御坊市（一般会計・団体コード302058）",
+    license: "当サイトに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として御坊市に帰属し、国際条約・法律等によって保護されています(一部の画像等の著作権は、原著作者が所有しています)。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、御坊市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+    },
+  } satisfies SourceEntry)),
+  // 養父市（兵庫県・団体コード 282227 ＝ 総務省 R6.json から実引き）。「養父市一般会計予算書」の「歳入歳出予算事項別明細書 １．総括」。
+  //   7年度とも物理 p.9（歳入）・p.10（歳出）（印字「一般 - 9」「一般 - 10」）。千円。歳入21款（R8 は廃止款「△. 環境性能割交付金」0 / 35,000 を含む・
+  //   R3 は「△ 自動車取得税交付金」0 / 1 を含めて22・R2 は22）・歳出14款。見出しは R8〜R3 が半角括弧「(歳 入)」、R2 だけ全角「（歳 入）」。
+  //   前年度列は当初（R8↔R7 … R3↔R2 の6組で款単位全一致・R2 の前年度 17,770,000 は H31 予算書第1条と一致）。「骨格」「肉付」0件。
+  //   ⚠ R8 は議会で修正可決（予算特別委員会審査報告書: 第2表 債務負担行為から「学校給食センター調理配送業務」1行を削除）。款別の金額は変わらない
+  //     （補正第1号の補正前の額が原案と一致）。掲載の R8 予算書は修正後の版。R6・R2 は委員会が修正可決としたが本会議は原案可決。
+  // ライセンス: 「免責事項・著作権」（/site/copyright.html）。BODIK の7件に予算・財政は無い。
+  //   リンク（/site/link.html・更新日 2019-10-31）「当サイトへのリンクを希望される場合、以下の点をご理解頂いた上で自由に設定していただけます。
+  //   原則として当サイトトップページ（http://www.city.yabu.hyogo.jp/）へのリンク設定をお願いします。…当サイトへのリンクは原則として自由ですので、リンクする場合のご連絡は不要です。」
+  //   ⇒ 「原則として自由」が前後に2回あるが、草津（第6群）のような「直接リンクを禁止するものではありません」の否定句は無い。「原則トップページにお願いします」は
+  //   東大阪で立てた前例に合わせ、閉じる側（§11h 第2群）に倒して `noDeepLink`（鳥栖は同じ依頼形で立てていない＝判断が割れうる型）。
+  ...([
+    ["R8", "R8ippankaikeiYosan.pdf", "13608", "(歳入)", "(歳出)"],
+    ["R7", "R7ippankaikeiYosan.pdf", "12430", "(歳入)", "(歳出)"],
+    ["R6", "R6ippankaikeiYosan.pdf", "11427", "(歳入)", "(歳出)"],
+    ["R5", "R5ippankaikeiYosan.pdf", "10380", "(歳入)", "(歳出)"],
+    ["R4", "R4ippankaikeiYosan.pdf", "9263", "(歳入)", "(歳出)"],
+    ["R3", "R3ippankaikeiyosan.pdf", "8028", "(歳入)", "(歳出)"],
+    ["R2", "R2ippankaikeiyosan.pdf", "6310", "（歳入）", "（歳出）"],
+  ] as const).map(([fy, file, page, rh, eh]) => ({
+    id: `yabu-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 養父市一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "養父市",
+    url: `https://www.city.yabu.hyogo.jp/material/files/group/6/${file}`,
+    landingPage: `https://www.city.yabu.hyogo.jp/soshiki/kikakusomu/somuzaisei/2/4/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "養父市（一般会計・団体コード282227）",
+    license: "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は養父市に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: { revenuePage: 9, expenditurePage: 10, revenueHeading: rh, expenditureHeading: eh },
+  } satisfies SourceEntry)),
+  // 江津市（島根県・団体コード 322075 ＝ 総務省 R6.json から実引き）。「当初予算 予算のあらまし及び事業の概要」の「一般会計予算総括表」。
+  //   歳入・歳出が同じページに縦に並ぶ（samePage）。R8・R7 は物理 p.5、R6〜R2 は p.7。千円。歳入21款（R2 は番号なしの廃止款「＊ 自動車取得税交付金」0 / 9,000 を含めて22）・歳出13款。
+  //   合計行は「歳 入 合 計」「歳 出 合 計」で、ラベルを「合計」にしないと samePage の区切りが立たない（大声で落ちる）。
+  //   landingPage は R8 のページ（R8〜H28 を一括で掲載）。R7 は R7 のページの 18255.pdf とバイト同一の 20586.pdf を採る。
+  //   R6 は「（2月27日データ修正）」と付記された版（R7 の前年度列と全款一致）。
+  //   前年度列は当初（R3〜R8 の前年度列が1つ前の年度の当年度列と全款一致）。議会修正なし。
+  //   ⚠ R8・R4 は概要に収めた予算編成方針（各部局への通知）に「市長改選の年であるため、当初予算編成は「骨格的予算」となり」⇒ skeleton-budgets.ts・R8 と R4 に本年度の prevNote、R5 に前年度の prevNote。
+  //     （同じ文の続きは「改選後補正予算対応となるものも含めて今回の当初予算において要求することとする」で、R8 の6月補正は 33,481千円と小さい＝結果は通年型だった可能性がある。
+  //      台帳には載せ（翌年度の前年度列を確かめさせるため）、prevNote は「編成方針で『骨格的予算』とされていました」と出所を書いて言い切らない）
+  // ライセンス: 「リンク・著作権・免責事項」（/site/userguide/3578.html）。島根県オープンデータカタログの江津市17件に予算・財政は無い。
+  //   リンク「原則リンクフリーです。ご自由にＵＲＬを他のホームページに掲載し、リンクを張っていただいてかまいません。」⇒ `noDeepLink` は立てない。
+  ...([
+    ["R8", "20659", 5, "本年度（令和8年度）の当初予算は、編成方針で「骨格的予算」とされていました（「令和８年度当初予算 予算のあらまし及び事業の概要」に収めた予算編成方針に「令和８年度は市長改選の年であるため、当初予算編成は「骨格的予算」となり、継続事業を除く政策的経費は改選後補正予算対応となるが、改選後補正予算対応となるものも含めて今回の当初予算において要求することとする。」とあります）。前年当初比は、この当初予算と前年度の当初予算との比較です。"],
+    ["R7", "20586", 5, null],
+    ["R6", "16303", 7, null],
+    ["R5", "16281", 7, "前年度（令和4年度）の当初予算は、編成方針で「骨格的予算」とされていました（「令和４年度当初予算 予算のあらまし及び事業の概要」に収めた予算編成方針に「令和４年度は市長改選の年であるため、当初予算編成は「骨格的予算」となり、継続事業を除く政策的経費は改選後補正予算対応となるが、改選後補正予算対応となるものも含めて今回の当初予算において要求することとする。」とあります）。ここでの前年度額はその当初予算額で、その後の補正を含みません。"],
+    ["R4", "12883", 7, "本年度（令和4年度）の当初予算は、編成方針で「骨格的予算」とされていました（「令和４年度当初予算 予算のあらまし及び事業の概要」に収めた予算編成方針に「令和４年度は市長改選の年であるため、当初予算編成は「骨格的予算」となり、継続事業を除く政策的経費は改選後補正予算対応となるが、改選後補正予算対応となるものも含めて今回の当初予算において要求することとする。」とあります）。前年当初比は、この当初予算と前年度の当初予算との比較です。"],
+    ["R3", "11231", 7, null],
+    ["R2", "9001", 7, null],
+  ] as const).map(([fy, att, pg, prevNote]) => ({
+    id: `gotsu-yosan-aramashi-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 江津市当初予算 予算のあらまし及び事業の概要（一般会計予算総括表）`,
+    publisher: "江津市",
+    url: `https://www.city.gotsu.lg.jp/uploaded/attachment/${att}.pdf`,
+    landingPage: "https://www.city.gotsu.lg.jp/soshiki/5/39886.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "江津市（一般会計・団体コード322075）",
+    license: "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: pg, expenditurePage: pg, samePage: true,
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      ...(prevNote ? { prevNote } : {}),
+    },
+  } satisfies SourceEntry)),
+  // いの町（高知県吾川郡・団体コード 393860 ＝ 総務省 R6.json から実引き。町のオープンデータ一覧 CSV の「039386」は別物）。
+  //   「いの町一般会計予算」（予算書）の「歳入歳出予算事項別明細書 1.総括」。千円。歳入21款（物理 p.13〜14 にまたがる）・歳出13款（p.15）。印字 1〜3。
+  //   ⚠ 歳出の財源内訳の表頭が款1 に付く（「一般財源国庫支出金県支出金地方債その他議会費」のまま Σ差0）⇒ expenditureHeaderExtra。
+  //   前年度列は当初（R8↔R7・R7↔R6・R6↔R5 で34款全一致・財政事情 R8.6〜R6.6 の「当初予算の概況」の総額とも一致）。「骨格」「肉付」0件。
+  //   ⚠ R4〜R2 は予算書がウェブに無い（掲載は R5 から）⇒ unrecordable.ts。財政事情の公表（6月版）にも款別＋前年度の表があるが R6.6 からで単位が円
+  //     （kofu-yosansho の unit に円が無く、Σ差0 のまま1000倍で静かに通る）⇒ 使わない。
+  // ライセンス: ⚠ 割れている。サイトに著作権・利用条件のページは無く、フッター「© INO TOWN All Rights Reserved」だけ。
+  //   一方「いの町オープンデータ利用規約」（PDF・R2.12.1 制定）は本文で適用範囲を「http://www.town.ino.kochi.jp/以下のウェブページ」とし CC BY を掲げるが、
+  //   規約を載せた HTML はオープンデータに絞った言い方で、オープンデータ一覧の7件に予算・財政は無い。
+  //   ⇒ open の誤りだけ取り返しがつかないので、フッターの原文を license-no-grant.ts に載せて要許可へ倒す（open とするかは人の判断待ち・§13-148）。
+  //   リンクの条項は無い ⇒ `noDeepLink` は立てない。
+  ...([
+    ["R8", "post18546_1", "15266"],
+    ["R7", "post16179_1", "13609"],
+    ["R6", "post13896_1", "12027"],
+    ["R5", "post12058_1", "10718"],
+  ] as const).map(([fy, file, page]) => ({
+    id: `ino-kochi-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 いの町一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "いの町",
+    url: `https://www.town.ino.kochi.jp/pdf/${file}.pdf`,
+    landingPage: `https://www.town.ino.kochi.jp/chosei/choseikeikaku/${page}/`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "いの町（一般会計・団体コード393860）",
+    license: "© INO TOWN All Rights Reserved",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: 13, to: 14 }, expenditurePage: 15,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      expenditureHeaderExtra: "一般財|国庫支出金",
+    },
+  } satisfies SourceEntry)),
+  // 日野町（滋賀県蒲生郡・団体コード 253839 ＝ 総務省 R6.json から実引き）— 鳥取県日野郡日野町（314021）・東京都日野市とは別団体。
+  //   「令和N年度当初予算の概要」（表紙「（未定稿）」＝議決前の案。翌年度の前年度列と全款一致）。千円。歳入22款・歳出13款。
+  //   ⚠ 表の型が2系統: R8・R7 は巻末の「各会計予算計数資料」の一般会計予算【歳入】【歳出】（R8 p.25/26・R7 p.27/28）。
+  //     列は [当年度当初(A), 一般財源, 前年度当初(B), 一般財源, 前年度3月補正後現計(C), 増減…] ⇒ 前年度は (B)＝添字2。
+  //     ⚠ HeaderExtra が無いと款1 が「左のうち左のうち後現計額町税」・款3 が「内訳利子割交付金」で Σ差0 のまま通る（縦書きの「内／訳」とヘッダ行の混入）。
+  //     R7 は内数の行「うち臨時財政対策債」も落とす（無いと前年度Σが +28,000 ずれる）。
+  //   R6〜R3 は計数資料が無く、本文「４．一般会計歳入・歳出概要」の表（款番号なし・[当年度, 構成比, 前年度, 構成比, 増減額, 伸び率]）。
+  //     歳入の款名に自主財源の印「※」⇒ kanNameSuffixStrip。歳出表は R5〜R3 が字間空白入りで -layout だと数字が割れる ⇒ 歳出だけ raw。
+  //     raw では表の前に説明文が来るので説明文の行を語彙（、。円万％）で落とす ⚠ 語彙頼みで脆い（偵察で R7 の概要表に当てると破れた）。新しい年度に流用しない。
+  //   ⚠ 起債の款名は R8・R7 が「町債」（計数資料）、R6〜R3 が「地方債」（概要表）— どちらも原典の印字。
+  //   前年度列は当初（R8↔R7〜R4↔R3 の5組で全款一致）。R7 の「当初補正予算（第1号）」9,235千円は R8 の前年度列に入っていない（10,650,000）。
+  //   「骨格」「肉付」0件。議会修正の記述なし。R2・R1 は年度ページが無い（予算カテゴリは H24〜H30・R3〜R8）⇒ 理由が特定できないので unrecordable には書かない。
+  // ライセンス: 「著作権・セキュリティ」（/site_policy/0000000004.html）は権利の所在だけで許諾の述語が無い（豊田・富山と同型）⇒ license-no-grant.ts で要許可。
+  //   オープンデータは BODIK のカタログ（59件）に限る規約で、予算・財政は0件。リンク「日野町ホームページへのリンクは自由です。ただし、…フレーム内の表示はご遠慮ください。」
+  //   ＝原則フリー（フレーム埋め込みのみ禁止）⇒ `noDeepLink` は立てない。
+  ...([
+    ["R8", "0000008/8534/R8gaiyou.pdf", "0000008534", 25],
+    ["R7", "0000008/8184/R7.gaiyou.pdf", "0000008184", 27],
+  ] as const).map(([fy, path, page, rp]) => ({
+    id: `hino-shiga-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 日野町当初予算の概要（各会計予算計数資料 一般会計予算 歳入・歳出）`,
+    publisher: "日野町",
+    url: `https://www.town.shiga-hino.lg.jp/cmsfiles/contents/${path}`,
+    landingPage: `https://www.town.shiga-hino.lg.jp/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "日野町（一般会計・団体コード253839）",
+    license: "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "歳 入", expenditureHeading: "歳 出",
+      expenditureTotalLabel: "歳出合計（目的別）",
+      amountIntIndex: 0, prevIntIndex: 2,
+      revenueHeaderExtra: "左のうち|^内$|^訳$|うち臨時財政対策債",
+      expenditureHeaderExtra: "左のうち",
+    },
+  } satisfies SourceEntry)),
+  ...([
+    ["R6", "0000007/7289/2.R6gaiyou.pdf", "0000007289", 5, 8, "layout"],
+    ["R5", "0000006/6959/R5giunsiri.pdf", "0000006959", 5, 8, "raw"],
+    ["R4", "0000006/6277/R4.tousho.gaiyou.pdf", "0000006277", 4, 7, "raw"],
+    ["R3", "0000005/5559/R3yosannnogaiyou.pdf", "0000005559", 4, 7, "raw"],
+  ] as const).map(([fy, path, page, rp, ep, ts]) => ({
+    id: `hino-shiga-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 日野町当初予算${fy === "R6" ? "" : "案"}の概要（一般会計歳入・歳出概要）`,
+    publisher: "日野町",
+    url: `https://www.town.shiga-hino.lg.jp/cmsfiles/contents/${path}`,
+    landingPage: `https://www.town.shiga-hino.lg.jp/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "日野町（一般会計・団体コード253839）",
+    license: "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: ep,
+      revenueHeading: "一般会計歳入概要", expenditureHeading: "一般会計歳出概要",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      kanNoless: true, kanNolessUpperOnly: true,
+      kanNameSuffixStrip: { revenue: "※$" },
+      expenditureHeaderExtra: ts === "raw" ? "^目的別|、|。|円|万|％" : "^目的別",
+      ...(ts === "raw" ? { textSource: { expenditure: "raw" as const } } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 三郷町（奈良県生駒郡・団体コード 293431 ＝ 総務省 R6.json から実引き。⚠ 埼玉県三郷市 112372・山梨県市川三郷町 193461 とは別団体）。
+  //   予算の年度ページ（/soshiki/3/NNNN.html）に置かれた「予算案の概要」の「（２）歳入の款別内訳」p.3・「（３）歳出の款別内訳」p.4（印字 -2-・-3-）。
+  //   千円。歳入21款・歳出13款（歳出の款名は「農林業費」）。款番号なし。合計ラベルは「計」。
+  //   列は [本年度当初, 構成比, 前年度当初, 構成比, 前年度現計, 構成比, 伸率(当初), 伸率(現計)]。前年度列の見出しは「当初予算額」。
+  //   前年度列は当初（R6↔R5・R5↔R4・R4↔R3 で全34款一致。R3 の前年度 8,300,000 は R6 概要「予算規模の推移」の令和2年と一致）。4年度とも「予算案」（議決前）。
+  //   ⚠ R6 は町長不在時の編成（概要 p.2 の注記「※令和６年度予算については町長不在時での予算編成であったことから、政策的な新規事業を除いて計上しています。」）
+  //     ⇒ 原典は「骨格」の語を使っていないが性格は骨格予算と同じなので skeleton-budgets.ts に載せ（R7 を収録するときに前年度列の説明を求めるため）、R6 に原文どおりの prevNote。
+  //   ⚠ R8・R7 は概要がスキャン画像（iLovePDF）。予算書の総括は文字が二重に描かれ（visibleTextOnly で歳出は読める）、歳入が見開き（款名と本年度 p.16・前年度と比較 p.17）で
+  //     全角数字のため既存オプションでは throw ⇒ unrecordable.ts。R7 は発行元から消えていて Wayback（attachment/9050・9051）にだけある。
+  // ライセンス: 「リンク・著作権・免責事項」（/site/userguide/4013.html）。BODIK のカタログ（21件）に予算書・概要は無い。
+  //   リンク「本サイトは、原則としてリンクフリーです」⇒ `noDeepLink` は立てない。
+  ...([
+    ["R6", "9080", "7366",
+      "本年度（令和6年度）の当初予算は、町長が不在の時期に編成されたため、政策的な新規事業を除いて計上されています（「令和6年度予算案の概要」に「※令和６年度予算については町長不在時での予算編成であったことから、政策的な新規事業を除いて計上しています。」とあります）。前年当初比は、この当初予算と前年度の当初予算との比較です。"],
+    ["R5", "7549", "5904", null],
+    ["R4", "4962", "3814", null],
+    ["R3", "4750", "3451", null],
+  ] as const).map(([fy, page, att, prevNote]) => ({
+    id: `sango-nara-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 三郷町予算案の概要（一般会計 歳入・歳出の款別内訳）`,
+    publisher: "三郷町",
+    url: `https://www.town.sango.nara.jp/uploaded/attachment/${att}.pdf`,
+    landingPage: `https://www.town.sango.nara.jp/soshiki/3/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "三郷町（一般会計・団体コード293431）",
+    license: "本サイト上の情報については、原則として三郷町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 4,
+      kanNoless: true, kanNoNumbers: true,
+      revenueHeading: "歳入の款別内訳", expenditureHeading: "歳出の款別内訳",
+      revenueTotalLabel: "計", expenditureTotalLabel: "計",
+      ...(prevNote ? { prevNote } : {}),
+    },
+  } satisfies SourceEntry)),
+  // ---- 第130巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
