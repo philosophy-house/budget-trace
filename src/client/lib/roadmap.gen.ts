@@ -18,10 +18,10 @@ export const ROADMAP_PROGRESS = {
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6076,
-  "fileCount": 8771,
+  "sourceCount": 6077,
+  "fileCount": 8772,
   "archivedCount": 4614,
-  "licenseOpen": 150,
+  "licenseOpen": 151,
   "licensePermission": 5829,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
@@ -2567,6 +2567,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "熊野町",
+      "code": "343072",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "柳井市",
       "code": "352128",
       "years": 7,
@@ -3591,12 +3597,6 @@ export const ROADMAP_PROGRESS = {
       "code": "342025",
       "years": 6,
       "range": "R2〜R8（6年度）"
-    },
-    {
-      "name": "熊野町",
-      "code": "343072",
-      "years": 6,
-      "range": "R2〜R7（6年度）"
     },
     {
       "name": "防府市",
