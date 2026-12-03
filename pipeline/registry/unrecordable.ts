@@ -4209,7 +4209,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   載っているのは「予算編成方針」だけで、予算書が初めて載ったのは R4（2022年）。議会の議案ページ・広報・Wayback（一時停止）は未確認。
     code: "432059", name: "水俣市", dataset: "budget", fiscalYears: ["R3", "R2"],
     categories: ["no-material"],
-    reason: "この年度の予算書・予算の概要がウェブに掲載されていない（予算のページに当時載っていたのは予算編成方針だけ）。",
+    reason: "発行元の予算の一覧に、この年度の予算書・予算の概要が載っていない（国立国会図書館の当時の写しでも、予算のページに載っていたのは予算編成方針だけ）。議会の議案のページ・広報は確かめられていない。",
     url: "https://www.city.minamata.lg.jp/list00415.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
   },
