@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 830,
+  "budgetCount": 834,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 5970,
-  "fileCount": 8669,
-  "archivedCount": 4605,
+  "sourceCount": 5991,
+  "fileCount": 8690,
+  "archivedCount": 4610,
   "licenseOpen": 150,
-  "licensePermission": 5723,
+  "licensePermission": 5744,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3071,6 +3071,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "八幡平市",
+      "code": "032140",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "矢巾町",
       "code": "033227",
       "years": 6,
@@ -3695,6 +3701,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R7（5年度）"
     },
     {
+      "name": "幕別町",
+      "code": "016438",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
+    },
+    {
       "name": "弘前市",
       "code": "022021",
       "years": 5,
@@ -3729,6 +3741,18 @@ export const ROADMAP_PROGRESS = {
       "code": "052132",
       "years": 5,
       "range": "R3〜R8（5年度）"
+    },
+    {
+      "name": "仙北市",
+      "code": "052159",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
+    },
+    {
+      "name": "長井市",
+      "code": "062090",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
     },
     {
       "name": "東根市",

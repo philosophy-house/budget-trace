@@ -31879,6 +31879,132 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
     "target": "file"
   },
+  "/sources/makubetsu-kanbetsu-yosan-r8/令和８年度一般会計歳入歳出款別予算額.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.makubetsu.lg.jp/assets/images/makubetsu/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E6%AD%B3%E5%85%A5%E6%AD%B3%E5%87%BA%E6%AC%BE%E5%88%A5%E4%BA%88%E7%AE%97%E9%A1%8D.pdf",
+    "license": "ホームページに掲載されている写真、イラスト、音声、動画、記事等は、著作権法で保護されており、原則として著作権は、幕別町もしくは、幕別町に情報提供していただいた提供元に帰属します。私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、動画、記事などは、無断で複製・転用することはできません。使用許諾は、必ずそれぞれのページを所管する担当課にご確認ください（担当課は、それぞれのページ下部に記載しています）。",
+    "target": "file"
+  },
+  "/sources/makubetsu-kanbetsu-yosan-r7/r7kanbetsusoukatu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.makubetsu.lg.jp/assets/images/makubetsu/r7kanbetsusoukatu.pdf",
+    "license": "ホームページに掲載されている写真、イラスト、音声、動画、記事等は、著作権法で保護されており、原則として著作権は、幕別町もしくは、幕別町に情報提供していただいた提供元に帰属します。私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、動画、記事などは、無断で複製・転用することはできません。使用許諾は、必ずそれぞれのページを所管する担当課にご確認ください（担当課は、それぞれのページ下部に記載しています）。",
+    "target": "file"
+  },
+  "/sources/makubetsu-kanbetsu-yosan-r6/R6kanbetsuyosangaku.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.makubetsu.lg.jp/chosei/zaisei/files/R6kanbetsuyosangaku.pdf",
+    "license": "ホームページに掲載されている写真、イラスト、音声、動画、記事等は、著作権法で保護されており、原則として著作権は、幕別町もしくは、幕別町に情報提供していただいた提供元に帰属します。私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、動画、記事などは、無断で複製・転用することはできません。使用許諾は、必ずそれぞれのページを所管する担当課にご確認ください（担当課は、それぞれのページ下部に記載しています）。",
+    "target": "file"
+  },
+  "/sources/makubetsu-kanbetsu-yosan-r4/r4kanbetsusoukatu.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220619102308id_/https://www.town.makubetsu.lg.jp/chosei/zaisei/files/r4kanbetsusoukatu.pdf",
+    "license": "ホームページに掲載されている写真、イラスト、音声、動画、記事等は、著作権法で保護されており、原則として著作権は、幕別町もしくは、幕別町に情報提供していただいた提供元に帰属します。私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、動画、記事などは、無断で複製・転用することはできません。使用許諾は、必ずそれぞれのページを所管する担当課にご確認ください（担当課は、それぞれのページ下部に記載しています）。",
+    "target": "file"
+  },
+  "/sources/makubetsu-kanbetsu-yosan-r3/r3kanbetsusoukatu.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20211228225839id_/https://www.town.makubetsu.lg.jp/chosei/zaisei/files/r3kanbetsusoukatu.pdf",
+    "license": "ホームページに掲載されている写真、イラスト、音声、動画、記事等は、著作権法で保護されており、原則として著作権は、幕別町もしくは、幕別町に情報提供していただいた提供元に帰属します。私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、動画、記事などは、無断で複製・転用することはできません。使用許諾は、必ずそれぞれのページを所管する担当課にご確認ください（担当課は、それぞれのページ下部に記載しています）。",
+    "target": "file"
+  },
+  "/sources/semboku-yosansho-r8/20260218_2.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.semboku.akita.jp/government/assembly/documents/20260218_2.pdf",
+    "license": "「仙北市ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「仙北市ウェブサイト」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/semboku-yosansho-r6/2402_gian_03.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.semboku.akita.jp/government/assembly/documents/2402_gian_03.pdf",
+    "license": "「仙北市ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「仙北市ウェブサイト」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/semboku-yosansho-r5/2302_gian_03.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.semboku.akita.jp/government/assembly/documents/2302_gian_03.pdf",
+    "license": "「仙北市ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「仙北市ウェブサイト」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/semboku-yosansho-r4/2202_gian_02_2.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.semboku.akita.jp/government/assembly/documents/2202_gian_02_2.pdf",
+    "license": "「仙北市ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「仙北市ウェブサイト」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/semboku-yosansho-r3/2102_gian_03.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.semboku.akita.jp/government/assembly/documents/2102_gian_03.pdf",
+    "license": "「仙北市ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「仙北市ウェブサイト」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nagai-yosan-gaiyou-r8/R8_ippanyosan_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nagai.yamagata.jp/material/files/group/5/R8_ippanyosan_gaiyou.pdf",
+    "license": "長井市公式ホームページ([http://www.city.nagai.yamagata.jp/]、以下「当ホームページ」という。)に掲載している文章、写真、イラスト、画像等の著作権は、当市またはコンテンツ提供者の方にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/nagai-yosan-gaiyou-r7/R7_toushoyosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260110/20260109120511/https://www.city.nagai.yamagata.jp/material/files/group/5/R7_toushoyosan.pdf",
+    "license": "長井市公式ホームページ([http://www.city.nagai.yamagata.jp/]、以下「当ホームページ」という。)に掲載している文章、写真、イラスト、画像等の著作権は、当市またはコンテンツ提供者の方にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/nagai-yosan-gaiyou-r6/234567891011.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nagai.yamagata.jp/material/files/group/5/234567891011.pdf",
+    "license": "長井市公式ホームページ([http://www.city.nagai.yamagata.jp/]、以下「当ホームページ」という。)に掲載している文章、写真、イラスト、画像等の著作権は、当市またはコンテンツ提供者の方にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/nagai-yosan-gaiyou-r5/R5ippannkaikeitousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nagai.yamagata.jp/material/files/group/5/R5ippannkaikeitousyoyosan.pdf",
+    "license": "長井市公式ホームページ([http://www.city.nagai.yamagata.jp/]、以下「当ホームページ」という。)に掲載している文章、写真、イラスト、画像等の著作権は、当市またはコンテンツ提供者の方にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/nagai-yosan-gaiyou-r2/R2matomeyosansiryou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nagai.yamagata.jp/material/files/group/5/R2matomeyosansiryou.pdf",
+    "license": "長井市公式ホームページ([http://www.city.nagai.yamagata.jp/]、以下「当ホームページ」という。)に掲載している文章、写真、イラスト、画像等の著作権は、当市またはコンテンツ提供者の方にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/hachimantai-yosansho-r8/26543.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.hachimantai.lg.jp/soshiki/kizai/30168.html",
+    "license": "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hachimantai-yosansho-r7/23201.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.hachimantai.lg.jp/soshiki/kizai/26348.html",
+    "license": "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hachimantai-yosansho-r6/19530.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.hachimantai.lg.jp/soshiki/kizai/22315.html",
+    "license": "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hachimantai-yosansho-r5/15911.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.hachimantai.lg.jp/soshiki/kizai/18024.html",
+    "license": "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hachimantai-yosansho-r4/12984.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220526085822/https://www.city.hachimantai.lg.jp/soshiki/kizai/13998.html",
+    "license": "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hachimantai-yosansho-r2/8213.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220529055240/https://www.city.hachimantai.lg.jp/soshiki/kizai/8116.html",
+    "license": "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
   "/sources/sue-yosansho-r8/R8yosan.pdf": {
     "mode": "origin",
     "href": "https://www.town.sue.fukuoka.jp/material/files/group/91/R8yosan.pdf",

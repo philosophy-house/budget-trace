@@ -4218,6 +4218,14 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
       srcId: `semboku-yosansho-${fy}`, muniCode: "052159", muniName: "仙北市", prefName: "秋田県", isPref: false,
     })),
+    // 長井市は R4・R3 の資料が見つからない・R7 は WARP の写し
+    ...(["r8", "r7", "r6", "r5", "r2"] as const).map((fy) => ({
+      srcId: `nagai-yosan-gaiyou-${fy}`, muniCode: "062090", muniName: "長井市", prefName: "山形県", isPref: false,
+    })),
+    // 八幡平市は R3 の写しが切れている・R4・R2 は Wayback の写し
+    ...(["r8", "r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `hachimantai-yosansho-${fy}`, muniCode: "032140", muniName: "八幡平市", prefName: "岩手県", isPref: false,
+    })),
     // ---- 第122巡ここまで ----
     // ---- 第112巡（2026-11-26・§13-129） ----
     // 播磨町は R8〜R5 が予算概要・R4〜R2 が歳入・歳出別ファイルの款別集計表

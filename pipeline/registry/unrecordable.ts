@@ -4134,6 +4134,24 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.semboku.akita.jp/government/assembly/gian.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
   },
+  {
+    // 長井市（062090）R4・R3。予算の一覧（現行 /event_shisei/gyoseiunei/2/3/index.html・WARP 2018〜2026 の旧サイト /administration_information/gyosei/3/3/ を含む）に一度も載らず、
+    //   ファイル名を約50通り当てても 404 か WARP に無し。同じフォルダの R4・R3 の地方消費税交付金の充当事業の PDF は生きている。広報ながい R4.4.1号・R3.4.1号の予算特集は万円の円グラフで前年度も無い。
+    code: "062090", name: "長井市", dataset: "budget", fiscalYears: ["R4", "R3"],
+    categories: ["no-material"],
+    reason: "当初予算の款別の資料が、市の予算のページにも国立国会図書館の保存（WARP）にも見つからない。広報の予算特集は円グラフで、款別の前年度の額が無い。",
+    url: "https://www.city.nagai.yamagata.jp/event_shisei/gyoseiunei/2/3/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
+  {
+    // 八幡平市（032140）R3。年度ページ /soshiki/kizai/11066.html・PDF attachment/10710.pdf（原本 1.87MB）は現行サイトで 404。Wayback の CDX は 2022-12-03 の1回だけが 200 で、
+    //   取得した中身は 1,048,576 バイトちょうどで切れていて開けない（pdfinfo・qpdf とも失敗）。WARP は館内限定公開で館外から取れない。
+    code: "032140", name: "八幡平市", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["no-material"],
+    reason: "当初予算書は市のサイトから消えていて、インターネット上に残る写しは途中で切れていて開けない。国立国会図書館の保存（WARP）は館内でしか見られない。",
+    url: "https://www.city.hachimantai.lg.jp/soshiki/kizai/11066.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-140",
+  },
   // ==== 第121巡（2026-12-03・docs §13-139）====
   {
     // いちき串木野市（462195）R3・R2。「当初予算の概要」r3tousyo.pdf・2020tousyoyosan.pdf はキヤノン複合機（Canon iR-ADV 6560）のスキャンでフォント0。予算書はウェブに無い。
