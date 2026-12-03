@@ -51474,5 +51474,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000005/5559/R3yosannnogaiyou.pdf",
     "license": "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
     "target": "file"
+  },
+  "/sources/sango-nara-yosan-gaiyou-r6/7366.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sango.nara.jp/uploaded/attachment/7366.pdf",
+    "license": "本サイト上の情報については、原則として三郷町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
+  },
+  "/sources/sango-nara-yosan-gaiyou-r5/5904.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sango.nara.jp/uploaded/attachment/5904.pdf",
+    "license": "本サイト上の情報については、原則として三郷町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
+  },
+  "/sources/sango-nara-yosan-gaiyou-r4/3814.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sango.nara.jp/uploaded/attachment/3814.pdf",
+    "license": "本サイト上の情報については、原則として三郷町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
+  },
+  "/sources/sango-nara-yosan-gaiyou-r3/3451.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sango.nara.jp/uploaded/attachment/3451.pdf",
+    "license": "本サイト上の情報については、原則として三郷町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    "target": "file"
   }
 };
