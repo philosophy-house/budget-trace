@@ -662,6 +662,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "332160": "asakuchi",
   "362034": "komatsushima",
   "322059": "oda-shimane", // ⚠ 東京都大田区 131113 が "ota"・群馬県太田市 102059 が "ota-gunma"
+  // 第119巡（2026-12-03）
+  "082236": "itako",
+  "082147": "takahagi",
+  "152277": "tainai",
+  "162094": "oyabe",
+  "182044": "obama",
+  "222224": "izu", // ⚠ 伊豆の国市 222259 が "izunokuni"
+  "213021": "ginan",
+  "213411": "yoro",
+  "282251": "asago",
+  "182087": "awara",
   "083411": "tokaimura", // ⚠ 愛知県東海市 232220 が "tokai"
   "162043": "uozu",
   "406210": "kanda",
@@ -695,6 +706,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "022101": "hirakawa", // 第114巡
   "032115": "kamaishi",
   "062138": "nanyo",
+  // 第118巡（2026-12-03・§13-136）
+  "044211": "taiwa",
+  "052132": "kitaakita",
+  "062073": "kaminoyama",
+  "013374": "nanae",
+  "052094": "kazuno",
+  "042081": "kakuda",
+  "033227": "yahaba",
+  "114651": "matsubushi",
+  "113433": "ogawa-saitama",
+  "143421": "ninomiya",
   "082074": "yuki",
   "082317": "sakuragawa",
   "082295": "inashiki",

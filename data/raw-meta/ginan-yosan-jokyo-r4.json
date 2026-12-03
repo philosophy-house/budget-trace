@@ -1,0 +1,19 @@
+{
+  "sourceId": "ginan-yosan-jokyo-r4",
+  "files": [
+    {
+      "filename": "4歳入予算.pdf",
+      "sha256": "3b1af9b0983835f98e17fd9a99bb81e3d52370490345f0b63b7036c40625bee4",
+      "bytes": 53168,
+      "fetchedAt": "2026-12-03T07:13:04.096Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/4%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97.pdf"
+    },
+    {
+      "filename": "4歳出予算.pdf",
+      "sha256": "fe9a9fb1f75e1fba2a02ffa3fe8fb68150a2ee15b38eb4e59151a22d8d3670e9",
+      "bytes": 36234,
+      "fetchedAt": "2026-12-03T07:13:04.465Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/4%E6%AD%B3%E5%87%BA%E4%BA%88%E7%AE%97.pdf"
+    }
+  ]
+}
