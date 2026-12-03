@@ -4186,7 +4186,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 庄内町（064289）R5〜R2。「予算資料について」は R6〜R8 の3年度だけで、Wayback の最古の捕捉（2025-04-27）も同じ構成。WARP は未確認。
     code: "064289", name: "庄内町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
     categories: ["no-material"],
-    reason: "当初予算書が町のウェブサイトに掲載されていない（予算資料のページは令和6年度から。国立国会図書館の保存は未確認）。",
+    reason: "当初予算書が町のウェブサイトに掲載されていない（予算資料のページは令和6年度から）。",
     url: "https://www.town.shonai.lg.jp/gyousei/zaisei/zaiseizyoukyou/yosan_kessan.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-150",
   },
@@ -4201,16 +4201,24 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   },
   {
     // 会津美里町（074471）R5〜R2。予算書の年度ページ（/gyosei/gyoseijoho/6/5504.html）は 2024-04 に R6 で新設され毎年上書きされる。
-    //   2023-04 の WARP の行財政の索引に予算書のページが無い。R5 の「予算の概要」はグラフ主体でテキスト層が崩れている（款別の表として読めない）。
-    code: "074471", name: "会津美里町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    //   2023-04 の WARP の行財政の索引に予算書のページが無い。
+    code: "074471", name: "会津美里町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
     categories: ["no-material"],
     reason: "当初予算書が町のウェブサイトに掲載されていない（予算書のページは令和6年度から）。",
     url: "https://www.town.aizumisato.fukushima.jp/gyosei/gyoseijoho/6/5504.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-150",
   },
   {
+    // 会津美里町（074471）R5。予算書はウェブに無く、「予算の概要」はグラフ主体でテキスト層が崩れている（款別の表として読めない）。
+    code: "074471", name: "会津美里町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["no-material", "broken-text-layer"],
+    reason: "当初予算書が町のウェブサイトに掲載されていない。予算の概要はあるが、文字の情報が崩れていて款別の表として読めない。",
+    url: "https://www.town.aizumisato.fukushima.jp/gyosei/gyoseijoho/6/5504.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-150",
+  },
+  {
     // 釧路町（016616）R6・R5。財政課の記事一覧（/information/90004.html）の Wayback 2024-04-22・2025-03-18 の捕捉で、R2・R3・R4 の次が R7 の予算の概要。
-    //   2023〜2024 年の Wayback の /data/ の PDF 308本の1ページ目にも予算の資料は無い。予算書の記事は R8 から。WARP は未確認。
+    //   2023〜2024 年の Wayback の /data/ の PDF 308本の1ページ目にも予算の資料は無い。WARP は未確認。
     code: "016616", name: "釧路町", dataset: "budget", fiscalYears: ["R6", "R5"],
     categories: ["no-material"],
     reason: "当初予算の概要・予算書が町のウェブサイトに掲載されていない（国立国会図書館の保存は未確認）。",
