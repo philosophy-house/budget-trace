@@ -4096,6 +4096,87 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.oda.lg.jp/ohda_city/city_organization/25/32/303/1731/",
     checkedOn: "2026-11-26", ref: "docs/data-sources.md §13-129",
   },
+  // ==== 第118巡（2026-12-03・docs §13-136）====
+  {
+    // 大和町（宮城・044211）R8〜R4。財務係・行財政のページに予算書・予算の概要が無く、広報たいわ4月号の図解だけ。R3 は議会要覧で収録済み。
+    code: "044211", name: "大和町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["format-mismatch"],
+    reason: "町のウェブサイトに予算書や予算の概要が無く、広報誌の図解だけが載っている。図解は歳入を10区分に束ね、歳出に前年度の額が無く、金額を万円に丸めているので、款別の前年度比較にならない。",
+    url: "https://www.town.taiwa.miyagi.jp/soshiki/zeisei/zaimu/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
+  },
+  {
+    // 北秋田市（052132）R5。事項別明細書（296ページ）も予算書も文字が輪郭化され、テキストは目次の1ページだけ。
+    code: "052132", name: "北秋田市", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["broken-text-layer"],
+    reason: "予算書と事項別明細書の文字が図形に変換されていて、目次の1ページ以外は文字の情報が入っていない。",
+    url: "https://www.city.kitaakita.akita.jp/archive/p15910",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
+  },
+  {
+    // 北秋田市（052132）R2。予算書・事項別明細書のページ（p15910）は R3 から。Wayback の同じディレクトリにも R2 は無い。
+    code: "052132", name: "北秋田市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・事項別明細書が、市のウェブサイトにも Internet Archive の保存記録にも見当たらない（国立国会図書館の WARP は未確認）。",
+    url: "https://www.city.kitaakita.akita.jp/archive/p15910",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
+  },
+  {
+    // 上山市（062073）R6・R5・R3・R2。予算書の掲載が無く、1枚ものの款別集計表の歳入で款1 市税の前年度・増減が次の行に落ち、市税の行が丸ごと抜ける（Σ は市税の額だけ割れる）。R4 は同じ様式で1行に収まっていて収録済み。
+    code: "062073", name: "上山市", dataset: "budget", fiscalYears: ["R6", "R5", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "款別集計表は原典としては健全だが、市税の行だけ金額が2行に分かれて印字されていて、こちらの読み取りの仕組みがまだ扱えない。",
+    url: "https://www.city.kaminoyama.yamagata.jp/soshiki/4/km201300445.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
+  },
+  {
+    // 七飯町（013374）R8。予算書（R8_100_ippan.pdf）は議会修正前の原案（12,940,000）。修正可決後（12,862,307）の款別は補正第1号の補正前の額（前年度列なし）と、スキャン画像の概要にしか無い。
+    code: "013374", name: "七飯町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["format-mismatch", "scanned-image"],
+    reason: "当初予算は議会で修正して可決されたが、ウェブにある予算書は修正前の原案で、修正後の款別は前年度の額の無い補正予算の資料と、紙をスキャンした概要にしか無い。",
+    url: "https://www.town.nanae.hokkaido.jp/hotnews/detail/00017563.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
+  },
+  {
+    // 七飯町（013374）R4。骨格予算の年度。予算の概要は「政策予算」（肉付け後）の数字だけで、骨格の当初の款別をテキストで持つ資料が無い。
+    code: "013374", name: "七飯町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["format-mismatch"],
+    reason: "この年度の当初予算は骨格予算で、ウェブにある予算の概要は政策的な予算を加えた後の数字だけを載せている。当初予算そのものの款別の額が文字の情報として見当たらない。",
+    url: "https://www.town.nanae.hokkaido.jp/hotnews/detail/00000617.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
+  },
+  {
+    // 矢巾町（033227）R5。予算書・当初予算に関する説明書・広報の概要とも文字が輪郭化（フォント0・テキスト0字）。Wayback の予算書は途中で切れている。
+    code: "033227", name: "矢巾町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["broken-text-layer"],
+    reason: "予算書・当初予算に関する説明書・広報の概要のどれも、文字が図形に変換されていて文字の情報が入っていない。",
+    url: "https://www.town.yahaba.iwate.jp/soshiki/kikaku/chousei/2016020800498/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
+  },
+  {
+    // 松伏町（114651）R8・R7・R6・R4・R3・R2。予算書の本体はスキャン画像（R5 だけテキストあり＝収録済み）。当初予算概要はテキストがあるが、款と項が同じ表で項名の折り返しが次の款名に付き、歳入の款名が6〜7款ずつ壊れたまま Σ差0 で通る。
+    code: "114651", name: "松伏町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R4", "R3", "R2"],
+    categories: ["scanned-image", "parser-unsupported"],
+    reason: "予算書は紙をスキャンした画像で、文字の情報が入っていない。当初予算概要には文字があるが、款と項を同じ表に並べる様式で、項名の折り返しが次の款名にくっつき、こちらの読み取りの仕組みでは歳入の款名を正しく取れない。",
+    url: "https://www.town.matsubushi.lg.jp/category/6-4-1-1-0-0-0-0-0-0.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
+  },
+  {
+    // 二宮町（143421）R7。予算書の総括の数字のフォントに ToUnicode が無く、ASCII が +0x1F ずれて化ける（P=1・O=0・K=,）。代わりの「予算の概要」は見開き型で revenueSpread が行数不一致で止まる。
+    code: "143421", name: "二宮町", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["broken-text-layer", "parser-unsupported"],
+    reason: "予算書は数字の文字情報が化けていて読めない。予算の概要は原典としては健全だが、款名と金額が見開きの別ページに分かれた表で、こちらの読み取りの仕組みがまだ扱えない。",
+    url: "https://www.town.ninomiya.kanagawa.jp/0000000367.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
+  },
+  {
+    // 二宮町（143421）R6〜R2。予算書の掲載が無く（「令和7年度以前分」は R7 だけ）、「予算の概要」の見開き型は revenueSpread が行数不一致で止まる。
+    code: "143421", name: "二宮町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "予算書の掲載が無く、予算の概要は原典としては健全だが、款名と金額が見開きの別ページに分かれた表で、こちらの読み取りの仕組みがまだ扱えない。",
+    url: "https://www.town.ninomiya.kanagawa.jp/0000000367.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
+  },
   // ---- 第119巡（2026-12-03） ----
   {
     // 潮来市（082236）R6。R8・R7・R5・R3 は予算書の総括で収録済み。R6 は予算書が分割 PDF で、1-2 のファイル（1711004325_doc_200_0.pdf）は

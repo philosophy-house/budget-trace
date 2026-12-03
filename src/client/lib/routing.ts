@@ -707,6 +707,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "022101": "hirakawa", // 第114巡
   "032115": "kamaishi",
   "062138": "nanyo",
+  // 第118巡（2026-12-03・§13-136）
+  "044211": "taiwa",
+  "052132": "kitaakita",
+  "062073": "kaminoyama",
+  "013374": "nanae",
+  "052094": "kazuno",
+  "042081": "kakuda",
+  "033227": "yahaba",
+  "114651": "matsubushi",
+  "113433": "ogawa-saitama",
+  "143421": "ninomiya",
   "082074": "yuki",
   "082317": "sakuragawa",
   "082295": "inashiki",
