@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 831,
+  "budgetCount": 832,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 5959,
-  "fileCount": 8654,
-  "archivedCount": 4605,
+  "sourceCount": 5966,
+  "fileCount": 8661,
+  "archivedCount": 4607,
   "licenseOpen": 150,
-  "licensePermission": 5712,
+  "licensePermission": 5719,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2533,6 +2533,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "海田町",
       "code": "343048",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "熊野町",
+      "code": "343072",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },

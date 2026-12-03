@@ -4687,6 +4687,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `otake-yosansho-${fy}`, muniCode: "342114", muniName: "大竹市", prefName: "広島県", isPref: false,
     })),
     { srcId: "otake-yosan-gaiyou-r4", muniCode: "342114", muniName: "大竹市", prefName: "広島県", isPref: false },
+    // 熊野町（広島）は予算書の総括（7年度・R3・R2 は WARP）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kumano-hiroshima-yosansho-${fy}`, muniCode: "343072", muniName: "熊野町", prefName: "広島県", isPref: false,
+    })),
     // ---- 第125巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
