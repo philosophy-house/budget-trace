@@ -4213,6 +4213,104 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.minamata.lg.jp/list00415.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
   },
+  // ==== 第127巡（2026-12-03・docs §13-145）====
+  {
+    // 村山市（062081）R8・R6。予算書（議案の「別冊」）はウェブに無く、載っているのは「予算の概要」だけ（年度ページは毎年上書き。R6 は Wayback の写しで確認）。
+    //   概要の歳入表は自主財源・依存財源の9区分（「地方譲与税・交付金等」「その他」に複数の款）で、歳入・歳出とも列は当年度・増減額・対前年比・構成比だけ。
+    //   R7・R5〜R2 は中身を見られていない（R7 はファイル名不明・R5〜R2 は WARP が 403）ので載せない。
+    code: "062081", name: "村山市", dataset: "budget", fiscalYears: ["R8", "R6"],
+    categories: ["format-mismatch"],
+    reason: "当初予算書はウェブに掲載されていない。掲載されている予算の概要は、歳入が款別でなく財源の区分にまとめてあり、歳入・歳出とも前年度の額の列が無い（増減額だけ）。",
+    url: "https://www.city.murayama.lg.jp/shisei/zaisei/yosankessan.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  {
+    // 中標津町（016926）R6〜R2。予算書・予算概要はウェブに無く、議会概要の款別表（R8・R7 は収録）は 2024〜2019 年版が複合機（Canon iR-ADV）の読み取り画像でテキスト層が無い。
+    code: "016926", name: "中標津町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "当初予算書・予算の概要はウェブに掲載されていない。款別の予算が載る議会概要は、この年度の版が紙を読み取った画像で、文字の情報が入っていない。",
+    url: "https://www.nakashibetsu.jp/gikai/gikaigaiyou/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  {
+    // 西郷村（074616）R8・R2。予算書（R8 は議案書・説明書・概要の3分冊、R2 は合本）が DocuWorks の出力で字がすべて図形になり、フォントもテキスト層も無い（画像で見ると表は健全）。
+    code: "074616", name: "西郷村", dataset: "budget", fiscalYears: ["R8", "R2"],
+    categories: ["broken-text-layer"],
+    reason: "当初予算書の款別の表（歳入歳出予算事項別明細書の総括）は掲載されているが、文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://www.vill.nishigo.fukushima.jp/soshiki/kikakuzaiseika/zaisei/634.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  {
+    // 加美町（044458）R5〜R2。町の「財政・予算・決算」に予算のページが初めて現れるのは WARP の 2024-06 の捕捉（R6）。2021-08・2022-07・2023-06 の捕捉には無い。
+    //   ファイル名を推して当てた R5・R4 の URL も 404。Wayback は偵察時に接続できず未確認。
+    code: "044458", name: "加美町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算の資料は、町のサイトにも国立国会図書館の保存（WARP）にも見つからない（町のサイトに予算のページができたのは令和6年度から）。",
+    url: "https://www.town.kami.miyagi.jp/choseijoho/gyozaisei/zaisei_yosan_kessan/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  {
+    // にかほ市（052141）R5〜R2。年度ページ（R5 /4863・R4 以前 /soshikikarasagasu/zaiseika/gyomuannai/2/4/）に予算書が無く、「予算編成の概要」の歳入表は
+    //   自主財源・依存財源の区分（諸収入等・交付金など11区分）で款別ではない。WARP の旧ページ本体は自動取得で 403（未確認）。
+    code: "052141", name: "にかほ市", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "当初予算書はウェブに掲載されていない。掲載されている予算編成の概要は、歳入が款別でなく財源の区分にまとめてある。",
+    url: "https://www.city.nikaho.akita.jp/gyosei/gyoseijoho/gyozaisei/zaisei_yosan_kessan/6/2728.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  {
+    // 紋別市（012190）R7。各会計予算説明書（content_20250318_172749.pdf）の総括表・款別予算比較表（p.5〜14）の字がアウトライン化され、テキスト層は印字ノンブルだけ。
+    //   事項別明細書（p.28〜）には字があるが総括のページが無い。R7 の当初額は R8 説明書の前年度列として画面に出る。
+    code: "012190", name: "紋別市", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["broken-text-layer"],
+    reason: "予算説明書の款別予算比較表は掲載されているが、文字が図形として書き出されていて、文字の情報が入っていない。",
+    url: "https://mombetsu.jp/administration/?content=3868",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  {
+    // 紋別市（012190）R6〜R2。年度ページ（?content=2726・1300・210・216・221）に予算説明書が無く「当初予算の概要」だけ。概要の款別は円グラフ・棒グラフの画像で、
+    //   表は会計別の合計だけ。Wayback の旧サイト（/sisei/zaisei/files/）にも概要しか残っていない。
+    code: "012190", name: "紋別市", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "予算説明書はこの年度の分がウェブに掲載されていない。掲載されている当初予算の概要は、款別の額がグラフの画像だけで、表が無い。",
+    url: "https://mombetsu.jp/administration/?category=109",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  {
+    // 高畠町（063819）R5。予算書は現行サイトに R8・R7 だけ。「予算案の概要」（attachment/3249.pdf）は ToUnicode が無く、数字は +0x3EAC 帯だが漢字が復号表（GARBLE_CHAR_MAP）の外で throw。
+    code: "063819", name: "高畠町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["broken-text-layer"],
+    reason: "当初予算書はウェブに掲載されていない。予算案の概要は掲載されているが、文字の情報が壊れていて正しい字が取り出せない。",
+    url: "https://www.town.takahata.yamagata.jp/soshiki/3/1688.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  {
+    // 高畠町（063819）R2。「予算案の概要」（attachment/3252.pdf）の「歳入集計表／歳出集計表」は款と項を同じ字下げ・同じ番号の付け方で並べ、読むと Σ がちょうど2倍になる（大声で落ちる）。
+    code: "063819", name: "高畠町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "当初予算書はウェブに掲載されていない。予算案の概要の集計表は款と項を同じ形で並べていて、こちらの抽出処理が款だけを取り分けられない。",
+    url: "https://www.town.takahata.yamagata.jp/soshiki/3/1688.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  {
+    // 美里町（宮城・045055）R2。「予算編成（その２）」は R2yosan_sono2.pdf・R02yosan_sono2.pdf ほか数通りで 404、Wayback に捕捉なし、WARP は館内限定。
+    //   「その１」（広報・R02yosan_sono1.pdf）は残っているが款別の前年度比較の表が無い。R2 の当初額は R3 の前年度列として画面に出る。
+    code: "045055", name: "美里町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "款別の前年度比較の表が載る資料（予算編成（その２））が町のサイトから消えていて、インターネット上の写しも無い。国立国会図書館の保存（WARP）は館内でしか見られない。",
+    url: "https://www.town.misato.miyagi.jp/13jyoho/zaisei/2016-1007-1713-32.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  {
+    // 新ひだか町（016101）R2。「予算の公表について」の記事（/hotnews/detail/00003876.html）は R3 から作られたもので、WARP の最古の写し（2021-04-08）も R3 版。
+    //   2020-07 の写しでは「行政情報」に予算の項目が無い。R2 の当初額は R3 の前年度列として画面に出る。
+    code: "016101", name: "新ひだか町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算の資料は、町のサイトにも国立国会図書館の保存（WARP）にも見つからない（予算の公表の記事は令和3年度から）。",
+    url: "https://www.shinhidaka-hokkaido.jp/hotnews/detail/00003876.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-145",
+  },
+  // ---- 第127巡ここまで ----
   // ==== 第126巡（2026-12-03・docs §13-144）====
   {
     // 三股町（453412）。財政のカテゴリ（/categories/index/zaisei）は財政状況の公表・財務書類などだけで、予算書・予算の概要が無い。
