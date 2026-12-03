@@ -1,0 +1,19 @@
+{
+  "sourceId": "tono-yosansho-r5",
+  "files": [
+    {
+      "filename": "20230314-183118.pdf",
+      "sha256": "d4554b72dc73630862f196e7f11eda0cc042a1003f406b325ee168f68059efad",
+      "bytes": 11888,
+      "fetchedAt": "2026-12-03T09:09:08.769Z",
+      "fetchedFrom": "https://www.city.tono.iwate.jp/index.cfm/43,71144,c,html/71144/20230314-183118.pdf"
+    },
+    {
+      "filename": "20230314-183642.pdf",
+      "sha256": "3c51efcdebd6e4d9870370adf95273470cb0e975b17c0c51a5678ee3ba5565e8",
+      "bytes": 12794,
+      "fetchedAt": "2026-12-03T09:09:09.202Z",
+      "fetchedFrom": "https://www.city.tono.iwate.jp/index.cfm/43,71144,c,html/71144/20230314-183642.pdf"
+    }
+  ]
+}
