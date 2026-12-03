@@ -1,0 +1,12 @@
+{
+  "sourceId": "kushirocho-yosan-gaiyo-r7",
+  "files": [
+    {
+      "filename": "01.pdf",
+      "sha256": "1b93bf27b6d24bca5f6322d15d63bf340a893c7ce74d55be21f8c3fcaf090406",
+      "bytes": 3090009,
+      "fetchedAt": "2026-12-03T12:35:16.242Z",
+      "fetchedFrom": "http://www.town.kushiro.lg.jp/data/252427190214/01.pdf"
+    }
+  ]
+}
