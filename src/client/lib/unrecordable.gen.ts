@@ -1262,6 +1262,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "215210": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度",
+        "reason": "当初予算書が掲載されていない。当初予算案の発表資料は、発行元が自動取得を断っていて、ウェブ魚拓の写しは途中で切れている。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和6年度",
+        "reason": "当初予算書は発行元に掲載されているが、発行元が自動取得を断っていて、ウェブ魚拓の写しは予算書・発表資料とも途中で切れている。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "222054": {
     "budget": [
       {
