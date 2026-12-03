@@ -1,0 +1,19 @@
+{
+  "sourceId": "ginan-yosan-jokyo-r3",
+  "files": [
+    {
+      "filename": "3歳入予算.pdf",
+      "sha256": "93d6aded0dda2edee5348b898121788bed9aa7c3911af613bd29a6a4ba25cc40",
+      "bytes": 53202,
+      "fetchedAt": "2026-12-03T07:13:05.538Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/3%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97.pdf"
+    },
+    {
+      "filename": "3歳出予算.pdf",
+      "sha256": "e2c5f5b8a23016571419765507bc19701b535738eec2b447a7e8271078bbfdcc",
+      "bytes": 35792,
+      "fetchedAt": "2026-12-03T07:13:05.896Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/3%E6%AD%B3%E5%87%BA%E4%BA%88%E7%AE%97.pdf"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sourceId": "ginan-yosan-jokyo-r5",
+  "files": [
+    {
+      "filename": "令和5年度歳入予算.pdf",
+      "sha256": "988534cc22f5f7b9fac6fc3a05c3f28c78847504d73f05ec5c08f488d9b2120e",
+      "bytes": 53138,
+      "fetchedAt": "2026-12-03T07:13:02.648Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97.pdf"
+    },
+    {
+      "filename": "令和5年度歳出予算.pdf",
+      "sha256": "f902330878914c78b46cf69506c967f1410e4b5eabc95c1b1bb8c0790d5ed9eb",
+      "bytes": 36094,
+      "fetchedAt": "2026-12-03T07:13:03.011Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1116/%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E6%AD%B3%E5%87%BA%E4%BA%88%E7%AE%97.pdf"
+    }
+  ]
+}
