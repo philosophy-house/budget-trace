@@ -591,6 +591,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "413461": "miyaki",
   "422096": "tsushima-nagasaki", // ⚠ 愛知県津島市 232084 が "tsushima"
   "403822": "mizumaki",
+  // 第124巡（2026-12-03・§13-142）
+  "243248": "toin",
+  "213616": "tarui",
+  "212156": "yamagata-gifu", // ⚠ 山形市 062014 が "yamagata"
+  "303666": "aridagawa",
+  "302040": "arida", // ⚠ 佐賀県有田町 414018 とは別団体（未収録）
+  "292087": "gose", // ⚠ 新潟県五泉市 152188 が "gosen"
+  "294250": "oji",
+  "244422": "meiwa-mie", // ⚠ 群馬県明和町 105228 とは別団体（未収録）
+  "173657": "uchinada",
+  "233617": "oguchi",
   "362051": "yoshinogawa",
   "332127": "setouchi", // ⚠ 鹿児島県瀬戸内町 465259 とは別団体（瀬戸内町は未収録）
   "322067": "yasugi",
