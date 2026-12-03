@@ -1855,6 +1855,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "293431": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度",
+        "reason": "この年度の「予算案の概要」は紙をスキャンした画像で、文字のデータが入っていない。予算書のほうは、歳入の表が左右2ページに分かれ全角の数字で書かれていて、こちらの抽出処理が読めない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "293440": {
     "budget": [
       {

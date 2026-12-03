@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 877,
+  "budgetCount": 878,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6233,
-  "fileCount": 8932,
+  "sourceCount": 6237,
+  "fileCount": 8936,
   "archivedCount": 4626,
   "licenseOpen": 151,
-  "licensePermission": 5985,
+  "licensePermission": 5989,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4401,6 +4401,12 @@ export const ROADMAP_PROGRESS = {
       "code": "292052",
       "years": 4,
       "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "三郷町",
+      "code": "293431",
+      "years": 4,
+      "range": "R3〜R6（4年度）"
     },
     {
       "name": "田原本町",
