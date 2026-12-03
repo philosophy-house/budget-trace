@@ -4168,7 +4168,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   R2（5092.pdf）は主要施策と円グラフで款別の前年度額が無い。旧サイト（2022年10月以前）は WARP が 403（混雑）・Wayback が一時停止で未確認。
     code: "442097", name: "豊後高田市", dataset: "budget", fiscalYears: ["R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "この年度の予算書・予算に関する説明書がウェブに掲載されていない。年度ページにあるのは広報の抜粋だけで、令和3年度は画像だけ、令和2年度は款別の前年度の額が無い。",
+    reason: "発行元の予算のページに、この年度の予算書・予算に関する説明書が掲載されていない（年度のページにあるのは広報の抜粋だけで、令和3年度は画像だけ、令和2年度は款別の前年度の額が無い）。2022年10月以前の旧サイトは確かめられていない。",
     url: "https://www.city.bungotakada.oita.jp/life/4/36/115/",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
   },
@@ -4190,7 +4190,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   Wayback は一時停止で旧サイトの予算書の有無は未確認。
     code: "442089", name: "竹田市", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
     categories: ["no-material", "parser-unsupported"],
-    reason: "この年度の予算書がウェブに掲載されていない。代わりの当初予算の概要の歳入の表は、款の番号が内訳の行のあいだに置かれていて、こちらの読み取りの仕組みがまだ扱えない。",
+    reason: "発行元の予算のページと議会の議案のページに、この年度の予算書が掲載されていない。代わりの当初予算の概要の歳入の表は、款の番号が内訳の行のあいだに置かれていて、こちらの読み取りの仕組みがまだ扱えない。",
     url: "https://www.city.taketa.oita.jp/shisei_machizukuri/zaisei/1/7/index.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
   },

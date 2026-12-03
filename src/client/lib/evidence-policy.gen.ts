@@ -33178,19 +33178,19 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   "/sources/etajima-yosansho-r6/R6_yosansho.pdf": {
     "mode": "archive",
     "href": "https://web.archive.org/web/20250504043719id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/10051/3/R6_yosansho.pdf",
-    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています（えたじまギャラリーに掲載している画像は，有料で配布する印刷物を除き，利用許諾申請なしで使用することができます）。",
+    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています",
     "target": "file"
   },
   "/sources/etajima-yosansho-r5/yosansyo.pdf": {
     "mode": "archive",
     "href": "https://web.archive.org/web/20230413113930id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/9320/3/yosansyo.pdf",
-    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています（えたじまギャラリーに掲載している画像は，有料で配布する印刷物を除き，利用許諾申請なしで使用することができます）。",
+    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています",
     "target": "file"
   },
   "/sources/etajima-yosansho-r4/R4_ty_03_ippan_etc.pdf": {
     "mode": "archive",
     "href": "https://web.archive.org/web/20220325020537id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/8741/3/R4_ty_03_ippan_etc.pdf",
-    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています（えたじまギャラリーに掲載している画像は，有料で配布する印刷物を除き，利用許諾申請なしで使用することができます）。",
+    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています",
     "target": "file"
   },
   "/sources/saikai-yosan-gaiyou-r8/R8-tousyo_gaiyou.pdf": {
