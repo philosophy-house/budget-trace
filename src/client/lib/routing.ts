@@ -581,12 +581,6 @@ const MUNI_SLUGS: Record<string, string> = {
   "452084": "saito",
   "422070": "hirado",
   "412104": "kanzaki", // 佐賀県神埼市（兵庫県神崎郡・千葉県神崎町とは別）
-  // 第135巡（2026-12-03・§13-153）
-  "293423": "heguri",
-  "473278": "kitanakagusuku", // ⚠ 中城村 473286 とは別団体
-  "015555": "engaru",
-  "203823": "tatsunomachi", // ⚠ 兵庫県たつの市 282294 が "tatsuno"
-  "083101": "shirosato",
   // 第131巡（2026-12-03・§13-149）
   "473481": "yonabaru",
   "422088": "matsuura",
@@ -605,6 +599,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "012122": "rumoi",
   "074471": "aizumisato",
   "016616": "kushiro-cho", // ⚠ 釧路市 012068 は "kushiro"
+  // 第135巡（2026-12-03・§13-153）
+  "293423": "heguri",
+  "473278": "kitanakagusuku", // ⚠ 中城村 473286 とは別団体
+  "015555": "engaru",
+  "203823": "tatsunomachi", // ⚠ 兵庫県たつの市 282294 が "tatsuno"
+  "083101": "shirosato",
   // 第126巡（2026-12-03・§13-144）
   "422126": "saikai",
   "462241": "isa",
