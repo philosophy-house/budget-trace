@@ -4630,5 +4630,24 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.yosano.lg.jp/administration/financial-management/budget/",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
   },
+  {
+    // 白浜町（和歌山県・304018）R7〜R5。R8 は予算書の総括で収録済み。現行の年度ページは R8 だけで、R6 予算書（group/1/01R06ippanyosansho.pdf）・
+    //   R5 予算書（ikkrwebBrowse/…/group/10/R05ippannkaikei.pdf）・R7 概要（group/7/R07tousyogaiyou.pdf）は現行サイトで 404。WARP の timemap に捕捉はあるが
+    //   白浜町の写しは館内限定公開で、館外からは 403。Wayback に捕捉は無い。R7 予算書はファイル名も分からない。
+    code: "304018", name: "白浜町", dataset: "budget", fiscalYears: ["R7", "R6", "R5"],
+    categories: ["no-material"],
+    reason: "この年度の予算書は町のウェブサイトから消えていて、国立国会図書館の保存には残っているが館内でしか見られない（インターネットからは開けない）。",
+    url: "https://www.town.shirahama.wakayama.jp/soshiki/somu/zaisei/gyomu/zausei_joukyo/1450338309144.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
+  },
+  {
+    // 白浜町（和歌山県・304018）R4〜R2。当時の年度ページ（旧系統 /gyousei/zaisei/1452760032627.html の Wayback 2022-05・2022-11・2023-04）には
+    //   「一般会計等当初予算」（R04tousyo.pdf ほか・11ページ）しか無く、文章と主な事業（万円）だけで款別の表が無い。
+    code: "304018", name: "白浜町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "この年度は予算書がウェブに載っておらず、載っていた「一般会計等当初予算」は文章と主な事業の紹介だけで、款ごとの額の表が無い。",
+    url: "https://www.town.shirahama.wakayama.jp/soshiki/somu/zaisei/gyomu/zausei_joukyo/1450338309144.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-151",
+  },
   // ---- 第133巡ここまで ----
 ];
