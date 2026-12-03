@@ -49812,5 +49812,47 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.city.otake.hiroshima.jp/material/files/group/3/R4yosangaiyoh.pdf",
     "license": "Copyright (c) 2016 Otake City. All rights reserved.",
     "target": "file"
+  },
+  "/sources/kumano-hiroshima-yosansho-r8/reiwa8tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumano.lg.jp/13/4/5/3/7172.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r7/R07tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumano.lg.jp/13/4/5/3/4159.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r6/R06tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumano.lg.jp/13/4/5/3/4161.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r5/R05toushoo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumano.lg.jp/13/4/5/3/4162.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r4/R4yosannsyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumano.lg.jp/13/4/5/3/4160.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r3/R3yosannsyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210611/20210611024144/https://www.town.kumano.hiroshima.jp/www/contents/1615185242599/index.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kumano-hiroshima-yosansho-r2/R02yosansyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210611/20210611024144/https://www.town.kumano.hiroshima.jp/www/contents/1584082013166/index.html",
+    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
   }
 };

@@ -65118,6 +65118,43 @@ export const SOURCES: SourceEntry[] = [
       revenueCropX: { from: 425, to: 842 }, expenditureCropX: { from: 0, to: 415 },
     },
   },
+  // 熊野町（広島県安芸郡・団体コード 343072 ＝ 総務省 R6.json から実引き）— 三重県熊野市（242128）とは別団体。
+  //   「歳入歳出予算書」の「歳入歳出予算事項別明細書 1 総括」（歳入）・（歳出）。千円。歳入21款・歳出13款。
+  //   R8〜R3 は見開き版で p.9（歳入）/p.10（歳出・右半分に財源内訳）。R8 は同じ年度ページに単ページ版（reiwa8tousyoyosan.pdf・p.17/18・同値）もあるが見開き版を採った。
+  //   R2 は単ページ版で p.17/p.18。R2 歳入に番号なしの廃止款「自動車取得税交付金」0/13,015。
+  //   前年度列は当初（R8↔R7〜R3↔R2 の全6組で全款一致）。議決一覧で全年度「原案可決」。「骨格」0件（町長選は年末）。
+  //   R3・R2 は 2026-03 ごろの CMS 移行で現行サイトから消え、WARP（旧サイト town.kumano.hiroshima.jp・名前解決しない）にだけある。
+  // ⚠⚠ ライセンスは掲載時点で割れる: 現行サイト「サイトのご利用について」（/about_website.html）は「…「公共データ利用規約（第1.0版）」（PDL1.0）が
+  //   適用されています。」＝open。旧サイトの「リンク、免責事項、著作権」（WARP 2021-09〜2026-03 で確認）は「…無断で複製・転用することはできません。」。
+  //   R7〜R2 は旧サイトに掲載されていた時期があり、R8（2026-02-24 作成）も旧サイトの時期に作られている ⇒ 全年度を閉じる側（旧規約の原文）で書いた
+  //   （[[open-side-never]]・志木 R2・昭島と同じ扱い）。リンクは新旧とも「原則…トップページを設定してください」＝§11h 第2群 ⇒ `noDeepLink`。
+  ...([
+    ["R8", "https://www.town.kumano.lg.jp/material/files/group/5/reiwa8tousyo.pdf", "https://www.town.kumano.lg.jp/13/4/5/3/7172.html", 9],
+    ["R7", "https://www.town.kumano.lg.jp/material/files/group/5/R07tousho.pdf", "https://www.town.kumano.lg.jp/13/4/5/3/4159.html", 9],
+    ["R6", "https://www.town.kumano.lg.jp/material/files/group/5/R06tousho.pdf", "https://www.town.kumano.lg.jp/13/4/5/3/4161.html", 9],
+    ["R5", "https://www.town.kumano.lg.jp/material/files/group/5/R05toushoo.pdf", "https://www.town.kumano.lg.jp/13/4/5/3/4162.html", 9],
+    ["R4", "https://www.town.kumano.lg.jp/material/files/group/5/R4yosannsyo.pdf", "https://www.town.kumano.lg.jp/13/4/5/3/4160.html", 9],
+    ["R3", "https://warp.ndl.go.jp/20210611/20210611043149/https://www.town.kumano.hiroshima.jp/www/contents/1615185242599/files/R3yosannsyo.pdf",
+      "https://warp.ndl.go.jp/20210611/20210611024144/https://www.town.kumano.hiroshima.jp/www/contents/1615185242599/index.html", 9],
+    ["R2", "https://warp.ndl.go.jp/20200617/20200617095058/https://www.town.kumano.hiroshima.jp/www/contents/1584082013166/files/R02yosansyo.pdf",
+      "https://warp.ndl.go.jp/20210611/20210611024144/https://www.town.kumano.hiroshima.jp/www/contents/1584082013166/index.html", 17],
+  ] as const).map(([fy, url, landing, rp]) => ({
+    id: `kumano-hiroshima-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 熊野町歳入歳出予算書（一般会計 歳入歳出予算事項別明細書 総括）`,
+    publisher: "熊野町",
+    url,
+    landingPage: landing,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "熊野町（一般会計・団体コード343072）",
+    license: "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+    },
+  } satisfies SourceEntry)),
   // ---- 第125巡ここまで ----
 ];
 
