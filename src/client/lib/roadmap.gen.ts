@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 875,
+  "budgetCount": 877,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6223,
-  "fileCount": 8922,
+  "sourceCount": 6233,
+  "fileCount": 8932,
   "archivedCount": 4626,
   "licenseOpen": 151,
-  "licensePermission": 5975,
+  "licensePermission": 5985,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3599,6 +3599,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "日野町",
+      "code": "253839",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "福知山市",
       "code": "262013",
       "years": 6,
@@ -4431,6 +4437,12 @@ export const ROADMAP_PROGRESS = {
       "code": "352021",
       "years": 4,
       "range": "R3〜R8（4年度）"
+    },
+    {
+      "name": "いの町",
+      "code": "393860",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
     },
     {
       "name": "柳川市",

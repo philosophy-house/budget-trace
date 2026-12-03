@@ -67029,6 +67029,42 @@ export const SOURCES: SourceEntry[] = [
       ...(ts === "raw" ? { textSource: { expenditure: "raw" as const } } : {}),
     },
   } satisfies SourceEntry)),
+  // 三郷町（奈良県生駒郡・団体コード 293431 ＝ 総務省 R6.json から実引き。⚠ 埼玉県三郷市 112372・山梨県市川三郷町 193461 とは別団体）。
+  //   予算の年度ページ（/soshiki/3/NNNN.html）に置かれた「予算案の概要」の「（２）歳入の款別内訳」p.3・「（３）歳出の款別内訳」p.4（印字 -2-・-3-）。
+  //   千円。歳入21款・歳出13款（歳出の款名は「農林業費」）。款番号なし。合計ラベルは「計」。
+  //   列は [本年度当初, 構成比, 前年度当初, 構成比, 前年度現計, 構成比, 伸率(当初), 伸率(現計)]。前年度列の見出しは「当初予算額」。
+  //   前年度列は当初（R6↔R5・R5↔R4・R4↔R3 で全34款一致。R3 の前年度 8,300,000 は R6 概要「予算規模の推移」の令和2年と一致）。4年度とも「予算案」（議決前）。
+  //   ⚠ R6 は町長不在時の編成（概要 p.2 の注記「※令和６年度予算については町長不在時での予算編成であったことから、政策的な新規事業を除いて計上しています。」）
+  //     ⇒ 原典は「骨格」の語を使っていないが性格は骨格予算と同じなので skeleton-budgets.ts に載せ（R7 を収録するときに前年度列の説明を求めるため）、R6 に原文どおりの prevNote。
+  //   ⚠ R8・R7 は概要がスキャン画像（iLovePDF）。予算書の総括は文字が二重に描かれ（visibleTextOnly で歳出は読める）、歳入が見開き（款名と本年度 p.16・前年度と比較 p.17）で
+  //     全角数字のため既存オプションでは throw ⇒ unrecordable.ts。R7 は発行元から消えていて Wayback（attachment/9050・9051）にだけある。
+  // ライセンス: 「リンク・著作権・免責事項」（/site/userguide/4013.html）。BODIK のカタログ（21件）に予算書・概要は無い。
+  //   リンク「本サイトは、原則としてリンクフリーです」⇒ `noDeepLink` は立てない。
+  ...([
+    ["R6", "9080", "7366",
+      "本年度（令和6年度）の当初予算は、町長が不在の時期に編成されたため、政策的な新規事業を除いて計上されています（「令和6年度予算案の概要」に「※令和６年度予算については町長不在時での予算編成であったことから、政策的な新規事業を除いて計上しています。」とあります）。前年当初比は、この当初予算と前年度の当初予算との比較です。"],
+    ["R5", "7549", "5904", null],
+    ["R4", "4962", "3814", null],
+    ["R3", "4750", "3451", null],
+  ] as const).map(([fy, page, att, prevNote]) => ({
+    id: `sango-nara-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 三郷町予算案の概要（一般会計 歳入・歳出の款別内訳）`,
+    publisher: "三郷町",
+    url: `https://www.town.sango.nara.jp/uploaded/attachment/${att}.pdf`,
+    landingPage: `https://www.town.sango.nara.jp/soshiki/3/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "三郷町（一般会計・団体コード293431）",
+    license: "本サイト上の情報については、原則として三郷町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 4,
+      kanNoless: true, kanNoNumbers: true,
+      revenueHeading: "歳入の款別内訳", expenditureHeading: "歳出の款別内訳",
+      revenueTotalLabel: "計", expenditureTotalLabel: "計",
+      ...(prevNote ? { prevNote } : {}),
+    },
+  } satisfies SourceEntry)),
   // ---- 第130巡ここまで ----
 ];
 

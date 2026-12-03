@@ -51414,5 +51414,65 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/9001.pdf",
     "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
     "target": "file"
+  },
+  "/sources/ino-kochi-yosansho-r8/post18546_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ino.kochi.jp/pdf/post18546_1.pdf",
+    "license": "© INO TOWN All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/ino-kochi-yosansho-r7/post16179_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ino.kochi.jp/pdf/post16179_1.pdf",
+    "license": "© INO TOWN All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/ino-kochi-yosansho-r6/post13896_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ino.kochi.jp/pdf/post13896_1.pdf",
+    "license": "© INO TOWN All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/ino-kochi-yosansho-r5/post12058_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ino.kochi.jp/pdf/post12058_1.pdf",
+    "license": "© INO TOWN All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/hino-shiga-yosan-gaiyou-r8/R8gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000008/8534/R8gaiyou.pdf",
+    "license": "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
+    "target": "file"
+  },
+  "/sources/hino-shiga-yosan-gaiyou-r7/R7.gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000008/8184/R7.gaiyou.pdf",
+    "license": "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
+    "target": "file"
+  },
+  "/sources/hino-shiga-yosan-gaiyou-r6/2.R6gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000007/7289/2.R6gaiyou.pdf",
+    "license": "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
+    "target": "file"
+  },
+  "/sources/hino-shiga-yosan-gaiyou-r5/R5giunsiri.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000006/6959/R5giunsiri.pdf",
+    "license": "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
+    "target": "file"
+  },
+  "/sources/hino-shiga-yosan-gaiyou-r4/R4.tousho.gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000006/6277/R4.tousho.gaiyou.pdf",
+    "license": "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
+    "target": "file"
+  },
+  "/sources/hino-shiga-yosan-gaiyou-r3/R3yosannnogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000005/5559/R3yosannnogaiyou.pdf",
+    "license": "日野町ホームページに掲載している記事や写真、イラストなどの著作権は、日野町または情報提供者に帰属します。",
+    "target": "file"
   }
 };
