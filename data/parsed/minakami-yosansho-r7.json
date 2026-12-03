@@ -1,0 +1,413 @@
+{
+  "docType": "budget-book",
+  "sourceId": "minakami-yosansho-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T13:03:15.936Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 15740000,
+  "expenditureTotal": 15740000,
+  "prevRevenueTotal": 15900000,
+  "prevExpenditureTotal": 15900000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 3117306,
+      "prevAmount": 3009641,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 218000,
+      "prevAmount": 213000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 1000,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 7500,
+      "prevAmount": 6000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 7500,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 35000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 410000,
+      "prevAmount": 400000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 8000,
+      "prevAmount": 8000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 24000,
+      "prevAmount": 21000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 7000,
+      "prevAmount": 83000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 4980000,
+      "prevAmount": 4780000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 3500,
+      "prevAmount": 3500,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 121492,
+      "prevAmount": 133839,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 177012,
+      "prevAmount": 188055,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 1184727,
+      "prevAmount": 1319802,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 904940,
+      "prevAmount": 815400,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 27345,
+      "prevAmount": 11531,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 263001,
+      "prevAmount": 263001,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 2483885,
+      "prevAmount": 2667452,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 150000,
+      "prevAmount": 150000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 233692,
+      "prevAmount": 146979,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "町債",
+      "amount": 1375100,
+      "prevAmount": 1643800,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 122523,
+      "prevAmount": 116559,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 2987031,
+      "prevAmount": 2772403,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 3452571,
+      "prevAmount": 2970600,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 1364064,
+      "prevAmount": 1244102,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 16101,
+      "prevAmount": 16110,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 740614,
+      "prevAmount": 725289,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 648276,
+      "prevAmount": 550726,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1991028,
+      "prevAmount": 2070034,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 523992,
+      "prevAmount": 549915,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 2276531,
+      "prevAmount": 3041445,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 8,
+      "prevAmount": 8,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 1565932,
+      "prevAmount": 1791555,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 1329,
+      "prevAmount": 1254,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 50000,
+      "prevAmount": 50000,
+      "locator": {
+        "file": "20250314_toushoyosan_ippann.pdf",
+        "page": 14
+      }
+    }
+  ]
+}
