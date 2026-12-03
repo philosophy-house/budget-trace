@@ -51222,5 +51222,257 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20210611/20210611024144/https://www.town.kumano.hiroshima.jp/www/contents/1584082013166/index.html",
     "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
+  },
+  "/sources/godo-gaiyo-r8/09_01-08.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.godo.gifu.jp/politics/pdf/09_01-08.pdf",
+    "license": "Copyright © GODO TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/godo-gaiyo-r7/09_01-07.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.godo.gifu.jp/politics/pdf/09_01-07.pdf",
+    "license": "Copyright © GODO TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/godo-gaiyo-r6/09_01-06.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.godo.gifu.jp/politics/pdf/09_01-06.pdf",
+    "license": "Copyright © GODO TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/godo-gaiyo-r5/09_01-05.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.godo.gifu.jp/politics/pdf/09_01-05.pdf",
+    "license": "Copyright © GODO TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/godo-gaiyo-r4/09_01-04.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260207/20260207151910id_/https://www.town.godo.gifu.jp/politics/pdf/09_01-04.pdf",
+    "license": "Copyright © GODO TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/godo-gaiyo-r3/09_01-03.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20250207/20250207205535id_/https://www.town.godo.gifu.jp/politics/pdf/09_01-03.pdf",
+    "license": "Copyright © GODO TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/godo-gaiyo-r2/09_01-02.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240207/20240207033410id_/https://www.town.godo.gifu.jp/politics/pdf/09_01-02.pdf",
+    "license": "Copyright © GODO TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kamiichi-yosan-gaiyo-r8/7661.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kamiichi.toyama.jp/page/1973.html",
+    "license": "上市町ホームページに掲載されている個々の情報(文字、写真、イラストなど)の著作権は、上市町にあります。掲載されている画像、文章等に関する著作権は、特別の断りがない限り上市町に帰属します。無断で転載することを禁じます。なお、ホームページの内容を転載・掲載する場合は、私的使用のための複製や引用等著作権法上認められた行為として、出所を明示することにより、複製・引用・転載できます。ただし、利用する場合は上市町ホームページ管理担当（上市町役場企画課）までその旨を届け出てください。",
+    "target": "page"
+  },
+  "/sources/kamiichi-yosan-gaiyo-r7/6466.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kamiichi.toyama.jp/page/1973.html",
+    "license": "上市町ホームページに掲載されている個々の情報(文字、写真、イラストなど)の著作権は、上市町にあります。掲載されている画像、文章等に関する著作権は、特別の断りがない限り上市町に帰属します。無断で転載することを禁じます。なお、ホームページの内容を転載・掲載する場合は、私的使用のための複製や引用等著作権法上認められた行為として、出所を明示することにより、複製・引用・転載できます。ただし、利用する場合は上市町ホームページ管理担当（上市町役場企画課）までその旨を届け出てください。",
+    "target": "page"
+  },
+  "/sources/kamiichi-yosan-gaiyo-r6/5899.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kamiichi.toyama.jp/page/1973.html",
+    "license": "上市町ホームページに掲載されている個々の情報(文字、写真、イラストなど)の著作権は、上市町にあります。掲載されている画像、文章等に関する著作権は、特別の断りがない限り上市町に帰属します。無断で転載することを禁じます。なお、ホームページの内容を転載・掲載する場合は、私的使用のための複製や引用等著作権法上認められた行為として、出所を明示することにより、複製・引用・転載できます。ただし、利用する場合は上市町ホームページ管理担当（上市町役場企画課）までその旨を届け出てください。",
+    "target": "page"
+  },
+  "/sources/kamiichi-yosan-gaiyo-r5/4446.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kamiichi.toyama.jp/page/1973.html",
+    "license": "上市町ホームページに掲載されている個々の情報(文字、写真、イラストなど)の著作権は、上市町にあります。掲載されている画像、文章等に関する著作権は、特別の断りがない限り上市町に帰属します。無断で転載することを禁じます。なお、ホームページの内容を転載・掲載する場合は、私的使用のための複製や引用等著作権法上認められた行為として、出所を明示することにより、複製・引用・転載できます。ただし、利用する場合は上市町ホームページ管理担当（上市町役場企画課）までその旨を届け出てください。",
+    "target": "page"
+  },
+  "/sources/kamiichi-yosan-gaiyo-r4/2708.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230510/20230510031348/https://www.town.kamiichi.toyama.jp/page/1973.html",
+    "license": "上市町ホームページに掲載されている個々の情報(文字、写真、イラストなど)の著作権は、上市町にあります。掲載されている画像、文章等に関する著作権は、特別の断りがない限り上市町に帰属します。無断で転載することを禁じます。なお、ホームページの内容を転載・掲載する場合は、私的使用のための複製や引用等著作権法上認められた行為として、出所を明示することにより、複製・引用・転載できます。ただし、利用する場合は上市町ホームページ管理担当（上市町役場企画課）までその旨を届け出てください。",
+    "target": "page"
+  },
+  "/sources/kamiichi-yosan-gaiyo-r3/2718.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230510/20230510031348/https://www.town.kamiichi.toyama.jp/page/1973.html",
+    "license": "上市町ホームページに掲載されている個々の情報(文字、写真、イラストなど)の著作権は、上市町にあります。掲載されている画像、文章等に関する著作権は、特別の断りがない限り上市町に帰属します。無断で転載することを禁じます。なお、ホームページの内容を転載・掲載する場合は、私的使用のための複製や引用等著作権法上認められた行為として、出所を明示することにより、複製・引用・転載できます。ただし、利用する場合は上市町ホームページ管理担当（上市町役場企画課）までその旨を届け出てください。",
+    "target": "page"
+  },
+  "/sources/kamiichi-yosan-gaiyo-r2/2728.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230510/20230510031348/https://www.town.kamiichi.toyama.jp/page/1973.html",
+    "license": "上市町ホームページに掲載されている個々の情報(文字、写真、イラストなど)の著作権は、上市町にあります。掲載されている画像、文章等に関する著作権は、特別の断りがない限り上市町に帰属します。無断で転載することを禁じます。なお、ホームページの内容を転載・掲載する場合は、私的使用のための複製や引用等著作権法上認められた行為として、出所を明示することにより、複製・引用・転載できます。ただし、利用する場合は上市町ホームページ管理担当（上市町役場企画課）までその旨を届け出てください。",
+    "target": "page"
+  },
+  "/sources/ibigawa-yosansho-r8/6573.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibigawa.lg.jp/uploaded/attachment/6573.pdf",
+    "license": "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ibigawa-yosansho-r7/6069.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibigawa.lg.jp/uploaded/attachment/6069.pdf",
+    "license": "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ibigawa-yosansho-r6/5721.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibigawa.lg.jp/uploaded/attachment/5721.pdf",
+    "license": "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ibigawa-yosansho-r5/5486.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibigawa.lg.jp/uploaded/attachment/5486.pdf",
+    "license": "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ibigawa-yosansho-r4/5213.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibigawa.lg.jp/uploaded/attachment/5213.pdf",
+    "license": "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ibigawa-yosansho-r3/4952.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibigawa.lg.jp/uploaded/attachment/4952.pdf",
+    "license": "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/fukusaki-koho-yosan-r7/202504.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukusaki.hyogo.jp/cmsfiles/contents/0000005/5722/202504.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は福崎町またはコンテンツ提供者に帰属します。これらの情報は、「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/fukusaki-koho-yosan-r6/202404.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukusaki.hyogo.jp/cmsfiles/contents/0000005/5128/202404.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は福崎町またはコンテンツ提供者に帰属します。これらの情報は、「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/fukusaki-koho-yosan-r5/202304.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukusaki.hyogo.jp/cmsfiles/contents/0000004/4465/202304.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は福崎町またはコンテンツ提供者に帰属します。これらの情報は、「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/fukusaki-koho-yosan-r4/202204.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukusaki.hyogo.jp/cmsfiles/contents/0000004/4060/202204.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は福崎町またはコンテンツ提供者に帰属します。これらの情報は、「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/fukusaki-koho-yosan-r3/202104.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukusaki.hyogo.jp/cmsfiles/contents/0000003/3625/202104.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は福崎町またはコンテンツ提供者に帰属します。これらの情報は、「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/fukusaki-koho-yosan-r2/202004.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukusaki.hyogo.jp/cmsfiles/contents/0000003/3063/202004.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は福崎町またはコンテンツ提供者に帰属します。これらの情報は、「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/mino-yosan-setsumei-r8/R8ippankaikeisetsumeishiryou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.mino.gifu.jp/fs/3/2/9/1/9/8/_/R8ippankaikeisetsumeishiryou.pdf",
+    "license": "「美濃市ホームページ」に掲載されている情報（文章、写真、イラスト、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。また「美濃市ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、美濃市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/mino-yosan-setsumei-r7/R7ippankaikeisetsumeishiryou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.mino.gifu.jp/fs/2/6/9/6/6/0/_/R7ippankaikeisetsumeishiryou.pdf",
+    "license": "「美濃市ホームページ」に掲載されている情報（文章、写真、イラスト、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。また「美濃市ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、美濃市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/mino-yosan-setsumei-r6/R6ippankaikeisetsumeishiryou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.mino.gifu.jp/fs/2/1/9/4/2/5/_/R6ippankaikeisetsumeishiryou.pdf",
+    "license": "「美濃市ホームページ」に掲載されている情報（文章、写真、イラスト、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。また「美濃市ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、美濃市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/mino-yosan-setsumei-r5/R5ippankaikeisetsumeishiryou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.mino.gifu.jp/fs/1/5/7/2/6/2/_/R5ippankaikeisetsumeishiryou.pdf",
+    "license": "「美濃市ホームページ」に掲載されている情報（文章、写真、イラスト、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。また「美濃市ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、美濃市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/mino-yosan-setsumei-r4/R4ippankaikeisetsumeishiryou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.mino.gifu.jp/fs/1/5/7/2/5/0/_/R4ippankaikeisetsumeishiryou.pdf",
+    "license": "「美濃市ホームページ」に掲載されている情報（文章、写真、イラスト、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。また「美濃市ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、美濃市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/mino-yosan-setsumei-r3/R3ippankaikeisetsumeishiryou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.mino.gifu.jp/fs/1/5/7/2/2/7/_/R3ippankaikeisetsumeishiryou.pdf",
+    "license": "「美濃市ホームページ」に掲載されている情報（文章、写真、イラスト、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。また「美濃市ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、美濃市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/mino-yosan-setsumei-r2/R2ippankaikeisetsumeishiryou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.mino.gifu.jp/fs/1/5/7/2/1/6/_/R2ippankaikeisetsumeishiryou.pdf",
+    "license": "「美濃市ホームページ」に掲載されている情報（文章、写真、イラスト、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。また「美濃市ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、美濃市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/taka-hyogo-yosansho-r8/41936_ext_09_37.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/41936_ext_09_37.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taka-hyogo-yosansho-r7/39392_ext_09_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/39392_ext_09_1.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taka-hyogo-yosansho-r6/37071_ext_09_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/37071_ext_09_1.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taka-hyogo-yosansho-r5/34311_ext_04_61.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/34311_ext_04_61.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taka-hyogo-yosansho-r4/31838_ext_04_37.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/31838_ext_04_37.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taka-hyogo-yosansho-r3/28933_ext_04_37.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/28933_ext_04_37.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taka-hyogo-yosansho-r2/25666_ext_04_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/25666_ext_04_0.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/yosano-toshoyosanshiryo-r8/r8_toshoyosanshiryo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yosano.lg.jp/administration/financial-management/budget/r8yosan/",
+    "license": "「与謝野町ホームページ」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として与謝野町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、与謝野町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yosano-yosansho-r2/0000028326.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yosano.lg.jp/administration/financial-management/budget/534728/",
+    "license": "「与謝野町ホームページ」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として与謝野町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、与謝野町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
   }
 };
