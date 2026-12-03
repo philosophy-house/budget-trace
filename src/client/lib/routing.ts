@@ -590,6 +590,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "443417": "hiji",
   "413461": "miyaki",
   "422096": "tsushima-nagasaki", // ⚠ 愛知県津島市 232084 が "tsushima"
+  "403822": "mizumaki",
   "362051": "yoshinogawa",
   "332127": "setouchi", // ⚠ 鹿児島県瀬戸内町 465259 とは別団体（瀬戸内町は未収録）
   "322067": "yasugi",

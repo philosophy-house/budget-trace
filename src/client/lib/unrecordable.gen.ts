@@ -2164,6 +2164,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "403822": {
+    "budget": [
+      {
+        "fyLabel": "令和5年度・令和4年度",
+        "reason": "当初予算の資料（A4 1枚）は残っているが、文字の情報が壊れている（令和5年度は款名の漢字が別の字に化け、令和4年度は数字が抜け落ちている）。予算書はウェブに無い。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和2年度",
+        "reason": "当初予算の款別の表はウェブページ（HTML）の表として載っていて原典は健全だが、こちらの抽出処理が HTML の表に対応していない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "406210": {
     "budget": [
       {

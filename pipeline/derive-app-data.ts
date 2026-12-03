@@ -4542,6 +4542,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r6", "r5", "r4"] as const).map((fy) => ({
       srcId: `tsushima-nagasaki-yosansho-${fy}`, muniCode: "422096", muniName: "対馬市", prefName: "長崎県", isPref: false,
     })),
+    // 水巻町の R5・R4 は WARP の写しの文字が壊れている・R2 は HTML の表だけ
+    ...(["r8", "r7", "r6", "r3"] as const).map((fy) => ({
+      srcId: `mizumaki-tosho-yosan-${fy}`, muniCode: "403822", muniName: "水巻町", prefName: "福岡県", isPref: false,
+    })),
     // ---- 第121巡ここまで ----
     // ---- 第100巡（2026-10-31・§13-116） ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

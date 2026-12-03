@@ -1076,6 +1076,8 @@ const HIJI_LICENSE =
 const MIYAKI_LICENSE =
   "みやき町ホームページに掲載されている文章や写真、イラスト、画像等の著作権はみやき町またはコンテンツ提供者の方にあります。これらの情報は、無断で転用・引用することはできません。";
 const TSUSHIMA_NAGASAKI_LICENSE = "Copyright(c)2021 Tsushima city. All Rights Reserved.";
+const MIZUMAKI_LICENSE =
+  "このページは水巻町のオフィシャルホームページになります。著作権は水巻町に属し、法律で認められた場合を除き、このウェブサイトに掲載の記事・写真・図表などの無断転載を禁止します。";
 // ---- 第121巡のライセンス原文ここまで ----
 const TAKIKAWA_LICENSE =
   "当ホームページ上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として滝川市に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。当ホームページ上の文書・画像等の無断使用・転載を禁止します。もし、これらの文書等について転載等を希望される場合は、あらかじめご相談ください。";
@@ -39835,6 +39837,41 @@ export const SOURCES: SourceEntry[] = [
       revenueSpread: { namePage, amountPage: namePage + 1 },
       expenditurePage: namePage + 2,
       revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+    },
+  } satisfies SourceEntry)),
+  // 水巻町（福岡県遠賀郡・団体コード 403822 ＝ 総務省 R6.json から実引き）。財政課「予算」ページの「一般会計（歳入・歳出）」＝A4 1枚
+  //   「令和N年度水巻町一般会計当初予算」（■歳入／■歳出（目的別）／■歳出（性質別）が縦に並ぶ ⇒ samePage・合計行は3つとも「合 計」）。千円。歳入21款・歳出13款。
+  //   ⚠⚠ 予算ページは最新年度だけを載せ、ファイル名を使い回す。現行の `1.R7yosan.pdf` の中身は R8（表題「令和8年度…」・2026-03-17 作成）で、R9 で上書きされる見込み。
+  //     2023 年の R5 もファイル名は `R4ippannkaikei.pdf` だった。過年度（R7・R6・R3）は WARP の捕捉時刻で年度を決めた（先頭の表題で確認）。
+  //   款8 の名前は R8 が「環境性能割交付金」、R7・R6・R3 が「自動車取得税交付金」。款21 は R8・R7 が「町債」、R6・R3 が「地方債」。どちらも原典どおり。
+  //   R5（WARP 2023-06）は款名の漢字が別の字に潰れて化け、R4（2022-06）は ToUnicode に数字が無く金額が全部消える。R2 は旧 CMS の HTML の表だけ ⇒ unrecordable.ts。
+  // 前年度列は当初（列見出し「RN-1年度当初」・R8↔R7・R7↔R6・R6↔R5・R3↔R2 で全款一致）。議会の審議結果は R8〜R2 とも一般会計予算「可決」。骨格・肉付の語は0件。
+  // ライセンス: 「サイトについて」（/s038/gyosei/110/110/20200102045000.html・確認日 2026-12-03）＝「無断転載を禁止します」で要許可。BODIK（403822）に予算は無い。
+  //   リンク「…できるだけトップページ（…）にお願いします。」＝依頼形 ⇒ `noDeepLink` は立てない（備前・曽於と同じ）。
+  ...([
+    ["R8", "https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/1.R7yosan.pdf",
+      "https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/20210526152510.html"],
+    ["R7", "https://warp.ndl.go.jp/20250608/20250607104041id_/https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/1.R7yosan.pdf",
+      "https://warp.ndl.go.jp/20250608/20250607083635/https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/20210526152510.html"],
+    ["R6", "https://warp.ndl.go.jp/20240607/20240607030947id_/https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/1.R6yosan.pdf",
+      "https://warp.ndl.go.jp/20240607/20240607015154/https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/20210526152510.html"],
+    ["R3", "https://warp.ndl.go.jp/20210613/20210612084757id_/https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/ippannkaikeitousho.pdf",
+      "https://warp.ndl.go.jp/20210613/20210612072713/https://www.town.mizumaki.lg.jp/s021/gyosei/070/020/20210526152510.html"],
+  ] as const).map(([fy, url, landingPage]) => ({
+    id: `mizumaki-tosho-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 水巻町 一般会計当初予算（歳入・歳出（目的別））`,
+    publisher: "水巻町",
+    url,
+    landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "水巻町（一般会計・団体コード403822）",
+    license: MIZUMAKI_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 1, expenditurePage: 1, samePage: true,
+      revenueHeading: "■歳入", expenditureHeading: "■歳出（目的別）",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
     },
   } satisfies SourceEntry)),
   // ---- 第121巡ここまで ----
