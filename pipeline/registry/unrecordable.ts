@@ -4208,6 +4208,15 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.aizumisato.fukushima.jp/gyosei/gyoseijoho/6/5504.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-150",
   },
+  {
+    // 釧路町（016616）R6・R5。財政課の記事一覧（/information/90004.html）の Wayback 2024-04-22・2025-03-18 の捕捉で、R2・R3・R4 の次が R7 の予算の概要。
+    //   2023〜2024 年の Wayback の /data/ の PDF 308本の1ページ目にも予算の資料は無い。予算書の記事は R8 から。WARP は未確認。
+    code: "016616", name: "釧路町", dataset: "budget", fiscalYears: ["R6", "R5"],
+    categories: ["no-material"],
+    reason: "当初予算の概要・予算書が町のウェブサイトに掲載されていない（国立国会図書館の保存は未確認）。",
+    url: "http://www.town.kushiro.lg.jp/information/90004.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-150",
+  },
   // ==== 第126巡（2026-12-03・docs §13-144）====
   {
     // 三股町（453412）。財政のカテゴリ（/categories/index/zaisei）は財政状況の公表・財務書類などだけで、予算書・予算の概要が無い。
