@@ -488,4 +488,9 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第125巡（2026-12-03・docs/data-sources.md §13-143）
   { code: "332151", name: "美作市", fy: "R8", evidence: "「令和8年度予算概要」（/material/files/group/7/R8_gaiyou.pdf）p.4「しかしながら、市長選挙を控えていることから当初予算は骨格予算として編成しており、人件費、扶助費等の義務的経費及び継続的事業に関する経費については必要額を通年ベースで計上し、政策的な経費は補正予算で計上することとしています。」（2026-12-03 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-143" },
   { code: "332151", name: "美作市", fy: "R4", evidence: "「令和4年度予算概要」（/material/files/group/7/R04.pdf）「３月に市長選挙を控えていることから、当初予算については骨格予算とし、政策的なものについては補正予算で追加計上することとしております。」・「令和5年度予算概要」に「骨格編成となった前年度」（2026-12-03 に発行元から取得して pdftotext で照合）。美作市の R4・R5 は未収録（予算書がウェブに無い）", ref: "docs/data-sources.md §13-143" },
+  // 第133巡（2026-12-03・docs/data-sources.md §13-151）
+  { code: "264652", name: "与謝野町", fy: "R8", evidence: "町の「令和8年度当初予算」のページ（/administration/financial-management/budget/r8yosan/）「令和８年度当初予算は骨格予算ですが、長引く物価高騰等の影響を受ける住民生活への対策のほか、…」・記者発表資料（/assets/ｒ8_yosanshiryou.pdf）「２ 予算案の概要 【骨格予算だが過去最大】」（2026-12-03 に発行元から取得して照合）", ref: "docs/data-sources.md §13-151" },
+  { code: "264652", name: "与謝野町", fy: "R4", evidence: "町の「令和4年度当初予算」のページ（/administration/financial-management/budget/r4yosan_1/）「令和4年度当初予算は「骨格予算」」「4月10日（日）に与謝野町長選挙および与謝野町議会議員一般選挙の執行があるため、政策的な経費を含まない「骨格予算」となっています。」（2026-12-03 に発行元から取得して照合）。与謝野町の R4・R5 は未収録（予算書の款別のページに文字が無い）", ref: "docs/data-sources.md §13-151" },
+  { code: "264652", name: "与謝野町", fy: "H30", evidence: "令和8年度の記者発表資料（/assets/ｒ8_yosanshiryou.pdf）の注記「※H26・H30・R4年度は骨格予算と6月補正後の予算額」・平成31年度当初予算（案）資料（/assets/0000026618.pdf）の注記「※平成３０年度は当初+６月補正予算の合計額」（2026-12-03 に発行元から取得して pdftotext で照合）。与謝野町の H30・H31 は未収録", ref: "docs/data-sources.md §13-151" },
+  { code: "264652", name: "与謝野町", fy: "H26", evidence: "令和8年度の記者発表資料（/assets/ｒ8_yosanshiryou.pdf）の注記「※H26・H30・R4年度は骨格予算と6月補正後の予算額」（2026-12-03 に発行元から取得して pdftotext で照合）。与謝野町の H26・H27 は未収録", ref: "docs/data-sources.md §13-151" },
 ];

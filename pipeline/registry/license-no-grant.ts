@@ -188,5 +188,6 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "香美市", license: "「香美市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として香美市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
   // 第133巡（2026-12-03・docs/data-sources.md §13-151）: 著作権・利用条件の条項がサイトに無く、フッターだけ
   { who: "神戸町（岐阜県）", license: "Copyright © GODO TOWN All Rights Reserved." },
+  { who: "多可町", license: "Copyright © 2026 Taka Town All Rights Reserved." },
   // ---- 第133巡ここまで ----
 ];
