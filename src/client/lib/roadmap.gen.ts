@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 870,
+  "budgetCount": 879,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6191,
-  "fileCount": 8890,
-  "archivedCount": 4626,
+  "sourceCount": 6229,
+  "fileCount": 8928,
+  "archivedCount": 4628,
   "licenseOpen": 151,
-  "licensePermission": 5943,
+  "licensePermission": 5981,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -787,6 +787,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "名寄市",
       "code": "012211",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "根室市",
+      "code": "012238",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3155,6 +3161,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "新ひだか町",
+      "code": "016101",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "青森市",
       "code": "022012",
       "years": 6,
@@ -3189,6 +3201,12 @@ export const ROADMAP_PROGRESS = {
       "code": "033227",
       "years": 6,
       "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "美里町",
+      "code": "045055",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
     },
     {
       "name": "潟上市",
@@ -3893,6 +3911,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "高畠町",
+      "code": "063819",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
+    },
+    {
+      "name": "西郷村",
+      "code": "074616",
+      "years": 5,
+      "range": "R3〜R7（5年度）"
+    },
+    {
       "name": "古河市",
       "code": "082040",
       "years": 5,
@@ -4463,6 +4493,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "加美町",
+      "code": "044458",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "にかほ市",
+      "code": "052141",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "上山市",
       "code": "062073",
       "years": 3,
@@ -4629,6 +4671,12 @@ export const ROADMAP_PROGRESS = {
       "code": "472077",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "中標津町",
+      "code": "016926",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
     },
     {
       "name": "北上市",
