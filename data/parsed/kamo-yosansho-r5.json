@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "kamo-yosansho-r5",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T09:07:18.809Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R5",
+  "account": "一般会計",
+  "revenueTotal": 12289000,
+  "expenditureTotal": 12289000,
+  "prevRevenueTotal": 12862000,
+  "prevExpenditureTotal": 12862000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "市税",
+      "amount": 2654830,
+      "prevAmount": 2622475,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 122000,
+      "prevAmount": 125000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 3000,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 18000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 11000,
+      "prevAmount": 15000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 38000,
+      "prevAmount": 28000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 654000,
+      "prevAmount": 620000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 8000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 17000,
+      "prevAmount": 16000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 4338000,
+      "prevAmount": 4280000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 4000,
+      "prevAmount": 4000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 44388,
+      "prevAmount": 50155,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 125493,
+      "prevAmount": 129056,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 1262908,
+      "prevAmount": 1317298,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 729912,
+      "prevAmount": 717125,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 4435,
+      "prevAmount": 4906,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 602061,
+      "prevAmount": 602061,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 31724,
+      "prevAmount": 18960,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 190000,
+      "prevAmount": 257000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 781849,
+      "prevAmount": 840664,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "市債",
+      "amount": 648400,
+      "prevAmount": 1191300,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 131725,
+      "prevAmount": 144141,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1467402,
+      "prevAmount": 1402214,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 3819025,
+      "prevAmount": 3979711,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 959954,
+      "prevAmount": 1043812,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 77810,
+      "prevAmount": 84589,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 270212,
+      "prevAmount": 200640,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 911384,
+      "prevAmount": 928281,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1486538,
+      "prevAmount": 1363626,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 490048,
+      "prevAmount": 505427,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1618721,
+      "prevAmount": 2153738,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 4215,
+      "prevAmount": 4175,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 1041965,
+      "prevAmount": 1041645,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "1_R5一般会計予算当初予算書.pdf",
+        "page": 9
+      }
+    }
+  ]
+}

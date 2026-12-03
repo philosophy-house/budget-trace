@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "kamo-yosansho-r6",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T09:07:18.083Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R6",
+  "account": "一般会計",
+  "revenueTotal": 11987000,
+  "expenditureTotal": 11987000,
+  "prevRevenueTotal": 12289000,
+  "prevExpenditureTotal": 12289000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "市税",
+      "amount": 2518115,
+      "prevAmount": 2654830,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 131000,
+      "prevAmount": 122000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 1000,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 14000,
+      "prevAmount": 18000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 14000,
+      "prevAmount": 11000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 45000,
+      "prevAmount": 38000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 620000,
+      "prevAmount": 654000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 9000,
+      "prevAmount": 8000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 101942,
+      "prevAmount": 17000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 4347000,
+      "prevAmount": 4338000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 4000,
+      "prevAmount": 4000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 44945,
+      "prevAmount": 44388,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 127513,
+      "prevAmount": 125493,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 1200991,
+      "prevAmount": 1262908,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 738417,
+      "prevAmount": 729912,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 4329,
+      "prevAmount": 4435,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 602671,
+      "prevAmount": 602061,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 41196,
+      "prevAmount": 31724,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 30000,
+      "prevAmount": 190000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 766481,
+      "prevAmount": 781849,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "市債",
+      "amount": 625400,
+      "prevAmount": 648400,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 125881,
+      "prevAmount": 131725,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1573708,
+      "prevAmount": 1467402,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 3934172,
+      "prevAmount": 3819025,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 978206,
+      "prevAmount": 959954,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 55745,
+      "prevAmount": 77810,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 236337,
+      "prevAmount": 270212,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 825568,
+      "prevAmount": 911384,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1042813,
+      "prevAmount": 1486538,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 631966,
+      "prevAmount": 490048,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1518470,
+      "prevAmount": 1618721,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 4165,
+      "prevAmount": 4215,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 1045118,
+      "prevAmount": 1041965,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 4851,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "R6一般会計当初予算書.pdf",
+        "page": 14
+      }
+    }
+  ]
+}
