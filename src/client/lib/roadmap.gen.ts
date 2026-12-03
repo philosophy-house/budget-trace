@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 853,
+  "budgetCount": 860,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6102,
-  "fileCount": 8801,
-  "archivedCount": 4617,
+  "sourceCount": 6132,
+  "fileCount": 8831,
+  "archivedCount": 4619,
   "licenseOpen": 150,
-  "licensePermission": 5855,
+  "licensePermission": 5885,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2543,6 +2543,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "竹原市",
+      "code": "342033",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "三原市",
       "code": "342041",
       "years": 7,
@@ -2617,6 +2623,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "美馬市",
       "code": "362077",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "北島町",
+      "code": "364029",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3617,6 +3629,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "熊野町",
+      "code": "343072",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
+    },
+    {
       "name": "防府市",
       "code": "352063",
       "years": 6,
@@ -4325,6 +4343,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（4年度）"
     },
     {
+      "name": "大竹市",
+      "code": "342114",
+      "years": 4,
+      "range": "R4〜R8（4年度）"
+    },
+    {
       "name": "宇部市",
       "code": "352021",
       "years": 4,
@@ -4507,6 +4531,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "高梁市",
       "code": "332097",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "美作市",
+      "code": "332151",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },
@@ -4717,6 +4747,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "長門市",
       "code": "352110",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "香美市",
+      "code": "392120",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
