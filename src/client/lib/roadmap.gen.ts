@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 870,
+  "budgetCount": 875,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6191,
-  "fileCount": 8890,
+  "sourceCount": 6223,
+  "fileCount": 8922,
   "archivedCount": 4626,
   "licenseOpen": 151,
-  "licensePermission": 5943,
+  "licensePermission": 5975,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2393,6 +2393,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "養父市",
+      "code": "282227",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "丹波市",
       "code": "282235",
       "years": 7,
@@ -2483,6 +2489,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "御坊市",
+      "code": "302058",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "田辺市",
       "code": "302066",
       "years": 7,
@@ -2521,6 +2533,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "安来市",
       "code": "322067",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "江津市",
+      "code": "322075",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2635,6 +2653,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "柳井市",
       "code": "352128",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "美祢市",
+      "code": "352136",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4357,6 +4381,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "菰野町",
       "code": "243418",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "愛荘町",
+      "code": "254258",
       "years": 4,
       "range": "R5〜R8（4年度）"
     },
