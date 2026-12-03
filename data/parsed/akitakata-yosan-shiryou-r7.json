@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "akitakata-yosan-shiryou-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T07:11:55.066Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 19698000,
+  "expenditureTotal": 19698000,
+  "prevRevenueTotal": 19314000,
+  "prevExpenditureTotal": 19314000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "市税",
+      "amount": 3750559,
+      "prevAmount": 3530761,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 268641,
+      "prevAmount": 252066,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 2984,
+      "prevAmount": 1347,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 20626,
+      "prevAmount": 17716,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 30488,
+      "prevAmount": 18484,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 82999,
+      "prevAmount": 73661,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 701514,
+      "prevAmount": 705868,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 25586,
+      "prevAmount": 25163,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 35290,
+      "prevAmount": 31072,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 21203,
+      "prevAmount": 120482,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 7964012,
+      "prevAmount": 8095326,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2623,
+      "prevAmount": 2774,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 155661,
+      "prevAmount": 170040,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 263223,
+      "prevAmount": 293374,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 2058929,
+      "prevAmount": 1910417,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 1609479,
+      "prevAmount": 1496368,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 55774,
+      "prevAmount": 47834,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 210001,
+      "prevAmount": 420001,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 1099822,
+      "prevAmount": 1160589,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 219186,
+      "prevAmount": 204157,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "市債",
+      "amount": 1109400,
+      "prevAmount": 726500,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 176127,
+      "prevAmount": 170105,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 3433576,
+      "prevAmount": 3768733,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 5966677,
+      "prevAmount": 5666275,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 1591695,
+      "prevAmount": 1478196,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 963427,
+      "prevAmount": 911395,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 256162,
+      "prevAmount": 276959,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1671611,
+      "prevAmount": 1828606,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 979932,
+      "prevAmount": 710733,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 2048798,
+      "prevAmount": 1901771,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 22020,
+      "prevAmount": 17007,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 2557974,
+      "prevAmount": 2556213,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 30000,
+      "prevAmount": 28006,
+      "locator": {
+        "file": "saishuuban-kansei-ketsugou-r7tousho-yosan-shiryou-02121616.pdf",
+        "page": 15
+      }
+    }
+  ]
+}
