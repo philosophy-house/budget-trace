@@ -1,0 +1,12 @@
+{
+  "sourceId": "miyaki-yosansho-r3",
+  "files": [
+    {
+      "filename": "r03ippan.pdf",
+      "sha256": "5421e7bebc2b8d33d3a85217510aec0f816596d76f1975e179fec5b251ed6f78",
+      "bytes": 2631664,
+      "fetchedAt": "2026-12-03T07:13:36.437Z",
+      "fetchedFrom": "https://www.town.miyaki.lg.jp/var/rev0/0009/7271/r03ippan.pdf"
+    }
+  ]
+}
