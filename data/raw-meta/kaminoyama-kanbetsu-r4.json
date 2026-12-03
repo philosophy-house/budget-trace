@@ -1,0 +1,19 @@
+{
+  "sourceId": "kaminoyama-kanbetsu-r4",
+  "files": [
+    {
+      "filename": "18057.pdf",
+      "sha256": "8b00ac7927e301fd6aae7be582259e629511a0db081ba55da337178108cd2bae",
+      "bytes": 84444,
+      "fetchedAt": "2026-12-03T07:12:07.458Z",
+      "fetchedFrom": "https://www.city.kaminoyama.yamagata.jp/uploaded/attachment/18057.pdf"
+    },
+    {
+      "filename": "18058.pdf",
+      "sha256": "98ea62d74b9b2e192da34e8f19a5670b5360eb2fa96e45225512fa60af6feabe",
+      "bytes": 76581,
+      "fetchedAt": "2026-12-03T07:12:07.815Z",
+      "fetchedFrom": "https://www.city.kaminoyama.yamagata.jp/uploaded/attachment/18058.pdf"
+    }
+  ]
+}
