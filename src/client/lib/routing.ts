@@ -581,6 +581,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "452084": "saito",
   "422070": "hirado",
   "412104": "kanzaki", // 佐賀県神埼市（兵庫県神崎郡・千葉県神崎町とは別）
+  // 第131巡（2026-12-03・§13-149）
+  "473481": "yonabaru",
+  "422088": "matsuura",
+  "442097": "bungotakada",
+  "442089": "taketa",
+  "414255": "shiroishi-saga", // ⚠ 宮城県白石市 042064 が "shiroishi-miyagi"
+  "384020": "tobe",
+  "432059": "minamata",
+  "342157": "etajima",
   // 第132巡（2026-12-03・§13-150）
   "113468": "kawajima", // 埼玉県川島町
   "064289": "shonai", // 山形県庄内町
@@ -641,6 +650,16 @@ const MUNI_SLUGS: Record<string, string> = {
   "182061": "katsuyama",
   "234460": "mihama-aichi", // ⚠ 福井県美浜町 184420・和歌山県美浜町 303810 とは別団体（未収録）
   "172073": "hakui",
+  // 第133巡（2026-12-03・§13-151）
+  "213811": "godo", // 岐阜県神戸町（ごうどちょう）。神戸市 281000 は "kobe"
+  "163228": "kamiichi",
+  "214019": "ibigawa",
+  "284432": "fukusaki",
+  "212075": "mino", // ⚠ 美濃加茂市 212113 とは別団体・箕面市 272205 は "minoh"
+  "283657": "taka",
+  "264652": "yosano",
+  "304018": "shirahama",
+  // 第133巡ここまで
   "362051": "yoshinogawa",
   "332127": "setouchi", // ⚠ 鹿児島県瀬戸内町 465259 とは別団体（瀬戸内町は未収録）
   "322067": "yasugi",
@@ -814,7 +833,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "343048": "kaita",
   "404471": "chikuzen",
   "093017": "kaminokawa",
-  "042064": "shiroishi-miyagi", // ⚠ 佐賀県白石町 414255 とは別団体（白石町は未収録）
+  "042064": "shiroishi-miyagi", // ⚠ 佐賀県白石町 414255（"shiroishi-saga"）とは別団体
   "113859": "kamisato",
   "083020": "ibarakimachi", // ⚠ 大阪府茨木市 272116 とは別団体
   "283819": "inami-hyogo", // ⚠ 和歌山県印南町 303909 とは別団体（印南町は未収録）
