@@ -4667,7 +4667,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   「予算のあらまし」だけで予算書の掲載が無い。あらましは款別の表が無い（R5 は6月の肉付け後の額）。
     code: "203211", name: "軽井沢町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "この年度の予算書が町のウェブサイトに見当たらない。代わりの「予算のあらまし」には款ごとの表が無く、令和5年度は会計ごとの総額だけが公表されている。",
+    reason: "この年度の予算書が町のウェブサイトに見当たらない。代わりの「予算のあらまし」には款ごとの表が無い。令和5年度の当初予算は会計ごとの総額だけが公表されている（あらましの令和5年度の額は6月の肉付け後のもの）。",
     url: "https://www.town.karuizawa.lg.jp/page/1961.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
   },
