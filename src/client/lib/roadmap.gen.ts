@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 928,
+  "budgetCount": 929,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6490,
-  "fileCount": 9195,
-  "archivedCount": 4895,
+  "sourceCount": 6496,
+  "fileCount": 9201,
+  "archivedCount": 4900,
   "licenseOpen": 151,
-  "licensePermission": 6242,
+  "licensePermission": 6248,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3963,6 +3963,12 @@ export const ROADMAP_PROGRESS = {
       "code": "432164",
       "years": 6,
       "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "御船町",
+      "code": "434418",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
     },
     {
       "name": "日田市",

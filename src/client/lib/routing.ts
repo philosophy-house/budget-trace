@@ -799,6 +799,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "014001": "kutchan",
   "014087": "yoichi",
   "452092": "ebino",
+  "434418": "mifune",
   // 第127巡（2026-12-03・§13-145）
   "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本の美里町とは別団体
   "012238": "nemuro",

@@ -5131,5 +5131,14 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.city.ebino.lg.jp/gyosei_shisei/zaisei/1784.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
   },
+  {
+    // 御船町（434418）R2。R8〜R3 は予算書の総括で収録済み（R7〜R3 は Wayback・WARP）。発行元は年度ページを最新の1年度分しか残さず、
+    //   現行サイト・Wayback・WARP の財政係の一覧（2020-06・2020-09・2021-03・2022-03）のどれにも R2 の当初予算書が無い。
+    code: "434418", name: "御船町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算書は、町のウェブサイトにも、インターネットアーカイブ・国立国会図書館の保存にも見当たらない（町は最新の1年度分だけを掲載している）。",
+    url: "https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=2&class_id=2013",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
+  },
   // ---- 第137巡ここまで ----
 ];

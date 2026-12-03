@@ -2915,6 +2915,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "434418": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の当初予算書は、町のウェブサイトにも、インターネットアーカイブ・国立国会図書館の保存にも見当たらない（町は最新の1年度分だけを掲載している）。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "442011": {
     "budget": [
       {
