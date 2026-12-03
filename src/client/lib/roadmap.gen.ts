@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 878,
+  "budgetCount": 888,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6233,
-  "fileCount": 8932,
+  "sourceCount": 6288,
+  "fileCount": 8987,
   "archivedCount": 4883,
   "licenseOpen": 151,
-  "licensePermission": 5985,
+  "licensePermission": 6040,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1223,6 +1223,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "吉岡町",
+      "code": "103454",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "川越市",
       "code": "112011",
       "years": 7,
@@ -1471,6 +1477,24 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "大網白里市",
       "code": "122394",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "酒々井町",
+      "code": "123226",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "栄町",
+      "code": "123293",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "横芝光町",
+      "code": "124109",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3281,6 +3305,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "八千代町",
+      "code": "085219",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "上三川町",
       "code": "093017",
       "years": 6,
@@ -3493,6 +3523,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "鯖江市",
       "code": "182079",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "昭和町",
+      "code": "193844",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -3977,6 +4013,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（5年度）"
     },
     {
+      "name": "滑川町",
+      "code": "113417",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
+    },
+    {
       "name": "品川区",
       "code": "131091",
       "years": 5,
@@ -4277,6 +4319,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R7（4年度）"
     },
     {
+      "name": "益子町",
+      "code": "093424",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
       "name": "野木町",
       "code": "093645",
       "years": 4,
@@ -4365,6 +4413,12 @@ export const ROADMAP_PROGRESS = {
       "code": "202061",
       "years": 4,
       "range": "R2〜R8（4年度）"
+    },
+    {
+      "name": "飯山市",
+      "code": "202134",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
     },
     {
       "name": "佐久市",
@@ -4777,6 +4831,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "越前町",
       "code": "184233",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "軽井沢町",
+      "code": "203211",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
