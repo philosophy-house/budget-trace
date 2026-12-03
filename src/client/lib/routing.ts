@@ -557,7 +557,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "422118": "goto",
   "442135": "yufu",
   "473626": "yaese",
-  "403458": "shingu-fukuoka", // ⚠ 和歌山県新宮市 302074 とは別団体（新宮市は未収録）
+  "403458": "shingu-fukuoka", // ⚠ 和歌山県新宮市 302074 は "shingu-wakayama"
   "382159": "toon",
   "392111": "konan-kochi", // ⚠ 江南市 232173 が "konan"・湖南市 252115 が "konan-shiga"
   "312045": "sakaiminato",
@@ -631,6 +631,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "352128": "yanai",
   "262137": "nantan",
   "234419": "agui",
+  // ---- 第120巡 ----
+  "282081": "aioi",
+  "292079": "gojo",
+  "292125": "uda",
+  "302074": "shingu-wakayama", // ⚠ 福岡県新宮町 403458 が "shingu-fukuoka"
+  "372072": "higashikagawa",
+  "373419": "miki-kagawa", // ⚠ 兵庫県三木市 282154 が "miki"
+  "362077": "mima",
+  "342149": "akitakata",
+  "332097": "takahashi",
+  "332101": "niimi",
   // ---- 第115巡 ----
   "092118": "yaita",
   "093866": "takanezawa",
