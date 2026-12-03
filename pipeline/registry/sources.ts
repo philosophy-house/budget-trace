@@ -66703,8 +66703,7 @@ export const SOURCES: SourceEntry[] = [
   // ⚠⚠ ライセンスは掲載時点で割れる: 現行サイト「サイトのご利用について」（/about_website.html）は「…「公共データ利用規約（第1.0版）」（PDL1.0）が
   //   適用されています。」＝open。旧サイトの「リンク、免責事項、著作権」（WARP 2021-09〜2026-03 で確認）は「…無断で複製・転用することはできません。」。
   //   R7〜R2 は旧サイトの「当初予算の状況」（WARP の最終捕捉 2026-03-05）に載っていた ⇒ 掲載時点の旧規約の原文で書いた（志木 R2・昭島と同じ扱い）。
-  //   ⚠ R8 は人の判断待ちで収録していない: 旧サイトの最終捕捉の一覧は R7 までで、新サイトの R8 年度ページ（/13/4/5/3/7172.html・見開き版 reiwa8tousyo.pdf p.9/10）の
-  //   更新日は 2026-04-02 ＝新サイトで初めて掲載された見込み。確かめられれば §13-59（昭島 R8）どおり PDL1.0 で open、確かめられなければ燕 R3・R2 と同じく要許可。リンクは新旧とも「原則…トップページを設定してください」＝§11h 第2群 ⇒ `noDeepLink`。
+  //   R8 は下の別エントリ（2026-12-03 にユーザーの判断で open）。リンクは新旧とも「原則…トップページを設定してください」＝§11h 第2群 ⇒ `noDeepLink`。
   ...([
     ["R7", "https://www.town.kumano.lg.jp/material/files/group/5/R07tousho.pdf", "https://www.town.kumano.lg.jp/13/4/5/3/4159.html", 9],
     ["R6", "https://www.town.kumano.lg.jp/material/files/group/5/R06tousho.pdf", "https://www.town.kumano.lg.jp/13/4/5/3/4161.html", 9],
@@ -66731,6 +66730,29 @@ export const SOURCES: SourceEntry[] = [
       revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
     },
   } satisfies SourceEntry)),
+  // 熊野町 R8: 旧サイトの最終捕捉（WARP 2026-03-05）の「当初予算の状況」は R7 までで、新サイトの R8 年度ページ（/13/4/5/3/7172.html）の更新日は 2026-04-02
+  //   ＝新サイトで初めて掲載された見込み。**2026-12-03 にユーザーが「熊野町 R8 は open で入れて」と判断した**（§13-59 の「規約の本文はその本文の下で掲載された
+  //   資料に及ぶ」＝昭島 R8 と同じ扱い・handoff §5 `0d-6`）。現行サイトの「コンテンツの利用に係るPDL1.0に関する重要情報」の適用外はシンボルマーク・ロゴ・
+  //   キャラクター・写真・動画などで、PDF は外れていない（2026-12-03 確認）。
+  //   見開き版 reiwa8tousyo.pdf p.9/10（同じページの単ページ版 reiwa8tousyoyosan.pdf p.17/18 も同値）。議案第14号・原案可決。前年度列は R7 の当年度と全款一致。
+  //   リンクの条項は現行も「原則熊野町ホームページのトップページを設定してください」＝§11h 第2群 ⇒ `noDeepLink`（open なので振替は効かない・志木と同じ）。
+  {
+    id: "kumano-hiroshima-yosansho-r8",
+    title: "令和8年度 熊野町歳入歳出予算書（一般会計 歳入歳出予算事項別明細書 総括）",
+    publisher: "熊野町",
+    url: "https://www.town.kumano.lg.jp/material/files/group/5/reiwa8tousyo.pdf",
+    landingPage: "https://www.town.kumano.lg.jp/13/4/5/3/7172.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "熊野町（一般会計・団体コード343072）",
+    license: "本サイトに掲載・発信している情報（以下「コンテンツ」とする。）の著作権は、特記されていない限り熊野町に帰属し、権利表記の記載がない限り「公共データ利用規約（第1.0版）」（PDL1.0）が適用されています。",
+    noDeepLink: true,
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 9, expenditurePage: 10,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+    },
+  },
   // ---- 第125巡ここまで ----
 ];
 
