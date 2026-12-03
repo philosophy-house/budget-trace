@@ -1,0 +1,12 @@
+{
+  "sourceId": "mifune-yosansho-r3",
+  "files": [
+    {
+      "filename": "mifune_yosansho_r3.pdf",
+      "sha256": "6e191d3aaec64a54e0da84d7070ece61e7bca0cacf44c2827ef49d28ea657c69",
+      "bytes": 2701501,
+      "fetchedAt": "2026-12-03T13:08:31.044Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20210613/20210613061732/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=6684&sub_id=1&flid=5520"
+    }
+  ]
+}

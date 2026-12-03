@@ -5058,6 +5058,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
       srcId: `ebino-yosansho-${fy}`, muniCode: "452092", muniName: "えびの市", prefName: "宮崎県", isPref: false,
     })),
+    // 御船町は予算書の総括（6年度。R7〜R3 は Wayback・WARP）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
+    })),
     // ---- 第137巡ここまで ----
     // ---- 第128巡（2026-12-03・§13-146） ----
     // 吉岡町は予算書の総括（7年度）

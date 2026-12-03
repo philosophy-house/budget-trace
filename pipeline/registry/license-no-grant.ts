@@ -213,4 +213,6 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "陸前高田市", license: "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。" },
   { who: "みなかみ町", license: "Copyright © Minakami Town All Rights Reserved." },
   { who: "森町（静岡県）", license: "2019 © Morimachi." },
+  // 第137巡: 御船町も著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  { who: "御船町", license: "Copyrights(c)2017 MifuneTown All Rights Reserved" },
 ];

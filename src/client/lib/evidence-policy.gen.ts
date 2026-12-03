@@ -53052,5 +53052,41 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20241207/20241206211730/https://www.city.ebino.lg.jp/material/files/group/4/R5ippann.pdf",
     "license": "えびの市ホームページに掲載する文書・画像・図面などのファイルおよびその内容に関する諸権利は、原則としてホームページ作成者であるえびの市に帰属する。ただし、利用者から投稿された文章や画像などを掲載する場合は、特に定めのない限り投稿者が諸権利を有する。他者が著作権等の権利を有することが明らかである著作物等を掲載する場合には、必ずホームページへの利用について使用許諾を得、第三者による複製・引用等に関しての注釈（使用許諾条件等）を明記すること。また、人物の画像を使用する場合には、肖像権を侵害しないこと。これらのデータの無断使用は禁止するものとする。",
     "target": "file"
+  },
+  "/sources/mifune-yosansho-r8/mifune_yosansho_r8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=9155&sub_id=1&flid=14372",
+    "license": "Copyrights(c)2017 MifuneTown All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/mifune-yosansho-r7/mifune_yosansho_r7.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260116033014id_/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=8554&sub_id=1&flid=12151",
+    "license": "Copyrights(c)2017 MifuneTown All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/mifune-yosansho-r6/mifune_yosansho_r6.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240924072454id_/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=8082&sub_id=1&flid=10486",
+    "license": "Copyrights(c)2017 MifuneTown All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/mifune-yosansho-r5/mifune_yosansho_r5.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230607/20230607090236/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=7624&sub_id=1&flid=8664",
+    "license": "Copyrights(c)2017 MifuneTown All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/mifune-yosansho-r4/mifune_yosansho_r4.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220322115153id_/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=7184&sub_id=1&flid=6956",
+    "license": "Copyrights(c)2017 MifuneTown All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/mifune-yosansho-r3/mifune_yosansho_r3.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210613/20210613061732/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=6684&sub_id=1&flid=5520",
+    "license": "Copyrights(c)2017 MifuneTown All Rights Reserved",
+    "target": "file"
   }
 };

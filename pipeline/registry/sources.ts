@@ -69052,6 +69052,51 @@ export const SOURCES: SourceEntry[] = [
       ...(fy === "R5" ? { prevNote: EBINO_PREVNOTE_R4 } : {}),
     },
   } satisfies SourceEntry)),
+  // 御船町（熊本県上益城郡・団体コード 434418 ＝ 総務省 R6.json から実引き）。財政係の年度ページ「令和N年度　当初予算書」の一般会計当初予算書の
+  //   「歳入歳出予算事項別明細書 １ 総括」。千円。歳入は2ページにまたがる（合計行は2ページ目）・歳出は1ページ。歳入22款・歳出13款。
+  //   ファイルは `common/UploadFileOutput.ashx?…&flid=N` で配る（静的な URL は無い）⇒ fetch した raw を `mifune_yosansho_<年度>.pdf` に改名し raw-meta の filename も直した（島原と同じ・sha256 と fetchedFrom はそのまま）。発行元は年度ページを最新の1年度分しか残さない
+  //   ⇒ R7・R6・R4 は Wayback（R6 は 20240715 の捕捉が 1MiB で切れているので 20240924）、R5・R3 は WARP（R3 の Wayback も途中切れ）。
+  //   R3 だけ議案の表紙が2枚あってページが +2。
+  //   ⚠⚠ HeaderExtra は両側とも必須 — 無いと R7・R6 の款1 が「歳入歳出予算事項別明細書総括町税」、全年度で歳出の款1 が
+  //     「一般財源国県支出金地方債その他議会費」になり、どちらも Σ差0 のまま通る（実測）。
+  //   前年度列は当初（R3→R8 の5組で全款一致）。予算書・年度ページに「修正」「骨格」の語は無い。
+  //   ⚠ R5 は当初が R4 当初とほぼ同額で、6月議決の補正が +1,602,801 と大きいが、骨格予算と書いた原典は見つかっていない
+  //     （町長選は 2023-04 で無投票）⇒ 台帳には載せない。R6 の前年度列が当初であることは年度間チェックで確かめた。
+  //   R2 は当初予算書がウェブに載った形跡が無い（unrecordable.ts）。
+  // ライセンス: 著作権・利用条件・リンクのページが無く、フッターの表示だけ ⇒ license-no-grant.ts で要許可。リンクの条項も無いので `noDeepLink` は立てない。
+  //   町のオープンデータ（page5941）12件に予算・財政は無い。
+  ...([
+    ["R8", "https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=9155&sub_id=1&flid=14372",
+      "https://www.town.mifune.kumamoto.jp/page9155.html", 13],
+    ["R7", "https://web.archive.org/web/20260116033014id_/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=8554&sub_id=1&flid=12151",
+      "https://web.archive.org/web/20251215022936/https://www.town.mifune.kumamoto.jp/page8554.html", 12],
+    ["R6", "https://web.archive.org/web/20240924072454id_/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=8082&sub_id=1&flid=10486",
+      "https://web.archive.org/web/20241014151038/https://www.town.mifune.kumamoto.jp/page8082.html", 10],
+    ["R5", "https://warp.ndl.go.jp/20230607/20230607090236/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=7624&sub_id=1&flid=8664",
+      "https://warp.ndl.go.jp/20260306/20260306004841/https://www.town.mifune.kumamoto.jp/page7624.html", 10],
+    ["R4", "https://web.archive.org/web/20220322115153id_/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=7184&sub_id=1&flid=6956",
+      "https://web.archive.org/web/20221129181231/https://www.town.mifune.kumamoto.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=2&class_id=2013", 10],
+    ["R3", "https://warp.ndl.go.jp/20210613/20210613061732/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=6684&sub_id=1&flid=5520",
+      "https://warp.ndl.go.jp/20210613/20210613061732/https://www.town.mifune.kumamoto.jp/page6684.html", 12],
+  ] as const).map(([fy, url, landing, p]) => ({
+    id: `mifune-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 御船町一般会計当初予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "御船町",
+    url,
+    landingPage: landing,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "御船町（一般会計・団体コード434418）",
+    license: "Copyrights(c)2017 MifuneTown All Rights Reserved",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: p, to: p + 1 },
+      expenditurePage: p + 2,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      revenueHeaderExtra: "事項別明細書|総括$",
+      expenditureHeaderExtra: "^一般財源$|^国県支出金",
+    },
+  } satisfies SourceEntry)),
   // ---- 第137巡ここまで ----
 ];
 
