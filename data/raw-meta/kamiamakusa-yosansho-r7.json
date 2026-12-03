@@ -1,0 +1,15 @@
+{
+  "sourceId": "kamiamakusa-yosansho-r7",
+  "files": [
+    {
+      "filename": "dl_q_93959_filelib_5dbf478c60166775063d16f61a5ab127.pdf",
+      "sha256": "eb05243b4f91e48dfa171abdff949c2ce6aa204586edcc97f12adf29b294124e",
+      "bytes": 3510343,
+      "fetchedAt": "2026-12-03T09:10:23.700Z",
+      "fetchedFrom": "https://www.city.kamiamakusa.kumamoto.jp/dl?q=93959_filelib_5dbf478c60166775063d16f61a5ab127.pdf",
+      "transform": [
+        "ext:.pdf"
+      ]
+    }
+  ]
+}
