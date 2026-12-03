@@ -4067,7 +4067,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 北秋田市（052132）R2。予算書・事項別明細書のページ（p15910）は R3 から。Wayback の同じディレクトリにも R2 は無い。
     code: "052132", name: "北秋田市", dataset: "budget", fiscalYears: ["R2"],
     categories: ["no-material"],
-    reason: "この年度の予算書・事項別明細書が、市のウェブサイトにもウェブの保存記録にも見当たらない。",
+    reason: "この年度の予算書・事項別明細書が、市のウェブサイトにも Internet Archive の保存記録にも見当たらない（国立国会図書館の WARP は未確認）。",
     url: "https://www.city.kitaakita.akita.jp/archive/p15910",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-136",
   },

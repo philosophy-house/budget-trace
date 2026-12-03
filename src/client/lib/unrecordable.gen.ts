@@ -3047,7 +3047,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       },
       {
         "fyLabel": "令和2年度",
-        "reason": "この年度の予算書・事項別明細書が、市のウェブサイトにもウェブの保存記録にも見当たらない。",
+        "reason": "この年度の予算書・事項別明細書が、市のウェブサイトにも Internet Archive の保存記録にも見当たらない（国立国会図書館の WARP は未確認）。",
         "checkedOn": "2026-12-03"
       }
     ]
