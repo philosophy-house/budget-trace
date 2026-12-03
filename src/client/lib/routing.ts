@@ -684,6 +684,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "213411": "yoro",
   "282251": "asago",
   "182087": "awara",
+  // 第125巡（2026-12-03）
+  "364029": "kitajima",
+  "342033": "takehara",
+  "392120": "kami-kochi", // ⚠ 兵庫県香美町 285854 とは別団体
+  "373877": "ayagawa",
+  "332151": "mimasaka",
   "083411": "tokaimura", // ⚠ 愛知県東海市 232220 が "tokai"
   "162043": "uozu",
   "406210": "kanda",
