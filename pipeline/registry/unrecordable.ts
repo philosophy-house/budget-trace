@@ -4441,6 +4441,44 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
   },
   // ---- 第119巡ここまで ----
+  // ---- 第124巡（2026-12-03・docs/data-sources.md §13-142） ----
+  {
+    // 垂井町（213616）R3・R2。R8〜R4 は予算書の総括で収録済み。現行サイトの予算の一覧は R4 まで。旧サイト（/docs/2021031900013/・/docs/2020033100049/）の
+    //   WARP の写し（ippannkaikei.pdf）は R3 が Canon iR-ADV の出力、R2 も画像だけで、pdftotext の出力が空。
+    code: "213616", name: "垂井町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "予算書が紙をスキャンした画像で、文字の情報が入っていない（町のウェブサイトからは消えており、国立国会図書館の保存にある写し）。",
+    url: "https://www.town.tarui.lg.jp/life/6/25/106/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-142",
+  },
+  {
+    // 王寺町（294250）R4〜R2。R8〜R6 は「予算編成概要」で収録済み。R5〜R2 の現行サイトの掲載物は広報誌「OSHIN」の特集（yosan05.pdf ほか）で、
+    //   一般会計は総額と増減率、款別は万円単位の円グラフ（款の一部は「その他」）だけ。当初予算書はスキャン（R8・R7 で確認）。
+    //   ⚠ R5 は載せない — Wayback の 2023-12-07 の 120.html に R5 の編成概要がリンクされているかを確かめられていない（理由が特定できていない）。
+    code: "294250", name: "王寺町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "町のウェブサイトにあるのは広報誌の特集だけで、款ごとの前年度との比較が無い（款の一部は「その他」にまとめてある）。",
+    url: "https://www.town.oji.nara.jp/kakuka/somu/seisakusuishin/zaisei_jyouhou/120.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-142",
+  },
+  {
+    // 明和町（三重県・244422）R5。R8〜R6 は予算書の総括で収録済み。R5 は旧ページ（3974.html）の WARP の写しに「令和5年度当初予算の概要」（yosanngaiyou05.pdf・4ページ）だけがあり、
+    //   歳入の科目別の表（R5/R4）はあるが、歳出の款別の表が無い。
+    code: "244422", name: "明和町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["format-mismatch"],
+    reason: "残っている資料（当初予算の概要）に歳出の款別の表が無い。",
+    url: "https://www.town.meiwa.mie.jp/gyosei_joho/gyozaisei/4196.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-142",
+  },
+  {
+    // 明和町（三重県・244422）R4〜R2。現行の予算のページ（4196.html）は R6 から。旧ページ（3974.html）の WARP の写し（2024-11）にも R6 と R5 の概要しか無い。
+    code: "244422", name: "明和町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書が、町のウェブサイトにも、国立国会図書館が保存した旧ページにも見当たらない。",
+    url: "https://www.town.meiwa.mie.jp/gyosei_joho/gyozaisei/4196.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-142",
+  },
+  // ---- 第124巡ここまで ----
   // ==== 第125巡（2026-12-03・docs §13-143）====
   {
     // 石井町（363413）。町のサイトの記事一覧（924件・2011年〜）に題名に「予算」を含む記事が0件。議会の「会議結果」も議案名の一覧だけ。
