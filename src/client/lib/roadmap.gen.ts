@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 786,
+  "budgetCount": 796,
   "councilCount": 474,
-  "latestFetchedAt": "2026-11-26",
+  "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 5738,
-  "fileCount": 8425,
+  "sourceCount": 5787,
+  "fileCount": 8474,
   "archivedCount": 4600,
   "licenseOpen": 150,
-  "licensePermission": 5491,
+  "licensePermission": 5540,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2429,6 +2429,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "新見市",
+      "code": "332101",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "真庭市",
       "code": "332143",
       "years": 7,
@@ -2471,6 +2477,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "安芸高田市",
+      "code": "342149",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "府中町",
       "code": "343021",
       "years": 7,
@@ -2507,6 +2519,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "美馬市",
+      "code": "362077",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "丸亀市",
       "code": "372021",
       "years": 7,
@@ -2527,6 +2545,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "三豊市",
       "code": "372081",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "三木町",
+      "code": "373419",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3371,6 +3395,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R7（6年度）"
     },
     {
+      "name": "宇陀市",
+      "code": "292125",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "海南市",
       "code": "302023",
       "years": 6,
@@ -3739,6 +3769,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "加東市",
       "code": "282286",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "五條市",
+      "code": "292079",
       "years": 5,
       "range": "R4〜R8（5年度）"
     },
@@ -4133,10 +4169,28 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（3年度）"
     },
     {
+      "name": "相生市",
+      "code": "282081",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "香芝市",
       "code": "292109",
       "years": 3,
       "range": "R2〜R6（3年度）"
+    },
+    {
+      "name": "新宮市",
+      "code": "302074",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "高梁市",
+      "code": "332097",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
     },
     {
       "name": "阿南市",
