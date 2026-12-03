@@ -13,13 +13,13 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 945,
+  "budgetCount": 950,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
   "sourceCount": 6613,
-  "fileCount": 9287,
+  "fileCount": 9318,
   "archivedCount": 4910,
   "licenseOpen": 151,
   "licensePermission": 6365,
@@ -851,6 +851,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "遠軽町",
+      "code": "015555",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "五所川原市",
       "code": "022055",
       "years": 7,
@@ -1165,6 +1171,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "小美玉市",
       "code": "082368",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "城里町",
+      "code": "083101",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1909,6 +1921,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "安曇野市",
       "code": "202207",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "辰野町",
+      "code": "203823",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4373,6 +4391,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（5年度）"
     },
     {
+      "name": "平群町",
+      "code": "293423",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
+    },
+    {
       "name": "倉敷市",
       "code": "332020",
       "years": 5,
@@ -4503,6 +4527,12 @@ export const ROADMAP_PROGRESS = {
       "code": "473260",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "北中城村",
+      "code": "473278",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
     },
     {
       "name": "南風原町",
