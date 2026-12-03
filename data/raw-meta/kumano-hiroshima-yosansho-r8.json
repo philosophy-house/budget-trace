@@ -1,0 +1,12 @@
+{
+  "sourceId": "kumano-hiroshima-yosansho-r8",
+  "files": [
+    {
+      "filename": "reiwa8tousyo.pdf",
+      "sha256": "d2829afa5005f1f323f4ed1adb7df82838af77986e8fd260c89ff3067b7e941a",
+      "bytes": 4756670,
+      "fetchedAt": "2026-12-03T09:40:37.785Z",
+      "fetchedFrom": "https://www.town.kumano.lg.jp/material/files/group/5/reiwa8tousyo.pdf"
+    }
+  ]
+}
