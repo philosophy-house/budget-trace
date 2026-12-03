@@ -4672,4 +4672,61 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-146",
   },
   // ---- 第128巡ここまで ----
+  // ==== 第130巡（2026-12-03・docs §13-148）====
+  {
+    // 多度津町（374041）。「予算・決算」のページ（/choseijoho/gyozaisei/yosan_kessan/）は財政健全化判断比率だけ。Wayback の約1.87万 URL にも当初予算の資料の形跡が無い。
+    //   予算の資料は「広報たどつ」5月号の当初予算のあらまし（R2〜R8 で同じ型）だけで、万円単位・目的別は8款＋「その他」・款ごとの前年度額なし。
+    code: "374041", name: "多度津町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の当初予算のあらましは万円単位で、款の一部が「その他」にまとめられ、款ごとの前年度の額が無い。",
+    url: "https://www.town.tadotsu.kagawa.jp/choseijoho/gyozaisei/yosan_kessan/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-148",
+  },
+  {
+    // 上牧町（294241）R8〜R3。「当初予算案の概要」の歳入の比較表（p.4）は財源区分の順の13行で、交付金など9款を「譲与税・交付金」の1行にまとめている
+    //   （Σ差0 のまま款別でないものが通る型）。9款の内訳は同じ PDF の p.6 に別表としてあり合計は一致するが、2つの表を合わせて読む機能がパーサに無い。
+    //   歳出（p.9・12款）は既存のパーサで読める。R2 は現行の一覧に無く旧 URL は 404（Wayback・WARP は未確認なので R2 は載せない）。
+    code: "294241", name: "上牧町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3"],
+    categories: ["parser-unsupported"],
+    reason: "歳入の比較表が、交付金など9つの款を「譲与税・交付金」の1行にまとめている。9つの款の内訳は同じ資料の別の表にあるが、2つの表を合わせて款ごとに読む処理がまだ無い。",
+    url: "https://www.town.kanmaki.nara.jp/choseijoho/gyozaisei/2354.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-148",
+  },
+  {
+    // 愛荘町（254258）R4・R3。R8〜R5 は当初予算概要で収録済み。R4（r4tousyoyosanngaiyou.pdf）・R3（reiwa3nendoyosangaiyo.pdf）は 400dpi の画像だけでテキスト層が無い。
+    code: "254258", name: "愛荘町", dataset: "budget", fiscalYears: ["R4", "R3"],
+    categories: ["scanned-image"],
+    reason: "この年度の当初予算概要は紙をスキャンした画像で、文字のデータが入っていない。",
+    url: "https://www.town.aisho.shiga.jp/soshiki/keiei/4/11/yosan/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-148",
+  },
+  {
+    // 愛荘町（254258）R2。R8〜R5 と同じ様式だが、歳入の法人事業税交付金の前年度欄が「-」（新設款）で、款行と合計行の添字を分ける指定（amountIntIndex など）と
+    //   ダッシュを0と読む指定を両立できない（dashAsZero を足すと構成比の「-」も0になって当年度の添字がずれる）。
+    code: "254258", name: "愛荘町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "資料は他の年度と同じ形だが、新しくできた款の前年度の欄が「-」で、こちらの抽出処理がこの欄を正しく読めない。",
+    url: "https://www.town.aisho.shiga.jp/soshiki/keiei/4/11/yosan/index.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-148",
+  },
+  {
+    // いの町（393860）R4〜R2。R8〜R5 は予算書の総括で収録済み。予算書の索引（/chosei/choseikeikaku/10716/）の掲載は R5 から（WARP 2023-06 の版も R5 だけ）。
+    //   R4 の年度ページ（11885）は決算書だけ。財政事情の公表は R6.6 版から。広報いの 2022-04・05 号にも予算の記事は無い。
+    code: "393860", name: "いの町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書が、町のウェブサイトにも国立国会図書館の保存にも見当たらない（町のサイトの予算書の掲載は令和5年度から）。",
+    url: "https://www.town.ino.kochi.jp/chosei/choseikeikaku/10716/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-148",
+  },
+  {
+    // 三郷町（奈良・293431）R8・R7。R6〜R3 は予算案の概要で収録済み。R8（attachment/10646）・R7（9051・発行元から消えて Wayback 20250318 にだけある）の概要は
+    //   iLovePDF の画像だけでテキスト層が無い。予算書（10645・9050）の総括は文字が二重に描かれ、歳入が見開き（款名と本年度が p.16・前年度と比較が p.17）で
+    //   全角数字のため、revenueSpread でも throw する（歳出は visibleTextOnly で読める）。
+    code: "293431", name: "三郷町", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["scanned-image", "parser-unsupported"],
+    reason: "この年度の「予算案の概要」は紙をスキャンした画像で、文字のデータが入っていない。予算書のほうは、歳入の表が左右2ページに分かれ全角の数字で書かれていて、こちらの抽出処理が読めない。",
+    url: "https://www.town.sango.nara.jp/life/5/37/145/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-148",
+  },
+  // ---- 第130巡ここまで ----
 ];
