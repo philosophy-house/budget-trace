@@ -4860,6 +4860,38 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `oguchi-gaiyou-${fy}`, muniCode: "233617", muniName: "大口町", prefName: "愛知県", isPref: false,
     })),
     // ---- 第124巡ここまで ----
+    // ---- 第129巡（2026-12-03・§13-147） ----
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nyuzen-yosan-${fy}`, muniCode: "163422", muniName: "入善町", prefName: "富山県", isPref: false,
+    })),
+    // 輪島市は R4・R6 骨格 ⇒ R7 に prevNote。R5 は3行組でパーサが読めない
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `wajima-yosan-shiryou-${fy}`, muniCode: "172049", muniName: "輪島市", prefName: "石川県", isPref: false,
+    })),
+    // 飛騨市は R8〜R3 が概要、R2 が予算書（概要の款名が壊れる）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `hida-yosan-gaiyou-${fy}`, muniCode: "212172", muniName: "飛騨市", prefName: "岐阜県", isPref: false,
+    })),
+    { srcId: "hida-yosansho-r2", muniCode: "212172", muniName: "飛騨市", prefName: "岐阜県", isPref: false },
+    // 越前町は R7 骨格 ⇒ R8 に prevNote。R6 以前は予算書の掲載が無い
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `echizen-cho-yosansho-${fy}`, muniCode: "184233", muniName: "越前町", prefName: "福井県", isPref: false,
+    })),
+    // 大野町（岐阜県）の R8 は文字がアウトライン化。R3・R2 は Wayback から
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ono-gifu-yosan-gaiyou-${fy}`, muniCode: "214035", muniName: "大野町", prefName: "岐阜県", isPref: false,
+    })),
+    // 勝山市の R4・R3 は WARP から。R2 は予算書の掲載が無い
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `katsuyama-yosansho-${fy}`, muniCode: "182061", muniName: "勝山市", prefName: "福井県", isPref: false,
+    })),
+    // 美浜町（愛知県）は R8 だけ（WARP から。過年度はテキスト層が無い）
+    { srcId: "mihama-aichi-yosansho-r8", muniCode: "234460", muniName: "美浜町", prefName: "愛知県", isPref: false },
+    // 羽咋市の R7〜R2 は WARP から
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hakui-yosan-setsumei-${fy}`, muniCode: "172073", muniName: "羽咋市", prefName: "石川県", isPref: false,
+    })),
+    // ---- 第129巡ここまで ----
     // ---- 第133巡（2026-12-03・§13-151） ----
     // 神戸町（岐阜）の R4〜R2 は WARP から
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
