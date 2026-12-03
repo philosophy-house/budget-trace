@@ -1,0 +1,12 @@
+{
+  "sourceId": "shisui-yosansho-r2",
+  "files": [
+    {
+      "filename": "r02tousyo.pdf",
+      "sha256": "7110bac6dbc00c650f38d613f77a61b98c7735f7ec231c705fd5fd5f295735f1",
+      "bytes": 2241625,
+      "fetchedAt": "2026-12-03T12:10:58.475Z",
+      "fetchedFrom": "https://www.town.shisui.chiba.jp/docs/2015041000023/file_contents/r02tousyo.pdf"
+    }
+  ]
+}
