@@ -4350,7 +4350,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   歳入は交付金9款を「各種交付金」に合算・歳出は性質別と款別の1人あたり額・前年度は総額の増減率だけ。
     code: "373877", name: "綾川町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["format-mismatch"],
-    reason: "この年度の予算書は公表されていない。代わりの「当初予算の概要」は、歳入の交付金がまとめられ、歳出は款ごとの額ではなく町民1人あたりの額で、前年度の額の列も無い。",
+    reason: "この年度の予算書が町のウェブサイトに見当たらない。代わりの「当初予算の概要」は、歳入の交付金がまとめられ、歳出は款ごとの額ではなく町民1人あたりの額で、前年度の額の列も無い。",
     url: "https://www.town.ayagawa.lg.jp/docs/2011070500015/",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-143",
   },
