@@ -838,6 +838,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "182087": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "この年度の予算書が市のウェブサイトに載ったことが無い（国立国会図書館の保存にも無い）。広報用の「当初予算の概要」は万円単位で款がまとめてあり、款別の表にならない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "192058": {
     "budget": [
       {

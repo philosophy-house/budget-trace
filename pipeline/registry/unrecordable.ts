@@ -4126,5 +4126,14 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.yoro.gifu.jp/government/administration/1002453/1002455.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
   },
+  {
+    // あわら市（182087）R6〜R2。R8・R7 は予算書の総括で収録済み。予算書を載せる「当初予算について」（p014611）は 2025-03 に作られ、WARP の初出は 2025-05-10。
+    //   それより前の財政ページの WARP の一覧にも予算書は無い。「当初予算の概要」（R6 043.pdf〜R2 033.pdf）は万円単位の広報で、款をまとめた区分がある（千円で Σ が立たない）。
+    code: "182087", name: "あわら市", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書が市のウェブサイトに載ったことが無い（国立国会図書館の保存にも無い）。広報用の「当初予算の概要」は万円単位で款がまとめてあり、款別の表にならない。",
+    url: "https://www.city.awara.lg.jp/mokuteki/cityinfo/cityinfo0201/p000069.html",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-137",
+  },
   // ---- 第119巡ここまで ----
 ];

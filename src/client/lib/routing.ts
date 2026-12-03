@@ -662,6 +662,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "213021": "ginan",
   "213411": "yoro",
   "282251": "asago",
+  "182087": "awara",
   "083411": "tokaimura", // ⚠ 愛知県東海市 232220 が "tokai"
   "162043": "uozu",
   "406210": "kanda",
