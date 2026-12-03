@@ -4924,6 +4924,39 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `hakui-yosan-setsumei-${fy}`, muniCode: "172073", muniName: "羽咋市", prefName: "石川県", isPref: false,
     })),
     // ---- 第129巡ここまで ----
+    // ---- 第133巡（2026-12-03・§13-151） ----
+    // 神戸町（岐阜）の R4〜R2 は WARP から
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `godo-gaiyo-${fy}`, muniCode: "213811", muniName: "神戸町", prefName: "岐阜県", isPref: false,
+    })),
+    // 上市町の R4〜R2 は WARP から
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kamiichi-yosan-gaiyo-${fy}`, muniCode: "163228", muniName: "上市町", prefName: "富山県", isPref: false,
+    })),
+    // 揖斐川町の R2 は町のサイトに無い
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `ibigawa-yosansho-${fy}`, muniCode: "214019", muniName: "揖斐川町", prefName: "岐阜県", isPref: false,
+    })),
+    // 福崎町は広報4月号の款別比較表。R8 は文字が図形化されていて取れない（最新が R7）
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `fukusaki-koho-yosan-${fy}`, muniCode: "284432", muniName: "福崎町", prefName: "兵庫県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `mino-yosan-setsumei-${fy}`, muniCode: "212075", muniName: "美濃市", prefName: "岐阜県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `taka-hyogo-yosansho-${fy}`, muniCode: "283657", muniName: "多可町", prefName: "兵庫県", isPref: false,
+    })),
+    // 与謝野町は R8（骨格）と R2 だけ（R7〜R3 は予算書の款別のページに文字が無い）
+    ...(["r8"] as const).map((fy) => ({
+      srcId: `yosano-toshoyosanshiryo-${fy}`, muniCode: "264652", muniName: "与謝野町", prefName: "京都府", isPref: false,
+    })),
+    ...(["r2"] as const).map((fy) => ({
+      srcId: `yosano-yosansho-${fy}`, muniCode: "264652", muniName: "与謝野町", prefName: "京都府", isPref: false,
+    })),
+    // 白浜町（和歌山）は R8 だけ（R7〜R5 は WARP の館内限定・R4〜R2 は款別表なし）
+    { srcId: "shirahama-yosansho-r8", muniCode: "304018", muniName: "白浜町", prefName: "和歌山県", isPref: false },
+    // ---- 第133巡ここまで ----
     // ---- 第119巡（2026-12-03・§13-137） ----
     // 潮来市は R6（歳入総括の欠落）・R4（文字層なし）・R2（化け字）が収録できない
     ...(["r8", "r7", "r5", "r3"] as const).map((fy) => ({
