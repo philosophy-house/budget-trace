@@ -690,6 +690,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "392120": "kami-kochi", // ⚠ 兵庫県香美町 285854 とは別団体
   "373877": "ayagawa",
   "332151": "mimasaka",
+  "342114": "otake",
   "083411": "tokaimura", // ⚠ 愛知県東海市 232220 が "tokai"
   "162043": "uozu",
   "406210": "kanda",

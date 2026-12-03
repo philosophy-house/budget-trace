@@ -166,5 +166,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第119巡（2026-12-03）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ（「このサイトについて」は使い方の案内だけ）
   { who: "養老町", license: "Copyright © Yoro town. All rights reserved." },
   // 第125巡（2026-12-03・docs/data-sources.md §13-143）: 香美市は権利の所在だけ（三原と同じ文型）
+  // 第125巡: 大竹市は著作権・利用条件の条項がサイトに無く、フッターだけ（サイトポリシーはリンクと免責だけ）
+  { who: "大竹市", license: "Copyright (c) 2016 Otake City. All rights reserved." },
   { who: "香美市", license: "「香美市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として香美市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
 ];
