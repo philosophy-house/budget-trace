@@ -1148,6 +1148,8 @@ const TOBE_LICENSE =
   "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。";
 const MINAMATA_LICENSE =
   "ウェブサイトに掲載されている文書、写真、イラスト、画像等　の著作権は、水俣市に帰属します。また、一部の写真、イラスト、画像等の著作権は、原著作者が所有しています。これらの情報は「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することはできません。著作物の利用に当たり、水俣市の許諾を必要とされる場合は、各ページの「お問い合わせ先」にある著作物の所管部署に、問い合わせ先が不明の場合は水俣市市長公室広報広聴係までお問い合わせください。";
+const ETAJIMA_LICENSE =
+  "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています（えたじまギャラリーに掲載している画像は，有料で配布する印刷物を除き，利用許諾申請なしで使用することができます）。";
 // ---- 第131巡のライセンス原文ここまで ----
 // ---- 第126巡（2026-12-03・docs/data-sources.md §13-144）のライセンス原文 ----
 const SAIKAI_LICENSE =
@@ -39069,6 +39071,36 @@ export const SOURCES: SourceEntry[] = [
       revenueHeaderExtra: "総括",
       expenditureHeaderExtra: "一般財源|国県支出金",
       ...(prevNote ? { prevNote } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 江田島市（広島県・団体コード 342157 ＝ 総務省 R6.json から実引き）。「江田島市一般会計・特別会計予算書及び予算事項別明細書」の
+  //   「歳入歳出予算事項別明細書 １ 総括」（歳入）・（歳出）。千円。歳入22款・歳出14款。物理ページ R6 p.69/70（印字 43/44）・R5 p.65/66・R4 p.75/76。
+  //   ⚠⚠ 2026-11 以降、市のサイトは「セキュリティ対策として、緊急でメンテナンス」で停止中（簡易サイト・/cms/ 配下は HTTP 500）。WARP は館内限定公開。
+  //     ⇒ Wayback の id_ の捕捉から取った（R6 2025-05-04・R5 2023-04-13・R4 2022-03-25）。予算カテゴリは /cms/categories/show/546、年度の記事は R6 10051・R5 9320・R4 8741。
+  //   ⚠ R5・R4 は数字が制御文字（真の字 − 0x1D）に化け、R4 は漢字も化ける ⇒ decodeGarble（無いと「款行が1件も抽出できませんでした」で throw）。
+  //   R8・R7 の予算書は Wayback に無く（概要だけ）、R3 の予算書はテキスト層が無く、R2 はスキャン ⇒ 入れていない（docs §13-149。サイトの復旧を待つ）。
+  // 前年度列は当初（R3 概要↔R4↔R5↔R6↔R7 概要 の鎖で全款一致）。R6・R5 の予算書と R8〜R5 の概要に「骨格」「肉付」の語は0件。
+  // ライセンス: 「このホームページについて」の「著作権について」（/cms/articles/show/602・Wayback 2026-10-20 の捕捉で確認・確認日 2026-12-03）＝「無断で複製，転用など…禁止」で要許可。
+  //   リンクは「原則として自由」⇒ noDeepLink は立てない。オープンデータ（CC BY）の分類に予算・財政は無い。
+  ...([
+    ["R6", "20250504043719", "10051/3/R6_yosansho.pdf", 69, false],
+    ["R5", "20230413113930", "9320/3/yosansyo.pdf", 65, true],
+    ["R4", "20220325020537", "8741/3/R4_ty_03_ippan_etc.pdf", 75, true],
+  ] as const).map(([fy, ts, path, rp, garble]) => ({
+    id: `etajima-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 江田島市一般会計・特別会計予算書及び予算事項別明細書（一般会計 総括）`,
+    publisher: "江田島市",
+    url: `https://web.archive.org/web/${ts}id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/${path}`,
+    landingPage: "https://www.city.etajima.hiroshima.jp/cms/categories/show/546",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "江田島市（一般会計・団体コード342157）",
+    license: ETAJIMA_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      ...(garble ? { decodeGarble: true } : {}),
     },
   } satisfies SourceEntry)),
   // ---- 第131巡ここまで ----

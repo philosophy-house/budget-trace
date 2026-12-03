@@ -4648,6 +4648,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
       srcId: `minamata-yosansho-${fy}`, muniCode: "432059", muniName: "水俣市", prefName: "熊本県", isPref: false,
     })),
+    // 江田島市は R6〜R4 だけ（市のサイトが停止中で Wayback から・R8・R7 の予算書は未取得）
+    ...(["r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `etajima-yosansho-${fy}`, muniCode: "342157", muniName: "江田島市", prefName: "広島県", isPref: false,
+    })),
     // ---- 第131巡ここまで ----
     // ---- 第126巡（2026-12-03・§13-144） ----
     // 西海市は R3・R7 骨格・R8 の前年度列は肉付け後・R2 はスキャン

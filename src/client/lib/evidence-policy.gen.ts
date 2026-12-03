@@ -33175,6 +33175,24 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "ウェブサイトに掲載されている文書、写真、イラスト、画像等　の著作権は、水俣市に帰属します。また、一部の写真、イラスト、画像等の著作権は、原著作者が所有しています。これらの情報は「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することはできません。著作物の利用に当たり、水俣市の許諾を必要とされる場合は、各ページの「お問い合わせ先」にある著作物の所管部署に、問い合わせ先が不明の場合は水俣市市長公室広報広聴係までお問い合わせください。",
     "target": "file"
   },
+  "/sources/etajima-yosansho-r6/R6_yosansho.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20250504043719id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/10051/3/R6_yosansho.pdf",
+    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています（えたじまギャラリーに掲載している画像は，有料で配布する印刷物を除き，利用許諾申請なしで使用することができます）。",
+    "target": "file"
+  },
+  "/sources/etajima-yosansho-r5/yosansyo.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20230413113930id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/9320/3/yosansyo.pdf",
+    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています（えたじまギャラリーに掲載している画像は，有料で配布する印刷物を除き，利用許諾申請なしで使用することができます）。",
+    "target": "file"
+  },
+  "/sources/etajima-yosansho-r4/R4_ty_03_ippan_etc.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220325020537id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/8741/3/R4_ty_03_ippan_etc.pdf",
+    "license": "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています（えたじまギャラリーに掲載している画像は，有料で配布する印刷物を除き，利用許諾申請なしで使用することができます）。",
+    "target": "file"
+  },
   "/sources/saikai-yosan-gaiyou-r8/R8-tousyo_gaiyou.pdf": {
     "mode": "origin",
     "href": "https://www.city.saikai.nagasaki.jp/material/files/group/3/R8-tousyo_gaiyou.pdf",

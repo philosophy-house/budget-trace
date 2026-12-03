@@ -589,6 +589,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "414255": "shiroishi-saga", // ⚠ 宮城県白石市 042064 が "shiroishi-miyagi"
   "384020": "tobe",
   "432059": "minamata",
+  "342157": "etajima",
   // 第126巡（2026-12-03・§13-144）
   "422126": "saikai",
   "462241": "isa",

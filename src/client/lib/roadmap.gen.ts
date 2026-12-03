@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 877,
+  "budgetCount": 878,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6230,
-  "fileCount": 8929,
-  "archivedCount": 4627,
+  "sourceCount": 6233,
+  "fileCount": 8932,
+  "archivedCount": 4630,
   "licenseOpen": 151,
-  "licensePermission": 5982,
+  "licensePermission": 5985,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4635,6 +4635,12 @@ export const ROADMAP_PROGRESS = {
       "code": "332151",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "江田島市",
+      "code": "342157",
+      "years": 3,
+      "range": "R4〜R6（3年度）"
     },
     {
       "name": "阿南市",
