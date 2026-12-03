@@ -49813,12 +49813,6 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (c) 2016 Otake City. All rights reserved.",
     "target": "file"
   },
-  "/sources/kumano-hiroshima-yosansho-r8/reiwa8tousyo.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.kumano.lg.jp/13/4/5/3/7172.html",
-    "license": "熊野町ホームページに掲載されている情報は、著作権の対象となっています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
-    "target": "page"
-  },
   "/sources/kumano-hiroshima-yosansho-r7/R07tousho.pdf": {
     "mode": "origin",
     "href": "https://www.town.kumano.lg.jp/13/4/5/3/4159.html",

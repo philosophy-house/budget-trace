@@ -7765,7 +7765,6 @@ export const MUNI_BUDGET_INDEX: Record<string, MuniBudgetIndexEntry> = {
     "prefName": "広島県",
     "isPref": false,
     "fys": [
-      "R8",
       "R7",
       "R6",
       "R5",
