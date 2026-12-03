@@ -223,4 +223,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "神戸町（岐阜県）", license: "Copyright © GODO TOWN All Rights Reserved." },
   { who: "多可町", license: "Copyright © 2026 Taka Town All Rights Reserved." },
   // ---- 第133巡ここまで ----
+  // 第137巡（2026-12-03・docs/data-sources.md §13-155）: 陸前高田市は権利の所在だけ（富山・豊田と同じ文型）、
+  //   みなかみ町・森町（静岡県）は著作権・利用条件の条項がサイトに無くフッターだけ
+  { who: "陸前高田市", license: "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。" },
+  { who: "みなかみ町", license: "Copyright © Minakami Town All Rights Reserved." },
+  { who: "森町（静岡県）", license: "2019 © Morimachi." },
+  // 第137巡: 御船町も著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  { who: "御船町", license: "Copyrights(c)2017 MifuneTown All Rights Reserved" },
 ];
