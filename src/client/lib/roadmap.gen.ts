@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 896,
+  "budgetCount": 921,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6335,
-  "fileCount": 9040,
-  "archivedCount": 4872,
+  "sourceCount": 6457,
+  "fileCount": 9162,
+  "archivedCount": 4890,
   "licenseOpen": 151,
-  "licensePermission": 6087,
+  "licensePermission": 6209,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -779,6 +779,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "留萌市",
+      "code": "012122",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "稚内市",
       "code": "012149",
       "years": 7,
@@ -791,6 +797,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "根室市",
+      "code": "012238",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "千歳市",
       "code": "012246",
       "years": 7,
@@ -799,6 +811,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "滝川市",
       "code": "012254",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "深川市",
+      "code": "012289",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1337,6 +1355,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "川島町",
+      "code": "113468",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "上里町",
       "code": "113859",
       "years": 7,
@@ -1625,6 +1649,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "開成町",
+      "code": "143669",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "愛川町",
       "code": "144011",
       "years": 7,
@@ -1715,6 +1745,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "入善町",
+      "code": "163422",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "七尾市",
       "code": "172022",
       "years": 7,
@@ -1729,6 +1765,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "加賀市",
       "code": "172065",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "羽咋市",
+      "code": "172073",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1915,6 +1957,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "山県市",
       "code": "212156",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "飛騨市",
+      "code": "212172",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3215,6 +3263,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "新ひだか町",
+      "code": "016101",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "青森市",
       "code": "022012",
       "years": 6,
@@ -3249,6 +3303,12 @@ export const ROADMAP_PROGRESS = {
       "code": "033227",
       "years": 6,
       "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "美里町",
+      "code": "045055",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
     },
     {
       "name": "潟上市",
@@ -3509,6 +3569,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "輪島市",
+      "code": "172049",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "かほく市",
       "code": "172090",
       "years": 6,
@@ -3523,6 +3589,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "大野市",
       "code": "182052",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "勝山市",
+      "code": "182061",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -3549,6 +3621,12 @@ export const ROADMAP_PROGRESS = {
       "code": "212164",
       "years": 6,
       "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "大野町",
+      "code": "214035",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
     },
     {
       "name": "伊豆市",
@@ -3935,6 +4013,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（5年度）"
     },
     {
+      "name": "釧路町",
+      "code": "016616",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
+    },
+    {
       "name": "弘前市",
       "code": "022021",
       "years": 5,
@@ -3987,6 +4071,18 @@ export const ROADMAP_PROGRESS = {
       "code": "062111",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "高畠町",
+      "code": "063819",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
+    },
+    {
+      "name": "西郷村",
+      "code": "074616",
+      "years": 5,
+      "range": "R3〜R7（5年度）"
     },
     {
       "name": "古河市",
@@ -4065,6 +4161,12 @@ export const ROADMAP_PROGRESS = {
       "code": "202193",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "下諏訪町",
+      "code": "203611",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
     },
     {
       "name": "垂井町",
@@ -4607,10 +4709,28 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "加美町",
+      "code": "044458",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "にかほ市",
+      "code": "052141",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "上山市",
       "code": "062073",
       "years": 3,
       "range": "R4〜R8（3年度）"
+    },
+    {
+      "name": "会津美里町",
+      "code": "074471",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
     },
     {
       "name": "富岡市",
@@ -4775,6 +4895,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "中標津町",
+      "code": "016926",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
       "name": "北上市",
       "code": "032069",
       "years": 2,
@@ -4879,6 +5005,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "あわら市",
       "code": "182087",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "越前町",
+      "code": "184233",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
