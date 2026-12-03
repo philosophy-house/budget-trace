@@ -4585,6 +4585,42 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `omaezaki-yosansho-${fy}`, muniCode: "222232", muniName: "御前崎市", prefName: "静岡県", isPref: false,
     })),
     // ---- 第115巡ここまで ----
+    // ---- 第126巡（2026-12-03・§13-144） ----
+    // 西海市は R3・R7 骨格・R8 の前年度列は肉付け後・R2 はスキャン
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `saikai-yosan-gaiyou-${fy}`, muniCode: "422126", muniName: "西海市", prefName: "長崎県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `isa-yosansho-${fy}`, muniCode: "462241", muniName: "伊佐市", prefName: "鹿児島県", isPref: false,
+    })),
+    // 豊前市は R3 骨格・R4 の前年度列は6月補正後
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `buzen-yosan-gaiyou-${fy}`, muniCode: "402141", muniName: "豊前市", prefName: "福岡県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nakagusuku-yosansho-${fy}`, muniCode: "473286", muniName: "中城村", prefName: "沖縄県", isPref: false,
+    })),
+    // 国東市は R5 骨格・R4 以前は予算書がウェブに無い
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `kunisaki-tosho-yosan-${fy}`, muniCode: "442143", muniName: "国東市", prefName: "大分県", isPref: false,
+    })),
+    // 上天草市の R4 はスキャン・R2 は予算書がウェブに無い
+    ...(["r8", "r7", "r6", "r5", "r3"] as const).map((fy) => ({
+      srcId: `kamiamakusa-yosansho-${fy}`, muniCode: "432121", muniName: "上天草市", prefName: "熊本県", isPref: false,
+    })),
+    // 嬉野市は R4・R8 骨格・R8 の予算書はスキャン
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ureshino-yosansho-${fy}`, muniCode: "412091", muniName: "嬉野市", prefName: "佐賀県", isPref: false,
+    })),
+    // 阿蘇市は R3・R7 骨格・R3・R2 は WARP から
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `aso-yosansho-${fy}`, muniCode: "432148", muniName: "阿蘇市", prefName: "熊本県", isPref: false,
+    })),
+    // 壱岐市は R2 骨格・R7・R5 は予算書が化けて概要を使う
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `iki-yosansho-${fy}`, muniCode: "422100", muniName: "壱岐市", prefName: "長崎県", isPref: false,
+    })),
+    // ---- 第126巡ここまで ----
     // ---- 第121巡（2026-12-03・§13-139） ----
     // いちき串木野市の R3・R2 は概要がスキャン画像
     ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
