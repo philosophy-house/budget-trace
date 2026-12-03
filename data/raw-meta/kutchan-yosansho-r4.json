@@ -1,0 +1,12 @@
+{
+  "sourceId": "kutchan-yosansho-r4",
+  "files": [
+    {
+      "filename": "ippan.pdf",
+      "sha256": "cde2c79437cd6b7e7e2ca41e74053517e3fc9852a775beb7540fefe607a1066b",
+      "bytes": 1528037,
+      "fetchedAt": "2026-12-03T13:02:11.030Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20220707/20220706061423/https://www.town.kutchan.hokkaido.jp/file/contents/645/45306/ippan.pdf"
+    }
+  ]
+}

@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 921,
+  "budgetCount": 928,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6457,
-  "fileCount": 9162,
-  "archivedCount": 4890,
+  "sourceCount": 6490,
+  "fileCount": 9195,
+  "archivedCount": 4895,
   "licenseOpen": 151,
-  "licensePermission": 6209,
+  "licensePermission": 6242,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -845,6 +845,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "倶知安町",
+      "code": "014001",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "五所川原市",
       "code": "022055",
       "years": 7,
@@ -901,6 +907,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "一関市",
       "code": "032093",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "陸前高田市",
+      "code": "032107",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2041,6 +2053,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "長泉町",
       "code": "223425",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "小山町",
+      "code": "223441",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4115,6 +4133,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "みなかみ町",
+      "code": "104493",
+      "years": 5,
+      "range": "R3〜R7（5年度）"
+    },
+    {
       "name": "大泉町",
       "code": "105244",
       "years": 5,
@@ -4685,6 +4709,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "えびの市",
+      "code": "452092",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
       "name": "指宿市",
       "code": "462101",
       "years": 4,
@@ -5023,6 +5053,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "沼津市",
       "code": "222038",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "森町",
+      "code": "224618",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
