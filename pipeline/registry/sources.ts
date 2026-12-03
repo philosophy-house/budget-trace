@@ -1209,6 +1209,23 @@ const TATSUNOMACHI_LICENSE =
 const SHIROSATO_LICENSE =
   "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として城里町に帰属しています。ただし、外部委託先の制作による一部の著作物など、城里町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。";
 // ---- 第135巡のライセンス原文ここまで ----
+// ---- 第131巡（2026-12-03・docs/data-sources.md §13-149）のライセンス原文 ----
+const YONABARU_LICENSE =
+  "与那原町ホームページの情報については、原則として与那原町が著作権を有しています。法律で認められた場合を除き、無断で転用・引用することを禁じます。";
+const MATSUURA_LICENSE =
+  "松浦市公式ウェブサイトで提供するすべてのコンテンツ（情報・文章・画像など)については、原則として松浦市に帰属します。 一部の画像等の著作権は、原著作者が所有しています。松浦市公式ウェブサイト上の文書・画像等の無断使用・転載は禁止します。掲載してある画像等の使用については、各ページの担当課へお問い合わせください。";
+const BUNGOTAKADA_LICENSE =
+  "豊後高田市公式ホームページ（https://www.city.bungotakada.oita.jp/　以下、「当サイト」とします）から発信するコンテンツの著作権は豊後高田市に帰属します。";
+const TAKETA_LICENSE = "Copyright (c) 2021 Taketa city. All Rights Reserved.";
+const SHIROISHI_SAGA_LICENSE =
+  "白石町ホームページに掲載しているすべてのページ（文章・画像・イラストなど)は、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。白石町ホームページに掲載したページ、プログラムにかかわる著作権は、特別の断りがない限り白石町が保有します。白石町ホームページに掲載した社名・商品名などの名称は、一般に関係各社の商標・登録商標です。";
+const TOBE_LICENSE =
+  "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。";
+const MINAMATA_LICENSE =
+  "ウェブサイトに掲載されている文書、写真、イラスト、画像等　の著作権は、水俣市に帰属します。また、一部の写真、イラスト、画像等の著作権は、原著作者が所有しています。これらの情報は「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することはできません。著作物の利用に当たり、水俣市の許諾を必要とされる場合は、各ページの「お問い合わせ先」にある著作物の所管部署に、問い合わせ先が不明の場合は水俣市市長公室広報広聴係までお問い合わせください。";
+const ETAJIMA_LICENSE =
+  "本ホームページに掲載されている個々の情報（文字，イラスト，写真など）に関する諸権利は著作権の対象であり，法律によって保護されています。これらの情報について，「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き，無断で複製，転用などをすることは法律で禁止されています。";
+// ---- 第131巡のライセンス原文ここまで ----
 // ---- 第132巡（2026-12-03・docs/data-sources.md §13-150）のライセンス原文 ----
 // 川島町「免責事項・著作権」（/1272.htm・確認日 2026-12-03）。リンク（/1273.htm）は「自由に設定していただけます」と明言したうえで
 //   「原則として当サイトトップページ…へのリンク設定をお願いします」＝自由と明言したうえでの依頼（矢板・清瀬型）⇒ `noDeepLink` なし。
@@ -39669,6 +39686,255 @@ export const SOURCES: SourceEntry[] = [
     fiscalYear: fy,
     scope: "遠軽町（一般会計・団体コード015555）",
     license: ENGARU_LICENSE,
+  // ---- 第131巡（2026-12-03・docs/data-sources.md §13-149） ----
+  // 与那原町（沖縄県・団体コード 473481 ＝ 総務省 R6.json から実引き）。財政課の年度ページ「令和N年度予算」の「令和N年度一般会計当初予算」
+  //   ＝一般会計予算書（議案と予算説明書の合冊）の「歳入歳出予算事項別明細書 １ 総括」。千円。歳入22款（R2 は廃止款「※ 自動車取得税交付金」を含む）・歳出11款（労働費・災害復旧費・諸支出金は無い）。
+  //   歳入は2ページ（款21・22と歳入合計が2ページ目）、歳出はその次の1ページ。物理ページ: R6・R2 は 13-14/15、他は 12-13/14。
+  //   年度ページ /soshiki/3/<id>.html の id は不規則（R8 9121・R7 8183・R6 4225・R5 1191・R4 162・R3 161・R2 160）。
+  //   ⚠ revenueHeaderExtra が無いと款1 が「総括町税」、expenditureHeaderExtra が無いと款1 が「一般財源国県支出金地方債その他議会費」（いずれも Σ差0）。
+  // 前年度列は当初（R8→R2 の6組で全款一致）。予算書7冊・概要説明書 R8〜R6・R8 と R4 の補正（第1号・第2号）に「骨格」「肉付」0件。
+  // ライセンス: 「リンク・著作権・免責事項」/site/userguide/7.html（確認日 2026-12-03）＝「無断で転用・引用することを禁じます」で要許可。
+  //   リンクは「原則としてリンクフリー」⇒ noDeepLink は立てない。BODIK（473481）に予算は無い。
+  ...([
+    ["R8", 6089, 9121, 12],
+    ["R7", 4747, 8183, 12],
+    ["R6", 3414, 4225, 13],
+    ["R5", 1701, 1191, 12],
+    ["R4", 273, 162, 12],
+    ["R3", 263, 161, 12],
+    ["R2", 248, 160, 13],
+  ] as const).map(([fy, att, page, rp]) => ({
+    id: `yonabaru-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 与那原町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "与那原町",
+    url: `https://www.town.yonabaru.okinawa.jp/uploaded/attachment/${att}.pdf`,
+    landingPage: `https://www.town.yonabaru.okinawa.jp/soshiki/3/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "与那原町（一般会計・団体コード473481）",
+    license: YONABARU_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: rp, to: rp + 1 }, expenditurePage: rp + 2,
+      revenueHeading: "歳 入", expenditureHeading: "歳 出",
+      revenueHeaderExtra: "事項別明細書|総括",
+      expenditureHeaderExtra: "一般財源|国県支出金",
+      // R2 の廃止款は「※ 自動車取得税交付金」で、※ はパーサの廃止の印に入っていない（款名の頭に残る）⇒ 落とす
+      ...(fy === "R2" ? { kanNamePrefixStrip: "※" } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 松浦市（長崎県・団体コード 422088 ＝ 総務省 R6.json から実引き）。各年度の「令和N年度当初予算（案）」PDF（財政係）の末尾にある
+  //   「一般会計予算概要」の「（１）歳 入」「（３）目的別歳出」。千円。歳入21款（R2 は廃止款「△．自動車取得税交付金 0 / 11,500」を含めて22）・歳出14款。
+  //   列は 当年度・前年度・増減額・伸率。歳入の表には項（市民税・固定資産税…）が字下げで混ざる ⇒ kanIndentMax 2。
+  //   ⚠ R8 は項「都市計画税」の当年度が空欄で、kanIndentMax が無いと廃止款として拾われる（前年度 Σ が +1 ずれる）。
+  //   ⚠ 款19 が「19 .繰越金」と印字される（R8）⇒ kanNamePrefixStrip "."（無いと Σ差0 のまま款名が化ける）。
+  //   ページは年度で動く: R8 p.23/25、R7 p.21/23、R6 p.14/16、R5 p.12/14、R4〜R2 p.3/5（R4 以前は表が主な事業より前にある）。
+  // 前年度列は当初（R8↔R7 … R2↔R1 の7区間で全款一致。各年度の p.1 は「令和N年度 一般会計当初予算総額」）。R2〜R8 の PDF に「骨格」「肉付」の語は0件。
+  //   R1（平成31年度）も同型だが前年度列が H30 の6月補正後で、横展開優先のため入れていない。
+  // ライセンス: 「著作権・リンクについて」（/top/2994.html・確認日 2026-12-03）＝「無断使用・転載は禁止」で要許可。リンクは「特に承認・非承認の意思表示は行わない」⇒ noDeepLink は立てない。
+  ...([
+    ["R8", "reiwa8nendo_toushoyosan.pdf", 23, 25, "reiwa8nendoyosann/8994"],
+    ["R7", "7tousyo.pdf", 21, 23, "reiwa7nendoyosann/8221"],
+    ["R6", "6tousyo.pdf", 14, 16, "reiwa6nendoyosann_1/7564"],
+    ["R5", "reiwa5tousyo.pdf", 12, 14, "reiwa5nendoyosann/6785"],
+    ["R4", "reiwa4nendoyosannsyo.pdf", 3, 5, "reiwa4nendoyosan/6212"],
+    ["R3", "reiwa3nenndoyosan.pdf", 3, 5, "reiwa3nendoypsan/5445"],
+    ["R2", "reiwa2nenndotousyoyosan.pdf", 3, 5, "reiwa2nendoyosan/4696"],
+  ] as const).map(([fy, file, rp, ep, page]) => ({
+    id: `matsuura-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 松浦市当初予算（案）（一般会計予算概要 款別）`,
+    publisher: "松浦市",
+    url: `https://www.city-matsuura.jp/material/files/group/4/${file}`,
+    landingPage: `https://www.city-matsuura.jp/top/soshikikarasagasu/somuka/zaiseikakari/2/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "松浦市（一般会計・団体コード422088）",
+    license: MATSUURA_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: ep,
+      revenueHeading: "（１）歳", expenditureHeading: "（３）目的別歳出",
+      kanIndentMax: 2, kanNamePrefixStrip: ".",
+    },
+  } satisfies SourceEntry)),
+  // 豊後高田市（大分県・団体コード 442097 ＝ 総務省 R6.json から実引き）。財政課「令和N年度予算について」の「令和N年度予算説明書」
+  //   （一般会計予算に関する説明書）の「歳入歳出予算事項別明細書 １ 総括」。千円。歳入21款・歳出14款。
+  //   年度ページ: /soshiki/3/41097.html（R8）・31765（R7）・23218（R6）・14328（R5）・3079（R4）。一覧は /life/4/36/115/。
+  //   物理ページ: 歳入は2ページにまたがる。R8 は歳入 3-4・歳出 5、R7・R5・R4 は 5-6・7、R6 は 7-8・9。
+  //   ⚠ 款番号 10 以降が「1 0」と割れて組まれ、-layout では款9で止まる（Σ が割れる）⇒ textSource "raw"＋totalNoLabel（国東と同じ）。
+  //   ⚠ raw では「１ 総括」が款1 に付いて `総括市税` になる（Σ差0）⇒ revenueHeaderExtra "総括"。
+  //   R4 は説明書が一般会計と特別会計の別ファイル（6530 が一般会計）。
+  // 前年度列は当初（R8↔R7・R7↔R6・R6↔R5・R5↔R4 の4区間で全35款一致）。
+  // ⚠ R3・R7 は骨格予算 ⇒ skeleton-budgets.ts。R4・R8 の前年度列は骨格の当初額（R4 の前年度 14,954,705＝R3 広報の当初総額）⇒ prevNote。
+  //   R3・R2 は年度ページの添付が広報の抜粋（R3 は画像のみ・R2 は款別の前年度額なし）⇒ unrecordable.ts。
+  // ライセンス: 「著作権とリンクについて」（/site/userguide/1902.html・確認日 2026-12-03）。権利の所在だけで許諾の述語が無い ⇒ license-no-grant.ts。
+  //   リンク「当サイトは原則としてリンクフリーです。…リンク承認についての連絡は不要です。」⇒ `noDeepLink` は立てない。BODIK（442097）に予算・財政は無い。
+  ...([
+    ["R8", "12655", "41097", 3,
+      "前年度（令和7年度）の当初予算は骨格予算（発行元の「令和7年度予算の概要」に「令和７年度の当初予算は、骨格予算ということで人件費や扶助費といった義務的経費をはじめ、…前年度からの継続事業などを中心に計上しています。」と明記）。ここでの前年度額はその骨格予算の当初額で、その後の肉付けを含まない。"],
+    ["R7", "10981", "31765", 5,
+      "本年度（令和7年度）の当初予算は骨格予算（発行元の「令和7年度予算の概要」に「令和７年度の当初予算は、骨格予算ということで人件費や扶助費といった義務的経費をはじめ、市民の安全・安心に資する防災減災事業、施設の維持補修的な事業、前年度からの継続事業などを中心に計上しています。」と明記）。前年度との比較は、この骨格予算と前年度の当初予算との比較になる。"],
+    ["R6", "8953", "23218", 7, null],
+    ["R5", "7017", "14328", 5, null],
+    ["R4", "6530", "3079", 5,
+      "前年度（令和3年度）の当初予算は骨格予算（発行元の広報（2021年4月号）に「令和3年度の当初予算は、4月に市長選挙を予定しているため、「骨格予算」となっています。」と明記）。ここでの前年度額はその骨格予算の当初額で、6月の肉付け補正を含まない。"],
+  ] as const).map(([fy, att, page, rp, prevNote]) => ({
+    id: `bungotakada-yosan-setsumeisho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 豊後高田市一般会計予算に関する説明書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "豊後高田市",
+    url: `https://www.city.bungotakada.oita.jp/uploaded/attachment/${att}.pdf`,
+    landingPage: `https://www.city.bungotakada.oita.jp/soshiki/3/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "豊後高田市（一般会計・団体コード442097）",
+    license: BUNGOTAKADA_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: rp, to: rp + 1 }, expenditurePage: rp + 2,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      revenueHeaderExtra: "総括",
+      textSource: "raw" as const,
+      totalNoLabel: { revenue: true, expenditure: true },
+      ...(prevNote ? { prevNote } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 竹田市（大分県・団体コード 442089 ＝ 総務省 R6.json から実引き）。当初予算書（一般会計）の「一般会計歳入歳出予算事項別明細書」総括。千円。
+  //   歳入22款・歳出13款（款13 諸支出金は無く、12 公債費の次が 14 予備費）。
+  //   年度ページ: 財政課「予算」/shisei_machizukuri/zaisei/1/7/ の 9_6（R8）・9_4（R7）の「当初予算の概要及び予算書について」（9_5 は無い）。
+  //   R6 の財政課ページ（9_3/9444.html）は概要だけで、予算書は議会「議案」令和6年 第1回（3月）定例会の議案第13号。
+  //   物理ページ: R8・R7・R6 とも歳入 16-17（2ページにまたがる）・歳出 18。
+  //   ⚠ 款番号 10 以降が「1 0」と割れて組まれ、-layout では款9で止まる（Σ が割れる）⇒ textSource "raw"＋totalNoLabel（国東と同じ）。
+  //   ⚠ raw では表題が款1に付き「一般会計歳入歳出予算事項別明細書市税」になる（Σ差0）⇒ revenueHeaderExtra "事項別明細書"。
+  //   R5〜R2 は予算書がウェブに無く、概要の歳入表は既存パーサで読めない ⇒ unrecordable.ts。
+  // 前年度列は当初（R8←R7・R7←R6 の予算書どうしと R6←R5 の概要の当年度で全款一致）。R8 の概要の前年度列は R7 の6月補正後だが、予算書の前年度列は R7 当初。
+  // ⚠ R7 は骨格予算（R8 概要 p.4）⇒ skeleton-budgets.ts。R8 の前年度列は R7 の骨格の当初額 21,404,800（肉付け後 22,090,873 ではない）⇒ prevNote。
+  // ライセンス: サイトポリシー（/soshiki/kankopromotion/homepage/344.html・確認日 2026-12-03）に著作権・リンクの条項が無く、フッターの表記だけ ⇒ license-no-grant.ts。
+  //   BODIK（442089）に予算・決算は無い。
+  ...([
+    ["R8", "group/4/14_ippanR8tousho.pdf", "https://www.city.taketa.oita.jp/shisei_machizukuri/zaisei/1/7/9_6/12209.html",
+      "前年度（令和7年度）の当初予算は骨格予算（発行元の令和8年度当初予算説明資料に「令和7年度は市長選挙の実施に伴い、当初予算は骨格予算となっている為、前年度対比の予算額は、6月補正後の肉付け予算額となっています。」と明記）。説明資料の前年度対比は肉付け後の額だが、この予算書の前年度額は骨格予算の当初額で、6月補正の肉付けを含まない。"],
+    ["R7", "group/4/10_ippanR7tousho.pdf", "https://www.city.taketa.oita.jp/shisei_machizukuri/zaisei/1/7/9_4/10953.html",
+      "本年度（令和7年度）の当初予算は骨格予算（発行元の令和8年度当初予算説明資料に「令和7年度は市長選挙の実施に伴い、当初予算は骨格予算となっている為、前年度対比の予算額は、6月補正後の肉付け予算額となっています。」と明記）。前年度との比較は、この骨格予算と前年度の当初予算との比較になる。"],
+    ["R6", "group/26/R613.pdf", "https://www.city.taketa.oita.jp/shisei_machizukuri/taketashigikai/10/1teireikaigiann/9556.html", null],
+  ] as const).map(([fy, file, landing, prevNote]) => ({
+    id: `taketa-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 竹田市一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "竹田市",
+    url: `https://www.city.taketa.oita.jp/material/files/${file}`,
+    landingPage: landing,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "竹田市（一般会計・団体コード442089）",
+    license: TAKETA_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: 16, to: 17 }, expenditurePage: 18,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      revenueHeaderExtra: "事項別明細書",
+      textSource: "raw" as const,
+      totalNoLabel: { revenue: true, expenditure: true },
+      ...(prevNote ? { prevNote } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 白石町（佐賀県杵島郡・団体コード 414255 ＝ 総務省 R6.json から実引き。宮城県白石市 042064 とは別団体）。
+  //   一般会計予算書の「歳入歳出予算事項別明細書 １ 総括」。千円。年度一覧 /chousei_machi/zaisei/yosan_shiryou.html（年度ページの id は不規則）。
+  //   歳入: R6・R5 は23款（款9 自動車取得税交付金 1千円の存置科目）、R4・R3 は22款、R2 は22款＋廃止款「×. 自動車取得税交付金 0 / 14,501」。歳出は13款。
+  //   歳入は2ページにまたがる（町債と歳入合計が次ページ）。物理ページ: R6 17-18/19、R5・R3・R2 13-14/15、R4 14-15/16。
+  //   ⚠ 歳出の財源内訳の見出し（「一般財源」、R6 は復号後「一般財※」）が款1 に付く（Σ差0 のまま）⇒ expenditureHeaderExtra "一般財"。
+  //   ⚠ R6 は全ページ ToUnicode 欠落（CubePDF・MS-Mincho Identity-H）⇒ decodeGarble。
+  //   ⚠ R8・R7 は総括ページが Type3（Custom・ToUnicode なし）で文字が取れない ⇒ unrecordable.ts（WARP の写しも sha256 同一）。最新年度は R6 になる。
+  // 前年度列は当初（R3←R2・R4←R3・R5←R4・R6←R5 の4区間で全款一致）。読める資料に「骨格」「肉付」の語は0件。
+  // ライセンス: サイトポリシー「6．著作権について」（/policy.html・確認日 2026-12-03）＝「権利者の許可なく複製・転用…を固く禁じます」で要許可。
+  //   リンクは「原則として自由」「リンクを行った旨のご連絡をお願い」「できるだけ町サイトのトップページに」＝依頼にとどまる（上天草と同じ扱い）⇒ noDeepLink は立てない。
+  ...([
+    ["R6", "/var/rev0/0033/0621/124321165640.pdf", "_7234", 17, true],
+    ["R5", "/var/rev0/0030/2584/123324132434.pdf", "_6845", 13, false],
+    ["R4", "/var/rev0/0028/2660/122310111728.pdf", "_5092", 14, false],
+    ["R3", "/var/rev0/0026/1608/12131111440.pdf", "_4082", 13, false],
+    ["R2", "/var/rev0/0023/9888/12039141827.pdf", "_3541", 13, false],
+  ] as const).map(([fy, path, page, rp, garble]) => ({
+    id: `shiroishi-saga-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 白石町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "白石町",
+    url: `https://www.town.shiroishi.lg.jp${path}`,
+    landingPage: `https://www.town.shiroishi.lg.jp/chousei_machi/zaisei/yosan_shiryou/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "白石町（一般会計・団体コード414255）",
+    license: SHIROISHI_SAGA_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: rp, to: rp + 1 }, expenditurePage: rp + 2,
+      revenueHeading: "歳 入", expenditureHeading: "歳 出",
+      expenditureHeaderExtra: "一般財",
+      ...(garble ? { decodeGarble: true } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 砥部町（愛媛県伊予郡・団体コード 384020 ＝ 総務省 R6.json から実引き）。「一般会計予算書」の「予算に関する説明書 １ 歳入歳出予算事項別明細書 （１）総括」。千円。
+  //   歳入21款・歳出11款（労働費・災害復旧費は R2 に廃止款（〇）として残り、R3 から行も無い）。
+  //   歳入は見開き: 物理 p.12（印字 -10-）＝款名＋本年度、p.13（印字 -11-）＝前年度＋比較 ⇒ revenueSpread。歳出は p.14（印字 -12-）。R8〜R2 とも同ページ。
+  //   R2 は廃止款を「〇」で載せる（歳入「自動車取得税交付金」0/4,500、歳出「労働費」0/5,000・「災害復旧費」0/140,000）＝番号なしの廃止款として取れる。
+  //   直リンクのファイル名は年度で不規則（R8・R7 は group/4、R6 以前は group/2）。全年度が1つの年度ページ（2553）にある。
+  // 前年度列は当初（R8↔R7 … R2↔H31 の全組で全款一致）。
+  // ⚠ R7 は骨格予算（「令和7年度 当初予算の概要」物理 p.4 の注［2］）⇒ skeleton-budgets.ts。R8 の前年度列は R7 の骨格の当初額 ⇒ prevNote。
+  // ライセンス: 「砥部町ホームページガイドライン」（/gyoseijoho/koho_johokokai_ikemboshu/6/3254.html・確認日 2026-12-03）＝「無断で複製、転載…を行うことはできません」で要許可。
+  //   リンク: 「画像やダウンロードファイルへの直接リンクは禁止します。」⇒ noDeepLink。BODIK（384020）に予算・財政は無い。
+  ...([
+    ["R8", "group/4/r8-ippan.pdf",
+      "前年度（令和7年度）の当初予算は骨格予算（発行元の令和8年度当初予算の概要に「令和7年度は首長の交代をはさんだ予算編成であったため、新規の投資事業は新体制の下で補正予算に計上しました。」と明記）。ここでの前年度額はその骨格予算の当初額で、その後の肉付けを含まない。"],
+    ["R7", "group/4/r7ippan.pdf",
+      "本年度（令和7年度）の当初予算は骨格予算（発行元の令和7年度当初予算の概要に「首長の交代をはさんだ予算編成であるため、新規の投資事業は新体制の下で補正予算に計上することとしました。」と明記）。前年度との比較は、この骨格予算と前年度の当初予算との比較になる。"],
+    ["R6", "group/2/ippan0gou.pdf", null],
+    ["R5", "group/2/26646.pdf", null],
+    ["R4", "group/2/24578.pdf", null],
+    ["R3", "group/2/22477.pdf", null],
+    ["R2", "group/2/20331.pdf", null],
+  ] as const).map(([fy, file, prevNote]) => ({
+    id: `tobe-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 砥部町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "砥部町",
+    url: `https://www.town.tobe.ehime.jp/material/files/${file}`,
+    landingPage: "https://www.town.tobe.ehime.jp/gyoseijoho/zaisei_kansa/5/2553.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "砥部町（一般会計・団体コード384020）",
+    license: TOBE_LICENSE,
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenueSpread: { namePage: 12, amountPage: 13 }, expenditurePage: 14,
+      revenueHeading: "総括", expenditureHeading: "歳出",
+      ...(prevNote ? { prevNote } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 水俣市（熊本県・団体コード 432059 ＝ 総務省 R6.json から実引き）。一般会計予算書の「歳入歳出予算事項別明細書 １ 総括」。千円。歳入21款・歳出12款。
+  //   年度ページは予算一覧 list00415 から（R8 kiji0034412・R7 kiji0034158・R6 kiji0033671・R5 kiji0033216）。
+  //   R4（kiji0032699）は現行サイトで 404 ⇒ WARP（2022-12-07 の捕捉）。R3・R2 はウェブ未掲載 ⇒ unrecordable.ts。
+  //   物理ページ: R8〜R5 は p.13/p.14、R4 は p.12/p.13。
+  //   ⚠ 款1 に「総括」、歳出の款1 に財源内訳の見出し（「一般財源国県支出金地方債その他」、R5 は「国県支出金地方債その他」）が付く（Σ差0）⇒ HeaderExtra。
+  // 前年度列は当初（R8↔R7・R7↔R6・R6↔R5・R5↔R4 の全33款が一致）。
+  // ⚠ R8 は骨格予算（3月定例会「一般会計予算の概要」p.1 の表頭「当初予算額 骨格／肉付（第１号）／合計」）⇒ skeleton-budgets.ts・R8 に prevNote。
+  //   R4 も市長選（2022-02）の直後で、当初の8日後に第１号補正を出しているが、原典に「骨格」の語が無いので台帳に載せていない。
+  // ライセンス: 「サイトについて」の「著作権について」（/kiji00311/index.html・確認日 2026-12-03）＝「無断で複製・転用することはできません」で要許可。
+  //   リンクは「水俣市サイトへのリンクの設定は自由です。」⇒ noDeepLink は立てない。オープンデータ（CC BY 4.0）の範囲に予算は無い。
+  ...([
+    ["R8", "https://www.city.minamata.lg.jp/kiji0034412/3_4412_up_qd5a26pu.pdf", "https://www.city.minamata.lg.jp/kiji0034412/index.html", 13,
+      "本年度（令和8年度）の当初予算は骨格予算（発行元の令和8年3月定例会「水俣市一般会計予算の概要」の表の見出しに「当初予算額 骨格／肉付（第１号）／合計」とある）。前年度との比較は、この骨格予算と前年度の当初予算との比較になる。"],
+    ["R7", "https://www.city.minamata.lg.jp/kiji0034158/3_4158_22041_up_r4d2mt0s.pdf", "https://www.city.minamata.lg.jp/kiji0034158/index.html", 13, null],
+    ["R6", "https://www.city.minamata.lg.jp/kiji0033671/3_3671_17825_up_iwmjql3y.pdf", "https://www.city.minamata.lg.jp/kiji0033671/index.html", 13, null],
+    ["R5", "https://www.city.minamata.lg.jp/kiji0033216/3_3216_up_xdlaeqs4.pdf", "https://www.city.minamata.lg.jp/kiji0033216/index.html", 13, null],
+    ["R4", "https://warp.ndl.go.jp/20221208/20221207184106/https://www.city.minamata.lg.jp/kiji0032699/3_2699_10233_up_v8yuqtg6.pdf",
+      "https://warp.ndl.go.jp/20221208/20221207184106/https://www.city.minamata.lg.jp/kiji0032699/index.html", 12, null],
+  ] as const).map(([fy, url, landingPage, rp, prevNote]) => ({
+    id: `minamata-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 水俣市一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "水俣市",
+    url,
+    landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "水俣市（一般会計・団体コード432059）",
+    license: MINAMATA_LICENSE,
     parser: "kofu-yosansho" as const,
     parserOptions: {
       revenuePage: rp, expenditurePage: rp + 1,
@@ -39759,6 +40025,43 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第135巡ここまで ----
+      revenueHeaderExtra: "総括",
+      expenditureHeaderExtra: "一般財源|国県支出金",
+      ...(prevNote ? { prevNote } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 江田島市（広島県・団体コード 342157 ＝ 総務省 R6.json から実引き）。「江田島市一般会計・特別会計予算書及び予算事項別明細書」の
+  //   「歳入歳出予算事項別明細書 １ 総括」（歳入）・（歳出）。千円。歳入22款・歳出14款。物理ページ R6 p.69/70（印字 43/44）・R5 p.65/66・R4 p.75/76。
+  //   ⚠⚠ 2026-11 以降、市のサイトは「セキュリティ対策として、緊急でメンテナンス」で停止中（簡易サイト・/cms/ 配下は HTTP 500）。WARP は館内限定公開。
+  //     ⇒ Wayback の id_ の捕捉から取った（R6 2025-05-04・R5 2023-04-13・R4 2022-03-25）。予算カテゴリは /cms/categories/show/546、年度の記事は R6 10051・R5 9320・R4 8741。
+  //   ⚠ R5・R4 は数字が制御文字（真の字 − 0x1D）に化け、R4 は漢字も化ける ⇒ decodeGarble（無いと「款行が1件も抽出できませんでした」で throw）。
+  //   R8・R7 の予算書は Wayback に無く（概要だけ）、R3 の予算書はテキスト層が無く、R2 はスキャン ⇒ 入れていない（docs §13-149。サイトの復旧を待つ）。
+  // 前年度列は当初（R3 概要↔R4↔R5↔R6↔R7 概要 の鎖で全款一致）。R6・R5 の予算書と R8〜R5 の概要に「骨格」「肉付」の語は0件。
+  // ライセンス（括弧書きの「えたじまギャラリーに掲載している画像は…利用許諾申請なしで使用することができます」は写真ギャラリーだけの条項なので載せない）:
+  //   「このホームページについて」の「著作権について」（/cms/articles/show/602・Wayback 2026-10-20 の捕捉で確認・確認日 2026-12-03）＝「無断で複製，転用など…禁止」で要許可。
+  //   リンクは「原則として自由」⇒ noDeepLink は立てない。オープンデータ（CC BY）の分類に予算・財政は無い。
+  ...([
+    ["R6", "20250504043719", "10051/3/R6_yosansho.pdf", 69, false],
+    ["R5", "20230413113930", "9320/3/yosansyo.pdf", 65, true],
+    ["R4", "20220325020537", "8741/3/R4_ty_03_ippan_etc.pdf", 75, true],
+  ] as const).map(([fy, ts, path, rp, garble]) => ({
+    id: `etajima-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 江田島市一般会計・特別会計予算書及び予算事項別明細書（一般会計 総括）`,
+    publisher: "江田島市",
+    url: `https://web.archive.org/web/${ts}id_/https://www.city.etajima.hiroshima.jp/cms/articles/download/${path}`,
+    landingPage: "https://www.city.etajima.hiroshima.jp/cms/categories/show/546",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "江田島市（一般会計・団体コード342157）",
+    license: ETAJIMA_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      ...(garble ? { decodeGarble: true } : {}),
+    },
+  } satisfies SourceEntry)),
+  // ---- 第131巡ここまで ----
   // ---- 第132巡（2026-12-03・docs/data-sources.md §13-150） ----
   // 川島町（埼玉県比企郡・団体コード 113468 ＝ 総務省 R6.json から実引き）。「令和N年度当初予算の概要」の p.4「款別歳入」・p.5「款別歳出」（全年度不動・物理ページ）。千円。
   //   歳入21款（R2 は廃止款「— 自動車取得税交付金 0 / 21,000」を含め22）・歳出14款。合計行は「合 計」。年度一覧は /1470.htm（左ナビは R6・R5 が抜けている）。
