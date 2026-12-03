@@ -694,6 +694,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "462101": "ibusuki",
   "432113": "uto",
   "093611": "mibu",
+  // 第122巡（2026-12-03・§13-140）
+  "032085": "tono",
+  "024121": "oirase",
+  "052060": "oga",
+  "012211": "nayoro",
+  "032131": "ninohe",
   // 第114巡
   "343048": "kaita",
   "404471": "chikuzen",

@@ -4191,6 +4191,26 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `hayama-ippan-yosan-gian-${fy}`, muniCode: "143014", muniName: "葉山町", prefName: "神奈川県", isPref: false,
     })),
     // ---- 第111巡ここまで ----
+    // ---- 第122巡（2026-12-03・§13-140） ----
+    // 遠野市は R8＝説明書・R7〜R4＝歳入歳出の別ファイル・R3・R2＝総括.pdf
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tono-yosansho-${fy}`, muniCode: "032085", muniName: "遠野市", prefName: "岩手県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `oirase-yosansho-${fy}`, muniCode: "024121", muniName: "おいらせ町", prefName: "青森県", isPref: false,
+    })),
+    // 男鹿市は R7・R3 骨格 ⇒ R8 は肉付け後の前年度列（補正後）・R4 に prevNote
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `oga-tousho-gaiyou-${fy}`, muniCode: "052060", muniName: "男鹿市", prefName: "秋田県", isPref: false,
+    })),
+    // 名寄市は R4・R8 骨格 ⇒ R5 は肉付け後の前年度列（補正後）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nayoro-yosan-gaiyou-${fy}`, muniCode: "012211", muniName: "名寄市", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ninohe-yosan-gaiyo-${fy}`, muniCode: "032131", muniName: "二戸市", prefName: "岩手県", isPref: false,
+    })),
+    // ---- 第122巡ここまで ----
     // ---- 第112巡（2026-11-26・§13-129） ----
     // 播磨町は R8〜R5 が予算概要・R4〜R2 が歳入・歳出別ファイルの款別集計表
     ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
