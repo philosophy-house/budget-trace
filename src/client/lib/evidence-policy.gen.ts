@@ -33169,6 +33169,258 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "本サイトに掲載の文章、画像などの著作権は、備前市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
     "target": "file"
   },
+  "/sources/kawajima-tosyo-gaiyou-r8/R8_tousyoyosanngaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawajima.saitama.jp/secure/14748/R8_tousyoyosanngaiyou.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は川島町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/kawajima-tosyo-gaiyou-r7/r7_tosyoyosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawajima.saitama.jp/secure/13900/r7_tosyoyosangaiyo.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は川島町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/kawajima-tosyo-gaiyou-r6/r6gigyougaiyouannsakujyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawajima.saitama.jp/secure/12626/r6gigyougaiyouannsakujyo.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は川島町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/kawajima-tosyo-gaiyou-r5/r5tousyoyosanngaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawajima.saitama.jp/secure/11279/r5tousyoyosanngaiyou.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は川島町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/kawajima-tosyo-gaiyou-r4/r4gaiyou03162.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawajima.saitama.jp/secure/10166/r4gaiyou03162.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は川島町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/kawajima-tosyo-gaiyou-r3/R3tousyogaiyou .pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawajima.saitama.jp/secure/8771/R3tousyogaiyou%20.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は川島町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/kawajima-tosyo-gaiyou-r2/R2_tousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawajima.saitama.jp/secure/7785/R2_tousyoyosangaiyou.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は川島町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/shonai-yosansho-r8/R08_tosyoyosan_0730taitorusyuusei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shonai.lg.jp/gyousei/zaisei/zaiseizyoukyou/yosan_kessan.files/R08_tosyoyosan_0730taitorusyuusei.pdf",
+    "license": "庄内町ホームページに掲載されている文章や写真、イラスト等の情報について著作権を放棄しておりません。ホームページ上に記載されているすべての情報は著作権の対象となり、本町および現著作者に帰属しますので無断転載はお断りします。",
+    "target": "file"
+  },
+  "/sources/kaisei-yosansho-r8/R8_10ippan1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kaisei.kanagawa.jp/div/zaimu/pdf/R8yosan/R8_10ippan1.pdf",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/kaisei-yosansho-r7/R7_10ippan1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kaisei.kanagawa.jp/div/zaimu/pdf/R7yosan/R7_10ippan1.pdf",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/kaisei-yosansho-r6/R6_10ippan1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kaisei.kanagawa.jp/div/zaimu/pdf/R6yosan/R6_10ippan1.pdf",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/kaisei-yosansho-r5/10ippan1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kaisei.kanagawa.jp/div/zaimu/pdf/R5yosan/10ippan1.pdf",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/kaisei-yosan-gaiyou-r4/R4yosangaiyou3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kaisei.kanagawa.jp/div/zaimu/pdf/R4yosan/R4yosangaiyou3.pdf",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/kaisei-yosan-gaiyou-r3/R3_yosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kaisei.kanagawa.jp/div/zaimu/pdf/R3yosan/R3_yosangaiyou.pdf",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/kaisei-yosan-gaiyou-r2/R2yosanannogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kaisei.kanagawa.jp/div/zaimu/pdf/R2yosan/R2yosanannogaiyou.pdf",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/shimosuwa-yosan-r8/r8_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimosuwa.lg.jp/www/contents/1001000000478/index.html",
+    "license": "下諏訪町ホームページから発信するコンテンツ（テキスト、画像、PDF、そのほかのデータ）の著作権は下諏訪町に帰属します。また、一部の画像などの著作権は原著作者が所有しています。本町の事前の許可なく、無断で使用・転載・二次利用することはできません。",
+    "target": "page"
+  },
+  "/sources/shimosuwa-yosan-r7/7yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimosuwa.lg.jp/www/contents/1001000000478/index.html",
+    "license": "下諏訪町ホームページから発信するコンテンツ（テキスト、画像、PDF、そのほかのデータ）の著作権は下諏訪町に帰属します。また、一部の画像などの著作権は原著作者が所有しています。本町の事前の許可なく、無断で使用・転載・二次利用することはできません。",
+    "target": "page"
+  },
+  "/sources/shimosuwa-yosan-r5/tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimosuwa.lg.jp/www/contents/1001000000478/index.html",
+    "license": "下諏訪町ホームページから発信するコンテンツ（テキスト、画像、PDF、そのほかのデータ）の著作権は下諏訪町に帰属します。また、一部の画像などの著作権は原著作者が所有しています。本町の事前の許可なく、無断で使用・転載・二次利用することはできません。",
+    "target": "page"
+  },
+  "/sources/shimosuwa-yosan-r4/tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimosuwa.lg.jp/www/contents/1001000000478/index.html",
+    "license": "下諏訪町ホームページから発信するコンテンツ（テキスト、画像、PDF、そのほかのデータ）の著作権は下諏訪町に帰属します。また、一部の画像などの著作権は原著作者が所有しています。本町の事前の許可なく、無断で使用・転載・二次利用することはできません。",
+    "target": "page"
+  },
+  "/sources/shimosuwa-yosan-r3/yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimosuwa.lg.jp/www/contents/1001000000478/index.html",
+    "license": "下諏訪町ホームページから発信するコンテンツ（テキスト、画像、PDF、そのほかのデータ）の著作権は下諏訪町に帰属します。また、一部の画像などの著作権は原著作者が所有しています。本町の事前の許可なく、無断で使用・転載・二次利用することはできません。",
+    "target": "page"
+  },
+  "/sources/fukagawa-yosan-gaiyou-r8/gm9h2g000000bpau.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.fukagawa.lg.jp/cms/section/zeimuzaisei/uo2pli0000013mhl-att/gm9h2g000000bpau.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、深川市の許可を得ずに無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/fukagawa-yosan-gaiyou-r7/aajrae0000002ql0.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.fukagawa.lg.jp/cms/section/zeimuzaisei/uo2pli0000013mhl-att/aajrae0000002ql0.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、深川市の許可を得ずに無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/fukagawa-yosan-gaiyou-r6/l1rart0000001ojb.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.fukagawa.lg.jp/cms/section/zeimuzaisei/uo2pli0000013mhl-att/l1rart0000001ojb.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、深川市の許可を得ずに無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/fukagawa-yosan-gaiyou-r5/m4vuo20000000h7j.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.fukagawa.lg.jp/cms/section/zeimuzaisei/uo2pli0000013mhl-att/m4vuo20000000h7j.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、深川市の許可を得ずに無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/fukagawa-yosan-gaiyou-r4/ocum9k0000002e01.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.fukagawa.lg.jp/cms/section/zeimuzaisei/uo2pli0000013mhl-att/ocum9k0000002e01.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、深川市の許可を得ずに無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/fukagawa-yosan-gaiyou-r3/ru8gdn0000000etk.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.fukagawa.lg.jp/cms/section/zeimuzaisei/uo2pli0000013mhl-att/ru8gdn0000000etk.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、深川市の許可を得ずに無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/fukagawa-yosan-gaiyou-r2/gm9h2g000000lqxf.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240111/20240110130121id_/https://www.city.fukagawa.lg.jp/cms/section/zeimuzaisei/uo2pli0000013mhl-att/gm9h2g000000lqxf.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、深川市の許可を得ずに無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/rumoi-yosansho-r8/000079893.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-rumoi.jp/zaimu/page12_1_00071.html",
+    "license": "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/rumoi-yosansho-r7/000076747.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-rumoi.jp/zaimu/page12_1_00068.html",
+    "license": "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/rumoi-yosansho-r6/000072058.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-rumoi.jp/zaimu/page12_1_00054.html",
+    "license": "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/rumoi-yosansho-r5/000072254.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-rumoi.jp/zaimu/page12_1_00044.html",
+    "license": "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/rumoi-yosansho-r4/000068262.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-rumoi.jp/zaimu/page12_1_00031.html",
+    "license": "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/rumoi-yosansho-r3/000061719.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-rumoi.jp/zaimu/page12_1_00023.html",
+    "license": "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/rumoi-yosansho-r2/000053894.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-rumoi.jp/zaimu/page12_1_00019.html",
+    "license": "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/aizumisato-yosansho-r8/01_R8ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aizumisato.fukushima.jp/material/files/group/3/01_R8ippan.pdf",
+    "license": "本サイトに掲載されている文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として会津美里町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、会津美里町の許可なく本サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/aizumisato-yosansho-r7/1R7ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20250409/20250408201544id_/https://www.town.aizumisato.fukushima.jp/material/files/group/3/1R7ippan.pdf",
+    "license": "本サイトに掲載されている文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として会津美里町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、会津美里町の許可なく本サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/aizumisato-yosansho-r6/6ippannkaikei.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240412/20240411171146id_/https://www.town.aizumisato.fukushima.jp/material/files/group/3/6ippannkaikei.pdf",
+    "license": "本サイトに掲載されている文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として会津美里町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、会津美里町の許可なく本サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/kushirocho-yosan-gaiyo-r8/01.pdf": {
+    "mode": "origin",
+    "href": "http://www.town.kushiro.lg.jp/information/20401/00031/264626040216.html",
+    "license": "釧路町ホームページに掲載された写真や音楽、映像、文章、サイトのデザインも含め、すべての情報は釧路町もしくは原著作者が所有しています。ホームページに掲載されている記事・写真等の「私的使用のための複製」や「引用」など法律で定められた場合を除き、複製・転用等をすることはできません。",
+    "target": "page"
+  },
+  "/sources/kushirocho-yosan-gaiyo-r7/01.pdf": {
+    "mode": "origin",
+    "href": "http://www.town.kushiro.lg.jp/information/20401/00031/252427190214.html",
+    "license": "釧路町ホームページに掲載された写真や音楽、映像、文章、サイトのデザインも含め、すべての情報は釧路町もしくは原著作者が所有しています。ホームページに掲載されている記事・写真等の「私的使用のための複製」や「引用」など法律で定められた場合を除き、複製・転用等をすることはできません。",
+    "target": "page"
+  },
+  "/sources/kushirocho-yosan-gaiyo-r4/01.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220408084115/http://www.town.kushiro.lg.jp/information/20401/00031/222507370415.html",
+    "license": "釧路町ホームページに掲載された写真や音楽、映像、文章、サイトのデザインも含め、すべての情報は釧路町もしくは原著作者が所有しています。ホームページに掲載されている記事・写真等の「私的使用のための複製」や「引用」など法律で定められた場合を除き、複製・転用等をすることはできません。",
+    "target": "page"
+  },
+  "/sources/kushirocho-yosan-gaiyo-r3/01.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20210421192821/http://www.town.kushiro.lg.jp/information/20401/00031/214805510411.html",
+    "license": "釧路町ホームページに掲載された写真や音楽、映像、文章、サイトのデザインも含め、すべての情報は釧路町もしくは原著作者が所有しています。ホームページに掲載されている記事・写真等の「私的使用のための複製」や「引用」など法律で定められた場合を除き、複製・転用等をすることはできません。",
+    "target": "page"
+  },
+  "/sources/kushirocho-yosan-gaiyo-r2/01.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20200630110934/http://www.town.kushiro.lg.jp/information/20401/00031/202729040611.html",
+    "license": "釧路町ホームページに掲載された写真や音楽、映像、文章、サイトのデザインも含め、すべての情報は釧路町もしくは原著作者が所有しています。ホームページに掲載されている記事・写真等の「私的使用のための複製」や「引用」など法律で定められた場合を除き、複製・転用等をすることはできません。",
+    "target": "page"
+  },
   "/sources/saikai-yosan-gaiyou-r8/R8-tousyo_gaiyou.pdf": {
     "mode": "origin",
     "href": "https://www.city.saikai.nagasaki.jp/material/files/group/3/R8-tousyo_gaiyou.pdf",
