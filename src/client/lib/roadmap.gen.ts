@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 910,
+  "budgetCount": 918,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6403,
-  "fileCount": 9102,
-  "archivedCount": 4879,
+  "sourceCount": 6445,
+  "fileCount": 9144,
+  "archivedCount": 4890,
   "licenseOpen": 151,
-  "licensePermission": 6155,
+  "licensePermission": 6197,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1757,6 +1757,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "入善町",
+      "code": "163422",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "七尾市",
       "code": "172022",
       "years": 7,
@@ -1771,6 +1777,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "加賀市",
       "code": "172065",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "羽咋市",
+      "code": "172073",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1963,6 +1975,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "山県市",
       "code": "212156",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "飛騨市",
+      "code": "212172",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3557,6 +3575,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "輪島市",
+      "code": "172049",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "かほく市",
       "code": "172090",
       "years": 6,
@@ -3571,6 +3595,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "大野市",
       "code": "182052",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "勝山市",
+      "code": "182061",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -3597,6 +3627,12 @@ export const ROADMAP_PROGRESS = {
       "code": "212164",
       "years": 6,
       "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "大野町",
+      "code": "214035",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
     },
     {
       "name": "伊豆市",
@@ -4957,6 +4993,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "あわら市",
       "code": "182087",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "越前町",
+      "code": "184233",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
