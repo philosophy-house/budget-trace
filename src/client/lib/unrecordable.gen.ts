@@ -251,6 +251,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "113417": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度",
+        "reason": "この年度の予算の概要・予算書は紙をスキャンした画像で、文字の情報が入っていない。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の予算の資料が町のウェブサイトに見当たらない（掲載は令和3年度から）。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "114421": {
     "budget": [
       {
@@ -961,6 +975,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "193844": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度のページに予算書も款別の資料も載っていない（総額の表と事業の概要、性質別の表だけ）。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "202037": {
     "budget": [
       {
@@ -990,6 +1013,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和4年度",
         "reason": "予算のあらましも予算書も紙をスキャンした画像で、文字の情報が入っていない。",
         "checkedOn": "2026-11-26"
+      }
+    ]
+  },
+  "202134": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度・令和3年度・令和2年度",
+        "reason": "この年度の予算書が市のウェブサイトに見当たらない。代わりの「当初予算の概要」は、歳出を議決された款とは違う区分（労働費を商工費・教育費から切り出したもの）で示している。",
+        "checkedOn": "2026-12-03"
       }
     ]
   },
@@ -1023,6 +1055,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和4年度・令和3年度・令和2年度",
         "reason": "予算説明資料と当初予算の概要が紙をスキャンした画像のPDFで、文字として取り出せない。予算書は年度のページに掲載が無い。",
         "checkedOn": "2026-10-01"
+      }
+    ]
+  },
+  "203211": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度",
+        "reason": "この年度の予算書は紙をスキャンした画像で、文字の情報が入っていない。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "この年度の予算書が町のウェブサイトに見当たらない。代わりの「予算のあらまし」には款ごとの表が無い。令和5年度の当初予算は会計ごとの総額だけが公表されている（あらましの令和5年度の額は6月の肉付け後のもの）。",
+        "checkedOn": "2026-12-03"
       }
     ]
   },
@@ -3144,6 +3190,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "085219": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の予算書は文字の情報が壊れていて、金額を1つも読み取れない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "085464": {
     "budget": [
       {
@@ -3518,6 +3573,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和5年度",
         "reason": "予算の概要の表は画像で、予算書の総括は読めるが、こちらの抽出処理が見開きの表の一部の行に対応していない。",
         "checkedOn": "2026-11-26"
+      }
+    ]
+  },
+  "093424": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度",
+        "reason": "この年度の予算書は紙をスキャンした画像で、文字の情報が入っていない。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和3年度・令和2年度",
+        "reason": "この年度の予算書が町のウェブサイトに見当たらない（予算書の一覧は令和4年度から）。",
+        "checkedOn": "2026-12-03"
       }
     ]
   },
