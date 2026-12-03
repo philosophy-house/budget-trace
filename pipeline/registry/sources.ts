@@ -1191,6 +1191,14 @@ const UCHINADA_LICENSE =
 const OGUCHI_LICENSE =
   "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。";
 // ---- 第124巡のライセンス原文ここまで ----
+// ---- 第133巡（2026-12-03・docs/data-sources.md §13-151）のライセンス原文 ----
+// 神戸町（岐阜）は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ ⇒ license-no-grant.ts で要許可
+const GODO_LICENSE = "Copyright © GODO TOWN All Rights Reserved.";
+const KAMIICHI_LICENSE =
+  "上市町ホームページに掲載されている個々の情報(文字、写真、イラストなど)の著作権は、上市町にあります。掲載されている画像、文章等に関する著作権は、特別の断りがない限り上市町に帰属します。無断で転載することを禁じます。なお、ホームページの内容を転載・掲載する場合は、私的使用のための複製や引用等著作権法上認められた行為として、出所を明示することにより、複製・引用・転載できます。ただし、利用する場合は上市町ホームページ管理担当（上市町役場企画課）までその旨を届け出てください。";
+const IBIGAWA_LICENSE =
+  "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。";
+// ---- 第133巡のライセンス原文ここまで ----
 const TAKIKAWA_LICENSE =
   "当ホームページ上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として滝川市に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。当ホームページ上の文書・画像等の無断使用・転載を禁止します。もし、これらの文書等について転載等を希望される場合は、あらかじめご相談ください。";
 const WATARI_LICENSE =
@@ -66754,6 +66762,118 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第125巡ここまで ----
+  // ---- 第133巡（2026-12-03・docs/data-sources.md §13-151） ----
+  // 神戸町（岐阜県安八郡・ごうどちょう・団体コード 213811 ＝ 総務省 R6.json から実引き。神戸市ではない）。「当初予算の概要」の款別表。千円。歳入21款・歳出12款。
+  //   ページは R8〜R4・R2 が歳入 p.3／歳出 p.7、R3 だけ歳出 p.6（特徴欄が1ページ短い）。各ページに表が2つ（歳入＝款別＋町税の内訳、歳出＝目的別＋性質別）。
+  //   2つ目の表は合計行「合　　計」で切れるので混ざらない。
+  //   ⚠ 歳入の列見出し「款　別」が単独行で款1 に付き「款別町税」になる（Σ差0 のまま）⇒ revenueHeaderExtra。
+  //   列は [当年度, 構成比, 増減額, 増減率, 前年度, 構成比] ⇒ amountIntIndex 0・prevIntIndex 2（指定しないと前年度に増減額を読む）。
+  //   R2 の法人事業税交付金は皆増で前年度の欄が「―」⇒ dashAsZero（全年度に付けて差0）。
+  //   前年度列は当初（列見出し「令和N年度当初」。R8→R2 の全款で前年度資料の当年度列と一致）。原典に「骨格」「肉付」0件。R8 は町長選の年だが骨格の記述は無い。
+  //   R4〜R2 は現行サイトで 404 ⇒ WARP の写し。ファイル名は `politics/pdf/09_01-{yy}.pdf`。
+  // ライセンス: 町サイトに著作権・利用条件・リンクの条項が見つからない（フッターだけ・確認日 2026-12-03）⇒ license-no-grant.ts。
+  //   岐阜県オープンデータカタログの神戸町に予算・財政のデータは無い。リンク条項が無いので `noDeepLink` は立てない。
+  ...([
+    ["R8", "https://www.town.godo.gifu.jp/politics/pdf/09_01-08.pdf", 7],
+    ["R7", "https://www.town.godo.gifu.jp/politics/pdf/09_01-07.pdf", 7],
+    ["R6", "https://www.town.godo.gifu.jp/politics/pdf/09_01-06.pdf", 7],
+    ["R5", "https://www.town.godo.gifu.jp/politics/pdf/09_01-05.pdf", 7],
+    ["R4", "https://warp.ndl.go.jp/20260207/20260207151910id_/https://www.town.godo.gifu.jp/politics/pdf/09_01-04.pdf", 7],
+    ["R3", "https://warp.ndl.go.jp/20250207/20250207205535id_/https://www.town.godo.gifu.jp/politics/pdf/09_01-03.pdf", 6],
+    ["R2", "https://warp.ndl.go.jp/20240207/20240207033410id_/https://www.town.godo.gifu.jp/politics/pdf/09_01-02.pdf", 7],
+  ] as const).map(([fy, url, ep]) => ({
+    id: `godo-gaiyo-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 神戸町当初予算の概要（一般会計 款別予算の内訳・目的別予算の内訳）`,
+    publisher: "神戸町",
+    url,
+    landingPage: ["R4", "R3", "R2"].includes(fy)
+      ? "https://warp.ndl.go.jp/20220809/20220809035218/https://www.town.godo.gifu.jp/politics/politics09.html"
+      : "https://www.town.godo.gifu.jp/politics/politics09.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "神戸町（一般会計・団体コード213811）",
+    license: GODO_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 3, expenditurePage: ep,
+      revenueHeading: "款別予算の内訳", expenditureHeading: "目的別予算の内訳",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      revenueHeaderExtra: "^款別$",
+      amountIntIndex: 0, prevIntIndex: 2,
+      dashAsZero: true,
+    },
+  } satisfies SourceEntry)),
+  // 上市町（富山県中新川郡・団体コード 163228 ＝ 総務省 R6.json から実引き）。「令和N年度 上市町予算（案）」（資料１）の物理 p.3
+  //   「一般会計歳入歳出予算（案）」に歳入・歳出が縦に並ぶ ⇒ samePage。千円。歳入21款・歳出13款。合計ラベルは両側とも「合計」
+  //   （「歳入合計」にすると samePage が同じラベルの行を2つ探して throw）。歳出の右に財源内訳の列があるが款名に混ざらない（実測）。
+  //   R2 の歳入に番号なしの廃止款「自動車取得税交付金」0／18,100（原典の皆減）。
+  //   前年度列は当初（R8→R2 の6組で全款が前年度資料の当年度列と一致）。「骨格」「肉付」「修正」は全年度0件。
+  //   R4〜R2 は現行サイトで 404 ⇒ WARP（2023-05-10 の 1973.html の捕捉）。R5 の旧 3256.pdf と現 4446.pdf は sha256 同一。
+  // ライセンス: 「著作権・免責事項」（/page/2042.html・確認日 2026-12-03）＝「無断で転載することを禁じます」で要許可。
+  //   オープンデータ利用規約（CC BY 4.0・/page/1805.html）は「上市町オープンデータページ」の掲載情報に限り、カタログに予算・財政は無い ⇒ 及ばない。
+  //   リンク（/page/2040.html）「トップページ以外へのリンクは原則として禁止しています。」＝§11h 第2群 ⇒ `noDeepLink`。
+  ...([
+    ["R8", "https://www.town.kamiichi.toyama.jp/uploaded/attachment/7661.pdf", "https://www.town.kamiichi.toyama.jp/page/1973.html"],
+    ["R7", "https://www.town.kamiichi.toyama.jp/uploaded/attachment/6466.pdf", "https://www.town.kamiichi.toyama.jp/page/1973.html"],
+    ["R6", "https://www.town.kamiichi.toyama.jp/uploaded/attachment/5899.pdf", "https://www.town.kamiichi.toyama.jp/page/1973.html"],
+    ["R5", "https://www.town.kamiichi.toyama.jp/uploaded/attachment/4446.pdf", "https://www.town.kamiichi.toyama.jp/page/1973.html"],
+    ["R4", "https://warp.ndl.go.jp/20230510/20230510031348id_/https://www.town.kamiichi.toyama.jp/uploaded/attachment/2708.pdf",
+      "https://warp.ndl.go.jp/20230510/20230510031348/https://www.town.kamiichi.toyama.jp/page/1973.html"],
+    ["R3", "https://warp.ndl.go.jp/20230510/20230510031348id_/https://www.town.kamiichi.toyama.jp/uploaded/attachment/2718.pdf",
+      "https://warp.ndl.go.jp/20230510/20230510031348/https://www.town.kamiichi.toyama.jp/page/1973.html"],
+    ["R2", "https://warp.ndl.go.jp/20230510/20230510031348id_/https://www.town.kamiichi.toyama.jp/uploaded/attachment/2728.pdf",
+      "https://warp.ndl.go.jp/20230510/20230510031348/https://www.town.kamiichi.toyama.jp/page/1973.html"],
+  ] as const).map(([fy, url, landing]) => ({
+    id: `kamiichi-yosan-gaiyo-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 上市町予算（案）（一般会計歳入歳出予算（案））`,
+    publisher: "上市町",
+    url,
+    landingPage: landing,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "上市町（一般会計・団体コード163228）",
+    license: KAMIICHI_LICENSE,
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 3, samePage: true,
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+    },
+  } satisfies SourceEntry)),
+  // 揖斐川町（岐阜県・団体コード 214019 ＝ 総務省 R6.json から実引き）。一般会計予算書の「歳入歳出予算事項別明細書 １ 総括」。千円。
+  //   歳入22款・歳出12款（R3 は番号なしの皆減「諸支出金」0／11,110 を含め13款）。R8〜R3 とも物理 p.14〜15 が歳入、p.16 が歳出。
+  //   歳入の合計行は組版が崩れて「歳 入 歳／合 計 入 合 計」の2行 ⇒ 合計ラベル「合計」。歳出の財源内訳の列は款名に混ざらない（実測）。
+  //   前年度列は当初（R8→R3 の全款が前年度資料の当年度列と一致）。予算書に「骨格」0件。「修正」は委託料の名称だけ。
+  //   ⚠ R2 以前は町サイトの年度一覧（/site/yosan/）に無い ⇒ unrecordable.ts。
+  // ライセンス: 「著作権・免責事項」（/site/userguide/5648.html・確認日 2026-12-03）＝「許可なく無断で複製・転用することはできません」で要許可。
+  //   岐阜県オープンデータカタログの揖斐川町に予算・財政のデータは無い。
+  //   リンク（/site/userguide/5647.html）「原則として自由ですが、リンクされた場合は…お知らせください」＝事後連絡の依頼だけ ⇒ `noDeepLink` は立てない。
+  ...([
+    ["R8", "6573", "5397"],
+    ["R7", "6069", "2278"],
+    ["R6", "5721", "2164"],
+    ["R5", "5486", "2090"],
+    ["R4", "5213", "2004"],
+    ["R3", "4952", "1948"],
+  ] as const).map(([fy, att, page]) => ({
+    id: `ibigawa-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 揖斐川町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "揖斐川町",
+    url: `https://www.town.ibigawa.lg.jp/uploaded/attachment/${att}.pdf`,
+    landingPage: `https://www.town.ibigawa.lg.jp/site/yosan/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "揖斐川町（一般会計・団体コード214019）",
+    license: IBIGAWA_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: 14, to: 15 }, expenditurePage: 16,
+      revenueHeading: "１ 総括", expenditureHeading: "歳出【総",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "歳出合計",
+    },
+  } satisfies SourceEntry)),
+  // ---- 第133巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
