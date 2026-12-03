@@ -5064,14 +5064,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.minakami.gunma.jp/politics/07zaisei/kessan/2026-0318-0953-27.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
   },
-  {
-    // みなかみ町（104493）R2。予算書の総括は他の年度と同じ型だが、廃止款の行が「()   自動車取得税交付金」で、空の括弧が款名に残る（Σ差0 のまま）。
-    code: "104493", name: "みなかみ町", dataset: "budget", fiscalYears: ["R2"],
-    categories: ["parser-unsupported"],
-    reason: "資料は他の年度と同じ形だが、廃止された款の行に付いた空の括弧を、こちらの抽出処理が取り除けず款の名前に残ってしまう。",
-    url: "https://www.town.minakami.gunma.jp/politics/07zaisei/kessan/2020-0225-0925-72.html",
-    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
-  },
+
   {
     // 森町（静岡・224618）R6・R5。R8・R7 は当初予算（案）概要で収録済み。R6・R5 の概要と説明書は、字がベクタの線に変換されていて文字層が無い（画像も無い）。
     code: "224618", name: "森町", dataset: "budget", fiscalYears: ["R6", "R5"],

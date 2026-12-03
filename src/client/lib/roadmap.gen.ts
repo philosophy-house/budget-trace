@@ -18,11 +18,11 @@ export const ROADMAP_PROGRESS = {
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6496,
-  "fileCount": 9201,
+  "sourceCount": 6497,
+  "fileCount": 9202,
   "archivedCount": 4900,
   "licenseOpen": 151,
-  "licensePermission": 6248,
+  "licensePermission": 6249,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3413,6 +3413,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "みなかみ町",
+      "code": "104493",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
+    },
+    {
       "name": "羽生市",
       "code": "112160",
       "years": 6,
@@ -4137,12 +4143,6 @@ export const ROADMAP_PROGRESS = {
       "code": "092118",
       "years": 5,
       "range": "R4〜R8（5年度）"
-    },
-    {
-      "name": "みなかみ町",
-      "code": "104493",
-      "years": 5,
-      "range": "R3〜R7（5年度）"
     },
     {
       "name": "大泉町",
