@@ -4227,6 +4227,49 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `hachimantai-yosansho-${fy}`, muniCode: "032140", muniName: "八幡平市", prefName: "岩手県", isPref: false,
     })),
     // ---- 第122巡ここまで ----
+    // ---- 第127巡（2026-12-03・§13-145） ----
+    // 美里町（宮城）は R2 の資料が見つからない
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `misato-miyagi-yosan-hensei-${fy}`, muniCode: "045055", muniName: "美里町", prefName: "宮城県", isPref: false,
+    })),
+    // 根室市は R3・R2 が Wayback の写し
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nemuro-yosan-gaiyou-${fy}`, muniCode: "012238", muniName: "根室市", prefName: "北海道", isPref: false,
+    })),
+    // 中標津町は議会概要の款別表・R6 以前はスキャン
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `nakashibetsu-gikaigaiyou-${fy}`, muniCode: "016926", muniName: "中標津町", prefName: "北海道", isPref: false,
+    })),
+    // にかほ市は R5 以前の予算書がウェブに無い
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `nikaho-yosansho-${fy}`, muniCode: "052141", muniName: "にかほ市", prefName: "秋田県", isPref: false,
+    })),
+    // 高畠町は R8・R7 が予算書、R6・R4・R3 が予算案の概要（R5 は化け・R2 は款と項が混ざる）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `takahata-yosansho-${fy}`, muniCode: "063819", muniName: "高畠町", prefName: "山形県", isPref: false,
+    })),
+    ...(["r6", "r4", "r3"] as const).map((fy) => ({
+      srcId: `takahata-yosan-gaiyo-${fy}`, muniCode: "063819", muniName: "高畠町", prefName: "山形県", isPref: false,
+    })),
+    // 加美町（宮城）は R5 以前の予算がウェブに無い
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `kami-miyagi-yosansho-${fy}`, muniCode: "044458", muniName: "加美町", prefName: "宮城県", isPref: false,
+    })),
+    // 西郷村は R8・R2 がテキスト層なし（R7 が最新年度）
+    ...(["r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `nishigo-yosansho-${fy}`, muniCode: "074616", muniName: "西郷村", prefName: "福島県", isPref: false,
+    })),
+    {
+      srcId: "mombetsu-yosan-setsumeisho-r8", muniCode: "012190", muniName: "紋別市", prefName: "北海道", isPref: false,
+    },
+    // 新ひだか町は R8＝予算書・R7〜R3＝予算説明資料（R4・R8 は選挙前の義務的経費中心の予算 ⇒ R5 は6月補正後の前年度列）
+    {
+      srcId: "shinhidaka-yosansho-r8", muniCode: "016101", muniName: "新ひだか町", prefName: "北海道", isPref: false,
+    },
+    ...(["r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `shinhidaka-yosan-setsumei-${fy}`, muniCode: "016101", muniName: "新ひだか町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第127巡ここまで ----
     // ---- 第112巡（2026-11-26・§13-129） ----
     // 播磨町は R8〜R5 が予算概要・R4〜R2 が歳入・歳出別ファイルの款別集計表
     ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
