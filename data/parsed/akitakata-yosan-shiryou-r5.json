@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "akitakata-yosan-shiryou-r5",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T07:11:55.568Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R5",
+  "account": "一般会計",
+  "revenueTotal": 20032862,
+  "expenditureTotal": 20032862,
+  "prevRevenueTotal": 19808862,
+  "prevExpenditureTotal": 19808862,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "市税",
+      "amount": 3666859,
+      "prevAmount": 3455617,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 237805,
+      "prevAmount": 237702,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 1412,
+      "prevAmount": 3266,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 20911,
+      "prevAmount": 12895,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 12441,
+      "prevAmount": 17416,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 72843,
+      "prevAmount": 54047,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 682753,
+      "prevAmount": 608211,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 26145,
+      "prevAmount": 24497,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 28105,
+      "prevAmount": 30783,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 17525,
+      "prevAmount": 19374,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 8058134,
+      "prevAmount": 8292479,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2774,
+      "prevAmount": 3189,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 171175,
+      "prevAmount": 108174,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 284212,
+      "prevAmount": 282043,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 1724315,
+      "prevAmount": 1785706,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 1684536,
+      "prevAmount": 2184770,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 44759,
+      "prevAmount": 47623,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 330001,
+      "prevAmount": 310001,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 1575067,
+      "prevAmount": 979200,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 177890,
+      "prevAmount": 149869,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "市債",
+      "amount": 1203200,
+      "prevAmount": 1192000,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 171401,
+      "prevAmount": 169004,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 3775231,
+      "prevAmount": 3044100,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 5682329,
+      "prevAmount": 5781811,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 1649263,
+      "prevAmount": 1525263,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 1218931,
+      "prevAmount": 1285979,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 541752,
+      "prevAmount": 254743,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1368911,
+      "prevAmount": 1359207,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 1044127,
+      "prevAmount": 683118,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1599173,
+      "prevAmount": 1613621,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 246004,
+      "prevAmount": 1135578,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 2705739,
+      "prevAmount": 2926437,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 30000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "r5tousho-yosan-shiryou-_rei-wa-5nendo-aki-takadashi-ippankaikei-yosan-ni-taisuru-shuuseian-oyobi-shuuseian-wo-nozoku-genan-kaketsugo.pdf",
+        "page": 14
+      }
+    }
+  ]
+}

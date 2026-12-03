@@ -1,0 +1,403 @@
+{
+  "docType": "budget-book",
+  "sourceId": "akitakata-yosan-shiryou-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-03T07:11:58.410Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 19220000,
+  "expenditureTotal": 19220000,
+  "prevRevenueTotal": 19398210,
+  "prevExpenditureTotal": 19398210,
+  "prevBasis": "補正後",
+  "prevNote": "前年度（令和2年度）の当初予算は骨格予算です（「令和2年度安芸高田市一般会計当初予算資料」に「令和2年度当初予算については、4月に市長選挙が予定されていることもあり、政策的な経費を外したいわゆる「骨格予算」を編成する。」とあります）。ここでの前年度額は、原典の列見出し「令和2年度（骨格予算＋肉付け予算）」のとおり骨格予算と肉付け予算を合わせた額（193億9,821万円）で、骨格予算の当初額（184億8,300万円）ではありません。",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "市税",
+      "amount": 3274026,
+      "prevAmount": 3446357,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 227566,
+      "prevAmount": 239564,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 3032,
+      "prevAmount": 3270,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 12773,
+      "prevAmount": 13341,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 12255,
+      "prevAmount": 6716,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 33183,
+      "prevAmount": 20002,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 646403,
+      "prevAmount": 671810,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 24768,
+      "prevAmount": 25622,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 28434,
+      "prevAmount": 28581,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 27607,
+      "prevAmount": 24094,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 8299363,
+      "prevAmount": 8419340,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2794,
+      "prevAmount": 3090,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 92624,
+      "prevAmount": 122153,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 296841,
+      "prevAmount": 299647,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 1996421,
+      "prevAmount": 1791750,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 1549647,
+      "prevAmount": 1643841,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 51696,
+      "prevAmount": 51641,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 200001,
+      "prevAmount": 319861,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 727819,
+      "prevAmount": 593603,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 166547,
+      "prevAmount": 171027,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "市債",
+      "amount": 1536200,
+      "prevAmount": 1492900,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 172084,
+      "prevAmount": 187094,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 2946389,
+      "prevAmount": 2972525,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 5939936,
+      "prevAmount": 5988956,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 1695340,
+      "prevAmount": 1428266,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 1306629,
+      "prevAmount": 1455985,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 244643,
+      "prevAmount": 322745,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1523627,
+      "prevAmount": 1623515,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 759696,
+      "prevAmount": 683033,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1460052,
+      "prevAmount": 1414938,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 58082,
+      "prevAmount": 178112,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 3083521,
+      "prevAmount": 3113040,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 30000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "rei-wa-3nendo-tousho-yosan-shiryou.pdf",
+        "page": 13
+      }
+    }
+  ]
+}
