@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 825,
+  "budgetCount": 831,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-03",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 5935,
-  "fileCount": 8630,
+  "sourceCount": 5959,
+  "fileCount": 8654,
   "archivedCount": 4605,
   "licenseOpen": 150,
-  "licensePermission": 5688,
+  "licensePermission": 5712,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2483,6 +2483,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "竹原市",
+      "code": "342033",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "三原市",
       "code": "342041",
       "years": 7,
@@ -2557,6 +2563,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "美馬市",
       "code": "362077",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "北島町",
+      "code": "364029",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4163,6 +4175,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（4年度）"
     },
     {
+      "name": "大竹市",
+      "code": "342114",
+      "years": 4,
+      "range": "R4〜R8（4年度）"
+    },
+    {
       "name": "宇部市",
       "code": "352021",
       "years": 4,
@@ -4339,6 +4357,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "高梁市",
       "code": "332097",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "美作市",
+      "code": "332151",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },
@@ -4549,6 +4573,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "長門市",
       "code": "352110",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "香美市",
+      "code": "392120",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
