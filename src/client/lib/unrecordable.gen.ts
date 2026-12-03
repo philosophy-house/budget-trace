@@ -2989,6 +2989,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "032140": {
+    "budget": [
+      {
+        "fyLabel": "令和3年度",
+        "reason": "当初予算書は市のサイトから消えていて、インターネット上に残る写しは途中で切れていて開けない。国立国会図書館の保存（WARP）は館内でしか見られない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "032166": {
     "budget": [
       {
@@ -3077,6 +3086,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和3年度・令和2年度",
         "reason": "当初予算の概要と予算書が、どちらも紙をスキャンした画像だけの PDF で、款ごとの表を文字として取り出せない。",
         "checkedOn": "2026-10-22"
+      }
+    ]
+  },
+  "043214": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "当初予算書の款別の表（歳入歳出予算事項別明細書の総括）は掲載されているが、どの年度も文字が図形として書き出されていて、文字の情報が入っていない。",
+        "checkedOn": "2026-12-03"
       }
     ]
   },
@@ -3170,6 +3188,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "062090": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度・令和3年度",
+        "reason": "当初予算の款別の資料が、市の予算のページにも国立国会図書館の保存（WARP）にも見つからない。広報の予算特集は円グラフで、款別の前年度の額が無い。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
   "062103": {
     "budget": [
       {
@@ -3226,6 +3253,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       {
         "fyLabel": "令和2年度",
         "reason": "この年度の予算書・事項別明細書が、市のウェブサイトにも Internet Archive の保存記録にも見当たらない（国立国会図書館の WARP は未確認）。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "052159": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度",
+        "reason": "当初予算書の款別の表（総括）のページは、文字が図形として書き出されていて、文字の情報が入っていない。当初予算案の概要は歳出が性質別の表だけで、款別の表が無い。",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "fyLabel": "令和2年度",
+        "reason": "当初予算書がウェブに残っていない。当初予算の概要は歳出が性質別の表だけで、款別の表が無い。",
         "checkedOn": "2026-12-03"
       }
     ]
@@ -3480,6 +3521,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "checkedOn": "2026-10-28"
       }
     ]
+  },
+  "016438": {
+    "budget": [
+      {
+        "fyLabel": "令和5年度・令和2年度",
+        "reason": "款別の予算額の資料がウェブに残っておらず、予算書の款別の表（総括）の歳入のページは文字が図形として書き出されていて、文字の情報が入っていない。",
+        "checkedOn": "2026-12-03"
+      }
+    ]
   }
 };
 
@@ -3601,6 +3651,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "042161": [
+    "budget"
+  ],
+  "043214": [
     "budget"
   ],
   "043231": [

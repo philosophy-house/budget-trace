@@ -830,6 +830,12 @@ const MAKUBETSU_LICENSE =
 // 仙北市: サイトポリシー（/policy.html・確認日 2026-12-03）の「著作権について」。オープンデータは1件（地域年齢別人口）で予算0件。
 const SEMBOKU_LICENSE =
   "「仙北市ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「仙北市ウェブサイト」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。";
+// 長井市: 「著作権について」（/event_shisei/koho_kocho/1/3064.html・確認日 2026-12-03＝WARP 2026-10-16 の写しで確認）。商標の一文は除いた。
+const NAGAI_LICENSE =
+  "長井市公式ホームページ([http://www.city.nagai.yamagata.jp/]、以下「当ホームページ」という。)に掲載している文章、写真、イラスト、画像等の著作権は、当市またはコンテンツ提供者の方にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。";
+// 八幡平市: 「免責事項・著作権・リンク」（/soshiki/kizai/1961.html・確認日 2026-12-03）の著作権の項。市のオープンデータのページは無い。
+const HACHIMANTAI_LICENSE =
+  "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。";
 // ---- 第122巡のライセンス原文ここまで ----
 // ---- 第109巡（2026-11-12・docs/data-sources.md §13-125）のライセンス原文 ----
 const MIYAMA_LICENSE =
@@ -37635,6 +37641,71 @@ export const SOURCES: SourceEntry[] = [
       revenuePage: rp, expenditurePage: rp + 1,
       revenueHeading: "総括", expenditureHeading: "(歳出)",
     },
+  } satisfies SourceEntry)),
+  // 長井市（山形県・団体コード 062090 ＝ 総務省 R6.json から実引き）。「長井市一般会計予算」の概要（19p・Excel から出力・テキスト層あり）。
+  //   p.3「１ 総括」の歳入・p.4 の歳出（財源内訳つき）。千円。歳入21款（R2 は廃止款「自動車取得税交付金 0 / 23,400」を含め22）・歳出13款。p.2 は特別会計を含む総額なので使わない。
+  //   ⚠ 左余白の印字ノンブル（p.3「2」・p.4「3」）が款行の頭に融合して行が落ちる（R2 の地方交付税・全年度の歳出款6。Σ が割れる）⇒ CropX。
+  //   ⚠ HeaderExtra が無いと款1 が「総括市税」「一般財源議会費」になる（Σ差0）。
+  //   一覧（/event_shisei/gyoseiunei/2/3/index.html）は H23〜H29・H31・R5・R6・R8 だけ。R7 は年度ページ・PDF とも現行で 404 ⇒ WARP の写し（2025-04-08 と 2026-01-09 の写しは MD5 一致）。
+  //   R2 は PDF だけが生きていて年度ページが無い。R4・R3 は一覧（現行・WARP 2018〜2026）にも無く、ファイル名も見つからない ⇒ unrecordable.ts。
+  // 前年度列は当初（R8↔R7↔R6↔R5 で全款一致。R2 の前年度列は H31 資料の当年度と一致。R5 の前年度＝R4 当初 18,000,000 は広報ながい R4.4.1号の「180億円」と一致）。
+  //   骨格予算なし（市長選は11月。PDF に「骨格」「肉付」「修正」「暫定予算」0件）。年度ページの文面は R8〜R5 とも「可決」。
+  // ライセンス: 「無断で転載することはできません」で要許可。リンク（2792.html）は「当市の許可を得る必要はありません(リンクフリー)」⇒ `noDeepLink` なし。
+  ...([
+    ["R8", "https://www.city.nagai.yamagata.jp/material/files/group/5/R8_ippanyosan_gaiyou.pdf", "https://www.city.nagai.yamagata.jp/event_shisei/gyoseiunei/2/3/16014.html"],
+    ["R7", "https://warp.ndl.go.jp/20260110/20260109120511/https://www.city.nagai.yamagata.jp/material/files/group/5/R7_toushoyosan.pdf", "https://warp.ndl.go.jp/20260110/20260109091836/https://www.city.nagai.yamagata.jp/event_shisei/gyoseiunei/2/3/14736.html"],
+    ["R6", "https://www.city.nagai.yamagata.jp/material/files/group/5/234567891011.pdf", "https://www.city.nagai.yamagata.jp/event_shisei/gyoseiunei/2/3/13666.html"],
+    ["R5", "https://www.city.nagai.yamagata.jp/material/files/group/5/R5ippannkaikeitousyoyosan.pdf", "https://www.city.nagai.yamagata.jp/event_shisei/gyoseiunei/2/3/12177.html"],
+    ["R2", "https://www.city.nagai.yamagata.jp/material/files/group/5/R2matomeyosansiryou.pdf", "https://www.city.nagai.yamagata.jp/event_shisei/gyoseiunei/2/3/index.html"],
+  ] as const).map(([fy, url, landing]) => ({
+    id: `nagai-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 長井市一般会計予算（総括）`,
+    publisher: "長井市",
+    url,
+    landingPage: landing,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "長井市（一般会計・団体コード062090）",
+    license: NAGAI_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 4,
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueHeaderExtra: "総括", expenditureHeaderExtra: "一般財源",
+      revenueCropX: { from: 50, to: 842 }, expenditureCropX: { from: 48, to: 842 },
+    },
+  } satisfies SourceEntry)),
+  // 八幡平市（岩手県・団体コード 032140 ＝ 総務省 R6.json から実引き）。各年度の「八幡平市一般会計予算書」の
+  //   「予算に関する説明書 歳入歳出予算事項別明細書 １ 総括」。千円。歳入24款・歳出14款。物理ページは R8 だけ p.15（歳入）/p.16（歳出）、
+  //   R7・R6・R5・R4・R2 は p.17/18。R8〜R5 は現行サイト（年度ページの URL に規則なし）。R4・R2 は現行サイトで年度ページも PDF も 404 なので Wayback の id_。
+  //   R3（年度ページ /soshiki/kizai/11066.html・PDF attachment/10710.pdf）は Wayback の唯一の捕捉（2022-12-03）が 1,048,576 バイトで切れて開けず、
+  //   WARP は館内限定 ⇒ unrecordable.ts。
+  //   R2 の歳入9「自動車取得税交付金」は当年度 1・前年度 22,855、歳入6「法人事業税交付金」は前年度 0（原典どおり）。
+  // 前年度列は当初（R8→R7→R6→R5→R4 の当年度と全38款が一致。R4 の前年度の総額 19,531,000 と R2 の当年度の総額 21,975,000 は令和3年施政方針の総額・増減と一致）。
+  //   骨格予算なし（市長は令和3年10月2日就任＝秋の選挙。R3〜R8 の施政方針に「骨格」「肉付」は0件）。R3〜R8 は議決結果で「原案可決」。
+  // ライセンス: 「無断で転用・引用することはできません」で要許可。
+  //   リンク「当ホームページへのリンクは原則として自由です。リンクする場合は、当ホームページ内のコンテンツではなく、必ずトップページ（…）をリンク先として設定してください。」
+  //   ＝「必ず」の指示形（東郷町・周南と同じ）⇒ `noDeepLink`。
+  ...([
+    ["R8", "https://www.city.hachimantai.lg.jp/uploaded/attachment/26543.pdf", "https://www.city.hachimantai.lg.jp/soshiki/kizai/30168.html", 15],
+    ["R7", "https://www.city.hachimantai.lg.jp/uploaded/attachment/23201.pdf", "https://www.city.hachimantai.lg.jp/soshiki/kizai/26348.html", 17],
+    ["R6", "https://www.city.hachimantai.lg.jp/uploaded/attachment/19530.pdf", "https://www.city.hachimantai.lg.jp/soshiki/kizai/22315.html", 17],
+    ["R5", "https://www.city.hachimantai.lg.jp/uploaded/attachment/15911.pdf", "https://www.city.hachimantai.lg.jp/soshiki/kizai/18024.html", 17],
+    ["R4", "https://web.archive.org/web/20220321224024id_/https://www.city.hachimantai.lg.jp/uploaded/attachment/12984.pdf", "https://web.archive.org/web/20220526085822/https://www.city.hachimantai.lg.jp/soshiki/kizai/13998.html", 17],
+    ["R2", "https://web.archive.org/web/20220706135844id_/https://www.city.hachimantai.lg.jp/uploaded/attachment/8213.pdf", "https://web.archive.org/web/20220529055240/https://www.city.hachimantai.lg.jp/soshiki/kizai/8116.html", 17],
+  ] as const).map(([fy, url, landingPage, rp]) => ({
+    id: `hachimantai-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 八幡平市一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "八幡平市",
+    url,
+    landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "八幡平市（一般会計・団体コード032140）",
+    license: HACHIMANTAI_LICENSE,
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: { revenuePage: rp, expenditurePage: rp + 1, revenueHeading: "総括", expenditureHeading: "(歳出)" },
   } satisfies SourceEntry)),
   // ---- 第122巡ここまで ----
   // ---- 第117巡（2026-11-26・docs/data-sources.md §13-134） ----
