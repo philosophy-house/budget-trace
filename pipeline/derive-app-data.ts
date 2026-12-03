@@ -4813,6 +4813,8 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r2"] as const).map((fy) => ({
       srcId: `yosano-yosansho-${fy}`, muniCode: "264652", muniName: "与謝野町", prefName: "京都府", isPref: false,
     })),
+    // 白浜町（和歌山）は R8 だけ（R7〜R5 は WARP の館内限定・R4〜R2 は款別表なし）
+    { srcId: "shirahama-yosansho-r8", muniCode: "304018", muniName: "白浜町", prefName: "和歌山県", isPref: false },
     // ---- 第133巡ここまで ----
     // ---- 第119巡（2026-12-03・§13-137） ----
     // 潮来市は R6（歳入総括の欠落）・R4（文字層なし）・R2（化け字）が収録できない

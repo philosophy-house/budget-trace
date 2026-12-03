@@ -631,6 +631,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "212075": "mino", // ⚠ 美濃加茂市 212113 とは別団体・箕面市 272205 は "minoh"
   "283657": "taka",
   "264652": "yosano",
+  "304018": "shirahama",
   // 第133巡ここまで
   "362051": "yoshinogawa",
   "332127": "setouchi", // ⚠ 鹿児島県瀬戸内町 465259 とは別団体（瀬戸内町は未収録）
