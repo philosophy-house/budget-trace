@@ -3,7 +3,7 @@
   "sourceId": "wajima-yosan-shiryou-r8",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-03T12:16:22.089Z",
+  "parsedAt": "2026-12-03T12:28:21.826Z",
   "unit": "thousandYen",
   "fiscalYear": "R8",
   "account": "一般会計",
@@ -12,6 +12,7 @@
   "prevRevenueTotal": 148054000,
   "prevExpenditureTotal": 148054000,
   "prevBasis": "当初",
+  "prevNote": "本年度（令和8年度）の当初予算は「準通年型予算」（輪島市「令和8年度当初予算案の概要」に「3月に任期満了に伴う市長選挙が控えていますが、予算の制約によって災害からの復旧復興に遅れが生じることはあってはならないため、政策的な新規事業等は見送るものの、災害関連経費については全て通常どおり計上する「準通年型予算」として編成することとしました。」と明記）。前年度との比較は、この予算と前年度の当初予算との比較になる。",
   "facts": [
     {
       "side": "revenue",
