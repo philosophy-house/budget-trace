@@ -4783,6 +4783,20 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `oguchi-gaiyou-${fy}`, muniCode: "233617", muniName: "大口町", prefName: "愛知県", isPref: false,
     })),
     // ---- 第124巡ここまで ----
+    // ---- 第133巡（2026-12-03・§13-151） ----
+    // 神戸町（岐阜）の R4〜R2 は WARP から
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `godo-gaiyo-${fy}`, muniCode: "213811", muniName: "神戸町", prefName: "岐阜県", isPref: false,
+    })),
+    // 上市町の R4〜R2 は WARP から
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kamiichi-yosan-gaiyo-${fy}`, muniCode: "163228", muniName: "上市町", prefName: "富山県", isPref: false,
+    })),
+    // 揖斐川町の R2 は町のサイトに無い
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `ibigawa-yosansho-${fy}`, muniCode: "214019", muniName: "揖斐川町", prefName: "岐阜県", isPref: false,
+    })),
+    // ---- 第133巡ここまで ----
     // ---- 第119巡（2026-12-03・§13-137） ----
     // 潮来市は R6（歳入総括の欠落）・R4（文字層なし）・R2（化け字）が収録できない
     ...(["r8", "r7", "r5", "r3"] as const).map((fy) => ({
