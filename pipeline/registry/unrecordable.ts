@@ -4617,6 +4617,23 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://web.archive.org/web/20210921075859/http://www.town.bihoro.hokkaido.jp/docs/2012113000011/",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
   },
+  // 御嵩町（215210）。発行元の PDF は自動取得を 403 で拒むので、2026-12-03 のユーザー判断で Wayback の写しを取得元にした（回避はしない）。
+  {
+    // R7: 「当初予算の公表」に予算書のリンクが無い（「※予算成立後に公表」のまま）。発表資料（07680a0b….pdf）の Wayback の写し（20260207130325）は 5MiB で切れていて開けない。
+    code: "215210", name: "御嵩町", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["no-material"],
+    reason: "当初予算書が掲載されていない。当初予算案の発表資料は、発行元が自動取得を断っていて、ウェブ魚拓の写しは途中で切れている。",
+    url: "https://web.archive.org/web/20260718024034/https://www.town.mitake.lg.jp/portal/town/finance/post0009547/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
+  {
+    // R6: 予算書（4997ab12….pdf・20260207130517）と発表資料（4191e1fd….pdf・20260207140439）の Wayback の写しは、どちらも 5MiB で切れていて開けない。
+    code: "215210", name: "御嵩町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["no-material"],
+    reason: "当初予算書は発行元に掲載されているが、発行元が自動取得を断っていて、ウェブ魚拓の写しは予算書・発表資料とも途中で切れている。",
+    url: "https://web.archive.org/web/20260718024034/https://www.town.mitake.lg.jp/portal/town/finance/post0009547/",
+    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-154",
+  },
   // ---- 第136巡ここまで ----
   // ==== 第123巡（2026-12-03・docs §13-141）====
   {

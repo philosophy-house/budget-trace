@@ -4820,6 +4820,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `bihoro-yosan-setsumei-${fy}`, muniCode: "015431", muniName: "美幌町", prefName: "北海道", isPref: false,
     })),
     { srcId: "bihoro-yosansho-r8", muniCode: "015431", muniName: "美幌町", prefName: "北海道", isPref: false },
+    // 御嵩町は予算書の総括（Wayback の写し。R7・R6 は写しが無い／切れている）
+    ...(["r8", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `mitake-yosansho-${fy}`, muniCode: "215210", muniName: "御嵩町", prefName: "岐阜県", isPref: false,
+    })),
     // ---- 第136巡ここまで ----
     // ---- 第123巡（2026-12-03・§13-141） ----
     // 邑楽町の R4〜R2 は予算カード（前年度額の列なし）だけ
