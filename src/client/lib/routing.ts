@@ -624,6 +624,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "143626": "oi",
   "015431": "bihoro",
   "113425": "ranzan",
+  "215210": "mitake",
   // 第123巡（2026-12-03・§13-141）
   "105252": "ora",
   "093645": "nogi",
