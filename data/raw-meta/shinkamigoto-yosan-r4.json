@@ -1,0 +1,12 @@
+{
+  "sourceId": "shinkamigoto-yosan-r4",
+  "files": [
+    {
+      "filename": "r4ippan-tousyo.pdf",
+      "sha256": "459c9f29c1969de0e6888145035575fe08e26c6b2a2705e7789503df31c08a29",
+      "bytes": 1733798,
+      "fetchedAt": "2026-12-09T13:08:10.359Z",
+      "fetchedFrom": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=05353&fileid=00000017&/r4ippan-tousyo.pdf&disp=inline"
+    }
+  ]
+}
