@@ -44105,6 +44105,139 @@
       "checkedAt": "2026-09-14T07:21:53.819Z"
     },
     {
+      "sourceId": "memuro-yosan-r2",
+      "url": "https://mgikai.memuro.net/img/result/accounts/r01/yosansho02.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261209080156/https://mgikai.memuro.net/img/result/accounts/r01/yosansho02.pdf",
+      "waybackTimestamp": "20261209080156",
+      "checkedAt": "2026-12-09T08:03:37.455Z",
+      "sha256Match": true,
+      "waybackBytes": 825587,
+      "rawSha256": "6bbcb5ffaa352b058c7ceddf1c4886c25da628844edf29d64755c10b503b830f"
+    },
+    {
+      "sourceId": "memuro-yosan-r2",
+      "url": "https://mgikai.memuro.net/result/accounts/r01_02.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209080208/http://mgikai.memuro.net/result/accounts/r01_02.html",
+      "waybackTimestamp": "20261209080208",
+      "checkedAt": "2026-12-09T08:03:41.928Z"
+    },
+    {
+      "sourceId": "memuro-yosan-r3",
+      "url": "https://mgikai.memuro.net/img/result/accounts/r02/yosansho02.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261209080135/https://mgikai.memuro.net/img/result/accounts/r02/yosansho02.pdf",
+      "waybackTimestamp": "20261209080135",
+      "checkedAt": "2026-12-09T08:03:30.362Z",
+      "sha256Match": true,
+      "waybackBytes": 795564,
+      "rawSha256": "6d9623ee54d6c137df0ed79ebc9ea67387bd2c4e184b0b0a104e2acaf0e65ef6"
+    },
+    {
+      "sourceId": "memuro-yosan-r3",
+      "url": "https://mgikai.memuro.net/result/accounts/r02_02.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209080148/http://mgikai.memuro.net/result/accounts/r02_02.html",
+      "waybackTimestamp": "20261209080148",
+      "checkedAt": "2026-12-09T08:03:31.789Z"
+    },
+    {
+      "sourceId": "memuro-yosan-r4",
+      "url": "https://mgikai.memuro.net/img/result/accounts/r03/yosansho02.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261209080012/https://mgikai.memuro.net/img/result/accounts/r03/yosansho02.pdf",
+      "waybackTimestamp": "20261209080012",
+      "checkedAt": "2026-12-09T08:03:23.869Z",
+      "sha256Match": true,
+      "waybackBytes": 733936,
+      "rawSha256": "33c857dbbbc602ae769ffa70e26167c49328f5c616404ed6400df5938e40eaf5"
+    },
+    {
+      "sourceId": "memuro-yosan-r4",
+      "url": "https://mgikai.memuro.net/result/accounts/r03_02.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209080025/http://mgikai.memuro.net/result/accounts/r03_02.html",
+      "waybackTimestamp": "20261209080025",
+      "checkedAt": "2026-12-09T08:03:24.400Z"
+    },
+    {
+      "sourceId": "memuro-yosan-r5",
+      "url": "https://www.memuro.net/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209080228/https://www.memuro.net/",
+      "waybackTimestamp": "20261209080228",
+      "checkedAt": "2026-12-09T08:02:31.287Z"
+    },
+    {
+      "sourceId": "memuro-yosan-r5",
+      "url": "https://www.memuro.net/administration/soshiki/seisaku/yosan/yosan/files/R5yosannannsyuukeikekka.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260515112927/https://www.memuro.net/administration/soshiki/seisaku/yosan/yosan/files/R5yosannannsyuukeikekka.pdf",
+      "waybackTimestamp": "20260515112927",
+      "checkedAt": "2026-12-09T08:02:30.730Z",
+      "sha256Match": true,
+      "waybackBytes": 360550,
+      "rawSha256": "e4c79d0a86a7f8e9f86142f051bf69b8942b9c4ba7977ad55fc46f7ff2b4b0ea"
+    },
+    {
+      "sourceId": "memuro-yosan-r6",
+      "url": "https://www.memuro.net/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209080228/https://www.memuro.net/",
+      "waybackTimestamp": "20261209080228",
+      "checkedAt": "2026-12-09T08:03:47.492Z"
+    },
+    {
+      "sourceId": "memuro-yosan-r6",
+      "url": "https://www.memuro.net/administration/soshiki/seisaku/yosan/yosan/files/R6yosannansyuukeikekka.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261209080243/https://www.memuro.net/administration/soshiki/seisaku/yosan/yosan/files/R6yosannansyuukeikekka.pdf",
+      "waybackTimestamp": "20261209080243",
+      "checkedAt": "2026-12-09T08:03:46.911Z",
+      "sha256Match": true,
+      "waybackBytes": 367926,
+      "rawSha256": "1a56b7177521135cc2e2bb0867403aae3d3d75f231b41b509bb7ec415e99f69e"
+    },
+    {
+      "sourceId": "memuro-yosan-r7",
+      "url": "https://mgikai.memuro.net/result/details.html?pid=93149881933336&cid=20",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209080008/http://mgikai.memuro.net/result/details.html?pid=93149881933336&cid=20",
+      "waybackTimestamp": "20261209080008",
+      "checkedAt": "2026-12-09T08:03:18.588Z"
+    },
+    {
+      "sourceId": "memuro-yosan-r7",
+      "url": "https://mgikai.memuro.net/upload/file/g_meeting/file1_1740719498_2567598.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261209075951/https://mgikai.memuro.net/upload/file/g_meeting/file1_1740719498_2567598.pdf",
+      "waybackTimestamp": "20261209075951",
+      "checkedAt": "2026-12-09T08:03:15.727Z",
+      "sha256Match": true,
+      "waybackBytes": 3435956,
+      "rawSha256": "624bd4bff1cea46a6a3ad71523642d41c6044f6d6d2173ef52c9502124fe9db5"
+    },
+    {
+      "sourceId": "memuro-yosan-r8",
+      "url": "https://mgikai.memuro.net/result/details.html?pid=50562772090901&cid=20",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209075944/http://mgikai.memuro.net/result/details.html?pid=50562772090901&cid=20",
+      "waybackTimestamp": "20261209075944",
+      "checkedAt": "2026-12-09T08:03:10.119Z"
+    },
+    {
+      "sourceId": "memuro-yosan-r8",
+      "url": "https://mgikai.memuro.net/upload/file/g_meeting/file1_1772165572_3992071.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261209075932/https://mgikai.memuro.net/upload/file/g_meeting/file1_1772165572_3992071.pdf",
+      "waybackTimestamp": "20261209075932",
+      "checkedAt": "2026-12-09T08:03:07.064Z",
+      "sha256Match": true,
+      "waybackBytes": 2861610,
+      "rawSha256": "74976b0c1521222f3cd04e4919dd1b19bff8ae83246d143681777f7840fb1394"
+    },
+    {
       "sourceId": "mibu-yosansho-r3",
       "url": "https://www.town.mibu.tochigi.jp/docs/2021031800047/",
       "kind": "landing",

@@ -38,6 +38,7 @@ export interface NoGrantLicense {
 }
 
 export const NO_GRANT_LICENSES: NoGrantLicense[] = [
+  { who: "芽室町議会", license: "© 2014 芽室町議会 All right reserved." },
   { who: "鴻巣市", license: "© 2023 Konosu City（鴻巣市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに存在しない（2026-09-25 時点で確認）。" },
   { who: "野田市", license: "Copyright © City Noda, All Rights Reserved." },
   { who: "富山市", license: "本サイトに掲載している著作物（文章・画像・映像・音声・イラストなど）及び、プログラムにかかわる著作権は、富山市または原著作者に帰属します。" },

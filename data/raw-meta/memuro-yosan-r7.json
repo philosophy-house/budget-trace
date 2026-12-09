@@ -1,0 +1,12 @@
+{
+  "sourceId": "memuro-yosan-r7",
+  "files": [
+    {
+      "filename": "file1_1740719498_2567598.pdf",
+      "sha256": "624bd4bff1cea46a6a3ad71523642d41c6044f6d6d2173ef52c9502124fe9db5",
+      "bytes": 3435956,
+      "fetchedAt": "2026-12-09T07:59:11.648Z",
+      "fetchedFrom": "https://mgikai.memuro.net/upload/file/g_meeting/file1_1740719498_2567598.pdf"
+    }
+  ]
+}
