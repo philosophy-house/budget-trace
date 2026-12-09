@@ -2796,15 +2796,6 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
-  "406104": {
-    "budget": [
-      {
-        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
-        "reason": "当初予算の款別の表は、合計の行に名前が無く、しかも表のいちばん上（各款より前）にあるため、こちらの読み取りの仕組みがまだ扱えない。",
-        "checkedOn": "2026-12-03"
-      }
-    ]
-  },
   "406210": {
     "budget": [
       {
@@ -4634,9 +4625,6 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "403415": [
-    "budget"
-  ],
-  "406104": [
     "budget"
   ],
   "406252": [

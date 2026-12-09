@@ -4161,16 +4161,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   },
   // ==== 第131巡（2026-12-03・docs §13-149）====
   {
-    // 福智町（406104）R8〜R2。「令和N年度当初予算」（/material/files/group/4/R8yosan.pdf ほか）の款別表は、合計の行にラベルが無く表の先頭（款1 の上）にある。
-    //   kofu-yosansho に totalNoLabel を当てると7年度とも「款行が1件も抽出できませんでした」で throw（偵察が実測。合計行より下を款として読まない）。
-    //   偵察がスクラッチの複製で opt-in の分岐（合計行の探索を見出しの後ろに限り、款を合計行の次から空行まで読む）を試すと7年度とも Σ差0・款名クリーン。
-    code: "406104", name: "福智町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason: "当初予算の款別の表は、合計の行に名前が無く、しかも表のいちばん上（各款より前）にあるため、こちらの読み取りの仕組みがまだ扱えない。",
-    url: "https://www.town.fukuchi.lg.jp/tyousei/gyouzaisei/zaisei/1544.html",
-    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-149",
-  },
-  {
     // 豊後高田市（442097）R3・R2。年度ページ（/soshiki/3/2923.html・2570.html）の添付は広報の抜粋だけ。R3（5533.pdf）は画像だけの PDF、
     //   R2（5092.pdf）は主要施策と円グラフで款別の前年度額が無い。旧サイト（2022年10月以前）は WARP が 403（混雑）・Wayback が一時停止で未確認。
     code: "442097", name: "豊後高田市", dataset: "budget", fiscalYears: ["R3", "R2"],

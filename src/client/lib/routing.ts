@@ -642,6 +642,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "412074": "kashima-saga", // ⚠ 茨城県鹿嶋市 082228 が "kashima"
   "442101": "kitsuki",
   "402265": "miyawaka",
+  "406104": "fukuchi",
   "443417": "hiji",
   "413461": "miyaki",
   "422096": "tsushima-nagasaki", // ⚠ 愛知県津島市 232084 が "tsushima"

@@ -10,7 +10,7 @@ import {
   validationResultSchema,
   type NormalizedMuniAccount,
 } from "./types";
-import type { CouncilCompositionDoc, SourceEntry } from "./types";
+import type { BudgetBookDoc, CouncilCompositionDoc, SourceEntry } from "./types";
 import {
   DATA_DIR,
   normalizedPath,
@@ -46,6 +46,7 @@ interface MuniBudgetShardYear {
   prefName: string;
   isPref: boolean;
   fy: string;
+  prevBasis: BudgetBookDoc["prevBasis"];
   projects: { name: string; description: string; kan: string | null; shisaku: string }[];
   execution?: { fyLabel: string }[];
   /** `/sources/<srcId>/<ファイル名>`。**どの資料がこの年度になったか**の唯一の手掛かりで、
@@ -5187,6 +5188,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第140巡（§13-158）。R5 は骨格予算、R6 の前年度欄は R5 の肉付け後。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `fukuchi-yosan-${fy}`, muniCode: "406104", muniName: "福智町", prefName: "福岡県", isPref: false,
+    })),
     // 第139巡（§13-157）。芽室町 R5・R6 は町の集計表、ほかは議会掲載の予算書。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `memuro-yosan-${fy}`, muniCode: "016373", muniName: "芽室町", prefName: "北海道", isPref: false,
@@ -7162,7 +7167,8 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       // 使うと /coverage が「令和8年度」としか言わず実態を過少申告する（2026-07-15 修正）。
       // full と同じく収録年度の範囲を出す
       const ys = MUNI_BUDGET_YEARS[k.code] ?? [mb];
-      d.budget = `${range(ys.map((y) => y.fy))}・前年当初比つき`;
+      const comparison = ys.some((y) => y.prevBasis === "補正後") ? "前年比つき（補正後との比較を含む）" : "前年当初比つき";
+      d.budget = `${range(ys.map((y) => y.fy))}・${comparison}`;
       // 事業報告（成果）は budget 階層でも収録し得る（川崎 R6・572事業）
       if (reportDetailByCode[k.code]) d.report = reportDetailByCode[k.code]!;
       if (mb.projects.length > 0) d.projects = `${mb.projects.length}件`;
