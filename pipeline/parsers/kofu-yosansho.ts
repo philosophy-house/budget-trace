@@ -16,6 +16,7 @@ import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { readBudgetColumns, type BudgetColumnLayout } from "../lib/pdf-budget-columns";
+import { foldAllocationTaxBreakdown } from "../lib/allocation-tax-breakdown";
 import { decodeGarbleText } from "../lib/garble-decode";
 import { decodeGlyphIdText } from "../lib/garble-ipamincho";
 import type { BudgetBookDoc, BudgetLineFact, BudgetProjectFact, SourceEntry } from "../types";
@@ -23,6 +24,8 @@ import type { BudgetBookDoc, BudgetLineFact, BudgetProjectFact, SourceEntry } fr
 export const PARSER_VERSION = "0.2.0";
 
 interface Options {
+  /** 歳入の普通交付税・特別交付税の内訳2行を下段の款計と照合する（坂出市）。 */
+  allocationTaxBreakdown?: boolean;
   /** 歳入款別一覧・歳出款別一覧の PDF ページ番号（1-origin） */
   revenuePage?: number;
   expenditurePage?: number;
@@ -113,7 +116,8 @@ interface Options {
    */
   revenueCropX?: CropX | CropX[];
   expenditureCropX?: CropX | CropX[];
-  /** 空欄の財源内訳に左右されず、歳出の当年・前年の「総額／金額」列を選ぶ（芽室町）。 */
+  /** 款名と当年・前年の金額列を位置で選ぶ（芽室町・武雄市）。 */
+  revenueAmountColumns?: BudgetColumnLayout;
   expenditureAmountColumns?: BudgetColumnLayout;
   /**
    * **`pdftotext` のテキスト抽出モード**。既定は `-layout`（列がスペースで揃うので行パーサが素直）。
@@ -618,7 +622,8 @@ interface Options {
   revenueTotalLabel?: string;
   expenditureTotalLabel?: string;
   /** 歳入と歳出が同一ページに縦積み（南アルプス等）。revenuePage=expenditurePage で指定 */
-  samePage?: boolean;
+  // 黒石市は歳入と歳出の間に財源内訳の合計がある。byHeading は各見出しから最初の合計までを読む。
+  samePage?: boolean | "byHeading";
   /**
    * 前年度列の基準を明示的に上書きする。既定は資料本文の「補正後予算額」の有無で自動判定するが、
    * **資料に何も書いていないのに前年度列が当初でない**ことがあり、その場合は自動判定が
@@ -1120,6 +1125,9 @@ function parseKanPage(
     const cls = [...stripSrc].map((c) => c.replace(/[\\\]^-]/g, "\\$&")).join("");
     text = text.replace(new RegExp(`[${cls}]`, "gu"), "");
   }
+  if (side === "revenue" && opts.allocationTaxBreakdown) {
+    text = foldAllocationTaxBreakdown(text, `${filename} ${pageLabel}`);
+  }
   // 職員給与費の組替を併記する3行組を1行に畳む（Options.salaryRegroupRows 参照）。誤植修正より前（行の組み替えだけで字は変えない）
   if (side === "revenue" ? opts.salaryRegroupRows?.revenue : opts.salaryRegroupRows?.expenditure) {
     text = foldSalaryRegroupRows(text, `${filename} ${pageLabel}`);
@@ -1234,22 +1242,41 @@ function parseKanPage(
       //   そもそもヘッダ行に当たらないので、この除外は no-op になる。
       .filter((x) => x.c.includes(totalLabel) && !headerRe.test(x.c))
       .map((x) => x.i);
-    if (totalIdxs.length < 2) {
+    if (opts.samePage === true && totalIdxs.length < 2) {
       throw new Error(`${filename} ${pageLabel}: samePage 指定だが「${totalLabel}」行が2つ見つかりません（${totalIdxs.length}件）`);
     }
-    const [t1, t2] = totalIdxs;
-    text = (side === "revenue" ? all.slice(0, t1! + 1) : all.slice(t1! + 1, t2! + 1)).join("\n");
+    if (opts.samePage === "byHeading") {
+      const headingIndex = (label: string | undefined) => {
+        const compact = label?.replace(/\s/g, "");
+        const matches = all.flatMap((line, i) => compact && line.replace(/\s/g, "").startsWith(compact) ? [i] : []);
+        if (matches.length !== 1) {
+          throw new Error(`${filename} ${pageLabel}: 見出し「${label}」の行を1つに特定できません（${matches.length}件）`);
+        }
+        return matches[0]!;
+      };
+      const revenueStart = headingIndex(opts.revenueHeading);
+      const expenditureStart = headingIndex(opts.expenditureHeading);
+      if (revenueStart >= expenditureStart) throw new Error(`${filename} ${pageLabel}: 歳入・歳出の見出しの順序が不正です`);
+      const start = side === "revenue" ? revenueStart : expenditureStart;
+      const end = totalIdxs.find(i => i > start && (side === "expenditure" || i < expenditureStart));
+      if (end == null) throw new Error(`${filename} ${pageLabel}: 「${heading}」の後に合計行がありません`);
+      text = all.slice(start, end + 1).join("\n");
+    } else {
+      const [t1, t2] = totalIdxs;
+      text = (side === "revenue" ? all.slice(0, t1! + 1) : all.slice(t1! + 1, t2! + 1)).join("\n");
+    }
   }
   // 前年度列の基準。既定は本文の「補正後予算額」の有無で判定するが、資料が基準を書いていない
   // ことがある（札幌 R6・R2 の骨格予算 → 肉付後）ので parserOptions で上書きできる。
   // 上書きは「資料に書いていない事実」を入れる操作なので、registry 側に根拠を必ず書く。
   const prevBasis: "当初" | "補正後" =
     opts.prevBasis ?? (text.replace(/\s/g, "").includes("補正後予算額") ? "補正後" : "当初");
-  if (side === "expenditure" && opts.expenditureAmountColumns) {
+  const amountColumns = side === "revenue" ? opts.revenueAmountColumns : opts.expenditureAmountColumns;
+  if (amountColumns) {
     if (pages.length !== 1 || spread || cropX || opts.samePage) {
-      throw new Error(`${filename}: expenditureAmountColumns は単一ページの表に指定してください`);
+      throw new Error(`${filename}: ${side}AmountColumns は単一ページの表に指定してください`);
     }
-    text = readBudgetColumns(filePath, page, opts.expenditureAmountColumns);
+    text = readBudgetColumns(filePath, page, amountColumns);
   }
   if (opts.leadingUnlabeledTotal) {
     // 同じ頁の歳入と歳出で総額が等しいため、まず単位行で表を分けて見出しで選ぶ。
@@ -1988,7 +2015,7 @@ function parseKanPage(
       // `●` は lead の付番マーカー（`[○◎●]*`）と同じ字で、廃止の印としては `nameAboveAbolished` のときだけ落とす
       // （ABOLISHED_MARK_RE には足さない — 款番号の前の飾りとして使う様式がある）。
       const pendClean = (nameAboveAbolished ? pendName.replace(/●/g, "") : pendName).replace(ABOLISHED_MARK_RE, "");
-      emit(null, pendClean + cleaned, ints, raw, cleaned === "" || abolishedTails.has(pendClean + cleaned));
+      emit(null, pendClean + cleaned, ints, raw, (cleaned === "" && !opts.kanNolessUpperOnly) || abolishedTails.has(pendClean + cleaned));
     } else if (pendNo != null && lead && namePart === "" && ints.length >= 1) {
       // **折返し款の金額行なのに、当年度額そのものが lead に食われる**（2026-07-17・台東 R8 の
       // 款7 環境性能割交付金）。原典は**象徴計上の1千円**を置く:

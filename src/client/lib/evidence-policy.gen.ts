@@ -54234,5 +54234,131 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.fukuchi.lg.jp/",
     "license": "この福智町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり福智町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
     "target": "page"
+  },
+  "/sources/kuroishi-yosan-shiryo-r8/zai_zaisei_jokyo_bud_r08.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260707/20260705205806id_/https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r08.pdf",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/kuroishi-yosan-shiryo-r7/zai_zaisei_jokyo_bud_r07_2.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r07_2.pdf",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/kuroishi-yosan-shiryo-r6/zai_zaisei_jokyo_bud_r06_2.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r06_2.pdf",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/kuroishi-yosan-shiryo-r5/R5tousyoyosan2.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/R5tousyoyosan2.pdf",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/kuroishi-yosan-shiryo-r4/R4tousyoyosan_2.pdf.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/R4tousyoyosan_2.pdf.pdf",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/kuroishi-yosan-shiryo-r3/R3tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/R3tousyoyosan.pdf",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/kuroishi-yosan-shiryo-r2/zai_zaisei_jokyo_bud_r02.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r02.pdf",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/takeo-yosan-r8/r0804_04tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/shisei/yosan/r08yosan01_202604tousyo/r0804_04tousyo.pdf",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/takeo-yosan-r7/04_r06to.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/shisei/yosan/r07yosan01_202504tousyo/04_r06to.pdf",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/takeo-yosan-r6/03_r06to.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/shisei/yosan/r06yosan01_202404tousyo/03_r06to.pdf",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/takeo-yosan-r5/02_r05to.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/shisei/yosan/r05yosan01_202304tousyo/02_r05to.pdf",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/takeo-yosan-r4/03_r04to.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/uploads/03_r04to.pdf",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/takeo-yosan-r3/03_r03to.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/uploads/03_r03to.pdf",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/takeo-yosan-r2/03_r02to.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/uploads/03_r02to.pdf",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/sakaide-yosan-gaiyou-r8/40322.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sakaide.lg.jp/",
+    "license": "本サイト上の文書,画像などの無断使用・転載,二次利用を禁止します。",
+    "target": "page"
+  },
+  "/sources/sakaide-yosan-gaiyou-r7/37425.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sakaide.lg.jp/",
+    "license": "本サイト上の文書,画像などの無断使用・転載,二次利用を禁止します。",
+    "target": "page"
+  },
+  "/sources/sakaide-yosan-gaiyou-r6/35610.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sakaide.lg.jp/",
+    "license": "本サイト上の文書,画像などの無断使用・転載,二次利用を禁止します。",
+    "target": "page"
+  },
+  "/sources/sakaide-yosan-gaiyou-r5/32042.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sakaide.lg.jp/",
+    "license": "本サイト上の文書,画像などの無断使用・転載,二次利用を禁止します。",
+    "target": "page"
+  },
+  "/sources/sakaide-yosan-gaiyou-r4/29292.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sakaide.lg.jp/",
+    "license": "本サイト上の文書,画像などの無断使用・転載,二次利用を禁止します。",
+    "target": "page"
+  },
+  "/sources/sakaide-yosan-gaiyou-r3/24870.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sakaide.lg.jp/",
+    "license": "本サイト上の文書,画像などの無断使用・転載,二次利用を禁止します。",
+    "target": "page"
+  },
+  "/sources/sakaide-yosan-gaiyou-r2/22067.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sakaide.lg.jp/",
+    "license": "本サイト上の文書,画像などの無断使用・転載,二次利用を禁止します。",
+    "target": "page"
   }
 };
