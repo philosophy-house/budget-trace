@@ -44,8 +44,6 @@ export interface SkeletonBudget {
 }
 
 export const SKELETON_BUDGETS: SkeletonBudget[] = [
-  { code: "343692", name: "北広島町", fy: "R7", evidence: "町の当初予算の概要（/uploaded/attachment/24774.pdf）物理 p.2「令和７年度当初予算（骨格）編成方針」", ref: "docs/data-sources.md §13-156" },
-  { code: "343692", name: "北広島町", fy: "R3", evidence: "町の当初予算の概要（/uploaded/attachment/14170.pdf）「必要最小限度の経費を中心とした骨格予算を編成しました。」", ref: "docs/data-sources.md §13-156" },
   // ==== 都道府県 ============================================================================
   { code: "120006", name: "千葉県", fy: "R7", evidence: "県プレス「令和7年度当初予算案について」に「3月に知事選挙を控えていることから、「骨格予算」として編成しました。」", ref: "docs/data-sources.md §13-32" },
   { code: "050008", name: "秋田県", fy: "R7", evidence: "「令和7年度当初予算の概要」p.5「４月に知事改選期を迎えることから骨格予算とするが…」", ref: "docs/data-sources.md §11k" },
@@ -550,4 +548,7 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第137巡（2026-12-03・docs/data-sources.md §13-155）
   { code: "454214", name: "門川町", fy: "R8", evidence: "「広報かどがわ」2026年5月号（/magazine/data/6e85637fef8585d3cc0158fd868548fb.pdf）「財政事情の公表」「令和８年度の当初予算においては、任期満了に伴う門川町長選挙が行われたため、予算成立の段階では、『骨格予算』となっております。今後、政策的な経費や投資的な経費を盛り込んだ、肉付け補正予算を行います。」（2026-12-03 に偵察が発行元から取得して pdftotext で照合）。門川町は未収録（予算書がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-155" },
   { code: "454214", name: "門川町", fy: "R4", evidence: "「広報かどがわ」2022年5月号（/magazine/data/3a10d809044e405fc61fb11108aedb79.pdf）「令和４年度の当初予算においては、任期満了に伴う門川町長選挙が行われたため、予算成立の段階では、『骨格予算』となっております。今後、政策的な経費や投資的な経費を盛り込んだ、肉付け補正予算を行います。」・2023年5月号「令和５年度当初予算と令和４年度６月補正後（政策的・投資的事業費を含む）の予算を比較しています」（2026-12-03 に偵察が取得して pdftotext で照合）。門川町は未収録", ref: "docs/data-sources.md §13-155" },
+  // 第138巡（2026-12-09・docs/data-sources.md §13-156）
+  { code: "343692", name: "北広島町", fy: "R7", evidence: "町の当初予算の概要（/uploaded/attachment/24774.pdf）物理 p.2「令和７年度当初予算（骨格）編成方針」", ref: "docs/data-sources.md §13-156" },
+  { code: "343692", name: "北広島町", fy: "R3", evidence: "町の当初予算の概要（/uploaded/attachment/14170.pdf）「必要最小限度の経費を中心とした骨格予算を編成しました。」", ref: "docs/data-sources.md §13-156" },
 ];
