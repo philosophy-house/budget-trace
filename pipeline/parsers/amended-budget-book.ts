@@ -27,6 +27,7 @@ const options = z.object({
 export function parseAmendedBudgetBook(
   files: { path: string; filename: string }[],
   source: SourceEntry,
+  parseDraft: typeof parseKofuYosansho = parseKofuYosansho,
 ): BudgetBookDoc {
   const { kanFile, amendment } = options.parse(source.parserOptions);
   const draft = files.find((f) => f.filename === kanFile);
@@ -38,7 +39,7 @@ export function parseAmendedBudgetBook(
     throw new Error(`${source.id}: 原案説明書または修正書が転記時に確認した版と一致しません`);
   }
 
-  const book = parseKofuYosansho([draft], source);
+  const book = parseDraft([draft], source);
   if (book.revenueTotal !== amendment.draftTotal || book.expenditureTotal !== amendment.draftTotal) {
     throw new Error(`${source.id}: 原案の歳入・歳出合計が修正書の訂正前の額と一致しません`);
   }
@@ -61,7 +62,7 @@ export function parseAmendedBudgetBook(
   }
   return {
     ...book,
-    parserVersion: `1.0.0+kofu.${book.parserVersion}`,
+    parserVersion: `1.0.0+${source.parser === "oyamazaki-budget" ? "oyamazaki" : "kofu"}.${book.parserVersion}`,
     revenueTotal: amendment.enactedTotal,
     expenditureTotal: amendment.enactedTotal,
   };

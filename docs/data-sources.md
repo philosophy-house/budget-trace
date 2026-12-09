@@ -22178,3 +22178,134 @@ R8広報「やまゆり」4月号p.8–9右側に「重点施策」「その他�
 - **主な事業**　上表の議会提案説明は性質別だが個別の主要事業名と予算額を載せる。R8は中学校施設整備2,724,842千円、保育園施設整備1,191,625千円等。市広報R8年5月p.2にも「3つのあんしん」別に主要施策を列挙するが、対象全款や事業別額の列はない。
 - **成果**　[重点支援地方創生臨時交付金の実施状況及び効果](https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5905)でR5〜R7の対象事業の公表があり、財政課一覧から新型コロナウイルス感染症対応地方創生臨時交付金の効果検証にも辿れる。市全体の全事業をまとめた主要施策の成果説明書や事務事業評価票は見つからず。
 - **利用条件**　[リンクポリシー](https://www.city.tosa.lg.jp/privacy/linkpolicy.php)の原文は「土佐市公式ホームページへのリンクは、原則として自由です。なお、リンク設定に関する事前の連絡は不要です。」フレーム内表示は禁止、トップページ指定はない。フッターは「©TOSA CITY」。[オープンデータ](https://www.city.tosa.lg.jp/life/detail.php?hdnKey=4375)の政府標準利用規約2.0およびCC BY 4.0は「本ページで公開されているデータ」に限定。広報・一般会計の予算資料を対象に含める記載はない。
+
+### §13-161 河合町・大山崎町・中能登町の一般会計当初予算（2026-12-09・第143巡）
+
+対象は令和2〜8年度。団体コードと人口は総務省の令和6年度市町村別決算で確認した。
+
+#### 奈良県河合町（294276、16,614人）
+
+財政課「予算の概要」の一般会計で、全7年度ともPDFの物理3ページが歳入予算款別比較表、4ページが歳出予算款別比較表。各表は当年度金額、構成比、前年度金額、構成比、差引の順。金額は千円。令和2年度・令和4年度は町の公式サイトを当時収集したWARPの文字入り版を採用。令和3年度は現行原本の数字の輪郭を復号する。令和5〜8年度は町の現行PDF。掲載一覧には平成25年度までさかのぼる予算の概要・町長施政方針・決算の概要もある。[財政課の掲載一覧](https://www.town.kawai.nara.jp/kakuka/somu/1/1/729.html)
+
+| 年度 | 歳入/歳出款 | 当年度 | 前年度 | 町の原本 | 議決（物理ページ） |
+|---|---|---:|---:|---|---|
+| R8 | 21/10 | 8,660,000 | 8,060,000 | [08yosan1.pdf](https://www.town.kawai.nara.jp/material/files/group/14/08yosan1.pdf) | [3/18、第11号可決](https://www.town.kawai.nara.jp/10/1_1/1/giannsyo/reiwahachinennnenngiansyo_/7695.html) |
+| R7 | 21/11 | 8,060,000 | 9,021,000 | [07yosan2.pdf](https://www.town.kawai.nara.jp/material/files/group/14/07yosan2.pdf) | [3/21、第6号可決](https://www.town.kawai.nara.jp/10/1_1/1/giannsyo/reiwarokunenngiansyo_1/7199.html) |
+| R6 | 21/11 | 9,021,000 | 7,730,000 | [06yosan2.pdf](https://www.town.kawai.nara.jp/material/files/group/14/06yosan2.pdf) | [3/22、第17号可決](https://www.town.kawai.nara.jp/10/1_1/1/giannsyo/reiwarokunenngiansyo/6716.html) |
+| R5 | 21/10 | 7,730,000 | 6,700,000 | [05yosan1.pdf](https://www.town.kawai.nara.jp/material/files/group/14/05yosan1.pdf) | [3/14、第9号可決](https://www.town.kawai.nara.jp/10/1_1/1/giannsyo/reiwa5nen03teireikaigiansyo/6349.html) |
+| R4 | 21/10 | 6,700,000 | 6,482,000 | [04yosan.pdf（同年6月保存）](https://warp.ndl.go.jp/20220606/20220606034725id_/https://www.town.kawai.nara.jp/material/files/group/14/04yosan.pdf) | [3/24、第4号、議長裁決で原案可決 p28](https://www.town.kawai.nara.jp/material/files/group/9/teireikai324.pdf#page=28) |
+| R3 | 21/10 | 6,482,000 | 6,320,000 | [03yosann.pdf](https://www.town.kawai.nara.jp/material/files/group/14/03yosann.pdf) | [3/17、第7号可決 p37](https://www.town.kawai.nara.jp/material/files/group/9/R3317.pdf#page=37)、[議長裁決・賛7反6 p19](https://www.town.kawai.nara.jp/material/files/group/11/2021050601.pdf#page=19) |
+| R2 | 22/11 | 6,320,000 | 6,380,000 | [02yosan.pdf（同年6月保存）](https://warp.ndl.go.jp/20200607/20200607055818id_/http://www.town.kawai.nara.jp/ikkrwebBrowse/material/files/group/11/02yosan.pdf) | [3/18第10号否決、3/27第27号を議長裁決で可決。賛否の両表 p13](https://www.town.kawai.nara.jp/material/files/group/11/20200501.pdf#page=13) |
+
+R2では3月18日の原案否決後、町が予算を組み直し、3月27日の臨時会で再提出した。歳出は総務費+5,900千円（作業着2,500、還付金1,400、外部監査2,000）、民生費−9,450千円（国保繰出金9,406、清掃委託44）、公債費+3,550千円（利子）。歳入と歳出の総額はともに6,320,000千円で据置。WARPの採用版は4月22日作成。3款の成立額985,392／2,302,305／918,119千円を含め、全款が現行R3の前年列と一致する。R2前年列はH31骨格の当初額6,380,000千円で、旧款番号のずれを吸収してH31概要の全款当年額と一致。町長選のあったR5については、町が予算特別委員会で本予算として提出した旨を答弁。R5・R6に骨格の注記は不要。[R2再提出の修正明細 p11–12](https://www.town.kawai.nara.jp/material/files/group/9/61436269.pdf#page=11)・[H31骨格の議会答弁 p25、29](https://www.town.kawai.nara.jp/material/files/group/9/310312.pdf#page=25)・[H31比較原本](https://www.town.kawai.nara.jp/material/files/group/14/31yosan.pdf)・[R5の答弁 p6](https://www.town.kawai.nara.jp/material/files/group/9/5391.pdf#page=6)
+
+##### 原本の版と抽出の再現
+
+- R2は現行版02yosan.pdf（2020年7月生成）と同名だが、町の旧CMSが2020年6月に公開していた361.9KB版の款別表に文字が残る。R2第8款自動車取得税交付金と歳出第12款諸支出金は当年が空欄、前年が各7,500千円、771千円である。双方を原本どおり皆減として収録。[当時の町の掲載ページ](https://warp.ndl.go.jp/20200607/20200607034603/http://www.town.kawai.nara.jp/chosei/zaisei/yosan_shisei/1588222133454.html)
+- R4は現行04yosann.pdf（2022年7月生成）の比較表がベクトルのみ。同年6月のWARPに、現行404の別版04yosan.pdf（364.9KB、2022年3月30日生成）が存在する。第8款は当年・前年とも空欄、第9款は環境性能割交付金。款名の誤結合を防ぐため、既存のrevenueHeaderExtraで金額のない単独行のみを除外。[当時の町の掲載ページ](https://warp.ndl.go.jp/20220606/20220606024638/https://www.town.kawai.nara.jp/kakuka/somu/1/1/729.html)
+- R3の旧CMS予算インデックスの最終収集（2021年6月9日）では最新がR2。旧CMSでR2に使われた保存パスの03yosan.pdfにWARP捕捉なし。新CMSの2021年9月・2022年6月に掲載された旧03yosan.pdf（2021年6月24日作成）も比較表に文字がない。当時・現行の広報5月号は万円丸めと「その他」の合算がある。議会の現行議案書索引はR4年6月から。決算に基づく財政状況資料集には当初の款別対照表がない。Waybackの2025年2月10日保存版は1 MiBで途切れていた。再保存した[2026年12月9日版](https://web.archive.org/web/20261209140428/https://www.town.kawai.nara.jp/material/files/group/14/03yosann.pdf)は原本とSHA-256が一致した。現行町原本と[2026年9月のWARP保存版](https://warp.ndl.go.jp/20260905/20260904172703id_/https://www.town.kawai.nara.jp/material/files/group/14/03yosann.pdf)はSHA-256が一致する。このPDFの形状を読む。[旧CMS予算インデックス](https://warp.ndl.go.jp/20210610/20210609092020/http://www.town.kawai.nara.jp/chosei/zaisei/yosan_shisei/index.html)・[旧03yosan.pdf](https://warp.ndl.go.jp/20220606/20220606034728id_/https://www.town.kawai.nara.jp/material/files/group/14/03yosan.pdf)・[広報R3 p6–7](https://www.town.kawai.nara.jp/material/files/group/11/2021050601.pdf#page=6)・[財政状況資料集](https://www.town.kawai.nara.jp/kakuka/somu/1/1/991.html)
+- R3の現行原本のSHA-256は `74b399ea08dda08451174fb7c7b9209c2314c314c3d5008dbabaaab83cbc5a87`。物理3/4ページのpdftotextは空。画像オブジェクトもなく、曲線・直線命令で各文字を塗りつぶしている。専用パーサでpdftocairoのSVGから10数字を描くM/L/C/Z命令の並びを識別し、紙面の2つの金額列とそれぞれの合計を読む。数字の数を数えるだけだと6と9が衝突するため並び順で区別。8は2通りの形がある。款名は照合した版の行見出し。教育費や町税の内訳行、金額が両年度とも空欄の「自動車取得税交付金」「諸支出金」を款数に含めない。
+- 原本を画像表示し、款名・両年度の数値を独立に目視確認した。当年列をWARPのR4前年列、前年列をWARPのR2当年列と**全款**突合し、原本の歳入・歳出×当年・前年の四つの合計とも一致。専用パーサは毎実行時に原本バイト列と結果31行のSHA-256、当年・前年款計を検査する。全行照合用のSHA-256は `1be1991b2bc9fa0ad7b42f2f77b8798c542e5d8956a39eafb27355cca0f9b53c`。元のPDFを加工せず、結果のページリンクは町の現行ファイルp3/4。
+- H31〜R8の各隣接年度の当初額と前年額はすべて一致（資料による「寄付金」「寄附金」の表記差は照合時だけ同一視）。
+
+##### 主な事業・事業報告
+
+- R8「広報かわい」5月号p3–5に「令和8年度主な事業」。総合計画の基本方針ごとに、事業名・事業説明・万円と千円単位の予算を載せる。例は不毛田川内水対策事業3億2,745万8千円。R7からの繰越事業は紙面に明示され、当初への重複計上を避けるため分ける必要がある。款番号がない複数段組の新様式。R7年5月号p3にも同型の一覧。予算の概要そのものはR8 p9に社会保障施策などの財源付き事業、p10に主要な増額要因を記載。町長施政方針は文章形式。[R8広報 p3](https://www.town.kawai.nara.jp/material/files/group/1/20260501.pdf#page=3)・[R7広報 p3](https://www.town.kawai.nara.jp/material/files/group/1/202505.pdf#page=3)
+- R7事業実績は令和8年11月広報p4「令和7年度に取り組んだ主な事業」。事業名・説明・決算額の一覧があり繰越分の注記あり。財政課のR7決算の概要p7には社会保障施策に要した費用と財源内訳、p9には主要事業の実績説明。さらに重点支援地方創生臨時交付金はR5・R6の終了事業に限定し、R6資料p1一枚で事業名・概要と効果・千円単位決算額・担当課を突き合わせられる。全庁の主要施策成果冊子はR3決算審査特別委員会録p5で存在を確認したが、今回調査した町財政課の公開一覧・9月議案書の別冊では一般会計決算書や決算概要までで、同冊子そのものの公開PDFは確認できなかった。[R7主な事業実績](https://www.town.kawai.nara.jp/material/files/group/1/202611.pdf#page=4)・[R7決算概要](https://www.town.kawai.nara.jp/material/files/group/14/07kesan.pdf)・[R6交付金事業実績](https://www.town.kawai.nara.jp/material/files/group/14/r6_juutenkouhukin2.pdf)・[決算委員会の成果冊子言及](https://www.town.kawai.nara.jp/material/files/group/9/kessannsinnsa.pdf#page=5)・[R8年9月決算議案](https://www.town.kawai.nara.jp/10/1_1/1/giannsyo/reiwahachinennnenngiansyo_/7788.html)
+
+##### 利用条件
+
+原文「また、そのすべてについて、私的利用のための複製や引用など、著作権法上認められた場合を除き、河合町の許可・承諾を得ないまま、ほかの媒体へ転載することを禁止します。」。町のオープンデータ対象は避難施設のCSV/Excelで、この予算PDF群は対象外。数値と名称を引用して町の原典または町のWARP保存版へ案内する。リンクは「当サイトは、リンクフリーとなっています。なるべくトップページにリンクを設定してください。」で、トップ以外についてはリンク切れの可能性を案内し、連絡不要としている。[町の利用条件](https://www.town.kawai.nara.jp/homepage/about.html)・[オープンデータ](https://www.town.kawai.nara.jp/kakuka/somu/seisakutyousei/2_1/1913.html)
+
+#### 京都府大山崎町（263036、16,633人）
+
+[町企画財政課の年度別予算一覧](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/index.html)。全7年に一般会計当初予算書本体・歳入歳出予算事項別明細書総括・本年度予算額と前年度予算額（千円）がある。対象の各年度について骨格・肉付けの注記は確認できず、隣接7組すべての前年列を前年3月成立版の款名・金額と照合した。
+
+| 年度（議案） | 原案→成立額／前年成立額（千円） | 当初予算の根拠（PDF物理頁） | 広報の補助照合（5月号） |
+| --- | ---: | --- | --- |
+| H31（第16号） | 5,936,000 → 5,871,919 ／ 6,280,000 | [年度ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/4207.html)、[当初予算書](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/H31yosan.pdf)、[総括p.3・4](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/H31soukatu.pdf)、[可決修正書p.4](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/H31_syusei.pdf) | [掲載ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/kohokocho/kohoooyamazaki/koho_2019/4260.html)、[PDF p.2](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/0105_1.pdf) |
+| R2（第17号） | 5,998,000 ／ 5,871,919 | [年度ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/5098.html)、[当初予算書](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2yosann.pdf)、[総括p.3・4・5](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2soukatu.pdf)、[可決修正書p.2](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2syuusei.pdf) | [掲載ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/kohokocho/kohoooyamazaki/2020koho/5205.html)、[PDF p.4](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/koho_0205_01.pdf) |
+| R3（第20号） | 5,989,000 ／ 5,998,000 | [年度ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/5837.html)、[当初予算書](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/03tousyo.pdf)、[総括p.3・4](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/03jikoubetusoukatusainyuu.pdf) | [掲載ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/kohokocho/kohoooyamazaki/2021koho/6001.html)、[PDF p.2](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/03051.pdf) |
+| R4（第12号） | 6,174,797 ／ 5,989,000 | [年度ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/8567.html)、[当初予算書](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/01R4tousyoyosannsyo1_13.pdf)、[総括p.3・4](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02R4zikoubetumeisaisainyu15_37.pdf) | [掲載ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/kohokocho/kohoooyamazaki/reiwa4/9041.html)、[PDF p.2](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/5-1.pdf) |
+| R5（第11号） | 7,190,461 → 6,872,044 ／ 6,174,797 | [年度ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/9421.html)、[当初予算書](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/01tousyogenan.pdf)、[総括p.3・4](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02zikoubetusoukatugenan.pdf)、[可決修正書p.9・10](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/06syuseian.pdf) | [掲載ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/kohokocho/kohoooyamazaki/reiwa4_1/9506.html)、[PDF p.2](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/kohoR505gatsugopdf.pdf) |
+| R6（第22号） | 6,844,183 → 6,828,480 ／ 6,872,044 | [年度ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/10032.html)、[当初予算書](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R6tousyoyosannsyo.pdf)、[総括p.3・4](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R6jikoubetusoukatu.pdf)、[可決修正書p.9・10](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/r6tousyosyuusei.pdf) | [掲載ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/kohokocho/kohoooyamazaki/reiwa6_1/10059.html)、[PDF p.2](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/koho0605.pdf) |
+| R7（第36号） | 7,523,402 ／ 6,828,480 | [年度ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/10508.html)、[当初予算書](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/01yosansho.pdf)、[総括p.3・4](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02jikoubetsumeisaisho.pdf) | [掲載ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/kohokocho/kohoooyamazaki/reiwa6_2/10642.html)、[PDF p.2](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/koho0705.pdf) |
+| R8（第25号） | 8,056,928 → 8,054,874 ／ 7,523,402 | [年度ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/r8yosan.html)、[当初予算書](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R8tousyo_gennann.pdf)、[総括p.3・4](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R8tousyo_jikoubetu_soukatu.pdf)、[可決修正書p.7・8](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R8tousyo_syuuseikketu.pdf) | [掲載ページ](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/kohokocho/kohoooyamazaki/reiwa8/11441.html)、[PDF p.2](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/ooyama05web.pdf) |
+
+R3・R4は3月定例会で原案成立。R7は3月定例会で最初の原案（第24号）・修正案とも否決後、3月28日の臨時会で見直し再提案（第36号）が原案可決。R8は第1回定例会で最初の原案が否決され、3月31日臨時会の再提案（第25号）に議員修正が可決。R2・R5・R6も3月定例会最終本会議の議員修正を採用。R5の補正1号の提出時の本文総額は当初原案の金額からの計算で、町が議長の議事整理による総額整理を明記。予算と補正のPDFは年度内で同じページにあるため区別する。R7の経緯は[議会だより112号p.2](https://www.town.oyamazaki.kyoto.jp/material/files/group/53/gikaidayori_112.pdf)。
+
+##### 修正内容（千円）
+
+- H31 歳入 繰入金 161,941→130,972、諸収入 124,307→106,495、町債 514,600→499,300。歳出 総務費 773,159→747,382、教育費 788,612→750,308。
+- R2 歳出 総務費 700,056→698,556、予備費 10,000→11,500。
+- R5 歳入 繰入金 289,536→207,919、町債 832,200→595,400。歳出 総務費 1,091,656→824,978、土木費 597,277→585,397、教育費 1,217,437→1,177,578。
+- R6 歳入 繰入金 249,603→217,777、諸収入 134,774→160,697、町債 152,200→142,400。歳出 総務費 714,415→713,797、衛生費 581,810→579,014、商工費 38,799→33,840、教育費 889,956→882,626。
+- R8 歳入 繰入金 382,822→380,768。歳出 総務費 902,719→901,012、消防費 426,038→425,691。
+
+H31修正書p.4の成立額は5,871,919千円。R2歳入p.3は6款「法人事業税交付金」23,000／前年0、末尾の○印・款番号なし「自動車取得税交付金」0／前年5,500。p.4は歳入合計のみ、p.5が歳出。歳出は各年13款、歳入はR2が22行（番号付き21款＋廃止款）、R3–R8は21款。H31・R2の総額は修正書、R5・R6の各全款・前年額は修正書p.9–10、R8は同p.7–8で照合できる。R5修正書は一部手書き。R2修正書p.2は総務費と予備費の2款だけ。
+
+##### 再現と別原典
+
+通常の kofu-yosansho は全7年で総括p.3のテキスト見出しを取得できず停止する。総括の数字はベクター図形、当初予算書の第1表も同様。新パーサはSHA固定した実PDFを既存Popplerのpdftocairo -svgで描画し、当年・前年の各数値列内の数字を輪郭の曲線数・直線数で読み取る。総括・修正書のSHA-256と全款の照合値は資料レジストリに記録した。変更款は成立額の出典を修正書に、前年の出典を原案総括に割り当てる。各印刷合計は千円値で検算。
+
+別の実装（PyMuPDFの描画命令）でも原案と前年を復元。H31～R8の各年とも歳入・歳出の当年・前年4系列のΣ差は0（32系列）。議会の修正書から読み取った変更を適用し、全年の総額と直前年の成立各款を突合した。H31の款名が翌年並べ替えられているため名前で照合。5月広報はH31・R3～R8が物理p.2、R2がp.4で全款の円グラフ。金額の文字列も照合（H31予備費の1千万円、R2予備費は誌面に「1,150千万円」と誤植。R2町議会修正書p.2の11,500千円を使用し、R3総括の前年度額で再確認）。広報は同じ紙面内に町税内訳等があるため、数字の有無で単独採択せず議案総括・修正・次年度前年列を使用。
+
+- [大山崎町統計書](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/tokei/oyamazakichotokeisho/4314.html)は掲載最新が平成30年版。[乙訓の統計](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/tokei/tokei_otokuninotokei/4315.html)は令和元年版まで。[財政状況資料集](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/zaiseijoukyousiryousyu/zaiseijoukyousiryousyu.html)は普通会計決算。
+- 国立国会図書館WARPでは H31、R2、R3（2021年8月）、R4–R7（各年5月・11月ほか）の保存時の年度ページから総括の実体12冊を取得。各年の総括は現行版とSHA-256一致。R8は現行パスの2026年11月保存リンクがHTTP404のため、2026年5月の予算一覧から[当時の年度ページ（11197.html）](https://warp.ndl.go.jp/20260513/20260510193059/https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/11197.html)に遡り、[当時の総括](https://warp.ndl.go.jp/20260513/20260510193059/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R8tousyo_jikoubetu_soukatu.pdf)も現行版とSHA-256一致を確認した。保存版の総括は[H31](https://warp.ndl.go.jp/20210814/20210814085456/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/H31soukatu.pdf)、[R2](https://warp.ndl.go.jp/20210814/20210814085454/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2soukatu.pdf)、[R3](https://warp.ndl.go.jp/20210814/20210814085453/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/03jikoubetusoukatusainyuu.pdf)、[R4](https://warp.ndl.go.jp/20220513/20220512103304/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02R4zikoubetumeisaisainyu15_37.pdf)、[R5](https://warp.ndl.go.jp/20230512/20230511125304/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02zikoubetusoukatugenan.pdf)、[R6](https://warp.ndl.go.jp/20240512/20240512063830/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R6jikoubetusoukatu.pdf)、[R7](https://warp.ndl.go.jp/20250512/20250512024426/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02jikoubetsumeisaisho.pdf)。
+- 議会の可決修正書4冊もWARPから取得し、町の現行原本とバイト単位で一致した。[R2修正書](https://warp.ndl.go.jp/20210814/20210814085454/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2syuusei.pdf)、[R5修正書](https://warp.ndl.go.jp/20230512/20230511125304/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/06syuseian.pdf)、[R6修正書](https://warp.ndl.go.jp/20240512/20240512063830/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/r6tousyosyuusei.pdf)、[R8修正書](https://warp.ndl.go.jp/20260513/20260510193059/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R8tousyo_syuuseikketu.pdf)。
+
+##### 主な事業・事業報告
+
+各年5月号に成立後の「主な事業」。R2は物理p.5、R3～R8は物理p.3。例えばR6は地籍調査事業2,363万6千円、橋りょう長寿命化工事1,818万1千円など款別・新規/継続を記載。提案時の記者発表は、[R3](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R3kisyahappyo.pdf)、[R4](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/R4kishahappyou.pdf)、[R5](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/20230320.pdf)、[R6](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/R6yosankisyahappyousiryou.pdf)、[R7](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/R7kishahappyou.pdf)、[R8](https://www.town.oyamazaki.kyoto.jp/material/files/group/3/kishahappyoureiwa8.pdf)。修正・再提案年は発表時点の原案と成立後広報を区別する。
+
+地方自治法233条5項による[事務報告書（決算に係る主要な施策の評価）](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/kessanjimuhoukokusyo/index.html)。組織別・款別の実施状況、一般会計一括を公開。現行の年度一覧を取得し、R2–R7を確認（R8は進行年度）。
+- [R2年度](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/kessanjimuhoukokusyo/8506.html)、[一般会計一括ダウンロード](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02ippannikkatu.pdf)。
+- [R3年度](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/kessanjimuhoukokusyo/9283.html)、[一般会計一括ダウンロード](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/000r3itupankaikei_all.pdf)。
+- [R4年度](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/kessanjimuhoukokusyo/9953.html)、[一般会計一括ダウンロード](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/ippannikkatu.pdf)。
+- [R5年度](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/kessanjimuhoukokusyo/10489.html)、[一般会計一括ダウンロード](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R5ippannikkatu.pdf)。
+- [R6年度](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/kessanjimuhoukokusyo/11185.html)、[一般会計一括ダウンロード](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R6ippannikkatu.pdf)。
+- [R7年度](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/kessanjimuhoukokusyo/r7jimu.html)、[一般会計一括ダウンロード](https://www.town.oyamazaki.kyoto.jp/material/files/group/23/r7_ippan.pdf)。
+
+##### 利用条件・リンク
+
+町公式の[著作権について](https://www.town.oyamazaki.kyoto.jp/copyright.html)は、著作権は原則町に属し、法令上の私的複製・引用等と教育目的を除く無断複製・転用を認めず、「別サイトへの転載はご遠慮下さい」と明記。町の予算PDFで明示的な再利用許諾は確認できない。「無断」「複製・転用」で既存分類は permission-required。別登録の許諾台帳は不要。[町オープンデータ利用規約](https://odcs.bodik.jp/263036/tos/)は同カタログ上にある対象データの規約。[町ホームページリンク基準2(1)](https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/kannkou/linklist/1014.html)は他サイトから町へのリンクについて「制限は設けません」と明記。トップリンク・連絡・承認の要件はなく、原典への直接リンクと年度掲載ページを登録。
+
+#### 石川県中能登町（174076、16,529人）
+
+##### 款別前年比較と同型過年度
+
+R8〜R2は7年とも format-mismatch。町総務課財政係の年度別添付は広報なかのと予算特集。一般会計総額・会計別予算・円グラフ・事業費は読めるが、歳入の複数の款（例はR3の「地方譲与税等」「その他」）をまとめ、金額を万円で表示する。歳出の目的別にも「その他」がある。年度を並べても千円単位の各款額には戻せない。[年度一覧](https://www.town.nakanoto.ishikawa.jp/soshiki/soumu/5/5/1/4546.html)
+
+金額は千円。前年欄は前年予算の総額を確認して記載した参照値。H31（R1）は10,253,000千円（議案55、H31.3.22原案可決）。当年額は各年度の会議録における一般会計予算案の提案説明とも全件一致した。
+
+|年度|当年|前年|概要PDF・物理頁|議案・議決日（全件原案可決）|議決一覧・物理頁|骨格（当年）|
+|---|---:|---:|---|---|---|---|
+|R2|10,632,000|10,253,000|[原本](https://www.town.nakanoto.ishikawa.jp/material/files/group/3/reiwa2yosan.pdf) p.1|議案72・R2.3.19|[議決一覧](https://www.town.nakanoto.ishikawa.jp/material/files/group/23/giketuitiran(202003).pdf) p.2|—|
+|R3|9,698,000|10,632,000|[原本](https://www.town.nakanoto.ishikawa.jp/material/files/group/3/R3_tousyoyosangaiyou.pdf) p.1|議案63・R3.3.5|[議決一覧](https://www.town.nakanoto.ishikawa.jp/material/files/group/23/giketuitiran(0303).pdf) p.1|町長選挙|
+|R4|10,236,000|9,698,000|[原本](https://www.town.nakanoto.ishikawa.jp/material/files/group/3/reiwa4nenntoushoyosanngaiyou.pdf) p.1|議案61・R4.3.24|[議決一覧](https://www.town.nakanoto.ishikawa.jp/material/files/group/23/giketuitiran0403.pdf) p.1|—|
+|R5|10,203,000|10,236,000|[原本](https://www.town.nakanoto.ishikawa.jp/material/files/group/3/R5toushoyosann.pdf) p.1|議案56・R5.3.22|[議決一覧](https://www.town.nakanoto.ishikawa.jp/material/files/group/23/giketuitiran0503.pdf) p.1|—|
+|R6|10,263,000|10,203,000|[原本](https://www.town.nakanoto.ishikawa.jp/material/files/group/3/R6toushoyosanngaiyou.pdf) p.1|議案57・R6.3.13|[議決一覧](https://www.town.nakanoto.ishikawa.jp/material/files/group/23/giketuitiran0603.pdf) p.1|能登半島地震対応|
+|R7|14,339,000|10,263,000|[原本](https://www.town.nakanoto.ishikawa.jp/material/files/group/3/R7toushoyosanngaiyou.pdf) p.1|議案73・R7.2.28|[議決一覧](https://www.town.nakanoto.ishikawa.jp/material/files/group/23/giketuitiran0703.pdf) p.2|町長選挙|
+|R8|15,275,000|14,339,000|[原本](https://www.town.nakanoto.ishikawa.jp/material/files/group/3/R8toushoyosanngaiyou.pdf) p.1〜2|議案67・R8.3.19|[議決一覧](https://www.town.nakanoto.ishikawa.jp/material/files/group/23/giketuitiran0803.pdf) p.1|—|
+
+R2・R3・R4は画像のみ。7年度を実PDFで kofu-yosansho（歳入p.1/歳出p.1、見出し「歳入」「歳出」）にかけ、R2〜4は歳入見出し不在、R5〜8は歳入合計行不在で停止した。各年のp.1を画像で確認。R8 p.2は会計別総額と主な事業。
+
+##### 別原典・議決・骨格
+
+各年の当初予算審議の添付（日程・会議録・議決一覧）を確認。会議録中の当初予算の提案説明は総額・主な事業を説明し、全款表の代用にはならない。R2は一般会計の組替えに関する議論もあるが、議決一覧の議案72は原案可決。R6の議会だより（38号）は歳入前年比を万円でグラフ表示し「その他交付金（8件）」「繰入金・繰越金」に集約。R7・R8の議会だよりも選択項目・構成比表示。[会議録・議決一覧](https://www.town.nakanoto.ishikawa.jp/soshiki/gikaijimukyoku/1/3/index.html) [R6議会だより](https://www.town.nakanoto.ishikawa.jp/material/files/group/23/3805.pdf) [R7議会だより](https://www.town.nakanoto.ishikawa.jp/material/files/group/23/070522.pdf) [R8議会だより](https://www.town.nakanoto.ishikawa.jp/material/files/group/23/20260528-46.pdf)
+
+県の普通会計当初予算調査p.1にR3・R6・R7とも中能登町を骨格予算編成団体として明記。R3・R7は首長選挙、R6は震災対応。R3広報に3月町長選の注記。R6町議会議事録冊子p.9で既存事業・経常経費が中心で災害関連は別途予算措置と町長が説明。R7議会だより表紙にも骨格の記載。R4の前年はR3骨格、R7の前年はR6骨格、R8の前年はR7骨格。県の町別総額は一般会計より範囲の広い普通会計なので町の原額としては使えない。[県R3 p.1](https://www.pref.ishikawa.lg.jp/sichousien/documents/r3tousyo.pdf) [県R6 p.1](https://www.pref.ishikawa.lg.jp/sichousien/documents/r6tousyo.pdf) [県R7 p.1](https://www.pref.ishikawa.lg.jp/sichousien/documents/r7tousyo.pdf)
+
+国会図書館WARPの2020〜2026年各5月時点の当初予算一覧を全件開き、いずれも予算概要を掲載することを確認（5月上旬は当該年掲載前の場合あり）。Wayback CDXは当該一覧に結果なし。R3の2021年保存版は現行版と異なる旧ファイル名 R3tousyoyosan.pdf で2枚。両頁を目視し、p.1の万円表記の円グラフは「地方譲与税等」「その他」、p.2は事業一覧・町長選の注記。[2021年保存版PDF](https://warp.ndl.go.jp/20210512/20210511210135/https://www.town.nakanoto.ishikawa.jp/material/files/group/3/R3tousyoyosan.pdf)
+
+中能登町統計書（令和3年度版）で普通会計歳入決算状況・歳出決算状況（冊子p.26）も確認。財政事情の公表の例（R5年4月〜9月）は一般会計の年度途中予算額10,702,202千円、収支済額と執行率の会計別表。町の当初一般会計の款別原表を提供する資料は、今回調査した範囲では見当たらない。[中能登町統計書](https://www.town.nakanoto.ishikawa.jp/soshiki/kikaku/3/4/1/646.html) [財政事情の公表](https://www.town.nakanoto.ishikawa.jp/material/files/group/3/reiwa5kamihannkizaiseizizyou.pdf)
+
+##### 主な事業と成果
+
+各年の広報特集に主な事業と予算額あり。R3旧版p.2「保育園ICT化」550万円、R8概要p.2「防災行政無線更新事業」11億2,275万円、「復興公営住宅整備事業」7億7,610万円。R8 p.2は復旧・復興、消防・防災、インフラ、福祉、教育、地域振興の各分野を含む。[R8概要](https://www.town.nakanoto.ishikawa.jp/material/files/group/3/R8toushoyosanngaiyou.pdf)
+
+町の電源立地地域対策交付金事業評価報告書のR8版を確認。中能登町保育園運営事業、総事業費62,625,328円・交付金充当44,141,000円（p.1）、要保育児の入所率の目標100%・実績100%（p.2）。対象をこの交付金事業に限定した成果。[掲載ページ](https://www.town.nakanoto.ishikawa.jp/administrative_information/3/2/3/5264.html) [R8評価報告書](https://www.town.nakanoto.ishikawa.jp/material/files/group/4/R8_jigyouhyoukahoukokusyo.pdf)
+
+##### 利用条件とリンク
+
+町著作権条項原文「本サイトで提供するすべてのコンテンツ（文章、画像、イラスト、動画など）は、中能登町または中能登町に使用を許可した権利者が著作権等の知的財産権を保有しています。二次利用に際しては知的財産権を侵害しないようにご注意ください。」この条項に二次利用の許諾文は無い。リンクの条項は相互の第三者サイトの管理責任・免責の規定で、トップページ限定・事前連絡・PDF直リンク禁止の規定は当該ページにない。町オープンデータのCC BY対象一覧に当初予算概要はない。[著作権・免責事項](https://www.town.nakanoto.ishikawa.jp/3245.html) [オープンデータ](https://www.town.nakanoto.ishikawa.jp/administrative_information/5366.html)
