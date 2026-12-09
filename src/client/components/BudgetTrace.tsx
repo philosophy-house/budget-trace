@@ -616,6 +616,7 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
       : null;
   })();
   const canDrillDeeper = (it: any) =>
+    (muniBudget?.amended && !!it.evidence) ||
     !!(it.children && it.children.length > 0) ||
     (!!detailKansHere && Object.hasOwn(detailKansHere, it.name)) ||
     (isFull &&
@@ -641,6 +642,30 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
       open: clickable ? () => setSt({ drillPath: [...s.drillPath, it.name] }) : () => {},
     };
   });
+  // 当年度と前年の根拠が別冊になる議会修正年度。掲載ページへ振り替える場合も
+  // ページ上の資料名と PDF の物理ページを残し、どちらの値か判別できるようにする。
+  const budgetDocuments = muniBudget?.amended ? muniBudget.evidence : [];
+  const documentLink = (doc: (typeof budgetDocuments)[number], role = "", page?: number) => {
+    const url = page ? doc.localUrl + "#page=" + page : doc.localUrl;
+    const label = [role, doc.title, page ? "p." + page : ""].filter(Boolean).join(" ");
+    return {
+      label, href: evHref(url), action: evAction(url),
+      open: () => openViewer({ url, title: doc.title, sub: label, originUrl: doc.url, archiveUrl: doc.url }),
+    };
+  };
+  const annualSourceLinks = budgetDocuments.map(doc => documentLink(doc));
+  const nodeEvidence: D.MuniKanRow["evidence"] = muniBudget?.amended ? pathNodes.at(-1)?.evidence : undefined;
+  const drillSourceLinks = (() => {
+    if (!nodeEvidence) return annualSourceLinks;
+    const { current, previous } = nodeEvidence;
+    const refs = current.localUrl === previous.localUrl
+      ? [{ role: "当年度・前年度", ref: current }]
+      : [{ role: "成立額", ref: current }, { role: "前年度額", ref: previous }];
+    return refs.map(({role, ref}) => {
+      const doc = budgetDocuments.find(d => d.localUrl === ref.localUrl.split("#")[0])!;
+      return documentLink(doc, role, ref.page);
+    });
+  })();
   const drillEvidence = isDecision
     ? `${decisionView!.primaryEvidence?.title ?? "総務省 市町村別決算状況調"}${depth > 0 ? `「${nodeName}」` : ""}`
     : isBudget
@@ -1650,7 +1675,7 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
     goThemes: () => nav({ screen: "themes" }),
     drillSideTabs, drillCrumbs, drillLevelLabel: depth === 0 ? "款" : "内訳",
     drillTitle: nodeName, drillTotalFmt: fmtOku(nodeTotal), drillDonutBg: donutBg(donutItems, hoverFor("drill")),
-    drillRows, drillEvidence,
+    drillRows, drillEvidence, drillSourceLinks, annualSourceLinks,
     // 款詳細の項テーブル: 表示中の予算年度と一致する統計書データ（当初→最終→決算）が
     // あればそれを出す。無い年度（R7・R8 = 決算前）は従来どおり R6 決算の項内訳を参考表示
     ...(() => {

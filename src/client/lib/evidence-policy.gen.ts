@@ -54103,6 +54103,18 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "これらは私的使用や引用など、著作権法を含む各種の法律上認められている場合、および北広島町が明確に許可している場合を除き、北広島町に無断で転載・複製・印刷・配布・放送・公衆送信・翻訳・販売・貸与などを行うことはできません。",
     "target": "file"
   },
+  "/sources/yabuki-yosan-setsumeisho-r3/1641272828_doc_32_0.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20230130151712/http://www.town.yabuki.fukushima.jp/page/page004398.html",
+    "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/yabuki-yosan-setsumeisho-r3/1641272696_doc_32_0.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20230130151712/http://www.town.yabuki.fukushima.jp/page/page004398.html",
+    "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
   "/sources/yabuki-yosan-setsumeisho-r8/1774252676_doc_11_0.pdf": {
     "mode": "origin",
     "href": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
@@ -54110,6 +54122,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "target": "page"
   },
   "/sources/yabuki-yosan-setsumeisho-r7/1756257166_doc_11_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
+    "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/yabuki-yosan-setsumeisho-r6/1714014505_doc_11_0.pdf": {
     "mode": "origin",
     "href": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
     "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",

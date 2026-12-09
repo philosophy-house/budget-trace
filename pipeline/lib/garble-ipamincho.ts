@@ -18,6 +18,8 @@
 // ⚠ グリフ ID がアラビア文字・ヘブライ文字の帯に落ちると、pdftotext が RLE(U+202B)〜PDF(U+202C) で囲んで
 //   **視覚順＝逆順**に出す。`decodeGarbleBase` と同じく区間を反転して論理順へ戻す。
 
+import { YABUKI_R6_GID_MAP } from "./garble-yabuki-r6";
+
 export const IPAMINCHO_GID_MAP: Record<number, string> = {
   0xc6: " ", // 同じグリフに 2 符号
   0xce: "(",
@@ -151,6 +153,7 @@ export const IPAMINCHO_GID_MAP: Record<number, string> = {
 /** グリフ ID の帯ごとの表（Options.decodeGlyphIds で名前を指定する） */
 export const GLYPH_ID_MAPS: Record<string, Record<number, string>> = {
   "IPAMincho-003.03": IPAMINCHO_GID_MAP,
+  "Yabuki-R6-MSMincho-X501FCC60": YABUKI_R6_GID_MAP,
 };
 
 /** ページ全文をグリフ ID の表で復号する。**表に無い字（素の印字可能 ASCII と空白・改行を除く）は列挙して throw** */
@@ -183,7 +186,7 @@ export function decodeGlyphIdText(s: string, font: string, where: string): strin
   if (unknown.size > 0) {
     throw new Error(
       `${where}: decodeGlyphIds（${font}）の表に無い字があります: ${[...unknown].join(" ")}。` +
-        `ipam.ttf の cmap から引いて足す前に、健全な資料（他年度・概要）と突合して真の字を確かめること`,
+        `表に足す前に、対象フォントの cmap または他年度の同一グリフと照合して真の字を確かめること`,
     );
   }
   return out;

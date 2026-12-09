@@ -80,22 +80,8 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   {
     code: "063215", name: "河北町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["format-mismatch"],
-    reason: "確認できた予算説明書・町勢要覧は、複数の款をまとめた円グラフや費目別の集計で、一般会計の歳入・歳出を全款について前年当初額と比較できる表が見つからなかった。",
+    reason: "予算説明書・町勢要覧は複数の款をまとめた集計。議会の提案理由でも地方譲与税など複数の款を一括して説明しており、予算審査特別委員会の公開会議録と町の財政資料を含めて確認した範囲では、一般会計の当初予算額を歳入・歳出の全款で確かめられる表が見つからなかった。",
     url: "https://www.town.kahoku.yamagata.jp/soshiki/kikakuzaiseika/zaisei/184.html",
-    checkedOn: "2026-12-09", ref: "docs/data-sources.md §13-156",
-  },
-  {
-    code: "074667", name: "矢吹町", dataset: "budget", fiscalYears: ["R6"],
-    categories: ["broken-text-layer"],
-    reason: "当初予算説明書の款別表は文字と金額が文字化けし、当初予算書でも正確に抽出できない。",
-    url: "https://www.town.yabuki.fukushima.jp/page/page004398.html",
-    checkedOn: "2026-12-09", ref: "docs/data-sources.md §13-156",
-  },
-  {
-    code: "074667", name: "矢吹町", dataset: "budget", fiscalYears: ["R3"],
-    categories: ["scanned-image", "format-mismatch"],
-    reason: "文字のある説明書は議会修正前の原案。成立後の予算書は紙をスキャンした画像で、同じ年度の款別比較表を抽出できない。",
-    url: "https://web.archive.org/web/20230130151712/http://www.town.yabuki.fukushima.jp/page/page004398.html",
     checkedOn: "2026-12-09", ref: "docs/data-sources.md §13-156",
   },
   // ==== 中核市 第5弾（2026-08-23・loop.md 第6巡・docs §13-6）==================================

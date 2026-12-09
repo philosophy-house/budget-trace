@@ -241,6 +241,8 @@ export const budgetLineFactSchema = z.object({
   /** 前年度当初予算額（千円）。資料に無ければ null */
   prevAmount: z.number().nullable(),
   locator: locatorSchema,
+  /** 当年の成立額と前年額の出典が異なるときの、前年額の位置 */
+  prevLocator: locatorSchema.optional(),
 });
 export type BudgetLineFact = z.infer<typeof budgetLineFactSchema>;
 
