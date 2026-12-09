@@ -78,6 +78,13 @@ export interface UnrecordableRecord {
 
 export const UNRECORDABLE: UnrecordableRecord[] = [
   {
+    code: "174076", name: "中能登町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "町の当初予算概要と議会だよりでは、歳入の複数款が「その他」などにまとめられている。各年度の議決資料で一般会計の可決を確認したが、款別に前年度当初額と比較できる予算書の第1表・事項別明細書は確認できなかった。",
+    url: "https://www.town.nakanoto.ishikawa.jp/soshiki/soumu/5/5/1/4546.html",
+    checkedOn: "2026-12-09", ref: "docs/data-sources.md §13-161",
+  },
+  {
     code: "392057", name: "土佐市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["format-mismatch"],
     reason: "3月市議会の議決と一般会計当初総額を各年度で確認。7年度とも市長の提案説明は歳入の複数款を合算し、歳出は性質別。広報・補正の議事録・県資料も確認したが、全款の当初額を特定できない。議決後の予算書第1表または事項別明細書の総括が再開点。",

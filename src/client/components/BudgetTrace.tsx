@@ -2447,7 +2447,7 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
             archiveUrl: c.archiveUrl,
             // ドロワーで自サーバーの原本コピーを開く（エビデンス3層の③。発行元・魚拓は補助リンク）。
             // 要許可の資料だけは openViewer が発行元（魚拓）へのディープリンクに振り替える
-            open: f?.localUrl
+            open: !c.preferLandingPage && f?.localUrl
               ? () =>
                   openViewer({
                     url: f.localUrl,

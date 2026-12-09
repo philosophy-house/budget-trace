@@ -1,0 +1,19 @@
+{
+  "sourceId": "oyamazaki-yosan-r8",
+  "files": [
+    {
+      "filename": "R8tousyo_jikoubetu_soukatu.pdf",
+      "sha256": "f7e7556295b74ef24f1203d9f535d219cfa36c3b48a15efd1e97edcef0ef069f",
+      "bytes": 296091,
+      "fetchedAt": "2026-12-09T13:53:52.237Z",
+      "fetchedFrom": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R8tousyo_jikoubetu_soukatu.pdf"
+    },
+    {
+      "filename": "R8tousyo_syuuseikketu.pdf",
+      "sha256": "d69e824835051bab0988c555e99fe9b785a27d0a40fb6c65bf014bfcd4abce8a",
+      "bytes": 6053673,
+      "fetchedAt": "2026-12-09T13:53:56.049Z",
+      "fetchedFrom": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R8tousyo_syuuseikketu.pdf"
+    }
+  ]
+}

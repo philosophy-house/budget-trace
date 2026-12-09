@@ -1,0 +1,19 @@
+{
+  "sourceId": "oyamazaki-yosan-r5",
+  "files": [
+    {
+      "filename": "02zikoubetusoukatugenan.pdf",
+      "sha256": "83df79aca7b402edfbca48eb753f3d931ec69d1bc90ff0abed869f7b9a17b11c",
+      "bytes": 375527,
+      "fetchedAt": "2026-12-09T13:54:02.668Z",
+      "fetchedFrom": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02zikoubetusoukatugenan.pdf"
+    },
+    {
+      "filename": "06syuseian.pdf",
+      "sha256": "e7c680fe086d4c4abd4ee47786cb89fd2ad2d47f1a9cbd71fc14804eb96b2b2b",
+      "bytes": 8498994,
+      "fetchedAt": "2026-12-09T13:54:07.528Z",
+      "fetchedFrom": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/06syuseian.pdf"
+    }
+  ]
+}
