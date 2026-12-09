@@ -54115,6 +54115,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
     "target": "page"
   },
+  "/sources/yabuki-yosan-setsumeisho-r6/1714014505_doc_11_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
+    "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
   "/sources/yabuki-yosan-setsumeisho-r5/1680499341_doc_11_0.pdf": {
     "mode": "origin",
     "href": "https://www.town.yabuki.fukushima.jp/page/page004398.html",

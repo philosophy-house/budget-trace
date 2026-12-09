@@ -94922,6 +94922,25 @@
       "rawSha256": "cd9448dfef008dd49bb5c0b9d056ba1d4b895291d75638fd89aeb6593ce9662b"
     },
     {
+      "sourceId": "yabuki-yosan-setsumeisho-r6",
+      "url": "https://www.town.yabuki.fukushima.jp/data/doc/1714014505_doc_11_0.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251110022118/https://www.town.yabuki.fukushima.jp/data/doc/1714014505_doc_11_0.pdf",
+      "waybackTimestamp": "20251110022118",
+      "checkedAt": "2026-12-09T06:30:50.381Z",
+      "sha256Match": true,
+      "waybackBytes": 2294096,
+      "rawSha256": "89250b0cf8858b6d1d013d08bc9e7c4d302ed32224aa3b5cc9c98e407e6a8010"
+    },
+    {
+      "sourceId": "yabuki-yosan-setsumeisho-r6",
+      "url": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209055716/https://www.town.yabuki.fukushima.jp/page/page004398.html",
+      "waybackTimestamp": "20261209055716",
+      "checkedAt": "2026-12-09T06:31:22.219Z"
+    },
+    {
       "sourceId": "yabuki-yosan-setsumeisho-r7",
       "url": "https://www.town.yabuki.fukushima.jp/data/doc/1756257166_doc_11_0.pdf",
       "kind": "file",

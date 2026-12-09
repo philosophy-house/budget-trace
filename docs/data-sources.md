@@ -21916,13 +21916,59 @@ R7・R3 の概要の編成方針が骨格予算と明記する。R8 の前年度
 
 次に事業を扱う場合、[R8 概要](https://www.town.kitahiroshima.lg.jp/uploaded/attachment/27513.pdf)物理 p.3〜6 に事業名・予算額（千円）・主務課を載せるが、政策別で款番号はない。決算側には[令和6年度主要施策の概要](https://www.town.kitahiroshima.lg.jp/uploaded/attachment/27496.pdf)があり、171ページ中140ページに「主要施策成果シート」がある。物理 p.126 のバス運行事業には款項目・決算額（円）・財源・成果が載る。[掲載ページ](https://www.town.kitahiroshima.lg.jp/soshiki/4/1221.html)
 
-#### 矢吹町（R8・R7・R5・R4・R2）
+#### 矢吹町（R8・R7・R6・R5・R4・R2）
 
 [当初予算書及び決算書](https://www.town.yabuki.fukushima.jp/page/page004398.html)の「当初予算説明書」にある一般会計の事項別明細書「総括」を使う。歳入・歳出はそれぞれ物理 p.4/5、R4 のみ p.2/3。歳入側の「総括」と歳出側の財源見出しを除かないと最初の町税・議会費の款名に付く。R2 は現行一覧から消えたが、[旧一覧](https://web.archive.org/web/20230130151712/http://www.town.yabuki.fukushima.jp/page/page004398.html)と[説明書の保存版](https://web.archive.org/web/20250620201500id_/https://www.town.yabuki.fukushima.jp/data/doc/1590452371_doc_11_0.pdf)が残る。
 
 - R2 の前年度 9,213,000千円は H31 の修正可決額。町債 934,900千円と総務費 1,006,143千円も[会議録](https://www.town.yabuki.fukushima.jp/data/doc/1562654374_doc_20_0.pdf)の修正案と一致した。
-- R3 は旧一覧の「原案」と「説明書」のリンク表示が入れ替わっている。文字のある[説明書](https://web.archive.org/web/20250803125142id_/https://www.town.yabuki.fukushima.jp/data/doc/1641272828_doc_32_0.pdf)は修正前 7,450,000千円。[修正後の予算書](https://web.archive.org/web/20250620195012id_/https://www.town.yabuki.fukushima.jp/data/doc/1641272696_doc_32_0.pdf)は全9ページが画像。R4 の前年度額 7,410,020千円は[議会の修正可決](https://www.town.yabuki.fukushima.jp/data/doc/1632277982_doc_20_0.pdf)を反映した当初額。
-- R6 は[説明書](https://www.town.yabuki.fukushima.jp/data/doc/1714014505_doc_11_0.pdf)の文字対応表がなく、既存の復号でも読めない。当初予算書も文字化けしている。
+- R3 は旧一覧の「原案」と「説明書」のリンク表示が入れ替わっている。文字のある[説明書](https://web.archive.org/web/20250803125142id_/https://www.town.yabuki.fukushima.jp/data/doc/1641272828_doc_32_0.pdf)は修正前 7,450,000千円。[修正後の予算書](https://web.archive.org/web/20250620195012id_/https://www.town.yabuki.fukushima.jp/data/doc/1641272696_doc_32_0.pdf)は全8ページの画像。物理 p.1–2 は差し替える歳入3款・歳出7款を原案の額と並記し、p.3–8 はその内訳を載せる。原案の36行に修正を反映すると歳入・歳出ともに7,410,020千円、前年度は8,230,000千円。廃止・新設款を含め R2 の当年度・R4 の前年度と各款を照合した。R4 の前年度額 7,410,020千円は[議会の修正可決](https://www.town.yabuki.fukushima.jp/data/doc/1632277982_doc_20_0.pdf)を反映した当初額。
+- R6 の[説明書](https://www.town.yabuki.fukushima.jp/data/doc/1714014505_doc_11_0.pdf)物理 p.4–5 の文字対応を、R7 原本の同じグリフ番号・輪郭・字幅から特定した。R6 自身の歳入22款・歳出13款は各8,342,000千円。R6 の前年度欄（8,100,000千円）と R5 当初、R6 当初と R7 の前年度欄が全款で一致した。
+
+<details>
+<summary>矢吹町 R3 の款別照合（千円）</summary>
+
+新設・廃止の行も原案の総括に従う。修正書の欄にページがある款は、成立額をそのページの訂正後の額と照合した。
+
+| 区分 | 款 | 原案 | 成立 | 前年度当初 | 修正書（物理頁） |
+|---|---|---:|---:|---:|---:|
+| 歳入 | 町税 | 2,237,632 | 2,237,632 | 2,320,532 | — |
+| 歳入 | 地方譲与税 | 99,000 | 99,000 | 106,930 | — |
+| 歳入 | 利子割交付金 | 2,000 | 2,000 | 2,400 | — |
+| 歳入 | 配当割交付金 | 5,000 | 5,000 | 6,500 | — |
+| 歳入 | 株式等譲渡所得割交付金 | 5,000 | 5,000 | 5,000 | — |
+| 歳入 | 地方消費税交付金 | 420,000 | 420,000 | 440,000 | — |
+| 歳入 | 法人事業税交付金 | 12,000 | 12,000 | 0 | — |
+| 歳入 | ゴルフ場利用税交付金 | 12,000 | 12,000 | 16,000 | — |
+| 歳入 | 自動車税環境性能割交付金 | 8,000 | 8,000 | 10,000 | — |
+| 歳入 | 地方特例交付金 | 68,671 | 68,671 | 13,000 | — |
+| 歳入 | 地方交付税 | 1,738,882 | 1,738,882 | 1,784,172 | — |
+| 歳入 | 交通安全対策特別交付金 | 2,000 | 2,000 | 2,000 | — |
+| 歳入 | 分担金及び負担金 | 4,620 | 4,620 | 5,487 | — |
+| 歳入 | 使用料及び手数料 | 97,596 | 97,596 | 98,618 | — |
+| 歳入 | 国庫支出金 | 1,045,220 | 1,034,430 | 1,109,696 | 1 |
+| 歳入 | 県支出金 | 675,697 | 660,507 | 945,194 | 1 |
+| 歳入 | 財産収入 | 71,779 | 71,779 | 90,504 | — |
+| 歳入 | 寄附金 | 16,004 | 16,004 | 22,004 | — |
+| 歳入 | 繰入金 | 260,026 | 246,026 | 469,123 | 1 |
+| 歳入 | 繰越金 | 40,000 | 40,000 | 20,000 | — |
+| 歳入 | 諸収入 | 70,373 | 70,373 | 106,739 | — |
+| 歳入 | 町債 | 558,500 | 558,500 | 656,100 | — |
+| 歳入 | 自動車取得税交付金 | 0 | 0 | 1 | — |
+| 歳出 | 議会費 | 106,671 | 106,671 | 104,612 | — |
+| 歳出 | 総務費 | 957,606 | 951,619 | 1,055,709 | 2 |
+| 歳出 | 民生費 | 1,900,073 | 1,867,703 | 1,773,883 | 2 |
+| 歳出 | 衛生費 | 886,580 | 886,580 | 894,509 | — |
+| 歳出 | 労働費 | 1,900 | 1,900 | 1,200 | — |
+| 歳出 | 農林水産業費 | 552,467 | 542,457 | 778,043 | 2 |
+| 歳出 | 商工費 | 175,176 | 165,976 | 150,953 | 2 |
+| 歳出 | 土木費 | 822,100 | 818,054 | 961,609 | 2 |
+| 歳出 | 消防費 | 280,852 | 280,852 | 304,601 | — |
+| 歳出 | 教育費 | 1,032,596 | 1,017,323 | 1,121,899 | 2 |
+| 歳出 | 災害復旧費 | 397 | 397 | 334,205 | — |
+| 歳出 | 公債費 | 723,582 | 723,582 | 738,777 | — |
+| 歳出 | 予備費 | 10,000 | 46,906 | 10,000 | 2 |
+
+</details>
 
 利用条件は[個人情報保護方針の「１　著作権について」](https://www.town.yabuki.fukushima.jp/page/page001081.html)に記載があり、無断での転用・引用を禁じる。[トップページ以外のリンクは担当への問い合わせを求めている](https://www.town.yabuki.fukushima.jp/page/page009102.html)ため、既存の取り扱いに沿って `noDeepLink` を設定した。
 
@@ -21934,8 +21980,14 @@ R8 も修正動議が出たが、[本会議録](https://www.town.yabuki.fukushim
 
 WARP の[R7](https://warp.ndl.go.jp/20250707/20250707095852/https://www.town.kahoku.yamagata.jp/material/files/group/5/20240327.pdf) p.43/44、[R6](https://warp.ndl.go.jp/20240707/20240706193338/https://www.town.kahoku.yamagata.jp/material/files/group/5/R6_wakariyasui.pdf) p.53/54、[R5](https://warp.ndl.go.jp/20230707/20230707011652/https://www.town.kahoku.yamagata.jp/material/files/group/5/wakariyasui_web.pdf) p.52/53 の予算説明書も当年のみの合算図。R7・R6 の町勢要覧 p.41、R5〜R2 の同 p.47 は歳入を集約しており、歳出の年次比較は決算。一般会計の全款を千円単位で前年当初額と照合できる成立版が見つかった場合に再調査する。
 
+町議会の3月本会議の提案理由と予算審査特別委員会の会議録をR2〜R8の35件で確認した。提案理由ではR2〜R4は歳入第2〜9款、R5〜R8は第2〜10款を一括して説明し、各款の予算額を示していない。該当箇所は [R2（WARP・HTML）](https://warp.ndl.go.jp/20220708/20220707125613/http://db.town.kahoku.yamagata.jp/kaigiroku/R2/r02-03t-01-0303.html)、[R3 物理p.25](https://www.town.kahoku.yamagata.jp/material/files/group/1/r03-03t-01-0303.pdf#page=25)、[R4 p.20](https://www.town.kahoku.yamagata.jp/material/files/group/1/r04-03t-01-0303.pdf#page=20)、[R5 p.23](https://www.town.kahoku.yamagata.jp/material/files/group/16/r05-03t-01-0303.pdf#page=23)、[R6 p.26](https://www.town.kahoku.yamagata.jp/material/files/group/16/r06-03t-01-0305.pdf#page=26)、[R7 p.27](https://www.town.kahoku.yamagata.jp/material/files/group/16/20250303.pdf#page=27)、[R8 p.34（取下げ前の案）](https://www.town.kahoku.yamagata.jp/material/files/group/16/02-r08-03t-01-0303.pdf#page=34)。
+
+委員会では予算書のページを指定して質疑する。例えばR7は歳出を第1〜4款、第5〜8款、第9〜14款に分け、歳入は全款と調書をまとめて扱う。公開会議録に一般会計の「第1表 歳入歳出予算」の添付や全款の金額の読上げは見つからなかった。[R7 予算審査特別委員会初日](https://www.town.kahoku.yamagata.jp/material/files/group/16/202503101.pdf)・[R3〜R8 会議録の年度別索引](https://www.town.kahoku.yamagata.jp/gyouseizyouhou/kahokutyougikai/kaigiroku/index.html)・[R2 会議録一覧（WARP）](https://warp.ndl.go.jp/20220708/20220707125613/https://www.town.kahoku.yamagata.jp/13214.html)。
+
+町の財政公表資料にも、補正を含まない当初時点の全款表は見つからなかった。県のR7「市町村概要」は普通会計の百万円単位で、河北町の歳入のうち36億9,000万円を「その他」にまとめている。再調査の手掛かりは議決後の一般会計予算書「第1表 歳入歳出予算」と、前年度額も載る歳入歳出予算事項別明細書の「総括」。[町の財政状況等の公表](https://www.town.kahoku.yamagata.jp/soshiki/kikakuzaiseika/zaisei/3340/index.html)・[県の市町村概要 p.50](https://www.pref.yamagata.jp/documents/52104/r7sityousongaiyou.pdf#page=50)。
+
 [R8 説明書](https://www.town.kahoku.yamagata.jp/material/files/group/5/yosan2026.pdf)の物理 p.8〜44「基本目標別主要施策・予算」は、所管・事業費（万円）を持つテーマ別カード。p.45〜46 の集計図と、[町勢要覧の年度別資料](https://www.town.kahoku.yamagata.jp/soshiki/kikakuzaiseika/kouhoukoutyou_toukeikakari/478/4403.html)を区別する。[3月13日会議録](https://www.town.kahoku.yamagata.jp/material/files/group/16/10-r08-03t-05-0313.pdf)が成立の根拠。R2〜R5 には[交付金事業に限った効果検証](https://www.town.kahoku.yamagata.jp/gyouseizyouhou/gyouzaisei/yosan/3989.html)があり、[R5 版](https://www.town.kahoku.yamagata.jp/material/files/group/5/R5kokakensho.pdf) p.1 に事業名・所管・実績額（円）・結果・効果が並ぶ。[利用条件](https://www.town.kahoku.yamagata.jp/soshiki/kahokuchoyakuba/yakuba/937.html)は「各ページに掲載の記事や写真・イラストなどの、無断での転載、複製を禁じます。」。[オープンデータ一覧](https://www.town.kahoku.yamagata.jp/soshiki/kikakuzaiseika/seisaku/4655.html)の対象に予算書はなかった。
 
 #### 検証と魚拓
 
-2026-12-09 の照合で、収録した12資料すべての SHA-256 が偵察時の原本と一致した。発行元から取った11資料は Wayback の写しも全件でハッシュ一致。矢吹町 R2 は最初から Wayback の写しを取得した。収録年度が連続する組み合わせでは前年の当年度額と翌年の前年度額を全款で比較し、不一致はなかった。
+2026-12-09 の照合で、再調査で追加した矢吹町 R6 を含む13資料すべての SHA-256 が偵察時の原本と一致した。発行元から取った12資料は Wayback の写しも全件でハッシュ一致。矢吹町 R2 は最初から Wayback の写しを取得した。収録年度が連続する組み合わせでは前年の当年度額と翌年の前年度額を全款で比較し、不一致はなかった。
