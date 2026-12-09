@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "shinkamigoto-yosan-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-09T13:08:07.666Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 16940195,
+  "expenditureTotal": 16940195,
+  "prevRevenueTotal": 19717591,
+  "prevExpenditureTotal": 19717591,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1890341,
+      "prevAmount": 1770281,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 119199,
+      "prevAmount": 139199,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 500,
+      "prevAmount": 500,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 24000,
+      "prevAmount": 15000,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 420000,
+      "prevAmount": 422000,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 6000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 3001,
+      "prevAmount": 66318,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 7700000,
+      "prevAmount": 7700000,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1000,
+      "prevAmount": 1300,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 68523,
+      "prevAmount": 69670,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 275655,
+      "prevAmount": 272246,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 1481983,
+      "prevAmount": 1572294,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 1502780,
+      "prevAmount": 1867077,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 66070,
+      "prevAmount": 51409,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 303200,
+      "prevAmount": 203200,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 739666,
+      "prevAmount": 306161,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 30000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 193277,
+      "prevAmount": 158436,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 2105000,
+      "prevAmount": 5057500,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 117110,
+      "prevAmount": 122620,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 2527146,
+      "prevAmount": 2379975,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 3683781,
+      "prevAmount": 3953001,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 2841378,
+      "prevAmount": 3637565,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 10,
+      "prevAmount": 10,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 1148208,
+      "prevAmount": 1600686,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 928648,
+      "prevAmount": 1037271,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1630640,
+      "prevAmount": 1512658,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 853211,
+      "prevAmount": 973407,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1458487,
+      "prevAmount": 2694638,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 24007,
+      "prevAmount": 20216,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 1697569,
+      "prevAmount": 1755544,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 30000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "01.一般会計【Ｒ7当初】.pdf",
+        "page": 11
+      }
+    }
+  ]
+}

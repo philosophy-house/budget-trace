@@ -5188,6 +5188,13 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第142巡（§13-160）。一般会計当初予算。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shinkamigoto-yosan-${fy}`, muniCode: "424111", muniName: "新上五島町", prefName: "長崎県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `miyota-yosan-${fy}`, muniCode: "203238", muniName: "御代田町", prefName: "長野県", isPref: false,
+    })),
     // 第141巡（§13-159）。黒石市・武雄市・坂出市の一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kuroishi-yosan-shiryo-${fy}`, muniCode: "022047", muniName: "黒石市", prefName: "青森県", isPref: false,

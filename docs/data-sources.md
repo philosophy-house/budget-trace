@@ -21553,7 +21553,7 @@ curl 既定の UA の HEAD は 200 を返したので、UA で弾く WAF の可�
 
 #### 人の判断待ち
 
-- **土佐市（高知・392057）は偵察できなかった**: 市のサイト（www.city.tosa.lg.jp）が Incapsula のボット判定を返し（HTTP 200 で本文は「Request unsuccessful. Incapsula incident ID」）、
+- **土佐市（高知・392057）はこの時点で偵察できなかった。第142巡で7年度の広報・会議録を確認（§13-160）**: 市のサイト（www.city.tosa.lg.jp）が Incapsula のボット判定を返し（HTTP 200 で本文は「Request unsuccessful. Incapsula incident ID」）、
   検索エンジンにも市のページが1件も出ない。偵察はボット判定を避ける取り直し（Cookie とブラウザの UA）と WARP の timemap への問い合わせを権限の判定で止められ、
   それ以上は試していない。**ボット判定を回避して取るか（豊明・大府の前例と、回避しない方針の両方がある）、人がブラウザで年度ページと PDF の直リンクを渡すか**の判断が要る。
   収録できないと確かめたわけではないので `unrecordable.ts` には書いていない。
@@ -22101,3 +22101,80 @@ R3・R2のPDFは現行サイトで404。保存された市財務課の一覧で�
 | R2 | 22067.pdf | 24,403,600 | 24,933,500 | 第61号 | 23549.pdf |
 
 議決資料は市議会の `/site/gikai/kekka.html` の3月定例会。R8〜R2のページ名は順に `2603`、`2503`、`2403`、`2303`、`gian2203`、`gian2103`、`gian2003`。H31の当初額は議案第48号の24,933,500千円。主な事業は財政事情の市広報掲載分（R8は添付41714.pdfの物理p.3、4テーマ11事業の事業名・予算額）。成果はまち・ひと・しごと創生戦略の推進会議資料（39224.pdf）に指標と実績があり、「Bizを中心とした地域内チャレンジ促進事業」のR6相談実績は1,207件。サイトの利用条件（`/site/userguide/copyright.html`、`/soshiki/hisyokouhou/info.html`）は無断使用・転載・二次利用を禁止し、トップ以外への直接リンクには担当への問い合わせを求めている。市指定のオープンデータ一覧に当該予算概要の掲載は確認できなかった。予算画面と収録状況のリンク先を、市のトップページにそろえた。資料の取得先は原本台帳に記録した。[坂出市トップページ](https://www.city.sakaide.lg.jp/)
+
+
+### §13-160 御代田町・新上五島町の一般会計当初予算と土佐市の款別資料（2026-12-09・第142巡）
+
+長野県御代田町・長崎県新上五島町の令和2〜8年度を収録した。総務省R6市町村別決算で団体コードを照合した。両町とも、各年度の事項別明細書「総括」の当年額・前年度当初額を歳入・歳出の全款で採用した。各予算書の「第1表」と総括を別に読み、現行款の当初額がすべて一致することを確認した。
+
+#### 長野県御代田町（203238、16,770人）
+
+予算一覧にはR8・R7を掲載。R6〜R2の予算書は町サイトから削除されていたため、WARPに保存された町の掲載記事とPDFを使った。各年度とも掲載記事に3月定例会での成立、予算書の物理p.2に議決日がある。[町の予算一覧](https://www.town.miyota.nagano.jp/category/yosan/index.html)
+
+|年度|PDF物理頁 歳入／歳出|当初／前年初（千円）|議決日|予算書、掲載ページ|
+|---|---|---:|---|---|
+|R8|10／11|9,863,533／9,541,887|3月13日可決|[PDF](https://www.town.miyota.nagano.jp/file/183175.pdf)、[掲載](https://www.town.miyota.nagano.jp/category/yosan/186193.html)|
+|R7|9／10|9,541,887／8,997,306|3月17日可決|[PDF](https://www.town.miyota.nagano.jp/file/155220.pdf)、[掲載](https://www.town.miyota.nagano.jp/category/yosan/187596.html)|
+|R6|9／10|8,997,306／7,482,759|3月14日可決|[PDF](https://warp.ndl.go.jp/20240808/20240807213946id_/https://www.town.miyota.nagano.jp/file/148078.pdf)、[掲載](https://warp.ndl.go.jp/20240808/20240807174929/https://www.town.miyota.nagano.jp/category/yosan/165554.html)|
+|R5|11–12／13|7,482,759／7,952,599|3月22日可決|[PDF](https://warp.ndl.go.jp/20230810/20230810052328id_/https://www.town.miyota.nagano.jp/file/141581.pdf)、[掲載](https://warp.ndl.go.jp/20230810/20230810020741/https://www.town.miyota.nagano.jp/category/yosan/162599.html)|
+|R4|11–12／13|7,952,599／6,404,265|3月16日可決|[PDF](https://warp.ndl.go.jp/20220809/20220809011125id_/https://www.town.miyota.nagano.jp/file/135545.pdf)、[掲載](https://warp.ndl.go.jp/20220809/20220808184054/https://www.town.miyota.nagano.jp/category/yosan/158670.html)|
+|R3|11–12／13|6,404,265／6,045,745|3月17日可決|[PDF](https://warp.ndl.go.jp/20210813/20210812150040id_/https://www.town.miyota.nagano.jp/file/130426.pdf)、[掲載](https://warp.ndl.go.jp/20210813/20210812090428/https://www.town.miyota.nagano.jp/category/yosan/154796.html)|
+|R2|11–12／13|6,045,745／5,816,605|3月16日可決|[PDF](https://warp.ndl.go.jp/20200814/20200814034642id_/https://www.town.miyota.nagano.jp/file/124845.pdf)、[掲載](https://warp.ndl.go.jp/20200814/20200813222309/https://www.town.miyota.nagano.jp/category/yosan/150836.html)|
+
+歳入22款・歳出14款。6組の年度間で款番号ごとの比較額は216件すべて一致。歳入第9款はR3原表の「自動車取得税交付金」からR4原表の「環境性能割交付金」に変わり、R3当初・R4前年はともに5,300千円。R3の第1表では旧款名の下の項が「自動車税環境性能割交付金」。R2の同款の前年10,160千円には、旧自動車取得税7,420千円と環境性能割2,740千円が含まれる。表記は各年度の原表に従った。
+
+H31・R5は町長選挙に伴う骨格予算。R2の前年度欄5,816,605千円はH31年3月の提案額と一致し、3月19日に原案可決。R6の前年度欄7,482,759千円はR5の骨格当初額と全36款で一致した。R2・R5・R6の画面に骨格予算の注記を付けた。[H31年3月提案p.29](https://www.town.miyota.nagano.jp/file/120784.pdf#page=29)・[3月議決](https://www.town.miyota.nagano.jp/file/120790.pdf)・[H31年6月会議録p.9](https://www.town.miyota.nagano.jp/file/122218.pdf#page=9)・[R5年6月会議録p.27](https://www.town.miyota.nagano.jp/file/144765.pdf#page=27)・[R6年3月会議録p.39](https://www.town.miyota.nagano.jp/file/149309.pdf#page=39)
+
+R8広報「やまゆり」4月号p.8–9右側に「重点施策」「その他重点事業」の事業名・概算額・説明。左側は特別会計と企業会計。教育委員会の点検評価報告書はR8版にR7の成果・事業費・事業ごとの評価を掲載する。p.5の学力向上対策事業は7,626千円。[広報予算特集](https://www.town.miyota.nagano.jp/file/183201.pdf)・[教育委員会の報告書](https://www.town.miyota.nagano.jp/file/185835.pdf#page=5)
+
+予算書の掲載記事は全年度ともフッターに「Copyright 御代田町 All Rights Reserved.」。オープンデータの利用条件は同町の一覧に掲載された資料に適用され、予算書の掲載は確認できなかった。原本の閲覧先は町またはWARPに振り替える。[オープンデータ一覧と適用条件](https://www.town.miyota.nagano.jp/category/data/150542.html)
+
+#### 長崎県新上五島町（424111、16,682人）
+
+財政課の各年度「新上五島町の予算書」から一般会計【当初】を確認した。原本は同じCGIから配信され、PDF名はURLのクエリに含まれる。取得時に原本名を保存し、取得元にはクエリを含むURLを記録する。[町の予算書一覧](https://official.shinkamigoto.net/goto_chosei.php?wcid=l00004)
+
+| 年度 | 年度ページ | 歳入/歳出の物理ページ | 当年・前年総額（千円） | 議案番号・3月原案可決日 | 3月会議録の議決一覧の物理頁 |
+|---|---|---|---|---|---|
+| R8 | [年度ページ](https://official.shinkamigoto.net/goto_chosei_full.php?eid=07829&wcid=l00004) | [9/10](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=07829&fileid=00000016&/01.%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E3%80%90R8%E5%BD%93%E5%88%9D%E3%80%91.pdf&disp=inline#page=9) | 17,577,426 / 16,940,195 | 13号・13日 | [p.7](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=07833&fileid=00000017&/R08.03%E3%80%80%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%96%B0%E4%B8%8A%E4%BA%94%E5%B3%B6%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%88%E5%89%AF%E6%9C%AC%EF%BC%89R8.3.3-11.pdf&disp=inline#page=7) |
+| R7 | [年度ページ](https://official.shinkamigoto.net/goto_chosei_full.php?eid=07215&wcid=l00004) | [10/11](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=07215&fileid=00000016&/01.%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E3%80%90%EF%BC%B27%E5%BD%93%E5%88%9D%E3%80%91.pdf&disp=inline#page=10) | 16,940,195 / 19,717,591 | 23号・13日 | [p.8](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=07193&fileid=00000017&/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E7%AC%AC1%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9AR07.03.04-13.pdf&disp=inline#page=8) |
+| R6 | [年度ページ](https://official.shinkamigoto.net/goto_chosei_full.php?eid=06610&wcid=l00004) | [10/11](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=06610&fileid=00000016&/01.%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E3%80%90R6%E5%BD%93%E5%88%9D%E3%80%91.pdf&disp=inline#page=10) | 19,717,591 / 17,968,808 | 33号・14日 | [p.10](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=06571&fileid=00000017&/%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%96%B0%E4%B8%8A%E4%BA%94%E5%B3%B6%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%88%E5%89%AF%E6%9C%AC%EF%BC%89%E3%80%90%E8%A3%BD%E6%9C%AC%E3%83%87%E3%83%BC%E3%82%BF%E3%80%91%E2%80%BB%E9%96%B2%E8%A6%A7%E7%94%A8%E9%BB%92%E5%A1%97%E3%82%8AP37%2C41.pdf&disp=inline#page=10) |
+| R5 | [年度ページ](https://official.shinkamigoto.net/goto_chosei_full.php?eid=06008&wcid=l00004) | [10/11](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=06008&fileid=00000016&/01.%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E3%80%90%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%80%91.pdf&disp=inline#page=10) | 17,968,808 / 17,650,366 | 29号・13日 | [p.8](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=05984&fileid=00000017&/kaigiroku-teirei-R5-1.pdf&disp=inline#page=8) |
+| R4 | [年度ページ](https://official.shinkamigoto.net/goto_chosei_full.php?eid=05353&wcid=l00004) | [11/12](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=05353&fileid=00000017&/r4ippan-tousyo.pdf&disp=inline#page=11) | 17,650,366 / 15,638,571 | 17号・11日 | [p.8](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=05536&fileid=00000016&/kaigiroku-teirei-R4-1.pdf&disp=inline#page=8) |
+| R3 | [年度ページ](https://official.shinkamigoto.net/goto_chosei_full.php?eid=04874&wcid=l00004) | [10/11](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=04874&fileid=00000017&/r3ippan-tousyo.pdf&disp=inline#page=10) | 15,638,571 / 16,725,339 | 46号・12日 | [p.9](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=04868&fileid=00000018&/R03.03.02-12%E3%80%80%E4%BB%A4%E5%92%8C%EF%BC%93%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%96%B0%E4%B8%8A%E4%BA%94%E5%B3%B6%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%AE%9A%E4%BE%8B%E4%BC%9A.pdf&disp=inline#page=9) |
+| R2 | [年度ページ](https://official.shinkamigoto.net/goto_chosei_full.php?eid=04272&wcid=l00004) | [9/10](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=04272&fileid=00000017&/r2ippan-tousyo.pdf&disp=inline#page=9) | 16,725,339 / 15,454,731 | 34号・18日 | [p.10](https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=04268&fileid=00000018&/kaigiroku-teirei02-01.pdf&disp=inline#page=10) |
+
+全年度とも歳入21款・歳出13款。H31原本を含め、隣接年度の当初額と前年列が全款で一致。R2歳入の廃止款「自動車取得税交付金」は当年0、前年21,000千円。各年の3月定例会の議決一覧で原案可決を確認した。H31〜R8の編成方針と町議会会議録に骨格・肉付けの記載は確認できなかった。[H31年度の予算書](https://official.shinkamigoto.net/goto_chosei_full.php?eid=03697&wcid=l00004)・[町の予算編成方針](https://official.shinkamigoto.net/goto_chosei_full.php?eid=00334&wcid=l00004)
+
+主な事業はR2〜R5「予算参考資料【当初】」の主要建設事業等一覧。R5はp.5〜11に一般会計の新規・継続233行があり、事業名・当年度額・財源を記載。成果はR7政策評価（R6実績）の24政策・85指標に目標と実績、個別事務事業評価にR2〜R6決算と評価がある。[R5年度予算資料](https://official.shinkamigoto.net/goto_chosei_full.php?eid=06008&wcid=l00004)・[政策評価の資料](https://official.shinkamigoto.net/goto_chosei_full.php?eid=05113&wcid=l00004)
+
+町の著作権条項は法定の複製・引用等を除いて無断複製・転載・改変を禁じる。広報資料等を説明材料として刊行物に転載する場合の説明もある。町のオープンデータカタログに予算書の登載は確認できなかった。リンク規定は個別ページも原則自由としている。[著作権条項](https://official.shinkamigoto.net/goto_chosei_full.php?eid=06487&wcid=l00008)・[リンク規定](https://official.shinkamigoto.net/goto_chosei_full.php?eid=06488&wcid=l00008)
+
+#### 高知県土佐市（392057、25,646人）
+
+総額は市議会3月定例会の市長提案説明を千円に換算。各年の前年度増減額と隣接年度の総額が一致する。閉会日の議案名、議案番号、採決結果まで確認。議会付録は各年の目次と資料名を確認した。
+
+|年度|一般会計当初／前年度（千円）|原案可決|3月議会資料|市公式の5月号と確認範囲|
+|---|---:|---|---|---|
+|R2|14,778,178／16,471,726|3月17日、議案第23号|[提案説明](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=295&schedule_id=2)・[採決](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=295&schedule_id=5)・[付録](https://ssp.kaigiroku.net/tenant/tosa/MaterialList.html?council_id=297&schedule_id=1&minute_id=1)|[5月号](https://www.city.tosa.lg.jp/download/?fid=27292&id=175&t=KH) p.3の掲載文を検索索引で確認。PDF本体未取得|
+|R3|16,150,978／14,778,178|3月24日、議案第41号|[提案説明](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=310&schedule_id=2)・[採決](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=310&schedule_id=5)・[付録](https://ssp.kaigiroku.net/tenant/tosa/MaterialList.html?council_id=312&schedule_id=1&minute_id=1)|[5月号](https://www.city.tosa.lg.jp/download/?fid=31157&id=187&t=KH) 年別一覧のリンクまで。PDFの該当面未確認|
+|R4|15,724,070／16,150,978|3月22日、議案第47号|[提案説明](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=322&schedule_id=2)・[採決](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=322&schedule_id=5)・[付録](https://ssp.kaigiroku.net/tenant/tosa/MaterialList.html?council_id=324&schedule_id=1&minute_id=1)|[5月号](https://www.city.tosa.lg.jp/download/?fid=34308&id=199&t=KH) p.4–5（歳出の性質別グラフはp.5）|
+|R5|14,972,495／15,724,070|3月22日、議案第22号|[提案説明](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=338&schedule_id=2)・[採決](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=338&schedule_id=5)・[付録](https://ssp.kaigiroku.net/tenant/tosa/MaterialList.html?council_id=340&schedule_id=1&minute_id=1)|[5月号](https://www.city.tosa.lg.jp/download/?fid=38555&id=211&t=KH) p.4–5（Waybackで実ファイル回収、目視）|
+|R6|15,697,833／14,972,495|3月19日、議案第39号|[提案説明](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=349&schedule_id=2)・[採決](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=349&schedule_id=5)・[付録](https://ssp.kaigiroku.net/tenant/tosa/MaterialList.html?council_id=351&schedule_id=1&minute_id=1)|[5月号](https://www.city.tosa.lg.jp/download/?fid=43054&id=223&t=KH) p.2–3（歳出グラフp.2）|
+|R7|17,594,315／15,697,833|3月18日、議案第23号|[提案説明](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=364&schedule_id=2)・[採決](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=364&schedule_id=5)・[付録](https://ssp.kaigiroku.net/tenant/tosa/MaterialList.html?council_id=366&schedule_id=1&minute_id=1)|[5月号](https://www.city.tosa.lg.jp/download/?fid=47695&id=235&t=KH) p.2–3（歳出グラフp.2）|
+|R8|21,883,583／17,594,315|3月17日、議案第20号|[提案説明](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=379&schedule_id=2)・[採決](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=379&schedule_id=5)・[付録](https://ssp.kaigiroku.net/tenant/tosa/MaterialList.html?council_id=381&schedule_id=1&minute_id=1)|[5月号](https://www.city.tosa.lg.jp/download/?fid=52140&id=248&t=KH) p.2–3（歳入・歳出グラフp.3）|
+
+[H31提案説明](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=285&schedule_id=2)の16,471,726千円はR2で述べた前年当初と一致。R4議案47号は原案可決。続いて採決された[附帯決議](https://ssp.kaigiroku.net/tenant/tosa/MaterialList.html?council_id=324&schedule_id=2&minute_id=1)は予算額の修正を伴わない。H31、R2〜R8の当初議案提案説明に「骨格予算」「肉付け予算」の記載はなく、前年度欄を肉付後とみなす根拠はない。[市長選挙](https://www.city.tosa.lg.jp/life/detail.php?hdnKey=958)はR5年10月22日。
+
+##### 収録要件と照合した資料
+
+- **市議会**　7年とも市長の当初予算総額は明示。歳出の説明は人件費・普通建設事業費などの性質別。歳入は国・県支出金を合算し、地方譲与税、使用料及び手数料、財産収入等を一括して説明する。R8で後者は2,371,286千円。3月の本会議付録に一般会計予算書の第1表または事項別明細書の添付なし。各年の付録は議員提出議案・意見書等。R4の附帯決議が一般会計予算に関する例外。
+- **補正・財政事情**　R2〜R8の5月臨時会・6月定例会のうち最初に開かれた会議およびR6・R8の6月会議も、補正の提案・専決承認箇所と本会議への添付資料の有無を確認した。議事録の補正前後の総額、変更事業、変動した費目の説明だけから全款を特定できない。公開議事録番号はR2 298、R3 313、R4 329、R5 341、R6 352・353、R7 367、R8 382・383。例として[R3・補正1回](https://ssp.kaigiroku.net/tenant/tosa/SpMinuteView.html?council_id=313&schedule_id=2)は2,468万8千円の追加で、補正前全款を説明していない。[財政係の分掌](https://www.city.tosa.lg.jp/life/detail.php?hdnKey=256)には財政事情の公表があるが、[企画財政課の全記事一覧](https://www.city.tosa.lg.jp/life/list.php?hdnSKBN=C&hdnZoku=1020)に一般会計の当初・補正予算書や当初全款を載せた半期報告を見つけられず。[告示情報](https://www.city.tosa.lg.jp/life/list.php?hdnKeyword=%E5%91%8A%E7%A4%BA%E6%83%85%E5%A0%B1)も「ただいま準備中です」。
+- **市広報の当初予算特集**　R5の[Wayback原本](https://web.archive.org/web/20230425174309id_/https://www.city.tosa.lg.jp/download/?t=KH&id=211&fid=38555)はp.4に歳入の「その他」が2つ、p.5に歳出性質別。前年度列がある表は各会計の総額。物理p.4・5を pipeline:try-parse kofu-yosansho にかけると「歳入合計 行が見つかりません」。表自体の情報量が不足する。R8 p.3も同様。歳入その他1,297,780千円と231,686千円を分解できない。R2・R3は上表に記した範囲に限り、判断には両年度の3月議事録を用いた。
+- **別原典**　[市の財政状況資料集](https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5147)は決算統計。[決算審査意見書](https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5136)のR5一般会計歳入表は予算現額・調定額・収入済額・不納欠損額等で、当初全款表を確認できず。[県市町村便覧の土佐市個票](https://www.pref.kochi.lg.jp/doc/2021080200157/file_contents/file_2026319485517_1.pdf#page=10)は普通会計・主要項目・百万円単位。[R7版p.10](https://www.pref.kochi.lg.jp/doc/2021080200157/file_contents/file_2026319485149_1.pdf#page=10)も国・県支出金を合算し、歳出は性質別。[市勢要覧](https://www.city.tosa.lg.jp/prof/yorann.php)は2008年版。[水道の予算書](https://www.city.tosa.lg.jp/life/detail.php?hdnKey=1070)は別会計。
+- **保存版・再開点**　[令和8年5月号のWARP](https://warp.ndl.go.jp/web/20260905071807/https://www.city.tosa.lg.jp/download/?fid=52140&id=248&t=KH)ほか市HPのWARP捕捉日を確かめた。広報R8原本のレスポンスはHTTP 403「館内限定公開」。市の通常のHTTP取得は広報一覧とR8広報PDFでIncapsula応答。今回の閲覧は議会公開検索・検索サービスで閲覧できる市の資料・Wayback公開写しを用いた。予算書・事項別明細書の公開、または半期財政公表に一般会計当初額を全款掲載した新しい原典が現れた場合に再開できる。
+
+##### 主な事業・成果・利用条件
+
+- **主な事業**　上表の議会提案説明は性質別だが個別の主要事業名と予算額を載せる。R8は中学校施設整備2,724,842千円、保育園施設整備1,191,625千円等。市広報R8年5月p.2にも「3つのあんしん」別に主要施策を列挙するが、対象全款や事業別額の列はない。
+- **成果**　[重点支援地方創生臨時交付金の実施状況及び効果](https://www.city.tosa.lg.jp/life/detail.php?hdnKey=5905)でR5〜R7の対象事業の公表があり、財政課一覧から新型コロナウイルス感染症対応地方創生臨時交付金の効果検証にも辿れる。市全体の全事業をまとめた主要施策の成果説明書や事務事業評価票は見つからず。
+- **利用条件**　[リンクポリシー](https://www.city.tosa.lg.jp/privacy/linkpolicy.php)の原文は「土佐市公式ホームページへのリンクは、原則として自由です。なお、リンク設定に関する事前の連絡は不要です。」フレーム内表示は禁止、トップページ指定はない。フッターは「©TOSA CITY」。[オープンデータ](https://www.city.tosa.lg.jp/life/detail.php?hdnKey=4375)の政府標準利用規約2.0およびCC BY 4.0は「本ページで公開されているデータ」に限定。広報・一般会計の予算資料を対象に含める記載はない。
