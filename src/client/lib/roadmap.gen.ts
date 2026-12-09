@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 962,
+  "budgetCount": 963,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-09",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6679,
-  "fileCount": 9385,
-  "archivedCount": 5155,
+  "sourceCount": 6686,
+  "fileCount": 9392,
+  "archivedCount": 5162,
   "licenseOpen": 151,
-  "licensePermission": 6431,
+  "licensePermission": 6438,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3103,6 +3103,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "筑前町",
       "code": "404471",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "福智町",
+      "code": "406104",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
