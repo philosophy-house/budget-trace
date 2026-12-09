@@ -78,6 +78,13 @@ export interface UnrecordableRecord {
 
 export const UNRECORDABLE: UnrecordableRecord[] = [
   {
+    code: "392057", name: "土佐市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "3月市議会の議決と一般会計当初総額を各年度で確認。7年度とも市長の提案説明は歳入の複数款を合算し、歳出は性質別。広報・補正の議事録・県資料も確認したが、全款の当初額を特定できない。議決後の予算書第1表または事項別明細書の総括が再開点。",
+    url: "https://www.city.tosa.lg.jp/gikai/",
+    checkedOn: "2026-12-09", ref: "docs/data-sources.md §13-160",
+  },
+  {
     code: "063215", name: "河北町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["format-mismatch"],
     reason: "予算説明書・町勢要覧は複数の款をまとめた集計。議会の提案理由でも地方譲与税など複数の款を一括して説明しており、予算審査特別委員会の公開会議録と町の財政資料を含めて確認した範囲では、一般会計の当初予算額を歳入・歳出の全款で確かめられる表が見つからなかった。",

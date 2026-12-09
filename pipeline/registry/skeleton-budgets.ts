@@ -67,6 +67,8 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "261009", name: "京都市", fy: "R6", evidence: "「令和6年度予算の概要」p.1「当初予算の「第一次編成」と位置付け…「第二次編成」として５月市会に提案を行う」（市長交代）", ref: "docs/data-sources.md §13-32" },
 
   // ==== 市区町村（骨格の年度・原典に明記）=====================================================
+  { code: "203238", name: "御代田町", fy: "H31", evidence: "令和元年6月町議会会議録（122218.pdf p.9）。平成31年度当初を骨格予算として編成。", ref: "docs/data-sources.md §13-160" },
+  { code: "203238", name: "御代田町", fy: "R5", evidence: "令和5年6月町議会会議録（144765.pdf p.27）。町長が、2月の町長選挙を控え骨格予算として編成し、6月補正を肉付予算とした旨を説明。", ref: "docs/data-sources.md §13-160" },
   { code: "192015", name: "甲府市", fy: "R5", evidence: "R5 当初予算資料「年度当初から対応すべき事業の経費などを計上し、「骨格的な予算」として編成」", ref: "docs/data-sources.md §8" },
   { code: "012076", name: "帯広市", fy: "R8", evidence: "「予算編成について」の「改選期にあたることから…骨格予算を編成」", ref: "docs/data-sources.md §13-25" },
   { code: "012076", name: "帯広市", fy: "R4", evidence: "R5 概要の列見出し「令和４年度６月補正後」＋同上", ref: "docs/data-sources.md §13-25" },

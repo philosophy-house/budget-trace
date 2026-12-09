@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 966,
+  "budgetCount": 968,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-09",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6707,
-  "fileCount": 9413,
-  "archivedCount": 5183,
+  "sourceCount": 6721,
+  "fileCount": 9427,
+  "archivedCount": 5197,
   "licenseOpen": 151,
-  "licensePermission": 6459,
+  "licensePermission": 6473,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1955,6 +1955,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "御代田町",
+      "code": "203238",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "辰野町",
       "code": "203823",
       "years": 7,
@@ -3193,6 +3199,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "長与町",
       "code": "423076",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "新上五島町",
+      "code": "424111",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },

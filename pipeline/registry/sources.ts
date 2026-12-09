@@ -70532,6 +70532,56 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
 
+  // 新上五島町。公式予算書の歳入歳出予算事項別明細書「総括」。
+  ...([
+    ["R8", "07829", "00000016", "01.一般会計【R8当初】.pdf", 9],
+    ["R7", "07215", "00000016", "01.一般会計【Ｒ7当初】.pdf", 10],
+    ["R6", "06610", "00000016", "01.一般会計【R6当初】.pdf", 10],
+    ["R5", "06008", "00000016", "01.一般会計【当初予算】.pdf", 10],
+    ["R4", "05353", "00000017", "r4ippan-tousyo.pdf", 11],
+    ["R3", "04874", "00000017", "r3ippan-tousyo.pdf", 10],
+    ["R2", "04272", "00000017", "r2ippan-tousyo.pdf", 9],
+  ] as const).map(([fy, entryId, fileId, file, page]) => ({
+    id: `shinkamigoto-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 新上五島町一般会計予算（歳入歳出予算事項別明細書）`,
+    publisher: "新上五島町",
+    url: `https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=${entryId}&fileid=${fileId}&/${encodeURIComponent(file)}&disp=inline`,
+    landingPage: `https://official.shinkamigoto.net/goto_chosei_full.php?eid=${entryId}&wcid=l00004`,
+    kind: "pdf" as const, fiscalYear: fy, scope: "新上五島町（一般会計・団体コード424111）",
+    license: "「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、当サイトの情報を無断で複製・転載・改変することはできません。引用される場合は、出典（新上五島町公式ホームページであること及びページのURL）を明記してください。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: page, expenditurePage: page + 1, revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueHeaderExtra: "事項別明細書|総括$", expenditureHeaderExtra: "^一般財源$|^国県支出金",
+    },
+  } satisfies SourceEntry)),
+
+  // 御代田町。R6以前は町サイトから削除された議決済み予算書をWARPから取得。
+  ...([
+    ["R8", "https://www.town.miyota.nagano.jp/file/183175.pdf", "https://www.town.miyota.nagano.jp/category/yosan/186193.html", 10],
+    ["R7", "https://www.town.miyota.nagano.jp/file/155220.pdf", "https://www.town.miyota.nagano.jp/category/yosan/187596.html", 9],
+    ["R6", "https://warp.ndl.go.jp/20240808/20240807213946id_/https://www.town.miyota.nagano.jp/file/148078.pdf", "https://warp.ndl.go.jp/20240808/20240807174929/https://www.town.miyota.nagano.jp/category/yosan/165554.html", 9],
+    ["R5", "https://warp.ndl.go.jp/20230810/20230810052328id_/https://www.town.miyota.nagano.jp/file/141581.pdf", "https://warp.ndl.go.jp/20230810/20230810020741/https://www.town.miyota.nagano.jp/category/yosan/162599.html", 11],
+    ["R4", "https://warp.ndl.go.jp/20220809/20220809011125id_/https://www.town.miyota.nagano.jp/file/135545.pdf", "https://warp.ndl.go.jp/20220809/20220808184054/https://www.town.miyota.nagano.jp/category/yosan/158670.html", 11],
+    ["R3", "https://warp.ndl.go.jp/20210813/20210812150040id_/https://www.town.miyota.nagano.jp/file/130426.pdf", "https://warp.ndl.go.jp/20210813/20210812090428/https://www.town.miyota.nagano.jp/category/yosan/154796.html", 11],
+    ["R2", "https://warp.ndl.go.jp/20200814/20200814034642id_/https://www.town.miyota.nagano.jp/file/124845.pdf", "https://warp.ndl.go.jp/20200814/20200813222309/https://www.town.miyota.nagano.jp/category/yosan/150836.html", 11],
+  ] as const).map(([fy, url, landingPage, p]) => ({
+    id: `miyota-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 御代田町一般会計予算書（歳入歳出予算事項別明細書・総括）`,
+    publisher: "御代田町", url, landingPage, kind: "pdf" as const, fiscalYear: fy,
+    scope: "御代田町（一般会計・団体コード203238）",
+    license: "Copyright 御代田町 All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      ...(p === 11 ? { revenuePages: { from: p, to: p + 1 }, expenditurePage: p + 2 } : { revenuePage: p, expenditurePage: p + 1 }),
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueHeaderExtra: "^1総括$|歳入歳出予算事項別明細書", expenditureHeaderExtra: "特定財源|一般財源|国県支出金",
+      ...(fy === "R2" ? { prevNote: "前年度額は平成31年度の骨格予算の当初額です。" } : {}),
+      ...(fy === "R5" ? { prevNote: "当年度は町長選挙に伴う骨格予算です。6月の肉付け補正前の当初額を示しています。" } : {}),
+      ...(fy === "R6" ? { prevNote: "前年度額は令和5年度の骨格予算の当初額です。" } : {}),
+    },
+  } satisfies SourceEntry)),
+
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
