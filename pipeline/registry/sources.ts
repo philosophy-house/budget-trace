@@ -70283,6 +70283,56 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第137巡ここまで ----
+  // 第138巡（§13-156）。北広島町の「一般会計目的別当初予算額」。R2 は表の左の縦書きを除く。
+  // 利用条件は /site/userguide/3631.html。リンクの取扱いは町サイトから外部へのリンクに適用される。
+  ...([
+    ["R8", 27513, 8], ["R7", 24774, 8], ["R6", 22454, 8], ["R5", 20174, 9],
+    ["R4", 17224, 9], ["R3", 14170, 8], ["R2", 13038, 8],
+  ] as const).map(([fy, attachment, page]) => ({
+    id: `kitahiroshima-hiroshima-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 北広島町 当初予算の概要（一般会計目的別当初予算額）`,
+    publisher: "北広島町",
+    url: `https://www.town.kitahiroshima.lg.jp/uploaded/attachment/${attachment}.pdf`,
+    landingPage: "https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+    kind: "pdf" as const, fiscalYear: fy, scope: "北広島町（一般会計・団体コード343692）",
+    license: "これらは私的使用や引用など、著作権法を含む各種の法律上認められている場合、および北広島町が明確に許可している場合を除き、北広島町に無断で転載・複製・印刷・配布・放送・公衆送信・翻訳・販売・貸与などを行うことはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: page, expenditurePage: page + 2,
+      revenueHeading: "一般会計目的別当初予算額（歳入）", expenditureHeading: "一般会計目的別当初予算額（歳出）",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      ...(fy === "R2" ? { revenueCropX: { from: 46, to: 595 }, expenditureCropX: { from: 46, to: 595 } } : {}),
+      ...(fy === "R7" || fy === "R3" ? { prevNote: "当年度は骨格予算で編成されています。" } : {}),
+      ...(fy === "R8" || fy === "R4" ? { prevNote: "前年度は骨格予算で、前年度額は肉付け補正前の当初額です。" } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 矢吹町の一般会計事項別明細書・総括。左右の列見出しが最初の款名に付くので取り除く。
+  // /page/page009102.html はトップページ以外へのリンクについて事前の問い合わせを求めている。
+  // /page/page001081.html「１　著作権について」。オープンデータの利用条件はこの資料には適用されない。
+  ...([
+    ["R8", "1774252676_doc_11_0", 4], ["R7", "1756257166_doc_11_0", 4],
+    ["R5", "1680499341_doc_11_0", 4], ["R4", "1648009499_doc_32_0", 2],
+    ["R2", "1590452371_doc_11_0", 4, "20250620201500"],
+  ] as const).map(([fy, file, page, capture]) => ({
+    id: `yabuki-yosan-setsumeisho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 矢吹町当初予算説明書（一般会計歳入歳出予算事項別明細書 総括）`,
+    publisher: "矢吹町",
+    url: `${capture ? `https://web.archive.org/web/${capture}id_/` : ""}https://www.town.yabuki.fukushima.jp/data/doc/${file}.pdf`,
+    landingPage: capture
+      ? "https://web.archive.org/web/20230130151712/http://www.town.yabuki.fukushima.jp/page/page004398.html"
+      : "https://www.town.yabuki.fukushima.jp/page/page004398.html",
+    noDeepLink: true,
+    kind: "pdf" as const, fiscalYear: fy, scope: "矢吹町（一般会計・団体コード074667）",
+    license: "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: page, expenditurePage: page + 1,
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueHeaderExtra: "事項別明細書|総括$", expenditureHeaderExtra: "^一般財源$|^国県支出金",
+      ...(fy === "R2" ? { prevNote: "前年度額は議会修正後に成立した平成31年度当初予算です。" } : {}),
+      ...(fy === "R4" ? { prevNote: "前年度額は議会修正後に成立した令和3年度当初予算です。" } : {}),
+    },
+  } satisfies SourceEntry)),
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
