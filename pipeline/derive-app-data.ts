@@ -5187,6 +5187,13 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第138巡（§13-156）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kitahiroshima-hiroshima-yosan-gaiyou-${fy}`, muniCode: "343692", muniName: "北広島町", prefName: "広島県", isPref: false,
+    })),
+    ...(["r8", "r7", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `yabuki-yosan-setsumeisho-${fy}`, muniCode: "074667", muniName: "矢吹町", prefName: "福島県", isPref: false,
+    })),
     // ---- 第128巡（2026-12-03・§13-146） ----
     // 吉岡町は予算書の総括（7年度）
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
