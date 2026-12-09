@@ -4468,16 +4468,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.eiheiji.lg.jp/dept/1000/000053/index.html",
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
   },
-  {
-    // 芽室町（016373）。「まちの予算と決算」の年度ページの「各会計集計結果」p.3（歳入内訳）・p.7（前年度当初予算との款別比較表）。
-    //   歳入は R8〜R3 が既存の読み方で通るが、歳出の行は当年度6列（総額・一般財源・消費的・一般財源・投資的・一般財源）と前年度6列が空欄で詰まって並び、
-    //   前年度の総額の位置が行ごとに変わる。既存の読み方では前年度に一般財源を読む（当年度 Σ は差0 のまま）。R2 は皆増・皆減の行でさらに崩れる。#495。
-    code: "016373", name: "芽室町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason: "原典は健全だが、歳出の表は空欄で列が詰まり前年度の額の位置が行ごとに変わるため、こちらの抽出処理が前年度の額を正しく読めない。",
-    url: "https://www.memuro.net/administration/soshiki/seisaku/yosan/yosan/",
-    checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-153",
-  },
   // ==== 第126巡（2026-12-03・docs §13-144）====
   {
     // 三股町（453412）。財政のカテゴリ（/categories/index/zaisei）は財政状況の公表・財務書類などだけで、予算書・予算の概要が無い。
