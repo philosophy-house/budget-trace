@@ -1,0 +1,12 @@
+{
+  "sourceId": "miyota-yosan-r4",
+  "files": [
+    {
+      "filename": "135545.pdf",
+      "sha256": "630b759364612942caff62f58610fadbce59c4ce7cada202b156a703ed439147",
+      "bytes": 1397904,
+      "fetchedAt": "2026-12-09T13:09:07.280Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20220809/20220809011125id_/https://www.town.miyota.nagano.jp/file/135545.pdf"
+    }
+  ]
+}

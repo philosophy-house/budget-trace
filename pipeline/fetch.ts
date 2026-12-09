@@ -29,8 +29,13 @@ const FETCH_HEADERS = {
  *   同じ URL の取り直し（更新）はそのまま上書きさせる（それは意図した動作）。
  */
 function uniqueFilename(id: string, url: string): string {
-  const segs = new URL(url).pathname.split("/").filter(Boolean).map(decodeURIComponent);
-  const base = segs[segs.length - 1] || `${id}.bin`;
+  const parsed = new URL(url);
+  const segs = parsed.pathname.split("/").filter(Boolean).map(decodeURIComponent);
+  // 新上五島町の配信CGIは、原本名を値のない「&/原本名.pdf」引数で渡す。
+  const queryPdf = segs.at(-1) === "dlfile.php"
+    ? [...parsed.searchParams].find(([key, value]) => value === "" && /^\/[^/\\\x00-\x1f]+\.pdf$/i.test(key))?.[0].slice(1)
+    : undefined;
+  const base = queryPdf ?? (segs[segs.length - 1] || `${id}.bin`);
   const meta = readRawMeta(id);
   const clash = meta?.files.find((f) => f.filename === base && f.fetchedFrom !== url);
   if (!clash) return base;

@@ -2614,6 +2614,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "392057": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "3月市議会の議決と一般会計当初総額を各年度で確認。7年度とも市長の提案説明は歳入の複数款を合算し、歳出は性質別。広報・補正の議事録・県資料も確認したが、全款の当初額を特定できない。議決後の予算書第1表または事項別明細書の総括が再開点。",
+        "checkedOn": "2026-12-09"
+      }
+    ]
+  },
   "392065": {
     "budget": [
       {
@@ -4586,6 +4595,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "392049": [
+    "budget"
+  ],
+  "392057": [
     "budget"
   ],
   "392081": [

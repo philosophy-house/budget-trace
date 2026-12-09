@@ -54360,5 +54360,89 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.city.sakaide.lg.jp/",
     "license": "本サイト上の文書,画像などの無断使用・転載,二次利用を禁止します。",
     "target": "page"
+  },
+  "/sources/shinkamigoto-yosan-r8/01.一般会計【R8当初】.pdf": {
+    "mode": "origin",
+    "href": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=07829&fileid=00000016&/01.%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E3%80%90R8%E5%BD%93%E5%88%9D%E3%80%91.pdf&disp=inline",
+    "license": "「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、当サイトの情報を無断で複製・転載・改変することはできません。引用される場合は、出典（新上五島町公式ホームページであること及びページのURL）を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinkamigoto-yosan-r7/01.一般会計【Ｒ7当初】.pdf": {
+    "mode": "origin",
+    "href": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=07215&fileid=00000016&/01.%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E3%80%90%EF%BC%B27%E5%BD%93%E5%88%9D%E3%80%91.pdf&disp=inline",
+    "license": "「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、当サイトの情報を無断で複製・転載・改変することはできません。引用される場合は、出典（新上五島町公式ホームページであること及びページのURL）を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinkamigoto-yosan-r6/01.一般会計【R6当初】.pdf": {
+    "mode": "origin",
+    "href": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=06610&fileid=00000016&/01.%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E3%80%90R6%E5%BD%93%E5%88%9D%E3%80%91.pdf&disp=inline",
+    "license": "「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、当サイトの情報を無断で複製・転載・改変することはできません。引用される場合は、出典（新上五島町公式ホームページであること及びページのURL）を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinkamigoto-yosan-r5/01.一般会計【当初予算】.pdf": {
+    "mode": "origin",
+    "href": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=06008&fileid=00000016&/01.%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E3%80%90%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%80%91.pdf&disp=inline",
+    "license": "「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、当サイトの情報を無断で複製・転載・改変することはできません。引用される場合は、出典（新上五島町公式ホームページであること及びページのURL）を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinkamigoto-yosan-r4/r4ippan-tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=05353&fileid=00000017&/r4ippan-tousyo.pdf&disp=inline",
+    "license": "「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、当サイトの情報を無断で複製・転載・改変することはできません。引用される場合は、出典（新上五島町公式ホームページであること及びページのURL）を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinkamigoto-yosan-r3/r3ippan-tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=04874&fileid=00000017&/r3ippan-tousyo.pdf&disp=inline",
+    "license": "「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、当サイトの情報を無断で複製・転載・改変することはできません。引用される場合は、出典（新上五島町公式ホームページであること及びページのURL）を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinkamigoto-yosan-r2/r2ippan-tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=04272&fileid=00000017&/r2ippan-tousyo.pdf&disp=inline",
+    "license": "「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、当サイトの情報を無断で複製・転載・改変することはできません。引用される場合は、出典（新上五島町公式ホームページであること及びページのURL）を明記してください。",
+    "target": "file"
+  },
+  "/sources/miyota-yosan-r8/183175.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyota.nagano.jp/file/183175.pdf",
+    "license": "Copyright 御代田町 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/miyota-yosan-r7/155220.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyota.nagano.jp/file/155220.pdf",
+    "license": "Copyright 御代田町 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/miyota-yosan-r6/148078.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240808/20240807213946id_/https://www.town.miyota.nagano.jp/file/148078.pdf",
+    "license": "Copyright 御代田町 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/miyota-yosan-r5/141581.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230810/20230810052328id_/https://www.town.miyota.nagano.jp/file/141581.pdf",
+    "license": "Copyright 御代田町 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/miyota-yosan-r4/135545.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220809/20220809011125id_/https://www.town.miyota.nagano.jp/file/135545.pdf",
+    "license": "Copyright 御代田町 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/miyota-yosan-r3/130426.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210813/20210812150040id_/https://www.town.miyota.nagano.jp/file/130426.pdf",
+    "license": "Copyright 御代田町 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/miyota-yosan-r2/124845.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200814/20200814034642id_/https://www.town.miyota.nagano.jp/file/124845.pdf",
+    "license": "Copyright 御代田町 All Rights Reserved.",
+    "target": "file"
   }
 };
