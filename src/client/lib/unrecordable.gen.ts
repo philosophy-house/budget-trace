@@ -4466,15 +4466,6 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
-  "016373": {
-    "budget": [
-      {
-        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
-        "reason": "原典は健全だが、歳出の表は空欄で列が詰まり前年度の額の位置が行ごとに変わるため、こちらの抽出処理が前年度の額を正しく読めない。",
-        "checkedOn": "2026-12-03"
-      }
-    ]
-  },
   "016438": {
     "budget": [
       {
@@ -4724,9 +4715,6 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "016314": [
-    "budget"
-  ],
-  "016373": [
     "budget"
   ]
 };
