@@ -54444,5 +54444,113 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20200814/20200814034642id_/https://www.town.miyota.nagano.jp/file/124845.pdf",
     "license": "Copyright 御代田町 All Rights Reserved.",
     "target": "file"
+  },
+  "/sources/kawai-yosan-r3/03yosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawai.nara.jp/material/files/group/14/03yosann.pdf",
+    "license": "また、そのすべてについて、私的利用のための複製や引用など、著作権法上認められた場合を除き、河合町の許可・承諾を得ないまま、ほかの媒体へ転載することを禁止します。",
+    "target": "file"
+  },
+  "/sources/kawai-yosan-r2/02yosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200607/20200607055818id_/http://www.town.kawai.nara.jp/ikkrwebBrowse/material/files/group/11/02yosan.pdf",
+    "license": "また、そのすべてについて、私的利用のための複製や引用など、著作権法上認められた場合を除き、河合町の許可・承諾を得ないまま、ほかの媒体へ転載することを禁止します。",
+    "target": "file"
+  },
+  "/sources/kawai-yosan-r8/08yosan1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawai.nara.jp/material/files/group/14/08yosan1.pdf",
+    "license": "また、そのすべてについて、私的利用のための複製や引用など、著作権法上認められた場合を除き、河合町の許可・承諾を得ないまま、ほかの媒体へ転載することを禁止します。",
+    "target": "file"
+  },
+  "/sources/kawai-yosan-r7/07yosan2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawai.nara.jp/material/files/group/14/07yosan2.pdf",
+    "license": "また、そのすべてについて、私的利用のための複製や引用など、著作権法上認められた場合を除き、河合町の許可・承諾を得ないまま、ほかの媒体へ転載することを禁止します。",
+    "target": "file"
+  },
+  "/sources/kawai-yosan-r6/06yosan2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawai.nara.jp/material/files/group/14/06yosan2.pdf",
+    "license": "また、そのすべてについて、私的利用のための複製や引用など、著作権法上認められた場合を除き、河合町の許可・承諾を得ないまま、ほかの媒体へ転載することを禁止します。",
+    "target": "file"
+  },
+  "/sources/kawai-yosan-r5/05yosan1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawai.nara.jp/material/files/group/14/05yosan1.pdf",
+    "license": "また、そのすべてについて、私的利用のための複製や引用など、著作権法上認められた場合を除き、河合町の許可・承諾を得ないまま、ほかの媒体へ転載することを禁止します。",
+    "target": "file"
+  },
+  "/sources/kawai-yosan-r4/04yosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220606/20220606034725id_/https://www.town.kawai.nara.jp/material/files/group/14/04yosan.pdf",
+    "license": "また、そのすべてについて、私的利用のための複製や引用など、著作権法上認められた場合を除き、河合町の許可・承諾を得ないまま、ほかの媒体へ転載することを禁止します。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r2/R2soukatu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2soukatu.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r2/R2syuusei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2syuusei.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r3/03jikoubetusoukatusainyuu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/03jikoubetusoukatusainyuu.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r4/02R4zikoubetumeisaisainyu15_37.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02R4zikoubetumeisaisainyu15_37.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r5/02zikoubetusoukatugenan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02zikoubetusoukatugenan.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r5/06syuseian.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/06syuseian.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r6/R6jikoubetusoukatu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R6jikoubetusoukatu.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r6/r6tousyosyuusei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/r6tousyosyuusei.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r7/02jikoubetsumeisaisho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/02jikoubetsumeisaisho.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r8/R8tousyo_jikoubetu_soukatu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R8tousyo_jikoubetu_soukatu.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
+  },
+  "/sources/oyamazaki-yosan-r8/R8tousyo_syuuseikketu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R8tousyo_syuuseikketu.pdf",
+    "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+    "target": "file"
   }
 };

@@ -164,6 +164,9 @@ const isArchiveUrl = (url: string): boolean => /^https?:\/\/(web\.archive\.org|w
 //   禁止の述語が語彙に当たらず `クリエイティブ・コモンズ` で open に落ちていた（`license-no-grant.ts` は open の原文に使えない）。人の判断は「割れているので要許可」。
 // ⚠ **区分は `sourceLicenseClass(s)` で引く**（2026-10-21・#293）。`registry/license-no-grant.ts`（許諾の条項が無いと
 //   人が判断した原文の台帳）はここでは見ないので、`licenseClassOf(s.license)` を直接呼ぶと台帳が効かない。
+const hasBudgetAmendment = (source: SourceEntry) =>
+  source.parser === "amended-budget-book" || (source.parser === "oyamazaki-budget" && !!source.parserOptions?.amendment);
+
 const NO_GRANT = new Set(NO_GRANT_LICENSES.map((l) => l.license));
 const sourceLicenseClass = (s: SourceEntry): "open" | "permission-required" | "unverified" => {
   const byText = licenseClassOf(s.license);
@@ -5188,6 +5191,13 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第143巡（§13-161）。一般会計当初予算。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `oyamazaki-yosan-${fy}`, muniCode: "263036", muniName: "大山崎町", prefName: "京都府", isPref: false,
+    })),
     // 第142巡（§13-160）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `shinkamigoto-yosan-${fy}`, muniCode: "424111", muniName: "新上五島町", prefName: "長崎県", isPref: false,
@@ -6304,7 +6314,7 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       return f;
     };
     const amendment = (() => {
-      if (src.parser !== "amended-budget-book") return null;
+      if (!hasBudgetAmendment(src)) return null;
       const draftName = src.parserOptions?.kanFile;
       const amendmentName = (src.parserOptions?.amendment as { file?: string } | undefined)?.file;
       const draft = meta.files.find((f) => f.filename === draftName);
@@ -7053,6 +7063,8 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
   // （旧 SOURCES は甲府市＋総務省だけを手で並べた配列で、政令市18団体97資料が載っていなかった）。
   const USED_BY_PARSER: Record<string, string> = {
     "kofu-yosansho": "ダッシュボード／款別ドリルダウン／前年比較",
+    "kawai-budget": "ダッシュボード／款別ドリルダウン／前年比較",
+    "oyamazaki-budget": "ダッシュボード／款別ドリルダウン／前年比較",
     "amended-budget-book": "ダッシュボード／款別ドリルダウン／前年比較",
     "osaka-yosansho": "ダッシュボード／款別ドリルダウン／前年比較",
     "hiroshima-yosansho": "ダッシュボード／款別ドリルダウン／前年比較",
@@ -7096,9 +7108,10 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
     // トップページを指定する発行元や、原案と修正書を一緒に掲載する年度では、
     // /sources・/coverage の補助リンクも同じ入口にそろえる。
     const linksToPublisherHome = s.url && s.landingPage && /^https?:\/\/[^/]+\/$/.test(s.landingPage);
-    const restrictedLanding = s.noDeepLink && (linksToPublisherHome || s.parser === "amended-budget-book") ? s.landingPage : undefined;
+    const amended = hasBudgetAmendment(s);
+    const cardLanding = (s.noDeepLink && linksToPublisherHome) || amended ? s.landingPage : undefined;
     const sourceUrl = s.urls?.[0] ?? s.url ?? s.landingPage ?? "";
-    const originUrl = restrictedLanding ?? sourceUrl;
+    const originUrl = cardLanding ?? sourceUrl;
     // 保存版を原典にした場合も、市指定の入口と原本の保存状況は独立している。
     const isArchiveOrigin = isArchiveUrl(sourceUrl);
     const used = USED_BY_PARSER[s.parser];
@@ -7113,6 +7126,7 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       used,
       license: s.license, licenseClass: sourceLicenseClass(s),
       originUrl, landingPage: s.landingPage ?? null, files,
+      ...(amended && cardLanding ? { preferLandingPage: true } : {}),
       archived: arch.length > 0 || isArchiveOrigin,
       archiveOrigin: isArchiveOrigin,
       // ⚠ 魚拓リンクには **sha256 が不一致と分かっている捕捉を出さない**（2026-09-03・三鷹 R8）。
@@ -7121,7 +7135,7 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       //   優先順: sha256 一致 → 未照合（一致・不一致が未確定）→ 無し。**不一致（false）は落とす**。
       //   ⚠ `archived` のバッジは従来どおり「エントリがある」で点く（照合済みかは `shaVerified` が別に持つ）。
       archiveUrl:
-        restrictedLanding ? ARCHIVES[restrictedLanding] ?? (isArchiveUrl(restrictedLanding) ? restrictedLanding : null) :
+        cardLanding ? ARCHIVES[cardLanding] ?? (isArchiveUrl(cardLanding) ? cardLanding : null) :
           (arch.find((a) => a.sha256Match === true) ?? arch.find((a) => a.sha256Match !== false))?.waybackUrl ??
           (isArchiveOrigin ? sourceUrl : null),
       shaVerified: arch.some((a) => a.sha256Match === true),
