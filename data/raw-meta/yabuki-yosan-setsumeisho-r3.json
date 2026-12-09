@@ -1,0 +1,19 @@
+{
+  "sourceId": "yabuki-yosan-setsumeisho-r3",
+  "files": [
+    {
+      "filename": "1641272828_doc_32_0.pdf",
+      "sha256": "2fc57b946b110e40632eeedf85ade0239c84266d1493101e5d93aaabc2641d7e",
+      "bytes": 1933907,
+      "fetchedAt": "2026-12-09T06:36:37.855Z",
+      "fetchedFrom": "https://web.archive.org/web/20250803125142id_/https://www.town.yabuki.fukushima.jp/data/doc/1641272828_doc_32_0.pdf"
+    },
+    {
+      "filename": "1641272696_doc_32_0.pdf",
+      "sha256": "06202eba0153e91d91dac6ec652fe618765461c5b2b961c1bd7c265ebeec0f51",
+      "bytes": 2803268,
+      "fetchedAt": "2026-12-09T06:36:43.730Z",
+      "fetchedFrom": "https://web.archive.org/web/20250620195012id_/https://www.town.yabuki.fukushima.jp/data/doc/1641272696_doc_32_0.pdf"
+    }
+  ]
+}

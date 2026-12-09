@@ -70307,6 +70307,52 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // 矢吹町の一般会計事項別明細書・総括。左右の列見出しが最初の款名に付くので取り除く。
+  // R3の旧一覧では原案の予算書と説明書のリンク名が逆。実体の表紙・p4/5と修正書p1/2を照合した。
+  // 第426回定例会 議案第19号の修正可決は会議録（1632277982_doc_20_0.pdf）物理p180。
+  {
+    id: "yabuki-yosan-setsumeisho-r3",
+    title: "令和3年度 矢吹町当初予算説明書・一般会計予算修正書（議決後の款別歳入歳出）",
+    publisher: "矢吹町",
+    url: null,
+    urls: [
+      "https://web.archive.org/web/20250803125142id_/https://www.town.yabuki.fukushima.jp/data/doc/1641272828_doc_32_0.pdf",
+      "https://web.archive.org/web/20250620195012id_/https://www.town.yabuki.fukushima.jp/data/doc/1641272696_doc_32_0.pdf",
+    ],
+    landingPage: "https://web.archive.org/web/20230130151712/http://www.town.yabuki.fukushima.jp/page/page004398.html",
+    noDeepLink: true,
+    kind: "pdf", fiscalYear: "R3", scope: "矢吹町（一般会計・団体コード074667）",
+    license: "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    parser: "amended-budget-book",
+    parserOptions: {
+      kanFile: "1641272828_doc_32_0.pdf",
+      revenuePage: 4, expenditurePage: 5, revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueHeaderExtra: "事項別明細書|総括$", expenditureHeaderExtra: "^一般財源$|^国県支出金",
+      amendment: {
+        file: "1641272696_doc_32_0.pdf",
+        sha256: "06202eba0153e91d91dac6ec652fe618765461c5b2b961c1bd7c265ebeec0f51",
+        draftSha256: "2fc57b946b110e40632eeedf85ade0239c84266d1493101e5d93aaabc2641d7e",
+        draftTotal: 7_450_000, enactedTotal: 7_410_020,
+        pages: { revenue: 1, expenditure: 2 },
+        // 修正書第1表の款額。下段の取消線が原案、上段が成立額（千円）。項の額は含めない。
+        changes: {
+          revenue: [
+            { kanNo: 15, kanName: "国庫支出金", before: 1_045_220, after: 1_034_430 },
+            { kanNo: 16, kanName: "県支出金", before: 675_697, after: 660_507 },
+            { kanNo: 19, kanName: "繰入金", before: 260_026, after: 246_026 },
+          ],
+          expenditure: [
+            { kanNo: 2, kanName: "総務費", before: 957_606, after: 951_619 },
+            { kanNo: 3, kanName: "民生費", before: 1_900_073, after: 1_867_703 },
+            { kanNo: 6, kanName: "農林水産業費", before: 552_467, after: 542_457 },
+            { kanNo: 7, kanName: "商工費", before: 175_176, after: 165_976 },
+            { kanNo: 8, kanName: "土木費", before: 822_100, after: 818_054 },
+            { kanNo: 10, kanName: "教育費", before: 1_032_596, after: 1_017_323 },
+            { kanNo: 13, kanName: "予備費", before: 10_000, after: 46_906 },
+          ],
+        },
+      },
+    },
+  },
   // /page/page009102.html はトップページ以外へのリンクについて事前の問い合わせを求めている。
   // /page/page001081.html「１　著作権について」。オープンデータの利用条件はこの資料には適用されない。
   ...([

@@ -4282,15 +4282,6 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
-  "074667": {
-    "budget": [
-      {
-        "fyLabel": "令和3年度",
-        "reason": "原案の総括と可決された修正書の画像を突き合わせ、全款の成立額・前年度額を確認した。現行の抽出処理では同じ款の原案と修正を別々の原典までたどれない。",
-        "checkedOn": "2026-12-09"
-      }
-    ]
-  },
   "010006": {
     "budget": [
       {

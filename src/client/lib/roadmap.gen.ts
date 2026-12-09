@@ -18,11 +18,11 @@ export const ROADMAP_PROGRESS = {
   "latestFetchedAt": "2026-12-09",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6671,
-  "fileCount": 9376,
-  "archivedCount": 5147,
+  "sourceCount": 6672,
+  "fileCount": 9378,
+  "archivedCount": 5148,
   "licenseOpen": 151,
-  "licensePermission": 6423,
+  "licensePermission": 6424,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1081,6 +1081,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "南相馬市",
       "code": "072125",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "矢吹町",
+      "code": "074667",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3429,12 +3435,6 @@ export const ROADMAP_PROGRESS = {
       "code": "062065",
       "years": 6,
       "range": "R3〜R8（6年度）"
-    },
-    {
-      "name": "矢吹町",
-      "code": "074667",
-      "years": 6,
-      "range": "R2〜R8（6年度）"
     },
     {
       "name": "水戸市",

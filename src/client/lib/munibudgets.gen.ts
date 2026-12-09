@@ -13,6 +13,11 @@ export interface MuniKanRow {
   yoy: number | null;
   /** 「その他」集約の内訳（実款） */
   children?: MuniKanRow[];
+  /** 議会修正を反映した予算の、金額ごとの原典と物理ページ。 */
+  evidence?: {
+    current: { filename: string; page: number; localUrl: string };
+    previous: { filename: string; page: number; localUrl: string };
+  };
 }
 
 export interface MuniProject {
@@ -70,6 +75,7 @@ export interface MuniExecutionYear {
 }
 
 export interface MuniBudget {
+  amended?: true;
   muniCode: string;
   muniName: string;
   prefName: string;
@@ -13332,6 +13338,7 @@ export const MUNI_BUDGET_INDEX: Record<string, MuniBudgetIndexEntry> = {
       "R6",
       "R5",
       "R4",
+      "R3",
       "R2"
     ],
     "hasProjects": false
