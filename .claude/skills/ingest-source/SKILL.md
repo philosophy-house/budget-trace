@@ -175,9 +175,8 @@ grep -A 12 '"<団体コード>": {' src/client/lib/munibudgets.gen.ts | grep 'mu
 
 ## 6b. レビューを受ける（PR を作る前に）
 
-`ingest-reviewer` サブエージェントを1体起動し、今回の収録一式（registry・parsed・gen・配線・docs）を
-レビューさせる。**このエージェントは frontmatter でモデルが固定されており、セッションを
-どのモデルで回していても Opus 5.5 で走る**（収録を軽いモデルで進める運用のための検査段。2026-10-22 に Fable 5 固定から変更）。
+メインセッションからモデル指定を省いて、同じモデルのレビュー担当を1体起動する。Claude では `ingest-reviewer`、Codex ではレビュー用のサブエージェントを使う。
+[共通のレビュー手順](../../agents/ingest-reviewer.md)と今回の原典・成果物（registry・parsed・gen・配線・docs）を渡し、根拠つきの所見を受け取る。
 
 - 所見は鵜呑みにせず**自分で再現してから**直す（レビュー側も誤ることがある）
 - CONFIRMED の所見を直し切るまで PR を作らない。PLAUSIBLE は判断を PR 本文に残す
