@@ -31311,19 +31311,18 @@
       "kind": "landing",
       "waybackUrl": "https://web.archive.org/web/20261209134517/https://www.town.kawai.nara.jp/kakuka/somu/1/1/729.html",
       "waybackTimestamp": "20261209134517",
-      "checkedAt": "2026-12-09T14:03:06.497Z"
+      "checkedAt": "2026-12-09T14:05:41.458Z"
     },
     {
       "sourceId": "kawai-yosan-r3",
       "url": "https://www.town.kawai.nara.jp/material/files/group/14/03yosann.pdf",
       "kind": "file",
-      "waybackUrl": "https://web.archive.org/web/20250210005707/https://www.town.kawai.nara.jp/material/files/group/14/03yosann.pdf",
-      "waybackTimestamp": "20250210005707",
-      "checkedAt": "2026-12-09T14:02:25.135Z",
-      "sha256Match": false,
-      "waybackBytes": 1048576,
-      "rawSha256": "74b399ea08dda08451174fb7c7b9209c2314c314c3d5008dbabaaab83cbc5a87",
-      "waybackTruncated": true
+      "waybackUrl": "https://web.archive.org/web/20261209140428/https://www.town.kawai.nara.jp/material/files/group/14/03yosann.pdf",
+      "waybackTimestamp": "20261209140428",
+      "checkedAt": "2026-12-09T14:05:34.167Z",
+      "sha256Match": true,
+      "waybackBytes": 1557736,
+      "rawSha256": "74b399ea08dda08451174fb7c7b9209c2314c314c3d5008dbabaaab83cbc5a87"
     },
     {
       "sourceId": "kawai-yosan-r5",
@@ -64975,7 +64974,18 @@
       "kind": "landing",
       "waybackUrl": "https://web.archive.org/web/20261209135527/https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/5098.html",
       "waybackTimestamp": "20261209135527",
-      "checkedAt": "2026-12-09T13:59:40.899Z"
+      "checkedAt": "2026-12-09T14:06:06.775Z"
+    },
+    {
+      "sourceId": "oyamazaki-yosan-r2",
+      "url": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2soukatu.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261209140450/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2soukatu.pdf",
+      "waybackTimestamp": "20261209140450",
+      "checkedAt": "2026-12-09T14:05:52.991Z",
+      "sha256Match": true,
+      "waybackBytes": 2640584,
+      "rawSha256": "ca4e37c63a7fd5060da863d6ad4a8cffa025f51f051c0133d992263242a2dfcc"
     },
     {
       "sourceId": "oyamazaki-yosan-r2",
@@ -64983,7 +64993,7 @@
       "kind": "file",
       "waybackUrl": "https://web.archive.org/web/20261209135455/https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2syuusei.pdf",
       "waybackTimestamp": "20261209135455",
-      "checkedAt": "2026-12-09T13:59:40.178Z",
+      "checkedAt": "2026-12-09T14:06:00.333Z",
       "sha256Match": true,
       "waybackBytes": 70183,
       "rawSha256": "7d3058447b9124c4b06b30e1c1d7970df4099969585bbeb34009c04a9da9508d"
