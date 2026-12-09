@@ -393,6 +393,8 @@ interface Options {
    * ⚠⚠ **既定にしない**（opt-in）。ラベルのある様式に当てると、**表の下の集計行や注記の数字を合計と誤認しうる**。
    */
   totalNoLabel?: { revenue?: boolean; expenditure?: boolean };
+  /** 同じ頁に「単位：千円」で始まる歳入・歳出の2表があり、それぞれ見出しの直下に無記名の合計がある様式（福智町）。 */
+  leadingUnlabeledTotal?: boolean;
   /**
    * **前年度セルが完全な空欄の款**（側ごとに款番号で明示・2026-07-27・富山県 R8）。
    *
@@ -1248,6 +1250,25 @@ function parseKanPage(
       throw new Error(`${filename}: expenditureAmountColumns は単一ページの表に指定してください`);
     }
     text = readBudgetColumns(filePath, page, opts.expenditureAmountColumns);
+  }
+  if (opts.leadingUnlabeledTotal) {
+    // 同じ頁の歳入と歳出で総額が等しいため、まず単位行で表を分けて見出しで選ぶ。
+    const blocks = text.split(/^[ \t　]*単位[ \t　]*[：:][ \t　]*千円[ \t　]*$/m).slice(1);
+    const matches = blocks.map(block => block.trim().split("\n")).filter(lines =>
+      lines.some(line => line.replace(/\s/g, "").startsWith(headingCompact)));
+    if (blocks.length !== 2 || matches.length !== 1) {
+      throw new Error(`${filename} ${pageLabel}: 歳入・歳出の2表から「${heading}」を特定できません`);
+    }
+    const lines = matches[0]!;
+    const start = lines.findIndex(line => line.replace(/\s/g, "").startsWith(headingCompact));
+    const totalLine = lines[start + 1] ?? "";
+    const rows = lines.slice(start + 2);
+    if (!/^\s*[\d,]+\s+[\d,]+\s+[△▲-]?\s*[\d,]+(?:\s|$)/.test(totalLine) ||
+        !/^\s*0?1\s+/.test(rows[0] ?? "")) {
+      throw new Error(`${filename} ${pageLabel}: 「${heading}」の見出し直下に合計行と第1款がありません`);
+    }
+    // 印字された合計を末尾に移して、通常の合計・款別の読み取りを共用する。
+    text = [...rows, `${totalLabel}  ${totalLine}`].join("\n");
   }
   const locator = { file: filename, page };
 

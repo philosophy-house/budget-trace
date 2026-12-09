@@ -70427,6 +70427,27 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
 
+  // 福智町（§13-158）。歳入と歳出を同じ頁に縦に置き、各表の見出し直下に合計を印字する。
+  ...([
+    ["R8", "R8yosan", 3], ["R7", "R7yosann", 3], ["R6", "R6yosann", 3],
+    ["R5", "R5yosan1", 2], ["R4", "R4yosan1", 2], ["R3", "R3yo01", 2], ["R2", "R2yo01", 2],
+  ] as const).map(([fy, file, page]) => ({
+    id: `fukuchi-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 福智町一般会計当初予算${fy === "R5" ? "（骨格）" : ""}`,
+    publisher: "福智町", url: `https://www.town.fukuchi.lg.jp/material/files/group/4/${file}.pdf`,
+    landingPage: "https://www.town.fukuchi.lg.jp/", noDeepLink: true,
+    kind: "pdf" as const, fiscalYear: fy, scope: "福智町（一般会計・団体コード406104）",
+    license: "この福智町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり福智町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: page, expenditurePage: page, revenueHeading: "歳入", expenditureHeading: "歳出",
+      leadingUnlabeledTotal: true,
+      ...(fy === "R5" ? { prevNote: "令和5年度は骨格予算です。ここでは6月の肉付け前の当初額を、令和4年度の当初額と比較しています。" } : {}),
+      ...(fy === "R6" ? { prevBasis: "補正後", prevNote: "前年度額は令和5年度6月の第2号補正予算（肉付け）後の額です。" } : {}),
+      ...(fy === "R2" ? { prevNote: "前年度額は平成31年度の骨格予算の当初額です。" } : {}),
+    },
+  } satisfies SourceEntry)),
+
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

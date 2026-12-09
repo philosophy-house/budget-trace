@@ -54192,5 +54192,47 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.memuro.net/",
     "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、動画、記事などは、無断で複製・転用することはできません。",
     "target": "page"
+  },
+  "/sources/fukuchi-yosan-r8/R8yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukuchi.lg.jp/",
+    "license": "この福智町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり福智町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/fukuchi-yosan-r7/R7yosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukuchi.lg.jp/",
+    "license": "この福智町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり福智町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/fukuchi-yosan-r6/R6yosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukuchi.lg.jp/",
+    "license": "この福智町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり福智町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/fukuchi-yosan-r5/R5yosan1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukuchi.lg.jp/",
+    "license": "この福智町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり福智町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/fukuchi-yosan-r4/R4yosan1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukuchi.lg.jp/",
+    "license": "この福智町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり福智町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/fukuchi-yosan-r3/R3yo01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukuchi.lg.jp/",
+    "license": "この福智町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり福智町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/fukuchi-yosan-r2/R2yo01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukuchi.lg.jp/",
+    "license": "この福智町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり福智町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
   }
 };
