@@ -2744,17 +2744,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-10-22", ref: "docs/data-sources.md §13-102",
   },
   {
-    // 坂出市（372030）R8〜R4。「予算の概要」p.2（歳入）・p.3（歳出）の款別対前年度対比表（§13-103）。歳出は既存パーサに乗る（14款・Σ 差0・R8〜R4 で鎖が全款一致）が、
-    // 歳入は (1) 地方交付税の行に「普通・特別」の内訳額が同居する3行組 (2) 繰越金の象徴計上「1」が款番号として読まれる (3) R8 の皆減款が kanNolessUpperOnly を無視して次の款名と連結、の3点で Σ error（大声で落ちる側）。パーサの issue #395。
-    code: "372030", name: "坂出市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
-    categories: ["parser-unsupported"],
-    reason:
-      "予算の概要の款別対前年度対比表は健全だが、歳入の表で地方交付税の行に内訳（普通・特別）の金額が同じ行に並ぶ組み方や、繰越金の1千円の計上を、" +
-      "こちらの抽出処理が正しく読み分けられず、款の合計が合わない。歳出の表は読める。",
-    url: "https://www.city.sakaide.lg.jp/soshiki/zaimu/yosan.html",
-    checkedOn: "2026-10-22", ref: "docs/data-sources.md §13-103",
-  },
-  {
     // 阪南市（272329）R2。R8〜R5 は予算書・R3 は当初予算案の概要で収録（§13-103）。R2 の概要（R2tousyogaiyou3.pdf・10p）は pdftotext が10字のスキャン画像。予算書は現行サイトにも WARP の初回収集（2022-05）の一覧にも無い（偵察）。
     code: "272329", name: "阪南市", dataset: "budget", fiscalYears: ["R2"],
     categories: ["scanned-image"],
@@ -3509,15 +3498,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-11-12", ref: "docs/data-sources.md §13-122",
   },
   {
-    // 武雄市（412066）。予算議案参考資料「１ 一般会計歳入歳出予算」（R8〜R2 とも文字あり）・予算説明書の総括とも、金額を「億｜万｜千」に分けて組む。
-    //   kofu-yosansho は歳入で throw・歳出で Σ が割れる（静かには壊れない）。issue #402。
-    code: "412066", name: "武雄市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason: "金額を億・万・千の欄に分けて書く表で、いまの抽出処理が対応していない。",
-    url: "https://www.city.takeo.lg.jp/shisei/yosan/",
-    checkedOn: "2026-11-12", ref: "docs/data-sources.md §13-122",
-  },
-  {
     // 那珂川市（402311）R4。WARP の説明書（20832.pdf・46MB）は OCR のスキャンで、透明テキストの数字が崩れて歳入の Σ が合わない。
     code: "402311", name: "那珂川市", dataset: "budget", fiscalYears: ["R4"],
     categories: ["scanned-image"],
@@ -3913,16 +3893,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     categories: ["parser-unsupported"],
     reason: "予算の概要の表は画像で、予算書の総括は読めるが、こちらの抽出処理が見開きの表の一部の行に対応していない。",
     url: "https://www.town.kaminokawa.lg.jp/0172/info-0000002952-0.html",
-    checkedOn: "2026-11-26", ref: "docs/data-sources.md §13-131",
-  },
-  {
-    // 黒石市（022047）R8〜R2。財政課「当初予算資料」の「一般会計予算款別等比較表」は歳入・歳出が同じページに縦積みで、
-    //   歳入の区画に「合計」行が2つある（合計／自主財源／依存財源／合計）。kofu-yosansho の samePage は throw、samePage なしは
-    //   歳出に歳入21款が入って Σ差0 で静かに通る。issue #468。R8 は現行版がアウトライン化（WARP の初版なら読める）。
-    code: "022047", name: "黒石市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason: "款別の表は読めるが、歳入と歳出が同じページに並び合計の行が3つある組み方に、こちらの抽出処理が対応していない。",
-    url: "https://www.city.kuroishi.aomori.jp/shisei/keikaku/zai_zaisei_jokyo.html",
     checkedOn: "2026-11-26", ref: "docs/data-sources.md §13-131",
   },
   // ==== 第113巡（2026-11-26・docs §13-130）==================================
