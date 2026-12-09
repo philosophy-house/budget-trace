@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 959,
+  "budgetCount": 961,
   "councilCount": 474,
-  "latestFetchedAt": "2026-12-03",
+  "latestFetchedAt": "2026-12-09",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6658,
-  "fileCount": 9363,
-  "archivedCount": 5134,
+  "sourceCount": 6670,
+  "fileCount": 9375,
+  "archivedCount": 5146,
   "licenseOpen": 151,
-  "licensePermission": 6410,
+  "licensePermission": 6422,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2795,6 +2795,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "北広島町",
+      "code": "343692",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "柳井市",
       "code": "352128",
       "years": 7,
@@ -4215,6 +4221,12 @@ export const ROADMAP_PROGRESS = {
       "code": "074616",
       "years": 5,
       "range": "R3〜R7（5年度）"
+    },
+    {
+      "name": "矢吹町",
+      "code": "074667",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
     },
     {
       "name": "古河市",

@@ -44,6 +44,8 @@ export interface SkeletonBudget {
 }
 
 export const SKELETON_BUDGETS: SkeletonBudget[] = [
+  { code: "343692", name: "北広島町", fy: "R7", evidence: "町の当初予算の概要（/uploaded/attachment/24774.pdf）物理 p.3「令和７年度当初予算（骨格）編成方針」", ref: "docs/data-sources.md §13-156" },
+  { code: "343692", name: "北広島町", fy: "R3", evidence: "町の当初予算の概要（/uploaded/attachment/14170.pdf）「必要最小限度の経費を中心とした骨格予算を編成しました。」", ref: "docs/data-sources.md §13-156" },
   // ==== 都道府県 ============================================================================
   { code: "120006", name: "千葉県", fy: "R7", evidence: "県プレス「令和7年度当初予算案について」に「3月に知事選挙を控えていることから、「骨格予算」として編成しました。」", ref: "docs/data-sources.md §13-32" },
   { code: "050008", name: "秋田県", fy: "R7", evidence: "「令和7年度当初予算の概要」p.5「４月に知事改選期を迎えることから骨格予算とするが…」", ref: "docs/data-sources.md §11k" },
