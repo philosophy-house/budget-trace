@@ -944,6 +944,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "174076": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "町の当初予算概要と議会だよりでは、歳入の複数款が「その他」などにまとめられている。各年度の議決資料で一般会計の可決を確認したが、款別に前年度当初額と比較できる予算書の第1表・事項別明細書は確認できなかった。",
+        "checkedOn": "2026-12-09"
+      }
+    ]
+  },
   "182052": {
     "budget": [
       {
@@ -4496,6 +4505,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "173843": [
+    "budget"
+  ],
+  "174076": [
     "budget"
   ],
   "183229": [

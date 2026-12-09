@@ -70582,6 +70582,158 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
 
+  // R3の款別表は文字をベクトル図形で印字。R2は同年6月のWARP保存版に文字が残る。
+  ...(["R3", "R2"] as const).map((fy) => ({
+    id: `kawai-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 河合町予算の概要（一般会計・歳入歳出予算款別比較表）`,
+    publisher: "河合町", kind: "pdf" as const, fiscalYear: fy,
+    url: fy === "R3" ? "https://www.town.kawai.nara.jp/material/files/group/14/03yosann.pdf"
+      : "https://warp.ndl.go.jp/20200607/20200607055818id_/http://www.town.kawai.nara.jp/ikkrwebBrowse/material/files/group/11/02yosan.pdf",
+    landingPage: fy === "R3" ? "https://www.town.kawai.nara.jp/kakuka/somu/1/1/729.html"
+      : "https://warp.ndl.go.jp/20200607/20200607034603/http://www.town.kawai.nara.jp/chosei/zaisei/yosan_shisei/1588222133454.html",
+    scope: "河合町（一般会計・団体コード294276）",
+    license: "また、そのすべてについて、私的利用のための複製や引用など、著作権法上認められた場合を除き、河合町の許可・承諾を得ないまま、ほかの媒体へ転載することを禁止します。",
+    parser: fy === "R3" ? "kawai-budget" : "kofu-yosansho",
+    parserOptions: fy === "R3" ? {} : {
+      revenuePage: 3, expenditurePage: 4, revenueHeading: "歳入予算款別比較表", expenditureHeading: "歳出予算款別比較表",
+      kanIndentMax: 1, totalAmountIntIndex: 0, totalPrevIntIndex: 2,
+      prevNote: "当年度額は3月27日に町議会で可決された再提出予算の額です。前年度額は平成31年度の骨格予算の当初額です。",
+    },
+  } satisfies SourceEntry)),
+  // 河合町「予算の概要」。歳入・歳出予算款別比較表の金額欄（千円）。
+  ...([
+    ["R8", "08yosan1"], ["R7", "07yosan2"], ["R6", "06yosan2"], ["R5", "05yosan1"], ["R4", "04yosan"],
+  ] as const).map(([fy, file]) => ({
+    id: `kawai-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 河合町予算の概要（一般会計・歳入歳出予算款別比較表）`,
+    publisher: "河合町", kind: "pdf" as const, fiscalYear: fy,
+    url: fy === "R4" ? "https://warp.ndl.go.jp/20220606/20220606034725id_/https://www.town.kawai.nara.jp/material/files/group/14/04yosan.pdf" : `https://www.town.kawai.nara.jp/material/files/group/14/${file}.pdf`,
+    landingPage: fy === "R4" ? "https://warp.ndl.go.jp/20220606/20220606024638/https://www.town.kawai.nara.jp/kakuka/somu/1/1/729.html" : "https://www.town.kawai.nara.jp/kakuka/somu/1/1/729.html",
+    scope: "河合町（一般会計・団体コード294276）",
+    license: "また、そのすべてについて、私的利用のための複製や引用など、著作権法上認められた場合を除き、河合町の許可・承諾を得ないまま、ほかの媒体へ転載することを禁止します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 4, revenueHeading: "歳入予算款別比較表", expenditureHeading: "歳出予算款別比較表",
+      // R4歳入の第8款は名称だけを印字。金額がある行は除外しない。
+      ...(fy === "R4" ? { revenueHeaderExtra: "^[８8][.．]自動車取得税交付金$" } : {}),
+      kanIndentMax: 1, totalAmountIntIndex: 0, totalPrevIntIndex: 2,
+    },
+  } satisfies SourceEntry)),
+
+  // 大山崎町の事項別明細書と可決修正書（物理ページ、金額は千円）。§13-161。
+  ...([
+    {
+      fy: "R2", page: "5098.html", kanFile: "R2soukatu.pdf",
+      layout: "split-revenue", draftSha256: "ca4e37c63a7fd5060da863d6ad4a8cffa025f51f051c0133d992263242a2dfcc",
+      verifiedRowsSha256: "d96a77be88438962189b2bcf398ac4fb35fea3052e90271b7b57b38cd6798283",
+      amendment: {
+        file: "R2syuusei.pdf", sha256: "7d3058447b9124c4b06b30e1c1d7970df4099969585bbeb34009c04a9da9508d",
+        draftTotal: 5998000, enactedTotal: 5998000, pages: { revenue: 2, expenditure: 2 },
+        changes: {
+          revenue: [],
+          expenditure: [
+            { kanNo: 2, kanName: "総務費", before: 700056, after: 698556 },
+            { kanNo: 13, kanName: "予備費", before: 10000, after: 11500 },
+          ],
+        },
+      },
+    },
+    {
+      fy: "R3", page: "5837.html", kanFile: "03jikoubetusoukatusainyuu.pdf",
+      layout: "standard", draftSha256: "4917a98a2d3d301494dff9b208089ca867cfcb9699929676164a18e08e34b12c",
+      verifiedRowsSha256: "371d9fea5f9d1a59b4bd51741a95dae5e2f490438253d375cd66978c56821fbb",
+    },
+    {
+      fy: "R4", page: "8567.html", kanFile: "02R4zikoubetumeisaisainyu15_37.pdf",
+      layout: "standard", draftSha256: "74da32df7b6b351123d73e5ab9aa6a149824f2bab4bdf952727a68e925773f0b",
+      verifiedRowsSha256: "32c9c8ad089f55e5f8de7a9fd81cab54ccb6ff79a53487c6e6cb72a90cb073b8",
+    },
+    {
+      fy: "R5", page: "9421.html", kanFile: "02zikoubetusoukatugenan.pdf",
+      layout: "standard", draftSha256: "83df79aca7b402edfbca48eb753f3d931ec69d1bc90ff0abed869f7b9a17b11c",
+      verifiedRowsSha256: "0d0ba826427af508f718dcee3166bc7cfc87919df801b1eb16d4c0e107a6f7c1",
+      amendment: {
+        file: "06syuseian.pdf", sha256: "e7c680fe086d4c4abd4ee47786cb89fd2ad2d47f1a9cbd71fc14804eb96b2b2b",
+        draftTotal: 7190461, enactedTotal: 6872044, pages: { revenue: 9, expenditure: 10 },
+        changes: {
+          revenue: [
+            { kanNo: 18, kanName: "繰入金", before: 289536, after: 207919 },
+            { kanNo: 21, kanName: "町債", before: 832200, after: 595400 },
+          ],
+          expenditure: [
+            { kanNo: 2, kanName: "総務費", before: 1091656, after: 824978 },
+            { kanNo: 8, kanName: "土木費", before: 597277, after: 585397 },
+            { kanNo: 10, kanName: "教育費", before: 1217437, after: 1177578 },
+          ],
+        },
+      },
+    },
+    {
+      fy: "R6", page: "10032.html", kanFile: "R6jikoubetusoukatu.pdf",
+      layout: "standard", draftSha256: "3ae362d79c40dba67bbd2a37aad2f718f7c1e665514a17118ff71c4cebbefe2b",
+      verifiedRowsSha256: "9717dabfdb388fe14109c978742434b29db64f8f707ee0cb44c56acff7a3d260",
+      amendment: {
+        file: "r6tousyosyuusei.pdf", sha256: "9f1aa0fdb3515ff41dba65c6ba70c8a366320116cae1a38748a6e62bfa3a4d59",
+        draftTotal: 6844183, enactedTotal: 6828480, pages: { revenue: 9, expenditure: 10 },
+        changes: {
+          revenue: [
+            { kanNo: 18, kanName: "繰入金", before: 249603, after: 217777 },
+            { kanNo: 20, kanName: "諸収入", before: 134774, after: 160697 },
+            { kanNo: 21, kanName: "町債", before: 152200, after: 142400 },
+          ],
+          expenditure: [
+            { kanNo: 2, kanName: "総務費", before: 714415, after: 713797 },
+            { kanNo: 4, kanName: "衛生費", before: 581810, after: 579014 },
+            { kanNo: 7, kanName: "商工費", before: 38799, after: 33840 },
+            { kanNo: 10, kanName: "教育費", before: 889956, after: 882626 },
+          ],
+        },
+      },
+    },
+    {
+      fy: "R7", page: "10508.html", kanFile: "02jikoubetsumeisaisho.pdf",
+      layout: "standard", draftSha256: "5105d13467346be74f763e88fdf372c79df7acba04a5bec71f6561af4e45a376",
+      verifiedRowsSha256: "39b4e5481da4d5823af4e15f5b812afde381917500fe2adebb0b0ce843ffbba5",
+    },
+    {
+      fy: "R8", page: "r8yosan.html", kanFile: "R8tousyo_jikoubetu_soukatu.pdf",
+      layout: "2026", draftSha256: "f7e7556295b74ef24f1203d9f535d219cfa36c3b48a15efd1e97edcef0ef069f",
+      verifiedRowsSha256: "2830eda976554be8535202e8a1b576debc6fb329854af8784797cd8d3b171017",
+      amendment: {
+        file: "R8tousyo_syuuseikketu.pdf", sha256: "d69e824835051bab0988c555e99fe9b785a27d0a40fb6c65bf014bfcd4abce8a",
+        draftTotal: 8056928, enactedTotal: 8054874, pages: { revenue: 7, expenditure: 8 },
+        changes: {
+          revenue: [
+            { kanNo: 18, kanName: "繰入金", before: 382822, after: 380768 },
+          ],
+          expenditure: [
+            { kanNo: 2, kanName: "総務費", before: 902719, after: 901012 },
+            { kanNo: 9, kanName: "消防費", before: 426038, after: 425691 },
+          ],
+        },
+      },
+    },
+  ] as const).map((year) => {
+    const { fy, page, kanFile, layout, draftSha256, verifiedRowsSha256 } = year;
+    const amendment = "amendment" in year ? year.amendment : undefined;
+    const fileBase = "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/";
+    return {
+      id: `oyamazaki-yosan-${fy.toLowerCase()}`,
+      title: `${eraYear(fy)}年度 大山崎町一般会計当初予算 歳入歳出予算事項別明細書（総括）${amendment ? "・可決された修正案" : ""}`,
+      publisher: "大山崎町", kind: "pdf", fiscalYear: fy,
+      url: amendment ? null : fileBase + kanFile,
+      ...(amendment ? { urls: [fileBase + kanFile, fileBase + amendment.file] } : {}),
+      landingPage: `https://www.town.oyamazaki.kyoto.jp/annai/kikakuzaisei/somuka_zaiseikakari/zaisei/yosan/${page}`,
+      scope: "大山崎町（一般会計・団体コード263036）",
+      license: "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
+      parser: "oyamazaki-budget",
+      parserOptions: {
+        kanFile, layout, draftSha256, verifiedRowsSha256,
+        ...(amendment ? { amendment: { ...amendment, draftSha256 } } : {}),
+      },
+    } satisfies SourceEntry;
+  }),
+
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

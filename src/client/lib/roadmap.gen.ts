@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 968,
+  "budgetCount": 970,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-09",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6721,
-  "fileCount": 9427,
-  "archivedCount": 5197,
+  "sourceCount": 6735,
+  "fileCount": 9445,
+  "archivedCount": 5211,
   "licenseOpen": 151,
-  "licensePermission": 6473,
+  "licensePermission": 6487,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2405,6 +2405,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "大山崎町",
+      "code": "263036",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "精華町",
       "code": "263664",
       "years": 7,
@@ -2647,6 +2653,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "御所市",
       "code": "292087",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "河合町",
+      "code": "294276",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },

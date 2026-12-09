@@ -1,0 +1,19 @@
+{
+  "sourceId": "oyamazaki-yosan-r2",
+  "files": [
+    {
+      "filename": "R2soukatu.pdf",
+      "sha256": "ca4e37c63a7fd5060da863d6ad4a8cffa025f51f051c0133d992263242a2dfcc",
+      "bytes": 2640584,
+      "fetchedAt": "2026-12-09T13:54:16.671Z",
+      "fetchedFrom": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2soukatu.pdf"
+    },
+    {
+      "filename": "R2syuusei.pdf",
+      "sha256": "7d3058447b9124c4b06b30e1c1d7970df4099969585bbeb34009c04a9da9508d",
+      "bytes": 70183,
+      "fetchedAt": "2026-12-09T13:54:17.052Z",
+      "fetchedFrom": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R2syuusei.pdf"
+    }
+  ]
+}
