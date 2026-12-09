@@ -5191,7 +5191,7 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kitahiroshima-hiroshima-yosan-gaiyou-${fy}`, muniCode: "343692", muniName: "北広島町", prefName: "広島県", isPref: false,
     })),
-    ...(["r8", "r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `yabuki-yosan-setsumeisho-${fy}`, muniCode: "074667", muniName: "矢吹町", prefName: "福島県", isPref: false,
     })),
     // ---- 第128巡（2026-12-03・§13-146） ----
@@ -6277,11 +6277,22 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       if (!f) throw new Error(`${b.srcId}: parsed の locator が指す ${names[0]} が raw-meta にありません`);
       return f;
     };
-    const file = sideFile("revenue");
-    const expSideFile = sideFile("expenditure");
-    // 単一ファイル（歳入・歳出が同じファイル）は null ＝ 従来どおり
+    const amendment = (() => {
+      if (src.parser !== "amended-budget-book") return null;
+      const draftName = src.parserOptions?.kanFile;
+      const amendmentName = (src.parserOptions?.amendment as { file?: string } | undefined)?.file;
+      const draft = meta.files.find((f) => f.filename === draftName);
+      const revised = meta.files.find((f) => f.filename === amendmentName);
+      if (!draft || !revised || draft === revised || meta.files.length !== 2) {
+        throw new Error(`${b.srcId}: 予算原案と議会修正書が raw-meta の2ファイルに対応しません`);
+      }
+      return { draft, revised };
+    })();
+    // 原案への修正は同じ款の2列にも異なる出典がある。総額の出典は修正議決額の載る修正書。
+    const file = amendment?.revised ?? sideFile("revenue");
+    const expSideFile = amendment?.revised ?? sideFile("expenditure");
     const expFile = expSideFile.filename === file.filename ? null : expSideFile;
-    {
+    if (!amendment) {
       const po = (src.parserOptions ?? {}) as { kanFile?: unknown; revenueFile?: unknown; expenditureFile?: unknown };
       const expect = [
         ["kanFile", po.kanFile, file.filename],
@@ -6294,7 +6305,8 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
         }
       }
     }
-    const url = src.urls?.[0] ?? src.landingPage ?? "";
+    const sourceFileUrl = (f: typeof file) => src.noDeepLink ? src.landingPage! : f.fetchedFrom;
+    const url = amendment ? sourceFileUrl(file) : src.urls?.[0] ?? src.landingPage ?? "";
     // 歳出側の発行元 URL は registry の urls からファイル名で引く（無ければ取得来歴の fetchedFrom。
     // `manual:` の手動投入は URL でないので従来の宛先に落とす）
     const expUrl = expFile
@@ -6328,11 +6340,26 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       }
     }
 
+    const rowEvidence = (fact: (typeof doc.facts)[number]) => {
+      if (!amendment) return {};
+      const current = fact.locator;
+      const previous = fact.prevLocator ?? current;
+      if ((current.file !== amendment.draft.filename && current.file !== amendment.revised.filename) ||
+          previous.file !== amendment.draft.filename) {
+        throw new Error(`${b.srcId}: ${fact.kanName}の当初額・前年度額の locator が原案と修正書に対応しません`);
+      }
+      const reference = (loc: typeof current) => {
+        if (!loc.page || loc.page < 1) throw new Error(`${b.srcId}: ${loc.file} の物理ページがありません`);
+        return { filename: loc.file, page: loc.page, localUrl: `/sources/${b.srcId}/${loc.file}#page=${loc.page}` };
+      };
+      return { evidence: { current: reference(current), previous: reference(previous) } };
+    };
     const row = (f: (typeof doc.facts)[number]) => ({
       name: f.kanName,
       v: toOku(f.amount),
       prevV: f.prevAmount != null ? toOku(f.prevAmount) : null,
       yoy: yoyPctOf(f.amount, f.prevAmount),
+      ...rowEvidence(f),
     });
     const expenditure = doc.facts.filter((f) => f.side === "expenditure").map(row).sort((a, b2) => b2.v - a.v);
     // 歳入は款数が多い（20超）ので上位 TOP_REVENUE ＋「その他」に集約（内訳は children）
@@ -6447,6 +6474,7 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       // 前年度列の基準が当初でないときの根拠（札幌 R6・R2 の骨格予算 → 肉付後）。
       // 資料に注記が無いケースは registry の parserOptions.prevNote で与えている
       prevNote: doc.prevNote ?? "",
+      ...(amendment ? { amended: true as const } : {}),
       revenue,
       expenditure,
       sourceTitle: src.title,
@@ -6462,7 +6490,17 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
           }
         : null,
       pagesLabel: "款別歳入歳出",
-      evidence: [
+      evidence: amendment ? [amendment.draft, amendment.revised].map((raw) => {
+        const href = sourceFileUrl(raw);
+        return {
+          title: `${doc.fiscalYear}年度当初予算書（${raw === amendment.draft ? "原案" : "修正後"}）`,
+          type: "PDF",
+          url: wayback(href),
+          localUrl: `/sources/${b.srcId}/${raw.filename}`,
+          source: new URL(href).hostname,
+          thumb: `${raw.filename} ・ sha256 ${raw.sha256.slice(0, 16)}… ・ ${raw.fetchedAt.slice(0, 10)} 取得`,
+        };
+      }) : [
         {
           title: expFile ? `${src.title}（歳入）` : src.title,
           type: "PDF",
@@ -6523,6 +6561,11 @@ export interface MuniKanRow {
   yoy: number | null;
   /** 「その他」集約の内訳（実款） */
   children?: MuniKanRow[];
+  /** 議会修正を反映した予算の、金額ごとの原典と物理ページ。 */
+  evidence?: {
+    current: { filename: string; page: number; localUrl: string };
+    previous: { filename: string; page: number; localUrl: string };
+  };
 }
 
 export interface MuniProject {
@@ -6580,6 +6623,7 @@ export interface MuniExecutionYear {
 }
 
 export interface MuniBudget {
+  amended?: true;
   muniCode: string;
   muniName: string;
   prefName: string;
@@ -6983,6 +7027,7 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
   // （旧 SOURCES は甲府市＋総務省だけを手で並べた配列で、政令市18団体97資料が載っていなかった）。
   const USED_BY_PARSER: Record<string, string> = {
     "kofu-yosansho": "ダッシュボード／款別ドリルダウン／前年比較",
+    "amended-budget-book": "ダッシュボード／款別ドリルダウン／前年比較",
     "osaka-yosansho": "ダッシュボード／款別ドリルダウン／前年比較",
     "hiroshima-yosansho": "ダッシュボード／款別ドリルダウン／前年比較",
     "tokyo-yosangaiyou-csv": "ダッシュボード／款別ドリルダウン／前年比較",
@@ -7022,7 +7067,10 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       localUrl: `/sources/${s.id}/${f.filename}`,
     }));
     const arch = archiveEntries.filter((a) => a.sourceId === s.id && a.kind === "file");
-    const originUrl = s.urls?.[0] ?? s.url ?? s.landingPage ?? "";
+    // 原案・修正書には同じ年度の掲載ページからたどれる。リンク制限のある資料では
+    // /sources・/coverage の補助リンクにもそのページを使う。
+    const amendmentLanding = s.parser === "amended-budget-book" && s.noDeepLink ? s.landingPage : undefined;
+    const originUrl = amendmentLanding ?? s.urls?.[0] ?? s.url ?? s.landingPage ?? "";
     const isArchiveOrigin = /web\.archive\.org|warp\.ndl\.go\.jp/.test(originUrl);
     const used = USED_BY_PARSER[s.parser];
     if (!used) {
@@ -7044,7 +7092,8 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       //   優先順: sha256 一致 → 未照合（一致・不一致が未確定）→ 無し。**不一致（false）は落とす**。
       //   ⚠ `archived` のバッジは従来どおり「エントリがある」で点く（照合済みかは `shaVerified` が別に持つ）。
       archiveUrl:
-        (arch.find((a) => a.sha256Match === true) ?? arch.find((a) => a.sha256Match !== false))?.waybackUrl ??
+        (amendmentLanding ? ARCHIVES[amendmentLanding] ?? (isArchiveOrigin ? amendmentLanding : null) :
+          (arch.find((a) => a.sha256Match === true) ?? arch.find((a) => a.sha256Match !== false))?.waybackUrl) ??
         (isArchiveOrigin ? originUrl : null),
       shaVerified: arch.some((a) => a.sha256Match === true),
     };

@@ -2,6 +2,7 @@
 import type { AnyParsedDoc, SourceEntry } from "../types";
 import { parseShichosonKessan } from "./soumu-shichoson-kessan";
 import { parseKofuYosansho } from "./kofu-yosansho";
+import { parseAmendedBudgetBook } from "./amended-budget-book";
 import { parseKofuZaiseiJokyo } from "./kofu-zaisei-jokyo";
 import { parseKofuKessanSyousai } from "./kofu-kessan-syousai";
 import { parseKofuGyouseiHyouka } from "./kofu-gyousei-hyouka";
@@ -35,6 +36,7 @@ type ParserFn = (files: { path: string; filename: string }[], source: SourceEntr
 const PARSERS: Record<string, ParserFn> = {
   "soumu-shichoson-kessan": parseShichosonKessan,
   "kofu-yosansho": parseKofuYosansho,
+  "amended-budget-book": parseAmendedBudgetBook,
   "osaka-yosansho": parseOsakaYosansho, // 事項別明細書（款項目が同一表・182p・折返し款あり）
   "hiroshima-yosansho": parseHiroshimaYosansho, // 当初予算の概要「資料1」（款番号列が無い・10列）
   "yokohama-yosan-meisai-csv": parseYokohamaYosanMeisaiCsv, // 款項目節（項以下の内訳）・zip 内 CSV

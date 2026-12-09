@@ -84,13 +84,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.kahoku.yamagata.jp/soshiki/kikakuzaiseika/zaisei/184.html",
     checkedOn: "2026-12-09", ref: "docs/data-sources.md §13-156",
   },
-  {
-    code: "074667", name: "矢吹町", dataset: "budget", fiscalYears: ["R3"],
-    categories: ["scanned-image", "format-mismatch"],
-    reason: "原案の総括と可決された修正書の画像を突き合わせ、全款の成立額・前年度額を確認した。現行の抽出処理では同じ款の原案と修正を別々の原典までたどれない。",
-    url: "https://web.archive.org/web/20230130151712/http://www.town.yabuki.fukushima.jp/page/page004398.html",
-    checkedOn: "2026-12-09", ref: "docs/data-sources.md §13-156",
-  },
   // ==== 中核市 第5弾（2026-08-23・loop.md 第6巡・docs §13-6）==================================
   {
     code: "272108", name: "枚方市", dataset: "budget", fiscalYears: ["R6"],
