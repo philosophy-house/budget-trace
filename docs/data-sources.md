@@ -18084,7 +18084,7 @@ validate は16ソースとも error 0・warning 0、年度間の前年度列は�
 | 能美市 172111 | R2〜R8 の7年度 | 「予算に関する説明書」の「1.総括」（歳入2ページ `revenuePages`）。R8・R4 に prevNote | 要許可 |
 | 阪南市 272329 | R8〜R5・R3（R4 は WARP 403・R2 は下） | 予算書の「１ 総括」。R3 は「当初予算案の概要」p.5 の横並びの表（`CropX`＋`HeaderExtra`） | 要許可 |
 | 五所川原市 022055 | R8〜R5（R4〜R2 は WARP 403） | 予算書の「１ 総括」・**`expenditureHeaderExtra` 必須**。R7 に組替の prevNote | 要許可・`noDeepLink` |
-| 坂出市 372030 | **収録できず** | 下 | — |
+| 坂出市 372030 | **当時は収録できず。第141巡でR2〜R8を収録（§13-159）** | 下 | — |
 
 団体コードは総務省 R6.json から実引きした。validate は40ソースとも error 0・warning 0。款名は全件目視（京丹後・石垣の歳入に「国有提供施設等所在市町村助成交付金」が実在）。
 年度間の前年度列は款単位で全一致。**例外は五所川原 R7←R6 の民生費 +264・教育費 −264**（総額・歳入は一致）＝原典に注記の無い組替 ⇒ R7 に prevNote（川西と同じ扱い）。
@@ -18136,7 +18136,7 @@ validate は16ソースとも error 0・warning 0、年度間の前年度列は�
 - **京丹後** — 主な事業: 部局別「主要事業説明資料」1事業1ページ（款項目と事業コード・前年度額つき）。事業報告: 決算附属資料「主要な施策の成果」（同じ事業コード）＝**款→事業→成果の候補**。
 - **能美** — 主な事業: 「予算のあらまし」の主要事業一覧（1ページ2件のカード・款つき・前年度なし・企業会計4件が混ざる）。事業報告はウェブに無い。
 - **阪南** — 主な事業: 概要の「主要事業一覧」（款なし・事業名が金額行の上下に折り返す）。事業報告はウェブに無い（行政評価は施策評価だけ）。
-- **坂出** — 主な事業: 「広報さかいで」4月号の主要事業（政策テーマ別の箇条書き・万円）。事業報告はウェブに無い。
+- **坂出** — 主な事業: 「広報さかいで」4月号の主要事業（政策テーマ別の箇条書き・万円）。当時は事業報告を特定できず。第141巡で総合戦略推進会議の事業別実績資料を確認（§13-159）。
 
 #### 第90巡の偵察（先回り・2026-10-22）
 
@@ -18447,7 +18447,7 @@ validate error 0 / warning 0 で収録。
 - **鉾田**: 「主要施策に関する説明書」（1事業1カード・**款項目コード＋前年度当初額**・R8 一般会計77件）／「主要施策の成果に関する説明書」（款項目・決算額・執行率）。**款→事業→前年度額→成果がそろう候補**。
 - **海南**: 「予算の概要（事業概要編）」（1事業1カード・款項目・本年度/前年度・会計列で一般会計に絞る）／事業報告なし。
 - **砺波**: 施策別 A3 ダイジェスト（万円）／主要施策成果説明書（議会の議案書ページ・款→目の事業表）。
-- **武雄**: 予算議案参考資料「一般会計歳出予算の主なもの」（R8 24件・億万表記）／事業報告なし。
+- **武雄**: 予算議案参考資料「一般会計歳出予算の主なもの」（R8 24件・億万表記）。第141巡で施策分野別の事業報告を確認（§13-159）。
 - **岡谷**: わかりやすい予算書の主な事業（款・前年度なし）／岡谷市行政報告書 R2〜R6（文章）。
 
 ### §13-109 志免町・日置・恵那・伊豆の国・五泉・常陸太田・宮古・高島・南砺（南国は資料なし）（2026-10-26・loop.md の第94巡）
@@ -19379,7 +19379,7 @@ budget 階層に収録済みなのに R8 の当初予算が無い20団体（議�
   款別の当初予算額は「令和N年秋」の「一般会計予算の上半期における執行状況（歳入）」にあるが、横組み（款が列）・1冊に1年度で前年度列が無い。
   偵察の自作スクリプトでは、財源別の表の普通＋特別を合算すると執行状況の款別と7年度とも全款一致（＝損失なく並べ替えただけ）。歳出内訳（目的別）は `expenditureCropX` {0, 420} で7年度とも Σ差0。
   ⇒ 財源別を款別に戻すオプション（合算・小計の除去）か、横組みの単年度表を年度をまたいで組む設計が要る ⇒ `unrecordable.ts`（format-mismatch）。
-- **武雄**（#402）: 説明書の総括より良い資料が見つかった — **予算議案参考資料（「参考資料（第N〜M号議案）」）の「１ 一般会計歳入歳出予算」**（R8〜R4 p.3/4・R3・R2 p.2/3）。
+- **武雄**（#402・第141巡でR2〜R8を収録、§13-159）: 説明書の総括より良い資料が見つかった — **予算議案参考資料（「参考資料（第N〜M号議案）」）の「１ 一般会計歳入歳出予算」**（R8〜R4 p.3/4・R3・R2 p.2/3）。
   R8〜R2 の7年度ともテキスト層があり（説明書で取れなかった R5 のスキャン・R4 の化けを避けられる）、前年度列がある。ただし金額は同じく「億｜万｜千」の組み（`66億 610万 2`）で、既存パーサは歳入で throw・歳出で Σ が割れる。
   ⚠ **「億 万」だけの標識行は組版上の実体ではない**: `pdftotext -tsv` では数字と単位の字（`億`・`万`）は同じ行で y が約0.11pt ずれた別の語。`-layout` がこのずれで単位の字を上下の行へ追い出すので標識行に見える。
   語座標を y の許容幅つきで行にまとめ、`億`×100,000・`万`×10 で足せば7年度とも両側 Σ差0・年度間全一致（偵察の自作スクリプト）。R2 は款番号が全角＋ピリオド（`１．市税`）・「◯ 自動車取得税交付金」（当年度「―」・前年度だけ 23,000）。
@@ -19869,14 +19869,14 @@ validate は51ソースとも error 0・warning 0。パーサは触っていな�
 
 #### 収録できなかった（`unrecordable.ts`）
 
-- **黒石 R8〜R2**（parser-unsupported・issue #468）: 「当初予算資料」の款別表は歳入・歳出が同じページに縦積みで、**歳入の区画に「合計」行が2つ**ある（合計／自主財源／依存財源／合計）。
+- **黒石 R8〜R2**（当時はparser-unsupported・#468。第141巡で収録、§13-159）: 「当初予算資料」の款別表は歳入・歳出が同じページに縦積みで、**歳入の区画に「合計」行が2つ**ある（合計／自主財源／依存財源／合計）。
   `samePage` は throw、`samePage` なしは歳出に歳入21款が入って Σ差0 で静かに通る。歳入・歳出を別ファイルに分けた試験用の写しでは7年度とも Σ差0・款名クリーン・鎖も一致。
   R8 は現行版（2026-07-30 差替え）がアウトライン化でテキスト層が無いので、直したら WARP の初版から取る。
   - 年度一覧: https://www.city.kuroishi.aomori.jp/shisei/keikaku/zai_zaisei_jokyo.html （一覧は R8〜R4。R3・R2 は一覧から外れたが現存・200）
   - R8 `https://warp.ndl.go.jp/20260707/20260705205806id_/https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r08.pdf`（p.5・2026-03-16 作成の初版）
   - R7〜R2（p.4・`https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/` 以下）: R7 `zai_zaisei_jokyo_bud_r07_2.pdf`・R6 `zai_zaisei_jokyo_bud_r06_2.pdf`・R5 `R5tousyoyosan2.pdf`・
     R4 `R4tousyoyosan_2.pdf.pdf`・R3 `R3tousyoyosan.pdf`・R2 `zai_zaisei_jokyo_bud_r02.pdf`。R7〜R4 は同名の旧版（`_2` なし）も現存し、款別ページは新旧同一。
-  - 見出し「（歳 入）」「（歳 出）」・合計「合 計」・前年度列は「令和N年度 当初予算額」（R2→R8 の鎖が全一致）。骨格の語は全冊0件（市長選は7月）・議会だよりで原案可決。
+  - 見出し「（歳 入）」「（歳 出）」・合計「合 計」・前年度列は「令和N年度 当初予算額」（R2→R8 の鎖が全一致）。骨格の語は全冊0件。市長選はR4年7月・R8年6月（§13-159）。議会だよりで原案可決。
   - ライセンス: /shisei/jouhou/copyright.html（無断・複製、転用 ⇒ 要許可）。リンク「原則として自由です」⇒ noDeepLink なし。
   - **改修案**: `samePage` で歳出区画の開始を `expenditureHeading` の行に、終わりをその後の最初の合計行にする opt-in（#468）。
 - **上三川町 R5**（parser-unsupported）: 概要の表が画像。予算書の総括は読めるが、歳入の見開きで交通安全対策特別交付金の行（前年度 4,000・比較が空欄）が整数1個になり、見開きの行数チェックで throw する（壬生町 R4・R3 と同じ見開き型の亜種）。
@@ -19902,7 +19902,7 @@ validate は51ソースとも error 0・warning 0。パーサは触っていな�
 - **稲美町**: 主な事業＝「予算の主要施策」（R8〜R6 は1事業1ページの票で款項目・前年度当初額つき・特別会計と企業会計が混ざる。R5〜H31 は主要施策体系表）。⚠ R7 のリンク先は `07yosann.pdf`（表示名と違う）。事業報告はウェブ未掲載。
 - **稚内**: 主な事業＝概要の「主な事業（新規・拡充等）」（R8 約26件・款なし。骨格の R5 は目的（款）別）。事業報告＝「主要な施策の成果報告書」R7〜R1（R7: /files/00021000/00021002/9.syuyousisaku.pdf）。
 - **鴨川**: 主な事業＝当初予算の概要「６ 主要事業説明書」（款項目コード・約120件・前年度額なし）。事業報告＝「主要な施策の成果」（/soshiki/3/474.html・R7〜H30）と「行政事業レビュー 事業シート」（/soshiki/3/15139.html・款別）。
-- **黒石**: 主な事業＝当初予算資料の「黒石市主要施策一覧」（施策体系別・款なし）。事業報告はウェブ未掲載（総合計画の進捗状況のまとめだけ）。
+- **黒石**: 主な事業＝当初予算資料の「黒石市主要施策一覧」（施策体系別・款なし）。この巡では総合計画の進捗状況のまとめだけを確認。第141巡で決算額と成果を併記する広報の記事を確認（§13-159）。
 
 ### §13-135 平川・釜石・南陽（本宮・つがるは収録できず）（2026-11-26・loop.md の第114巡（北日本））
 
@@ -22043,3 +22043,61 @@ R5の当初資料は `R5yosan1.pdf`。6月第2号補正の `R5yosan2.pdf` 物理
 **主な事業と成果の原典**。総務課長による一般会計当初予算の説明に事業名と金額がある。R6年3月本会議録（`/material/files/group/2/R6T1.pdf` 物理 pp.33〜35、p.34 に農村環境整備事業10か所・184,476千円）とR7年3月本会議録（`/material/files/group/2/R7T1.pdf` pp.39〜41、本庁舎・生涯学習センターの改修等）。成果側では「地方創生臨時交付金活用状況等の公表について」（`/soshiki/machi/seisakusuishin/jigyoinfo/3465.html`）に交付金対象事業の実績額・効果検証がある。全事業の行政評価一覧は確認できなかった。
 
 **検証記録（2026-12-09）**。7年度253行、当年・前年の506額と款名・原典ページを照合した。取得した7 PDFはいずれも Wayback の保存版と SHA-256 が一致し、共通の掲載先である町トップの保存版も確認した。
+
+### §13-159 黒石市・武雄市・坂出市の一般会計当初予算（2026-12-09・第141巡）
+
+令和2〜8年度の7年度について、各市が公表した一般会計の当初額と前年度当初額を款ごとに収録した。団体コード・人口は総務省の令和6年度市町村別決算と照合した。歳入・歳出とも、各款の前年度列は直前の年度の当初額に一致した。いずれも3月の市議会審議結果を確認した。対象年度の資料に「骨格」「肉付け」の明記は確認できなかった。
+
+#### 青森県黒石市（022047、30,428人）
+
+財政課「当初予算資料」の「一般会計予算款別等比較表」を使用した。同じページに歳入・財源内訳・歳出・投資的経費の4種類の合計があり、歳入を2回読んでも金額の合計だけは合ってしまう。歳入と歳出の見出しがそれぞれ1か所にあり、この順で並ぶことを確認し、各見出しの後の最初の合計までを読む。各年度とも歳入21款・歳出13款。[財政課の年度一覧](https://www.city.kuroishi.aomori.jp/shisei/keikaku/zai_zaisei_jokyo.html)
+
+| 年度 | 当初予算資料（物理頁） | 当初額（千円） | 前年当初額（千円） | 市議会での原案可決（議案・物理頁） |
+|---|---|---:|---:|---|
+| R8 | [p.5](https://warp.ndl.go.jp/20260707/20260705205806id_/https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r08.pdf) | 20,806,000 | 20,029,000 | [第30号・p.5](https://www.city.kuroishi.aomori.jp/shisei/gikai/files/R08_1T_G_0318.pdf) |
+| R7 | [p.4](https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r07_2.pdf) | 20,029,000 | 18,380,000 | [第24号・p.4](https://www.city.kuroishi.aomori.jp/shisei/gikai/files/R07_1T_G_0314.pdf) |
+| R6 | [p.4](https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r06_2.pdf) | 18,380,000 | 18,414,000 | [第39号・p.5](https://www.city.kuroishi.aomori.jp/shisei/gikai/files/R06_1T_G_0315.pdf) |
+| R5 | [p.4](https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/R5tousyoyosan2.pdf) | 18,414,000 | 16,151,000 | [第29号・p.2](https://www.city.kuroishi.aomori.jp/shisei/gikai/files/R05_1T_G_0316.pdf) |
+| R4 | [p.4](https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/R4tousyoyosan_2.pdf.pdf) | 16,151,000 | 15,663,000 | [第27号・p.3](https://www.city.kuroishi.aomori.jp/shisei/gikai/files/R04_1T_G_0322.pdf) |
+| R3 | [p.4](https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/R3tousyoyosan.pdf) | 15,663,000 | 16,467,000 | [第46号・p.3](https://www.city.kuroishi.aomori.jp/shisei/gikai/files/shingigian_r3_1_kekka.pdf) |
+| R2 | [p.4](https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r02.pdf) | 16,467,000 | 18,139,000 | [第25号・p.2](https://www.city.kuroishi.aomori.jp/shisei/gikai/files/shingigian_r2_1_kekka.pdf) |
+
+R8は7月30日の差替え版のp.5が文字抽出できないため、WARPに残る3月のPDFを使用した。現行版を画像で開き、全34款の款名・当年額・前年額が保存版と一致することを確認した。R3・R2は旧一覧から現在も取得できる市のPDFを特定した。R2の前年の「自動車取得税交付金」30,131千円はH31当初の第7款と一致する。[R8現行版](https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r08.pdf#page=5)・[旧年度一覧（WARP）](https://warp.ndl.go.jp/20230706/20230706102042/https://www.city.kuroishi.aomori.jp/shisei/keikaku/zai_zaisei_jokyo.html)・[H31当初](https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_h31.pdf#page=4)
+
+主な事業は同冊「黒石市主要施策一覧」（R8 p.9以降、R7〜R2 p.8以降）。施策体系順で款番号は付かない。決算側では『広報くろいし』令和8年11月号p.9に、令和7年度の6事業の決算額と成果が掲載されている。サイトの規定は著作権法上認められる場合以外の無断複製・転用を禁止し、リンクは原則自由としている。県のオープンデータカタログで当該予算の掲載を確認できなかった。[広報11月号](https://www.city.kuroishi.aomori.jp/R8.11all.pdf#page=9)・[著作権・リンク](https://www.city.kuroishi.aomori.jp/shisei/jouhou/copyright.html)
+
+#### 佐賀県武雄市（412066、46,972人）
+
+「予算議案参考資料」の「１ 一般会計歳入歳出予算」を使用した。金額の欄に億・万・千円の一の位が別々に印刷され、その隣には構成比や一般財源がある。款名と当年・前年の総額欄を位置で選び、単位文字を検査して千円に換算した。R2の新設款の前年と廃止款の当年は原表の「―」を0として扱う。歳出第6款は原表どおり「農林業費」。
+
+| 年度 | 物理頁 歳入/歳出 | 原典（掲載ページ） | 当初総額（千円） | 前年当初総額（千円） | 3月議決結果（一般会計予算） |
+| --- | --- | --- | --: | --: | --- |
+| R8 | 3/4 | [参考資料](https://www.city.takeo.lg.jp/shisei/yosan/r08yosan01_202604tousyo/r0804_04tousyo.pdf)（[掲載](https://www.city.takeo.lg.jp/shisei/yosan/r08yosan01_202604tousyo/index.html)） | 30,763,162 | 30,836,679 | [第20号、可決18対1](https://www.city.takeo.lg.jp/shisei/shigikai/R7gikai/202603/202603giketu.pdf) |
+| R7 | 3/4 | [参考資料](https://www.city.takeo.lg.jp/shisei/yosan/r07yosan01_202504tousyo/04_r06to.pdf)（[掲載](https://www.city.takeo.lg.jp/shisei/yosan/r07yosan01_202504tousyo/index.html)） | 30,836,679 | 26,394,750 | [第23号、可決17対1](https://www.city.takeo.lg.jp/shisei/shigikai/R6gikai/202503/202503giketu.pdf) |
+| R6 | 3/4 | [参考資料](https://www.city.takeo.lg.jp/shisei/yosan/r06yosan01_202404tousyo/03_r06to.pdf)（[掲載](https://www.city.takeo.lg.jp/shisei/yosan/r06yosan01_202404tousyo/index.html)） | 26,394,750 | 25,023,898 | [第26号、可決18対1](https://www.city.takeo.lg.jp/shisei/shigikai/R5gikai/202403/202403giketu.pdf) |
+| R5 | 3/4 | [参考資料](https://www.city.takeo.lg.jp/shisei/yosan/r05yosan01_202304tousyo/02_r05to.pdf)（[掲載](https://www.city.takeo.lg.jp/shisei/yosan/r05yosan01_202304tousyo/index.html)） | 25,023,898 | 24,472,174 | [第33号、可決18対1](https://www.city.takeo.lg.jp/shisei/shigikai/R4gikai/202303/202303giketu.pdf) |
+| R4 | 3/4 | [参考資料](https://www.city.takeo.lg.jp/uploads/03_r04to.pdf)（[掲載](https://www.city.takeo.lg.jp/shisei/yosan/r04yosan01_202204tousyo/index.html)） | 24,472,174 | 26,943,816 | [第18号、可決17対1](https://www.city.takeo.lg.jp/shisei/shigikai/R3gikai/202203/202203giketu.pdf) |
+| R3 | 2/3 | [参考資料](https://www.city.takeo.lg.jp/uploads/03_r03to.pdf)（[掲載](https://www.city.takeo.lg.jp/shisei/yosan/r03yosan01_202103tousyo/index.html)） | 26,943,816 | 25,338,034 | [第27号、可決17対1](https://www.city.takeo.lg.jp/uploads/202103giketu.pdf) |
+| R2 | 2/3 | [参考資料](https://www.city.takeo.lg.jp/uploads/03_r02to.pdf)（[掲載](https://www.city.takeo.lg.jp/shisei/yosan/r02yosan01_202003tousyo/index.html)） | 25,338,034 | 24,173,235 | [第24号、可決17対1](https://www.city.takeo.lg.jp/uploads/202003giketu.pdf) |
+
+H31を含む各年度の原表にさかのぼり、前年欄を全款で照合した。一般会計予算書の第1表でも、7年度すべてについて各年度の有番36款の当初額が一致した。R4は文字化け、R5は画像を含むため、両年度の第1表を画像で読み取って照合した。抽出に用いたのはテキスト表のある議案参考資料。R2「自動車取得税交付金」の前年は23,000千円。R5の市長提案説明は1月11日の3期目就任を記録している。[H31予算議案参考資料](https://www.city.takeo.lg.jp/uploads/04_h31to.pdf)・[R5市長提案理由](https://www.city.takeo.lg.jp/shisei/shigikai/R4gikai/202303/enkoku/index.html)
+
+主な事業は同冊の「４ 一般会計歳出予算の主なもの」（R2 p.6〜8、R3 p.6〜7、R4・R5・R7・R8 p.7〜8、R6 p.7〜9）。R8は24事業で、分類は政策テーマ。成果の公表資料には、R7実施分を扱う教育委員会のR8年度点検評価と、R6の行政改革の取組報告がある。サイトは私的・非商業目的に利用を限定し、引用・転用・転載の際は事前連絡を求めている。市が提供する資料であることを示して個々の資料へリンクできる。市のオープンデータカタログに本資料の掲載は確認できなかった。[教育委員会点検評価](https://www.city.takeo.lg.jp/kyouiku/kyouikuiinkai/post-89.html)・[行政改革の成果](https://www.city.takeo.lg.jp/shisei/sesaku/06gyo.pdf)・[利用条件](https://www.city.takeo.lg.jp/disclaimer/)
+
+#### 香川県坂出市（372030、49,575人）
+
+財務課「予算の概要」のp.2（歳入）・p.3（歳出）を使用した。地方交付税の行は、普通交付税と特別交付税の金額を当年・前年別に足して、下段に印字された款計と照合した。款番号が印字されていないので繰越金1千円を金額として扱う。R8で皆減の環境性能割交付金と直後の法人事業税交付金はそれぞれ独立の款。R2の歳入は24款、他の年度は23款。歳出は全年度14款で港湾費を含む。
+
+R3・R2のPDFは現行サイトで404。保存された市財務課の一覧で添付番号を確認し、WaybackとWARPの両方から取得できた。2つの保存機関のファイルはそれぞれSHA-256が一致した。7年度とも市告示「財政事情の公表」8月版で当年・前年、歳入・歳出の計28表に掲載された「当初予算額」を照合した。財務課の当初予算一覧は `/soshiki/zaimu/yosan.html`、市告示の一覧は `/soshiki/zaimu/zaiseijijyou.html`。[令和4年6月の一覧（国立国会図書館WARP）](https://warp.ndl.go.jp/20220607/20220606231302/https://www.city.sakaide.lg.jp/soshiki/zaimu/yosan.html)
+
+| 年度 | 予算概要の添付番号 | 当初額（千円） | 前年当初額（千円） | 議案番号（原案可決） | 8月の市告示の添付番号 |
+|---|---|---:|---:|---:|---|
+| R8 | 40322.pdf | 31,963,500 | 26,520,000 | 第67号 | 41713.pdf |
+| R7 | 37425.pdf | 26,520,000 | 25,541,000 | 第64号 | 38945.pdf |
+| R6 | 35610.pdf | 25,541,000 | 24,153,000 | 第62号 | 35763.pdf |
+| R5 | 32042.pdf | 24,153,000 | 25,735,000 | 第58号 | 32892.pdf |
+| R4 | 29292.pdf | 25,735,000 | 24,724,700 | 第55号 | 29984.pdf |
+| R3 | 24870.pdf | 24,724,700 | 24,403,600 | 第71号 | 26801.pdf |
+| R2 | 22067.pdf | 24,403,600 | 24,933,500 | 第61号 | 23549.pdf |
+
+議決資料は市議会の `/site/gikai/kekka.html` の3月定例会。R8〜R2のページ名は順に `2603`、`2503`、`2403`、`2303`、`gian2203`、`gian2103`、`gian2003`。H31の当初額は議案第48号の24,933,500千円。主な事業は財政事情の市広報掲載分（R8は添付41714.pdfの物理p.3、4テーマ11事業の事業名・予算額）。成果はまち・ひと・しごと創生戦略の推進会議資料（39224.pdf）に指標と実績があり、「Bizを中心とした地域内チャレンジ促進事業」のR6相談実績は1,207件。サイトの利用条件（`/site/userguide/copyright.html`、`/soshiki/hisyokouhou/info.html`）は無断使用・転載・二次利用を禁止し、トップ以外への直接リンクには担当への問い合わせを求めている。市指定のオープンデータ一覧に当該予算概要の掲載は確認できなかった。予算画面と収録状況のリンク先を、市のトップページにそろえた。資料の取得先は原本台帳に記録した。[坂出市トップページ](https://www.city.sakaide.lg.jp/)

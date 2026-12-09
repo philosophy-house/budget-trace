@@ -5188,6 +5188,16 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第141巡（§13-159）。黒石市・武雄市・坂出市の一般会計当初予算。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kuroishi-yosan-shiryo-${fy}`, muniCode: "022047", muniName: "黒石市", prefName: "青森県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `takeo-yosan-${fy}`, muniCode: "412066", muniName: "武雄市", prefName: "佐賀県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `sakaide-yosan-gaiyou-${fy}`, muniCode: "372030", muniName: "坂出市", prefName: "香川県", isPref: false,
+    })),
     // 第140巡（§13-158）。R5 は骨格予算、R6 の前年度欄は R5 の肉付け後。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `fukuchi-yosan-${fy}`, muniCode: "406104", muniName: "福智町", prefName: "福岡県", isPref: false,
@@ -7078,10 +7088,12 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
     const arch = archiveEntries.filter((a) => a.sourceId === s.id && a.kind === "file");
     // トップページを指定する発行元や、原案と修正書を一緒に掲載する年度では、
     // /sources・/coverage の補助リンクも同じ入口にそろえる。
-    const linksToPublisherHome = s.landingPage && /^https?:\/\/[^/]+\/$/.test(s.landingPage) && s.url?.startsWith(s.landingPage);
+    const linksToPublisherHome = s.url && s.landingPage && /^https?:\/\/[^/]+\/$/.test(s.landingPage);
     const restrictedLanding = s.noDeepLink && (linksToPublisherHome || s.parser === "amended-budget-book") ? s.landingPage : undefined;
-    const originUrl = restrictedLanding ?? s.urls?.[0] ?? s.url ?? s.landingPage ?? "";
-    const isArchiveOrigin = /web\.archive\.org|warp\.ndl\.go\.jp/.test(originUrl);
+    const sourceUrl = s.urls?.[0] ?? s.url ?? s.landingPage ?? "";
+    const originUrl = restrictedLanding ?? sourceUrl;
+    // 保存版を原典にした場合も、市指定の入口と原本の保存状況は独立している。
+    const isArchiveOrigin = isArchiveUrl(sourceUrl);
     const used = USED_BY_PARSER[s.parser];
     if (!used) {
       throw new Error(
@@ -7102,9 +7114,9 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       //   優先順: sha256 一致 → 未照合（一致・不一致が未確定）→ 無し。**不一致（false）は落とす**。
       //   ⚠ `archived` のバッジは従来どおり「エントリがある」で点く（照合済みかは `shaVerified` が別に持つ）。
       archiveUrl:
-        (restrictedLanding ? ARCHIVES[restrictedLanding] ?? (isArchiveOrigin ? restrictedLanding : null) :
-          (arch.find((a) => a.sha256Match === true) ?? arch.find((a) => a.sha256Match !== false))?.waybackUrl) ??
-        (isArchiveOrigin ? originUrl : null),
+        restrictedLanding ? ARCHIVES[restrictedLanding] ?? (isArchiveUrl(restrictedLanding) ? restrictedLanding : null) :
+          (arch.find((a) => a.sha256Match === true) ?? arch.find((a) => a.sha256Match !== false))?.waybackUrl ??
+          (isArchiveOrigin ? sourceUrl : null),
       shaVerified: arch.some((a) => a.sha256Match === true),
     };
   };

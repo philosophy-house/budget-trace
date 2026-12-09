@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 963,
+  "budgetCount": 966,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-09",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6686,
-  "fileCount": 9392,
-  "archivedCount": 5162,
+  "sourceCount": 6707,
+  "fileCount": 9413,
+  "archivedCount": 5183,
   "licenseOpen": 151,
-  "licensePermission": 6438,
+  "licensePermission": 6459,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -859,6 +859,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "芽室町",
       "code": "016373",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "黒石市",
+      "code": "022047",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2861,6 +2867,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "坂出市",
+      "code": "372030",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "観音寺市",
       "code": "372056",
       "years": 7,
@@ -3127,6 +3139,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "伊万里市",
       "code": "412058",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "武雄市",
+      "code": "412066",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
