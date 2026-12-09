@@ -54150,5 +54150,47 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://web.archive.org/web/20230130151712/http://www.town.yabuki.fukushima.jp/page/page004398.html",
     "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
     "target": "page"
+  },
+  "/sources/memuro-yosan-r8/file1_1772165572_3992071.pdf": {
+    "mode": "origin",
+    "href": "https://mgikai.memuro.net/upload/file/g_meeting/file1_1772165572_3992071.pdf",
+    "license": "© 2014 芽室町議会 All right reserved.",
+    "target": "file"
+  },
+  "/sources/memuro-yosan-r7/file1_1740719498_2567598.pdf": {
+    "mode": "origin",
+    "href": "https://mgikai.memuro.net/upload/file/g_meeting/file1_1740719498_2567598.pdf",
+    "license": "© 2014 芽室町議会 All right reserved.",
+    "target": "file"
+  },
+  "/sources/memuro-yosan-r4/yosansho02.pdf": {
+    "mode": "origin",
+    "href": "https://mgikai.memuro.net/img/result/accounts/r03/yosansho02.pdf",
+    "license": "© 2014 芽室町議会 All right reserved.",
+    "target": "file"
+  },
+  "/sources/memuro-yosan-r3/yosansho02.pdf": {
+    "mode": "origin",
+    "href": "https://mgikai.memuro.net/img/result/accounts/r02/yosansho02.pdf",
+    "license": "© 2014 芽室町議会 All right reserved.",
+    "target": "file"
+  },
+  "/sources/memuro-yosan-r2/yosansho02.pdf": {
+    "mode": "origin",
+    "href": "https://mgikai.memuro.net/img/result/accounts/r01/yosansho02.pdf",
+    "license": "© 2014 芽室町議会 All right reserved.",
+    "target": "file"
+  },
+  "/sources/memuro-yosan-r6/R6yosannansyuukeikekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.memuro.net/",
+    "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、動画、記事などは、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/memuro-yosan-r5/R5yosannannsyuukeikekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.memuro.net/",
+    "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、動画、記事などは、無断で複製・転用することはできません。",
+    "target": "page"
   }
 };

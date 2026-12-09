@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 961,
+  "budgetCount": 962,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-09",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6672,
-  "fileCount": 9378,
-  "archivedCount": 5148,
+  "sourceCount": 6679,
+  "fileCount": 9385,
+  "archivedCount": 5155,
   "licenseOpen": 151,
-  "licensePermission": 6424,
+  "licensePermission": 6431,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -853,6 +853,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "遠軽町",
       "code": "015555",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "芽室町",
+      "code": "016373",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },

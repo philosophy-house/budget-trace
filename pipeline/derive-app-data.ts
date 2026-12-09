@@ -5187,6 +5187,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第139巡（§13-157）。芽室町 R5・R6 は町の集計表、ほかは議会掲載の予算書。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `memuro-yosan-${fy}`, muniCode: "016373", muniName: "芽室町", prefName: "北海道", isPref: false,
+    })),
     // 第138巡（§13-156）
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kitahiroshima-hiroshima-yosan-gaiyou-${fy}`, muniCode: "343692", muniName: "北広島町", prefName: "広島県", isPref: false,
@@ -7067,10 +7071,11 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       localUrl: `/sources/${s.id}/${f.filename}`,
     }));
     const arch = archiveEntries.filter((a) => a.sourceId === s.id && a.kind === "file");
-    // 原案・修正書には同じ年度の掲載ページからたどれる。リンク制限のある資料では
-    // /sources・/coverage の補助リンクにもそのページを使う。
-    const amendmentLanding = s.parser === "amended-budget-book" && s.noDeepLink ? s.landingPage : undefined;
-    const originUrl = amendmentLanding ?? s.urls?.[0] ?? s.url ?? s.landingPage ?? "";
+    // トップページを指定する発行元や、原案と修正書を一緒に掲載する年度では、
+    // /sources・/coverage の補助リンクも同じ入口にそろえる。
+    const linksToPublisherHome = s.landingPage && /^https?:\/\/[^/]+\/$/.test(s.landingPage) && s.url?.startsWith(s.landingPage);
+    const restrictedLanding = s.noDeepLink && (linksToPublisherHome || s.parser === "amended-budget-book") ? s.landingPage : undefined;
+    const originUrl = restrictedLanding ?? s.urls?.[0] ?? s.url ?? s.landingPage ?? "";
     const isArchiveOrigin = /web\.archive\.org|warp\.ndl\.go\.jp/.test(originUrl);
     const used = USED_BY_PARSER[s.parser];
     if (!used) {
@@ -7092,7 +7097,7 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       //   優先順: sha256 一致 → 未照合（一致・不一致が未確定）→ 無し。**不一致（false）は落とす**。
       //   ⚠ `archived` のバッジは従来どおり「エントリがある」で点く（照合済みかは `shaVerified` が別に持つ）。
       archiveUrl:
-        (amendmentLanding ? ARCHIVES[amendmentLanding] ?? (isArchiveOrigin ? amendmentLanding : null) :
+        (restrictedLanding ? ARCHIVES[restrictedLanding] ?? (isArchiveOrigin ? restrictedLanding : null) :
           (arch.find((a) => a.sha256Match === true) ?? arch.find((a) => a.sha256Match !== false))?.waybackUrl) ??
         (isArchiveOrigin ? originUrl : null),
       shaVerified: arch.some((a) => a.sha256Match === true),

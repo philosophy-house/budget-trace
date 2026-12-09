@@ -70380,6 +70380,53 @@ export const SOURCES: SourceEntry[] = [
       ...(fy === "R4" ? { prevNote: "前年度額は議会修正後に成立した令和3年度当初予算です。" } : {}),
     },
   } satisfies SourceEntry)),
+  // 芽室町（§13-157）。議会の事項別明細書「総括表」は同じ文字帯。
+  // R2 は扉の次が白紙。R7・R8 は分冊と同じ表を載せる HTTPS の議案を使用する。
+  ...([
+    ["R8", "https://mgikai.memuro.net/upload/file/g_meeting/file1_1772165572_3992071.pdf", "https://mgikai.memuro.net/result/details.html?pid=50562772090901&cid=20", 19],
+    ["R7", "https://mgikai.memuro.net/upload/file/g_meeting/file1_1740719498_2567598.pdf", "https://mgikai.memuro.net/result/details.html?pid=93149881933336&cid=20", 21],
+    ["R4", "https://mgikai.memuro.net/img/result/accounts/r03/yosansho02.pdf", "https://mgikai.memuro.net/result/accounts/r03_02.html", 2],
+    ["R3", "https://mgikai.memuro.net/img/result/accounts/r02/yosansho02.pdf", "https://mgikai.memuro.net/result/accounts/r02_02.html", 2],
+    ["R2", "https://mgikai.memuro.net/img/result/accounts/r01/yosansho02.pdf", "https://mgikai.memuro.net/result/accounts/r01_02.html", 3],
+  ] as const).map(([fy, url, landingPage, page]) => ({
+    id: `memuro-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 芽室町一般会計予算（歳入歳出予算事項別明細書総括表）`,
+    publisher: "芽室町（芽室町議会掲載）", url, landingPage,
+    kind: "pdf" as const, fiscalYear: fy, scope: "芽室町（一般会計・団体コード016373）",
+    license: "© 2014 芽室町議会 All right reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: page, expenditurePage: page + 1, revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      revenueHeaderExtra: "^科目$|^金額率$|^比較$", expenditureHeaderExtra: "^科目$|^金額率$|^比較$|^一般財源$|特定財源",
+      decodeGarble: true, decodeGarbleBand: { revenue: 0x3eac, expenditure: 0x3eac },
+    },
+  } satisfies SourceEntry)),
+  // R5・R6 の議会原本は画像。町が別に掲載した「各会計集計結果」は数値をテキストで読める。
+  // 町のリンク規定はトップ指定。年度別の掲載ページは docs に記録する。
+  ...([
+    ["R6", "R6yosannansyuukeikekka.pdf"], ["R5", "R5yosannannsyuukeikekka.pdf"],
+  ] as const).map(([fy, filename]) => ({
+    id: `memuro-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 芽室町 各会計集計結果（一般会計歳入内訳・款別比較表）`,
+    publisher: "芽室町",
+    url: `https://www.memuro.net/administration/soshiki/seisaku/yosan/yosan/files/${filename}`,
+    landingPage: "https://www.memuro.net/", noDeepLink: true,
+    kind: "pdf" as const, fiscalYear: fy, scope: "芽室町（一般会計・団体コード016373）",
+    license: "私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、動画、記事などは、無断で複製・転用することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 7, revenueHeading: "一般会計歳入内訳", expenditureHeading: "当初予算との款別比較表",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計", revenueHeaderExtra: "^科目$",
+      kanNoless: true, prevAfterBreakdown: { revenue: true },
+      expenditureAmountColumns: {
+        top: 140, bottom: 680, name: [34, 86], current: [86, 134], previous: [369, 417],
+        ...(fy === "R6" ? { emptyRow: "災害復旧費" } : {}),
+      },
+      ...(fy === "R5" ? { prevNote: "議会の予算書では災害復旧費が当年度・前年度とも0千円です。町の款別比較表にはこの款の行がありません。" } : {}),
+    },
+  } satisfies SourceEntry)),
+
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

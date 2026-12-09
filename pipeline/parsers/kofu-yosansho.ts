@@ -15,6 +15,7 @@ import { execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { readBudgetColumns, type BudgetColumnLayout } from "../lib/pdf-budget-columns";
 import { decodeGarbleText } from "../lib/garble-decode";
 import { decodeGlyphIdText } from "../lib/garble-ipamincho";
 import type { BudgetBookDoc, BudgetLineFact, BudgetProjectFact, SourceEntry } from "../types";
@@ -112,6 +113,8 @@ interface Options {
    */
   revenueCropX?: CropX | CropX[];
   expenditureCropX?: CropX | CropX[];
+  /** 空欄の財源内訳に左右されず、歳出の当年・前年の「総額／金額」列を選ぶ（芽室町）。 */
+  expenditureAmountColumns?: BudgetColumnLayout;
   /**
    * **`pdftotext` のテキスト抽出モード**。既定は `-layout`（列がスペースで揃うので行パーサが素直）。
    *
@@ -1240,6 +1243,12 @@ function parseKanPage(
   // 上書きは「資料に書いていない事実」を入れる操作なので、registry 側に根拠を必ず書く。
   const prevBasis: "当初" | "補正後" =
     opts.prevBasis ?? (text.replace(/\s/g, "").includes("補正後予算額") ? "補正後" : "当初");
+  if (side === "expenditure" && opts.expenditureAmountColumns) {
+    if (pages.length !== 1 || spread || cropX || opts.samePage) {
+      throw new Error(`${filename}: expenditureAmountColumns は単一ページの表に指定してください`);
+    }
+    text = readBudgetColumns(filePath, page, opts.expenditureAmountColumns);
+  }
   const locator = { file: filename, page };
 
   const lines: BudgetLineFact[] = [];
