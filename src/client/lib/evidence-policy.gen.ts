@@ -54060,5 +54060,77 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20210613/20210613061732/https://www.town.mifune.kumamoto.jp/common/UploadFileOutput.ashx?c_id=3&id=6684&sub_id=1&flid=5520",
     "license": "Copyrights(c)2017 MifuneTown All Rights Reserved",
     "target": "file"
+  },
+  "/sources/kitahiroshima-hiroshima-yosan-gaiyou-r8/27513.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/27513.pdf",
+    "license": "これらは私的使用や引用など、著作権法を含む各種の法律上認められている場合、および北広島町が明確に許可している場合を除き、北広島町に無断で転載・複製・印刷・配布・放送・公衆送信・翻訳・販売・貸与などを行うことはできません。",
+    "target": "file"
+  },
+  "/sources/kitahiroshima-hiroshima-yosan-gaiyou-r7/24774.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/24774.pdf",
+    "license": "これらは私的使用や引用など、著作権法を含む各種の法律上認められている場合、および北広島町が明確に許可している場合を除き、北広島町に無断で転載・複製・印刷・配布・放送・公衆送信・翻訳・販売・貸与などを行うことはできません。",
+    "target": "file"
+  },
+  "/sources/kitahiroshima-hiroshima-yosan-gaiyou-r6/22454.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/22454.pdf",
+    "license": "これらは私的使用や引用など、著作権法を含む各種の法律上認められている場合、および北広島町が明確に許可している場合を除き、北広島町に無断で転載・複製・印刷・配布・放送・公衆送信・翻訳・販売・貸与などを行うことはできません。",
+    "target": "file"
+  },
+  "/sources/kitahiroshima-hiroshima-yosan-gaiyou-r5/20174.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/20174.pdf",
+    "license": "これらは私的使用や引用など、著作権法を含む各種の法律上認められている場合、および北広島町が明確に許可している場合を除き、北広島町に無断で転載・複製・印刷・配布・放送・公衆送信・翻訳・販売・貸与などを行うことはできません。",
+    "target": "file"
+  },
+  "/sources/kitahiroshima-hiroshima-yosan-gaiyou-r4/17224.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/17224.pdf",
+    "license": "これらは私的使用や引用など、著作権法を含む各種の法律上認められている場合、および北広島町が明確に許可している場合を除き、北広島町に無断で転載・複製・印刷・配布・放送・公衆送信・翻訳・販売・貸与などを行うことはできません。",
+    "target": "file"
+  },
+  "/sources/kitahiroshima-hiroshima-yosan-gaiyou-r3/14170.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/14170.pdf",
+    "license": "これらは私的使用や引用など、著作権法を含む各種の法律上認められている場合、および北広島町が明確に許可している場合を除き、北広島町に無断で転載・複製・印刷・配布・放送・公衆送信・翻訳・販売・貸与などを行うことはできません。",
+    "target": "file"
+  },
+  "/sources/kitahiroshima-hiroshima-yosan-gaiyou-r2/13038.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/13038.pdf",
+    "license": "これらは私的使用や引用など、著作権法を含む各種の法律上認められている場合、および北広島町が明確に許可している場合を除き、北広島町に無断で転載・複製・印刷・配布・放送・公衆送信・翻訳・販売・貸与などを行うことはできません。",
+    "target": "file"
+  },
+  "/sources/yabuki-yosan-setsumeisho-r8/1774252676_doc_11_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
+    "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/yabuki-yosan-setsumeisho-r7/1756257166_doc_11_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
+    "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/yabuki-yosan-setsumeisho-r5/1680499341_doc_11_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
+    "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/yabuki-yosan-setsumeisho-r4/1648009499_doc_32_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
+    "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/yabuki-yosan-setsumeisho-r2/1590452371_doc_11_0.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20230130151712/http://www.town.yabuki.fukushima.jp/page/page004398.html",
+    "license": "｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
   }
 };

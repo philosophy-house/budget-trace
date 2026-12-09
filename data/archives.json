@@ -33219,6 +33219,139 @@
       "waybackTruncated": true
     },
     {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r2",
+      "url": "https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209055605/https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "waybackTimestamp": "20261209055605",
+      "checkedAt": "2026-12-09T05:56:41.879Z"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r2",
+      "url": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/13038.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250620073708/https://www.town.kitahiroshima.lg.jp/uploaded/attachment/13038.pdf",
+      "waybackTimestamp": "20250620073708",
+      "checkedAt": "2026-12-09T05:56:41.367Z",
+      "sha256Match": true,
+      "waybackBytes": 359579,
+      "rawSha256": "2f69be2b95db25372b9d34782e7981573b88c72655bcd97feb8f7be8475a54ac"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r3",
+      "url": "https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209055605/https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "waybackTimestamp": "20261209055605",
+      "checkedAt": "2026-12-09T05:56:35.112Z"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r3",
+      "url": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/14170.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250620081610/https://www.town.kitahiroshima.lg.jp/uploaded/attachment/14170.pdf",
+      "waybackTimestamp": "20250620081610",
+      "checkedAt": "2026-12-09T05:56:33.857Z",
+      "sha256Match": true,
+      "waybackBytes": 301475,
+      "rawSha256": "f38528686ad7c214a0348a7a6fae1a0a95d122c6c193e8c3410e45736124b76d"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r4",
+      "url": "https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209055605/https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "waybackTimestamp": "20261209055605",
+      "checkedAt": "2026-12-09T05:56:28.905Z"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r4",
+      "url": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/17224.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250620080340/https://www.town.kitahiroshima.lg.jp/uploaded/attachment/17224.pdf",
+      "waybackTimestamp": "20250620080340",
+      "checkedAt": "2026-12-09T05:56:26.646Z",
+      "sha256Match": true,
+      "waybackBytes": 806771,
+      "rawSha256": "28334d87f02216ba92e1e34d0988d2c3457dd8fd72ce8386ea0cd516de44fd75"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r5",
+      "url": "https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209055605/https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "waybackTimestamp": "20261209055605",
+      "checkedAt": "2026-12-09T05:56:19.598Z"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r5",
+      "url": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/20174.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250620073142/https://www.town.kitahiroshima.lg.jp/uploaded/attachment/20174.pdf",
+      "waybackTimestamp": "20250620073142",
+      "checkedAt": "2026-12-09T05:56:19.064Z",
+      "sha256Match": true,
+      "waybackBytes": 436181,
+      "rawSha256": "bcba0b2249ee5cbec2ea37f5d5e142dbc503123b6c6930d98df425a3f3ac3684"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r6",
+      "url": "https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209055605/https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "waybackTimestamp": "20261209055605",
+      "checkedAt": "2026-12-09T05:56:13.661Z"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r6",
+      "url": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/22454.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250620064937/https://www.town.kitahiroshima.lg.jp/uploaded/attachment/22454.pdf",
+      "waybackTimestamp": "20250620064937",
+      "checkedAt": "2026-12-09T05:56:13.109Z",
+      "sha256Match": true,
+      "waybackBytes": 413010,
+      "rawSha256": "75bdd6fd8dc5844675c01d71d885f0f649df58a1c251323fd3f876831c159458"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r7",
+      "url": "https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209055605/https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "waybackTimestamp": "20261209055605",
+      "checkedAt": "2026-12-09T05:56:08.179Z"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r7",
+      "url": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/24774.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250620081645/https://www.town.kitahiroshima.lg.jp/uploaded/attachment/24774.pdf",
+      "waybackTimestamp": "20250620081645",
+      "checkedAt": "2026-12-09T05:56:06.205Z",
+      "sha256Match": true,
+      "waybackBytes": 698889,
+      "rawSha256": "548adf291f79db95d637a00457b48338f14d82348d1f69db91cead93c22bae89"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r8",
+      "url": "https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209055605/https://www.town.kitahiroshima.lg.jp/soshiki/4/38895.html",
+      "waybackTimestamp": "20261209055605",
+      "checkedAt": "2026-12-09T05:57:42.069Z"
+    },
+    {
+      "sourceId": "kitahiroshima-hiroshima-yosan-gaiyou-r8",
+      "url": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/27513.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260606143643/https://www.town.kitahiroshima.lg.jp/uploaded/attachment/27513.pdf",
+      "waybackTimestamp": "20260606143643",
+      "checkedAt": "2026-12-09T05:55:54.871Z",
+      "sha256Match": true,
+      "waybackBytes": 570562,
+      "rawSha256": "4859168ed16e0e8f1933108483b19884dae23de6f4e6de961dcb71918c611b6f"
+    },
+    {
       "sourceId": "kitahiroshima-shigikai-r8",
       "url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00120986.html",
       "kind": "landing",
@@ -94757,6 +94890,66 @@
       "sha256Match": true,
       "waybackBytes": 1114081,
       "rawSha256": "817858d4d13682f984bcb159795c98b3ad9a07b8250ec436f113a8276db17767"
+    },
+    {
+      "sourceId": "yabuki-yosan-setsumeisho-r4",
+      "url": "https://www.town.yabuki.fukushima.jp/data/doc/1648009499_doc_32_0.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251226040315/https://www.town.yabuki.fukushima.jp/data/doc/1648009499_doc_32_0.pdf",
+      "waybackTimestamp": "20251226040315",
+      "checkedAt": "2026-12-09T05:57:18.632Z",
+      "sha256Match": true,
+      "waybackBytes": 1957127,
+      "rawSha256": "b3143e444f8ef3dc6f24689417de1dfb514d80cb0b2bbad8a7803ef4952c9056"
+    },
+    {
+      "sourceId": "yabuki-yosan-setsumeisho-r4",
+      "url": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209055716/https://www.town.yabuki.fukushima.jp/page/page004398.html",
+      "waybackTimestamp": "20261209055716",
+      "checkedAt": "2026-12-09T05:57:19.317Z"
+    },
+    {
+      "sourceId": "yabuki-yosan-setsumeisho-r5",
+      "url": "https://www.town.yabuki.fukushima.jp/data/doc/1680499341_doc_11_0.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251226104940/https://www.town.yabuki.fukushima.jp/data/doc/1680499341_doc_11_0.pdf",
+      "waybackTimestamp": "20251226104940",
+      "checkedAt": "2026-12-09T05:57:11.248Z",
+      "sha256Match": true,
+      "waybackBytes": 1579157,
+      "rawSha256": "cd9448dfef008dd49bb5c0b9d056ba1d4b895291d75638fd89aeb6593ce9662b"
+    },
+    {
+      "sourceId": "yabuki-yosan-setsumeisho-r7",
+      "url": "https://www.town.yabuki.fukushima.jp/data/doc/1756257166_doc_11_0.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251110014129/https://www.town.yabuki.fukushima.jp/data/doc/1756257166_doc_11_0.pdf",
+      "waybackTimestamp": "20251110014129",
+      "checkedAt": "2026-12-09T05:57:05.223Z",
+      "sha256Match": true,
+      "waybackBytes": 2633120,
+      "rawSha256": "a1372e2a31510b8a0bd8bafc9568d701302f390eff4d2edf32b8474895188257"
+    },
+    {
+      "sourceId": "yabuki-yosan-setsumeisho-r8",
+      "url": "https://www.town.yabuki.fukushima.jp/data/doc/1774252676_doc_11_0.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261209055648/https://www.town.yabuki.fukushima.jp/data/doc/1774252676_doc_11_0.pdf",
+      "waybackTimestamp": "20261209055648",
+      "checkedAt": "2026-12-09T05:57:47.856Z",
+      "sha256Match": true,
+      "waybackBytes": 2599834,
+      "rawSha256": "77732954ac4ef94051946a863438c4d9cb95414c817bcd98cf00f23fa8356613"
+    },
+    {
+      "sourceId": "yabuki-yosan-setsumeisho-r8",
+      "url": "https://www.town.yabuki.fukushima.jp/page/page004398.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261209055716/https://www.town.yabuki.fukushima.jp/page/page004398.html",
+      "waybackTimestamp": "20261209055716",
+      "checkedAt": "2026-12-09T05:57:48.385Z"
     },
     {
       "sourceId": "yachimata-shigikai-r8",
