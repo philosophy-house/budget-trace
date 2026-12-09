@@ -70311,7 +70311,7 @@ export const SOURCES: SourceEntry[] = [
   // /page/page001081.html「１　著作権について」。オープンデータの利用条件はこの資料には適用されない。
   ...([
     ["R8", "1774252676_doc_11_0", 4], ["R7", "1756257166_doc_11_0", 4],
-    ["R5", "1680499341_doc_11_0", 4], ["R4", "1648009499_doc_32_0", 2],
+    ["R6", "1714014505_doc_11_0", 4], ["R5", "1680499341_doc_11_0", 4], ["R4", "1648009499_doc_32_0", 2],
     ["R2", "1590452371_doc_11_0", 4, "20250620201500"],
   ] as const).map(([fy, file, page, capture]) => ({
     id: `yabuki-yosan-setsumeisho-${fy.toLowerCase()}`,
@@ -70329,6 +70329,7 @@ export const SOURCES: SourceEntry[] = [
       revenuePage: page, expenditurePage: page + 1,
       revenueHeading: "歳入", expenditureHeading: "歳出",
       revenueHeaderExtra: "事項別明細書|総括$", expenditureHeaderExtra: "^一般財源$|^国県支出金",
+      ...(fy === "R6" ? { decodeGlyphIds: "Yabuki-R6-MSMincho-X501FCC60" } : {}),
       ...(fy === "R2" ? { prevNote: "前年度額は議会修正後に成立した平成31年度当初予算です。" } : {}),
       ...(fy === "R4" ? { prevNote: "前年度額は議会修正後に成立した令和3年度当初予算です。" } : {}),
     },

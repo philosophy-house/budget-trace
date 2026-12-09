@@ -9193,6 +9193,7 @@ export const WAYBACK_BY_URL: Record<string, string> = {
   "https://www.town.yabuki.fukushima.jp/data/doc/1648009499_doc_32_0.pdf": "https://web.archive.org/web/20251226040315/https://www.town.yabuki.fukushima.jp/data/doc/1648009499_doc_32_0.pdf",
   "https://www.town.yabuki.fukushima.jp/page/page004398.html": "https://web.archive.org/web/20261209055716/https://www.town.yabuki.fukushima.jp/page/page004398.html",
   "https://www.town.yabuki.fukushima.jp/data/doc/1680499341_doc_11_0.pdf": "https://web.archive.org/web/20251226104940/https://www.town.yabuki.fukushima.jp/data/doc/1680499341_doc_11_0.pdf",
+  "https://www.town.yabuki.fukushima.jp/data/doc/1714014505_doc_11_0.pdf": "https://web.archive.org/web/20251110022118/https://www.town.yabuki.fukushima.jp/data/doc/1714014505_doc_11_0.pdf",
   "https://www.town.yabuki.fukushima.jp/data/doc/1756257166_doc_11_0.pdf": "https://web.archive.org/web/20251110014129/https://www.town.yabuki.fukushima.jp/data/doc/1756257166_doc_11_0.pdf",
   "https://www.town.yabuki.fukushima.jp/data/doc/1774252676_doc_11_0.pdf": "https://web.archive.org/web/20261209055648/https://www.town.yabuki.fukushima.jp/data/doc/1774252676_doc_11_0.pdf",
   "https://www.city.yachimata.lg.jp/site/yachimatasigikai/300.html": "https://web.archive.org/web/20261103184808/https://www.city.yachimata.lg.jp/site/yachimatasigikai/300.html",
