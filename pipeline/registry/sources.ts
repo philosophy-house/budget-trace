@@ -70448,6 +70448,90 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
 
+  // 黒石市（青森県・022047）。当初予算資料「一般会計予算款別等比較表」（千円）。
+  // 物理 R8 p.5、R7〜R2 p.4。歳入・財源内訳・歳出・投資的経費にそれぞれ「合計」があり、見出しで区分する。
+  // R8 の現行版（7月30日差替え）は同頁が画像。3月16日作成の WARP 初版と現行版の全34款の当初額・前年度額一致。
+  // R3・R2 は財政状況の一覧から外れているが市のPDFが現存。R2 は自動車取得税交付金（当年0・前年30,131千円）を含む。
+  ...([
+    ["R8", "https://warp.ndl.go.jp/20260707/20260705205806id_/https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r08.pdf"],
+    ["R7", "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r07_2.pdf"],
+    ["R6", "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r06_2.pdf"],
+    ["R5", "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/R5tousyoyosan2.pdf"],
+    ["R4", "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/R4tousyoyosan_2.pdf.pdf"],
+    ["R3", "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/R3tousyoyosan.pdf"],
+    ["R2", "https://www.city.kuroishi.aomori.jp/shisei/keikaku/files/zai_zaisei_jokyo_bud_r02.pdf"],
+  ] as const).map(([fy, url]) => ({
+    id: `kuroishi-yosan-shiryo-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 黒石市当初予算資料（一般会計予算款別等比較表）`,
+    publisher: "黒石市",
+    url,
+    landingPage: fy === "R8"
+      ? "https://warp.ndl.go.jp/20260707/20260705191213/https://www.city.kuroishi.aomori.jp/shisei/keikaku/zai_zaisei_jokyo.html"
+      : fy === "R2" || fy === "R3"
+        ? "https://warp.ndl.go.jp/20230706/20230706102042/https://www.city.kuroishi.aomori.jp/shisei/keikaku/zai_zaisei_jokyo.html"
+        : "https://www.city.kuroishi.aomori.jp/shisei/keikaku/zai_zaisei_jokyo.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "黒石市（一般会計・団体コード022047）",
+    license: "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      samePage: "byHeading",
+      revenuePage: fy === "R8" ? 5 : 4, expenditurePage: fy === "R8" ? 5 : 4,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+    },
+  } satisfies SourceEntry)),
+
+  // 武雄市。参考資料の歳入・歳出の金額は、構成比列の両側で億・万・千の位に分けて印字する。
+  ...([
+    ["R8", "/shisei/yosan/r08yosan01_202604tousyo/r0804_04tousyo.pdf", "/shisei/yosan/r08yosan01_202604tousyo/index.html", 3],
+    ["R7", "/shisei/yosan/r07yosan01_202504tousyo/04_r06to.pdf", "/shisei/yosan/r07yosan01_202504tousyo/index.html", 3],
+    ["R6", "/shisei/yosan/r06yosan01_202404tousyo/03_r06to.pdf", "/shisei/yosan/r06yosan01_202404tousyo/index.html", 3],
+    ["R5", "/shisei/yosan/r05yosan01_202304tousyo/02_r05to.pdf", "/shisei/yosan/r05yosan01_202304tousyo/index.html", 3],
+    ["R4", "/uploads/03_r04to.pdf", "/shisei/yosan/r04yosan01_202204tousyo/index.html", 3],
+    ["R3", "/uploads/03_r03to.pdf", "/shisei/yosan/r03yosan01_202103tousyo/index.html", 2],
+    ["R2", "/uploads/03_r02to.pdf", "/shisei/yosan/r02yosan01_202003tousyo/index.html", 2],
+  ] as const).map(([fy, path, index, page]) => ({
+    id: `takeo-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 武雄市予算議案参考資料（一般会計歳入歳出予算）`,
+    publisher: "武雄市", url: `https://www.city.takeo.lg.jp${path}`,
+    landingPage: `https://www.city.takeo.lg.jp${index}`,
+    kind: "pdf" as const, fiscalYear: fy, scope: "武雄市（一般会計・団体コード412066）",
+    license: "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: page, expenditurePage: page + 1, revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      revenueAmountColumns: { name: [50, 250], current: [290, 405], previous: [515, 625], top: 140, bottom: 540, amountFormat: "oku-man-sen" },
+      expenditureAmountColumns: { name: [50, 250], current: [250, 335], previous: [482, 564], top: 151, bottom: 463, amountFormat: "oku-man-sen" },
+    },
+  } satisfies SourceEntry)),
+
+  // 坂出市。R2・R3は市財務課の予算概要の保存版。リンク規定（/soshiki/hisyokouhou/info.html）は
+  // 「トップページ以外のページへ直接リンクを設定する場合は、担当部署へお問い合わせください。」
+  ...([
+    ["R8", "40322", null], ["R7", "37425", null], ["R6", "35610", null],
+    ["R5", "32042", null], ["R4", "29292", null],
+    ["R3", "24870", "20220419182130"], ["R2", "22067", "20220419182009"],
+  ] as const).map(([fy, file, capture]) => ({
+    id: `sakaide-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 坂出市予算概要（一般会計予算の科目別・目的別前年度対比表）`,
+    publisher: "坂出市",
+    url: `${capture ? `https://web.archive.org/web/${capture}id_/` : ""}https://www.city.sakaide.lg.jp/uploaded/attachment/${file}.pdf`,
+    landingPage: "https://www.city.sakaide.lg.jp/", noDeepLink: true,
+    kind: "pdf" as const, fiscalYear: fy, scope: "坂出市（一般会計・団体コード372030）",
+    license: "本サイト上の文書,画像などの無断使用・転載,二次利用を禁止します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 2, expenditurePage: 3,
+      revenueHeading: "前年度対比表（歳入）", expenditureHeading: "前年度対比表（歳出）",
+      kanNoless: true, kanNolessUpperOnly: true, kanNoNumbers: true, allocationTaxBreakdown: true,
+      totalNoLabel: { revenue: true, expenditure: true },
+      revenueHeaderExtra: "\\d(?!皆|特別)[一-龥ぁ-んァ-ヶＡ-Ｚ（]|^[^\\d△▲]+[△▲]?\\d[\\d,]*$",
+      expenditureHeaderExtra: "\\d(?!皆)[一-龥ぁ-んァ-ヶＡ-Ｚ（]|^[^\\d△▲]+[△▲]?\\d[\\d,]*$",
+    },
+  } satisfies SourceEntry)),
+
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

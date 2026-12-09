@@ -12,6 +12,8 @@ export interface BudgetColumnLayout {
   previous: [number, number];
   /** 様式に欄だけが残り、両年とも空欄であることを別の原典で確認した款 */
   emptyRow?: string;
+  /** 武雄市の予算議案参考資料。金額は億・万・千円の一の位に分かれる。 */
+  amountFormat?: "oku-man-sen";
 }
 
 export function readBudgetColumns(path: string, page: number, layout: BudgetColumnLayout): string {
@@ -48,6 +50,19 @@ export function readBudgetColumns(path: string, page: number, layout: BudgetColu
     const name = row.filter(w => w.col === 0).map(w => w.text).join("");
     const amounts = [1, 2].map(col => row.filter(w => w.col === col).map(w => w.text));
     if (name === layout.emptyRow && amounts.every(c => c.length === 0)) continue;
+    if (layout.amountFormat === "oku-man-sen") {
+      if (!name) throw new Error(`${path} p.${page}: 金額行に款名がありません`);
+      const values = amounts.map(tokens => {
+        const cell = tokens.join(" ");
+        if (cell === "―") return 0; // 武雄市 R2 の新設・廃止款
+        const match = /^(?:(\d+) 億 )?(?:(\d{1,4}) 万 )?(\d)$/.exec(cell);
+        if (!match) throw new Error(`${path} p.${page}: ${name} の金額が億・万・千の表記ではありません: ${cell}`);
+        return Number(match[1] ?? 0) * 100_000 + Number(match[2] ?? 0) * 10 + Number(match[3]);
+      });
+      // R2 の廃止款を示す大きな丸（U+25EF）を、通常の款行パーサが受け取る廃止記号に揃える。
+      result.push([name.replace(/^◯/, "○"), ...values].join("  "));
+      continue;
+    }
     if (!name || !amounts.every(c => c.length === 1 && /^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(c[0]!))) {
       throw new Error(`${path} p.${page}: ${name} の当年度・前年度の金額を特定できません: ${JSON.stringify(amounts)}`);
     }

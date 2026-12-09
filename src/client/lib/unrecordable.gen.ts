@@ -2510,15 +2510,6 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
-  "372030": {
-    "budget": [
-      {
-        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度",
-        "reason": "予算の概要の款別対前年度対比表は健全だが、歳入の表で地方交付税の行に内訳（普通・特別）の金額が同じ行に並ぶ組み方や、繰越金の1千円の計上を、こちらの抽出処理が正しく読み分けられず、款の合計が合わない。歳出の表は読める。",
-        "checkedOn": "2026-10-22"
-      }
-    ]
-  },
   "372048": {
     "budget": [
       {
@@ -2829,15 +2820,6 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和3年度",
         "reason": "当初予算書は掲載されているが、文字が図形として書き出されていて、文字の情報が入っていない。",
         "checkedOn": "2026-12-03"
-      }
-    ]
-  },
-  "412066": {
-    "budget": [
-      {
-        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
-        "reason": "金額を億・万・千の欄に分けて書く表で、いまの抽出処理が対応していない。",
-        "checkedOn": "2026-11-12"
       }
     ]
   },
@@ -4081,15 +4063,6 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
-  "022047": {
-    "budget": [
-      {
-        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
-        "reason": "款別の表は読めるが、歳入と歳出が同じページに並び合計の行が3つある組み方に、こちらの抽出処理が対応していない。",
-        "checkedOn": "2026-11-26"
-      }
-    ]
-  },
   "022071": {
     "budget": [
       {
@@ -4600,9 +4573,6 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "364037": [
     "budget"
   ],
-  "372030": [
-    "budget"
-  ],
   "373869": [
     "budget"
   ],
@@ -4628,9 +4598,6 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "406252": [
-    "budget"
-  ],
-  "412066": [
     "budget"
   ],
   "432041": [
@@ -4676,9 +4643,6 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "063215": [
-    "budget"
-  ],
-  "022047": [
     "budget"
   ],
   "022098": [
