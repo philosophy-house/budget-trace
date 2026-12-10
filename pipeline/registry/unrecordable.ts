@@ -6059,10 +6059,11 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   {
     // 海陽町（徳島県・363880）。財政・予算カテゴリ（/category/bunya/gyosei/zaisei/）を全件見て、当初予算の記事は0件。
     //   予算の数字は議会だよりの見開きだけ（款別歳出が万円の丸め・歳入は性質別の構成比％・前年度は総額だけ）。R8 は骨格予算（skeleton-budgets.ts）。
-    //   ⚠ Wayback・WARP は見ていない（旧サイトに予算資料があったかは未確認。覆すならそこから）。
+    //   ⚠ Wayback・WARP は見ていない（旧サイトに予算資料があったかは未確認。覆すならそこから）。議会だよりで確かめたのは R8（Vol.80）・R5（Vol.68）。
+    //   理由文は「現在のホームページに」と確認した範囲に限って書いた。
     code: "363880", name: "海陽町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "予算書と予算の概要がウェブに無い。議会だよりの当初予算の記事は、款別の歳出を万円単位に丸めた額だけで、款別の歳入と款ごとの前年度の額が無い。",
+    reason: "現在のホームページに予算書と予算の概要が無い。議会だよりの当初予算の記事は、款別の歳出を万円単位に丸めた額だけで、款別の歳入と款ごとの前年度の額が無い。",
     url: "https://www.town.kaiyo.lg.jp/category/bunya/gyosei/zaisei/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-190",
   },
