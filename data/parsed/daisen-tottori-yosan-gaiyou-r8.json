@@ -1,0 +1,381 @@
+{
+  "docType": "budget-book",
+  "sourceId": "daisen-tottori-yosan-gaiyou-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T10:25:41.477Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 12690000,
+  "expenditureTotal": 12690000,
+  "prevRevenueTotal": 11080000,
+  "prevExpenditureTotal": 11080000,
+  "prevBasis": "当初",
+  "prevNote": "前年度額は令和7年度の骨格予算の当初額です。",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 1657357,
+      "prevAmount": 1646950,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 22533,
+      "prevAmount": 28946,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 105782,
+      "prevAmount": 100144,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 62719,
+      "prevAmount": 57434,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 657539,
+      "prevAmount": 150740,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 692420,
+      "prevAmount": 814457,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 180000,
+      "prevAmount": 100000,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 141652,
+      "prevAmount": 225793,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 115981,
+      "prevAmount": 119201,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 3388,
+      "prevAmount": 1202,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 13560,
+      "prevAmount": 9138,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 17643,
+      "prevAmount": 10775,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 19982,
+      "prevAmount": 20018,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 436934,
+      "prevAmount": 379900,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 8071,
+      "prevAmount": 8353,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 922,
+      "prevAmount": 14769,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 31252,
+      "prevAmount": 10492,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 5190000,
+      "prevAmount": 4950000,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1578,
+      "prevAmount": 1371,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 1403664,
+      "prevAmount": 789251,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "県支出金",
+      "amount": 1151023,
+      "prevAmount": 1189366,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 776000,
+      "prevAmount": 451700,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 104396,
+      "prevAmount": 109272,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 2314591,
+      "prevAmount": 1693088,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 3423084,
+      "prevAmount": 3335795,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 816729,
+      "prevAmount": 815928,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林水産業費",
+      "amount": 1557470,
+      "prevAmount": 1652867,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 284364,
+      "prevAmount": 198611,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 1286995,
+      "prevAmount": 580667,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 312894,
+      "prevAmount": 303958,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 1286041,
+      "prevAmount": 1070938,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 1283436,
+      "prevAmount": 1298876,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 20000,
+      "prevAmount": 20000,
+      "locator": {
+        "file": "reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf",
+        "page": 14
+      }
+    }
+  ]
+}

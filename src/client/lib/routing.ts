@@ -760,7 +760,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "212211": "kaizu", // ⚠ 大阪府貝塚市 272086 が "kaizuka"
   "293636": "tawaramoto",
   "202100": "komagane",
-  "392103": "shimanto", // ⚠ 高知県四万十町 394122 とは別団体（四万十町は未収録）
+  "392103": "shimanto", // ⚠ 高知県四万十町 394122 は "shimanto-cho"
   "262030": "ayabe",
   "332160": "asakuchi",
   "362034": "komatsushima",
@@ -803,7 +803,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "373877": "ayagawa",
   "332151": "mimasaka",
   "342114": "otake",
-  "343072": "kumano-hiroshima", // ⚠ 三重県熊野市 242128 とは別団体
+  "343072": "kumano-hiroshima", // ⚠ 三重県熊野市 242128 が "kumano"
   // 第130巡（2026-12-03）
   "254258": "aisho",
   "352136": "mine",
@@ -932,7 +932,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "242080": "nabari",
   "012106": "iwamizawa",
   "112313": "okegawa",
-  "052124": "daisen",
+  "052124": "daisen", // ⚠ 鳥取県大山町 313866 は "daisen-tottori"
   "022063": "towada",
   "142085": "zushi",
   "272311": "osakasayama",
@@ -950,6 +950,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "341002": "hiroshima",
   "281000": "kobe",
   "263036": "oyamazaki",
+  "394122": "shimanto-cho", // ⚠ 四万十市 392103 が "shimanto"
+  "313718": "kotoura",
+  "313700": "yurihama",
+  "242128": "kumano", // ⚠ 広島県熊野町 343072 は "kumano-hiroshima"
+  "384224": "uchiko",
+  "392031": "aki", // ⚠ 広島県の安芸高田市 342149 は "akitakata"
+  "244619": "tamaki",
+  "313866": "daisen-tottori", // ⚠ 大仙市 052124 が "daisen"
   "261009": "kyoto",
   "401005": "kitakyushu",
   "121002": "chiba",
