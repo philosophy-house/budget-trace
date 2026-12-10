@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1144,
+  "budgetCount": 1149,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7673,
-  "fileCount": 10390,
+  "sourceCount": 7698,
+  "fileCount": 10415,
   "archivedCount": 5286,
   "licenseOpen": 162,
-  "licensePermission": 7414,
+  "licensePermission": 7439,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1045,6 +1045,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "東松島市",
       "code": "042145",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "村田町",
+      "code": "043222",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3905,6 +3911,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "美瑛町",
+      "code": "014591",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "白老町",
       "code": "015784",
       "years": 6,
@@ -3915,6 +3927,12 @@ export const ROADMAP_PROGRESS = {
       "code": "016101",
       "years": 6,
       "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "標茶町",
+      "code": "016641",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
     },
     {
       "name": "青森市",
@@ -4945,6 +4963,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "塙町",
       "code": "074837",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "小野町",
+      "code": "075221",
       "years": 5,
       "range": "R4〜R8（5年度）"
     },
