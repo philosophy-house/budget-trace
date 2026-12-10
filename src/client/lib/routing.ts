@@ -885,6 +885,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "343692": "kitahiroshima-hiroshima", // 北海道北広島市が kitahiroshima
   "074667": "yabuki",
   "016373": "memuro",
+  // 第161巡（2026-12-10・§13-179）
+  "334235": "hayashima",
+  "336661": "misaki-okayama", // ⚠ 大阪府岬町 273660 が "misaki"
+  "333468": "wake",
+  "336815": "kibichuo",
+  // 第161巡ここまで
   // 第145巡（2026-12-10・§13-163）
   "122181": "katsuura", // 千葉県勝浦市（和歌山・徳島の勝浦町とは別団体）
   "133051": "hinode", // 東京都日の出町（大分県日出町 443417 は "hiji"）

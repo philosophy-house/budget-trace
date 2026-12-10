@@ -5419,6 +5419,20 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `fujisaki-yosansho-${fy}`, muniCode: "023612", muniName: "藤崎町", prefName: "青森県", isPref: false,
     })),
     // ---- 第150巡ここまで ----
+    // 第161巡（§13-179）。一般会計当初予算。早島町は当初予算概要、ほかは予算書の総括。
+    // 早島町 R8 は概要が Microsoft Print To PDF のアウトライン化で収録できない（unrecordable.ts）。
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hayashima-yosan-gaiyou-${fy}`, muniCode: "334235", muniName: "早島町", prefName: "岡山県", isPref: false,
+    })),
+    // 美咲町 R5・R4 は総括がスキャン画像、R3・R2 はウェブに当初予算書が無い（unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `misaki-okayama-yosansho-${fy}`, muniCode: "336661", muniName: "美咲町", prefName: "岡山県", isPref: false,
+    })),
+    // 和気町は予算書ページに当初予算書が R8 しか無い（unrecordable.ts）。
+    { srcId: "wake-yosansho-r8", muniCode: "333468", muniName: "和気町", prefName: "岡山県", isPref: false },
+    // 吉備中央町は「当初予算のあらまし」が R8 しか無い（unrecordable.ts）。
+    { srcId: "kibichuo-yosan-aramashi-r8", muniCode: "336815", muniName: "吉備中央町", prefName: "岡山県", isPref: false },
+    // ---- 第161巡ここまで ----
     // 第153巡（§13-171）。一般会計当初予算。波佐見町・南会津町は当初予算概要、ほかは予算書の総括。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `hasami-yosan-gaiyou-${fy}`, muniCode: "423238", muniName: "波佐見町", prefName: "長崎県", isPref: false,
