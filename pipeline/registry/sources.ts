@@ -79750,7 +79750,7 @@ export const SOURCES: SourceEntry[] = [
   } satisfies SourceEntry)),
   // 西和賀町（岩手県和賀郡・団体コード 033669 ＝ 総務省 R6.json から実引き）。行財政 > 財政・予算・決算 > 予算（/gyosei_shigoto_sangyo/gyozaisei/4/2247.html）の
   //   年度ページ「令和N年度_当初予算」の「令和N年度西和賀町一般会計予算」。事項別明細書「１ 総括」（千円）。(歳入) は2ページにまたがり（款23 と合計が次ページ）、(歳出) は1ページ。
-  //   見出しは「(歳入)」「(歳出)」で、両側とも "(歳" で当てる。合計行は「歳 入 合 計」「歳 出 合 計」。歳入23款・歳出14款（7年度とも同じ款構成）。
+  //   見出しは「(歳入)」「(歳出)」で、両側とも "(歳" で当てる。合計行は「歳 入 合 計」「歳 出 合 計」。歳入23款・歳出14款（R5 を含む7年度とも同じ款構成）。
   //   前年度列は当初（R8↔R7〜R3↔R2 の各組で全款一致・偵察の実測。R5 の資料を介した R6↔R5↔R4 も一致）。予算説明書 R8〜R2 に「骨格」0件。
   //   R2 の前年度列は法人事業税交付金・環境性能割交付金が「0」（原典の印字どおり）。年度ページの URL と PDF の置き場は年度ごとに揺れる（group/24 と group/4）。
   //   R5 は予算書が Aspose 製の化け PDF で、decodeGarble の GARBLE_CHAR_MAP に無い字（㈡＝賀）があり throw する ⇒ 入れない（unrecordable.ts）。
@@ -79786,20 +79786,21 @@ export const SOURCES: SourceEntry[] = [
   //   ⚠ revenueHeaderExtra は必須 — 無いと款1 が「総括町税」「歳入歳出予算事項別明細書町税」になったまま Σ差0 で通る（偵察の実測）。
   //   前年度列は当初（「予算の概要」で R8↔R7〜R3↔R2 の全款一致・偵察の実測）。全 PDF で「骨格」0件。
   //   R7〜R4 は予算書の歳入総括が画像（R7・R6 は歳入合計の行、R5・R4 はページ全体）で読めない ⇒ 入れない（unrecordable.ts）。
-  //   R2 は現行の財政状況一覧からリンクが外れているが、同じ /docs/2015021300020/files/ でまだ配信されている（Wayback 2025-08-05 の旧一覧にリンクあり）。
+  //   R2 は現行の財政状況一覧からリンクが外れているが、同じ /docs/2015021300020/files/ でまだ配信されている。
+  //   noDeepLink で掲載ページへ振り替わるので、R2 の landingPage はリンクが残る旧一覧の魚拓（Wayback 2025-08-05）にする（現行の一覧には R2 が無い）。
   // ライセンス: 「住田町ホームページについて」（/about.html・確認日 2026-12-11）＝`無断` で要許可。オープンデータのページは無い。
   //   リンクは「トップページへのリンクについては、原則フリーとします。」＋フレーム内リンクのお断り。先例が割れる型（docs §13-173）なので
   //   閉じる側（`noDeepLink`）に倒す（人の判断待ち）。
   ...([
     ["R8", "2026022500012/files/R08ippan.pdf", "2026022500012", { revenuePage: 13, expenditurePage: 14 }],
     ["R3", "2025100200011/files/R03_yosan_01ippan.pdf", "2025100200011", { revenuePages: { from: 13, to: 14 }, expenditurePage: 15 }],
-    ["R2", "2015021300020/files/R02_yosan_01ippan.pdf", "2015021300020", { revenuePages: { from: 13, to: 14 }, expenditurePage: 15 }],
+    ["R2", "2015021300020/files/R02_yosan_01ippan.pdf", "web.archive.org/web/20250805012609/https://www.town.sumita.iwate.jp/docs/2015021300020", { revenuePages: { from: 13, to: 14 }, expenditurePage: 15 }],
   ] as const).map(([fy, path, landing, pages]) => ({
     id: `sumita-yosansho-${fy.toLowerCase()}`,
     title: `${eraYear(fy)}年度 住田町一般会計予算（歳入歳出予算事項別明細書 総括）`,
     publisher: "住田町",
     url: `https://www.town.sumita.iwate.jp/docs/${path}`,
-    landingPage: `https://www.town.sumita.iwate.jp/docs/${landing}/`,
+    landingPage: landing.startsWith("web.archive.org") ? `https://${landing}/` : `https://www.town.sumita.iwate.jp/docs/${landing}/`,
     noDeepLink: true,
     kind: "pdf" as const,
     fiscalYear: fy,
