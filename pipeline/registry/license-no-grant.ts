@@ -354,6 +354,13 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "八丈町", license: "Copyright © Hachijo Town. All rights reserved." },
   //   信濃町は「私的に利用する場合を除き、一般に著作権者の許諾が必要」で、許諾の語彙（を得て…必要）にも「無断」にも当たらず unverified に落ちる
   { who: "信濃町", license: "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。" },
+  // 第177巡（2026-12-10・docs/data-sources.md §13-195）: 白川町（岐阜県）は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "白川町（岐阜県）", license: "Copyright © Shirakawa Town. All Rights Reserved." },
+  //   安堵町はサイトポリシーが免責事項だけで、著作権・利用規約・リンクのページが無くフッターだけ（オープンデータの CC BY は5件のデータに限られる）
+  { who: "安堵町", license: "Copyright (C) Ando Town All Rights Reserved." },
+  //   大崎上島町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "大崎上島町", license: "Copy right（C)2020 Hiroshima-Osakikamijima town. All Rights reserved." },
+  // ---- 第177巡ここまで ----
   // 第183巡（2026-12-10・docs/data-sources.md §13-201）: 苓北町・小国町（熊本県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
   //   （苓北町のプライバシーポリシーから辿れる利用規約は観光サイトのもの。オープンデータ規約はどちらも公開データに限られ予算・財政は無い）
   { who: "苓北町", license: "Copyright (c) Reihoku Town. All Rights Reserved." },

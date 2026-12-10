@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1185,
+  "budgetCount": 1191,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7885,
-  "fileCount": 10602,
+  "sourceCount": 7914,
+  "fileCount": 10631,
   "archivedCount": 5296,
   "licenseOpen": 162,
-  "licensePermission": 7626,
+  "licensePermission": 7655,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2681,6 +2681,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "度会町",
+      "code": "244708",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "南伊勢町",
       "code": "244724",
       "years": 7,
@@ -3071,6 +3077,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "安堵町",
+      "code": "293458",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "河合町",
       "code": "294276",
       "years": 7,
@@ -3301,6 +3313,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "北広島町",
       "code": "343692",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "大崎上島町",
+      "code": "344311",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -5789,6 +5807,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "井手町",
+      "code": "263435",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
       "name": "宇治田原町",
       "code": "263443",
       "years": 4,
@@ -6491,6 +6515,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R7（2年度）"
     },
     {
+      "name": "白川町",
+      "code": "215066",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
       "name": "沼津市",
       "code": "222038",
       "years": 2,
@@ -6561,6 +6591,12 @@ export const ROADMAP_PROGRESS = {
       "code": "302091",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "印南町",
+      "code": "303909",
+      "years": 2,
+      "range": "R2〜R3（2年度）"
     },
     {
       "name": "山口市",
