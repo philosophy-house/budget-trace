@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1148,
+  "budgetCount": 1149,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7689,
-  "fileCount": 10408,
+  "sourceCount": 7695,
+  "fileCount": 10414,
   "archivedCount": 5286,
   "licenseOpen": 162,
-  "licensePermission": 7430,
+  "licensePermission": 7436,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3921,6 +3921,12 @@ export const ROADMAP_PROGRESS = {
       "code": "016101",
       "years": 6,
       "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "標茶町",
+      "code": "016641",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
     },
     {
       "name": "青森市",
