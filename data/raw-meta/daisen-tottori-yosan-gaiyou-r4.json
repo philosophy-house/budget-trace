@@ -1,0 +1,12 @@
+{
+  "sourceId": "daisen-tottori-yosan-gaiyou-r4",
+  "files": [
+    {
+      "filename": "gaiyou.pdf",
+      "sha256": "6707a33bd5275b25cc8e51e75f9630f5027ed69e525a1728eefc3ccc9551ab9f",
+      "bytes": 1309794,
+      "fetchedAt": "2026-12-10T10:25:47.219Z",
+      "fetchedFrom": "https://www.daisen.jp/user/filer_public/73/8d/738d02db-5cac-4ba7-9e8a-be55fb135e67/gaiyou.pdf"
+    }
+  ]
+}

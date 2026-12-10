@@ -1,0 +1,413 @@
+{
+  "docType": "budget-book",
+  "sourceId": "shimanto-cho-yosan-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T10:18:36.910Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 19702000,
+  "expenditureTotal": 19702000,
+  "prevRevenueTotal": 17488000,
+  "prevExpenditureTotal": 17488000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1581647,
+      "prevAmount": 1628989,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 269166,
+      "prevAmount": 261564,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 2662,
+      "prevAmount": 2552,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 4675,
+      "prevAmount": 5244,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 5757,
+      "prevAmount": 3600,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 12143,
+      "prevAmount": 7739,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 374550,
+      "prevAmount": 379001,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 2989,
+      "prevAmount": 2321,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 10601,
+      "prevAmount": 9851,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 9627,
+      "prevAmount": 6956,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 6847133,
+      "prevAmount": 6726096,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2200,
+      "prevAmount": 2200,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 103888,
+      "prevAmount": 93680,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 245035,
+      "prevAmount": 222340,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 1822748,
+      "prevAmount": 1688473,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 3407450,
+      "prevAmount": 1565358,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 77002,
+      "prevAmount": 56739,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 1250000,
+      "prevAmount": 1100000,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 1607473,
+      "prevAmount": 1394890,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 156054,
+      "prevAmount": 156707,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "町債",
+      "amount": 1899200,
+      "prevAmount": 2163700,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 120460,
+      "prevAmount": 125745,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 4588570,
+      "prevAmount": 4194445,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 3467585,
+      "prevAmount": 3433596,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 1387400,
+      "prevAmount": 1245159,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 198,
+      "prevAmount": 2730,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 3433310,
+      "prevAmount": 1497906,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 660965,
+      "prevAmount": 337471,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1522394,
+      "prevAmount": 1946252,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 1025639,
+      "prevAmount": 1270843,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1234626,
+      "prevAmount": 1175409,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 229600,
+      "prevAmount": 250200,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 2016252,
+      "prevAmount": 1993386,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 15000,
+      "prevAmount": 14857,
+      "locator": {
+        "file": "shimanto_cho_yosan_r3.pdf",
+        "page": 14
+      }
+    }
+  ]
+}
