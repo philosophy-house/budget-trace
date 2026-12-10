@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "setouchicho-zaisei-kohyo-r4",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T12:54:03.670Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R4",
+  "account": "一般会計",
+  "revenueTotal": 9556522,
+  "expenditureTotal": 9556522,
+  "prevRevenueTotal": 8575672,
+  "prevExpenditureTotal": 8575672,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 775884,
+      "prevAmount": 771717,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 24029,
+      "prevAmount": 32454,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 188333,
+      "prevAmount": 190775,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 33625,
+      "prevAmount": 33367,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 124001,
+      "prevAmount": 121001,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 507323,
+      "prevAmount": 271107,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 119306,
+      "prevAmount": 114701,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 57919,
+      "prevAmount": 59142,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 490,
+      "prevAmount": 508,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 1429,
+      "prevAmount": 1546,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式譲渡等所得割",
+      "amount": 1440,
+      "prevAmount": 883,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 11663,
+      "prevAmount": 3354,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 174049,
+      "prevAmount": 177590,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 2341,
+      "prevAmount": 1384,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 2676,
+      "prevAmount": 3340,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 4393067,
+      "prevAmount": 4070760,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 850,
+      "prevAmount": 1500,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 1157602,
+      "prevAmount": 885528,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "県支出金",
+      "amount": 554580,
+      "prevAmount": 530583,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 1425914,
+      "prevAmount": 1304431,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 89179,
+      "prevAmount": 88857,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1251074,
+      "prevAmount": 1010631,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1544422,
+      "prevAmount": 1541164,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 569055,
+      "prevAmount": 479351,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 14932,
+      "prevAmount": 14667,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 730945,
+      "prevAmount": 631465,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 232512,
+      "prevAmount": 280159,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1192712,
+      "prevAmount": 993351,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 510602,
+      "prevAmount": 501451,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1684020,
+      "prevAmount": 1327054,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 124267,
+      "prevAmount": 119604,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 1576225,
+      "prevAmount": 1551280,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 16577,
+      "prevAmount": 16638,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 20000,
+      "prevAmount": 20000,
+      "locator": {
+        "file": "r3shimohanki_zaiseijokyo.pdf",
+        "page": 7
+      }
+    }
+  ]
+}
