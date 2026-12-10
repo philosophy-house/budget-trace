@@ -1,0 +1,413 @@
+{
+  "docType": "budget-book",
+  "sourceId": "kushima-yosan-gaiyou-r6",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T10:14:55.832Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R6",
+  "account": "一般会計",
+  "revenueTotal": 16440000,
+  "expenditureTotal": 16440000,
+  "prevRevenueTotal": 14200000,
+  "prevExpenditureTotal": 14200000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "市税",
+      "amount": 1885051,
+      "prevAmount": 1891109,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 179418,
+      "prevAmount": 161482,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 200,
+      "prevAmount": 500,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 3600,
+      "prevAmount": 4200,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 5000,
+      "prevAmount": 3400,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 22300,
+      "prevAmount": 22100,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 397800,
+      "prevAmount": 427300,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 5100,
+      "prevAmount": 5300,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 10000,
+      "prevAmount": 4300,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "国有提供施設等所在市町村助成交付金",
+      "amount": 24400,
+      "prevAmount": 21900,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方特例交付金",
+      "amount": 43300,
+      "prevAmount": 8300,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "地方交付税",
+      "amount": 4890000,
+      "prevAmount": 4720000,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1300,
+      "prevAmount": 1800,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "分担金及び負担金",
+      "amount": 63971,
+      "prevAmount": 61453,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "使用料及び手数料",
+      "amount": 140293,
+      "prevAmount": 136852,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "国庫支出金",
+      "amount": 2141936,
+      "prevAmount": 1908099,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "県支出金",
+      "amount": 1273738,
+      "prevAmount": 1287288,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "財産収入",
+      "amount": 5802,
+      "prevAmount": 5125,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "寄附金",
+      "amount": 2000000,
+      "prevAmount": 1000000,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰入金",
+      "amount": 1207011,
+      "prevAmount": 759885,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "繰越金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "諸収入",
+      "amount": 376779,
+      "prevAmount": 273806,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 23,
+      "kanName": "市債",
+      "amount": 1763000,
+      "prevAmount": 1495800,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 151471,
+      "prevAmount": 144321,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 3387383,
+      "prevAmount": 2363473,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 4885920,
+      "prevAmount": 4596887,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 1509800,
+      "prevAmount": 1357284,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 1036190,
+      "prevAmount": 1031203,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 335714,
+      "prevAmount": 364589,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 1702651,
+      "prevAmount": 1585864,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 682990,
+      "prevAmount": 720904,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 1540841,
+      "prevAmount": 900505,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 130516,
+      "prevAmount": 107850,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 1061144,
+      "prevAmount": 1011590,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "諸支出金",
+      "amount": 380,
+      "prevAmount": 530,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 15000,
+      "prevAmount": 15000,
+      "locator": {
+        "file": "令和6年度　当初　予算の概要.pdf",
+        "page": 10
+      }
+    }
+  ]
+}
