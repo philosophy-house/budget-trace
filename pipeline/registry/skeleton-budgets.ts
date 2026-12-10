@@ -605,4 +605,7 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "435147", name: "あさぎり町", fy: "R5", evidence: "「広報あさぎり」令和5年5月号 p.9「４月に町長選挙が行われることから、義務的経費や継続事業を中心とした「骨格予算」として編成しました」（2026-12-10 に pdftotext で照合）。あさぎり町は未収録（予算書がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-171" },
   // 第162巡（2026-12-10・docs/data-sources.md §13-180）
   { code: "373249", name: "小豆島町", fy: "R4", evidence: "「令和4年度予算の概要」（/material/files/group/6/R04yosangaiyo.pdf）見出し「令和４年度一般会計当初予算 100億3，800万円を骨格予算で編成」・本文「今年度の当初予算は、４月に町長選挙および町議会議員選挙が控えていたことから、骨格予算（※）として編成しています。」（2026-12-10 に偵察が発行元から取得して pdftotext で照合）。小豆島町の R4 は未収録（前年度列が前々年度の値・unrecordable.ts）", ref: "docs/data-sources.md §13-180" },
+  // 第158巡（2026-12-10・docs/data-sources.md §13-176）
+  { code: "173860", name: "宝達志水町", fy: "R7", evidence: "石川県「令和７年度市町普通会計当初予算について」（/sichousien/documents/r7tousyo.pdf）p.1「令和７年度当初予算においては、首長選挙のため、５市町が骨格予算を計上」「→骨格予算編成団体 小松市、能美市、内灘町、宝達志水町、中能登町」（2026-12-10 に偵察が発行元から取得して pdftotext で照合）。町の説明書・概要に「骨格」の語は無い", ref: "docs/data-sources.md §13-176" },
+  { code: "173860", name: "宝達志水町", fy: "R3", evidence: "石川県「令和３年度市町普通会計当初予算について」（/sichousien/documents/r3tousyo.pdf）p.1「令和３年度当初予算においては、首長選挙等のため、７市町が骨格予算を計上」「→骨格予算編成団体 小松市、能美市、内灘町、宝達志水町、中能登町、穴水町※、能登町」（2026-12-10 に偵察が発行元から取得して pdftotext で照合）。町の説明書に「骨格」の語は無い", ref: "docs/data-sources.md §13-176" },
 ];
