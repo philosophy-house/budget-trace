@@ -1,0 +1,19 @@
+{
+  "sourceId": "kawanehon-yosansho-r8",
+  "files": [
+    {
+      "filename": "R8yosannsetumeisiryou.pdf",
+      "sha256": "ca2928c104c7547b33c34b1deb5ffad913ad168de37c2b96115b0e6ea8b2c240",
+      "bytes": 872730,
+      "fetchedAt": "2026-12-10T15:14:42.747Z",
+      "fetchedFrom": "https://www.town.kawanehon.shizuoka.jp/material/files/group/3/R8yosannsetumeisiryou.pdf"
+    },
+    {
+      "filename": "R8ippannsetumei.pdf",
+      "sha256": "b9bd31e4a42ac54aeee72b9725e414e9bb4d7a2675794a56cd115ffa2a3653b0",
+      "bytes": 941832,
+      "fetchedAt": "2026-12-10T15:14:43.628Z",
+      "fetchedFrom": "https://www.town.kawanehon.shizuoka.jp/material/files/group/3/R8ippannsetumei.pdf"
+    }
+  ]
+}
