@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1197,
+  "budgetCount": 1205,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7942,
-  "fileCount": 10659,
-  "archivedCount": 5298,
+  "sourceCount": 7979,
+  "fileCount": 10696,
+  "archivedCount": 5303,
   "licenseOpen": 162,
-  "licensePermission": 7683,
+  "licensePermission": 7720,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1805,8 +1805,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "長南町",
+      "code": "124273",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "大多喜町",
       "code": "124419",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "御宿町",
+      "code": "124435",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4145,6 +4157,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "新地町",
+      "code": "075612",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "水戸市",
       "code": "082015",
       "years": 6,
@@ -5099,6 +5117,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（5年度）"
     },
     {
+      "name": "三川町",
+      "code": "064262",
+      "years": 5,
+      "range": "R2〜R6（5年度）"
+    },
+    {
       "name": "西郷村",
       "code": "074616",
       "years": 5,
@@ -5681,6 +5705,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "鋸南町",
+      "code": "124630",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
       "name": "渋谷区",
       "code": "131130",
       "years": 4,
@@ -6011,6 +6041,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（3年度）"
     },
     {
+      "name": "平泉町",
+      "code": "034029",
+      "years": 3,
+      "range": "R2〜R4（3年度）"
+    },
+    {
       "name": "丸森町",
       "code": "043419",
       "years": 3,
@@ -6123,6 +6159,12 @@ export const ROADMAP_PROGRESS = {
       "code": "152277",
       "years": 3,
       "range": "R4〜R8（3年度）"
+    },
+    {
+      "name": "弥彦村",
+      "code": "153427",
+      "years": 3,
+      "range": "R3〜R8（3年度）"
     },
     {
       "name": "南箕輪村",
@@ -6387,6 +6429,12 @@ export const ROADMAP_PROGRESS = {
       "code": "062138",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "最上町",
+      "code": "063622",
+      "years": 2,
+      "range": "R2〜R8（2年度）"
     },
     {
       "name": "二本松市",
