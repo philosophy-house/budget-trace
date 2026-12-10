@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1257,
+  "budgetCount": 1260,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8249,
-  "fileCount": 10970,
+  "sourceCount": 8257,
+  "fileCount": 10978,
   "archivedCount": 5319,
   "licenseOpen": 162,
-  "licensePermission": 7990,
+  "licensePermission": 7998,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4149,6 +4149,12 @@ export const ROADMAP_PROGRESS = {
       "code": "013463",
       "years": 6,
       "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "今金町",
+      "code": "013706",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
     },
     {
       "name": "美瑛町",
