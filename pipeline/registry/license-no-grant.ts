@@ -281,6 +281,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "坂町", license: "© Saka Town All Rights Reserved." },
   // 太子町（大阪府）も著作権・利用条件・リンクの条項がサイトに無くフッターだけ（兵庫県太子町の原文とは別）
   { who: "太子町（大阪府）", license: "Copyright (c) Taishi Town" },
+  // 第157巡（2026-12-10・docs/data-sources.md §13-175）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  { who: "白子町", license: "Copyright (C) Shirako Town All Rights Reserved." },
+  { who: "明和町（群馬県）", license: "Copyright (c) 2026 Meiwa Town. All Rights Reserved." },
+  { who: "長生村", license: "Copyright (C) CHOSEI VILLAGE All Rights Reserved." },
   // 第158巡（2026-12-10・docs/data-sources.md §13-176）: ときがわ町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   //   （サイトマップ・/menu/1〜129 を走査。県オープンデータポータルのときがわ町は2件で予算は0件）
   { who: "ときがわ町", license: "©Tokigawa Town" },
