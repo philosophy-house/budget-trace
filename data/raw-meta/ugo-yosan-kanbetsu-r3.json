@@ -1,0 +1,19 @@
+{
+  "sourceId": "ugo-yosan-kanbetsu-r3",
+  "files": [
+    {
+      "filename": "03.歳入予算額の前年度対比.pdf",
+      "sha256": "ab7fbcebd7be247ca42971bea0350b2057604e4ab12d37aafde69438d8839d71",
+      "bytes": 62775,
+      "fetchedAt": "2026-12-10T11:46:21.205Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/%EF%BC%B23%E4%BA%88%E7%AE%97/03.%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf"
+    },
+    {
+      "filename": "04.歳出（目的別）予算額の前年度対比.pdf",
+      "sha256": "90ebb1dc3e2ac85cee4c74e3d6a97c8cd88d594db939d90496fd74c53c76bc86",
+      "bytes": 53161,
+      "fetchedAt": "2026-12-10T11:46:21.643Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/%EF%BC%B23%E4%BA%88%E7%AE%97/04.%E6%AD%B3%E5%87%BA%EF%BC%88%E7%9B%AE%E7%9A%84%E5%88%A5%EF%BC%89%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf"
+    }
+  ]
+}

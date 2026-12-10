@@ -1,0 +1,12 @@
+{
+  "sourceId": "kawabe-gifu-yosansho-r2",
+  "files": [
+    {
+      "filename": "ippannkaikei.pdf",
+      "sha256": "fd831aef1cd3b64d1772016ecd9016ad6b2c2025504c577e32ef2d38f5782c4e",
+      "bytes": 1133747,
+      "fetchedAt": "2026-12-10T12:49:28.501Z",
+      "fetchedFrom": "https://www.kawabe-gifu.jp/wp-content/uploads/2020/03/ippannkaikei.pdf"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "sourceId": "nagi-yosansho-r8",
+  "validatedAt": "2026-12-10T15:13:05.178Z",
+  "status": "ok",
+  "issues": [
+    {
+      "level": "warning",
+      "message": "歳出: 款番号が昇順ではありません（1,2,3,4,5,6,7,8,9,10,12,13,11）。行の取り違えの可能性"
+    }
+  ]
+}

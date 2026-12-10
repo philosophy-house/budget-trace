@@ -1,0 +1,12 @@
+{
+  "sourceId": "kotake-yosansho-r8",
+  "files": [
+    {
+      "filename": "kotake_yosansho_r8.pdf",
+      "sha256": "bcb48293ed65946f08e783cb62e23e88f68b005a7b60e96b9390f63fe5d18846",
+      "bytes": 850398,
+      "fetchedAt": "2026-12-10T13:35:25.664Z",
+      "fetchedFrom": "https://town.kotake.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4030&sub_id=1&flid=11234"
+    }
+  ]
+}

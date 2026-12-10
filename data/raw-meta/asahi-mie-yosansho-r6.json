@@ -1,0 +1,12 @@
+{
+  "sourceId": "asahi-mie-yosansho-r6",
+  "files": [
+    {
+      "filename": "R6ippan.pdf",
+      "sha256": "6d42bdfb735a3b2cd2a4e1e8775f93b2fd951372e51a31cbe5a14d6e17ba1a0b",
+      "bytes": 2274517,
+      "fetchedAt": "2026-12-10T11:47:43.274Z",
+      "fetchedFrom": "https://www2.town.asahi.mie.jp/www/contents/1710504867504/simple/R6ippan.pdf"
+    }
+  ]
+}

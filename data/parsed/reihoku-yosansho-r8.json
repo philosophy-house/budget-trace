@@ -1,0 +1,380 @@
+{
+  "docType": "budget-book",
+  "sourceId": "reihoku-yosansho-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T13:40:01.820Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 5794000,
+  "expenditureTotal": 5794000,
+  "prevRevenueTotal": 6091000,
+  "prevExpenditureTotal": 6091000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1313488,
+      "prevAmount": 1248904,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 66900,
+      "prevAmount": 68292,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 200,
+      "prevAmount": 120,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 2000,
+      "prevAmount": 1800,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 2600,
+      "prevAmount": 1900,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 13433,
+      "prevAmount": 11747,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 184000,
+      "prevAmount": 177000,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 600,
+      "prevAmount": 5885,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 11922,
+      "prevAmount": 2200,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 2069000,
+      "prevAmount": 2058000,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 500,
+      "prevAmount": 650,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 19532,
+      "prevAmount": 40386,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 50831,
+      "prevAmount": 49954,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 571680,
+      "prevAmount": 485464,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 375780,
+      "prevAmount": 347223,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 67166,
+      "prevAmount": 63710,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 141428,
+      "prevAmount": 151946,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 303965,
+      "prevAmount": 214746,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 119675,
+      "prevAmount": 199173,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 469300,
+      "prevAmount": 951900,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 66696,
+      "prevAmount": 66621,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1259053,
+      "prevAmount": 1232858,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1515423,
+      "prevAmount": 1416514,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 633228,
+      "prevAmount": 592559,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 265990,
+      "prevAmount": 232969,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 200736,
+      "prevAmount": 199188,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 316425,
+      "prevAmount": 274574,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 306733,
+      "prevAmount": 958033,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 590990,
+      "prevAmount": 471604,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 84,
+      "prevAmount": 15,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 628642,
+      "prevAmount": 636065,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "予備費",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "3_829_3545_up_p4wovlyh.pdf",
+        "page": 10
+      }
+    }
+  ]
+}

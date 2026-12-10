@@ -1,0 +1,19 @@
+{
+  "sourceId": "takahama-fukui-tosho-r7",
+  "files": [
+    {
+      "filename": "07sainyuu.pdf",
+      "sha256": "9bff621594348d762ce685098b16c100bf1c569dd956a39397638ae7d5120cf2",
+      "bytes": 181896,
+      "fetchedAt": "2026-12-10T12:49:04.965Z",
+      "fetchedFrom": "https://www.town.takahama.fukui.jp/page/soumuka/yosankessan2_d/fil/07sainyuu.pdf"
+    },
+    {
+      "filename": "07saisyutu.pdf",
+      "sha256": "ac5e6c4015bb3e86b6e88b01d8f4f59a1fa562b70ce41686348d93736bb2316b",
+      "bytes": 195408,
+      "fetchedAt": "2026-12-10T12:49:05.498Z",
+      "fetchedFrom": "https://www.town.takahama.fukui.jp/page/soumuka/yosankessan2_d/fil/07saisyutu.pdf"
+    }
+  ]
+}

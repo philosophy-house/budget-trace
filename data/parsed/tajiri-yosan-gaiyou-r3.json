@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "tajiri-yosan-gaiyou-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T12:50:19.606Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 5522000,
+  "expenditureTotal": 5522000,
+  "prevRevenueTotal": 4904000,
+  "prevExpenditureTotal": 4904000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 3579100,
+      "prevAmount": 3834363,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 31460,
+      "prevAmount": 54430,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 3600,
+      "prevAmount": 3600,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 3000,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 500,
+      "prevAmount": 500,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 48000,
+      "prevAmount": 48000,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 180000,
+      "prevAmount": 210000,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 1800,
+      "prevAmount": 1800,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 72000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 6000,
+      "prevAmount": 6000,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1400,
+      "prevAmount": 1400,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 16395,
+      "prevAmount": 15395,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 89076,
+      "prevAmount": 89162,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 402238,
+      "prevAmount": 308117,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "府支出金",
+      "amount": 274202,
+      "prevAmount": 255310,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 14403,
+      "prevAmount": 14476,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 20135,
+      "prevAmount": 7001,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 688526,
+      "prevAmount": 3373,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 80165,
+      "prevAmount": 33073,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 0,
+      "prevAmount": 0,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 98619,
+      "prevAmount": 85093,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 771670,
+      "prevAmount": 906939,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1505434,
+      "prevAmount": 1476611,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 387163,
+      "prevAmount": 388719,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 3485,
+      "prevAmount": 3307,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 57660,
+      "prevAmount": 52686,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 12266,
+      "prevAmount": 10862,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 938945,
+      "prevAmount": 809545,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 293095,
+      "prevAmount": 329635,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1339334,
+      "prevAmount": 739353,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 68799,
+      "prevAmount": 68800,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "諸支出金",
+      "amount": 20530,
+      "prevAmount": 7450,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 25000,
+      "prevAmount": 25000,
+      "locator": {
+        "file": "giunshiryouhoumupeijiyou.pdf",
+        "page": 3
+      }
+    }
+  ]
+}

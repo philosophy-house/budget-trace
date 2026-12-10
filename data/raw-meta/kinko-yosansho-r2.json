@@ -1,0 +1,12 @@
+{
+  "sourceId": "kinko-yosansho-r2",
+  "files": [
+    {
+      "filename": "r02.pdf",
+      "sha256": "52e05004e3001eac466a0bf2551dce58d0238eab6902cd7c0e9086d37cd778b3",
+      "bytes": 2406451,
+      "fetchedAt": "2026-12-10T13:39:28.060Z",
+      "fetchedFrom": "https://www.town.kinko.lg.jp/documents/4322/r02.pdf"
+    }
+  ]
+}

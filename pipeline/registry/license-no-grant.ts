@@ -276,4 +276,169 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "大木町（福岡県）", license: "Copyright (c)2020 Oki Town.All Rights Reserved." },
   { who: "川西町（山形県）", license: "Copyright (c) Town of Kawanishi All rights reserved" },
   { who: "南会津町", license: "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved." },
+  // 第160巡（2026-12-10・docs/data-sources.md §13-178）: 奥出雲町・坂町は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  { who: "奥出雲町", license: "©OKUIZUMO TOWN" },
+  { who: "坂町", license: "© Saka Town All Rights Reserved." },
+  // 太子町（大阪府）も著作権・利用条件・リンクの条項がサイトに無くフッターだけ（兵庫県太子町の原文とは別）
+  { who: "太子町（大阪府）", license: "Copyright (c) Taishi Town" },
+  // 第162巡（2026-12-10・docs/data-sources.md §13-180）: 小豆島町は宇陀・西海と同文で許諾の述語が無い。
+  //   桂川町は「許可なく…使用しないでください」型（福智町・宮若市と同型）で語彙に当たらない。川棚町は著作権・利用条件の条項がサイトに無くフッターだけ
+  { who: "小豆島町", license: "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。" },
+  { who: "桂川町", license: "桂川町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり桂川町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。" },
+  { who: "川棚町", license: "© 2021 Kawatana Town." },
+  // 第161巡（2026-12-10・docs/data-sources.md §13-179）: 和気町は現行サイトに著作権・利用条件・リンクの条項が無くフッターだけ
+  //   （「サイトポリシー」は href の無いリンク。旧サイトのサイトポリシーは許可制だったが撤去済み）
+  { who: "和気町", license: "Copyright (c) 2024 Wake Town. All Rights Reserved." },
+  // 第157巡（2026-12-10・docs/data-sources.md §13-175）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  { who: "白子町", license: "Copyright (C) Shirako Town All Rights Reserved." },
+  { who: "明和町（群馬県）", license: "Copyright (c) 2026 Meiwa Town. All Rights Reserved." },
+  { who: "長生村", license: "Copyright (C) CHOSEI VILLAGE All Rights Reserved." },
+  // 第158巡（2026-12-10・docs/data-sources.md §13-176）: ときがわ町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （サイトマップ・/menu/1〜129 を走査。県オープンデータポータルのときがわ町は2件で予算は0件）
+  { who: "ときがわ町", license: "©Tokigawa Town" },
+  // 第163巡（2026-12-10・docs/data-sources.md §13-181）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （金武町のプライバシーポリシーは本文が空・嘉島町の「このホームページについて」に著作権の項は無い）
+  { who: "金武町", license: "Copyright (c) 2022 Kin Town. All Rights Reserved." },
+  { who: "山都町", license: "Copyrights(c)2019 Town-Yamato Allrights Reserved." },
+  { who: "嘉島町", license: "Copyright © 2016 KASHIMA TOWN All rights reserved." },
+  // 第156巡（2026-12-10・docs/data-sources.md §13-174）: 白鷹町は南陽市とほぼ同文（引用・転載は「ご相談ください」）で、許諾の述語が無く unverified に落ちる
+  { who: "白鷹町", license: "白鷹町ホームページに掲載されている個々の情報（文章、写真、イラストなど）は、原則として白鷹町に帰属し、著作権の対象となっています。（一部の画像等の著作権は、原著作者が所有しています。）また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当町ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメール(kikaku@so.town.shirataka.yamagata.jp)などでご相談ください。（加工についてはお断りする場合があります。）" },
+  // 第166巡（2026-12-10・docs/data-sources.md §13-184）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "木曽町", license: "Copyright (C) 木曽町 Kiso Town. All rights reserved." },
+  { who: "紀宝町", license: "Copyright(C) 2026 Town of Kiho, All rights reserved." },
+  { who: "白馬村", license: "2018 © Hakuba village." },
+  { who: "川辺町", license: "Copyright © KAWABE TOWN All Rights Reserved." },
+  { who: "輪之内町", license: "© 2020 WANOUCHI TOWN. ALL RIGHTS RESERVED." },
+  // 第165巡（2026-12-10・docs/data-sources.md §13-183）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  //   （中井町はサイトマップを走査・小鹿野町はリンク基準のページだけがある。どちらも予算資料に及ぶオープンデータの規約は無い）
+  { who: "中井町", license: "Copyright (c) 2022 Nakai Town. All Rights Reserved." },
+  { who: "小鹿野町", license: "Copyright(C) 2009-2026 OGANO Town All Rights Reserved." },
+  //   塩谷町は「このサイトについて」の著作権が帰属だけで、利用を認める述語が無い
+  { who: "塩谷町", license: "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。" },
+  // 第164巡（2026-12-10・docs/data-sources.md §13-182）: 村田町は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  //   （オープンデータ規約の CC BY は「オープンデータライブラリ」掲載分に限ると規約自身が明記し、予算・財政は0件）
+  { who: "村田町", license: "© Murata Town. All Rights Reserved." },
+  // 第167巡（2026-12-10・docs/data-sources.md §13-185）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "神河町", license: "Copyright(C) Kamikawa Town. All Rights Reserved." },
+  { who: "香春町", license: "Copyright © Kawara Town. All Rights Reserved." },
+  { who: "黒潮町", license: "Copyright© Kuroshio-Town All Rights Reserved." },
+  // 鬼北町は帰属を述べるだけで許諾の述語が無い（富山市・豊田市と同型）
+  { who: "鬼北町", license: "「鬼北町ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として鬼北町に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
+  // 第172巡（2026-12-10・docs/data-sources.md §13-190）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  //   （美浜町の「著作権について」の本文は免責の文だけ。大台町・田尻町はサイトマップに著作権・利用規約・リンクのページが無い）
+  { who: "大台町", license: "Copyright (c) 2021 Odai Town. All Rights Reserved." },
+  { who: "美浜町（福井県）", license: "Copyright(C) Mihama Town. All rights reserved." },
+  { who: "田尻町", license: "Copyright (c) 2022 Tajiri Town. All Rights Reserved." },
+  // 第168巡（2026-12-10・docs/data-sources.md §13-186）: 甲佐町は権利の所在だけで許諾の述語が無い（御嵩町と同じ文型）、
+  //   今帰仁村は「許可無く…出来ません」が語彙（なく・できません）に当たらず unverified に落ちる、
+  //   錦町（熊本県）・和水町・江北町・南阿蘇村は著作権・利用条件の条項がサイトに無くフッターだけ
+  { who: "甲佐町", license: "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。" },
+  { who: "今帰仁村", license: "今帰仁村公式ホームページに掲載されているすべての情報（文章・写真・イラスト等）については、著作権法で認められる場合を除き、今帰仁村の許可無く複製・転載・販売することは出来ません。" },
+  { who: "錦町（熊本県）", license: "Copyrights(c)2023 Nishiki Town All Rights Reserved" },
+  { who: "和水町", license: "Copyright (C) Town Nagomi All rights reserved" },
+  { who: "江北町", license: "Copyrights(c)2018 town kouhoku All Rights Reserved" },
+  { who: "南阿蘇村", license: "Copyright 2020 Minami Aso village. All rights reserved." },
+  // 第154巡（2026-12-10・docs/data-sources.md §13-172）: 著作権・利用条件の条項がサイトに無く、フッターだけ（「このサイトについて」はリンクとアプリの2項目）
+  { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
+  //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
+  { who: "芦別市", license: "Copyright © Ashibetsu City 2018 All Rights Reserved." },
+  // 第171巡（2026-12-10・docs/data-sources.md §13-189）: 「著作権と免責事項について」は権利の帰属だけで許諾の述語が無い（「無断」「禁じ」も無い）
+  { who: "宮田村", license: "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。" },
+  // 第170巡（2026-12-10・docs/data-sources.md §13-188）: 著作権・利用条件・リンクのページがサイトに無く、フッターだけ
+  { who: "河内町（茨城）", license: "©KAWACHI TOWN." },
+  { who: "五霞町", license: "© GOKA TOWN." },
+  // 第173巡（2026-12-10・docs/data-sources.md §13-191）: 添田町は「許可を得なければならない」型で、許諾の語彙（を得て…必要・を得ず…禁止）に当たらず unverified に落ちる
+  { who: "添田町", license: "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。" },
+  //   太良町はサイトポリシーが「このサイトポリシーにしたがってご利用いただくことを条件として」と言うだけで、複製・転載を認める述語も禁じる語も無い（リンクの規定だけ）
+  { who: "太良町", license: "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。" },
+  //   美里町（熊本県）は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "美里町（熊本県）", license: "Copyright (c) 2024 Misato town. All Rights Reserved." },
+  // 第159巡（2026-12-10・docs/data-sources.md §13-177）: 朝日町（三重県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ。
+  //   オープンデータ規約は「本規約は、掲載データにおいてのみ適用されます。」で、掲載データ6件に予算・財政は無い ⇒ 要許可へ倒す
+  { who: "朝日町（三重県）", license: "Copyright © Asahi Town. All Rights Reserved." },
+  // 第155巡（2026-12-10・docs/data-sources.md §13-173）: 丸森町のサイトポリシーは著作権の帰属だけを書き、許諾の述語が無い
+  { who: "丸森町", license: "このホームページに掲載されているコンテンツ等の著作権は、原則として丸森町または現権利者に帰属しています。" },
+  //   一戸町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "一戸町", license: "Copyright (c) 2020 Ichinohe town. All Rights Reserved." },
+  // 第178巡（2026-12-10・docs/data-sources.md §13-196）: 西原村（熊本）は「事前の書面による承諾を得ることなく…転用、複製等をすることは…禁止します」で、
+  //   「承諾を得ることなく」が承諾なく／承諾を得ず の型に当たらず、「転用、複製」の語順と「複製」から「禁止」までの字数でも語彙に当たらず unverified に落ちる
+  { who: "西原村（熊本県）", license: "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り西原村に帰属します。西原村からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。" },
+  //   綾町は「著作権者の許諾なく…利用することはできません」で、「許諾なく」が語彙（許可|承諾|同意 なく）に当たらず unverified に落ちる（美馬市と同じ型）
+  { who: "綾町", license: "当サイト上の文書・写真・イラスト・動画・音楽・ソフトウェア等（以下コンテンツといいます）は、綾町ならびに第三者が有する著作権により保護されております。当サイトご利用の皆様は、個人的にまたは家庭内その他これに準ずる限られた範囲内において使用することを目的とする場合にのみコンテンツをダウンロード等により複製することができます。なお、コンテンツに当団体または第三者の著作権表示が付されている場合には、当該著作権表示を付した状態で複製することが必要です。上記目的による複製以外の場合であっても、個々のコンテンツに著作権者による個別の利用条件が示されている場合には、当該条件に従って利用することができます。上記の場合および著作権法が定める場合を除いて、著作権者の許諾なく、コンテンツを翻案、公衆送信等いかなる目的、態様においても利用することはできません。" },
+  // 第176巡（2026-12-10・docs/data-sources.md §13-194）: 昭和村（群馬県）・八丈町は著作権・利用条件の条項がサイトに無くフッターだけ
+  //   （昭和村は免責事項・リンク集・サイトマップ、八丈町はサイトポリシーの子ページ5本を確認。SNS 運用方針の「10.知的財産権」の「無断で複製・転用」は対象が「本ページ」で、サイト全体には及ばない。八丈町のオープンデータは温泉・観光の2件だけ）
+  { who: "昭和村（群馬県）", license: "copyright © Showa Village All Rights Reserved." },
+  { who: "八丈町", license: "Copyright © Hachijo Town. All rights reserved." },
+  //   信濃町は「私的に利用する場合を除き、一般に著作権者の許諾が必要」で、許諾の語彙（を得て…必要）にも「無断」にも当たらず unverified に落ちる
+  { who: "信濃町", license: "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。" },
+  // 第180巡（2026-12-10・docs/data-sources.md §13-198）: 真室川町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "真室川町", license: "Copyright (c) 2024 Mamurogawa town. All Rights Reserved." },
+  // 第182巡（2026-12-10・docs/data-sources.md §13-200）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （津和野町の「個人情報について」に著作権の語は無い。高取町はサイトマップ158リンクにサイトポリシー・著作権の項目が無い）
+  { who: "津和野町", license: "Copyright (c) 2026 TSUWANO TOWN. All Rights Reserved." },
+  { who: "高取町", license: "Copyright (C) Takatori Town All rights Reserved." },
+  // 第175巡（2026-12-10・docs/data-sources.md §13-193）: 平泉町・御宿町は著作権・利用条件・リンクの条項がサイトに無く、帰属表示だけ
+  //   （平泉町の © の後には異体字セレクタ U+FE0E が付く。原文どおり）
+  { who: "平泉町", license: "\u00A9\uFE0ETOWN OF HIRAIZUMI ALL RIGHTS RESERVED." },
+  { who: "御宿町", license: "Copyright (C) ONJUKU All Rights Reserved" },
+  // 第177巡（2026-12-10・docs/data-sources.md §13-195）: 白川町（岐阜県）は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "白川町（岐阜県）", license: "Copyright © Shirakawa Town. All Rights Reserved." },
+  //   安堵町はサイトポリシーが免責事項だけで、著作権・利用規約・リンクのページが無くフッターだけ（オープンデータの CC BY は5件のデータに限られる）
+  { who: "安堵町", license: "Copyright (C) Ando Town All Rights Reserved." },
+  //   大崎上島町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "大崎上島町", license: "Copy right（C)2020 Hiroshima-Osakikamijima town. All Rights reserved." },
+  // ---- 第177巡ここまで ----
+  // 第183巡（2026-12-10・docs/data-sources.md §13-201）: 苓北町・小国町（熊本県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  //   （苓北町のプライバシーポリシーから辿れる利用規約は観光サイトのもの。オープンデータ規約はどちらも公開データに限られ予算・財政は無い）
+  { who: "苓北町", license: "Copyright (c) Reihoku Town. All Rights Reserved." },
+  { who: "小国町（熊本県）", license: "Copyright © OGUNI TOWN All rights reserved." },
+  // 第179巡（2026-12-10・docs/data-sources.md §13-197）: 夕張市は著作権・利用規約のページがサイトに無く、フッターだけ
+  { who: "夕張市", license: "Copyright © Yubari City. All rights reserved." },
+  // 第181巡（2026-12-10・docs/data-sources.md §13-199）: 3団体とも著作権・利用条件の条項がサイトに無く、フッターだけ
+  { who: "長瀞町", license: "Copyright(C) 2026 Nagatoro Town. All rights reserved." },
+  //   真鶴町のオープンデータ図書館の CC BY 4.0 は「本サイトのデータ」に限る規約で、予算書 PDF は載っていない
+  { who: "真鶴町", license: "(C) 2017 Manazuru Town" },
+  //   豊丘村は予算ページのフッターの版（`@`・全角スペースは原文のまま）
+  { who: "豊丘村", license: "Copyright @ Village of Toyooka　All Rights Reserved" },
+  //   高山村（長野県）はサイトマップに著作権・リンク・サイトポリシーのページが無い
+  { who: "高山村（長野県）", license: "Copyright © Takayama Village All rights Reserved." },
+  // 第192巡（2026-12-11・docs/data-sources.md §13-210）: 吉賀町は著作権・利用規約・リンクのページがサイトに無く、全ページのフッターだけ（原文は単数形 Right のまま）。
+  //   島根県オープンデータカタログの吉賀町は4件で予算・財政は0件
+  { who: "吉賀町", license: "Copyright© Yoshika Town. All Right Reserved." },
+  //   下市町は著作権・利用条件・リンクの条項がサイトに無く（運用管理規約は掲載基準・免責だけ）、全ページのフッターだけ。オープンデータは避難場所の1件だけ
+  { who: "下市町", license: "Copyright (C) Shimoichi town All Rights Reserved." },
+  // 第194巡（2026-12-11・docs/data-sources.md §13-212）。3町ともサイトに著作権・利用条件・リンクの条項が無く、フッターの表記だけ
+  { who: "津奈木町", license: "CopyRights 2015 town tsunagi Allrights Reserved." },
+  { who: "与論町", license: "Copyright (C)2023 Yoron Town." },
+  { who: "玉東町", license: "Copyrights(c)2021 Gyokuto Town All Rights Reserved" },
+  // 第190巡（2026-12-11・docs/data-sources.md §13-208）: 長野原町は著作権・利用条件のページがサイトに無く、フッターの帰属表示だけ
+  { who: "長野原町", license: "© NAGANOHARA TOWN" },
+  // 第191巡（2026-12-11・docs/data-sources.md §13-209）: 長和町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ。
+  //   小海町はフッターにも著作権表示が無いので、状況を書いた文字列（registry の license と同じ）を載せる。
+  { who: "長和町", license: "Copyright (c) 2024 NAGAWA TOWN. All Rights Reserved." },
+  { who: "小海町", license: "小海町ウェブサイト掲載資料（同サイトに著作権・利用条件・リンクの規定ページが無く、全ページ共通のフッターにも著作権表示が無い。確認日 2026-12-11）" },
+  // 第184巡（2026-12-10・docs/data-sources.md §13-202）: 富加町・三朝町は著作権・利用条件・リンクのページがサイトに無くフッターだけ。
+  //   吉野町（奈良県）は「著作権について」が権利の所在だけを述べる（宇陀市・西海市と同文）
+  { who: "富加町", license: "Copyright © TOMIKA TOWN All rights Reserved." },
+  { who: "三朝町", license: "Copyright © 2016 三朝町役場. All Rights Reserved." },
+  //   高森町（熊本県）は 2025 年のドメイン変更後のサイトに著作権・利用条件・リンクの条項が無くフッターだけ
+  { who: "高森町（熊本県）", license: "Copyrights© Town Takamori All rights reserved." },
+  { who: "吉野町（奈良県）", license: "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。" },
+  // 第187巡（2026-12-11・docs/data-sources.md §13-205）: 浦幌町は「このサイトの考え方」の著作権の段が許諾の述語を持たず、
+  //   「当該ページの問い合わせ先に利用可能かご確認ください」と確認を求める書き方（open・要許可どちらの語彙にも当たらない）
+  { who: "浦幌町", license: "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。" },
+  //   横浜町（青森県）は著作権・利用条件・リンクの条項がサイトに無く（サイトマップ全体で0件）、全ページ共通のフッターだけ
+  { who: "横浜町（青森県）", license: "Copyright (C) Yokohama Town, All Rights Reserved." },
+  //   厚真町は著作権・利用条件・リンクの条項がサイトに無く（2026-03-12 改修の前後とも）、現行サイトのフッターだけ
+  { who: "厚真町", license: "Copyright © Atsuma Town,All Rights Reserved." },
+  // 第188巡（2026-12-11・docs/data-sources.md §13-206）: 外ヶ浜町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （/policy.html は使い方と個人情報だけ。オープンデータ利用規約は CC ライセンスを付けたデータに限り、町の一覧は公衆無線LAN の1件）
+  { who: "外ヶ浜町", license: "Copyright(C) SOTOGAHAMA TOWN. All Rights Reserved." },
+  //   西和賀町も著作権・利用条件・リンクの条項がサイトに無く、フッターだけ（「町ホームページについて」は広告・アクセシビリティ・個人情報だけ）
+  { who: "西和賀町", license: "Copyright (c) 2020 Nishiwaga town. All Rights Reserved." },
+  // 第186巡（2026-12-11・docs/data-sources.md §13-204）: 今金町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （/gyousei/ 配下の一覧ページ269本を巡回して0件。オープンデータの CC BY 4.0 は道のポータルの3件だけ）
+  { who: "今金町", license: "©2009-2014 今金町役場. All rights reserved." },
+  //   平取町も同じ（サイトマップ・全ツリーの JSON・リンク集・アクセシビリティ・個人情報のページを確認。オープンデータの CC BY 4.0 は4件だけ）
+  { who: "平取町", license: "Copyright (c) 2024 Biratori Town. All Rights Reserved." },
 ];
