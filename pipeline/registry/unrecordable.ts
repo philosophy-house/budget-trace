@@ -7193,7 +7193,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 苓北町（435317）R5〜R2。予算書・予算編成に関する説明書・財政事情の公表がすべて CCITT 白黒画像でテキスト層が無い（R4 の説明書だけテキストだが款別の表が無い散文）。
     code: "435317", name: "苓北町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
     categories: ["scanned-image"],
-    reason: "この年度の予算書はスキャン画像で、文字のデータが入っていない。説明書と財政事情の公表も同じくスキャン画像。",
+    reason: "この年度の予算書はスキャン画像で、文字のデータが入っていない。財政事情の公表もスキャン画像で、文字のデータがある説明書（令和4年度）には款別の表が無い。",
     url: "https://reihoku-kumamoto.jp/kiji003829/index.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
   },

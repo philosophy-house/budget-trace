@@ -3,7 +3,7 @@
   "sourceId": "kikai-yosansho-r4",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-10T13:40:01.331Z",
+  "parsedAt": "2026-12-10T13:54:48.181Z",
   "unit": "thousandYen",
   "fiscalYear": "R4",
   "account": "一般会計",
@@ -12,6 +12,7 @@
   "prevRevenueTotal": 6174648,
   "prevExpenditureTotal": 6174648,
   "prevBasis": "当初",
+  "prevNote": "前年度（令和3年度）の額は令和3年度当初予算を組み替えたもので、農林水産業費 773,660千円・教育費 780,685千円は令和3年度の当初予算額（776,704千円・777,641千円）と各 3,044千円ずれる（歳入の全款と総額 6,174,648千円は一致）。原典に組替の注記は無い。",
   "facts": [
     {
       "side": "revenue",
