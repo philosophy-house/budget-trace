@@ -5346,6 +5346,33 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `oguni-kumamoto-yosansho-${fy}`, muniCode: "434248", muniName: "小国町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第183巡ここまで ----
+    // 第192巡（§13-210）。一般会計当初予算。
+    // 吉賀町 R5 は予算書の総括がアウトライン化（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yoshika-yosansho-${fy}`, muniCode: "325058", muniName: "吉賀町", prefName: "島根県", isPref: false,
+    })),
+    // 筑北村 R4 は予算書がスキャンなので当初予算資料。R3・R2 は予算書がスキャンで資料も無い（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `chikuhoku-yosansho-${fy}`, muniCode: "204528", muniName: "筑北村", prefName: "長野県", isPref: false,
+    })),
+    { srcId: "chikuhoku-yosan-shiryou-r4", muniCode: "204528", muniName: "筑北村", prefName: "長野県", isPref: false },
+    // 美郷町（島根）は当初予算の概要。R3 は WARP、R2 は歳入表が崩れて読めない（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `misato-shimane-yosan-gaiyou-${fy}`, muniCode: "324485", muniName: "美郷町", prefName: "島根県", isPref: false,
+    })),
+    // 飯南町 R3・R2 はウェブに予算書が無い（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `iinan-yosansho-${fy}`, muniCode: "323861", muniName: "飯南町", prefName: "島根県", isPref: false,
+    })),
+    // 千早赤阪村は付属説明資料。R3 以前はウェブに未掲載（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `chihayaakasaka-yosan-gaiyou-${fy}`, muniCode: "273830", muniName: "千早赤阪村", prefName: "大阪府", isPref: false,
+    })),
+    // 由良町は R8 だけ（予算書の掲載は R8 が初めて。unrecordable.ts）。
+    { srcId: "yura-wakayama-yosansho-r8", muniCode: "303836", muniName: "由良町", prefName: "和歌山県", isPref: false },
+    // 下市町は R7 だけ（R8 はスキャン、R6 以前は掲載なし。unrecordable.ts）。
+    { srcId: "shimoichi-yosansho-r7", muniCode: "294438", muniName: "下市町", prefName: "奈良県", isPref: false },
+    // ---- 第192巡ここまで ----
     // 第194巡（§13-212）。一般会計当初予算。天城町は当初予算(概要)、ほかは予算書の総括。
     // 天城町は R8〜R2（R2 は前年度の歳入に廃款の行が無く prevNote）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
