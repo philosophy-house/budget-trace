@@ -100,6 +100,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "284815": "kamigori",
   "353051": "suooshima",
   "304212": "nachikatsuura",
+  // 第160巡（2026-12-10・§13-178）
+  "303917": "minabe",
+  "285862": "shinonsen",
+  "325287": "okinoshima",
+  "323438": "okuizumo",
+  "343099": "saka",
+  "353442": "hirao",
+  "273813": "taishi-osaka", // ⚠ 兵庫県太子町 284645 が "taishi"
   // 第149巡（2026-12-10・§13-167）
   "193461": "ichikawamisato",
   "083640": "daigo",
