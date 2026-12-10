@@ -6629,7 +6629,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.kamifurano.hokkaido.jp/index.php?id=81",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-182",
   },
-
   {
     // 美瑛町（014591）R2。R8〜R3 は予算書の総括で収録済み。R2 の予算書（/files/00000000/00000062/20201016171011.pdf・193p・CubePDF Page）は pdftotext の出力が0文字・フォント0件。
     //   R2 の予算説明書（WARP の r2yosansetsumeisyo.pdf）も文字0。概要 r2yosan.pdf は広報で款別なし。
