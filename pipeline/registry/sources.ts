@@ -73461,7 +73461,7 @@ export const SOURCES: SourceEntry[] = [
     title: `${eraYear(fy)}年度 茂木町当初予算（一般会計 歳入歳出）`,
     publisher: "茂木町",
     url: `https://www.town.motegi.tochigi.jp/motegi/download/${n}.pdf`,
-    landingPage: "https://town.motegi.tochigi.jp/", // 「トップページ以外へのリンクは原則として禁止します」（掲載ページは nextpage.php?cd=597&syurui=2）
+    landingPage: "https://www.town.motegi.tochigi.jp/", // 「トップページ以外へのリンクは原則として禁止します」。規定の URL（www なし）は名前解決できないので www 付き（掲載ページは nextpage.php?cd=597&syurui=2）
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "茂木町（一般会計・団体コード093432）",
@@ -73483,7 +73483,7 @@ export const SOURCES: SourceEntry[] = [
     title: `${eraYear(fy)}年度 茂木町予算のあらまし（一般会計 歳入・歳出）`,
     publisher: "茂木町",
     url: `https://www.town.motegi.tochigi.jp/motegi/download/${n}.pdf`,
-    landingPage: "https://town.motegi.tochigi.jp/", // 同上（掲載ページは財政状況の公表 R3 cd=6289・R2 cd=5794）
+    landingPage: "https://www.town.motegi.tochigi.jp/", // 同上（掲載ページは財政状況の公表 R3 cd=6289・R2 cd=5794）
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "茂木町（一般会計・団体コード093432）",
@@ -73537,7 +73537,7 @@ export const SOURCES: SourceEntry[] = [
   //   現行サイトの予算・決算資料のページ（archive/contents-1154）は R8〜R6 だけを載せる。R5〜R2 は旧サイト（/ou/somu/zaisei/files/3146/）から
   //   消えていて WARP にだけ残るが、スキャン画像でテキスト層が無い ⇒ unrecordable.ts。
   //   前年度列は当初（R8↔R7、R7↔R6 で全35款一致。R6 の前年度列は R5 のスキャン画像の総額・主な款と目視で一致）。
-  //   ⚠ R7 は議会が修正して可決（第578回定例会の議決結果「【修正動議】議第8号_令和7年度一般会計予算書_修正動議について」）。
+  //   ⚠ R7 は議会が修正して可決（第578回定例会の議決結果 archive/contents-1729「【修正動議】議第8号_令和7年度一般会計予算書_修正動議について」）。
   //     掲載中の概要は修正後の議決額（総額 9,937,640）で、R8 の前年度列もそれと一致する ⇒ R8 に prevNote。
   //   R6 は町長の死去（2024-02）で職務代理者が提出した予算だが、施政方針（第571回定例会の会議録）で「政策実現予算」としており、「骨格」0件。
   // ライセンス: 「このサイトのご利用について」（archive/contents-1436）「…無断で複製、転用することはできません。」⇒ 要許可。オープンデータのページは無い。

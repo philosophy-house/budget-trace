@@ -57141,43 +57141,43 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/motegi-yosan-r8/27192.pdf": {
     "mode": "origin",
-    "href": "https://town.motegi.tochigi.jp/",
+    "href": "https://www.town.motegi.tochigi.jp/",
     "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
     "target": "page"
   },
   "/sources/motegi-yosan-r7/25615.pdf": {
     "mode": "origin",
-    "href": "https://town.motegi.tochigi.jp/",
+    "href": "https://www.town.motegi.tochigi.jp/",
     "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
     "target": "page"
   },
   "/sources/motegi-yosan-r6/24026.pdf": {
     "mode": "origin",
-    "href": "https://town.motegi.tochigi.jp/",
+    "href": "https://www.town.motegi.tochigi.jp/",
     "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
     "target": "page"
   },
   "/sources/motegi-yosan-r5/22385.pdf": {
     "mode": "origin",
-    "href": "https://town.motegi.tochigi.jp/",
+    "href": "https://www.town.motegi.tochigi.jp/",
     "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
     "target": "page"
   },
   "/sources/motegi-yosan-r4/22387.pdf": {
     "mode": "origin",
-    "href": "https://town.motegi.tochigi.jp/",
+    "href": "https://www.town.motegi.tochigi.jp/",
     "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
     "target": "page"
   },
   "/sources/motegi-yosan-r3/18913.pdf": {
     "mode": "origin",
-    "href": "https://town.motegi.tochigi.jp/",
+    "href": "https://www.town.motegi.tochigi.jp/",
     "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
     "target": "page"
   },
   "/sources/motegi-yosan-r2/16984.pdf": {
     "mode": "origin",
-    "href": "https://town.motegi.tochigi.jp/",
+    "href": "https://www.town.motegi.tochigi.jp/",
     "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
     "target": "page"
   },
