@@ -691,6 +691,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "465259": "setouchi-kagoshima", // ⚠ 岡山県瀬戸内市 332127 が "setouchi"
   "433489": "misato-kumamoto", // ⚠ 三郷市 112372 が "misato"。宮城・埼玉の美里町、秋田の美郷町とは別団体
   // ---- 第173巡ここまで ----
+  // 第183巡（2026-12-10・§13-201）
+  "464902": "kinko",
+  "464911": "minamiosumi",
+  "465291": "kikai",
+  "435317": "reihoku",
+  "465330": "wadomari",
+  "465321": "isen",
+  "434248": "oguni-kumamoto", // ⚠ 山形県小国町 064017 を足すときは "oguni-yamagata" など。南小国町 434230 とは別団体
+  // ---- 第183巡ここまで ----
   // 第179巡（2026-12-10・§13-197）
   "014524": "takasu",
   "014842": "haboro",

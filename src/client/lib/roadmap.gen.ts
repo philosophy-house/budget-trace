@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1178,
+  "budgetCount": 1185,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7849,
-  "fileCount": 10566,
+  "sourceCount": 7885,
+  "fileCount": 10602,
   "archivedCount": 5296,
   "licenseOpen": 162,
-  "licensePermission": 7590,
+  "licensePermission": 7626,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3911,6 +3911,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "錦江町",
+      "code": "464902",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "肝付町",
       "code": "464929",
       "years": 7,
@@ -4865,6 +4871,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "小国町",
+      "code": "434248",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "御船町",
       "code": "434418",
       "years": 6,
@@ -4923,6 +4935,12 @@ export const ROADMAP_PROGRESS = {
       "code": "465054",
       "years": 6,
       "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "伊仙町",
+      "code": "465321",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
     },
     {
       "name": "宜野湾市",
@@ -5477,10 +5495,22 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "南大隅町",
+      "code": "464911",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "瀬戸内町",
       "code": "465259",
       "years": 5,
       "range": "R3〜R7（5年度）"
+    },
+    {
+      "name": "喜界町",
+      "code": "465291",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
     },
     {
       "name": "うるま市",
@@ -5921,6 +5951,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "和泊町",
+      "code": "465330",
+      "years": 4,
+      "range": "R2〜R7（4年度）"
+    },
+    {
       "name": "那覇市",
       "code": "472018",
       "years": 4,
@@ -6217,6 +6253,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "錦町",
       "code": "435015",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "苓北町",
+      "code": "435317",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },
