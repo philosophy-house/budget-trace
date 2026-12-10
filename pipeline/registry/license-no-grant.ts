@@ -360,6 +360,8 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "八丈町", license: "Copyright © Hachijo Town. All rights reserved." },
   //   信濃町は「私的に利用する場合を除き、一般に著作権者の許諾が必要」で、許諾の語彙（を得て…必要）にも「無断」にも当たらず unverified に落ちる
   { who: "信濃町", license: "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。" },
+  // 第180巡（2026-12-10・docs/data-sources.md §13-198）: 真室川町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "真室川町", license: "Copyright (c) 2024 Mamurogawa town. All Rights Reserved." },
   // 第182巡（2026-12-10・docs/data-sources.md §13-200）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   //   （津和野町の「個人情報について」に著作権の語は無い。高取町はサイトマップ158リンクにサイトポリシー・著作権の項目が無い）
   { who: "津和野町", license: "Copyright (c) 2026 TSUWANO TOWN. All Rights Reserved." },

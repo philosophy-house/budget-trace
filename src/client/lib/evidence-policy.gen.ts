@@ -61747,6 +61747,120 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
     "target": "file"
   },
+  "/sources/mamurogawa-yosan-gaiyo-r8/R8yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/R8yosangaiyo.pdf",
+    "license": "Copyright (c) 2024 Mamurogawa town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mamurogawa-yosan-gaiyo-r7/R7yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/R7yosangaiyo.pdf",
+    "license": "Copyright (c) 2024 Mamurogawa town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mamurogawa-yosan-gaiyo-r6/R06outline.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/R06outline.pdf",
+    "license": "Copyright (c) 2024 Mamurogawa town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mamurogawa-yosan-gaiyo-r5/5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/5.pdf",
+    "license": "Copyright (c) 2024 Mamurogawa town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mamurogawa-yosan-gaiyo-r4/1_61639280.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/1_61639280.pdf",
+    "license": "Copyright (c) 2024 Mamurogawa town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mamurogawa-yosan-gaiyo-r3/3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/3.pdf",
+    "license": "Copyright (c) 2024 Mamurogawa town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mamurogawa-yosan-gaiyo-r2/R2yosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/R2yosangaiyou.pdf",
+    "license": "Copyright (c) 2024 Mamurogawa town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/iide-tosho-gaiyou-r8/R8tousyogaiyou.pdf.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.iide.yamagata.jp/013/R8tousyogaiyou.pdf.pdf",
+    "license": "飯豊町ホームページに掲載されている個々の情報(文章、写真、イラストなど)は、原則として飯豊町に帰属し、著作権の対象となっています。(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、飯豊町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/iide-tosho-gaiyou-r7/R7tousyogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.iide.yamagata.jp/013/R7tousyogaiyou.pdf",
+    "license": "飯豊町ホームページに掲載されている個々の情報(文章、写真、イラストなど)は、原則として飯豊町に帰属し、著作権の対象となっています。(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、飯豊町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/iide-tosho-gaiyou-r6/R6tousyogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.iide.yamagata.jp/013/R6tousyogaiyou.pdf",
+    "license": "飯豊町ホームページに掲載されている個々の情報(文章、写真、イラストなど)は、原則として飯豊町に帰属し、著作権の対象となっています。(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、飯豊町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/iide-tosho-gaiyou-r5/R5tousyogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.iide.yamagata.jp/013/R5tousyogaiyou.pdf",
+    "license": "飯豊町ホームページに掲載されている個々の情報(文章、写真、イラストなど)は、原則として飯豊町に帰属し、著作権の対象となっています。(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、飯豊町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/iide-tosho-gaiyou-r4/R4yosanzenkaikei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.iide.yamagata.jp/013/R4yosanzenkaikei.pdf",
+    "license": "飯豊町ホームページに掲載されている個々の情報(文章、写真、イラストなど)は、原則として飯豊町に帰属し、著作権の対象となっています。(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、飯豊町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/iide-tosho-gaiyou-r3/r3toshoyosangaiyover3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.iide.yamagata.jp/013/r3toshoyosangaiyover3.pdf",
+    "license": "飯豊町ホームページに掲載されている個々の情報(文章、写真、イラストなど)は、原則として飯豊町に帰属し、著作権の対象となっています。(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、飯豊町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/iide-tosho-gaiyou-r2/R02_yosannaiji.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.iide.yamagata.jp/013/R02_yosannaiji.pdf",
+    "license": "飯豊町ホームページに掲載されている個々の情報(文章、写真、イラストなど)は、原則として飯豊町に帰属し、著作権の対象となっています。(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、飯豊町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/shimonita-yosansho-r8/01_R08_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimonita.lg.jp/soumu/m03/m11/m01/20211025151503.html",
+    "license": "下仁田町ホームページに掲載されている個々の情報（文字、写真、イラストなど）の著作権は、原則として下仁田町にあります（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、著作権法上認められている場合を除き、当サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/shimonita-yosansho-r7/01_R07_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimonita.lg.jp/soumu/m03/m11/m01/20211025151503.html",
+    "license": "下仁田町ホームページに掲載されている個々の情報（文字、写真、イラストなど）の著作権は、原則として下仁田町にあります（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、著作権法上認められている場合を除き、当サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/shimonita-yosansho-r6/R06_01_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimonita.lg.jp/soumu/m03/m11/m01/20211025151503.html",
+    "license": "下仁田町ホームページに掲載されている個々の情報（文字、写真、イラストなど）の著作権は、原則として下仁田町にあります（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、著作権法上認められている場合を除き、当サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/shimonita-yosansho-r4/R04_01_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimonita.lg.jp/soumu/m03/m11/m01/20211025151503.html",
+    "license": "下仁田町ホームページに掲載されている個々の情報（文字、写真、イラストなど）の著作権は、原則として下仁田町にあります（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、著作権法上認められている場合を除き、当サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/shimonita-yosansho-r3/R03_01_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimonita.lg.jp/soumu/m03/m11/m01/20211025151503.html",
+    "license": "下仁田町ホームページに掲載されている個々の情報（文字、写真、イラストなど）の著作権は、原則として下仁田町にあります（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、著作権法上認められている場合を除き、当サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売等を行うことは禁止します。",
+    "target": "page"
+  },
   "/sources/shirakawa-gifu-yosansho-r8/r8_yosansho.pdf": {
     "mode": "origin",
     "href": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/876/r8_yosansho.pdf",

@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1209,
+  "budgetCount": 1212,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8001,
-  "fileCount": 10720,
+  "sourceCount": 8020,
+  "fileCount": 10739,
   "archivedCount": 5303,
   "licenseOpen": 162,
-  "licensePermission": 7742,
+  "licensePermission": 7761,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1159,6 +1159,18 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "新庄市",
       "code": "062057",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "真室川町",
+      "code": "063649",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "飯豊町",
+      "code": "064033",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -5187,6 +5199,12 @@ export const ROADMAP_PROGRESS = {
       "code": "092118",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "下仁田町",
+      "code": "103829",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
     },
     {
       "name": "大泉町",
