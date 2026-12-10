@@ -309,4 +309,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "小鹿野町", license: "Copyright(C) 2009-2026 OGANO Town All Rights Reserved." },
   //   塩谷町は「このサイトについて」の著作権が帰属だけで、利用を認める述語が無い
   { who: "塩谷町", license: "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。" },
+  // 第154巡（2026-12-10・docs/data-sources.md §13-172）: 著作権・利用条件の条項がサイトに無く、フッターだけ（「このサイトについて」はリンクとアプリの2項目）
+  { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
+  //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
+  { who: "芦別市", license: "Copyright © Ashibetsu City 2018 All Rights Reserved." },
+  // 第159巡（2026-12-10・docs/data-sources.md §13-177）: 朝日町（三重県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ。
+  //   オープンデータ規約は「本規約は、掲載データにおいてのみ適用されます。」で、掲載データ6件に予算・財政は無い ⇒ 要許可へ倒す
+  { who: "朝日町（三重県）", license: "Copyright © Asahi Town. All Rights Reserved." },
 ];
