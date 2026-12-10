@@ -76684,9 +76684,9 @@ export const SOURCES: SourceEntry[] = [
   //     「…助成交」で切れたまま Σ 差0 で通る。
   //   前年度列は当初（R8/R7・R7/R6・R6/R5 の全36款一致。R5 の前年度列は R4「一般会計の予算額」の R4 列と一致）。
   //   R5 は骨格予算（「予算の概要」ページ「町長選挙の年のため、令和5年度当初予算は骨格予算として計上しています。」）⇒ R6 に prevNote・skeleton-budgets.ts。
-  //   R4〜R2 は予算書がウェブに無く、1ページの横並び表（款番号なし。長い款名は上段・下段の2行に割れ、その間に金額だけの行が挟まる3行組）だけ ⇒ 歳入が既存パーサで読めず未収録（unrecordable.ts）。
+  //   R4〜R2 は予算書がウェブに無く、1ページの「一般会計の予算額」だけ ⇒ 次のエントリ（shintotsukawa-ippan-yosangaku-*）。
   // ライセンス: 「許可なく複製、転用などをすることは法律で禁止」⇒ 語彙で要許可。オープンデータ（CC BY 4.0）は道のポータルの3件だけで及ばない。
-  //   リンク「当サイトへのリンクは、原則として自由です。リンク設定をする場合は、トップページ（…）にリンクするようお願いします。」（/hotnews/detail/00000409.html）
+  //   リンク「新十津川町ホームページ（以下「当サイト」という。）へのリンクは、原則として自由です。リンク設定をする場合は、トップページ（…）にリンクするようお願いします。」（/hotnews/detail/00000409.html）
   //   ＝「原則として」が「自由」に掛かり、トップページは依頼形 ⇒ §13-4「東大阪と福山の読み分け」の福山型（由利本荘・那須塩原と同じ字面）で noDeepLink は立てない。
   ...([
     ["R8", "08yosansho.pdf"],
@@ -76711,6 +76711,35 @@ export const SOURCES: SourceEntry[] = [
       kanNameContinuesAcrossBlank: true,
       ...(fy === "R6" ? {
         prevNote: "前年度（令和5年度）の当初予算は、町長選挙の年のため骨格予算として計上されています（町の「予算の概要」）。前年度額はその骨格予算の当初額で、選挙後の補正を含みません。",
+      } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 新十津川町 R4〜R2。予算書がウェブに無い（04/03/02yosansho.pdf は 404）ので、「予算の概要」ページの「一般会計の予算額」（02_0Nippanyosan.pdf）。
+  //   A3 横1枚（1295×916pt）で左が歳入・右が歳出の横並び、千円、款番号なし。R3・R2 は年度ページから外れているが同じ URL で現存（Wayback 20220319 にもある）。
+  //   ⚠ 長い款名（株式等譲渡所得割交付金・国有提供施設等所在市町村助成交付金・交通安全対策特別交付金）は上段・下段の2行に割れ、その間に金額だけの行が挟まる3行組。
+  //     `kanNoNumbers` が無いと金額だけの行の小さい当年度額（700・300・800）を款番号と読み、款名が次の款に連結して3款が欠ける（Σ で止まる）。
+  //     2巡目のレビューで `kanNoNumbers`（恵那 R8・#404）で3年度とも読めると分かった（当初は「パーサ改修が要る」として見送っていた）。
+  //   歳入22款（R2 は廃止款 自動車取得税交付金 0／10,000 を含む23款）・歳出14款。前年度列は当初（R4↔R3・R3↔R2 の鎖が一致、R5 予算書の前年度列＝R4）。
+  //   R2 の前年度（R1）は町長選挙の年で「義務的・継続的な事業を中心に計上」した当初予算 ⇒ R2 に prevNote・skeleton-budgets.ts に R1。
+  ...(["R4", "R3", "R2"] as const).map((fy) => ({
+    id: `shintotsukawa-ippan-yosangaku-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 新十津川町一般会計歳入歳出予算額`,
+    publisher: "新十津川町",
+    url: `https://www.town.shintotsukawa.lg.jp/hotnews/files/00000500/00000599/02_0${fy.slice(1)}ippanyosan.pdf`,
+    landingPage: "https://www.town.shintotsukawa.lg.jp/hotnews/detail/00000599.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "新十津川町（一般会計・団体コード014320）",
+    license: SHINTOTSUKAWA_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 1, expenditurePage: 1,
+      revenueHeading: "歳 入", expenditureHeading: "歳 出",
+      revenueCropX: { from: 0, to: 660 }, expenditureCropX: { from: 660, to: 1300 },
+      kanNoless: true, kanNoNumbers: true,
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      ...(fy === "R2" ? {
+        prevNote: "前年度（令和元年度）の当初予算は、町長選挙の年のため義務的・継続的な事業を中心に計上されています（町の「まちづくり読本 令和元年度予算版」）。前年度額はその当初額で、町長の政策的な事業を加えた6月補正を含みません。",
       } : {}),
     },
   } satisfies SourceEntry)),

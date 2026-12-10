@@ -5225,7 +5225,7 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     })),
     // ---- 第173巡ここまで ----
     // 第179巡（§13-197）。鷹栖町は財政運営の状況（下半期版）の当初予算の状況、羽幌町・八峰町は予算の概要・説明資料、
-    //   新十津川町は予算書の総括（R4〜R2 は1ページ表で読めず unrecordable.ts）、夕張市は各会計当初予算概要（R8 は予算編成説明資料）。
+    //   新十津川町は予算書の総括（R4〜R2 は1ページの「一般会計の予算額」）、夕張市は各会計当初予算概要（R8 は予算編成説明資料）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `takasu-zaisei-unei-${fy}`, muniCode: "014524", muniName: "鷹栖町", prefName: "北海道", isPref: false,
     })),
@@ -5234,6 +5234,9 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     })),
     ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
       srcId: `shintotsukawa-yosansho-${fy}`, muniCode: "014320", muniName: "新十津川町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shintotsukawa-ippan-yosangaku-${fy}`, muniCode: "014320", muniName: "新十津川町", prefName: "北海道", isPref: false,
     })),
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `yubari-yosan-gaiyou-${fy}`, muniCode: "012092", muniName: "夕張市", prefName: "北海道", isPref: false,
