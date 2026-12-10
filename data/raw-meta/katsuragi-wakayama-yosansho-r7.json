@@ -1,0 +1,12 @@
+{
+  "sourceId": "katsuragi-wakayama-yosansho-r7",
+  "files": [
+    {
+      "filename": "yosannsho.pdf",
+      "sha256": "ce04036e5d81b126f7c08212e92b378eb583bc449636d70dd0bc088deb1f089e",
+      "bytes": 2168673,
+      "fetchedAt": "2026-12-10T10:15:11.774Z",
+      "fetchedFrom": "https://www.town.katsuragi.wakayama.jp/050/060/files/yosannsho.pdf"
+    }
+  ]
+}
