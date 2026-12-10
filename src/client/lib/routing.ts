@@ -662,6 +662,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "024422": "gonohe",
   "024457": "nanbu-aomori", // ⚠ 山梨県南部町 193666・鳥取県南部町 313891 とは別団体
   "033014": "shizukuishi",
+  // 第155巡（2026-12-10・§13-173）
+  "043419": "marumori",
+  "034614": "otsuchi",
+  "046060": "minamisanriku",
+  "054631": "ugo",
+  "035246": "ichinohe", // ⚠ 七戸町 024023 は "shichinohe"
+  "044016": "matsushima", // ⚠ 東松島市 042145 は "higashimatsushima"
   // 第132巡（2026-12-03・§13-150）
   "113468": "kawajima", // 埼玉県川島町
   "064289": "shonai", // 山形県庄内町
@@ -728,6 +735,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "464929": "kimotsuki",
   "063827": "kawanishi-yamagata", // ⚠ 兵庫県川西市 282171 が "kawanishi"
   "073687": "minamiaizu",
+  "204030": "takamori-nagano", // ⚠ 熊本県高森町 434281 とは別団体
+  "204021": "matsukawa-nagano", // ⚠ 北安曇郡松川村 204820 とは別団体
+  "205419": "obuse",
+  "205907": "iizuna",
+  "172057": "suzu",
+  "243434": "asahi-mie", // ⚠ 千葉県旭市 122157 が "asahi"。富山県・山形県にも朝日町がある
+  "244724": "minamiise",
+  "253847": "ryuoh",
+  "264075": "kyotamba",
   "473146": "kin",
   "434477": "yamato-kumamoto", // ⚠ 神奈川県大和市 142131 が "yamato"
   "465054": "yakushima",

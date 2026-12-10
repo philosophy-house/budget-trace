@@ -1,0 +1,12 @@
+{
+  "sourceId": "asahi-mie-yosansho-r5",
+  "files": [
+    {
+      "filename": "R5ippan-tousyo.pdf",
+      "sha256": "94cbb537184a7cebf436e94ca1652da86e461bb2bad7b9fd4fc266f70217f61a",
+      "bytes": 2267127,
+      "fetchedAt": "2026-12-10T11:47:44.340Z",
+      "fetchedFrom": "https://www2.town.asahi.mie.jp/www/contents/1680220599438/simple/R5ippan-tousyo.pdf"
+    }
+  ]
+}
