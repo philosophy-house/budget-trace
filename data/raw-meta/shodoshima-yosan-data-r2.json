@@ -1,0 +1,12 @@
+{
+  "sourceId": "shodoshima-yosan-data-r2",
+  "files": [
+    {
+      "filename": "R02yosanshiryo.pdf",
+      "sha256": "a8308b4778f801fdc2e32a1e60437ad65f64b3aef3ce5d5e190bf25b0e869bc1",
+      "bytes": 330866,
+      "fetchedAt": "2026-12-10T11:43:25.394Z",
+      "fetchedFrom": "https://www.town.shodoshima.lg.jp/material/files/group/6/R02yosanshiryo.pdf"
+    }
+  ]
+}
