@@ -62406,5 +62406,209 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.miyazaki-misato.lg.jp/gikai/kiji003851/index.html",
     "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は美郷町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
     "target": "page"
+  },
+  "/sources/tomika-yosansho-r8/__8_______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tomika.gifu.jp/fs/3/3/2/3/2/6/_/__8_______________.pdf",
+    "license": "Copyright © TOMIKA TOWN All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tomika-yosansho-r7/__7_______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tomika.gifu.jp/fs/3/2/1/0/4/6/_/__7_______________.pdf",
+    "license": "Copyright © TOMIKA TOWN All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tomika-yosansho-r6/__6_______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tomika.gifu.jp/fs/3/2/1/0/4/5/_/__6_______________.pdf",
+    "license": "Copyright © TOMIKA TOWN All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tomika-yosansho-r5/__5_______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tomika.gifu.jp/fs/3/2/1/0/4/4/_/__5_______________.pdf",
+    "license": "Copyright © TOMIKA TOWN All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tomika-yosansho-r4/__4_______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tomika.gifu.jp/fs/3/2/1/0/4/3/_/__4_______________.pdf",
+    "license": "Copyright © TOMIKA TOWN All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tomika-yosansho-r3/__3_______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tomika.gifu.jp/fs/3/2/1/0/4/2/_/__3_______________.pdf",
+    "license": "Copyright © TOMIKA TOWN All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tomika-yosansho-r2/__2_______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tomika.gifu.jp/fs/3/2/1/0/4/1/_/__2_______________.pdf",
+    "license": "Copyright © TOMIKA TOWN All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/yoshino-yosansho-r8/R08_ippan_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshino.nara.jp/material/files/group/8/R08_ippan_tousyo.pdf",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/yoshino-yosansho-r7/R07_ipan_tosyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshino.nara.jp/material/files/group/2/R07_ipan_tosyo.pdf",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/yoshino-yosansho-r6/R06_ipan_tosyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshino.nara.jp/material/files/group/2/R06_ipan_tosyo.pdf",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/yoshino-yosansho-r5/f8e35273b220e48e9b37cced67295a1b15e80882.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshino.nara.jp/material/files/group/2/f8e35273b220e48e9b37cced67295a1b15e80882.pdf",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/yoshino-yosansho-r4/R04_ipan_tosyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshino.nara.jp/material/files/group/2/R04_ipan_tosyo.pdf",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/yoshino-yosansho-r3/R03_ipan_tosyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshino.nara.jp/material/files/group/2/R03_ipan_tosyo.pdf",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/yoshino-yosansho-r2/R02_ipan_tosyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshino.nara.jp/material/files/group/2/R02_ipan_tosyo.pdf",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/takagi-yosansho-r8/R8tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.takagi.lg.jp/doc/2026032300015/file_contents/R8tousyo.pdf",
+    "license": "このホームページの内容の全部又は一部については、私的使用又は引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。当サイトの内容の全部又は一部について、喬木村に無断で改変を行うことはできません。",
+    "target": "file"
+  },
+  "/sources/takagi-yosansho-r7/R7tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.takagi.lg.jp/doc/2025032400022/file_contents/R7tousyo.pdf",
+    "license": "このホームページの内容の全部又は一部については、私的使用又は引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。当サイトの内容の全部又は一部について、喬木村に無断で改変を行うことはできません。",
+    "target": "file"
+  },
+  "/sources/takagi-yosansho-r6/R6tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.takagi.lg.jp/doc/2024032100017/file_contents/R6tousyo.pdf",
+    "license": "このホームページの内容の全部又は一部については、私的使用又は引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。当サイトの内容の全部又は一部について、喬木村に無断で改変を行うことはできません。",
+    "target": "file"
+  },
+  "/sources/takagi-yosansho-r5/R5yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.takagi.lg.jp/doc/2023032300090/file_contents/R5yosansyo.pdf",
+    "license": "このホームページの内容の全部又は一部については、私的使用又は引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。当サイトの内容の全部又は一部について、喬木村に無断で改変を行うことはできません。",
+    "target": "file"
+  },
+  "/sources/takagi-yosansho-r4/2022102500026_docs_2022033100029_files_R4tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.takagi.lg.jp/doc/2022102500026/file_contents/2022102500026_docs_2022033100029_files_R4tousyo.pdf",
+    "license": "このホームページの内容の全部又は一部については、私的使用又は引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。当サイトの内容の全部又は一部について、喬木村に無断で改変を行うことはできません。",
+    "target": "file"
+  },
+  "/sources/onagawa-yosansho-r8/05_19_02_r08yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.onagawa.miyagi.jp/pdf/zaisei/05_19_02_r08yosansyo.pdf",
+    "license": "女川町ホームページは利用目的を問わず自由に閲覧していただくことが可能ですが、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/onagawa-yosansho-r7/05_19_02_r07yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.onagawa.miyagi.jp/pdf/zaisei/05_19_02_r07yosansyo.pdf",
+    "license": "女川町ホームページは利用目的を問わず自由に閲覧していただくことが可能ですが、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/onagawa-yosansho-r6/05_19_02_r06yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.onagawa.miyagi.jp/pdf/zaisei/05_19_02_r06yosansyo.pdf",
+    "license": "女川町ホームページは利用目的を問わず自由に閲覧していただくことが可能ですが、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/misasa-yosan-setsumei-r8/67411.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misasa.tottori.jp/files/67411.pdf",
+    "license": "Copyright © 2016 三朝町役場. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/misasa-yosan-setsumei-r7/63894.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misasa.tottori.jp/files/63894.pdf",
+    "license": "Copyright © 2016 三朝町役場. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/misasa-yosan-setsumei-r6/59560.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misasa.tottori.jp/files/59560.pdf",
+    "license": "Copyright © 2016 三朝町役場. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/misasa-yosan-setsumei-r5/55381.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misasa.tottori.jp/files/55381.pdf",
+    "license": "Copyright © 2016 三朝町役場. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/misasa-yosan-setsumei-r4/51721.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misasa.tottori.jp/files/51721.pdf",
+    "license": "Copyright © 2016 三朝町役場. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r8/10133_18627_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/life/10133_18627_misc.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r7/7594_14406_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/life/7594_14406_misc.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r6/7606_14412_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/life/7606_14412_misc.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r5/1191.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/1191.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r4/1217.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/1217.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r3/1253.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/1253.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r2/6531b3c8b450ab8006c0546acb38d488913a1676.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240703194642id_/https://www.town.takamori.kumamoto.jp/chosha/somu/upload/6531b3c8b450ab8006c0546acb38d488913a1676.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
   }
 };
