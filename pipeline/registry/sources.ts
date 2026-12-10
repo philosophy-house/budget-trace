@@ -76464,6 +76464,168 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第154巡ここまで ----
+  // ---- 第170巡（2026-12-10・docs/data-sources.md §13-188） ----
+  // 塙町（福島県東白川郡・団体コード 074837 ＝ 総務省 R6.json から実引き）。千円。
+  //   「塙町一般会計予算説明書」の歳入歳出予算事項別明細書「１ 総括」。物理 p.4（歳入・印字-1-）・p.5（歳出・印字-2-）は R8〜R4 で共通。
+  //   歳入21款（R4 は廃款「22 自動車取得税交付金 0 / 1」を含め22）・歳出14款。予算書（_doc_40_2 等）は第1表 款項だけで前年度列が無いので使わない。
+  //   ⚠ 歳出の列見出し（財源内訳）の「一般財源」の行が款1 の頭に付く（「一般財源議会費」が Σ差0 のまま通る）⇒ expenditureHeaderExtra。
+  //   ⚠ R4 だけ表題「歳入歳出予算事項別明細書」が「１ 総括」より前の行にあり、款1 が「歳入歳出予算事項別明細書町税」になる ⇒ revenueHeaderExtra。
+  //   前年度列は当初（R5↔R4 … R8↔R7 の4区間で全款一致。R4 の前年度合計 6,585,888 は R3「当初予算の概要」の一般会計 6,585,888 と一致）。「骨格」は0件。「修正」は委託料名だけ。
+  //   R3・R2 は予算書・説明書が掲載されておらず「当初予算の概要」の10年推移表だけ（別様式）⇒ unrecordable.ts。
+  // ライセンス: 「このサイトについて」（page000244・確認日 2026-12-10）⇒ 語彙（無断）で要許可。
+  //   オープンデータ利用規約（CC BY-SA）は「オープンデータ」の表記があるページに限ると明記し、予算の公表ページに表記は無い ⇒ 本資料に及ばない。
+  //   リンク利用規約（page000243）「他のサイトから町ホームページへのリンクは原則自由とする。」⇒ noDeepLink は立てない。
+  ...([
+    ["R8", "1773722168_doc_40_3"],
+    ["R7", "1742368852_doc_40_0"],
+    ["R6", "1710475728_doc_40_3"],
+    ["R5", "1678878067_doc_40_1"],
+    ["R4", "1652145240_doc_59_1"],
+  ] as const).map(([fy, doc]) => ({
+    id: `hanawa-yosan-setsumei-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 塙町一般会計予算説明書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "塙町",
+    url: `https://www.town.hanawa.fukushima.jp/data/doc/${doc}.pdf`,
+    landingPage: "https://www.town.hanawa.fukushima.jp/page/page001693.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "塙町（一般会計・団体コード074837）",
+    license: "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 4, expenditurePage: 5,
+      revenueHeading: "総括", expenditureHeading: "その他",
+      revenueHeaderExtra: "^歳入歳出予算事項別明細書$",
+      expenditureHeaderExtra: "^一般財源$",
+    },
+  } satisfies SourceEntry)),
+  // 五霞町（茨城県猿島郡・団体コード 085421 ＝ 総務省 R6.json から実引き）。一般会計予算書「歳入歳出予算事項別明細書 １ 総括」。千円。
+  //   歳入（印字8）と歳出（印字9）が別ページ。物理 p.11/12（R8〜R5）・p.14/15（R4・R3）。歳入21款・歳出13款。
+  //   ⚠ HeaderExtra が無いと歳入款1 が「歳入歳出予算事項別明細書町税」、歳出款1 が「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る。
+  //   ⚠ R5 のページは doc_44_0 が「予算の概要」、doc_44_1 が「予算書」（R6 と並びが逆）。年度ページのディレクトリ名にも規則が無い。
+  //   前年度列は当初（R8→R2 の6組で全款一致。R2 の前年度 4,870,000 は R1 予算書第1条の総額と一致）。
+  //   R5 は骨格予算（R5 予算の概要 p.1「本年4月に町長選挙を控えていることから当初予算については骨格予算として編成することとし」）⇒ skeleton-budgets.ts。
+  //     R6 の前年度列 5,430,000 は R5 の骨格予算の当初額（肉付け補正の前）⇒ R6 に prevNote。
+  //   R8 は原案可決（議会だより「議案第24号から議案第30号まで、すべての会計を原案のとおり可決」）。
+  //   ⚠ R2 は予算書の歳出総括（p.15）にテキスト層が無い（DocuWorks で作り直した PDF）⇒ 同年度の「予算案の概要」p.11（表－１）・p.14（表－４ 目的別歳出の状況）を使う。
+  //     歳出は款番号の無い様式で kanNoless。歳入に番号なしの廃款「自動車取得税交付金」0 / 11,027。
+  // ライセンス: 著作権・利用規約・リンクのページがサイトに無く、フッター「© GOKA TOWN.」だけ（確認日 2026-12-10）⇒ license-no-grant.ts（芦別・河内町と同型）。
+  //   アプリの利用規約は「ごかりんクラブアプリ」に限るので本資料に及ばない。リンクの条項も無い ⇒ noDeepLink は立てない。
+  ...([
+    ["R8", "1772430653_doc_9_0", 11, "reiwa8nendoyosansyo/page006361.html"],
+    ["R7", "1742358685_doc_9_0", 11, "reiwa7yosansyo/page005911.html"],
+    ["R6", "1710740443_doc_44_0", 11, "yosansyo/page005519.html"],
+    ["R5", "1678774445_doc_44_1", 11, "yosansyor5/page004980.html"],
+    ["R4", "1647234187_doc_44_0", 14, "yosansyor4/page004542.html"],
+    ["R3", "1616028696_doc_45_0", 14, "yosansyor3/page003909.html"],
+  ] as const).map(([fy, doc, rp, landing]) => ({
+    id: `goka-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 五霞町予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "五霞町",
+    url: `https://www.town.goka.lg.jp/data/doc/${doc}.pdf`,
+    landingPage: `https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/zaisei/sosannsyo/${landing}`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "五霞町（一般会計・団体コード085421）",
+    license: "© GOKA TOWN.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "総括", expenditureHeading: "歳出",
+      revenueHeaderExtra: "事項別明細書", expenditureHeaderExtra: "一般財源|国県支出金",
+      ...(fy === "R5"
+        ? { prevNote: "本年度（令和5年度）の当初予算は骨格予算です（町の「令和5年度予算の概要」の「本年4月に町長選挙を控えていることから当初予算については骨格予算として編成することとし」）。前年当初比は、この骨格予算と前年度の当初予算との比較です。" }
+        : fy === "R6"
+        ? { prevNote: "前年度（令和5年度）の当初予算は骨格予算です。前年度額はその骨格予算の当初額で、その後の補正を含みません（町の「令和5年度予算の概要」の「当初予算については骨格予算として編成することとし」）。" }
+        : {}),
+    },
+  } satisfies SourceEntry)),
+  {
+    id: "goka-yosan-gaiyou-r2",
+    title: "令和2年度 五霞町予算案の概要（表－１ 歳入科目別予算額の状況・表－４ 目的別歳出の状況）",
+    publisher: "五霞町",
+    url: "https://www.town.goka.lg.jp/data/doc/1746752000_doc_9_0.pdf",
+    landingPage: "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/zaisei/sosannsyo/yosansyor2/page006004.html",
+    kind: "pdf" as const,
+    fiscalYear: "R2",
+    scope: "五霞町（一般会計・団体コード085421）",
+    license: "© GOKA TOWN.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 11, expenditurePage: 14,
+      revenueHeading: "表－１", expenditureHeading: "表－４",
+      expenditureHeaderExtra: "目的別歳出の状況",
+      kanNoless: true,
+    },
+  } satisfies SourceEntry,
+  // 河内町（茨城県稲敷郡・団体コード 084476 ＝ 総務省 R6.json から実引き。大阪の河内長野市とは別）。予算書（一般会計＋特別会計の合冊）の「歳入歳出予算事項別明細書 １総括」。千円。
+  //   歳入は2ページにまたがり（款22 町債と歳入合計が次ページ）、歳出は財源内訳つきで1ページ。歳入22款・歳出11款（款5 労働費は全年度で欠番＝原典どおり）。
+  //   R8・R7 は物理 p.14〜15／p.16、R6・R5 は p.15〜16／p.17、R4・R3 は p.13〜14／p.15。ファイル名に規則なし（R4 は `_2` が予算書）。
+  //   ⚠ HeaderExtra が無いと歳入款1 が「歳入歳出予算事項別明細書総括町税」、歳出款1 が「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る。
+  //   前年度列は当初（予算概要の別表に「令和７年度当初予算」と明記。R8/R7 … R4/R3 の5組で全款一致）。「骨格」「肉付」は0件。R8 は 3/13 に原案可決。
+  //   R2・R1 は予算書・予算概要ともスキャン画像 ⇒ unrecordable.ts。
+  // ライセンス: 著作権・免責・リンクのページが無く、フッター「©KAWACHI TOWN.」だけ（確認日 2026-12-10）⇒ license-no-grant.ts（牛久・川棚と同型）。
+  //   オープンデータ（CC・1件＝指定文化財一覧・行財政は0件）は本資料に及ばない。リンクの条項も無い ⇒ noDeepLink は立てない。
+  ...([
+    ["R8", "1773627961_doc_22_0", "page003077", 14],
+    ["R7", "1742282303_doc_22_0", "page002626", 14],
+    ["R6", "1710476107_doc_22_0", "page002183", 15],
+    ["R5", "1678945429_doc_22_0", "page001893", 15],
+    ["R4", "1647412703_doc_22_2", "page001615", 13],
+    ["R3", "1615524172_doc_22_0", "page001315", 13],
+  ] as const).map(([fy, file, landing, rp]) => ({
+    id: `kawachi-ibaraki-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 河内町予算書（一般会計 歳入歳出予算事項別明細書 総括）`,
+    publisher: "河内町",
+    url: `https://www.town.ibaraki-kawachi.lg.jp/data/doc/${file}.pdf`,
+    landingPage: `https://www.town.ibaraki-kawachi.lg.jp/page/${landing}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "河内町（一般会計・団体コード084476）",
+    license: "©KAWACHI TOWN.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: rp, to: rp + 1 }, expenditurePage: rp + 2,
+      revenueHeading: "総括", expenditureHeading: "歳出",
+      revenueHeaderExtra: "歳入歳出予算事項別明細書|総括",
+      expenditureHeaderExtra: "一般財源|国県支出金地方債",
+    },
+  } satisfies SourceEntry)),
+  // 大多喜町（千葉県夷隅郡・団体コード 124419 ＝ 総務省 R6.json から実引き）。予算書「歳入歳出予算事項別明細書 １.総括」。千円。
+  //   R8〜R2 の7冊とも物理 p.17（歳入）・p.19（歳出）。歳入22款（R2 は廃款「自動車取得税交付金」0 / 15,000 を含め23）、
+  //   歳出12款（R4 は「12 諸支出金」を含む13款、R5 は廃款「諸支出金」0 / 70,000 を含む13款）。
+  //   前年度列は当初（R3↔R2 … R8↔R7 の6区間で全款一致。R2 の前年度合計 4,994,000 は H31「当初予算」の「予算総額 ４９億９，４００万円」と一致）。
+  //   「骨格」は7冊とも0件。「修正」は委託料の名称（地図情報データ修正委託料 等）だけ。R8 は議案の版（2026-02-24 掲載）で、
+  //     議会の「8年3月会議結果」（/material/files/group/28/202604172.pdf）に議案第21号「令和８年度一般会計予算……歳入歳出予算の総額を68億1,700万円とするもの」可決（＝原案の総額）。
+  //   R3・R2 は一般会計だけの分冊（20210318-090705.pdf / 20200319-144449.pdf）もあるが、7年度をそろえるため全会計の予算書を使う。
+  //   H31・H30 は1枚ものの丸め表記（億・万円）だけで予算書は掲載されていない。
+  // ライセンス: サイトポリシー「著作権について」（/962.html・確認日 2026-12-10）⇒ 語彙（無断）で要許可。
+  //   リンク条項「大多喜町ホームページ(https://www.town.otaki.chiba.jp/)には自由にリンクしていただけます。」⇒ noDeepLink なし。
+  ...([
+    ["R8", "202602241347", "2741"],
+    ["R7", "2025031902", "2307"],
+    ["R6", "202403272", "1687"],
+    ["R5", "20230315-135331", "1404"],
+    ["R4", "20220317-094007", "1395"],
+    ["R3", "20210318-090642", "1383"],
+    ["R2", "20200319-144231", "1378"],
+  ] as const).map(([fy, file, page]) => ({
+    id: `otaki-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 大多喜町予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "大多喜町",
+    url: `https://www.town.otaki.chiba.jp/material/files/group/6/${file}.pdf`,
+    landingPage: `https://www.town.otaki.chiba.jp/gyousei/zaisei_seisaku/3/2/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "大多喜町（一般会計・団体コード124419）",
+    license: "大多喜町ホームページに掲載されている文章、画像等の著作権は、大多喜町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 17, expenditurePage: 19,
+      revenueHeading: "(歳入)", expenditureHeading: "(歳出)",
+    },
+  } satisfies SourceEntry)),
+  // ---- 第170巡ここまで ----
   // ==== 第173巡（2026-12-10・docs/data-sources.md §13-191）====
   // 添田町（福岡県田川郡・団体コード406023 ＝ 総務省 R6.json から実引き）。財政課「一般会計予算書」の
   //   「歳入歳出予算事項別明細書 １．総括」（千円）。歳入21款・歳出13款（歳出款6は原典どおり「農林業費」）。
