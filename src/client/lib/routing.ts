@@ -113,6 +113,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "284815": "kamigori",
   "353051": "suooshima",
   "304212": "nachikatsuura",
+  // 第167巡（2026-12-10・§13-185）
+  "284467": "kamikawa-hyogo", // ⚠ 埼玉県神川町 113832 が "kamikawa-saitama"
+  "406015": "kawara",
+  "403482": "hisayama",
+  "313904": "hoki",
+  "394289": "kuroshio",
+  "303925": "hidakagawa",
+  "273228": "nose",
+  "313891": "nanbu-tottori", // ⚠ 青森県南部町 024457 が "nanbu-aomori"
+  "384887": "kihoku", // ⚠ 三重県紀北町 245437 とは別団体
+  // ---- 第167巡ここまで ----
   // 第182巡（2026-12-10・§13-200）
   "254428": "kora",
   "293628": "miyake-nara", // ⚠ 東京都三宅村 133817 とは別団体（未収録）
@@ -653,6 +664,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "384020": "tobe",
   "432059": "minamata",
   "342157": "etajima",
+  // 第169巡（2026-12-10・§13-187）
+  "024414": "sannohe",
+  "014231": "nanporo",
+  "023621": "owani",
+  "016365": "shimizu-hokkaido", // ⚠ 静岡県清水町 223417 が "shimizu-shizuoka"
+  // ---- 第169巡ここまで ----
   // 第154巡（2026-12-10・§13-172）
   "015458": "shari",
   "024465": "hashikami",
@@ -878,7 +895,7 @@ const MUNI_SLUGS: Record<string, string> = {
   // ---- 第115巡ここまで ----
   // 第112巡（2026-11-26）
   "283827": "harima",
-  "223417": "shimizu-shizuoka", // ⚠ 北海道清水町 016365 とは別団体（北海道清水町は未収録）
+  "223417": "shimizu-shizuoka", // ⚠ 北海道清水町 016365（"shimizu-hokkaido"）とは別団体
   "212211": "kaizu", // ⚠ 大阪府貝塚市 272086 が "kaizuka"
   "293636": "tawaramoto",
   "202100": "komagane",
@@ -967,6 +984,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "343692": "kitahiroshima-hiroshima", // 北海道北広島市が kitahiroshima
   "074667": "yabuki",
   "016373": "memuro",
+  // 第164巡（2026-12-10・§13-182）
+  "043222": "murata", // 宮城県村田町
+  "014591": "biei",
+  "075221": "ono-fukushima", // ⚠ 兵庫県小野市 282189 が "ono-hyogo"
+  "023876": "nakadomari",
+  // 第164巡ここまで
   // 第161巡（2026-12-10・§13-179）
   "334235": "hayashima",
   "336661": "misaki-okayama", // ⚠ 大阪府岬町 273660 が "misaki"
