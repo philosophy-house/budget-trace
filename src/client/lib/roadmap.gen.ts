@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1049,
+  "budgetCount": 1050,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7182,
-  "fileCount": 9899,
-  "archivedCount": 5256,
+  "sourceCount": 7185,
+  "fileCount": 9902,
+  "archivedCount": 5258,
   "licenseOpen": 155,
-  "licensePermission": 6930,
+  "licensePermission": 6933,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -5349,6 +5349,12 @@ export const ROADMAP_PROGRESS = {
       "code": "043419",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "松島町",
+      "code": "044016",
+      "years": 3,
+      "range": "R4〜R8（3年度）"
     },
     {
       "name": "七ケ浜町",

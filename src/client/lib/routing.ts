@@ -635,6 +635,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "046060": "minamisanriku",
   "054631": "ugo",
   "035246": "ichinohe", // ⚠ 七戸町 024023 は "shichinohe"
+  "044016": "matsushima", // ⚠ 東松島市 042145 は "higashimatsushima"
   // 第132巡（2026-12-03・§13-150）
   "113468": "kawajima", // 埼玉県川島町
   "064289": "shonai", // 山形県庄内町

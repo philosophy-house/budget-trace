@@ -6041,5 +6041,32 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.minamisanriku.miyagi.jp/chosei/shisaku-keikaku/2/1/index.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
   },
+  {
+    // 松島町（044016）R7・R3・R2。R8・R5・R4 は各種会計予算説明書の総括で収録済み。R7（/uploaded/attachment/4904.pdf）は Illustrator で書き出した
+    //   ページ画像だけ（フォント0件）、R2（旧サイト 29636 の PDF・Wayback）は複合機のスキャン（CCITT）。
+    code: "044016", name: "松島町", dataset: "budget", fiscalYears: ["R7", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算説明書はページ全体が画像の PDF で、文字として読み取れない。",
+    url: "https://www.town.miyagi-matsushima.lg.jp/page/1719.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
+  {
+    // 松島町（044016）R3。旧サイト 31564 の PDF（Wayback 20220419130942・約14.8MB）は Microsoft Print To PDF 製で、フォント0件・画像0件・曲線の描画命令が約108万
+    //   ＝文字がアウトライン化されている（20251116 の捕捉は約5MB で途中で切れている）。
+    code: "044016", name: "松島町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算説明書は文字が図形として描かれていて、文字として読み取れない。",
+    url: "https://web.archive.org/web/2022/https://www.town.miyagi-matsushima.lg.jp/index.cfm/7,31564,77,236,html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
+  {
+    // 松島町（044016）R6。旧サイトの年度ページ（38772）の Wayback の写しはあるが、PDF 3本（20240319-103009 説明書・-103030 予算書・-102945 予算ナビ）は
+    //   CDX が0件。WARP には捕捉があるが館内限定公開。現行サイトの予算の一覧は R8・R7 だけ。
+    code: "044016", name: "松島町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["no-material"],
+    reason: "この年度の予算説明書は発行元のサイトから消えていて、ウェブで読める写しも見つからない。",
+    url: "https://www.town.miyagi-matsushima.lg.jp/life/6/28/105/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
   // ---- 第155巡ここまで ----
 ];
