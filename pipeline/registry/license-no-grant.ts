@@ -309,6 +309,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "白馬村", license: "2018 © Hakuba village." },
   { who: "川辺町", license: "Copyright © KAWABE TOWN All Rights Reserved." },
   { who: "輪之内町", license: "© 2020 WANOUCHI TOWN. ALL RIGHTS RESERVED." },
+  // 第172巡（2026-12-10・docs/data-sources.md §13-190）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  //   （美浜町の「著作権について」の本文は免責の文だけ。大台町・田尻町はサイトマップに著作権・利用規約・リンクのページが無い）
+  { who: "大台町", license: "Copyright (c) 2021 Odai Town. All Rights Reserved." },
+  { who: "美浜町（福井県）", license: "Copyright(C) Mihama Town. All rights reserved." },
+  { who: "田尻町", license: "Copyright (c) 2022 Tajiri Town. All Rights Reserved." },
   // 第168巡（2026-12-10・docs/data-sources.md §13-186）: 甲佐町は権利の所在だけで許諾の述語が無い（御嵩町と同じ文型）、
   //   今帰仁村は「許可無く…出来ません」が語彙（なく・できません）に当たらず unverified に落ちる、
   //   錦町（熊本県）・和水町・江北町・南阿蘇村は著作権・利用条件の条項がサイトに無くフッターだけ
