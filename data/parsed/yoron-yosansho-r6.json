@@ -1,0 +1,380 @@
+{
+  "docType": "budget-book",
+  "sourceId": "yoron-yosansho-r6",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T15:15:54.042Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R6",
+  "account": "一般会計",
+  "revenueTotal": 5131511,
+  "expenditureTotal": 5131511,
+  "prevRevenueTotal": 4879802,
+  "prevExpenditureTotal": 4879802,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 346026,
+      "prevAmount": 333024,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 37818,
+      "prevAmount": 30949,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 97,
+      "prevAmount": 166,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 942,
+      "prevAmount": 690,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1066,
+      "prevAmount": 956,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 7475,
+      "prevAmount": 6066,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 98936,
+      "prevAmount": 94559,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 1836,
+      "prevAmount": 2124,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 904,
+      "prevAmount": 928,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 2444169,
+      "prevAmount": 2344044,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 533,
+      "prevAmount": 692,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 31874,
+      "prevAmount": 28901,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 60189,
+      "prevAmount": 55939,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 473677,
+      "prevAmount": 409220,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 433117,
+      "prevAmount": 360301,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 11899,
+      "prevAmount": 11048,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 100000,
+      "prevAmount": 100000,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 441715,
+      "prevAmount": 438633,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 129037,
+      "prevAmount": 92161,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 510200,
+      "prevAmount": 569400,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 68208,
+      "prevAmount": 67010,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 638768,
+      "prevAmount": 621777,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1179425,
+      "prevAmount": 1094848,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 433172,
+      "prevAmount": 522537,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 474648,
+      "prevAmount": 534912,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 266424,
+      "prevAmount": 148675,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 649829,
+      "prevAmount": 454125,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 175847,
+      "prevAmount": 132155,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 485457,
+      "prevAmount": 534446,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 650509,
+      "prevAmount": 659139,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 108224,
+      "prevAmount": 108378,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 1000,
+      "prevAmount": 1800,
+      "locator": {
+        "file": "3_8128_752_up_712q68ci.pdf",
+        "page": 14
+      }
+    }
+  ]
+}

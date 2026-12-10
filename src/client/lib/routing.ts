@@ -733,6 +733,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "363014": "katsuura-tokushima", // ⚠ 千葉県勝浦市 122181 が "katsuura"・那智勝浦町 304212 が "nachikatsuura"
   "394017": "nakatosa",
   // ---- 第193巡ここまで ----
+  // 第194巡（2026-12-11・§13-212）
+  "465313": "amagi",
+  "434841": "tsunagi",
+  "465356": "yoron",
+  "433641": "gyokuto",
+  "465348": "china",
+  "454311": "misato-miyazaki", // ⚠ 三郷市 112372 が "misato"。秋田（misato-akita）・島根の美郷町、宮城・埼玉・熊本の美里町とは別団体
+  // ---- 第194巡ここまで ----
   // 第191巡（2026-12-11・§13-209）
   "203866": "nakagawa-nagano", // ⚠ 福岡県那珂川市 402311 が "nakagawa-fukuoka"、栃木県那珂川町 094111 が "nakagawa-tochigi"
   "123421": "kozaki", // 千葉県神崎町（佐賀県神埼市 412104 が "kanzaki"）
