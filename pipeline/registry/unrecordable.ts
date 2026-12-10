@@ -5439,7 +5439,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   （R3 予算書は141ページ中3文字、R2 予算書は ToUnicode の壊れた文字層）。
     code: "083097", name: "大洗町", dataset: "budget", fiscalYears: ["R3", "R2"],
     categories: ["scanned-image", "broken-text-layer"],
-    reason: "この年度は「当初予算の概要」が発行されておらず、予算書と当初予算資料は紙をスキャンした画像（令和2年度の予算書は一部の文字が化けている）。",
+    reason: "この年度の「当初予算の概要」はウェブに掲載されておらず、予算書と当初予算資料は紙をスキャンした画像（令和2年度の予算書は一部の文字が化けている）。",
     url: "https://www.town.oarai.lg.jp/chouseijouhou/machinozaisei/yosann/2756/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-163",
   },
@@ -5457,7 +5457,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   広報4月号の「町の予算」（R8〜R6 で確認）は上位8款と「その他」の万円単位のグラフで前年度額が無い。本会議録の提案理由は総額と前年度比だけ。
     code: "035076", name: "洋野町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "町のウェブサイトに令和の年度の予算書・予算の概要が掲載されていない。広報の「町の予算」は上位の款と「その他」を万円単位で示したグラフで、前年度の額が無い。",
+    reason: "町のウェブサイトに令和の年度の予算書・予算の概要が掲載されていない。確かめた年度（令和6〜8年度）の広報の「町の予算」は上位の款と「その他」を万円単位で示したグラフで、前年度の額が無い。",
     url: "https://www.town.hirono.iwate.jp/category/bunya/gyosei/zaisei/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-163",
   },
@@ -5476,7 +5476,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   円グラフだけで、万円単位・小さい款は「その他」・款ごとの前年度額なし。
     code: "233421", name: "豊山町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報の当初予算の特集は万円単位の円グラフで、小さい款を「その他」にまとめ、款ごとの前年度の額が無い。",
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。確かめた年度（令和7・8年度）の広報の当初予算の特集は万円単位の円グラフで、小さい款を「その他」にまとめ、款ごとの前年度の額が無い。",
     url: "https://www.town.toyoyama.lg.jp/chosei/zaisei/index.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-163",
   },
