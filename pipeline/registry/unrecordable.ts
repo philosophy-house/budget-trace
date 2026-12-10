@@ -6721,5 +6721,14 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.vill.hara.lg.jp/sonsei/zaisei/yosan/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-189",
   },
+  {
+    // 宮田村（長野県・203882）R7・R6・R5。現行サイト（znote）の「村の予算」は年度ごとにページを作り直していて今は R8 だけ。
+    //   議会ページの「令和5〜7年度宮田村一般会計予算を定めることについて」の議案 PDF は3本とも 404 で、Wayback・WARP にも写しが無い。
+    code: "203882", name: "宮田村", dataset: "budget", fiscalYears: ["R7", "R6", "R5"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の資料はウェブから削除されていて（議会ページの議案のリンクも切れている）、ウェブアーカイブにも写しが無い。",
+    url: "https://www.vill.miyada.nagano.jp/government-pages/c-10480-021-002",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-189",
+  },
   // ---- 第171巡ここまで ----
 ];

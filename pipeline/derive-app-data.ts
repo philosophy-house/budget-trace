@@ -5365,6 +5365,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r7", "r6", "r5", "r3", "r2"] as const).map((fy) => ({
       srcId: `haramura-yosan-gaiyou-${fy}`, muniCode: "203637", muniName: "原村", prefName: "長野県", isPref: false,
     })),
+    // 宮田村は R8・R4 が予算書、R3・R2 が当初予算の概要（srcId が年度で2系統）。
+    ...([["r8", "yosansho"], ["r4", "yosansho"], ["r3", "gaiyou"], ["r2", "gaiyou"]] as const).map(([fy, kind]) => ({
+      srcId: `miyada-${kind}-${fy}`, muniCode: "203882", muniName: "宮田村", prefName: "長野県", isPref: false,
+    })),
     // ---- 第171巡ここまで ----
     // ---- 第147巡（§13-165）。一般会計当初予算 ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
