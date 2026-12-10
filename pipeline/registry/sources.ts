@@ -75068,10 +75068,16 @@ export const SOURCES: SourceEntry[] = [
     ["R2", "2020/03/r2yosan.pdf", 14, 16],
   ] as const).map(([fy, path, revFrom, expPage]) => ({
     id: `ogano-yosansho-${fy.toLowerCase()}`,
+    // R5〜R2 は現行の財政ページにリンクが無い ⇒ landingPage はその年度の予算書が載っていた時期の財政ページの魚拓
+    //   （R5 は 2024/03/R5yosan.pdf が載る 20240507151432、R4〜R2 は r4yosan・r3yosan・r2yosan が載る 20220930165836）。noDeepLink の振替先が袋小路にならないように。
     title: `${eraYear(fy)}年度 小鹿野町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
     publisher: "小鹿野町",
     url: `https://www.town.ogano.lg.jp/cms/wp-content/uploads/${path}`,
-    landingPage: "https://www.town.ogano.lg.jp/chousei-jouhou/finance/",
+    landingPage: fy === "R5"
+      ? "https://web.archive.org/web/20240507151432/https://www.town.ogano.lg.jp/chousei-jouhou/finance/"
+      : fy === "R4" || fy === "R3" || fy === "R2"
+        ? "https://web.archive.org/web/20220930165836/https://www.town.ogano.lg.jp/chousei-jouhou/finance/"
+        : "https://www.town.ogano.lg.jp/chousei-jouhou/finance/",
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "小鹿野町（一般会計・団体コード113654）",
@@ -75094,14 +75100,15 @@ export const SOURCES: SourceEntry[] = [
   // ライセンス: 「山北町ホームページについて」（/site_policy/0000000009.html・確認日 2026-12-10）「…山北町の許可なく複製・転用することはできません。」⇒ 要許可。
   //   リンク「…トップページ…を対象とする場合のみ原則として自由です。…リンク内にある山北町公式サイトのページを表示させるリンクの設定は行わないでください。」⇒ noDeepLink。
   ...([
-    ["R3", "https://www.town.yamakita.kanagawa.jp/cmsfiles/contents/0000004/4206/R03_01.pdf", 1, 2],
-    ["R2", "https://web.archive.org/web/20240401004107id_/http://www.town.yamakita.kanagawa.jp/cmsfiles/contents/0000004/4206/R02_01.pdf", 9, 10],
-  ] as const).map(([fy, url, rp, ep]) => ({
+    ["R3", "https://www.town.yamakita.kanagawa.jp/cmsfiles/contents/0000004/4206/R03_01.pdf", "https://www.town.yamakita.kanagawa.jp/0000004206.html", 1, 2],
+    // R2 の掲載は現行ページから消えている ⇒ landingPage は R02_01.pdf が載っていた時期の掲載ページの魚拓（noDeepLink の振替先が袋小路にならないように）
+    ["R2", "https://web.archive.org/web/20240401004107id_/http://www.town.yamakita.kanagawa.jp/cmsfiles/contents/0000004/4206/R02_01.pdf", "https://web.archive.org/web/20231203114900/http://www.town.yamakita.kanagawa.jp/0000004206.html", 9, 10],
+  ] as const).map(([fy, url, landing, rp, ep]) => ({
     id: `yamakita-yosansho-${fy.toLowerCase()}`,
     title: `${eraYear(fy)}年度 山北町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
     publisher: "山北町",
     url,
-    landingPage: "https://www.town.yamakita.kanagawa.jp/0000004206.html",
+    landingPage: landing,
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "山北町（一般会計・団体コード143642）",
@@ -75124,7 +75131,7 @@ export const SOURCES: SourceEntry[] = [
   //   ⚠ R7 の前年度列（R6 当初）と R3 の前年度列（R2 当初）は、前年度の資料が無いので照合できていない。3冊とも「骨格」「肉付」は0件。
   // ライセンス: 「このサイトについて」（/info/160・確認日 2026-12-10）の「著作権」は帰属だけで、許諾の述語が無い ⇒ license-no-grant.ts。オープンデータのページは無い。
   //   リンク「原則自由です。…出来るだけトップページ…に設定してください。トップページ以外に設定をされますと、…リンクが切れる場合があります。」
-  //   ＝自由と明言したうえで理由つきの「出来るだけ」⇒ noDeepLink は立てない（新温泉町と同じ扱い）。
+  //   ＝理由つきの「出来るだけ」。docs の前例が割れている（新温泉・船橋は立てない、飯能「なるべく」・富士「できるだけ」は立てる）ので閉じる側へ倒して noDeepLink。
   ...([
     ["R8", "https://www.town.shioya.tochigi.jp/div/kikaku/pdf/zaisei/r8_ippan_tousho.pdf", "https://www.town.shioya.tochigi.jp/info/2739", 14],
     ["R7", "https://www.town.shioya.tochigi.jp/div/kikaku/pdf/yosan/r7ippan.pdf", "https://www.town.shioya.tochigi.jp/info/1610", 13],
@@ -75140,6 +75147,7 @@ export const SOURCES: SourceEntry[] = [
     fiscalYear: fy,
     scope: "塩谷町（一般会計・団体コード093840）",
     license: "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
+    noDeepLink: true,
     parser: "kofu-yosansho" as const,
     parserOptions: {
       revenuePage: rp, expenditurePage: rp + 1,
