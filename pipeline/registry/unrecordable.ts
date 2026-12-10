@@ -6775,4 +6775,138 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-191",
   },
   // ---- 第173巡ここまで ----
+  // ==== 第159巡（2026-12-10・docs §13-177）====
+  {
+    // 山ノ内町（205613）。財政状況のページ（/gyosei_joho/gyozaisei/1374.html）は決算・健全化判断比率・財務書類・予算の執行状況だけで、当初予算の資料が無い。
+    //   予算の執行状況は予算現額（補正後）で前年度の列が無い。広報やまのうち4月号の予算特集は款を合算した円グラフ（万円）。
+    //   過去の掲載: Wayback の CDX（ドメイン全体）で予算 PDF は旧サイトの H16〜H24 分だけ。WARP は未確認（2026-12-10）。R5 は骨格予算（長野県の一覧）。
+    code: "205613", name: "山ノ内町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町は予算書・予算の概要をウェブに掲載していない。款別の数字がある財政事情の公表（予算の執行状況）は補正後の予算現額で前年度の列が無く、広報紙の予算特集は複数の款を合算した円グラフだけである。",
+    url: "https://www.town.yamanouchi.nagano.jp/gyosei_joho/gyozaisei/1374.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-177",
+  },
+  {
+    // 高森町（長野県・204030）R3。R8・R7 は予算書、R6〜R4・R2 は予算（案）の概要で収録済み。R3 は予算書がウェブに無く、概要（/docs/18303.html）の款別表に誤植がある。
+    code: "204030", name: "高森町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["format-mismatch"],
+    reason: "この年度は予算書がウェブに無く、予算（案）の概要の款別表は款番号が重複しており（歳入の7と17、歳出の7）、前年度の列も前年度の概要の当初額と8款で食い違って合計と合わない。",
+    url: "https://www.town.nagano-takamori.lg.jp/docs/18303.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-177",
+  },
+  {
+    // 珠洲市（172057）R6。R8・R7・R5〜R2 は収録済み。R6 は骨格予算（skeleton-budgets.ts）。
+    //   市の R6 ページの「一般会計の状況」「全体資料」（/uploaded/attachment/8437.pdf・8441.pdf）は 27,537,000千円で Σ差0 のまま通るが、
+    //   同じページの「当初予算の概要」（8844.pdf）の「令和６年度当初予算額（案）一覧」・石川県の R6 調査・R7 説明書の前年度列はどれも 29,805,000千円。
+    code: "172057", name: "珠洲市", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["format-mismatch"],
+    reason: "市が公開している款別の表は一般会計 27,537,000千円で、当初予算 29,805,000千円（市の当初予算（案）の一覧・県の調査・翌年度の予算説明書の前年度列が一致）と合わない。29,805,000千円の款別表はウェブ上に見つからない。",
+    url: "https://www.city.suzu.lg.jp/soshiki/2/21144.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-177",
+  },
+  {
+    // 朝日町（三重県・243434）R4〜R2。R8〜R5 は予算書の総括で収録済み。予算書のページ（genre 1680065805338）は WARP の最古の捕捉が 2023-05-25 で R5 から。
+    //   R4〜R2 の款別は財政ページの「一般会計歳入／歳出当初予算の状況」（5年分の当初額の表・WARP）だけ。款番号が無く款名が2行に割れて金額行を挟み、既存パーサは throw する。
+    code: "243434", name: "朝日町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material", "parser-unsupported"],
+    reason: "この年度の予算書はウェブに掲載されていない。款別の当初額は5年分を並べた表にしかなく、款名が2行に割れる形をこちらの抽出処理が読めない。",
+    url: "https://www2.town.asahi.mie.jp/www/genre/1680065805338/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-177",
+  },
+  {
+    // 竜王町（253847）R7・R3。R8・R6・R5 は財政事情、R4 は予算の概要で収録済み。
+    //   R7 の財政事情（zaisei_jijyou/r07_06ippan_tokubetsu.pdf）は第3表（歳入）が画像だけ（歳出の第6表は文字で読める）。
+    //   R3 は財政事情（r03_06.pdf）・予算の概要（2021gaiyou.pdf）ともスキャン画像。広報の予算特集は万円の本文と円グラフだけ。
+    code: "253847", name: "竜王町", dataset: "budget", fiscalYears: ["R7", "R3"],
+    categories: ["scanned-image"],
+    reason: "この年度の款別の表は画像だけで、文字として読み取れない（令和7年度は歳入の表、令和3年度は財政事情・予算の概要とも全体）。",
+    url: "https://www.town.ryuoh.shiga.jp/machi/machi_data/machidata_zaimu.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-177",
+  },
+  {
+    // 竜王町（253847）R2。予算の概要（yosan_gaiyou/2020gaiyou.pdf）は ToUnicode の化け（+0x3EAC の帯）。decodeGarble の文字マップに
+    //   欄見出しの「元」（U+0D96）が無く throw する。款名・金額は偵察の自作の復号で全件読めた（推定）。パーサ改修の巡で扱う。
+    code: "253847", name: "竜王町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["broken-text-layer", "parser-unsupported"],
+    reason: "この年度の予算の概要は文字の対応表が壊れていて、こちらの復号処理が対応していない字（欄見出しの1字）がある。",
+    url: "https://www.town.ryuoh.shiga.jp/machi/machi_data/yosan_gaiyou/2020gaiyou.pdf",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-177",
+  },
+  // ---- 第159巡ここまで ----
+  // ==== 第155巡（2026-12-10・docs §13-173）====
+  {
+    // 六戸町（024058）。予算・財政の分類（/category/bunya/chousei/yosan/）の予算の資料は「予算主要事業概要」R8・R7 だけで、中身は総額と主な事業。
+    //   広報ろくのへ4月号の円グラフは歳出の款別の当年度額だけで前年度が無く、歳入は款をまとめている。財政説明書は予算現額（補正後）だけ。
+    code: "024058", name: "六戸町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "町が出している予算の資料（予算主要事業概要・広報の円グラフ・財政説明書）のどれにも、款別の当初予算額を前年度の当初額と並べた表が無い。予算書はウェブに掲載されていない。",
+    url: "https://www.town.rokunohe.aomori.jp/category/bunya/chousei/yosan/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
+  {
+    // 岩手町（033031）。予算書・説明書・議案はサイトに無い。款別の当初予算額は年度ごとの「予算－令和N年度」ページの「歳入歳出予算執行状況」の
+    //   「当初予算額(A)」列だけで、前年度列が無い（R8 の執行状況は 2026-12-10 時点で未掲載）。広報4月号の予算特集は万円・円グラフで、議会費などを「その他」にまとめる。
+    code: "033031", name: "岩手町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "予算書が掲載されておらず、款別の当初予算額は年度ごとの予算執行状況の表にしか無く、前年度額と並べた表が無い。",
+    url: "https://town.iwate.iwate.jp/town/gyosei/yosan-r7/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
+  {
+    // 蔵王町（043010）。財政のページの「予算と決算」は広報ざおう4月号へのリンクだけで、記事の本体は JPG 画像（PDF 版も円グラフのラベル）。
+    //   万円単位で、歳入は6区分にまとめ、前年度は総額の増減だけ。議会だよりの R8/R7 の棒グラフも歳入9区分・歳出に「その他」がある。
+    //   Wayback の yosan/ 配下（51 URL）にも予算書・予算の概要は無い。
+    code: "043010", name: "蔵王町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "当初予算書・予算の概要がウェブに掲載されていない。広報と議会だよりの当初予算の記事は、款をまとめた円グラフ・棒グラフの画像で、金額は万円単位。前年度の額は総額か、款をまとめた区分ごとにしか無い。",
+    url: "https://www.town.zao.miyagi.jp/kurashi_guide/shisaku_machi/shisaku_machi/yosan/zaisei_index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
+  {
+    // 山元町（043621）。財政のページ（/soshiki/3/27790.html）の「当初予算の概要」は広報やまもと5月号の記事の抜き刷りで、R3〜R8 は画像だけ（テキスト層なし）。
+    //   歳出は7款＋「その他」（議会費・労働費・商工費・消防費・災害復旧費など）、金額は万円、前年度は総額だけ。予算書は町のサイト・議会・報道発表のどこにも無い。
+    //   R8・R4 は骨格予算（skeleton-budgets.ts）。
+    code: "043621", name: "山元町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "当初予算書・款別の予算表がウェブに掲載されていない。広報の当初予算の記事は、款を「その他」にまとめた円グラフで、前年度の額は総額だけ。",
+    url: "https://www.town.yamamoto.miyagi.jp/soshiki/3/27790.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
+  {
+    // 南三陸町（046060）R7〜R2。R8 は予算書の総括で収録済み。R7〜R2 の一般会計予算書（20250317-132656.pdf ほか）は複合機（RICOH）でスキャンした画像 PDF で、
+    //   テキスト層が無い（pdftotext が1バイト）。年度ページは R8〜H25 まで揃っている。
+    code: "046060", name: "南三陸町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の一般会計予算書は紙をスキャンした画像の PDF で、文字として読み取れない。",
+    url: "https://www.town.minamisanriku.miyagi.jp/chosei/shisaku-keikaku/2/1/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
+  {
+    // 松島町（044016）R7・R3・R2。R8・R5・R4 は各種会計予算説明書の総括で収録済み。R7（/uploaded/attachment/4904.pdf）は Illustrator で書き出した
+    //   ページ画像だけ（フォント0件）、R2（旧サイト 29636 の PDF・Wayback）は複合機のスキャン（CCITT）。
+    code: "044016", name: "松島町", dataset: "budget", fiscalYears: ["R7", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算説明書はページ全体が画像の PDF で、文字として読み取れない。",
+    url: "https://www.town.miyagi-matsushima.lg.jp/page/1719.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
+  {
+    // 松島町（044016）R3。旧サイト 31564 の PDF（Wayback 20220419130942・約14.8MB）は Microsoft Print To PDF 製で、フォント0件・画像0件・曲線の描画命令が約108万
+    //   ＝文字がアウトライン化されている（20251116 の捕捉は約5MB で途中で切れている）。
+    code: "044016", name: "松島町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算説明書は文字が図形として描かれていて、文字として読み取れない。",
+    url: "https://web.archive.org/web/2022/https://www.town.miyagi-matsushima.lg.jp/index.cfm/7,31564,77,236,html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
+  {
+    // 松島町（044016）R6。旧サイトの年度ページ（38772）の Wayback の写しはあるが、PDF 3本（20240319-103009 説明書・-103030 予算書・-102945 予算ナビ）は
+    //   CDX が0件。WARP には捕捉があるが館内限定公開。現行サイトの予算の一覧は R8・R7 だけ。
+    code: "044016", name: "松島町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["no-material"],
+    reason: "この年度の予算説明書は発行元のサイトから消えていて、ウェブで読める写しも見つからない。",
+    url: "https://www.town.miyagi-matsushima.lg.jp/life/6/28/105/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
+  },
+  // ---- 第155巡ここまで ----
 ];

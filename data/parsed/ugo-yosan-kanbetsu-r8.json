@@ -1,0 +1,403 @@
+{
+  "docType": "budget-book",
+  "sourceId": "ugo-yosan-kanbetsu-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T11:46:29.366Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 9482000,
+  "expenditureTotal": 9482000,
+  "prevRevenueTotal": 8568000,
+  "prevExpenditureTotal": 8568000,
+  "prevBasis": "当初",
+  "prevNote": "前年度（令和7年度）の当初予算は町長選挙を控えた骨格予算です。前年度額はその骨格予算の当初額で、その後の肉付け補正を含みません。",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 1117310,
+      "prevAmount": 1050070,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 123076,
+      "prevAmount": 126246,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 5000,
+      "prevAmount": 418,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 4600,
+      "prevAmount": 3400,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 7000,
+      "prevAmount": 5500,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 18000,
+      "prevAmount": 20000,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 330000,
+      "prevAmount": 320000,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 1000,
+      "prevAmount": 8800,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 13159,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 3975000,
+      "prevAmount": 3945000,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 800,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 21269,
+      "prevAmount": 43595,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 36143,
+      "prevAmount": 36939,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 928597,
+      "prevAmount": 879493,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "県支出金",
+      "amount": 823660,
+      "prevAmount": 790142,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 14706,
+      "prevAmount": 15371,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 50002,
+      "prevAmount": 50002,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 1175603,
+      "prevAmount": 699882,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 100000,
+      "prevAmount": 100000,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 42875,
+      "prevAmount": 101242,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 694200,
+      "prevAmount": 367900,
+      "locator": {
+        "file": "R8第5表歳入.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 96968,
+      "prevAmount": 93609,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 2011101,
+      "prevAmount": 1634049,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 1885171,
+      "prevAmount": 1846573,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 1229311,
+      "prevAmount": 1355565,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "労働費",
+      "amount": 80,
+      "prevAmount": 101,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林水産業費",
+      "amount": 756808,
+      "prevAmount": 578864,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 249529,
+      "prevAmount": 218122,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 871619,
+      "prevAmount": 794936,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 96086,
+      "prevAmount": 80636,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 934096,
+      "prevAmount": 1051932,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "災害復旧費",
+      "amount": 4,
+      "prevAmount": 4,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 866303,
+      "prevAmount": 836210,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "諸支出金",
+      "amount": 459924,
+      "prevAmount": 52399,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 25000,
+      "prevAmount": 25000,
+      "locator": {
+        "file": "R8第5表目的別.pdf",
+        "page": 1
+      }
+    }
+  ]
+}

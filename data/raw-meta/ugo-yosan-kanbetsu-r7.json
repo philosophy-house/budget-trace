@@ -1,0 +1,19 @@
+{
+  "sourceId": "ugo-yosan-kanbetsu-r7",
+  "files": [
+    {
+      "filename": "R７　歳入予算額の前年度対比.pdf",
+      "sha256": "f86c0b22dd5d8c22889cfa75c28f3ace87bc28d921235081ef8b4982a3624c58",
+      "bytes": 72001,
+      "fetchedAt": "2026-12-10T11:46:13.561Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/R7%E4%BA%88%E7%AE%97/R%EF%BC%97%E3%80%80%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf"
+    },
+    {
+      "filename": "R７　歳出（目的別）予算額の前年度対比.pdf",
+      "sha256": "2c34e17304455b55b81a2b3ffd0627765a9c2a4026e443f1a14756daa9ebd106",
+      "bytes": 53443,
+      "fetchedAt": "2026-12-10T11:46:13.912Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/R7%E4%BA%88%E7%AE%97/R%EF%BC%97%E3%80%80%E6%AD%B3%E5%87%BA%EF%BC%88%E7%9B%AE%E7%9A%84%E5%88%A5%EF%BC%89%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf"
+    }
+  ]
+}
