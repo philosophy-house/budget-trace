@@ -281,4 +281,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "小豆島町", license: "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。" },
   { who: "桂川町", license: "桂川町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり桂川町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。" },
   { who: "川棚町", license: "© 2021 Kawatana Town." },
+  // 第163巡（2026-12-10・docs/data-sources.md §13-181）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （金武町のプライバシーポリシーは本文が空・嘉島町の「このホームページについて」に著作権の項は無い）
+  { who: "金武町", license: "Copyright (c) 2022 Kin Town. All Rights Reserved." },
+  { who: "山都町", license: "Copyrights(c)2019 Town-Yamato Allrights Reserved." },
+  { who: "嘉島町", license: "Copyright © 2016 KASHIMA TOWN All rights reserved." },
 ];
