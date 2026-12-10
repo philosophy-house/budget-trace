@@ -691,6 +691,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "303909": "inami-wakayama", // ⚠ 兵庫県稲美町 283819 が "inami-hyogo"
   "344311": "osakikamijima",
   // ---- 第177巡ここまで ----
+  // 第183巡（2026-12-10・§13-201）
+  "464902": "kinko",
+  "464911": "minamiosumi",
+  "465291": "kikai",
+  "435317": "reihoku",
+  "465330": "wadomari",
+  "465321": "isen",
+  "434248": "oguni-kumamoto", // ⚠ 山形県小国町 064017 を足すときは "oguni-yamagata" など。南小国町 434230 とは別団体
+  // ---- 第183巡ここまで ----
   // 第179巡（2026-12-10・§13-197）
   "014524": "takasu",
   "014842": "haboro",

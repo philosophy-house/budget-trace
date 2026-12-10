@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "wadomari-yosan-setsumei-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T13:40:02.551Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 7977000,
+  "expenditureTotal": 7977000,
+  "prevRevenueTotal": 6900000,
+  "prevExpenditureTotal": 6900000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 535700,
+      "prevAmount": 544500,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 75123,
+      "prevAmount": 75361,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 267,
+      "prevAmount": 334,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 1237,
+      "prevAmount": 1118,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1437,
+      "prevAmount": 1237,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 10237,
+      "prevAmount": 8037,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 143675,
+      "prevAmount": 134790,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 4993,
+      "prevAmount": 3679,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 1529,
+      "prevAmount": 23890,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 3135000,
+      "prevAmount": 3132000,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1189,
+      "prevAmount": 1087,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 17502,
+      "prevAmount": 24621,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 124800,
+      "prevAmount": 132717,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 1130295,
+      "prevAmount": 753440,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 739253,
+      "prevAmount": 652803,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 29670,
+      "prevAmount": 26020,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 100003,
+      "prevAmount": 150003,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 858482,
+      "prevAmount": 384132,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 139141,
+      "prevAmount": 133661,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 127467,
+      "prevAmount": 84570,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 800000,
+      "prevAmount": 632000,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 81777,
+      "prevAmount": 80291,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1105122,
+      "prevAmount": 1082219,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1645855,
+      "prevAmount": 1544596,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 394309,
+      "prevAmount": 410295,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 1395207,
+      "prevAmount": 872831,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 401931,
+      "prevAmount": 224270,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 804168,
+      "prevAmount": 673473,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 199675,
+      "prevAmount": 178748,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 1000215,
+      "prevAmount": 866831,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 17,
+      "prevAmount": 17,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 890641,
+      "prevAmount": 952677,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "諸支出金",
+      "amount": 27565,
+      "prevAmount": 3823,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 30518,
+      "prevAmount": 9929,
+      "locator": {
+        "file": "r7setumeisiryou.pdf",
+        "page": 17
+      }
+    }
+  ]
+}
