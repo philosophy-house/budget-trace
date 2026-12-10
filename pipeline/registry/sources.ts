@@ -76567,10 +76567,10 @@ export const SOURCES: SourceEntry[] = [
   //     「…助成交」で切れたまま Σ 差0 で通る。
   //   前年度列は当初（R8/R7・R7/R6・R6/R5 の全36款一致。R5 の前年度列は R4「一般会計の予算額」の R4 列と一致）。
   //   R5 は骨格予算（「予算の概要」ページ「町長選挙の年のため、令和5年度当初予算は骨格予算として計上しています。」）⇒ R6 に prevNote・skeleton-budgets.ts。
-  //   R4〜R2 は予算書がウェブに無く、1ページの横並び表（款番号なし・款名が3行に割れ、中段が金額だけ）だけ ⇒ 歳入が既存パーサで読めず未収録（unrecordable.ts）。
+  //   R4〜R2 は予算書がウェブに無く、1ページの横並び表（款番号なし。長い款名は上段・下段の2行に割れ、その間に金額だけの行が挟まる3行組）だけ ⇒ 歳入が既存パーサで読めず未収録（unrecordable.ts）。
   // ライセンス: 「許可なく複製、転用などをすることは法律で禁止」⇒ 語彙で要許可。オープンデータ（CC BY 4.0）は道のポータルの3件だけで及ばない。
   //   リンク「当サイトへのリンクは、原則として自由です。リンク設定をする場合は、トップページ（…）にリンクするようお願いします。」（/hotnews/detail/00000409.html）
-  //   ＝筑西・寒河江（「リンクフリーです。なお、…トップページ…にリンクするようお願いします」）と同型 ⇒ 先例に揃えて noDeepLink。
+  //   ＝「原則として」が「自由」に掛かり、トップページは依頼形 ⇒ §13-4「東大阪と福山の読み分け」の福山型（由利本荘・那須塩原と同じ字面）で noDeepLink は立てない。
   ...([
     ["R8", "08yosansho.pdf"],
     ["R7", "07yosansho.pdf"],
@@ -76586,7 +76586,6 @@ export const SOURCES: SourceEntry[] = [
     fiscalYear: fy,
     scope: "新十津川町（一般会計・団体コード014320）",
     license: SHINTOTSUKAWA_LICENSE,
-    noDeepLink: true,
     parser: "kofu-yosansho" as const,
     parserOptions: {
       revenuePage: 16, expenditurePage: 17,

@@ -7054,7 +7054,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   },
   {
     // 新十津川町（014320）R4〜R2。予算書（04/03/02yosansho.pdf）は 404。「一般会計の予算額」（02_0Nippanyosan.pdf・A3 横1枚）だけで、
-    //   款番号なし・款名が2段に割れ、続く行が金額だけの3行組。歳出は CropX＋kanNoless で読めるが、歳入は金額だけの行を款として拾えず
+    //   款番号なし。長い款名は上段・下段の2行に割れ、その間に金額だけの行が挟まる3行組。歳出は CropX＋kanNoless で読めるが、歳入は金額だけの行を款として拾えず
     //   名前が次の款に連結し3款が欠落する（Σ ゲートで止まる）。パーサ改修が要る（年度延伸のための改修はしない）。
     code: "014320", name: "新十津川町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
     categories: ["parser-unsupported"],
