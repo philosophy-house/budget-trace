@@ -5191,6 +5191,31 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第176巡（§13-194）。横瀬町は一般会計予算書の事項別明細書の総括（R6〜R2 はランディングからリンクの外れた直 URL）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yokoze-yosansho-${fy}`, muniCode: "113611", muniName: "横瀬町", prefName: "埼玉県", isPref: false,
+    })),
+    // 昭和村（群馬）は一般会計当初予算書の総括（予算書のページは R7 から ⇒ R6〜R2 は unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `showa-gunma-yosansho-${fy}`, muniCode: "104485", muniName: "昭和村", prefName: "群馬県", isPref: false,
+    })),
+    // 八丈町は一般会計予算書の総括（R8 は骨格予算 ⇒ skeleton-budgets.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hachijo-yosansho-${fy}`, muniCode: "134015", muniName: "八丈町", prefName: "東京都", isPref: false,
+    })),
+    // 芝山町は予算書（全会計合冊）の一般会計の総括。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shibayama-yosansho-${fy}`, muniCode: "124095", muniName: "芝山町", prefName: "千葉県", isPref: false,
+    })),
+    // 信濃町は当初予算案の概要（R8〜R5 は予算説明書つきの横型・R4〜R2 は縦型）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shinano-yosan-gaiyou-${fy}`, muniCode: "205834", muniName: "信濃町", prefName: "長野県", isPref: false,
+    })),
+    // 南伊豆町は一般会計予算の総括（R5 は化けた PDF の見開き・R4〜R2 はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `minamiizu-yosansho-${fy}`, muniCode: "223042", muniName: "南伊豆町", prefName: "静岡県", isPref: false,
+    })),
+    // ---- 第176巡ここまで ----
     // 第175巡（§13-193）。長南町は予算大綱（予算概要）の一般会計予算【歳入】【歳出】（予算書は全年度スキャン）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `chonan-yosan-taikou-${fy}`, muniCode: "124273", muniName: "長南町", prefName: "千葉県", isPref: false,
