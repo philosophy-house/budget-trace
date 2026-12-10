@@ -731,6 +731,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "465321": "isen",
   "434248": "oguni-kumamoto", // ⚠ 山形県小国町 064017 を足すときは "oguni-yamagata" など。南小国町 434230 とは別団体
   // ---- 第183巡ここまで ----
+  // 第192巡（2026-12-11・§13-210）
+  "325058": "yoshika",
+  "204528": "chikuhoku",
+  "324485": "misato-shimane", // ⚠ 秋田県美郷町 054348 が "misato-akita"・三郷市 112372 が "misato"。宮崎県美郷町 454311 とも別団体
+  "323861": "iinan",
+  "273830": "chihayaakasaka",
+  "303836": "yura",
+  "294438": "shimoichi",
+  // ---- 第192巡ここまで ----
   // 第194巡（2026-12-11・§13-212）
   "465313": "amagi",
   "434841": "tsunagi",
