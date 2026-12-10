@@ -281,4 +281,8 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "金武町", license: "Copyright (c) 2022 Kin Town. All Rights Reserved." },
   { who: "山都町", license: "Copyrights(c)2019 Town-Yamato Allrights Reserved." },
   { who: "嘉島町", license: "Copyright © 2016 KASHIMA TOWN All rights reserved." },
+  // 第154巡（2026-12-10・docs/data-sources.md §13-172）: 著作権・利用条件の条項がサイトに無く、フッターだけ（「このサイトについて」はリンクとアプリの2項目）
+  { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
+  //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
+  { who: "芦別市", license: "Copyright © Ashibetsu City 2018 All Rights Reserved." },
 ];

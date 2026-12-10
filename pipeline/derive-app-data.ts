@@ -5191,6 +5191,27 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第154巡（§13-172）。斜里町は R8・R7 が予算説明書、R6〜R2 が予算の概要。階上町は R8 の予算に関する説明書だけ（R7〜R2 は unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `shari-yosansho-${fy}`, muniCode: "015458", muniName: "斜里町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shari-yosan-gaiyou-${fy}`, muniCode: "015458", muniName: "斜里町", prefName: "北海道", isPref: false,
+    })),
+    { srcId: "hashikami-yosan-setsumeisho-r8", muniCode: "024465", muniName: "階上町", prefName: "青森県", isPref: false },
+    // 野辺地町は当初予算（案）の概要（R2 は概要が無く予算書もスキャン画像）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `noheji-yosan-gaiyo-${fy}`, muniCode: "024015", muniName: "野辺地町", prefName: "青森県", isPref: false,
+    })),
+    // 栗山町は予算説明書「知っておきたい！まちの予算」
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kuriyama-yosan-setsumei-${fy}`, muniCode: "014290", muniName: "栗山町", prefName: "北海道", isPref: false,
+    })),
+    // 芦別市は一般会計予算書の総括（R6 は全ファイルがスキャン画像）
+    ...(["r8", "r7", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ashibetsu-yosansho-${fy}`, muniCode: "012165", muniName: "芦別市", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第154巡ここまで ----
     // 第144巡（§13-162）。士別市・三春町は予算書、砂川市・当別町・白老町は予算の概要、金ケ崎町・五戸町・南部町は予算書（R8・R7 から公開）、雫石町は財政状況の第７表。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `miharu-yosansho-${fy}`, muniCode: "075213", muniName: "三春町", prefName: "福島県", isPref: false,
