@@ -1,0 +1,12 @@
+{
+  "sourceId": "motegi-yosan-r2",
+  "files": [
+    {
+      "filename": "16984.pdf",
+      "sha256": "95389fe9cf18c48cad54af6756c6c1b0ff0ca201aea907bfd92abd9789fc23e9",
+      "bytes": 286565,
+      "fetchedAt": "2026-12-10T11:43:40.234Z",
+      "fetchedFrom": "https://www.town.motegi.tochigi.jp/motegi/download/16984.pdf"
+    }
+  ]
+}
