@@ -5480,6 +5480,49 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-165",
   },
   // ---- 第147巡ここまで ----
+  // ---- 第148巡（2026-12-10・docs/data-sources.md §13-166）----
+  {
+    // 新富町（454028）。当初予算の公表資料は広報向けのチラシ「当初予算についてお知らせします」（R8〜R2）だけ。
+    code: "454028", name: "新富町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに予算書・予算説明書が無い。公表されているチラシ「当初予算についてお知らせします」は、款の金額が百万円単位の円グラフ（R3 以降の歳出は目的別のまとまり）で、前年度との比較は会計別の総額だけ。",
+    url: "https://www.town.shintomi.lg.jp/chosei/gyoseiunei/2/4/2/2165.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-166",
+  },
+  {
+    // 芦北町（434825）。財政カテゴリ・企画財政課の記事一覧（全19ページ）に予算書・予算の概要が無い。
+    //   2023年より前の旧サイトは確かめられていないので、R4〜R2 は載せない。
+    code: "434825", name: "芦北町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5"],
+    categories: ["no-material"],
+    reason: "町のサイトに当初予算の予算書・予算の概要が無い。財政事情の公表は会計別の当初額か補正後の予算現額、広報の当初予算特集は万円単位の円グラフで款がまとめられている。",
+    url: "https://www.town.ashikita.lg.jp/chosei/zaisei",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-166",
+  },
+  {
+    // 長洲町（433683）。「令和元年度～令和5年度一般会計及び特別会計の予算書の公表について」の一般会計の表は当年度だけ。
+    code: "433683", name: "長洲町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "町が公開する一般会計予算（R5〜R1）は款別の当年度の当初額（年度により補正の各号と予算現額の列が付く）だけで、前年度の当初額の列が無い。R6 以降は款別の予算資料がウェブに無く、広報の当初予算特集は歳入をまとめ、歳出は性質別。",
+    url: "https://www.town.nagasu.lg.jp/soshiki/soumu/zaimu/kiji0031311/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-166",
+  },
+  {
+    // 川崎町（福岡県・406058）R4〜R2。R8〜R5 は予算書の総括で収録済み。
+    code: "406058", name: "川崎町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "予算書の総括のページがスキャン画像で、テキスト層が無い（R4 は第1表・第2表の11ページだけ文字があり、R3・R2 は全ページ画像）。",
+    url: "https://www.town-kawasaki.com/zeizaisei/zaisei/4927",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-166",
+  },
+  {
+    // 串間市（452076）R2。R8〜R3 は「当初予算の概要」で収録済み。
+    code: "452076", name: "串間市", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の「当初予算の概要」はスキャン画像で、テキスト層が無い。",
+    url: "https://www.city.kushima.lg.jp/main/info/zaisei/budget/initial/post-437.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-166",
+  },
+  // ---- 第148巡ここまで ----
   // ---- 第146巡（2026-12-10・docs/data-sources.md §13-164）----
   {
     // 久御山町（263222）R8〜R2。款別＋前年度の比較は「一般会計予算書及び予算説明書」の事項別明細書の総括にしか無く、
