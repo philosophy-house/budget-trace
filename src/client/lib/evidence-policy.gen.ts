@@ -62407,6 +62407,132 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は美郷町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
     "target": "page"
   },
+  "/sources/okutama-yosansho-r8/R08_ippann_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okutama.tokyo.jp/material/files/group/2/R08_ippann_tousyo.pdf",
+    "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/okutama-yosansho-r7/R07_ippann_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okutama.tokyo.jp/material/files/group/2/R07_ippann_tousyo.pdf",
+    "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/okutama-yosansho-r6/R06_ippann_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okutama.tokyo.jp/material/files/group/2/R06_ippann_tousyo.pdf",
+    "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/okutama-yosansho-r5/r05_ippan_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okutama.tokyo.jp/material/files/group/2/r05_ippan_tousyo.pdf",
+    "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/okutama-yosansho-r4/r04_ippan_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okutama.tokyo.jp/material/files/group/2/r04_ippan_tousyo.pdf",
+    "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/okutama-yosansho-r3/r03_ippan_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okutama.tokyo.jp/material/files/group/2/r03_ippan_tousyo.pdf",
+    "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/okutama-yosansho-r2/r02_ippan_tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okutama.tokyo.jp/material/files/group/2/r02_ippan_tousyoyosan.pdf",
+    "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/naganohara-koho-tousho-yosan-r8/content_20261210_131812.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=647",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
+  "/sources/naganohara-koho-tousho-yosan-r7/content_20260304_160519.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=89",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
+  "/sources/naganohara-koho-tousho-yosan-r6/content_20260304_161755.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=88",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
+  "/sources/naganohara-koho-tousho-yosan-r5/content_20260304_162128.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=87",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
+  "/sources/naganohara-koho-tousho-yosan-r4/content_20260304_162540.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=86",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
+  "/sources/naganohara-koho-tousho-yosan-r3/content_20260304_163102.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=85",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
+  "/sources/naganohara-koho-tousho-yosan-r2/content_20260304_163747.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=84",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
+  "/sources/shimogo-yosansho-r8/r8yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimogo.fukushima.jp/material/files/group/1/r8yosan.pdf",
+    "license": "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    "target": "file"
+  },
+  "/sources/shimogo-yosansho-r7/r7_3yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimogo.fukushima.jp/material/files/group/1/r7_3yosan.pdf",
+    "license": "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    "target": "file"
+  },
+  "/sources/shimogo-yosansho-r6/r6_3ippankaikei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimogo.fukushima.jp/material/files/group/1/r6_3ippankaikei.pdf",
+    "license": "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    "target": "file"
+  },
+  "/sources/shimogo-yosansho-r5/r5yosanippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimogo.fukushima.jp/material/files/group/1/r5yosanippan.pdf",
+    "license": "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    "target": "file"
+  },
+  "/sources/shimogo-yosansho-r4/r4_yosan_ippankaikei.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220615012301id_/https://www.town.shimogo.fukushima.jp/material/files/group/1/r4_yosan_ippankaikei.pdf",
+    "license": "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    "target": "file"
+  },
+  "/sources/shimogo-yosansho-r3/r3_yosan_ippannkaikei.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220615012234id_/https://www.town.shimogo.fukushima.jp/material/files/group/1/r3_yosan_ippannkaikei.pdf",
+    "license": "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    "target": "file"
+  },
+  "/sources/shimogo-yosansho-r2/r2_yosan_ippann.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220615012259id_/https://www.town.shimogo.fukushima.jp/material/files/group/1/r2_yosan_ippann.pdf",
+    "license": "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    "target": "file"
+  },
   "/sources/nakagawa-nagano-yosansho-r8/8061.pdf": {
     "mode": "origin",
     "href": "https://www.vill.nakagawa.nagano.jp/uploaded/attachment/8061.pdf",

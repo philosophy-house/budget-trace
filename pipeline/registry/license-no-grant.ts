@@ -395,6 +395,8 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "津奈木町", license: "CopyRights 2015 town tsunagi Allrights Reserved." },
   { who: "与論町", license: "Copyright (C)2023 Yoron Town." },
   { who: "玉東町", license: "Copyrights(c)2021 Gyokuto Town All Rights Reserved" },
+  // 第190巡（2026-12-11・docs/data-sources.md §13-208）: 長野原町は著作権・利用条件のページがサイトに無く、フッターの帰属表示だけ
+  { who: "長野原町", license: "© NAGANOHARA TOWN" },
   // 第191巡（2026-12-11・docs/data-sources.md §13-209）: 長和町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ。
   //   小海町はフッターにも著作権表示が無いので、状況を書いた文字列（registry の license と同じ）を載せる。
   { who: "長和町", license: "Copyright (c) 2024 NAGAWA TOWN. All Rights Reserved." },
