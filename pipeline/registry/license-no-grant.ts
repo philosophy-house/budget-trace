@@ -394,4 +394,6 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第186巡（2026-12-11・docs/data-sources.md §13-204）: 今金町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   //   （/gyousei/ 配下の一覧ページ269本を巡回して0件。オープンデータの CC BY 4.0 は道のポータルの3件だけ）
   { who: "今金町", license: "©2009-2014 今金町役場. All rights reserved." },
+  //   平取町も同じ（サイトマップ・全ツリーの JSON・リンク集・アクセシビリティ・個人情報のページを確認。オープンデータの CC BY 4.0 は4件だけ）
+  { who: "平取町", license: "Copyright (c) 2024 Biratori Town. All Rights Reserved." },
 ];

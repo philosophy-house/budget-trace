@@ -7065,6 +7065,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "016021": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度・令和5年度",
+        "reason": "予算概要書の歳出が性質別の表だけで、款別（目的別）の表が無い。",
+        "checkedOn": "2026-12-11"
+      },
+      {
+        "fyLabel": "令和6年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算概要書の掲載ページは最新年度だけの上書き式で、この年度の予算概要書はウェブにも Internet Archive・国立国会図書館の保存にも見つからない。",
+        "checkedOn": "2026-12-11"
+      }
+    ]
+  },
   "016071": {
     "budget": [
       {

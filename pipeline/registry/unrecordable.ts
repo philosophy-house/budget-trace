@@ -8119,6 +8119,23 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.imakane.lg.jp/gyousei/gyouseiinfo/zaisei/post_123.html",
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
   },
+  {
+    // 平取町（016021）。まちづくり課「予算概要書」は最新年度だけの上書き式で、R8 だけ収録した（biratori-yosan-gaiyousho-r8）。
+    //   R7（WARP の写し・R7yosangaiyousyo.pdf）と R5（Wayback・WARP の写し・R5_yosangaiyou.pdf）の予算概要書は、歳入の款別表はあるが歳出は性質別だけで、目的別（款別）の表が無い。
+    code: "016021", name: "平取町", dataset: "budget", fiscalYears: ["R7", "R5"],
+    categories: ["format-mismatch"],
+    reason: "予算概要書の歳出が性質別の表だけで、款別（目的別）の表が無い。",
+    url: "https://www.town.biratori.hokkaido.jp/soshikikarasagasu/machizukurika/chiikisenryakukakari/1/10/1/2/2729.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
+  {
+    // 平取町（016021）。R6・R4〜R2 の予算概要書は現行サイト・Wayback（ドメイン全体の CDX）・WARP のどこにも見つからない。広報びらとり4月号（2024年）は円グラフと特別会計の表だけ。
+    code: "016021", name: "平取町", dataset: "budget", fiscalYears: ["R6", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算概要書の掲載ページは最新年度だけの上書き式で、この年度の予算概要書はウェブにも Internet Archive・国立国会図書館の保存にも見つからない。",
+    url: "https://www.town.biratori.hokkaido.jp/soshikikarasagasu/machizukurika/chiikisenryakukakari/1/10/1/2/2729.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
   // ---- 第186巡ここまで ----
   // ---- 第180巡（2026-12-10・docs/data-sources.md §13-198） ----
   {
