@@ -61789,6 +61789,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "ホームページに掲載されている写真、イラスト、音声、記事等は、著作権法で保護されており、原則として著作権は、訓子府町に帰属します。私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、記事などは、無断で複製・転用することはできません。使用許諾は、必ずそれぞれのページを所管する担当課にご確認ください（担当課は、それぞれのページ下部に記載しています）。",
     "target": "file"
   },
+  "/sources/biratori-yosan-gaiyousho-r8/R8yosangaiyousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.biratori.hokkaido.jp/material/files/group/7/R8yosangaiyousyo.pdf",
+    "license": "Copyright (c) 2024 Biratori Town. All Rights Reserved.",
+    "target": "file"
+  },
   "/sources/mamurogawa-yosan-gaiyo-r8/R8yosangaiyo.pdf": {
     "mode": "origin",
     "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/R8yosangaiyo.pdf",

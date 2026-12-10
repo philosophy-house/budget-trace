@@ -79226,6 +79226,32 @@ export const SOURCES: SourceEntry[] = [
       kanNameContinues: { expenditure: [6] },
     },
   },
+  // 平取町（北海道沙流郡・団体コード016021 ＝ 総務省 R6.json から実引き）。まちづくり課「予算概要書」
+  //   （/soshikikarasagasu/machizukurika/chiikisenryakukakari/1/10/1/2/2729.html）は最新年度だけの上書き式で、R8 だけ。
+  //   「◆一般会計歳入歳出予算」p.3【歳入】（印字 2）・p.4【目的別歳出】（印字 3）。千円。歳入22款・歳出13款。
+  //   ⚠ ページ上部の表題「◆一般会計歳入歳出予算」が歳入の款1 に付く ⇒ revenueHeaderExtra（外すと「◆一般会計歳入歳出予算町税」のまま Σ差0 で通る）。
+  //   前年度列は R7 当初（R7 予算概要書 p.3 の歳入22款と全件一致・合計 7,453,000 は R7 町政執行方針「一般会計の総額は７４億５，３００万円」と一致）。
+  //   同じ PDF が別名 R8yosangaiyousho.pdf でもある（同一ハッシュ）。ダイジェスト版は歳入だけなので使わない。「骨格」「肉付」の語は0件。
+  //   R7（WARP）・R5（Wayback・WARP）の予算概要書は歳出が性質別だけで目的別（款別）の表が無い、R6・R4〜R2 は見つからない ⇒ unrecordable.ts。
+  // ライセンス: 著作権・利用規約・リンクの条項がサイトに無く、フッターだけ ⇒ license-no-grant.ts で要許可。
+  //   オープンデータ（CC BY 4.0）は避難場所など4件だけで本資料に及ばない。リンクの条項も無い ⇒ noDeepLink は立てない。
+  {
+    id: "biratori-yosan-gaiyousho-r8",
+    title: "令和8年度 平取町予算概要書（一般会計歳入歳出予算）",
+    publisher: "平取町",
+    url: "https://www.town.biratori.hokkaido.jp/material/files/group/7/R8yosangaiyousyo.pdf",
+    landingPage: "https://www.town.biratori.hokkaido.jp/soshikikarasagasu/machizukurika/chiikisenryakukakari/1/10/1/2/2729.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "平取町（一般会計・団体コード016021）",
+    license: "Copyright (c) 2024 Biratori Town. All Rights Reserved.",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 4,
+      revenueHeading: "【歳入】", expenditureHeading: "【目的別歳出】",
+      revenueHeaderExtra: "^◆一般会計歳入歳出予算$",
+    },
+  },
   // ---- 第186巡ここまで ----
   // ---- 第180巡（2026-12-10・docs/data-sources.md §13-198） ----
   // 真室川町（山形県最上郡・団体コード 063649 ＝ 総務省 R6.json から実引き）。「当初予算概要説明書」p.7「歳入 款別」・p.9「歳出 款別」（千円）。
