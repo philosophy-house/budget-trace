@@ -5459,6 +5459,32 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     // 吉備中央町は「当初予算のあらまし」が R8 しか無い（unrecordable.ts）。
     { srcId: "kibichuo-yosan-aramashi-r8", muniCode: "336815", muniName: "吉備中央町", prefName: "岡山県", isPref: false },
     // ---- 第161巡ここまで ----
+    // 第157巡（§13-175）。一般会計当初予算。甘楽町は R3・R2、明和町（群馬）は R8・R7、箱根町は R5〜R2、一宮町（千葉）は R8 だけ（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `chosei-yosansho-${fy}`, muniCode: "124231", muniName: "長生村", prefName: "千葉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tohnosho-yosansho-${fy}`, muniCode: "123498", muniName: "東庄町", prefName: "千葉県", isPref: false,
+    })),
+    ...(["r8"] as const).map((fy) => ({
+      srcId: `ichinomiya-chiba-yosansho-${fy}`, muniCode: "124214", muniName: "一宮町", prefName: "千葉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shirako-yosansho-${fy}`, muniCode: "124249", muniName: "白子町", prefName: "千葉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ichikai-yosan-gaiyou-${fy}`, muniCode: "093441", muniName: "市貝町", prefName: "栃木県", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `meiwa-gunma-yosangaiyou-${fy}`, muniCode: "105228", muniName: "明和町", prefName: "群馬県", isPref: false,
+    })),
+    ...(["r3", "r2"] as const).map((fy) => ({
+      srcId: `kanra-ippan-yosansho-${fy}`, muniCode: "103845", muniName: "甘楽町", prefName: "群馬県", isPref: false,
+    })),
+    ...(["r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hakone-yosangaiyou-${fy}`, muniCode: "143821", muniName: "箱根町", prefName: "神奈川県", isPref: false,
+    })),
+    // ---- 第157巡ここまで ----
     // 第163巡（§13-181）。一般会計当初予算。屋久島町の R8・R6〜R4 は事業計画書の款別表、ほかは予算書の総括。
     // 金武町 R3・屋久島町 R7・恩納村 R7・嘉島町 R8・R7・R3 は収録できない（unrecordable.ts）。
     ...(["r8", "r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
