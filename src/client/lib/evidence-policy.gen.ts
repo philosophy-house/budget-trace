@@ -63180,5 +63180,95 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20260109/20260108184317id_/http://www.town.atsuma.lg.jp/office/content/uploads/2017/02/3d61adff109ae3a8870c27fd69a0cb67.pdf",
     "license": "Copyright © Atsuma Town,All Rights Reserved.",
     "target": "file"
+  },
+  "/sources/sotogahama-yosan-gaiyou-r7/R07_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sotogahama.lg.jp/gyosei/gyouzaisei/files/R07_tousyo.pdf",
+    "license": "Copyright(C) SOTOGAHAMA TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/sotogahama-yosan-gaiyou-r6/R06_tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sotogahama.lg.jp/gyosei/gyouzaisei/files/R06_tousyoyosan.pdf",
+    "license": "Copyright(C) SOTOGAHAMA TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/sotogahama-yosan-gaiyou-r5/R05_tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sotogahama.lg.jp/gyosei/gyouzaisei/files/R05_tousyoyosan.pdf",
+    "license": "Copyright(C) SOTOGAHAMA TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/sotogahama-yosan-gaiyou-r4/R04_tousyoyosan.pdf.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sotogahama.lg.jp/gyosei/gyouzaisei/files/R04_tousyoyosan.pdf.pdf",
+    "license": "Copyright(C) SOTOGAHAMA TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/sotogahama-yosan-gaiyou-r3/R03_tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sotogahama.lg.jp/gyosei/gyouzaisei/files/R03_tousyoyosan.pdf",
+    "license": "Copyright(C) SOTOGAHAMA TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/sotogahama-yosan-gaiyou-r2/R02_tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sotogahama.lg.jp/gyosei/gyouzaisei/files/R02_tousyoyosan.pdf",
+    "license": "Copyright(C) SOTOGAHAMA TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nishiwaga-yosansho-r8/01_R08ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishiwaga.lg.jp/material/files/group/24/01_R08ippan.pdf",
+    "license": "Copyright (c) 2020 Nishiwaga town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nishiwaga-yosansho-r7/R07ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishiwaga.lg.jp/material/files/group/24/R07ippan.pdf",
+    "license": "Copyright (c) 2020 Nishiwaga town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nishiwaga-yosansho-r6/R06ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishiwaga.lg.jp/material/files/group/4/R06ippan.pdf",
+    "license": "Copyright (c) 2020 Nishiwaga town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nishiwaga-yosansho-r4/01_R4_ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishiwaga.lg.jp/material/files/group/4/01_R4_ippann.pdf",
+    "license": "Copyright (c) 2020 Nishiwaga town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nishiwaga-yosansho-r3/01_R3_ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishiwaga.lg.jp/material/files/group/4/01_R3_ippann.pdf",
+    "license": "Copyright (c) 2020 Nishiwaga town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nishiwaga-yosansho-r2/2020_tousyo_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishiwaga.lg.jp/material/files/group/4/2020_tousyo_ippan.pdf",
+    "license": "Copyright (c) 2020 Nishiwaga town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/sumita-yosansho-r8/R08ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sumita.iwate.jp/docs/2026022500012/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sumita-yosansho-r3/R03_yosan_01ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sumita.iwate.jp/docs/2025100200011/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sumita-yosansho-r2/R02_yosan_01ippan.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20250805012609/https://www.town.sumita.iwate.jp/docs/2015021300020/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
   }
 };
