@@ -5266,6 +5266,32 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kujukuri-yosansho-${fy}`, muniCode: "124036", muniName: "九十九里町", prefName: "千葉県", isPref: false,
     })),
     // ---- 第151巡ここまで ----
+    // 第158巡（§13-176）。一般会計当初予算。越生町・東伊豆町は収録できず、鳩山 R4〜R2・美里 R4〜R2・松田 R6〜R2・ときがわ R6・R3 も（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `hatoyama-yosansho-${fy}`, muniCode: "113484", muniName: "鳩山町", prefName: "埼玉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kamikawa-saitama-tousyo-gaiyou-${fy}`, muniCode: "113832", muniName: "神川町", prefName: "埼玉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `misato-saitama-yosan-setsumeisho-${fy}`, muniCode: "113816", muniName: "美里町", prefName: "埼玉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: fy === "r8" ? "tokigawa-yosan-zennendohi-r8" : `tokigawa-yosansho-${fy}`, muniCode: "113492", muniName: "ときがわ町", prefName: "埼玉県", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `matsuda-kanagawa-yosansho-${fy}`, muniCode: "143634", muniName: "松田町", prefName: "神奈川県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tagami-yosan-sankou-${fy}`, muniCode: "153613", muniName: "田上町", prefName: "新潟県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `asahi-toyama-yosan-gaiyou-${fy}`, muniCode: "163431", muniName: "朝日町", prefName: "富山県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: fy === "r4" ? "hodatsushimizu-yosan-gaiyou-r4" : `hodatsushimizu-yosan-setsumeisho-${fy}`, muniCode: "173860", muniName: "宝達志水町", prefName: "石川県", isPref: false,
+    })),
+    // ---- 第158巡ここまで ----
     // 第152巡（§13-170）。一般会計当初予算。上郡町 R4 は議会修正前の原案しか無く収録しない。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `misaki-yosan-${fy}`, muniCode: "273660", muniName: "岬町", prefName: "大阪府", isPref: false,
