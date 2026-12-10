@@ -391,6 +391,12 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "豊丘村", license: "Copyright @ Village of Toyooka　All Rights Reserved" },
   //   高山村（長野県）はサイトマップに著作権・リンク・サイトポリシーのページが無い
   { who: "高山村（長野県）", license: "Copyright © Takayama Village All rights Reserved." },
+  // 第190巡（2026-12-11・docs/data-sources.md §13-208）: 長野原町は著作権・利用条件のページがサイトに無く、フッターの帰属表示だけ
+  { who: "長野原町", license: "© NAGANOHARA TOWN" },
+  // 第191巡（2026-12-11・docs/data-sources.md §13-209）: 長和町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ。
+  //   小海町はフッターにも著作権表示が無いので、状況を書いた文字列（registry の license と同じ）を載せる。
+  { who: "長和町", license: "Copyright (c) 2024 NAGAWA TOWN. All Rights Reserved." },
+  { who: "小海町", license: "小海町ウェブサイト掲載資料（同サイトに著作権・利用条件・リンクの規定ページが無く、全ページ共通のフッターにも著作権表示が無い。確認日 2026-12-11）" },
   // 第184巡（2026-12-10・docs/data-sources.md §13-202）: 富加町・三朝町は著作権・利用条件・リンクのページがサイトに無くフッターだけ。
   //   吉野町（奈良県）は「著作権について」が権利の所在だけを述べる（宇陀市・西海市と同文）
   { who: "富加町", license: "Copyright © TOMIKA TOWN All rights Reserved." },

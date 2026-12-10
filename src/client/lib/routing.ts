@@ -731,6 +731,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "465321": "isen",
   "434248": "oguni-kumamoto", // ⚠ 山形県小国町 064017 を足すときは "oguni-yamagata" など。南小国町 434230 とは別団体
   // ---- 第183巡ここまで ----
+  // 第191巡（2026-12-11・§13-209）
+  "203866": "nakagawa-nagano", // ⚠ 福岡県那珂川市 402311 が "nakagawa-fukuoka"、栃木県那珂川町 094111 が "nakagawa-tochigi"
+  "123421": "kozaki", // 千葉県神崎町（佐賀県神埼市 412104 が "kanzaki"）
+  "203505": "nagawa",
+  "224294": "kawanehon",
+  "204510": "asahi-nagano", // ⚠ 千葉県旭市 122157 が "asahi"
+  "203033": "koumi",
+  // ---- 第191巡ここまで ----
   // 第184巡（2026-12-10・§13-202）
   "215023": "tomika",
   "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"
@@ -1341,6 +1349,16 @@ const MUNI_SLUGS: Record<string, string> = {
   "063649": "mamurogawa",
   "064033": "iide",
   "103829": "shimonita",
+  // 第189巡（2026-12-11・docs/data-sources.md §13-207）
+  "063231": "asahi-yamagata", // ⚠ 旭市 122157 が "asahi"・三重 "asahi-mie"・富山 "asahi-toyama"
+  "063223": "nishikawa",
+  "075035": "hirata",
+  "075469": "futaba",
+  "063614": "kaneyama-yamagata", // ⚠ 福島県金山町 074454 とは別
+  // 第190巡（2026-12-11・docs/data-sources.md §13-208）
+  "133086": "okutama",
+  "104248": "naganohara",
+  "073628": "shimogo",
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }
