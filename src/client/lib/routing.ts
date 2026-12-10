@@ -73,6 +73,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "272035": "toyonaka",
   "232114": "toyota",
   "232025": "okazaki",
+  // 第150巡（§13-168）
+  "075019": "ishikawa-fukushima", // ⚠ 石川県のスラグ "ishikawa" と区別
+  "045012": "wakuya",
+  "074217": "aizubange",
+  "024023": "shichinohe",
+  "023612": "fujisaki",
+  "013455": "mori-hokkaido", // ⚠ 静岡県森町 224618 が "mori-shizuoka"
   "424111": "shinkamigoto",
   "422011": "nagasaki",
   "272108": "hirakata",
@@ -85,6 +92,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "232017": "toyohashi",
   "102024": "takasaki",
   "294276": "kawai",
+  // 第149巡（2026-12-10・§13-167）
+  "193461": "ichikawamisato",
+  "083640": "daigo",
+  "213837": "anpachi",
+  "013463": "yakumo",
+  "273821": "kanan",
+  "075477": "namie",
+  "174637": "noto",
   "292010": "nara",
   "112011": "kawagoe",
   "272078": "takatsuki",
@@ -845,6 +860,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "343692": "kitahiroshima-hiroshima", // 北海道北広島市が kitahiroshima
   "074667": "yabuki",
   "016373": "memuro",
+  // 第145巡（2026-12-10・§13-163）
+  "122181": "katsuura", // 千葉県勝浦市（和歌山・徳島の勝浦町とは別団体）
+  "133051": "hinode", // 東京都日の出町（大分県日出町 443417 は "hiji"）
+  "093459": "haga",
+  "203858": "minamiminowa", // 箕輪町 203831 とは別団体
+  "083097": "oarai",
+  "085642": "tone",
+  "234451": "minamichita",
+  // 第145巡ここまで
   // 第148巡（2026-12-10・§13-166）
   "442071": "tsukumi",
   "404021": "kurate",
