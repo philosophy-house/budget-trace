@@ -5505,6 +5505,63 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
   },
   // ---- 第152巡ここまで ----
+  // ---- 第147巡（2026-12-10・docs/data-sources.md §13-165）----
+  {
+    // 湯梨浜町（313700）R4〜R2。R8〜R5 は予算書の総括で収録済み。
+    code: "313700", name: "湯梨浜町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["broken-text-layer"],
+    reason: "同じ予算書の同じ総括表だが、R4 は款名がテキスト層に無く（数字だけが出る）、R3 は款名と表題が既存の復号表に無い形で化け、R2 はテキスト層がほぼ空で、款名を機械的に読み取れない。",
+    url: "https://www.yurihama.jp/life/4/18/98/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-165",
+  },
+  {
+    // 熊野市（242128）R7。R8・R6〜R2 は予算書の総括で収録済み。
+    code: "242128", name: "熊野市", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算書（44MB）は、一般会計の部分の文字が図形として描かれていて、文字のデータが無い（特別会計・水道事業会計の部分だけ文字データがある）。",
+    url: "https://www.city.kumano.lg.jp/administration/?content=2016",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-165",
+  },
+  {
+    // 安芸市（392031）R5。R8〜R6 は予算書の総括で収録済み。
+    code: "392031", name: "安芸市", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["broken-text-layer"],
+    reason: "予算書の歳入の総括表で、金額のフォントの数字「1」が空白に対応づけられていて、歳入の款の金額と合計を正しく読み取れない（歳出側は正常）。",
+    url: "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=6836",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-165",
+  },
+  {
+    code: "392031", name: "安芸市", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "市の予算書のページは令和5年度の予算書から掲載が始まっており、国立国会図書館の保存（2020〜2022年）の市政情報の一覧にも予算書のページが無い。",
+    url: "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=6836",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-165",
+  },
+  {
+    // 玉城町（244619）R6〜R2。R8・R7 は予算書の総括で収録済み。
+    code: "244619", name: "玉城町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町の予算・決算のページは2025年に新設され、掲載は令和7年度の予算書から。2024年10月のインターネットアーカイブの財政ページに予算のリンクは無く、国立国会図書館の保存は館内限定公開で確かめられない。",
+    url: "https://kizuna.town.tamaki.mie.jp/chosei/gyokaku/zaisei/yosankessan/yosan.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-165",
+  },
+  {
+    // 八頭町（313297）。町の公表資料は「一般会計予算概要」3頁だけ。
+    code: "313297", name: "八頭町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "町が公表する一般会計予算概要の歳入表は、資料自身の注記で「地方財政状況調査（決算統計）の原則に基づく一般会計分の数値であり、予算上の区分（款）の数値とは一致しない」とされている。款別の予算額を載せた予算書・事項別明細書はウェブで確認できなかった。",
+    url: "https://www.town.yazu.tottori.jp/soshiki/3/1114.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-165",
+  },
+  {
+    // 佐用町（285013）。R6・R5・R4・R2 は資料が見つからなかったが、無いとまでは確かめられていないので載せない。
+    code: "285013", name: "佐用町", dataset: "budget", fiscalYears: ["R8", "R7", "R3"],
+    categories: ["format-mismatch"],
+    reason: "町が公表する当初予算（案）資料（報道資料）の歳入歳出の内訳は、歳出は款ごとに前年度額が付くが、歳入が町税・地方交付税・地方譲与税等・国庫支出金・県支出金・地方債・繰入金・その他の8区分にまとめられていて、款ごとの額が取れない。予算書（第1表・事項別明細書）はウェブで確認できなかった。",
+    url: "https://www.town.sayo.lg.jp/cms-sypher/www/gov/result.jsp?life_genre=048",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-165",
+  },
+  // ---- 第147巡ここまで ----
   // ---- 第145巡（2026-12-10・docs/data-sources.md §13-163） ----
   {
     // 南箕輪村（203858）R7〜R4。R8・R3・R2 は PDF の款別表で収録済み。この4年度は同じ表を XLSX だけで掲載（2025-08 の Wayback の写しでも PDF 版は無い）。
