@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1044,
+  "budgetCount": 1048,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7157,
-  "fileCount": 9867,
+  "sourceCount": 7168,
+  "fileCount": 9878,
   "archivedCount": 5254,
   "licenseOpen": 155,
-  "licensePermission": 6905,
+  "licensePermission": 6916,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4295,6 +4295,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "早島町",
+      "code": "334235",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
+    },
+    {
       "name": "呉市",
       "code": "342025",
       "years": 6,
@@ -5503,6 +5509,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "美作市",
       "code": "332151",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "美咲町",
+      "code": "336661",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },

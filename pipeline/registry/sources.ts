@@ -73308,6 +73308,113 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第145巡ここまで ----
+  // ---- 第161巡（2026-12-10・docs/data-sources.md §13-179） ----
+  // 早島町（岡山県・団体コード334235 ＝ 総務省 R6.json から実引き）。「当初予算概要」PDF（Excel 製）の「早島町一般会計歳入歳出一覧表」（千円）。
+  //   歳入は「（歳入）」、歳出は「（歳出）」で始まる（既定の見出し語は無いので指定が要る）。合計ラベルは既定の「歳入合計／歳出合計」。
+  //   物理ページ: R7〜R5 は 3/4、R4〜R2 は 4/5（R4〜R2 は表紙の後に1ページ多い）。
+  //   前年度列は当初（R7→R6 … R2→H31 の6組で全款一致。原典に「骨格」「肉付」の語は無い）。R4〜R2 の歳入に自動車取得税交付金（R4 は当年度0）。
+  //   R8（R8tousyo_gaiyou.pdf）は Microsoft Print To PDF 製で文字がアウトライン化されている（pdftotext 18 バイト）→ unrecordable.ts。
+  //   ライセンス: 「このサイトについて」（/soshiki/machizukuri_kikaku/gyomu/koho/this_site/931.html・2026-12-10）。「無断」で要許可。
+  //   リンク: 「…リンク設定は下記（早島町トップページ）へお願いします。他のページへのリンクの場合、…ご遠慮ください。」⇒ noDeepLink。
+  ...([
+    ["R7", "group/4/R7tousyoyosangaiyou.pdf", "soshiki/machizukuri_kikaku/gyomu/gyozaisei/zaisei_yosan_kessan/yosan/r7/4972.html", 3],
+    ["R6", "group/4/R6tousyoyosangaiyou.pdf", "soshiki/machizukuri_kikaku/gyomu/gyozaisei/zaisei_yosan_kessan/yosan/r6/4479.html", 3],
+    ["R5", "group/4/R5tousyoyosangaiyou.pdf", "soshiki/machizukuri_kikaku/gyomu/gyozaisei/zaisei_yosan_kessan/yosan/r5/4050.html", 3],
+    ["R4", "group/4/R4tousyoyosangaiyou.pdf", "gyosei_joho/gyozaisei/zaisei_yosan_kessan/yosan/r4/3156.html", 4],
+    ["R3", "group/4/R3tousyoyosangaiyou.pdf", "gyosei_joho/gyozaisei/zaisei_yosan_kessan/yosan/r3/3151.html", 4],
+    ["R2", "group/4/tousyoyosanngaiyou.pdf", "gyosei_joho/gyozaisei/zaisei_yosan_kessan/yosan/r2/3143.html", 4],
+  ] as const).map(([fy, file, page, rev]) => ({
+    id: `hayashima-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 早島町一般会計当初予算概要（一般会計歳入歳出一覧表）`,
+    publisher: "早島町",
+    url: `https://www.town.hayashima.lg.jp/material/files/${file}`,
+    landingPage: `https://www.town.hayashima.lg.jp/${page}`,
+    noDeepLink: true,
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "早島町（一般会計・団体コード334235）",
+    license: "早島町ウェブサイトに掲載されている情報（文章、写真、イラスト、画像、プログラム等）は、著作権の対象であり、法律によって保護されています。また、早島町ウェブサイト全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されます。無断で複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: { revenuePage: rev, expenditurePage: rev + 1, revenueHeading: "（歳入）", expenditureHeading: "（歳出）" },
+  } satisfies SourceEntry)),
+  // 美咲町（岡山県・団体コード336661 ＝ 総務省 R6.json から実引き。大阪府岬町 `misaki-yosan-*` とは別団体なので接頭は misaki-okayama-）。
+  //   当初予算書の「１ 総括 歳入歳出予算事項別明細書」（千円）。歳入22款・歳出13款（款13・14は無く15 予備費）。物理ページ R8 12/13・R7・R6 11/12。
+  //   ⚠ 歳出の総括は財源内訳の列見出し（一般財源／国県支出金 地方債 その他）が款1に付き、`expenditureHeading:"歳出"` だけだと
+  //     款1が「一般財源国県支出金地方債その他議会費」のまま Σ 差0 で素通りする。見出し「一般財源」＋HeaderExtra「国県支出金」で外れる（川西町（山形）と同じ）。
+  //   前年度列は当初（R8↔R7・R7↔R6 で全款一致）。原典に「骨格」「肉付」「修正」の語は無い。
+  //   R5・R4 は旧サイト（www.town.misaki.okayama.jp・WARP）の予算書が総括ごとスキャン画像で読めない。R3・R2 は旧サイトに当初予算書の掲載が無い（unrecordable.ts）。
+  //   2026年春に新ドメイン www.town.okayama-misaki.lg.jp へ移った（旧ドメインはトップへ転送）。
+  //   リンク: 「…トップページ以外のページへ直接リンクを設定する場合は、担当部署へお問い合わせください。」（533.html）⇒ noDeepLink。
+  ...([
+    ["R8", "reiwa8nentousyoyosannsyo", 12], ["R7", "17304", 11], ["R6", "15426", 11],
+  ] as const).map(([fy, file, page]) => ({
+    id: `misaki-okayama-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 美咲町歳入歳出予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "美咲町",
+    url: `https://www.town.okayama-misaki.lg.jp/material/files/group/4/${file}.pdf`,
+    landingPage: "https://www.town.okayama-misaki.lg.jp/gyoseijoho/gyosei-unei/2/3/1/1814.html",
+    noDeepLink: true,
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "美咲町（一般会計・団体コード336661）",
+    license: "美咲町ホームページのコンテンツ（文章・写真・画像などの情報）の著作権は、原則として美咲町に属します。一部の写真やイラストなどは、外部に著作権がある場合があります。このため、著作権法上認められている場合を除き、本サイトのコンテンツに関して、無断で複製、転載、改変、編集、頒布、販売などを行うことを禁止します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: page, expenditurePage: page + 1,
+      revenueHeading: "歳入", expenditureHeading: "一般財源", expenditureHeaderExtra: "国県支出金",
+    },
+  } satisfies SourceEntry)),
+  // 和気町（岡山県・団体コード333468 ＝ 総務省 R6.json から実引き）。当初予算書（一般・特別・事業会計の合冊 509p）の「歳入歳出予算事項別明細書 １ 総括」（千円）。
+  //   歳入20款（款1〜21・款8は欠番）＋番号なしの廃止款「自動車税環境性能割交付金」（当年度0・前年度9,000）・歳出11款（款10 災害復旧費の行が無い）。物理 p.17 歳入・p.18 歳出（財源内訳は p.19 の別ページなので款1に付かない）。
+  //   予算書ページ（2896.html）は令和7年9月議会の補正予算書から載せており、当初予算書は R8 だけ。R7〜R2 は収録できない（unrecordable.ts）。
+  //   R7 の一般会計予算は議会で修正可決（産業振興施設の委託料 4,778万円・土地購入費 822万円を削除）。R8 の前年度列の総額 10,354,000 は
+  //   原案 10,410,000 から 56,000 を引いた修正後（＝議決された R7 当初）と一致する ⇒ 修正後がその年度の当初なので prevNote は付けない（大東・八潮と同じ扱い）。
+  //   R8 は原案可決（3月定例会の審査結果 803231.pdf）。2026-04-05 に町長選があったが、予算書・会議録に「骨格」「肉付」の語は無い。
+  //   ライセンス: 現行サイトに著作権・利用条件・リンクの条項が無くフッターだけ（「サイトポリシー」は href の無いリンク）⇒ license-no-grant.ts。
+  //   旧サイト（2024年初めまで）の「サイトポリシーについて」は許可制で、トップページ以外へのリンクは担当へ問い合わせだった（現存しない）。現行の原文に条項が無いので noDeepLink は立てない。
+  {
+    id: "wake-yosansho-r8",
+    title: "令和8年度 和気町一般会計予算（歳入歳出予算事項別明細書 総括）",
+    publisher: "和気町",
+    url: "https://www.town.wake.lg.jp/material/files/group/1/yosansyoR8.pdf",
+    landingPage: "https://www.town.wake.lg.jp/gyoseijoho/gyozaisei/2896.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "和気町（一般会計・団体コード333468）",
+    license: "Copyright (c) 2024 Wake Town. All Rights Reserved.",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 17, expenditurePage: 18,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+    },
+  } satisfies SourceEntry,
+  // 吉備中央町（岡山県・団体コード336815 ＝ 総務省 R6.json から実引き）。総務課行政班「令和8年度吉備中央町事務事業、各種助成制度等のご案内」に載る
+  //   「令和8年度当初予算のあらまし」物理 p.4「２ 一般会計歳入財源調」・p.9「４ 一般会計歳出目的別調」（千円）。予算書・議案はウェブに無い。
+  //   ⚠ 歳入は自主財源（1）〜（8）・依存財源（1）〜（14）の括弧付き番号で、番号が群ごとに振り直される ⇒ 款番号は読まない（kanNoNumbers＋kanNoless）。
+  //     款の並びは原典どおり財源区分の順（標準の款順ではない）。全角の括弧・数字を stripChars で消す（p.4・p.9 では款番号と見出しにしか使われていない）。
+  //     自主財源・依存財源の小計行は HeaderExtra で落とす。kanNoNumbers が無いと、折り返し行頭の金額（10・900）が款番号に読まれて Σ がずれる（ゲートは捕まえる）。
+  //   前年度列は当初（列見出し「令和７年度当初」。広報きびちゅうおう 2025年5月号の特集の款別額〈万円〉と一致）。R8 は原案可決（令和8年第1回定例会・議案第23号）。
+  //   R7〜R2 は「あらまし」の掲載が無い（ウェブ掲載は R8 が初めて）⇒ unrecordable.ts。
+  //   リンク: 「ただし、リンク設定はトップページ…へお願いします。他のページへのリンクは、…ご遠慮ください。」（/site/userguide/link-policy.html）⇒ noDeepLink。
+  {
+    id: "kibichuo-yosan-aramashi-r8",
+    title: "令和8年度 吉備中央町当初予算のあらまし（一般会計歳入財源調・歳出目的別調）",
+    publisher: "吉備中央町",
+    url: "https://www.town.kibichuo.lg.jp/uploaded/life/19937_53117_misc.pdf",
+    landingPage: "https://www.town.kibichuo.lg.jp/soshiki/2/19937.html",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "吉備中央町（一般会計・団体コード336815）",
+    license: "「吉備中央町ウェブサイト」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として吉備中央町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、吉備中央町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 4, expenditurePage: 9,
+      revenueHeading: "一般会計歳入財源調", expenditureHeading: "一般会計歳出目的別調",
+      kanNoless: true, kanNoNumbers: true,
+      stripChars: { revenue: "（）０１２３４５６７８９", expenditure: "０１２３４５６７８９．" },
+      revenueHeaderExtra: "自主財源|依存財源",
+    },
+  } satisfies SourceEntry,
+  // ---- 第161巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
