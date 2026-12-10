@@ -1,0 +1,12 @@
+{
+  "sourceId": "mori-hokkaido-yosan-r6",
+  "files": [
+    {
+      "filename": "R6yosan.pdf",
+      "sha256": "84789cccd453b3ae6741f8aca03ed5fba8f1424db92c2848636643448f870fc6",
+      "bytes": 404755,
+      "fetchedAt": "2026-12-10T10:23:52.833Z",
+      "fetchedFrom": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/R6yosan.pdf"
+    }
+  ]
+}
