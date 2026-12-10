@@ -5996,6 +5996,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   // ---- 第160巡（2026-12-10・docs/data-sources.md §13-178） ----
   {
     // 湯浅町（303615）。町政情報 > 財政は「決算」「財政状況」だけ。財政事情（半期）は予算現額・収入済額、広報の当初予算報告は会計別総額の前年比と円グラフ（万円）。
+    //   ⚠ Wayback の全件検索はタイムアウトし、WARP は見ていない（過去に予算書を出していた時期が無いかは未確認。覆すならそこから）。
     code: "303615", name: "湯浅町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
     reason: "予算書・款別の予算資料がウェブに無い。広報の当初予算報告は前年度との比較が会計ごとの総額だけで、款別は当年度の金額（万円）と構成比だけ、歳入は区分をまとめてある。",
@@ -6031,7 +6032,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 岩美町（313025）R8〜R6。年度ページの構成表（/secure/12649/）が発行元で 404。Wayback は0件、WARP は館内限定。
     code: "313025", name: "岩美町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
     categories: ["no-material"],
-    reason: "年度ページの予算資料が発行元で消えていて（404）、ウェブ上の写しも見つからない。",
+    reason: "年度ページの予算資料が発行元で消えていて（404）、インターネットで見られる写しも無い（国立国会図書館の保存は館内限定）。",
     url: "https://www.iwami.gr.jp/4403.htm",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-178",
   },

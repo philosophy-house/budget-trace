@@ -2478,7 +2478,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       },
       {
         "fyLabel": "令和8年度・令和7年度・令和6年度",
-        "reason": "年度ページの予算資料が発行元で消えていて（404）、ウェブ上の写しも見つからない。",
+        "reason": "年度ページの予算資料が発行元で消えていて（404）、インターネットで見られる写しも無い（国立国会図書館の保存は館内限定）。",
         "checkedOn": "2026-12-10"
       }
     ]
