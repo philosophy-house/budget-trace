@@ -391,4 +391,8 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "豊丘村", license: "Copyright @ Village of Toyooka　All Rights Reserved" },
   //   高山村（長野県）はサイトマップに著作権・リンク・サイトポリシーのページが無い
   { who: "高山村（長野県）", license: "Copyright © Takayama Village All rights Reserved." },
+  // 第194巡（2026-12-11・docs/data-sources.md §13-212）。3町ともサイトに著作権・利用条件・リンクの条項が無く、フッターの表記だけ
+  { who: "津奈木町", license: "CopyRights 2015 town tsunagi Allrights Reserved." },
+  { who: "与論町", license: "Copyright (C)2023 Yoron Town." },
+  { who: "玉東町", license: "Copyrights(c)2021 Gyokuto Town All Rights Reserved" },
 ];
