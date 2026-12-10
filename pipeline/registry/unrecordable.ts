@@ -6090,5 +6090,14 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://warp.ndl.go.jp/20240413/20240412105435/https://www.town.koori.fukushima.jp/soshiki/soumu/4/4/yosan_1/R02_1/10217.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-174",
   },
+  {
+    // 遊佐町（064611）R5〜R2。R8〜R6 は当初予算の概要で収録済み。R5〜R2 の概要は旧サイト（/ou/somu/zaisei/files/3146/）から消えて WARP（2024-01-12 収集）にだけ残り、
+    //   4年度ともコピー機でスキャンした画像（Creator KM_C550i・KMBT_502）で pdftotext の出力が空。Wayback には0件。
+    code: "064611", name: "遊佐町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の当初予算の概要は紙をスキャンした画像で、文字として読み取れない（町のサイトからは消えており、国立国会図書館の保存分だけが残る）。",
+    url: "https://www.town.yuza.yamagata.jp/archive/contents-1154",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-174",
+  },
   // ---- 第156巡ここまで ----
 ];

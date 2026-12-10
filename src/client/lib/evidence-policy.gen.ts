@@ -57216,5 +57216,23 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20240413/20240412121529/https://www.town.koori.fukushima.jp/material/files/group/2/R3_tousyo_yosan.pdf",
     "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
     "target": "file"
+  },
+  "/sources/yuza-gaiyou-r8/R8当初予算の概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000001152_00/R8%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81.pdf",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/yuza-gaiyou-r7/R7_toushoyosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000001152_00/R7_toushoyosangaiyo.pdf",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/yuza-gaiyou-r6/R6_toushoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000001152_00/R6_toushoyosangaiyou.pdf",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    "target": "file"
   }
 };

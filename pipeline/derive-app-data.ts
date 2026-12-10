@@ -5467,6 +5467,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
       srcId: `koori-yosansho-${fy}`, muniCode: "073016", muniName: "桑折町", prefName: "福島県", isPref: false,
     })),
+    // 遊佐町は当初予算の概要（R8〜R6。R7 は議会修正後の額。R5〜R2 はスキャン画像）
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `yuza-gaiyou-${fy}`, muniCode: "064611", muniName: "遊佐町", prefName: "山形県", isPref: false,
+    })),
     // ---- 第156巡ここまで ----
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

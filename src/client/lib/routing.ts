@@ -80,6 +80,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "064025": "shirataka",
   "093432": "motegi",
   "073016": "koori",
+  "064611": "yuza",
   // ---- 第156巡ここまで ----
   // 第150巡（§13-168）
   "075019": "ishikawa-fukushima", // ⚠ 石川県のスラグ "ishikawa" と区別
