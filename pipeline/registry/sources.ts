@@ -79152,6 +79152,81 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第176巡ここまで ----
+  // ==== 第186巡（2026-12-11・docs/data-sources.md §13-204）====
+  // 今金町（北海道瀬棚郡・団体コード013706 ＝ 総務省 R6.json から実引き）。予算書はウェブに無く、財政「各年度当初予算の概要」
+  //   （/gyousei/gyouseiinfo/zaisei/post_123.html）の「今金町予算の概要」（PDF の題「今年のまちづくりYYYY」・Excel から作成・7〜8p）を使う。
+  //   p.2「② 一般会計収入の内訳」・p.3「④ 一般会計支出の内訳（費目別）」（千円・款番号なし）。R7〜R2 共通の様式・ページ。
+  //   ⚠ 右側の欄外の解説文が款名に連結する（歳出は「道路、橋りょう、公営住宅等の維持や土木費」「除雪に要する経費消防費」が
+  //     Σ差0 のまま通る）⇒ CropX 0〜350pt が必須（金額の右端 347pt・解説文の左端 351pt。6年度とも同じ位置）。
+  //   前年度列: R7↔R6・R5↔R4・R4↔R3・R3↔R2 は全款一致（当初）。⚠ R6 と R2 は列見出しが「（６月補正後）」で、
+  //     パーサの自動判定は「当初」になる ⇒ prevBasis:"補正後" を明示。R5・H31 は骨格予算（skeleton-budgets.ts）。
+  //   R8 は年度一覧に無い（2026-12-11）⇒ unrecordable.ts。
+  //   ⚠ R7 の URL は末尾が「.pdf.crdownload」（発行元のリンクのまま。application/pdf が返る）。raw のファイル名もこのまま
+  //     （要許可なので配信しない写しで、画面のリンクは発行元へ振り替わる）。
+  // ライセンス: 著作権・利用規約・リンクのページが無く、フッターだけ ⇒ license-no-grant.ts で要許可。オープンデータ（CC BY 4.0）は
+  //   道のポータルの3件だけで本資料に及ばない。リンクの条項も無い ⇒ noDeepLink は立てない。
+  ...([
+    ["R7", "https://www.town.imakane.lg.jp/gyousei/2025HP%E7%94%A8.pdf.crdownload"],
+    ["R6", "https://www.town.imakane.lg.jp/gyousei/2024%E8%B2%A1%E6%94%BF%E7%B7%A8%28%EF%BC%A8%EF%BC%B0%29%20%281%29.pdf"],
+    ["R5", "https://www.town.imakane.lg.jp/f7a577900a5dbff3ef53144063c622d9.pdf"],
+    ["R4", "https://www.town.imakane.lg.jp/4013fcf5a0b188d228b6612f1b71cb8e.pdf"],
+    ["R3", "https://www.town.imakane.lg.jp/gyousei/%E4%BB%8A%E5%B9%B4%E3%81%AE%E3%81%BE%E3%81%A1%E3%81%A5%E3%81%8F%E3%82%8A2021.pdf"],
+    ["R2", "https://www.town.imakane.lg.jp/gyousei/%E4%BB%8A%E5%B9%B4%E3%81%AE%E3%81%BE%E3%81%A1%E3%81%A5%E3%81%8F%E3%82%8A2020.pdf"],
+  ] as const).map(([fy, url]) => ({
+    id: `imakane-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 今金町予算の概要（一般会計収入・支出の内訳）`,
+    publisher: "今金町",
+    url,
+    landingPage: "https://www.town.imakane.lg.jp/gyousei/gyouseiinfo/zaisei/post_123.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "今金町（一般会計・団体コード013706）",
+    license: "©2009-2014 今金町役場. All rights reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 2, expenditurePage: 3,
+      revenueHeading: "一般会計収入の内訳", expenditureHeading: "一般会計支出の内訳",
+      revenueTotalLabel: "収入合計", expenditureTotalLabel: "支出合計",
+      kanNoless: true,
+      revenueCropX: { from: 0, to: 350 }, expenditureCropX: { from: 0, to: 350 },
+      ...(fy === "R6" ? {
+        prevBasis: "補正後" as const,
+        prevNote: "令和5年度の当初予算は町長・町議会議員の改選期のため政策的な事業を計上しない骨格予算だったので、前年度の額は政策的な事業を計上した6月補正後の額です（資料に明記）。",
+      } : fy === "R2" ? {
+        prevBasis: "補正後" as const,
+        prevNote: "令和元年度の当初予算は町長・町議会議員の改選期のため政策的な新規事業を計上しない骨格予算だったので、前年度の額は6月補正後の額です（資料に明記）。",
+      } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 訓子府町（北海道常呂郡・団体コード015491 ＝ 総務省 R6.json から実引き）。政策推進課「訓子府町の予算」（/life/kikaku/yosan.html）は
+  //   最新年度だけの上書き式で、R8 だけ（R7〜R2 は現行サイト・Wayback・WARP のどこにも無い ⇒ unrecordable.ts）。
+  //   一般会計予算書の事項別明細書「1.総括」。物理 p.13（歳入）・p.14（歳出）＝印字と同じ。千円。歳入21款・歳出14款。
+  //   款名は原典どおり: 歳入の款17「寄付金」（寄附金ではない）、歳出の款13「給与費」。
+  //   ⚠ 歳出の表頭（財源内訳の「額 額 一般財源」「国道支 出金 地 方 債 その他」）が款1 の名前に連結する ⇒ expenditureHeaderExtra。
+  //   ⚠ 歳出の款6「農林水産業 / 費」が2行に折り返し、「費」が款7 の頭に付く ⇒ kanNameContinues。どちらも外すと Σ差0 のまま通る。
+  //   前年度列は R7 当初（合計 5,378,700 千円＝広報くんねっぷ 2025年4月号の「令和7年度 当初予算額」53億7,870万円）。款ごとの照合は R7 の款別資料が無くできない。
+  //   「骨格」「肉付」の語は0件。予算書は議案版（p.4「議案第 11 号」）で、広報 2026年4月号に「原案どおり可決」。
+  // ライセンス: 「無断で複製・転用することはできません」⇒ 語彙で要許可。オープンデータ（CC BY 4.0）は一覧の6件（広報・議会だより等）だけで予算書に及ばない。
+  //   リンク「リンクは、原則として自由です」＋明記の依頼＋お断りの条件だけ（/about_riku.html）⇒ §11h の第1群・第2群に当たらず noDeepLink は立てない。
+  {
+    id: "kunneppu-yosansho-r8",
+    title: "令和8年度 訓子府町一般会計予算書（歳入歳出予算事項別明細書 総括）",
+    publisher: "訓子府町",
+    url: "https://www.town.kunneppu.hokkaido.jp/fs/1/8/6/9/5/2/_/R8yosan_ippan.pdf",
+    landingPage: "https://www.town.kunneppu.hokkaido.jp/life/kikaku/yosan.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "訓子府町（一般会計・団体コード015491）",
+    license: "ホームページに掲載されている写真、イラスト、音声、記事等は、著作権法で保護されており、原則として著作権は、訓子府町に帰属します。私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、記事などは、無断で複製・転用することはできません。使用許諾は、必ずそれぞれのページを所管する担当課にご確認ください（担当課は、それぞれのページ下部に記載しています）。",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 13, expenditurePage: 14,
+      revenueHeading: "総括", expenditureHeading: "歳出",
+      expenditureHeaderExtra: "一般財源|国道支出金",
+      kanNameContinues: { expenditure: [6] },
+    },
+  },
+  // ---- 第186巡ここまで ----
   // ---- 第180巡（2026-12-10・docs/data-sources.md §13-198） ----
   // 真室川町（山形県最上郡・団体コード 063649 ＝ 総務省 R6.json から実引き）。「当初予算概要説明書」p.7「歳入 款別」・p.9「歳出 款別」（千円）。
   //   列は [前年度, 当年度, 比較増減, 増減率, 構成比] の逆順 ⇒ prevColumnFirst。合計行は歳入・歳出とも「合計」。物理 p.7・p.9 は R8〜R2 で同じ。

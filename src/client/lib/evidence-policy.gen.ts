@@ -61747,6 +61747,48 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
     "target": "file"
   },
+  "/sources/imakane-yosan-gaiyou-r7/2025HP用.pdf.crdownload": {
+    "mode": "origin",
+    "href": "https://www.town.imakane.lg.jp/gyousei/2025HP%E7%94%A8.pdf.crdownload",
+    "license": "©2009-2014 今金町役場. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/imakane-yosan-gaiyou-r6/2024財政編(ＨＰ) (1).pdf": {
+    "mode": "origin",
+    "href": "https://www.town.imakane.lg.jp/gyousei/2024%E8%B2%A1%E6%94%BF%E7%B7%A8%28%EF%BC%A8%EF%BC%B0%29%20%281%29.pdf",
+    "license": "©2009-2014 今金町役場. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/imakane-yosan-gaiyou-r5/f7a577900a5dbff3ef53144063c622d9.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.imakane.lg.jp/f7a577900a5dbff3ef53144063c622d9.pdf",
+    "license": "©2009-2014 今金町役場. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/imakane-yosan-gaiyou-r4/4013fcf5a0b188d228b6612f1b71cb8e.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.imakane.lg.jp/4013fcf5a0b188d228b6612f1b71cb8e.pdf",
+    "license": "©2009-2014 今金町役場. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/imakane-yosan-gaiyou-r3/今年のまちづくり2021.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.imakane.lg.jp/gyousei/%E4%BB%8A%E5%B9%B4%E3%81%AE%E3%81%BE%E3%81%A1%E3%81%A5%E3%81%8F%E3%82%8A2021.pdf",
+    "license": "©2009-2014 今金町役場. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/imakane-yosan-gaiyou-r2/今年のまちづくり2020.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.imakane.lg.jp/gyousei/%E4%BB%8A%E5%B9%B4%E3%81%AE%E3%81%BE%E3%81%A1%E3%81%A5%E3%81%8F%E3%82%8A2020.pdf",
+    "license": "©2009-2014 今金町役場. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kunneppu-yosansho-r8/R8yosan_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kunneppu.hokkaido.jp/fs/1/8/6/9/5/2/_/R8yosan_ippan.pdf",
+    "license": "ホームページに掲載されている写真、イラスト、音声、記事等は、著作権法で保護されており、原則として著作権は、訓子府町に帰属します。私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、記事などは、無断で複製・転用することはできません。使用許諾は、必ずそれぞれのページを所管する担当課にご確認ください（担当課は、それぞれのページ下部に記載しています）。",
+    "target": "file"
+  },
   "/sources/mamurogawa-yosan-gaiyo-r8/R8yosangaiyo.pdf": {
     "mode": "origin",
     "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/R8yosangaiyo.pdf",

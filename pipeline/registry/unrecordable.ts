@@ -8037,6 +8037,89 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-194",
   },
   // ---- 第176巡ここまで ----
+  // ==== 第186巡（2026-12-11・docs/data-sources.md §13-204）====
+  {
+    // 上士幌町（016331）。財政状況（/page/00000065）は財政状況資料集と半期ごとの財政事情説明書（予算現額・収入済額で前年度の列なし）だけで、予算書・予算の概要は無い。
+    //   広報かみしほろ4月号「まちの予算」（R8〜R2）はスキャン画像の PDF（テキスト層なし）で、款別はドーナツグラフ（万円・少額の款は「その他」）、款ごとの前年度額は無い。
+    code: "016331", name: "上士幌町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "scanned-image", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事はスキャン画像で、款別はグラフだけで前年度の額が無い。財政事情説明書は補正後の予算現額で前年度の額が無い。",
+    url: "https://www.kamishihoro.jp/page/00000065",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
+  {
+    // 奈井江町（014249）。財政状況（/town/zaisei/）は決算概要・財政状況資料集・財務書類・健全化計画だけで、予算の資料は無い（サイトマップ250リンクにも無い）。
+    //   広報ないえ4月号（R8〜R2）の予算の頁は円グラフ（万円・歳出は「職員費」を別立てにし少額の款を「その他」にまとめる・款ごとの前年度額なし）。
+    code: "014249", name: "奈井江町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は円グラフで、款をまとめており、款ごとの前年度の額が無い。",
+    url: "https://www.town.naie.hokkaido.jp/town/zaisei/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
+  {
+    // 長万部町（013471）。「予算・決算」（/life/7/28/105/）は財務書類だけ。WARP の旧サイトの財政ページ（2016・2020）にも予算は無い。
+    //   広報おしゃまんべ4月号の予算特集は当年度だけ（歳入は9区分にまとめる）、議会だより5月号は会計別の総額だけ。6月号の予算執行状況は補正後の現計。
+    code: "013471", name: "長万部町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の予算特集は当年度の額だけで歳入を区分にまとめており、議会だよりは会計ごとの総額だけ。",
+    url: "https://www.town.oshamambe.lg.jp/life/7/28/105/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
+  {
+    // 佐呂間町（015521）。財政のページの「予算の状況」は「まちのしごと」（R8〜H25）だけで、歳入は独自のまとまり・歳出は性質別、前年度は総額だけ（R5〜R2 はテキスト層なし）。
+    //   広報5月号の款別歳出は円グラフ（万円・前年度なし）、財政事情は補正後の予算額で前年度の列なし。
+    code: "015521", name: "佐呂間町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書がウェブに無い。予算の資料は歳入を独自の区分、歳出を性質別にまとめた要約で、款別ではなく、前年度は総額だけ。",
+    url: "https://town.saroma.hokkaido.jp/shoukai/zaisei/zaiseizizyou.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
+  {
+    // 由仁町（014273）。サイト（WordPress のメディア4,263件・投稿356件）に予算書・予算の概要は無い。旧サイトの財政ページ（Wayback 2021-12）にも無い。
+    //   広報ゆに4月号「予算の概要」は万円・歳入は区分にまとめ・前年度は差額だけ（R8・R7 は画像）、R5 は骨格予算で会計別の総額だけ。R3・R2 の広報は未確認なので載せない。
+    code: "014273", name: "由仁町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は万円で、歳入を区分にまとめており、前年度は差額だけ。",
+    url: "https://www.town.yuni.lg.jp/chosei/kohoyuni-index",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
+  {
+    // 蘭越町（013943）。サイトに予算・財政の欄が無く、「まちからの公開資料」（約120件）にも予算書は無い。
+    //   議会だよりの「会計別予算集計表」（R8〜R3）は会計ごとの総額だけ。広報6月号の予算執行状況は予算現額で款をまとめ、前年度の列が無い。
+    code: "013943", name: "蘭越町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。議会だよりの予算の表は会計ごとの総額だけで、款別の内訳が無い。",
+    url: "https://www.town.rankoshi.hokkaido.jp/administration/town/detail.html?content=287",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
+  {
+    // 中富良野町（014613）。サイトの全492ページに予算書・予算の概要は無い（財政カテゴリは健全化判断比率・財政状況資料集・財務書類など）。
+    //   広報なかふらの4月号「令和N年度の予算」は会計別の総額の比較と一般会計の円グラフ（歳出は「給与費」を別立て）で、款ごとの前年度額は無い（R8・R6 を確認）。
+    code: "014613", name: "中富良野町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は、前年度との比較が会計ごとの総額だけで、一般会計の内訳は円グラフだけ。",
+    url: "https://www.town.nakafurano.lg.jp/hotnews/category/134.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
+  {
+    // 訓子府町（015491）。「訓子府町の予算」は最新年度だけの上書き式で、R8 だけ収録した（kunneppu-yosansho-r8）。
+    //   R7〜R2 は現行サイト・Wayback（/fs/ 配下5,422 URL）・WARP（2020-04〜2021-01 の写しはファイルなし、その後は 2026-07 まで写しなし）のどこにも無い。
+    code: "015491", name: "訓子府町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算のページは最新年度だけの上書き式で、令和7年度以前の予算書はウェブにも国立国会図書館・Internet Archive の保存にも無い。",
+    url: "https://www.town.kunneppu.hokkaido.jp/life/kikaku/yosan.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
+  {
+    // 今金町（013706）。「各年度当初予算の概要」の年度一覧に R8 が無い（R7〜R2 は imakane-yosan-gaiyou-* で収録）。
+    //   財政状況の公表・広報いまかね4〜6月号・まちづくり情報誌 No.46 にも予算の表は無い。
+    code: "013706", name: "今金町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["no-material"],
+    reason: "令和8年度の予算の概要が、町のウェブサイトにまだ掲載されていない。",
+    url: "https://www.town.imakane.lg.jp/gyousei/gyouseiinfo/zaisei/post_123.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
+  },
+  // ---- 第186巡ここまで ----
   // ---- 第180巡（2026-12-10・docs/data-sources.md §13-198） ----
   {
     // 色麻町（宮城・044440）。財政のページは健全化判断比率・財政状況資料集・財務書類・財政計画などだけで、予算書・予算の概要が無い。

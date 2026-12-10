@@ -5216,6 +5216,12 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `minamiizu-yosansho-${fy}`, muniCode: "223042", muniName: "南伊豆町", prefName: "静岡県", isPref: false,
     })),
     // ---- 第176巡ここまで ----
+    // 第186巡（§13-204）。今金町は予算の概要（R8 は未掲載）、訓子府町は予算書の総括（R8 だけ）。
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `imakane-yosan-gaiyou-${fy}`, muniCode: "013706", muniName: "今金町", prefName: "北海道", isPref: false,
+    })),
+    { srcId: "kunneppu-yosansho-r8", muniCode: "015491", muniName: "訓子府町", prefName: "北海道", isPref: false },
+    // ---- 第186巡ここまで ----
     // 第175巡（§13-193）。長南町は予算大綱（予算概要）の一般会計予算【歳入】【歳出】（予算書は全年度スキャン）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `chonan-yosan-taikou-${fy}`, muniCode: "124273", muniName: "長南町", prefName: "千葉県", isPref: false,
