@@ -1,0 +1,12 @@
+{
+  "sourceId": "inami-wakayama-yosansho-r2",
+  "files": [
+    {
+      "filename": "R2_ippantousho.pdf",
+      "sha256": "66a50826f67cf1f9b1f776428c4eb85281effc68d3259ae1d2f0f0311f215bd6",
+      "bytes": 561578,
+      "fetchedAt": "2026-12-10T13:30:22.303Z",
+      "fetchedFrom": "https://www.town.wakayama-inami.lg.jp/cmsfiles/contents/0000001/1086/R2_ippantousho.pdf"
+    }
+  ]
+}

@@ -691,6 +691,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "465259": "setouchi-kagoshima", // ⚠ 岡山県瀬戸内市 332127 が "setouchi"
   "433489": "misato-kumamoto", // ⚠ 三郷市 112372 が "misato"。宮城・埼玉の美里町、秋田の美郷町とは別団体
   // ---- 第173巡ここまで ----
+  // 第177巡（2026-12-10・§13-195）
+  "215066": "shirakawa-gifu", // 大野郡白川村とは別団体
+  "244708": "watarai",
+  "293458": "ando",
+  "263435": "ide",
+  "303909": "inami-wakayama", // ⚠ 兵庫県稲美町 283819 が "inami-hyogo"
+  "344311": "osakikamijima",
+  // ---- 第177巡ここまで ----
   // 第183巡（2026-12-10・§13-201）
   "464902": "kinko",
   "464911": "minamiosumi",
@@ -1080,7 +1088,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "042064": "shiroishi-miyagi", // ⚠ 佐賀県白石町 414255（"shiroishi-saga"）とは別団体
   "113859": "kamisato",
   "083020": "ibarakimachi", // ⚠ 大阪府茨木市 272116 とは別団体
-  "283819": "inami-hyogo", // ⚠ 和歌山県印南町 303909 とは別団体（印南町は未収録）
+  "283819": "inami-hyogo", // ⚠ 和歌山県印南町 303909（inami-wakayama）とは別団体
   "012149": "wakkanai",
   "122238": "kamogawa",
   "202061": "suwa",
