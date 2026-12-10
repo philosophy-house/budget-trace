@@ -648,6 +648,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "384020": "tobe",
   "432059": "minamata",
   "342157": "etajima",
+  // 第169巡（2026-12-10・§13-187）
+  "024414": "sannohe",
+  "014231": "nanporo",
+  "023621": "owani",
+  "016365": "shimizu-hokkaido", // ⚠ 静岡県清水町 223417 が "shimizu-shizuoka"
+  // ---- 第169巡ここまで ----
   // 第154巡（2026-12-10・§13-172）
   "015458": "shari",
   "024465": "hashikami",
@@ -873,7 +879,7 @@ const MUNI_SLUGS: Record<string, string> = {
   // ---- 第115巡ここまで ----
   // 第112巡（2026-11-26）
   "283827": "harima",
-  "223417": "shimizu-shizuoka", // ⚠ 北海道清水町 016365 とは別団体（北海道清水町は未収録）
+  "223417": "shimizu-shizuoka", // ⚠ 北海道清水町 016365（"shimizu-hokkaido"）とは別団体
   "212211": "kaizu", // ⚠ 大阪府貝塚市 272086 が "kaizuka"
   "293636": "tawaramoto",
   "202100": "komagane",
