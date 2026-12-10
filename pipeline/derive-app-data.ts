@@ -5340,6 +5340,21 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `taishi-osaka-yosan-${kind}-${fy}`, muniCode: "273813", muniName: "太子町", prefName: "大阪府", isPref: false,
     })),
     // ---- 第160巡ここまで ----
+    // 第170巡（§13-188）。一般会計当初予算。五霞町 R2 は予算書の歳出総括にテキスト層が無いので予算案の概要（srcId が別系統）。
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `hanawa-yosan-setsumei-${fy}`, muniCode: "074837", muniName: "塙町", prefName: "福島県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `goka-yosansho-${fy}`, muniCode: "085421", muniName: "五霞町", prefName: "茨城県", isPref: false,
+    })),
+    { srcId: "goka-yosan-gaiyou-r2", muniCode: "085421", muniName: "五霞町", prefName: "茨城県", isPref: false },
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `kawachi-ibaraki-yosansho-${fy}`, muniCode: "084476", muniName: "河内町", prefName: "茨城県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `otaki-yosansho-${fy}`, muniCode: "124419", muniName: "大多喜町", prefName: "千葉県", isPref: false,
+    })),
+    // ---- 第170巡ここまで ----
     // ---- 第147巡（§13-165）。一般会計当初予算 ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `shimanto-cho-yosan-${fy}`, muniCode: "394122", muniName: "四万十町", prefName: "高知県", isPref: false,
