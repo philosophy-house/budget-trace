@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1215,
+  "budgetCount": 1221,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8041,
-  "fileCount": 10760,
-  "archivedCount": 5306,
+  "sourceCount": 8075,
+  "fileCount": 10794,
+  "archivedCount": 5307,
   "licenseOpen": 162,
-  "licensePermission": 7782,
+  "licensePermission": 7816,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2465,6 +2465,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "富加町",
+      "code": "215023",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "伊東市",
       "code": "222089",
       "years": 7,
@@ -3145,6 +3151,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "河合町",
       "code": "294276",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "吉野町",
+      "code": "294411",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3859,6 +3871,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "菊陽町",
       "code": "434043",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "高森町",
+      "code": "434281",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -5291,6 +5309,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R7（5年度）"
     },
     {
+      "name": "喬木村",
+      "code": "204153",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "垂井町",
       "code": "213616",
       "years": 5,
@@ -5451,6 +5475,12 @@ export const ROADMAP_PROGRESS = {
       "code": "293423",
       "years": 5,
       "range": "R2〜R8（5年度）"
+    },
+    {
+      "name": "三朝町",
+      "code": "313645",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
     },
     {
       "name": "北栄町",
@@ -6133,6 +6163,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "加美町",
       "code": "044458",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "女川町",
+      "code": "045811",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },
