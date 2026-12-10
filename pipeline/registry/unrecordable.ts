@@ -6996,4 +6996,69 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
   },
   // ---- 第155巡ここまで ----
+  // ---- 第176巡（§13-194）----
+  {
+    // 西伊豆町（223069）。財政の索引（/kakuka/soumu/gyouzai/zaisei.html）は財政事情・財政状況資料集・健全化判断比率だけで、予算書・予算の概要は無い（Wayback の CDX でも過去に0件）。
+    //   財政事情報告書（6月報告）は款別の当初予算額があるが前年度列が無い（R7 下半期〜R1 下半期の11本で「前年」0件）。広報にしいず4月号は歳出が当年度だけ・歳入は円グラフ。
+    code: "223069", name: "西伊豆町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・当初予算の概要が掲載されていない。款別の当初予算額が載る財政事情報告書と広報紙には、前年度の額が無い。",
+    url: "https://www.town.nishiizu.shizuoka.jp/kakuka/soumu/gyouzai/zaisei_jijou.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-194",
+  },
+  {
+    // 南部町（山梨県・193666）。財政課「町の予算詳解」（R8〜R2）・議会だより・広報なんぶの当初予算の記事は円グラフ（万円・「その他」にまとめた款あり・款ごとの前年度額なし）。
+    //   予算詳解・議会だよりの PDF は日本語フォントに ToUnicode が無くテキスト層が化けている（「南部町」「議会費」0件）。予算書はウェブに無い。
+    code: "193666", name: "南部町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "broken-text-layer"],
+    reason: "町のウェブサイトに予算書が掲載されていない。予算の解説資料と広報紙の当初予算の記事は円グラフで、款ごとの前年度の額が無く、PDF の文字も化けている。",
+    url: "https://www.town.nanbu.yamanashi.jp/kakuka/zaisei/yosansyokai.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-194",
+  },
+  {
+    // 立科町（203246）。財政のページ（/gyoseijoho/gyozaisei/）は財政状況と「予算」（地方消費税の使途の1件だけ）で、予算書・予算の概要は無い。
+    //   当初予算の款別は広報たてしなの予算特集だけ: 億・万円の丸め（「端数調整」）・款番号なし・前年度額なし（増減額だけ）・歳入の交付金類はまとめた行。R8 は文字の層が無い。
+    code: "203246", name: "立科町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・当初予算の概要が掲載されていない。広報紙の当初予算の記事は万円単位に丸めた額で、前年度の額が無く、歳入の交付金はまとめて載せている。",
+    url: "https://www.town.tateshina.nagano.jp/gyoseijoho/gyozaisei/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-194",
+  },
+  {
+    // 大島町（東京都・133612）。「東京都大島町予算資料」p.2 一般会計歳入・p.3 目的別歳出（千円・テキスト層あり）。当年度総額と前年度総額のあいだに
+    //   一般財源（歳出は財源内訳も）の列が挟まり、空欄のセルで整数が詰まって前年度の添字が行ごとに動く。既定の推測は前年度に一般財源を読む（R8 歳入は Σ差0 で通る）。
+    //   文字が回転して描かれ、座標で列を選ぶ指定も合わない ⇒ issue #551。
+    code: "133612", name: "大島町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "予算資料には款別の当初予算と前年度の額があるが、表の列の並びがこちらの読み取り処理に合わず、前年度の額を正しく読み分けられない。",
+    url: "https://www.town.oshima.tokyo.jp/soshiki/seisaku/yosan12.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-194",
+  },
+  {
+    // 昭和村（群馬県・104485）R6〜R2。予算書のページ（/kurashi/gyousei/yosansho/）は R7 から開設で、R8・R7 だけ（収録済み）。同じ規則の R06〜R02 の URL は 404。
+    //   広報しょうわ4月号の当初予算特集は円グラフで、款ごとの前年度額が揃っていない。
+    code: "104485", name: "昭和村", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書はウェブに掲載されていない（予算書のページは令和7年度から）。広報紙の当初予算の記事は円グラフで、款ごとの前年度の額が揃っていない。",
+    url: "https://www.vill.showa.gunma.jp/kurashi/gyousei/yosansho/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-194",
+  },
+  {
+    // 南伊豆町（223042）R5。一般会計予算（R5ippan0.pdf）は ToUnicode の無い化けた PDF で、歳入の総括が見開き2ページ（款名と本年度額／前年度額と比較）。
+    //   decodeGarble は通常の経路にしか掛からず、見開きの経路では復号されないため throw する（歳出は decodeGarble で読める）⇒ issue #552。
+    code: "223042", name: "南伊豆町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["parser-unsupported", "broken-text-layer"],
+    reason: "この年度の予算書は文字が化けた PDF で、歳入の表が2ページに分かれている。この組み合わせはいまの読み取り処理では読めない。",
+    url: "https://www.town.minamiizu.shizuoka.jp/docs/2023032700012/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-194",
+  },
+  {
+    // 南伊豆町（223042）R4〜R2。一般会計と特別会計を1冊にまとめた予算書（R4ippann.pdf・tousyoyosann.pdf・R2tousyoyosann.pdf）はスキャン画像（R4 は 300dpi CCITT）。説明資料もスキャン。
+    code: "223042", name: "南伊豆町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書と説明資料はページ全体が画像の PDF で、文字として読み取れない。",
+    url: "https://www.town.minamiizu.shizuoka.jp/docs/2022031600019/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-194",
+  },
+  // ---- 第176巡ここまで ----
 ];

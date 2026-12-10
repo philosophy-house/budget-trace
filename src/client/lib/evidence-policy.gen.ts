@@ -59358,5 +59358,203 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.kyotamba.kyoto.jp/kakukakarasagasu/zaiseika/5/2/2/12/1867.html",
     "license": "京丹波町ホームページに掲載されている画像、文書、その他すべてのコンテンツの著作権は原則として京丹波町にあります。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
     "target": "page"
+  },
+  "/sources/showa-gunma-yosansho-r8/R08ippankaikeitosho.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.showa.gunma.jp/kurashi/gyousei/yosansho/files/01/R08ippankaikeitosho.pdf",
+    "license": "copyright © Showa Village All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/showa-gunma-yosansho-r7/R07ippankaikeitosho.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.showa.gunma.jp/kurashi/gyousei/yosansho/files/01/R07ippankaikeitosho.pdf",
+    "license": "copyright © Showa Village All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/shibayama-yosansho-r8/R8toushoyosannsho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/0000006403.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shibayama-yosansho-r7/R7tousho_20250324.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/0000005956.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shibayama-yosansho-r6/R6tousho20250324.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/0000005527.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shibayama-yosansho-r5/R5_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/0000005124.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shibayama-yosansho-r4/R4tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/0000004766.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shibayama-yosansho-r3/R3tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/0000004237.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shibayama-yosansho-r2/R2tousyoyosannsyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/0000003719.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/minamiizu-yosansho-r8/R8ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamiizu.shizuoka.jp/docs/2026032500026/",
+    "license": "南伊豆町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、南伊豆町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/minamiizu-yosansho-r7/R7ippan0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamiizu.shizuoka.jp/docs/2025040400045/",
+    "license": "南伊豆町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、南伊豆町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/minamiizu-yosansho-r6/R6ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamiizu.shizuoka.jp/docs/2024032200021/",
+    "license": "南伊豆町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、南伊豆町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/yokoze-yosansho-r8/01-一般議案_R8当初.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/103",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yokoze-yosansho-r7/01_一般_R7_当初.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/103",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yokoze-yosansho-r6/01-一般_R6当初.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/103",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yokoze-yosansho-r5/01-一般_R5当初.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/103",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yokoze-yosansho-r4/01-一般_R4当初.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/103",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yokoze-yosansho-r3/一般会計_R3当初.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/103",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yokoze-yosansho-r2/令和2年-一般会計当初.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/103",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/hachijo-yosansho-r8/ipp01.pdf": {
+    "mode": "origin",
+    "href": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130551/ipp01.pdf",
+    "license": "Copyright © Hachijo Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/hachijo-yosansho-r7/ipp01.pdf": {
+    "mode": "origin",
+    "href": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22124621/ipp01.pdf",
+    "license": "Copyright © Hachijo Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/hachijo-yosansho-r6/ipp01-1.pdf": {
+    "mode": "origin",
+    "href": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24100955/ipp01-1.pdf",
+    "license": "Copyright © Hachijo Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/hachijo-yosansho-r5/ipp01-2.pdf": {
+    "mode": "origin",
+    "href": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24113417/ipp01-2.pdf",
+    "license": "Copyright © Hachijo Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/hachijo-yosansho-r4/ipp01-3.pdf": {
+    "mode": "origin",
+    "href": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24135643/ipp01-3.pdf",
+    "license": "Copyright © Hachijo Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/hachijo-yosansho-r3/ipp01-4.pdf": {
+    "mode": "origin",
+    "href": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24150321/ipp01-4.pdf",
+    "license": "Copyright © Hachijo Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/hachijo-yosansho-r2/ipp01-5.pdf": {
+    "mode": "origin",
+    "href": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24182518/ipp01-5.pdf",
+    "license": "Copyright © Hachijo Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/shinano-yosan-gaiyou-r8/__8_____________________________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shinano.lg.jp/fs/7/9/5/3/9/1/_/__8_____________________________.pdf",
+    "license": "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinano-yosan-gaiyou-r7/__7_____________________________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shinano.lg.jp/fs/7/9/2/6/5/9/_/__7_____________________________.pdf",
+    "license": "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinano-yosan-gaiyou-r6/________HP____.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shinano.lg.jp/fs/7/8/9/7/9/5/_/________HP____.pdf",
+    "license": "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinano-yosan-gaiyou-r5/__5_____________________________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shinano.lg.jp/fs/7/8/7/2/8/5/_/__5_____________________________.pdf",
+    "license": "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinano-yosan-gaiyou-r4/R4________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shinano.lg.jp/fs/7/8/5/1/3/8/_/R4________.pdf",
+    "license": "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinano-yosan-gaiyou-r3/R3________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shinano.lg.jp/fs/7/7/9/5/4/1/_/R3________.pdf",
+    "license": "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    "target": "file"
+  },
+  "/sources/shinano-yosan-gaiyou-r2/2gaiyousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shinano.lg.jp/fs/7/7/9/5/2/6/_/2gaiyousyo.pdf",
+    "license": "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    "target": "file"
   }
 };
