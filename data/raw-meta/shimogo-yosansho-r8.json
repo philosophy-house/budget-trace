@@ -1,0 +1,12 @@
+{
+  "sourceId": "shimogo-yosansho-r8",
+  "files": [
+    {
+      "filename": "r8yosan.pdf",
+      "sha256": "7481d143418c3c98a4fc89b621b46d219998acb70332d608d952f8668ef7946a",
+      "bytes": 1270640,
+      "fetchedAt": "2026-12-10T15:21:31.092Z",
+      "fetchedFrom": "https://www.town.shimogo.fukushima.jp/material/files/group/1/r8yosan.pdf"
+    }
+  ]
+}

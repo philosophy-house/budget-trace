@@ -1350,6 +1350,10 @@ const MUNI_SLUGS: Record<string, string> = {
   "075035": "hirata",
   "075469": "futaba",
   "063614": "kaneyama-yamagata", // ⚠ 福島県金山町 074454 とは別
+  // 第190巡（2026-12-11・docs/data-sources.md §13-208）
+  "133086": "okutama",
+  "104248": "naganohara",
+  "073628": "shimogo",
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }
