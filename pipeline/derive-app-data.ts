@@ -6073,6 +6073,25 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `shimonita-yosansho-${fy}`, muniCode: "103829", muniName: "下仁田町", prefName: "群馬県", isPref: false,
     })),
     // ---- 第180巡ここまで ----
+    // 第189巡（§13-207）。一般会計当初予算。朝日町（山形）は報道用資料の款別表、西川町（山形）・双葉町は予算書・予算説明書の総括、平田村は当初予算概要。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `asahi-yamagata-yosan-gaiyou-${fy}`, muniCode: "063231", muniName: "朝日町", prefName: "山形県", isPref: false,
+    })),
+    // 西川町 R8 は骨格予算（skeleton-budgets.ts）。R6 以前はウェブに無い
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `nishikawa-yamagata-yosansho-${fy}`, muniCode: "063223", muniName: "西川町", prefName: "山形県", isPref: false,
+    })),
+    // 平田村は R7 だけ（ほかの年度はスキャン画像。unrecordable.ts）
+    { srcId: "hirata-fukushima-yosan-gaiyo-r7", muniCode: "075035", muniName: "平田村", prefName: "福島県", isPref: false },
+    // 双葉町は R8・R7 だけ（R6 以前は予算書の掲載なし）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `futaba-yosan-setsumei-${fy}`, muniCode: "075469", muniName: "双葉町", prefName: "福島県", isPref: false,
+    })),
+    // 金山町（山形）は予算内示会資料。R2 は年度ページが無い
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `kaneyama-yamagata-yosan-naiji-${fy}`, muniCode: "063614", muniName: "金山町", prefName: "山形県", isPref: false,
+    })),
+    // ---- 第189巡ここまで ----
     // 第165巡（§13-183）。一般会計当初予算。皆野町 R6〜R2・山北町 R8〜R4 はスキャン画像で収録しない。
     ...(["r8", "r7"] as const).map((fy) => ({
       srcId: `minano-yosansho-${fy}`, muniCode: "113620", muniName: "皆野町", prefName: "埼玉県", isPref: false,
