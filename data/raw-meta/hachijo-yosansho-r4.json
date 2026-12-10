@@ -1,0 +1,12 @@
+{
+  "sourceId": "hachijo-yosansho-r4",
+  "files": [
+    {
+      "filename": "ipp01-3.pdf",
+      "sha256": "f64b2e27a9c6a7e08f08698df0804a620bc4e9381cd8ed7a95f2a0533a830787",
+      "bytes": 1939546,
+      "fetchedAt": "2026-12-10T13:33:24.608Z",
+      "fetchedFrom": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24135643/ipp01-3.pdf"
+    }
+  ]
+}
