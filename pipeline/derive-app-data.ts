@@ -5360,6 +5360,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
       srcId: `misasa-yosan-setsumei-${fy}`, muniCode: "313645", muniName: "三朝町", prefName: "鳥取県", isPref: false,
     })),
+    // 高森町（熊本）は R8〜R7・R6〜R2（R2 は旧ドメインの魚拓から。R8 は修正可決後の版）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `takamori-kumamoto-yosansho-${fy}`, muniCode: "434281", muniName: "高森町", prefName: "熊本県", isPref: false,
+    })),
     // ---- 第184巡ここまで ----
     // 第179巡（§13-197）。鷹栖町は財政運営の状況（下半期版）の当初予算の状況、羽幌町・八峰町は予算の概要・説明資料、
     //   新十津川町は予算書の総括（R4〜R2 は1ページの「一般会計の予算額」）、夕張市は各会計当初予算概要（R8 は予算編成説明資料）。

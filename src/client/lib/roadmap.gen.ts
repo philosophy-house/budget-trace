@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1217,
+  "budgetCount": 1218,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8047,
-  "fileCount": 10766,
-  "archivedCount": 5303,
+  "sourceCount": 8054,
+  "fileCount": 10773,
+  "archivedCount": 5304,
   "licenseOpen": 162,
-  "licensePermission": 7788,
+  "licensePermission": 7795,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3853,6 +3853,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "菊陽町",
       "code": "434043",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "高森町",
+      "code": "434281",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },

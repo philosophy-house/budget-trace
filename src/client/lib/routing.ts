@@ -732,6 +732,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "204153": "takagi",
   "045811": "onagawa",
   "313645": "misasa",
+  "434281": "takamori-kumamoto", // ⚠ 長野県高森町 204030 が "takamori-nagano"
   // ---- 第184巡ここまで ----
   // 第179巡（2026-12-10・§13-197）
   "014524": "takasu",
