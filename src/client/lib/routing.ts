@@ -148,6 +148,16 @@ const MUNI_SLUGS: Record<string, string> = {
   "343099": "saka",
   "353442": "hirao",
   "273813": "taishi-osaka", // ⚠ 兵庫県太子町 284645 が "taishi"
+  // 第166巡（2026-12-10・§13-184）
+  "204323": "kiso",
+  "204820": "matsukawa-mura", // ⚠ 下伊那郡の松川町 204021 が "matsukawa-nagano"
+  "204854": "hakuba",
+  "204811": "ikeda-nagano", // ⚠ 大阪府池田市 272043 が "ikeda"
+  "215058": "yaotsu",
+  "215031": "kawabe",
+  "184811": "takahama-fukui", // ⚠ 愛知県高浜市 232271 が "takahama"
+  "245623": "kiho",
+  "213829": "wanouchi",
   // 第170巡（2026-12-10・§13-188）
   "074837": "hanawa",
   "085421": "goka",

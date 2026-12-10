@@ -1,0 +1,12 @@
+{
+  "sourceId": "hakuba-yosan-gaiyou-r4",
+  "files": [
+    {
+      "filename": "yosangaiyou.pdf",
+      "sha256": "d5adee16362bd53b46dfcd8a8c946c2e44ecce60bd883d7d8c343f2dcd7ff3ed",
+      "bytes": 2331583,
+      "fetchedAt": "2026-12-10T12:49:17.917Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20221109/20221109041313id_/https://www.vill.hakuba.lg.jp/material/files/group/2/yosangaiyou.pdf"
+    }
+  ]
+}
