@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1118,
+  "budgetCount": 1124,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7541,
-  "fileCount": 10258,
+  "sourceCount": 7565,
+  "fileCount": 10282,
   "archivedCount": 5281,
   "licenseOpen": 162,
-  "licensePermission": 7282,
+  "licensePermission": 7306,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3653,6 +3653,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "甲佐町",
+      "code": "434442",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "山都町",
       "code": "434477",
       "years": 7,
@@ -5201,8 +5207,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（5年度）"
     },
     {
+      "name": "和水町",
+      "code": "433691",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "大津町",
       "code": "434035",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
+    },
+    {
+      "name": "南阿蘇村",
+      "code": "434337",
       "years": 5,
       "range": "R2〜R8（5年度）"
     },
@@ -5909,6 +5927,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "錦町",
+      "code": "435015",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "竹田市",
       "code": "442089",
       "years": 3,
@@ -6221,6 +6245,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（2年度）"
     },
     {
+      "name": "江北町",
+      "code": "414247",
+      "years": 2,
+      "range": "R2〜R3（2年度）"
+    },
+    {
       "name": "美里町",
       "code": "433489",
       "years": 2,
@@ -6235,6 +6265,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "糸満市",
       "code": "472107",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "今帰仁村",
+      "code": "473065",
       "years": 2,
       "range": "R7〜R8（2年度）"
     }
