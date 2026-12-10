@@ -79819,6 +79819,147 @@ export const SOURCES: SourceEntry[] = [
       ...(fy === "R2" ? { prevNote: "この資料の歳出の前年度（令和元年度）の額は、総務費・民生費・教育費・公債費・予備費の5款で、平成31年度当初予算の概要に載っている当初予算額と一致しません（歳出合計は一致します）。原典に理由の記載は無く、数値は原典のままです。" } : {}),
     },
   } satisfies SourceEntry)),
+  // 川根本町（静岡県榛原郡・団体コード 224294 ＝ 総務省 R6.json から実引き）。町政情報＞町の財政＞「年度別予算書一覧」（/chosei/tyousei_1/16191.html）の年度ページ
+  //   （/soshiki/soumu/zaimukanri/yosankankei/<記事ID>.html・ID は不規則）。千円。歳入21款・歳出13款。
+  //   R6・R5: 「一般会計当初予算説明書」の「歳入歳出予算事項別明細書 総括」歳入 p.1・歳出 p.2（印字「一般－1－」「一般－2－」）。
+  //   R8・R7: 説明書の総括の歳入ページに歳入合計の行が無い（パーサは throw する）⇒ 歳入は同じ年度の「当初予算説明資料」の「一般会計款別歳入内訳（前年度対比）」、
+  //     歳出は説明書の総括（2ファイル）。説明資料の歳入21款の値は説明書の総括の款行と全件一致（偵察の実測）。
+  //   ⚠ HeaderExtra は必須。無いと款1 が「歳入歳出予算事項別明細書総括町税」「国県支出金地方債その他一般財源議会費」のまま Σ差0 で通る。
+  //   ⚠ R7 の説明資料 p.11（印字 -9-）は横向きで、-layout だと印字ノンブルが款9 の行頭に融合して款9 地方特例交付金が落ちる（Σ が割れて大声で落ちる側）
+  //     ⇒ 歳入側だけ textSource raw（raw の21款は説明書 p.1 の款行と全件一致）。R7 の説明資料には「令和６年度(最終）」の列もあるが前年度は当初の列を読む。
+  //   ⚠ R8 の説明資料 p.11（款別歳出内訳）は予算書・説明書の総括と款の額が違う（合計は同じ・理由は原典に無い）⇒ 歳出には使わない。
+  //   前年度列は当初（R8→R5 の3組で全34款一致）。R8〜R5 の全 PDF に「骨格」「肉付」は0件。R4・R3・R2 はスキャン画像 ⇒ unrecordable.ts。
+  // ライセンス: 「サイトポリシー」（/4343.html・確認日 2026-12-11）の「2．著作権等について」＝「無断で使用…することはできません」で要許可。
+  //   リンクは「原則として自由です。事前の申請や連絡の必要はありません。」＋フレーム内取り込みの禁止＝§11h 第3群 ⇒ noDeepLink なし。
+  ...([
+    ["R6", "13811", "ippannkaikeisetumeisyo.pdf"],
+    ["R5", "13013", "02R05ippan_setsumeisyo.pdf"],
+  ] as const).map(([fy, page, file]) => ({
+    id: `kawanehon-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 川根本町一般会計当初予算説明書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "川根本町",
+    url: `https://www.town.kawanehon.shizuoka.jp/material/files/group/3/${file}`,
+    landingPage: `https://www.town.kawanehon.shizuoka.jp/soshiki/soumu/zaimukanri/yosankankei/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "川根本町（一般会計・団体コード224294）",
+    license: "本サイトに掲載されているすべての著作物（文章・写真・画像・プログラム等）に関する著作権その他の権利は、川根本町または川根本町に使用を認めた権利者に帰属しますので、私的使用など法律によって認められる範囲を超えて、無断で使用（複製、改ざん、頒布などを含む。）することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 1, expenditurePage: 2,
+      revenueHeading: "(歳入)", expenditureHeading: "(歳出)",
+      revenueHeaderExtra: "事項別明細書|総\\s*括",
+      expenditureHeaderExtra: "一般財源|国県支出金\\s*地\\s*方\\s*債",
+    },
+  } satisfies SourceEntry)),
+  ...([
+    ["R8", "16317", "R8yosannsetumeisiryou.pdf", "R8ippannsetumei.pdf", 10, 17],
+    ["R7", "15130", "R7yosannsetumeisiryou.pdf", "R7ippannkaikeiyosannsetumei.pdf", 11, 2],
+  ] as const).map(([fy, page, rev, exp, rp, ep]) => ({
+    id: `kawanehon-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 川根本町当初予算説明資料（一般会計款別歳入内訳）・一般会計当初予算説明書（事項別明細書 総括 歳出）`,
+    publisher: "川根本町",
+    url: null,
+    urls: [
+      `https://www.town.kawanehon.shizuoka.jp/material/files/group/3/${rev}`,
+      `https://www.town.kawanehon.shizuoka.jp/material/files/group/3/${exp}`,
+    ],
+    landingPage: `https://www.town.kawanehon.shizuoka.jp/soshiki/soumu/zaimukanri/yosankankei/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "川根本町（一般会計・団体コード224294）",
+    license: "本サイトに掲載されているすべての著作物（文章・写真・画像・プログラム等）に関する著作権その他の権利は、川根本町または川根本町に使用を認めた権利者に帰属しますので、私的使用など法律によって認められる範囲を超えて、無断で使用（複製、改ざん、頒布などを含む。）することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenueFile: rev, expenditureFile: exp,
+      revenuePage: rp, expenditurePage: ep,
+      revenueHeading: "款別歳入内訳", expenditureHeading: "(歳出)",
+      revenueTotalLabel: "歳入合計",
+      expenditureHeaderExtra: "一般財源|国県支出金\\s*地\\s*方\\s*債",
+      ...(fy === "R7" ? { textSource: { revenue: "raw" as const } } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 朝日村（長野県東筑摩郡・団体コード 204510 ＝ 総務省 R6.json から実引き。山形・新潟の旧朝日村ではない）。財政＞予算（/official/sonseijoho/zaisei/yosan/index.html）の年度ページ。千円。
+  //   R8・R7: 「一般会計当初予算の概要」（21p）の「当初予算額 款別一覧表（前年度比較）」物理 p.8（歳入）・p.9（歳出）。歳入21款・歳出13款（災害復旧費は表に行が無い）。
+  //   ⚠ 款番号が `'01` のようにアポストロフィ付き ⇒ stripChars。右側の「主な増加要因／主な減額要因」に金額が入る ⇒ CropX（x≦357）。どちらも外すと款が落ちて大声で落ちる側。
+  //   R2: 旧様式「一般会計予算概要（歳入・歳出）」（2p・款番号なし）の p.1（歳入）・p.2（歳出）。⚠ 列見出しの断片「差額 率」が款1 に付き「差額率村税」のまま
+  //     Σ差0 で通る ⇒ HeaderExtra。
+  //   前年度列は当初（R8←R7 で全34款一致。R7 の前年度合計 3,754,000 は R6 概要の一般会計と一致）。R2 の前年度列は H31 当初（歳出13款一致）。
+  //   骨格予算は H31・R5（予算編成方針・概要）⇒ R2 に prevNote、skeleton-budgets.ts に H31・R5。R6 は款別の表が無く未収録（R6 の前年度側は収録していない）。
+  //   R6・R5・R4 は款別の表が無い、R3 は歳入の合計行が R2 版の値のまま残っている（原典の誤り）⇒ unrecordable.ts。原典の款名「分担金及負担金」「使用料及手数料」は原文どおり。
+  //   ⚠ R8 のファイル名は汎用（group/11/02.pdf）で翌年度に上書きされうる ⇒ 魚拓を優先。
+  // ライセンス: 「著作権・リンクについて」（/official/sonseijoho/koho_kocho/946.html・確認日 2026-12-11）＝「朝日村の許可なく…無断使用…を禁止」で要許可。
+  //   リンクは「トップページ…を対象とする限り原則として自由です」＝トップページ以外は自由と言っていない §11h 第2群 ⇒ noDeepLink を立てる。
+  ...([
+    ["R8", "11/02", "4973"],
+    ["R7", "1/R702", "4625"],
+  ] as const).map(([fy, file, page]) => ({
+    id: `asahi-nagano-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 朝日村一般会計当初予算の概要（当初予算額 款別一覧表）`,
+    publisher: "朝日村",
+    url: `https://www.vill.asahi.nagano.jp/material/files/group/${file}.pdf`,
+    landingPage: `https://www.vill.asahi.nagano.jp/official/sonseijoho/zaisei/yosan/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "朝日村（一般会計・団体コード204510）",
+    license: "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、朝日村の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 8, expenditurePage: 9,
+      revenueHeading: "【歳入】", expenditureHeading: "【歳出】",
+      stripChars: { revenue: "'", expenditure: "'" },
+      revenueCropX: { from: 0, to: 357 }, expenditureCropX: { from: 0, to: 357 },
+    },
+  } satisfies SourceEntry)),
+  {
+    id: "asahi-nagano-yosan-gaiyou-r2",
+    title: "令和2年度 朝日村一般会計予算概要（歳入・歳出）",
+    publisher: "朝日村",
+    url: "https://www.vill.asahi.nagano.jp/material/files/group/11/R2budget_summary.pdf",
+    landingPage: "https://www.vill.asahi.nagano.jp/official/sonseijoho/zaisei/yosan/1837.html",
+    kind: "pdf" as const,
+    fiscalYear: "R2",
+    scope: "朝日村（一般会計・団体コード204510）",
+    license: "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、朝日村の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 1, expenditurePage: 2,
+      revenueHeading: "【歳入】", expenditureHeading: "【歳出】",
+      kanNoless: true,
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      revenueHeaderExtra: "^差額率$", expenditureHeaderExtra: "^差額率$",
+      revenueCropX: { from: 0, to: 379 }, expenditureCropX: { from: 0, to: 379 },
+      prevNote: "前年度（平成31年度）の当初予算は、統一地方選挙に合わせて骨格予算として編成されています（村の「平成31年度当初予算編成方針・主要事業」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。",
+    },
+  } satisfies SourceEntry,
+  // 小海町（長野県南佐久郡・団体コード 203033 ＝ 総務省 R6.json から実引き）。財政関係＞小海町予算・決算の状況（post-73.html）の「R3予算概要」。
+  //   「令和３年度 小海町一般会計概要」A4 横3ページ（千円）。p.1 の「２.歳入歳出構成比及び前年対比」で歳入（左）と歳出（目的別・右）が横に並ぶ ⇒ CropX で左右に分ける。
+  //   ⚠ 左帯の上の「１.町の概要」（人口の表）が款「1 町の概要人口…」として湧く（Σ が割れて大声で落ちる側）⇒ revenueHeaderExtra。
+  //   前年度列は当初（R2 概要の本年度列・R4 概要の前年度列と34款すべて一致。どちらもスキャン画像を偵察が目視）。原典の款名「寄付金」「農林水産費」は原文どおり。
+  //   R7〜R4・R2 の予算概要はスキャン画像、R8 は予算概要が掲載されていない ⇒ unrecordable.ts。骨格予算は R4・R8（施政方針・広報）⇒ skeleton-budgets.ts。
+  // ライセンス: 著作権・利用条件・リンクの条項がサイトに無く、フッターに著作権表示も無い（確認日 2026-12-11）⇒ 状況を書いた文字列を license-no-grant.ts に載せて要許可。
+  //   リンクの条項も無い ⇒ noDeepLink なし。
+  {
+    id: "koumi-yosan-gaiyou-r3",
+    title: "令和3年度 小海町一般会計概要（歳入歳出構成比及び前年対比）",
+    publisher: "小海町",
+    url: "https://www.koumi-town.jp/office2/archives/files/pdf/fc81ae5b72a96e3237e04a71e92b400abdcd8f44.pdf",
+    landingPage: "https://www.koumi-town.jp/office2/archives/political-info/zaisei/post-73.html",
+    kind: "pdf" as const,
+    fiscalYear: "R3",
+    scope: "小海町（一般会計・団体コード203033）",
+    license: "小海町ウェブサイト掲載資料（同サイトに著作権・利用条件・リンクの規定ページが無く、全ページ共通のフッターにも著作権表示が無い。確認日 2026-12-11）",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 1, expenditurePage: 1,
+      revenueCropX: { from: 0, to: 420 }, expenditureCropX: { from: 420, to: 842 },
+      revenueHeading: "構成比及び前年対比", expenditureHeading: "歳出（目的別）",
+      revenueTotalLabel: "歳入合計", expenditureTotalLabel: "歳出合計",
+      revenueHeaderExtra: "町の概要|人口|国勢調査|外国人|^H[0-9０-９]",
+    },
+  } satisfies SourceEntry,
   // ---- 第191巡ここまで ----
 ];
 
