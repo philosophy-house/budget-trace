@@ -606,4 +606,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第158巡（2026-12-10・docs/data-sources.md §13-176）
   { code: "173860", name: "宝達志水町", fy: "R7", evidence: "石川県「令和７年度市町普通会計当初予算について」（/sichousien/documents/r7tousyo.pdf）p.1「令和７年度当初予算においては、首長選挙のため、５市町が骨格予算を計上」「→骨格予算編成団体 小松市、能美市、内灘町、宝達志水町、中能登町」（2026-12-10 に偵察が発行元から取得して pdftotext で照合）。町の説明書・概要に「骨格」の語は無い", ref: "docs/data-sources.md §13-176" },
   { code: "173860", name: "宝達志水町", fy: "R3", evidence: "石川県「令和３年度市町普通会計当初予算について」（/sichousien/documents/r3tousyo.pdf）p.1「令和３年度当初予算においては、首長選挙等のため、７市町が骨格予算を計上」「→骨格予算編成団体 小松市、能美市、内灘町、宝達志水町、中能登町、穴水町※、能登町」（2026-12-10 に偵察が発行元から取得して pdftotext で照合）。町の説明書に「骨格」の語は無い", ref: "docs/data-sources.md §13-176" },
+  // 第156巡（2026-12-10・docs/data-sources.md §13-174）
+  { code: "073083", name: "川俣町", fy: "R3", evidence: "「令和３年度一般会計予算の概要（当初予算）」（/uploaded/attachment/15197.pdf）p.4「…政策的な経費については、緊急を要するもののみ４月当初から実施することとした必要最小限の事業費を計上している。」・p.7「骨格予算である今年度当初において」（2026-12-10 に pdftotext で照合）。R4 の前年度列は「令和３年度（補正１号含む）」の肉付け後 ⇒ prevBasis:補正後", ref: "docs/data-sources.md §13-174" },
 ];

@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1066,
+  "budgetCount": 1073,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7269,
-  "fileCount": 9979,
-  "archivedCount": 5259,
+  "sourceCount": 7298,
+  "fileCount": 10008,
+  "archivedCount": 5261,
   "licenseOpen": 155,
-  "licensePermission": 7017,
+  "licensePermission": 7046,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1121,6 +1121,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "川俣町",
+      "code": "073083",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "南会津町",
       "code": "073687",
       "years": 7,
@@ -1303,6 +1309,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "下野市",
       "code": "092169",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "茂木町",
+      "code": "093432",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3803,6 +3815,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "桑折町",
+      "code": "073016",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "水戸市",
       "code": "082015",
       "years": 6,
@@ -5459,6 +5477,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（3年度）"
     },
     {
+      "name": "白鷹町",
+      "code": "064025",
+      "years": 3,
+      "range": "R5〜R8（3年度）"
+    },
+    {
+      "name": "遊佐町",
+      "code": "064611",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "会津美里町",
       "code": "074471",
       "years": 3,
@@ -5715,6 +5745,12 @@ export const ROADMAP_PROGRESS = {
       "code": "072109",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "猪苗代町",
+      "code": "074080",
+      "years": 2,
+      "range": "R3〜R7（2年度）"
     },
     {
       "name": "会津坂下町",

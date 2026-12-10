@@ -57732,5 +57732,179 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.hodatsushimizu.jp/soshiki/zaiseika/2/2/1/2713.html",
     "license": "宝達志水町ホームページに掲載されている情報（文章、写真、イラスト、画像、プログラムなどをいいます。ただし、著作権法に規定された「権利の目的とならない著作物」を除きます。）は、著作権の対象であり、法律によって保護されています。また、「宝達志水町ホームページ」の全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、宝達志水町の許可なく無断で複製・転用することはできません。",
     "target": "page"
+  },
+  "/sources/kawamata-yosan-gaiyou-r8/24474.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
+  },
+  "/sources/kawamata-yosan-gaiyou-r7/22758.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
+  },
+  "/sources/kawamata-yosan-gaiyou-r6/20924.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
+  },
+  "/sources/kawamata-yosan-gaiyou-r5/18956.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
+  },
+  "/sources/kawamata-yosan-gaiyou-r4/16757.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
+  },
+  "/sources/kawamata-yosan-gaiyou-r3/15197.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
+  },
+  "/sources/kawamata-yosan-gaiyou-r2/13419.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
+  },
+  "/sources/tanagura-yosansho-r5/1678923843_doc_24_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tanagura.fukushima.jp/data/doc/1678923843_doc_24_0.pdf",
+    "license": "「棚倉町ホームページ」に掲載されている個々の情報(文章、写真、イラストなど)は、特に明示がない限りその著作権を棚倉町が保有します。引用・転載・複製等を希望される場合は、地域創生課までご連絡ください。無断引用・転載・複製はこれを禁じます。",
+    "target": "file"
+  },
+  "/sources/inawashiro-yosansho-r7/6234.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.inawashiro.fukushima.jp/uploaded/attachment/6234.pdf",
+    "license": "本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。また、本ホームページの内容の全部または一部について無断で改変することもできません。ご利用に当たっては各ページ内に記載されたホームページ担当課へ事前に相談ください。",
+    "target": "file"
+  },
+  "/sources/inawashiro-yosansho-r3/6254.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.inawashiro.fukushima.jp/uploaded/attachment/6254.pdf",
+    "license": "本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。また、本ホームページの内容の全部または一部について無断で改変することもできません。ご利用に当たっては各ページ内に記載されたホームページ担当課へ事前に相談ください。",
+    "target": "file"
+  },
+  "/sources/shirataka-yosansho-r8/R8toshoyosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shirataka.lg.jp/secure/7290/R8toshoyosansho.pdf",
+    "license": "白鷹町ホームページに掲載されている個々の情報（文章、写真、イラストなど）は、原則として白鷹町に帰属し、著作権の対象となっています。（一部の画像等の著作権は、原著作者が所有しています。）また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当町ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメール(kikaku@so.town.shirataka.yamagata.jp)などでご相談ください。（加工についてはお断りする場合があります。）",
+    "target": "file"
+  },
+  "/sources/shirataka-yosansho-r7/R7toshoyosansho_all.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shirataka.lg.jp/secure/6906/R7toshoyosansho_all.pdf",
+    "license": "白鷹町ホームページに掲載されている個々の情報（文章、写真、イラストなど）は、原則として白鷹町に帰属し、著作権の対象となっています。（一部の画像等の著作権は、原著作者が所有しています。）また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当町ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメール(kikaku@so.town.shirataka.yamagata.jp)などでご相談ください。（加工についてはお断りする場合があります。）",
+    "target": "file"
+  },
+  "/sources/shirataka-yosansho-r5/R5_shirataka_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shirataka.lg.jp/secure/6004/R5_shirataka_tousyo.pdf",
+    "license": "白鷹町ホームページに掲載されている個々の情報（文章、写真、イラストなど）は、原則として白鷹町に帰属し、著作権の対象となっています。（一部の画像等の著作権は、原著作者が所有しています。）また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当町ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメール(kikaku@so.town.shirataka.yamagata.jp)などでご相談ください。（加工についてはお断りする場合があります。）",
+    "target": "file"
+  },
+  "/sources/motegi-yosan-r8/27192.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/motegi-yosan-r7/25615.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/motegi-yosan-r6/24026.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/motegi-yosan-r5/22385.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/motegi-yosan-r4/22387.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/motegi-yosan-r3/18913.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/motegi-yosan-r2/16984.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/koori-yosansho-r8/6202.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.koori.fukushima.jp/uploaded/attachment/6202.pdf",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/koori-yosansho-r7/4201.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.koori.fukushima.jp/uploaded/attachment/4201.pdf",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/koori-yosansho-r6/4199.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.koori.fukushima.jp/uploaded/attachment/4199.pdf",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/koori-yosansho-r5/4197.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.koori.fukushima.jp/uploaded/attachment/4197.pdf",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/koori-yosansho-r4/R4_tousyo_yosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240413/20240412121516/https://www.town.koori.fukushima.jp/material/files/group/2/R4_tousyo_yosan.pdf",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/koori-yosansho-r3/R3_tousyo_yosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240413/20240412121529/https://www.town.koori.fukushima.jp/material/files/group/2/R3_tousyo_yosan.pdf",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/yuza-gaiyou-r8/R8当初予算の概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000001152_00/R8%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81.pdf",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/yuza-gaiyou-r7/R7_toushoyosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000001152_00/R7_toushoyosangaiyo.pdf",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/yuza-gaiyou-r6/R6_toushoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000001152_00/R6_toushoyosangaiyou.pdf",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    "target": "file"
   }
 };
