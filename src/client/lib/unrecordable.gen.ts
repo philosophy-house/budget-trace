@@ -142,7 +142,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
   "105228": {
     "budget": [
       {
-        "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "fyLabel": "令和6年度",
         "reason": "町のサイトに、この年度の予算書・予算の概要が掲載されていない（予算書は役場での閲覧）。広報の当初予算の記事は性質別のグラフだけで、款別の表が無い。",
         "checkedOn": "2026-12-10"
       }
