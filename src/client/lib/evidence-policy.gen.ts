@@ -58765,6 +58765,126 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
     "target": "file"
   },
+  "/sources/soeda-yosansho-r8/5051.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.soeda.fukuoka.jp/uploaded/attachment/5051.pdf",
+    "license": "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。",
+    "target": "file"
+  },
+  "/sources/soeda-yosansho-r7/3487.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.soeda.fukuoka.jp/uploaded/attachment/3487.pdf",
+    "license": "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。",
+    "target": "file"
+  },
+  "/sources/soeda-yosansho-r6/2413.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.soeda.fukuoka.jp/uploaded/attachment/2413.pdf",
+    "license": "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。",
+    "target": "file"
+  },
+  "/sources/soeda-yosansho-r5/1950.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.soeda.fukuoka.jp/uploaded/attachment/1950.pdf",
+    "license": "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。",
+    "target": "file"
+  },
+  "/sources/soeda-yosansho-r4/1918.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.soeda.fukuoka.jp/uploaded/attachment/1918.pdf",
+    "license": "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。",
+    "target": "file"
+  },
+  "/sources/soeda-yosansho-r3/3439.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.soeda.fukuoka.jp/uploaded/attachment/3439.pdf",
+    "license": "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。",
+    "target": "file"
+  },
+  "/sources/tara-yosan-gaiyou-r8/126226101428.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tara.lg.jp/chosei/_1726/_2042/_7492.html",
+    "license": "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。",
+    "target": "page"
+  },
+  "/sources/tara-yosan-gaiyou-r7/12532791751.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tara.lg.jp/chosei/_1726/_2042/_6796.html",
+    "license": "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。",
+    "target": "page"
+  },
+  "/sources/tara-yosan-gaiyou-r6/12431413113.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tara.lg.jp/chosei/_1726/_2042/_5590.html",
+    "license": "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。",
+    "target": "page"
+  },
+  "/sources/tara-yosan-gaiyou-r5/12331715232.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tara.lg.jp/chosei/_1726/_2042/_4781.html",
+    "license": "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。",
+    "target": "page"
+  },
+  "/sources/tara-yosan-gaiyou-r4/12231811718.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tara.lg.jp/chosei/_1726/_2042/_4506.html",
+    "license": "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。",
+    "target": "page"
+  },
+  "/sources/tara-yosan-gaiyou-r3/12132393710.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tara.lg.jp/chosei/_1726/_2042/_4149.html",
+    "license": "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。",
+    "target": "page"
+  },
+  "/sources/tara-yosan-gaiyou-r2/202031110033.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tara.lg.jp/chosei/_1726/_2042/_3784.html",
+    "license": "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。",
+    "target": "page"
+  },
+  "/sources/setouchicho-zaisei-kohyo-r7/zaiseijokyo_r6shimohanki.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.setouchi.lg.jp/zaisei/cho/chosei/yosan/documents/zaiseijokyo_r6shimohanki.pdf",
+    "license": "このホームページに含まれる全てのデータは、一部を除き瀬戸内町が著作権を保有しています。無断でデータの使用、改変等はお断りいたします。",
+    "target": "file"
+  },
+  "/sources/setouchicho-zaisei-kohyo-r6/zaiseijokyo_r5shimohanki.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.setouchi.lg.jp/zaisei/cho/chosei/yosan/documents/zaiseijokyo_r5shimohanki.pdf",
+    "license": "このホームページに含まれる全てのデータは、一部を除き瀬戸内町が著作権を保有しています。無断でデータの使用、改変等はお断りいたします。",
+    "target": "file"
+  },
+  "/sources/setouchicho-zaisei-kohyo-r5/zaiseijokyo_r4shimohanki.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.setouchi.lg.jp/zaisei/cho/chosei/yosan/documents/zaiseijokyo_r4shimohanki.pdf",
+    "license": "このホームページに含まれる全てのデータは、一部を除き瀬戸内町が著作権を保有しています。無断でデータの使用、改変等はお断りいたします。",
+    "target": "file"
+  },
+  "/sources/setouchicho-zaisei-kohyo-r4/r3shimohanki_zaiseijokyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.setouchi.lg.jp/zaisei/cho/chosei/yosan/documents/r3shimohanki_zaiseijokyo.pdf",
+    "license": "このホームページに含まれる全てのデータは、一部を除き瀬戸内町が著作権を保有しています。無断でデータの使用、改変等はお断りいたします。",
+    "target": "file"
+  },
+  "/sources/setouchicho-zaisei-kohyo-r3/r2simohankizaiseijyoukyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.setouchi.lg.jp/zaisei/cho/chosei/yosan/documents/r2simohankizaiseijyoukyou.pdf",
+    "license": "このホームページに含まれる全てのデータは、一部を除き瀬戸内町が著作権を保有しています。無断でデータの使用、改変等はお断りいたします。",
+    "target": "file"
+  },
+  "/sources/misato-kumamoto-yosansho-r6/R6ippankaikeitoushoyosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-misato.lg.jp/material/files/group/2/R6ippankaikeitoushoyosansho.pdf",
+    "license": "Copyright (c) 2024 Misato town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/misato-kumamoto-yosansho-r5/577-2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-misato.lg.jp/material/files/group/2/577-2.pdf",
+    "license": "Copyright (c) 2024 Misato town. All Rights Reserved.",
+    "target": "file"
+  },
   "/sources/takamori-nagano-yosansho-r8/令和8年度　高森町一般会計予算書.pdf": {
     "mode": "origin",
     "href": "https://www.town.nagano-takamori.lg.jp/fs/7/4/3/4/7/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E3%80%80%E9%AB%98%E6%A3%AE%E7%94%BA%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
