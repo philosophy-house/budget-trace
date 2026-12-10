@@ -5191,6 +5191,32 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第148巡（§13-166）。九州の一般会計当初予算。築上 R6〜R2 は財政白書の款別表、大刀洗 R8・R6 は予算説明資料（議会修正後）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tsukumi-tosho-yosan-${fy}`, muniCode: "442071", muniName: "津久見市", prefName: "大分県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kurate-yosan-gaiyou-${fy}`, muniCode: "404021", muniName: "鞍手町", prefName: "福岡県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `kawasaki-fukuoka-yosan-${fy}`, muniCode: "406058", muniName: "川崎町", prefName: "福岡県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `kushima-yosan-gaiyou-${fy}`, muniCode: "452076", muniName: "串間市", prefName: "宮崎県", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `chikujo-yosansho-${fy}`, muniCode: "406473", muniName: "築上町", prefName: "福岡県", isPref: false,
+    })),
+    ...(["r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `chikujo-zaisei-hakusho-${fy}`, muniCode: "406473", muniName: "築上町", prefName: "福岡県", isPref: false,
+    })),
+    ...(["r8", "r6"] as const).map((fy) => ({
+      srcId: `tachiarai-yosan-setsumei-${fy}`, muniCode: "405035", muniName: "大刀洗町", prefName: "福岡県", isPref: false,
+    })),
+    ...(["r7", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tachiarai-yosansho-${fy}`, muniCode: "405035", muniName: "大刀洗町", prefName: "福岡県", isPref: false,
+    })),
+    // ---- 第148巡ここまで ----
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,

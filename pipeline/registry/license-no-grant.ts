@@ -235,4 +235,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "御船町", license: "Copyrights(c)2017 MifuneTown All Rights Reserved" },
   // 御嵩町（2026-12-03・docs/data-sources.md §13-154）: 権利の所在だけで許諾の述語が無い（日野町・陸前高田と同じ型）
   { who: "御嵩町", license: "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。" },
+  // 第148巡（2026-12-10・docs/data-sources.md §13-166）: 津久見市は権利の所在だけで許諾の述語が無い（杵築と同じ文面）、
+  //   川崎町（福岡県）は著作権・利用条件の条項がサイトに無くフッターだけ
+  { who: "津久見市", license: "「津久見市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として津久見市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
+  { who: "川崎町（福岡県）", license: "Copyright © 川崎町役場 All Rights Reserved." },
+  // 第148巡: 串間市も著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  { who: "串間市", license: "Copyright (C) KUSHIMA City. All Rights Reserved." },
 ];

@@ -557,4 +557,9 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第138巡（2026-12-09・docs/data-sources.md §13-156）
   { code: "343692", name: "北広島町", fy: "R7", evidence: "町の当初予算の概要（/uploaded/attachment/24774.pdf）物理 p.2「令和７年度当初予算（骨格）編成方針」", ref: "docs/data-sources.md §13-156" },
   { code: "343692", name: "北広島町", fy: "R3", evidence: "町の当初予算の概要（/uploaded/attachment/14170.pdf）「必要最小限度の経費を中心とした骨格予算を編成しました。」", ref: "docs/data-sources.md §13-156" },
+  // 第148巡（2026-12-10・docs/data-sources.md §13-166）
+  { code: "406058", name: "川崎町", fy: "R5", evidence: "令和5年度川崎町当初予算説明書（/wp-content/uploads/2022/03/R05当初予算説明書.pdf）物理 p.3「本年度は統一地方選挙の年にあたるため、投資的事業などの臨時的経費の殆どは６月補正予算で計上することとし、当初予算では、人件費、扶助費、公債費の義務的経費及び毎年必要な各公共施設の維持管理経費などの経常的経費を計上した骨格予算となっています。」（2026-12-10 に偵察が発行元から取得し、pdftotext で照合）", ref: "docs/data-sources.md §13-166" },
+  { code: "406473", name: "築上町", fy: "R8", evidence: "築上町財政白書（令和8年3月31日現在・/s009/020/020/070/080/081/zaiseihakusyo20260501.pdf）物理 p.16「令和8年度は骨格予算のため、財源不足額は少し減りましたが、」（2026-12-10 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-166" },
+  { code: "406473", name: "築上町", fy: "R4", evidence: "築上町財政白書（令和4年3月31日現在・/s009/020/020/070/070/zaiseihakusyo_202203.pdf）物理 p.15「予算減の主因は、予算編成時期に町長選挙が執行されたことから、骨格予算による予算編成を行ったためです。」・同（令和5年3月31日現在）p.15「予算増の主因は、昨年度予算が町長選挙に伴う骨格予算であったためです。」（2026-12-10 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-166" },
+  { code: "433683", name: "長洲町", fy: "R7", evidence: "「広報ながす」2025年4月号 p.8（https://img.japandx.co.jp/nagasutown/007_machizukuri/kikaku/kouhou/2025-4/ の「令和７年度当初予算」）「令和７年度の当初予算は、町長の改選を踏まえて政策的経費を極力抑え、義務的経費を中心に編成した骨格予算になっていることが主な減額の要因です。」（2026-12-10 に偵察が取得して pdftotext で照合）。長洲町は未収録（前年度列のある款別資料が無い・unrecordable.ts）", ref: "docs/data-sources.md §13-166" },
 ];
