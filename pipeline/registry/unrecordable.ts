@@ -6009,7 +6009,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   前年度列が R2 当初の値（合計 9,658,000）のまま。同じ PDF の資料１・目別明細の前年度は R3 当初（9,497,000）。validate の「前年度の歳入 ≠ 歳出」で止まる。
     code: "373249", name: "小豆島町", dataset: "budget", fiscalYears: ["R4"],
     categories: ["format-mismatch"],
-    reason: "この年度の予算データは、歳出の款別表の前年度の列が前々年度（令和2年度）の当初額のまま印字されていて、同じ資料の歳入の前年度額（令和3年度の当初額）と合わない。款別に正しい前年度額を載せた表が無い。",
+    reason: "この年度の予算データは、歳出の款別表の前年度の列が前々年度（令和2年度）の当初額のまま印字されていて、同じ資料の歳入の前年度額（令和3年度の当初額）と合わない。歳出の款別に正しい前年度額を載せた表が無い。",
     url: "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/zaisei/3153.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
   },
