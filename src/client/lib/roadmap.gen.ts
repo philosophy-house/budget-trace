@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 978,
+  "budgetCount": 985,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6788,
-  "fileCount": 9498,
+  "sourceCount": 6827,
+  "fileCount": 9537,
   "archivedCount": 5220,
   "licenseOpen": 151,
-  "licensePermission": 6540,
+  "licensePermission": 6579,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3173,14 +3173,32 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "鞍手町",
+      "code": "404021",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "筑前町",
       "code": "404471",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "大刀洗町",
+      "code": "405035",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "福智町",
       "code": "406104",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "築上町",
+      "code": "406473",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3307,6 +3325,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "中津市",
       "code": "442038",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "津久見市",
+      "code": "442071",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4211,6 +4235,12 @@ export const ROADMAP_PROGRESS = {
       "range": "H25〜R6（6年度）"
     },
     {
+      "name": "串間市",
+      "code": "452076",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "鹿屋市",
       "code": "462039",
       "years": 6,
@@ -4941,6 +4971,12 @@ export const ROADMAP_PROGRESS = {
       "code": "403822",
       "years": 4,
       "range": "R3〜R8（4年度）"
+    },
+    {
+      "name": "川崎町",
+      "code": "406058",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
     },
     {
       "name": "小城市",
