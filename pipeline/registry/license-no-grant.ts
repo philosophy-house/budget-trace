@@ -276,6 +276,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "大木町（福岡県）", license: "Copyright (c)2020 Oki Town.All Rights Reserved." },
   { who: "川西町（山形県）", license: "Copyright (c) Town of Kawanishi All rights reserved" },
   { who: "南会津町", license: "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved." },
+  // 第163巡（2026-12-10・docs/data-sources.md §13-181）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （金武町のプライバシーポリシーは本文が空・嘉島町の「このホームページについて」に著作権の項は無い）
+  { who: "金武町", license: "Copyright (c) 2022 Kin Town. All Rights Reserved." },
+  { who: "山都町", license: "Copyrights(c)2019 Town-Yamato Allrights Reserved." },
+  { who: "嘉島町", license: "Copyright © 2016 KASHIMA TOWN All rights reserved." },
   // 第159巡（2026-12-10・docs/data-sources.md §13-177）: 朝日町（三重県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ。
   //   オープンデータ規約は「本規約は、掲載データにおいてのみ適用されます。」で、掲載データ6件に予算・財政は無い ⇒ 要許可へ倒す
   { who: "朝日町（三重県）", license: "Copyright © Asahi Town. All Rights Reserved." },
