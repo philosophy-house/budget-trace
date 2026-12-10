@@ -6978,8 +6978,8 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   {
     // 白糠町（016683）。広報しらぬか4月号「まちの予算」R8〜R4（テキスト層なし）。R3・R2 は広報の一覧が無く未確認なので載せない。
     code: "016683", name: "白糠町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
-    categories: ["no-material", "format-mismatch", "scanned-image"],
-    reason: "町のウェブサイトに予算書が掲載されていない。広報紙の「まちの予算」は款をまとめた円グラフで、款ごとの前年度の額が無く、文字が画像になっている。",
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書が掲載されていない。広報紙の「まちの予算」は款をまとめた円グラフで、款ごとの前年度の額が無く、文字がテキストとして読み取れない。",
     url: "https://www.town.shiranuka.lg.jp/gyosei/category/nfml630000000dgl.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-192",
   },
