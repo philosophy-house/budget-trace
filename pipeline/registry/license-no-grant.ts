@@ -280,6 +280,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "白子町", license: "Copyright (C) Shirako Town All Rights Reserved." },
   { who: "明和町（群馬県）", license: "Copyright (c) 2026 Meiwa Town. All Rights Reserved." },
   { who: "長生村", license: "Copyright (C) CHOSEI VILLAGE All Rights Reserved." },
+  // 第158巡（2026-12-10・docs/data-sources.md §13-176）: ときがわ町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （サイトマップ・/menu/1〜129 を走査。県オープンデータポータルのときがわ町は2件で予算は0件）
+  { who: "ときがわ町", license: "©Tokigawa Town" },
   // 第163巡（2026-12-10・docs/data-sources.md §13-181）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   //   （金武町のプライバシーポリシーは本文が空・嘉島町の「このホームページについて」に著作権の項は無い）
   { who: "金武町", license: "Copyright (c) 2022 Kin Town. All Rights Reserved." },
