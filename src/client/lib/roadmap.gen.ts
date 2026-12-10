@@ -13,14 +13,14 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1236,
+  "budgetCount": 1238,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
   "sourceCount": 8147,
   "fileCount": 10868,
-  "archivedCount": 5308,
+  "archivedCount": 5309,
   "licenseOpen": 162,
   "licensePermission": 7888,
   "licenseUnverified": 97,
@@ -905,12 +905,6 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
-      "name": "津別町",
-      "code": "015440",
-      "years": 7,
-      "range": "R2〜R8（7年度）"
-    },
-    {
       "name": "斜里町",
       "code": "015458",
       "years": 7,
@@ -931,12 +925,6 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "芽室町",
       "code": "016373",
-      "years": 7,
-      "range": "R2〜R8（7年度）"
-    },
-    {
-      "name": "浦幌町",
-      "code": "016497",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3929,6 +3917,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "津奈木町",
+      "code": "434841",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "別府市",
       "code": "442020",
       "years": 7,
@@ -4055,6 +4049,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "天城町",
+      "code": "465313",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "沖縄市",
       "code": "472115",
       "years": 7,
@@ -4139,12 +4139,6 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
-      "name": "厚真町",
-      "code": "015814",
-      "years": 6,
-      "range": "R3〜R8（6年度）"
-    },
-    {
       "name": "新ひだか町",
       "code": "016101",
       "years": 6,
@@ -4177,12 +4171,6 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "野辺地町",
       "code": "024015",
-      "years": 6,
-      "range": "R3〜R8（6年度）"
-    },
-    {
-      "name": "横浜町",
-      "code": "024066",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -5107,6 +5095,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "伊仙町",
       "code": "465321",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "与論町",
+      "code": "465356",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -6521,6 +6515,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "美郷町",
+      "code": "454311",
+      "years": 3,
+      "range": "R5〜R8（3年度）"
+    },
+    {
       "name": "南九州市",
       "code": "462233",
       "years": 3,
@@ -6903,6 +6903,12 @@ export const ROADMAP_PROGRESS = {
       "code": "453820",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "知名町",
+      "code": "465348",
+      "years": 2,
+      "range": "R2〜R3（2年度）"
     },
     {
       "name": "糸満市",

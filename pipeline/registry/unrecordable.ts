@@ -8359,6 +8359,99 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
   },
   // ---- 第183巡ここまで ----
+  // ---- 第194巡（§13-212）----
+  {
+    // 南種子町（465020）。財政のページ（/publicize/2.html）は財政状況資料集・地方消費税交付金の使途・随意契約・財務書類・固定資産台帳だけで、予算の項目が無い。
+    //   Wayback の CDX（PDF 2,134件）にも予算書・予算の概要は無い。広報みなみたね4月号（R8〜H31）の当初予算の記事は、歳入を4区分＋その他、
+    //   歳出を目的別9款＋その他＋予備費にまとめた表で、前年度の列が無い（総額の前年度比だけ）。
+    code: "465020", name: "南種子町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の表は一部の款を「その他」にまとめており、前年度の額の列も無い。",
+    url: "http://www.town.minamitane.kagoshima.jp/publicize/2.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
+  },
+  {
+    // 玄海町（413879）。財政のページ（/life/3/14/79/）に予算のページが無い。広報玄海の当初予算の記事は、R8・R7 が会計別の総額表、
+    //   R6・R2 が自主財源／依存財源にまとめた円グラフと性質別の歳出、R5・R4 が総額と「当初予算の主なもの」だけで、款別の前年度の額が無い。
+    //   款別と前年度当初を並べた資料は「平成30年5月度 玄海町財政状況」（WARP にだけ残る）の1本だけで、収録の範囲（R8〜R2）の外。
+    code: "413879", name: "玄海町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は会計ごとの総額や円グラフで、款別の前年度の額が無い。",
+    url: "https://www.town.genkai.lg.jp/life/3/14/79/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
+  },
+  {
+    // 大任町（406082）。財政状況のページ（/list00196.html）は財務書類4表と健全化判断比率だけで、旧サイト（Wayback 2009〜2023 の「町の財政」）にも予算の資料は無い。
+    //   広報おおとう5月号（R5〜R8）の当初予算の円グラフは万円単位で一部の款を「その他」にまとめ、前年度との比較は総額の増減だけ。
+    code: "406082", name: "大任町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の円グラフは一部の款を「その他」にまとめた万円単位の図で、款別の前年度の額が無い。",
+    url: "https://www.town.oto.fukuoka.jp/list00196.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
+  },
+  {
+    // 木城町（454044）。行財政のページに予算のページが無く、財政事情は決算報告だけ。当初予算の款別は議会だより「きじょう」の「一般会計予算 歳入内訳／歳出内訳」だけで、
+    //   歳入は10区分にまとめ（諸収入外・国・県支出金など）、金額は万円、歳出に合計行が無く、前年度は増減額だけ。R7（No.148）・R2（No.128）はスキャン画像。
+    //   広報きじょう5月号の「当初予算の状況」は性質別の円グラフ。
+    code: "454044", name: "木城町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch", "scanned-image"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。議会だよりの予算の表は、歳入が款別でなく、金額が万円単位で、前年度は増減の額しか無い。",
+    url: "https://www.town.kijo.lg.jp/gyouseizyouhou/gyouzaisei/index.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
+  },
+  {
+    // 知名町（465348）R8〜R4。R3・R2 は予算書の総括で収録済み。R7〜R4 の予算書は全ページがフォント0（スキャン画像）、
+    //   R8 は第1表（当年度の額だけ）と巻末にだけ文字があり、事項別明細書の総括（p.17・18）は画像。
+    code: "465348", name: "知名町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は、款別の総括のページがスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.town.china.lg.jp/chosei/gyosei-unei/2/2255.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
+  },
+  {
+    // 与論町（465356）R2。R8〜R3 は予算書の総括で収録済み。R2 の予算書・歳入・予算の概要説明はページ全体が画像（フォント0）。
+    code: "465356", name: "与論町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書はスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.yoron.jp/kiji00362/index.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
+  },
+  {
+    // 玉東町（433641）R8・R7。R6 は WARP の予算書で収録済み。R8・R7 の予算書は第1表と事項別明細書のページの文字が図形として描かれている（Tj 0・曲線約2万・フォント0）。
+    code: "433641", name: "玉東町", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算書は、款別の総括のページの文字が図形として描かれていて、文字のデータとして読み取れない。",
+    url: "https://www.town.gyokuto.kumamoto.jp/list00206.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
+  },
+  {
+    // 玉東町（433641）R5〜R2。現行サイトの予算の記事は R8・R7 だけ（R6 の記事 kiji0031424 は 2024-07-18 作成で、のちに R8 の内容で上書き）。
+    //   偵察が WARP で中身を確かめられた財政状況の一覧（2024年の写し）にも予算書の記事は無い（2021〜2023年の写しは WARP の「ページが見つかりません」で確かめられていない）。
+    //   R2（2020年）は WARP の写しの範囲の外。広報ぎょくとうの当初予算の記事は総額だけ。
+    code: "433641", name: "玉東町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の概要は、確認できた範囲（現在の町のウェブサイトと国立国会図書館の保存記録）では見つからない。広報紙の当初予算の記事は総額だけ。",
+    url: "https://www.town.gyokuto.kumamoto.jp/list00206.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
+  },
+  {
+    // 美郷町（宮崎県・454311）R6。R8・R7・R5 は予算書の総括で収録済み。R6 の一般会計予算は「令和6年第1回定例会 議案等」（Ghostscript 製・544ページ）にしか無く、
+    //   フォントが CID TrueType・Identity-H で ToUnicode が無いため、総括（p.187・188）の款名は化け、金額の数字はまったく抽出されない。
+    code: "454311", name: "美郷町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算は議案集の PDF にしか無く、その PDF は文字のデータが壊れていて、款名と金額を読み取れない。",
+    url: "https://www.town.miyazaki-misato.lg.jp/gikai/list00474.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
+  },
+  {
+    // 美郷町（宮崎県・454311）R4〜R2。予算のページは R7 から、議案書のページは R5 からしか無い。広報みさと5月号の施政方針には総額と一部の款が文章で出るだけ。
+    code: "454311", name: "美郷町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・議案書は町のウェブサイトに掲載されていない。広報紙には総額と一部の款の額が文章で書かれているだけ。",
+    url: "https://www.town.miyazaki-misato.lg.jp/list00495.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
+  },
+  // ---- 第194巡ここまで ----
   // ---- 第189巡（2026-12-11・docs/data-sources.md §13-207） ----
   {
     // 舟形町（山形・063631）。財政のページは健全化判断比率・財政状況説明書・財政状況資料集・財務4表・地方消費税交付金の充当事業だけで、予算のページが無い。
