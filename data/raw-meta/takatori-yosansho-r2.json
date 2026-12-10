@@ -1,0 +1,12 @@
+{
+  "sourceId": "takatori-yosansho-r2",
+  "files": [
+    {
+      "filename": "2020ippan-yosan.pdf",
+      "sha256": "6a37893de49f4754a80372cac68c0e62ab3712478e4a4af2e049174fa9ddff91",
+      "bytes": 635681,
+      "fetchedAt": "2026-12-10T13:36:35.859Z",
+      "fetchedFrom": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000001/1788/2020ippan-yosan.pdf"
+    }
+  ]
+}
