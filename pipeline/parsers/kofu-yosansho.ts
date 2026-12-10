@@ -1835,13 +1835,16 @@ function parseKanPage(
 
     // 金額行が款名の上にある様式（Options.amountsAboveName 参照）: 金額の無い款番号つきの行は、直前の空でない行が
     // 日本語を含まない金額行ならそれを款の金額にする
-    if (amountsAbove && lead && tokens.length === 0 && hasCJK(namePart)) {
+    // **款番号の無い様式（`kanNoless`）にも当てる**（2026-12-10・岬町 #515）。岬町は町債・公債費だけが
+    //   `金額行／款名行／(借換債を除く額)行` の3行組で、款番号が無いため lead 条件で素通りし、2款が丸ごと落ちていた
+    //   （Σ の error で止まる側）。kanNoless は番号を持たないので kanNo は null のまま渡す。
+    if (amountsAbove && (lead || opts.kanNoless) && tokens.length === 0 && hasCJK(namePart)) {
       const prev = allLines.slice(0, li).reverse().find((l) => l.replace(/[\s　]/g, "") !== "");
       const above = prev != null && !hasCJKChars(prev)
         ? (stripPercents(prev).match(AMOUNT_RE) ?? []).filter((t) => !t.includes("."))
         : [];
       if (above.length >= 2) {
-        emit(Number(lead[1]), pendName + namePart, above, prev!);
+        emit(lead ? Number(lead[1]) : null, pendName + namePart, above, prev!);
         continue;
       }
     }
