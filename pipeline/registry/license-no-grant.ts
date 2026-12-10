@@ -391,4 +391,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "豊丘村", license: "Copyright @ Village of Toyooka　All Rights Reserved" },
   //   高山村（長野県）はサイトマップに著作権・リンク・サイトポリシーのページが無い
   { who: "高山村（長野県）", license: "Copyright © Takayama Village All rights Reserved." },
+  // 第192巡（2026-12-11・docs/data-sources.md §13-210）: 吉賀町は著作権・利用規約・リンクのページがサイトに無く、全ページのフッターだけ（原文は単数形 Right のまま）。
+  //   島根県オープンデータカタログの吉賀町は4件で予算・財政は0件
+  { who: "吉賀町", license: "Copyright© Yoshika Town. All Right Reserved." },
+  //   下市町は著作権・利用条件・リンクの条項がサイトに無く（運用管理規約は掲載基準・免責だけ）、全ページのフッターだけ。オープンデータは避難場所の1件だけ
+  { who: "下市町", license: "Copyright (C) Shimoichi town All Rights Reserved." },
 ];
