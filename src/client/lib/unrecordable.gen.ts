@@ -103,6 +103,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "104256": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書・款別の予算資料がウェブに無い。広報の当初予算の記事は、歳出の目的別が今年度の金額（万円）だけで前年度との款別の比較が無く、歳入は円グラフで款の表になっていない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "104299": {
     "budget": [
       {
@@ -393,6 +402,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       {
         "fyLabel": "令和6年度・令和3年度",
         "reason": "令和6年度の予算書は款別の表の文字が図形として描かれていて読み取れない。令和3年度の予算書はスキャン画像で、機械で読める文字が入っていない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "113620": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "この年度の一般会計予算書は紙をスキャンした画像で、文字として読み取れない。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -908,6 +926,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "143642": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度",
+        "reason": "この年度の一般会計予算書は紙をスキャンした画像で、文字として読み取れない。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和4年度",
+        "reason": "一般会計予算書は紙をスキャンした画像に文字認識の結果を重ねたもので、款名や金額の文字が正しく読み取れない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "143821": {
     "budget": [
       {
@@ -1032,6 +1064,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和6年度・令和5年度・令和3年度・令和2年度",
         "reason": "当初予算資料は原典としては健全だが、こちらの読み取りでは歳出の款の名前の文字の順番が入れ替わってしまい、正しく読める方法ではまだ表を切り分けられない。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "153851": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "一般会計当初予算書は紙をスキャンした画像で、文字として読み取れない。当初予算の概要は、令和6〜8年度の歳入が「各種交付金」「その他」のように複数の款をまとめた10の区分で、令和2〜5年度には一般会計の款別の表が無い。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -1319,6 +1360,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "194247": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "村が公表する「当初予算のあらまし」は款別の予算額だけで、前年度当初の列が無い。歳入は7区分の表と「その他の内訳」の表に分かれている。予算書はウェブで見つからない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "202037": {
     "budget": [
       {
@@ -1390,6 +1440,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和4年度・令和3年度・令和2年度",
         "reason": "予算説明資料と当初予算の概要が紙をスキャンした画像のPDFで、文字として取り出せない。予算書は年度のページに掲載が無い。",
         "checkedOn": "2026-10-01"
+      }
+    ]
+  },
+  "203092": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "款別の表は前年度当初の列もあり健全だが、合計の行が表の先頭（最初の款の上）にある。この様式の読み取りに対応していない。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -6080,6 +6139,25 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "093840": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度",
+        "reason": "この年度の一般会計予算書が発行元から消えていて、インターネットで見られる写しも無い。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和5年度・令和4年度",
+        "reason": "この年度の一般会計予算書は文字が図形として描かれていて、文字として読み取れない。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の一般会計予算書が公開されていたことを、町のサイトとその保存分で確認できない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "094111": {
     "budget": [
       {
@@ -6775,6 +6853,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "104213": [
     "budget"
   ],
+  "104256": [
+    "budget"
+  ],
   "104299": [
     "budget"
   ],
@@ -6800,6 +6881,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "133612": [
+    "budget"
+  ],
+  "153851": [
     "budget"
   ],
   "173240": [
@@ -6845,6 +6929,12 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "193682": [
+    "budget"
+  ],
+  "194247": [
+    "budget"
+  ],
+  "203092": [
     "budget"
   ],
   "203246": [

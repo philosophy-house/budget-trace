@@ -6911,6 +6911,91 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-174",
   },
   // ---- 第156巡ここまで ----
+  // ---- 第165巡（2026-12-10・docs/data-sources.md §13-183） ----
+  {
+    // 皆野町（113620）R6〜R2。年度ページ（/section/mirai/33929/ ほか）の一般会計予算書は Canon iR-ADV でスキャンした PDF で、pdftotext の出力が0文字・フォント0。
+    code: "113620", name: "皆野町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の一般会計予算書は紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.town.minano.saitama.jp/section/mirai/33929/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
+  },
+  {
+    // 山北町（143642）R8〜R5。予算書（R08_01.pdf・R07_01(1).pdf・R6_01.pdf・R5_01.pdf）は総括のページを含めてスキャン画像で、テキストは表紙・議案など数ページだけ。
+    code: "143642", name: "山北町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5"],
+    categories: ["scanned-image"],
+    reason: "この年度の一般会計予算書は紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.town.yamakita.kanagawa.jp/0000004206.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
+  },
+  {
+    // 山北町（143642）R4。R4_01.pdf はスキャンに HiddenHorzOCR の OCR 層を重ねたもので、総括 p.16 が「岡J 税」「ム1,000」のように壊れる（try-parse は throw）。
+    code: "143642", name: "山北町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["broken-text-layer"],
+    reason: "一般会計予算書は紙をスキャンした画像に文字認識の結果を重ねたもので、款名や金額の文字が正しく読み取れない。",
+    url: "https://www.town.yamakita.kanagawa.jp/0000004206.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
+  },
+  {
+    // 忍野村（194247）。「予算について」（/page/1765.html）の「当初予算のあらまし」（2ページ）は区分と予算額の2列だけ。予算書はウェブに無い。
+    code: "194247", name: "忍野村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "村が公表する「当初予算のあらまし」は款別の予算額だけで、前年度当初の列が無い。歳入は7区分の表と「その他の内訳」の表に分かれている。予算書はウェブで見つからない。",
+    url: "https://www.vill.oshino.lg.jp/page/1765.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
+  },
+  {
+    // 嬬恋村（104256）。財政資料・行政資料・議会のページに予算書・予算の概要は無い。広報つまごい4月号は歳出の目的別（万円・今年度だけ）と歳入の円グラフ。
+    code: "104256", name: "嬬恋村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・款別の予算資料がウェブに無い。広報の当初予算の記事は、歳出の目的別が今年度の金額（万円）だけで前年度との款別の比較が無く、歳入は円グラフで款の表になっていない。",
+    url: "https://www.vill.tsumagoi.gunma.jp/www/contents/1000000000266/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
+  },
+  {
+    // 阿賀町（153851）。一般会計当初予算書は全年度スキャン（pdffonts 0）。概要 R8〜R6 p.12「歳入歳出予算額前年度対比表（一般会計）」は歳入が10区分で、try-parse は Σ差0 で通ってしまう ⇒ 使わない。
+    //   R5〜R2 の概要は「普通会計の性質別内訳」（一般会計と特別会計の一部の合計）だけ。
+    code: "153851", name: "阿賀町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image", "format-mismatch"],
+    reason: "一般会計当初予算書は紙をスキャンした画像で、文字として読み取れない。当初予算の概要は、令和6〜8年度の歳入が「各種交付金」「その他」のように複数の款をまとめた10の区分で、令和2〜5年度には一般会計の款別の表が無い。",
+    url: "https://www.town.aga.niigata.jp/machi_shokai/zaisei/821.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
+  },
+  {
+    // 佐久穂町（203092）。「歳入歳出当初予算」（p.2 一般会計歳入・p.3 歳出（目的別）・千円）は前年度当初の列があり Σ差0 だが、ラベルつきの合計行「合 計」が款1 の上にある。
+    //   kofu-yosansho は合計行より後ろを読まない（if (li >= totalIdx) break;）ので7年度とも「款行が1件も抽出できませんでした」で throw。
+    //   パーサの opt-in 案と同じ型の団体は issue #539。
+    code: "203092", name: "佐久穂町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "款別の表は前年度当初の列もあり健全だが、合計の行が表の先頭（最初の款の上）にある。この様式の読み取りに対応していない。",
+    url: "https://www.town.sakuho.nagano.jp/choseijoho/gyoseijoho/zaisei/sogoseisaku_7398.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
+  },
+  {
+    // 塩谷町（093840）R6。年度ページの /Link/Pdf/3065 が指す /div/kikaku/pdf/yosan/r6ippan.pdf は発行元 404・WARP 404・Wayback に PDF の捕捉なし。
+    code: "093840", name: "塩谷町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["no-material"],
+    reason: "この年度の一般会計予算書が発行元から消えていて、インターネットで見られる写しも無い。",
+    url: "https://www.town.shioya.tochigi.jp/info/1610",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
+  },
+  {
+    // 塩谷町（093840）R5・R4。WARP の r5_ippan.pdf・r4ippannkaikei.pdf は p.3 以降の文字がすべてアウトライン化（テキストは印字ノンブルだけ）。
+    code: "093840", name: "塩谷町", dataset: "budget", fiscalYears: ["R5", "R4"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の一般会計予算書は文字が図形として描かれていて、文字として読み取れない。",
+    url: "https://www.town.shioya.tochigi.jp/info/1610",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
+  },
+  {
+    // 塩谷町（093840）R2。/info/1610 は 2021-04 から。旧「町の予算」（/info/179・現在 404）は WARP 2021-07 の捕捉で R1・平成分だけ。
+    code: "093840", name: "塩谷町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の一般会計予算書が公開されていたことを、町のサイトとその保存分で確認できない。",
+    url: "https://www.town.shioya.tochigi.jp/menu/47",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
+  },
+  // ---- 第165巡ここまで ----
   // ---- 第164巡（2026-12-10・docs/data-sources.md §13-182） ----
   {
     // 長沼町（014281）。財政のページは財政状況公表（上期・下期）・財政状況資料集・財務書類だけで、予算書・予算の概要は無い。
