@@ -712,7 +712,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "282138": "nishiwaki",
   "042145": "higashimatsushima",
   "152111": "mitsuke",
-  "292117": "katsuragi", // ⚠ 和歌山県かつらぎ町 303411 とは別団体（かつらぎ町は未収録）
+  "292117": "katsuragi", // ⚠ 和歌山県かつらぎ町 303411（"katsuragi-cho"）とは別団体
   "082252": "hitachiomiya",
   "152161": "itoigawa",
   "222054": "atami",
@@ -852,6 +852,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "343692": "kitahiroshima-hiroshima", // 北海道北広島市が kitahiroshima
   "074667": "yabuki",
   "016373": "memuro",
+  // 第148巡（2026-12-10・§13-166）
+  "442071": "tsukumi",
+  "404021": "kurate",
+  "406058": "kawasaki-fukuoka", // ⚠ 川崎市 141305 が "kawasaki"。宮城県川崎町 043249 とは別団体
+  "452076": "kushima",
+  "406473": "chikujo",
+  "405035": "tachiarai",
+  "413275": "yoshinogari",
+  // ---- 第148巡ここまで ----
   // 第127巡（2026-12-03・§13-145）
   "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本の美里町とは別団体
   "012238": "nemuro",
@@ -1058,6 +1067,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "320005": "ken",
   "360007": "ken",
   "390003": "ken",
+  // 第146巡（2026-12-10・docs/data-sources.md §13-164）
+  "242110": "toba",
+  "242098": "owase",
+  "273414": "tadaoka",
+  "262056": "miyazu",
+  "243442": "kawagoe-cho", // ⚠ 埼玉県川越市 112011 が "kawagoe"
+  "304042": "kamitonda",
+  "285854": "kami-hyogo", // ⚠ 香美市 392120 が "kami-kochi"・加美町 044458 が "kami-miyagi"
+  "303411": "katsuragi-cho", // ⚠ 奈良県葛城市 292117 が "katsuragi"
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }
