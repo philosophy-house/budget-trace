@@ -606,4 +606,7 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第160巡（2026-12-10・docs/data-sources.md §13-178）
   { code: "273813", name: "太子町", fy: "R6", evidence: "大阪府「令和６年度当初予算 太子町」（/documents/15346/town_taishi.pdf・現在 404。WARP 20241023 の写しで照合）「令和６年度当初予算案の編成にあたっては、４月に町長選挙が執行されたことから、骨格予算として編成し、令和６年度６月補正予算にて改めて、今年度の主要施策事業についての予算編成を行った。」。広報たいし R6.5 号（/material/files/group/1/kouhour605.pdf）物理 p.2「令和６年度当初予算は、４月に町長選挙を控えていたため、義務的経費を中心に「骨格予算」として編成しました。」", ref: "docs/data-sources.md §13-178" },
   { code: "273813", name: "太子町", fy: "R2", evidence: "令和２年第１回太子町議会定例会会議録（/material/files/group/6/R2dai1teireikaigiroku.pdf）物理 p.16 議案第10号の提案理由「令和２年度の予算は、任期満了に伴う町長選挙が４月に執行されることにより、所謂、骨格予算として編成を致しております。」（2026-12-10 に pdftotext で照合）", ref: "docs/data-sources.md §13-178" },
+  // 第158巡（2026-12-10・docs/data-sources.md §13-176）
+  { code: "173860", name: "宝達志水町", fy: "R7", evidence: "石川県「令和７年度市町普通会計当初予算について」（/sichousien/documents/r7tousyo.pdf）p.1「令和７年度当初予算においては、首長選挙のため、５市町が骨格予算を計上」「→骨格予算編成団体 小松市、能美市、内灘町、宝達志水町、中能登町」（2026-12-10 に偵察が発行元から取得して pdftotext で照合）。町の説明書・概要に「骨格」の語は無い", ref: "docs/data-sources.md §13-176" },
+  { code: "173860", name: "宝達志水町", fy: "R3", evidence: "石川県「令和３年度市町普通会計当初予算について」（/sichousien/documents/r3tousyo.pdf）p.1「令和３年度当初予算においては、首長選挙等のため、７市町が骨格予算を計上」「→骨格予算編成団体 小松市、能美市、内灘町、宝達志水町、中能登町、穴水町※、能登町」（2026-12-10 に偵察が発行元から取得して pdftotext で照合）。町の説明書に「骨格」の語は無い", ref: "docs/data-sources.md §13-176" },
 ];
