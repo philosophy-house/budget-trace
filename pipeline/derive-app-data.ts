@@ -5339,6 +5339,32 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `oguni-kumamoto-yosansho-${fy}`, muniCode: "434248", muniName: "小国町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第183巡ここまで ----
+    // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
+    // 富加町は R8〜R2。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tomika-yosansho-${fy}`, muniCode: "215023", muniName: "富加町", prefName: "岐阜県", isPref: false,
+    })),
+    // 吉野町（奈良）は R8〜R2（R8・R7・R5・R4 の前年度列は組替後で prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yoshino-yosansho-${fy}`, muniCode: "294411", muniName: "吉野町", prefName: "奈良県", isPref: false,
+    })),
+    // 喬木村は R8〜R4（R3・R2 は文字化けで unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `takagi-yosansho-${fy}`, muniCode: "204153", muniName: "喬木村", prefName: "長野県", isPref: false,
+    })),
+    // 女川町は R8〜R6（R5〜R3 はスキャン・R2 は掲載なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `onagawa-yosansho-${fy}`, muniCode: "045811", muniName: "女川町", prefName: "宮城県", isPref: false,
+    })),
+    // 三朝町は R8〜R4（R3・R2 はパーサ未対応 ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `misasa-yosan-setsumei-${fy}`, muniCode: "313645", muniName: "三朝町", prefName: "鳥取県", isPref: false,
+    })),
+    // 高森町（熊本）は R8〜R7・R6〜R2（R2 は旧ドメインの魚拓から。R8 は修正可決後の版）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `takamori-kumamoto-yosansho-${fy}`, muniCode: "434281", muniName: "高森町", prefName: "熊本県", isPref: false,
+    })),
+    // ---- 第184巡ここまで ----
     // 第179巡（§13-197）。鷹栖町は財政運営の状況（下半期版）の当初予算の状況、羽幌町・八峰町は予算の概要・説明資料、
     //   新十津川町は予算書の総括（R4〜R2 は1ページの「一般会計の予算額」）、夕張市は各会計当初予算概要（R8 は予算編成説明資料）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
