@@ -3,7 +3,7 @@
   "sourceId": "china-yosansho-r3",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-10T15:15:56.072Z",
+  "parsedAt": "2026-12-10T15:28:12.426Z",
   "unit": "thousandYen",
   "fiscalYear": "R3",
   "account": "一般会計",
@@ -12,7 +12,7 @@
   "prevRevenueTotal": 5935500,
   "prevExpenditureTotal": 5935500,
   "prevBasis": "当初",
-  "prevNote": "前年度（令和2年度）の法人事業税交付金の額（9,163千円）は、令和2年度の予算書では自動車取得税交付金の款に計上されていました。原典に組替の注記はありません。",
+  "prevNote": "前年度（令和2年度）の法人事業税交付金の額（9,163千円）は、令和2年度の予算書では自動車取得税交付金の款に計上されていました。原典にはこの付け替えについての説明はありません。",
   "facts": [
     {
       "side": "revenue",
