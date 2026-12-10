@@ -59029,6 +59029,24 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (c) 2024 Misato town. All Rights Reserved.",
     "target": "file"
   },
+  "/sources/kumakogen-yosan-gaiyou-r5/11167.pdf": {
+    "mode": "origin",
+    "href": "https://www.kumakogen.jp/uploaded/attachment/11167.pdf",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、久万高原町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/kumakogen-yosan-gaiyou-r4/10147.pdf": {
+    "mode": "origin",
+    "href": "https://www.kumakogen.jp/uploaded/attachment/10147.pdf",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、久万高原町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/kumakogen-yosan-gaiyou-r2/8677.pdf": {
+    "mode": "origin",
+    "href": "https://www.kumakogen.jp/uploaded/attachment/8677.pdf",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、久万高原町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
   "/sources/nishihara-kumamoto-yosansho-r8/3_366_2904_up_st8cy84v.pdf": {
     "mode": "origin",
     "href": "https://www.vill.nishihara.kumamoto.jp/kiji003366/3_366_2904_up_st8cy84v.pdf",
