@@ -58393,6 +58393,168 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
     "target": "file"
   },
+  "/sources/shari-yosansho-r8/R8yosan_setumeisyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shari.hokkaido.jp/material/files/group/4/R8yosan_setumeisyo.pdf",
+    "license": "斜里町役場ウェブサイトで提供する内容の著作権は、斜里町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/shari-yosansho-r7/R7yosan_setumeisyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shari.hokkaido.jp/material/files/group/4/R7yosan_setumeisyo.pdf",
+    "license": "斜里町役場ウェブサイトで提供する内容の著作権は、斜里町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/shari-yosan-gaiyou-r6/R6yosannnogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shari.hokkaido.jp/material/files/group/4/R6yosannnogaiyou.pdf",
+    "license": "斜里町役場ウェブサイトで提供する内容の著作権は、斜里町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/shari-yosan-gaiyou-r5/R5yosannnogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shari.hokkaido.jp/material/files/group/4/R5yosannnogaiyou.pdf",
+    "license": "斜里町役場ウェブサイトで提供する内容の著作権は、斜里町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/shari-yosan-gaiyou-r4/R4yosannnogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shari.hokkaido.jp/material/files/group/4/R4yosannnogaiyou.pdf",
+    "license": "斜里町役場ウェブサイトで提供する内容の著作権は、斜里町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/shari-yosan-gaiyou-r3/R3yosannnogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shari.hokkaido.jp/material/files/group/4/R3yosannnogaiyou.pdf",
+    "license": "斜里町役場ウェブサイトで提供する内容の著作権は、斜里町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/shari-yosan-gaiyou-r2/R2yosannnogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shari.hokkaido.jp/material/files/group/4/R2yosannnogaiyou.pdf",
+    "license": "斜里町役場ウェブサイトで提供する内容の著作権は、斜里町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/hashikami-yosan-setsumeisho-r8/20260303-142711.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hashikami.lg.jp/index.cfm/9,24902,c,html/24902/20260303-142711.pdf",
+    "license": "当サイトに掲載している文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として階上町または情報提供者に帰属します。 著作権法上認められた場合を除き、階上町の許可なく当サイト上に掲載されている文書や画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/noheji-yosan-gaiyo-r8/648": {
+    "mode": "origin",
+    "href": "https://www.town.noheji.aomori.jp/download_file/view/10976/648",
+    "license": "copyright (c) Noheji Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/noheji-yosan-gaiyo-r7/648": {
+    "mode": "origin",
+    "href": "https://www.town.noheji.aomori.jp/download_file/view/9808/648",
+    "license": "copyright (c) Noheji Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/noheji-yosan-gaiyo-r6/648": {
+    "mode": "origin",
+    "href": "https://www.town.noheji.aomori.jp/download_file/view/8312/648",
+    "license": "copyright (c) Noheji Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/noheji-yosan-gaiyo-r5/648": {
+    "mode": "origin",
+    "href": "https://www.town.noheji.aomori.jp/download_file/view/7273/648",
+    "license": "copyright (c) Noheji Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/noheji-yosan-gaiyo-r4/648": {
+    "mode": "origin",
+    "href": "https://www.town.noheji.aomori.jp/download_file/view/6314/648",
+    "license": "copyright (c) Noheji Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/noheji-yosan-gaiyo-r3/648": {
+    "mode": "origin",
+    "href": "https://www.town.noheji.aomori.jp/download_file/view/5190/648",
+    "license": "copyright (c) Noheji Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/kuriyama-yosan-setsumei-r8/18465.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kuriyama.hokkaido.jp/soshiki/32/604.html",
+    "license": "本ウェブサイトが提供する文書（記事）、画像(写真）、映像、サウンド、プログラムなど（以下「文書等」とします）の著作権は、特段の定めがない限り栗山町が保有しており、各国の著作権法、各種条約、およびそのほかの法律で保護されています。利用者は非営利かつ個人的な目的に限り文書等を閲覧および印刷することができます。これ以外の使用またはそのほかの行為（複製、改変、解析、公衆送信、譲渡、貸与、使用許諾または営利を目的とする使用を含む）は、栗山町の書面等による事前許諾がない限りできません。ただし、個々の文書等において、別の定めがある場合にはそれによります。",
+    "target": "page"
+  },
+  "/sources/kuriyama-yosan-setsumei-r7/18464.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kuriyama.hokkaido.jp/soshiki/32/604.html",
+    "license": "本ウェブサイトが提供する文書（記事）、画像(写真）、映像、サウンド、プログラムなど（以下「文書等」とします）の著作権は、特段の定めがない限り栗山町が保有しており、各国の著作権法、各種条約、およびそのほかの法律で保護されています。利用者は非営利かつ個人的な目的に限り文書等を閲覧および印刷することができます。これ以外の使用またはそのほかの行為（複製、改変、解析、公衆送信、譲渡、貸与、使用許諾または営利を目的とする使用を含む）は、栗山町の書面等による事前許諾がない限りできません。ただし、個々の文書等において、別の定めがある場合にはそれによります。",
+    "target": "page"
+  },
+  "/sources/kuriyama-yosan-setsumei-r6/15791.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kuriyama.hokkaido.jp/soshiki/32/604.html",
+    "license": "本ウェブサイトが提供する文書（記事）、画像(写真）、映像、サウンド、プログラムなど（以下「文書等」とします）の著作権は、特段の定めがない限り栗山町が保有しており、各国の著作権法、各種条約、およびそのほかの法律で保護されています。利用者は非営利かつ個人的な目的に限り文書等を閲覧および印刷することができます。これ以外の使用またはそのほかの行為（複製、改変、解析、公衆送信、譲渡、貸与、使用許諾または営利を目的とする使用を含む）は、栗山町の書面等による事前許諾がない限りできません。ただし、個々の文書等において、別の定めがある場合にはそれによります。",
+    "target": "page"
+  },
+  "/sources/kuriyama-yosan-setsumei-r5/13287.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kuriyama.hokkaido.jp/soshiki/32/604.html",
+    "license": "本ウェブサイトが提供する文書（記事）、画像(写真）、映像、サウンド、プログラムなど（以下「文書等」とします）の著作権は、特段の定めがない限り栗山町が保有しており、各国の著作権法、各種条約、およびそのほかの法律で保護されています。利用者は非営利かつ個人的な目的に限り文書等を閲覧および印刷することができます。これ以外の使用またはそのほかの行為（複製、改変、解析、公衆送信、譲渡、貸与、使用許諾または営利を目的とする使用を含む）は、栗山町の書面等による事前許諾がない限りできません。ただし、個々の文書等において、別の定めがある場合にはそれによります。",
+    "target": "page"
+  },
+  "/sources/kuriyama-yosan-setsumei-r4/11202.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kuriyama.hokkaido.jp/soshiki/32/604.html",
+    "license": "本ウェブサイトが提供する文書（記事）、画像(写真）、映像、サウンド、プログラムなど（以下「文書等」とします）の著作権は、特段の定めがない限り栗山町が保有しており、各国の著作権法、各種条約、およびそのほかの法律で保護されています。利用者は非営利かつ個人的な目的に限り文書等を閲覧および印刷することができます。これ以外の使用またはそのほかの行為（複製、改変、解析、公衆送信、譲渡、貸与、使用許諾または営利を目的とする使用を含む）は、栗山町の書面等による事前許諾がない限りできません。ただし、個々の文書等において、別の定めがある場合にはそれによります。",
+    "target": "page"
+  },
+  "/sources/kuriyama-yosan-setsumei-r3/7001.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kuriyama.hokkaido.jp/soshiki/32/604.html",
+    "license": "本ウェブサイトが提供する文書（記事）、画像(写真）、映像、サウンド、プログラムなど（以下「文書等」とします）の著作権は、特段の定めがない限り栗山町が保有しており、各国の著作権法、各種条約、およびそのほかの法律で保護されています。利用者は非営利かつ個人的な目的に限り文書等を閲覧および印刷することができます。これ以外の使用またはそのほかの行為（複製、改変、解析、公衆送信、譲渡、貸与、使用許諾または営利を目的とする使用を含む）は、栗山町の書面等による事前許諾がない限りできません。ただし、個々の文書等において、別の定めがある場合にはそれによります。",
+    "target": "page"
+  },
+  "/sources/kuriyama-yosan-setsumei-r2/2696.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kuriyama.hokkaido.jp/soshiki/32/604.html",
+    "license": "本ウェブサイトが提供する文書（記事）、画像(写真）、映像、サウンド、プログラムなど（以下「文書等」とします）の著作権は、特段の定めがない限り栗山町が保有しており、各国の著作権法、各種条約、およびそのほかの法律で保護されています。利用者は非営利かつ個人的な目的に限り文書等を閲覧および印刷することができます。これ以外の使用またはそのほかの行為（複製、改変、解析、公衆送信、譲渡、貸与、使用許諾または営利を目的とする使用を含む）は、栗山町の書面等による事前許諾がない限りできません。ただし、個々の文書等において、別の定めがある場合にはそれによります。",
+    "target": "page"
+  },
+  "/sources/ashibetsu-yosansho-r8/__8_____________-2.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ashibetsu.hokkaido.jp/fs/3/2/8/8/0/4/_/__8_____________-2.pdf",
+    "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ashibetsu-yosansho-r7/06_R7_______.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ashibetsu.hokkaido.jp/fs/2/7/2/0/4/8/_/06_R7_______.pdf",
+    "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ashibetsu-yosansho-r5/06_R05_ippannyosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ashibetsu.hokkaido.jp/fs/1/6/0/1/8/2/_/06_R05_ippannyosansyo.pdf",
+    "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ashibetsu-yosansho-r4/06_R04_ippannyosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ashibetsu.hokkaido.jp/fs/1/2/1/9/8/0/_/06_R04_ippannyosansyo.pdf",
+    "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ashibetsu-yosansho-r3/06_R3ippannkaikeiyosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ashibetsu.hokkaido.jp/fs/8/3/9/3/1/_/06_R3ippannkaikeiyosansyo.pdf",
+    "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ashibetsu-yosansho-r2/06_R02ippannkaikeiyosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ashibetsu.hokkaido.jp/fs/8/3/8/4/8/_/06_R02ippannkaikeiyosansyo.pdf",
+    "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
+    "target": "file"
+  },
   "/sources/takamori-nagano-yosansho-r8/令和8年度　高森町一般会計予算書.pdf": {
     "mode": "origin",
     "href": "https://www.town.nagano-takamori.lg.jp/fs/7/4/3/4/7/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E3%80%80%E9%AB%98%E6%A3%AE%E7%94%BA%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
