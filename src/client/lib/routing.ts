@@ -113,6 +113,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "284815": "kamigori",
   "353051": "suooshima",
   "304212": "nachikatsuura",
+  // 第172巡（2026-12-10・§13-190）
+  "184837": "ohi",
+  "184420": "mihama-fukui", // ⚠ 愛知県美浜町 234460 が "mihama-aichi"・和歌山県美浜町 303810 は未収録
+  "244431": "odai",
+  "273627": "tajiri",
+  "263443": "ujitawara",
+  "303046": "kimino",
+  "303828": "hidaka-wakayama", // ⚠ 埼玉県日高市 112429 が "hidaka"
   // 第160巡（2026-12-10・§13-178）
   "303917": "minabe",
   "285862": "shinonsen",
@@ -780,7 +788,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "184233": "echizen-cho", // ⚠ 越前市 182095 が "echizen"
   "214035": "ono-gifu", // ⚠ 福井県大野市 182052 が "ono-fukui"・兵庫県小野市 282189 が "ono-hyogo"
   "182061": "katsuyama",
-  "234460": "mihama-aichi", // ⚠ 福井県美浜町 184420・和歌山県美浜町 303810 とは別団体（未収録）
+  "234460": "mihama-aichi", // ⚠ 福井県美浜町 184420（"mihama-fukui"）・和歌山県美浜町 303810（未収録）とは別団体
   "172073": "hakui",
   // 第133巡（2026-12-03・§13-151）
   "213811": "godo", // 岐阜県神戸町（ごうどちょう）。神戸市 281000 は "kobe"
