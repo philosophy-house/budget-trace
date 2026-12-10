@@ -1,0 +1,12 @@
+{
+  "sourceId": "matsukawa-nagano-yosansho-r4",
+  "files": [
+    {
+      "filename": "ippan.pdf",
+      "sha256": "db37c7bd340a6f44b3ac1a3c35678dc01bcf379da1536c184d64ac202d227797",
+      "bytes": 13204476,
+      "fetchedAt": "2026-12-10T11:47:13.037Z",
+      "fetchedFrom": "https://www.town.matsukawa.lg.jp/material/files/group/2/ippan.pdf"
+    }
+  ]
+}
