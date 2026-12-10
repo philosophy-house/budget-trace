@@ -57019,6 +57019,216 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright © 2016 KASHIMA TOWN All rights reserved.",
     "target": "file"
   },
+  "/sources/marumori-yosansho-r8/content_20260330_202121.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.marumori.miyagi.jp/town/detail.php?content=1721",
+    "license": "このホームページに掲載されているコンテンツ等の著作権は、原則として丸森町または現権利者に帰属しています。",
+    "target": "page"
+  },
+  "/sources/marumori-yosansho-r7/content_20250425_145905.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.marumori.miyagi.jp/town/detail.php?content=1515",
+    "license": "このホームページに掲載されているコンテンツ等の著作権は、原則として丸森町または現権利者に帰属しています。",
+    "target": "page"
+  },
+  "/sources/marumori-yosansho-r6/content_20240401_150046.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.marumori.miyagi.jp/town/detail.php?content=1307",
+    "license": "このホームページに掲載されているコンテンツ等の著作権は、原則として丸森町または現権利者に帰属しています。",
+    "target": "page"
+  },
+  "/sources/otsuchi-yosansho-r8/__8_______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otsuchi.iwate.jp/gyosei/docs/461448.html",
+    "license": "大槌町公式ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町又はコンテンツ提供者にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません",
+    "target": "page"
+  },
+  "/sources/otsuchi-yosansho-r7/__7______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otsuchi.iwate.jp/gyosei/docs/453185.html",
+    "license": "大槌町公式ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町又はコンテンツ提供者にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません",
+    "target": "page"
+  },
+  "/sources/otsuchi-yosansho-r6/__6_________________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otsuchi.iwate.jp/gyosei/docs/449267.html",
+    "license": "大槌町公式ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町又はコンテンツ提供者にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません",
+    "target": "page"
+  },
+  "/sources/otsuchi-yosansho-r5/__5_________________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otsuchi.iwate.jp/gyosei/docs/445771.html",
+    "license": "大槌町公式ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町又はコンテンツ提供者にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません",
+    "target": "page"
+  },
+  "/sources/otsuchi-yosansho-r4/10.____________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otsuchi.iwate.jp/gyosei/docs/441562.html",
+    "license": "大槌町公式ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町又はコンテンツ提供者にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません",
+    "target": "page"
+  },
+  "/sources/otsuchi-yosansho-r3/__3___________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otsuchi.iwate.jp/gyosei/docs/437664.html",
+    "license": "大槌町公式ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町又はコンテンツ提供者にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません",
+    "target": "page"
+  },
+  "/sources/otsuchi-yosansho-r2/__2_______.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otsuchi.iwate.jp/gyosei/docs/433926.html",
+    "license": "大槌町公式ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町又はコンテンツ提供者にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません",
+    "target": "page"
+  },
+  "/sources/minamisanriku-yosansho-r8/2026-ippan-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamisanriku.miyagi.jp/material/files/group/2/2026-ippan-1.pdf",
+    "license": "南三陸町ホームページに掲載される個々の情報（文章、写真、イラストなど）は著作権の対象となっていますので、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r8/R8第5表歳入.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/R%EF%BC%98%E4%BA%88%E7%AE%97/R8%E7%AC%AC5%E8%A1%A8%E6%AD%B3%E5%85%A5.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r8/R8第5表目的別.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/R%EF%BC%98%E4%BA%88%E7%AE%97/R8%E7%AC%AC5%E8%A1%A8%E7%9B%AE%E7%9A%84%E5%88%A5.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r7/R７　歳入予算額の前年度対比.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/R7%E4%BA%88%E7%AE%97/R%EF%BC%97%E3%80%80%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r7/R７　歳出（目的別）予算額の前年度対比.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/R7%E4%BA%88%E7%AE%97/R%EF%BC%97%E3%80%80%E6%AD%B3%E5%87%BA%EF%BC%88%E7%9B%AE%E7%9A%84%E5%88%A5%EF%BC%89%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r6/R６歳入前年度対比.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/R%EF%BC%96%E4%BA%88%E7%AE%97/R%EF%BC%96%E6%AD%B3%E5%85%A5%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r6/R６歳出（目的別）前年度対比.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/R%EF%BC%96%E4%BA%88%E7%AE%97/R%EF%BC%96%E6%AD%B3%E5%87%BA%EF%BC%88%E7%9B%AE%E7%9A%84%E5%88%A5%EF%BC%89%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r5/R5歳入予算額の前年度対比③.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/R%EF%BC%95%E4%BA%88%E7%AE%97/R5%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94%E2%91%A2.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r5/R5歳出予算額の前年度対比④.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/R%EF%BC%95%E4%BA%88%E7%AE%97/R5%E6%AD%B3%E5%87%BA%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94%E2%91%A3.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r4/Ｒ4歳入予算額の前年度対比.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%EF%BC%B24%E4%BA%88%E7%AE%97/%EF%BC%B24%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r4/Ｒ4歳出（目的別）予算額の前年度対比.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%EF%BC%B24%E4%BA%88%E7%AE%97/%EF%BC%B24%E6%AD%B3%E5%87%BA%EF%BC%88%E7%9B%AE%E7%9A%84%E5%88%A5%EF%BC%89%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r3/03.歳入予算額の前年度対比.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/%EF%BC%B23%E4%BA%88%E7%AE%97/03.%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r3/04.歳出（目的別）予算額の前年度対比.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/%EF%BC%B23%E4%BA%88%E7%AE%97/04.%E6%AD%B3%E5%87%BA%EF%BC%88%E7%9B%AE%E7%9A%84%E5%88%A5%EF%BC%89%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r2/R2歳入予算額の前年度対比.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/R2/R2%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-yosan-kanbetsu-r2/R2歳出（目的別）予算額の前年度対比.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/R2/R2%E6%AD%B3%E5%87%BA%EF%BC%88%E7%9B%AE%E7%9A%84%E5%88%A5%EF%BC%89%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ichinohe-yosan-setsumei-r8/R8yosannnikannsurusetumeisyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichinohe.iwate.jp/material/files/group/2/R8yosannnikannsurusetumeisyo.pdf",
+    "license": "Copyright (c) 2020 Ichinohe town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichinohe-yosan-setsumei-r7/R7_setsumei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichinohe.iwate.jp/material/files/group/2/R7_setsumei.pdf",
+    "license": "Copyright (c) 2020 Ichinohe town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichinohe-yosan-setsumei-r6/R6_setsumei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichinohe.iwate.jp/material/files/group/2/R6_setsumei.pdf",
+    "license": "Copyright (c) 2020 Ichinohe town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichinohe-yosan-setsumei-r5/R5_setsumei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichinohe.iwate.jp/material/files/group/2/R5_setsumei.pdf",
+    "license": "Copyright (c) 2020 Ichinohe town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichinohe-yosan-setsumei-r4/R4_setsumei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichinohe.iwate.jp/material/files/group/2/R4_setsumei.pdf",
+    "license": "Copyright (c) 2020 Ichinohe town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichinohe-yosan-setsumei-r3/R3_setsumei.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210410/20210409133011id_/https://www.town.ichinohe.iwate.jp/material/files/group/2/R3_setsumei.pdf",
+    "license": "Copyright (c) 2020 Ichinohe town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichinohe-yosan-setsumei-r2/R2_setsumei.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200411/20200411012607id_/https://www.town.ichinohe.iwate.jp/material/files/group/2/R2_setsumei.pdf",
+    "license": "Copyright (c) 2020 Ichinohe town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/matsushima-town-yosan-setsumei-r8/5020.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyagi-matsushima.lg.jp/page/3348.html",
+    "license": "松島町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/matsushima-town-yosan-setsumei-r5/20230316-100859.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/2024/https://www.town.miyagi-matsushima.lg.jp/index.cfm/7,37204,77,236,html",
+    "license": "松島町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/matsushima-town-yosan-setsumei-r4/20220322-154606.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/2025/https://www.town.miyagi-matsushima.lg.jp/index.cfm/7,34757,77,236,html",
+    "license": "松島町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
   "/sources/katsuura-chiba-yosansho-r8/4945_23959_misc.pdf": {
     "mode": "origin",
     "href": "https://www.city.katsuura.lg.jp/uploaded/life/4945_23959_misc.pdf",
