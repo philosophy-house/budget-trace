@@ -5616,6 +5616,29 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `hakone-yosangaiyou-${fy}`, muniCode: "143821", muniName: "箱根町", prefName: "神奈川県", isPref: false,
     })),
     // ---- 第157巡ここまで ----
+    // 第168巡（§13-186）。一般会計当初予算。今帰仁村は定例会の議案書、南阿蘇村の R5・R2 は当初予算の概要、ほかは予算書の総括。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kosa-yosansho-${fy}`, muniCode: "434442", muniName: "甲佐町", prefName: "熊本県", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `nakijin-yosansho-${fy}`, muniCode: "473065", muniName: "今帰仁村", prefName: "沖縄県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `nishiki-kumamoto-yosansho-${fy}`, muniCode: "435015", muniName: "錦町", prefName: "熊本県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `nagomi-yosansho-${fy}`, muniCode: "433691", muniName: "和水町", prefName: "熊本県", isPref: false,
+    })),
+    ...(["r3", "r2"] as const).map((fy) => ({
+      srcId: `kohoku-yosansho-${fy}`, muniCode: "414247", muniName: "江北町", prefName: "佐賀県", isPref: false,
+    })),
+    ...(["r8", "r7", "r4"] as const).map((fy) => ({
+      srcId: `minamiaso-yosansho-${fy}`, muniCode: "434337", muniName: "南阿蘇村", prefName: "熊本県", isPref: false,
+    })),
+    ...(["r5", "r2"] as const).map((fy) => ({
+      srcId: `minamiaso-yosan-gaiyou-${fy}`, muniCode: "434337", muniName: "南阿蘇村", prefName: "熊本県", isPref: false,
+    })),
+    // ---- 第168巡ここまで ----
     // 第163巡（§13-181）。一般会計当初予算。屋久島町の R8・R6〜R4 は事業計画書の款別表、ほかは予算書の総括。
     // 金武町 R3・屋久島町 R7・恩納村 R7・嘉島町 R8・R7・R3 は収録できない（unrecordable.ts）。
     ...(["r8", "r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
