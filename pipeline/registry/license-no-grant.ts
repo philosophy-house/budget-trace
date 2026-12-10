@@ -240,6 +240,13 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "聖籠町", license: "Copyright © 2025 SEIRO TOWN. All Rights Reserved." },
   { who: "多古町", license: "Copyright © 2018 TAKO Town. All Rights Reserved." },
   { who: "板倉町（群馬県）", license: "Copyright © Itakura town All Rights Reserved." },
+  // 第145巡（2026-12-10・docs/data-sources.md §13-163）: 芳賀町は福智町・宮若市と同じ「許可なく…使用しないでください」型（語彙に当たらない）。
+  //   南箕輪村は著作権・利用条件の条項がサイトに無くフッターだけ。
+  { who: "芳賀町", license: "芳賀町ホームページに掲載されている情報（文字、写真、イラストなど）の著作権は、特にそのページに記載がない限り芳賀町に帰属します。また、これらの情報について、個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。詳しくは、芳賀町企画課広報広聴係へお問い合わせください。" },
+  { who: "南箕輪村", license: "Copyright © Minamiminowa Village, All rights reserved." },
+  // 第149巡（2026-12-10・docs/data-sources.md §13-167）: 市川三郷町・安八町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "市川三郷町", license: "Copyright © 2009　市川三郷町　All Rights Reserved." },
+  { who: "安八町", license: "Copyright (C) Anpachi Town. All rights reserved." },
   // 第148巡（2026-12-10・docs/data-sources.md §13-166）: 津久見市は権利の所在だけで許諾の述語が無い（杵築と同じ文面）、
   //   川崎町（福岡県）は著作権・利用条件の条項がサイトに無くフッターだけ
   { who: "津久見市", license: "「津久見市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として津久見市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
@@ -250,4 +257,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   //   「許可を要します」はどの語彙にも当たらず unverified に落ちる。宮津市は著作権・利用条件の条項がサイトに無く、フッターだけ
   { who: "香美町（兵庫県）", license: "本サイト掲載の文書、画像、イラスト、データ等の著作権は本町に帰属します。個人利用および家庭内利用の範囲で転載・引用することは可能ですが、営利目的での二次利用は原則として許可を要します。利用に際しては、出典として「香美町公式ホームページ」と明記してください。" },
   { who: "宮津市", license: "Copyright © Miyazu City. All Rights Reserved." },
+  // 第150巡（2026-12-10・docs/data-sources.md §13-168）: 森町（北海道）は現行サイトに著作権・利用条件・リンクの条項が無くフッターだけ。
+  //   オープンデータのページが参照する旧「このサイトの利用について」（CC BY 4.0）は撤去済み（現行 404）で、一覧に予算・財政のデータは無い ⇒ 要許可へ倒す
+  { who: "森町（北海道）", license: "Copyright (c) 2025 Mori town. All Rights Reserved." },
 ];

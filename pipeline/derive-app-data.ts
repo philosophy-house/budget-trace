@@ -5217,6 +5217,51 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kujukuri-yosansho-${fy}`, muniCode: "124036", muniName: "九十九里町", prefName: "千葉県", isPref: false,
     })),
     // ---- 第151巡ここまで ----
+    // 第145巡（§13-163）。一般会計当初予算。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `katsuura-chiba-yosansho-${fy}`, muniCode: "122181", muniName: "勝浦市", prefName: "千葉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hinode-tokyo-yosansho-${fy}`, muniCode: "133051", muniName: "日の出町", prefName: "東京都", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `haga-yosansho-${fy}`, muniCode: "093459", muniName: "芳賀町", prefName: "栃木県", isPref: false,
+    })),
+    ...(["r8", "r3", "r2"] as const).map((fy) => ({
+      srcId: `minamiminowa-yosan-${fy}`, muniCode: "203858", muniName: "南箕輪村", prefName: "長野県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `oarai-yosan-gaiyou-${fy}`, muniCode: "083097", muniName: "大洗町", prefName: "茨城県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `tone-yosansho-${fy}`, muniCode: "085642", muniName: "利根町", prefName: "茨城県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `minamichita-yosan-gaiyou-${fy}`, muniCode: "234451", muniName: "南知多町", prefName: "愛知県", isPref: false,
+    })),
+    // ---- 第145巡ここまで ----
+    // 第149巡（§13-167）。一般会計当初予算。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ichikawamisato-yosan-gaiyou-${fy}`, muniCode: "193461", muniName: "市川三郷町", prefName: "山梨県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r3", "r2"] as const).map((fy) => ({
+      srcId: `daigo-yosansho-${fy}`, muniCode: "083640", muniName: "大子町", prefName: "茨城県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `anpachi-yosansho-${fy}`, muniCode: "213837", muniName: "安八町", prefName: "岐阜県", isPref: false,
+    })),
+    ...(["r8", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yakumo-yosan-gaiyou-${fy}`, muniCode: "013463", muniName: "八雲町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kanan-yosansho-${fy}`, muniCode: "273821", muniName: "河南町", prefName: "大阪府", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `namie-yosan-shiryou-${fy}`, muniCode: "075477", muniName: "浪江町", prefName: "福島県", isPref: false,
+    })),
+    ...(["r8", "r7", "r5", "r4"] as const).map((fy) => ({
+      srcId: `noto-town-yosansho-${fy}`, muniCode: "174637", muniName: "能登町", prefName: "石川県", isPref: false,
+    })),
     // 第148巡（§13-166）。九州の一般会計当初予算。築上 R6〜R2 は財政白書の款別表、大刀洗 R8・R6 は予算説明資料（議会修正後）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `tsukumi-tosho-yosan-${fy}`, muniCode: "442071", muniName: "津久見市", prefName: "大分県", isPref: false,
@@ -5270,6 +5315,32 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
       srcId: `tadaoka-yosansho-${fy}`, muniCode: "273414", muniName: "忠岡町", prefName: "大阪府", isPref: false,
     })),
+    // 第150巡（§13-168）。一般会計当初予算。
+    // 石川町（福島県）は予算説明資料の総括表（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ishikawa-fukushima-yosan-setsumei-${fy}`, muniCode: "075019", muniName: "石川町", prefName: "福島県", isPref: false,
+    })),
+    // 涌谷町は予算書の総括（4年度。R4・R3 はスキャン）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `wakuya-yosansho-${fy}`, muniCode: "045012", muniName: "涌谷町", prefName: "宮城県", isPref: false,
+    })),
+    // 会津坂下町は予算書の総括（2年度。R6 以前は未公表）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `aizubange-yosansho-${fy}`, muniCode: "074217", muniName: "会津坂下町", prefName: "福島県", isPref: false,
+    })),
+    // 七戸町は予算書の総括（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shichinohe-yosan-${fy}`, muniCode: "024023", muniName: "七戸町", prefName: "青森県", isPref: false,
+    })),
+    // 森町（北海道）は年度予算の歳入・目的別歳出（7年度）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `mori-hokkaido-yosan-${fy}`, muniCode: "013455", muniName: "森町", prefName: "北海道", isPref: false,
+    })),
+    // 藤崎町は予算書の総括（2年度。R8 は骨格予算）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `fujisaki-yosansho-${fy}`, muniCode: "023612", muniName: "藤崎町", prefName: "青森県", isPref: false,
+    })),
+    // ---- 第150巡ここまで ----
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,

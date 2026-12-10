@@ -1,0 +1,12 @@
+{
+  "sourceId": "hinode-tokyo-yosansho-r6",
+  "files": [
+    {
+      "filename": "R6_yosansyo.pdf",
+      "sha256": "df516811e989832619acc83f31e43e5a244389a2f3501a7b6f1276516f15cf2c",
+      "bytes": 1726149,
+      "fetchedAt": "2026-12-10T10:18:34.269Z",
+      "fetchedFrom": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000001/1754/R6_yosansyo.pdf"
+    }
+  ]
+}
