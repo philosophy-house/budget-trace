@@ -77,6 +77,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "124231": "chosei", "123498": "tonosho", "124249": "shirako", "093441": "ichikai", "103845": "kanra", "143821": "hakone",
   "124214": "ichinomiya-chiba", // ⚠ 愛知県一宮市 232033 が "ichinomiya"
   "105228": "meiwa-gunma", // ⚠ 三重県明和町 244422 が "meiwa-mie"
+  // 第156巡（§13-174）
+  "073083": "kawamata",
+  "074811": "tanagura",
+  "074080": "inawashiro",
+  "064025": "shirataka",
+  "093432": "motegi",
+  "073016": "koori",
+  "064611": "yuza",
+  // ---- 第156巡ここまで ----
   // 第150巡（§13-168）
   "075019": "ishikawa-fukushima", // ⚠ 石川県のスラグ "ishikawa" と区別
   "045012": "wakuya",
