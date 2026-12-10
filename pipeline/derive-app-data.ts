@@ -5424,6 +5424,36 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `taishi-osaka-yosan-${kind}-${fy}`, muniCode: "273813", muniName: "太子町", prefName: "大阪府", isPref: false,
     })),
     // ---- 第160巡ここまで ----
+    // 第171巡（§13-189）。一般会計当初予算。坂祝町 R7 は発行元の前年度列の誤り・R8 は表なし、琴平町 R6・R5・原村 R8・R4 はスキャンで収録しない。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `iijima-yosansho-${fy}`, muniCode: "203840", muniName: "飯島町", prefName: "長野県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tsunan-yosan-gaiyou-${fy}`, muniCode: "154822", muniName: "津南町", prefName: "新潟県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yuzawamachi-yosansho-${fy}`, muniCode: "154610", muniName: "湯沢町", prefName: "新潟県", isPref: false,
+    })),
+    ...(["r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `sakahogi-zaisei-jokyo-${fy}`, muniCode: "215015", muniName: "坂祝町", prefName: "岐阜県", isPref: false,
+    })),
+    ...(["r8", "r7", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kotohira-tousho-yosan-kankei-${fy}`, muniCode: "374032", muniName: "琴平町", prefName: "香川県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `ikata-yosan-shiryo-${fy}`, muniCode: "384429", muniName: "伊方町", prefName: "愛媛県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `jinsekikogen-yosan-gaikyo-${fy}`, muniCode: "345458", muniName: "神石高原町", prefName: "広島県", isPref: false,
+    })),
+    ...(["r7", "r6", "r5", "r3", "r2"] as const).map((fy) => ({
+      srcId: `haramura-yosan-gaiyou-${fy}`, muniCode: "203637", muniName: "原村", prefName: "長野県", isPref: false,
+    })),
+    // 宮田村は R8・R4 が予算書、R3・R2 が当初予算の概要（srcId が年度で2系統）。
+    ...([["r8", "yosansho"], ["r4", "yosansho"], ["r3", "gaiyou"], ["r2", "gaiyou"]] as const).map(([fy, kind]) => ({
+      srcId: `miyada-${kind}-${fy}`, muniCode: "203882", muniName: "宮田村", prefName: "長野県", isPref: false,
+    })),
+    // ---- 第171巡ここまで ----
     // 第170巡（§13-188）。一般会計当初予算。五霞町 R2 は予算書の歳出総括にテキスト層が無いので予算案の概要（srcId が別系統）。
     ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
       srcId: `hanawa-yosan-setsumei-${fy}`, muniCode: "074837", muniName: "塙町", prefName: "福島県", isPref: false,
