@@ -7118,8 +7118,8 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 小国町（山形・064017。熊本県小国町 434248 とは別）。財政のページは財政状況等一覧表・財務書類・消費税の使途・公告だけ。
     //   予算書は役場で閲覧（旧サイトの H29 予算ページの記述）、「予算のあらまし」は駐在員文書で紙配布（広報おぐに 2026年4月号 p.7）。広報の予算記事は円グラフのラベルだけ。
     code: "064017", name: "小国町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["no-material"],
-    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない（令和8年度の予算のあらましは紙で配布と広報誌にある）。広報誌の当初予算の記事には款別の表が無い。",
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない（令和8年度の予算のあらましは紙で配布すると広報誌に書かれている）。広報誌の当初予算の記事には款別の表が無い。",
     url: "https://www.town.oguni.yamagata.jp/life/5/25/91/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
   },
@@ -7127,7 +7127,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 楢葉町（福島・075426）。「予算・決算」のページは決算・財政状況資料集・財務書類だけ。WARP の収集 2019-07〜2026-10 のどの回にも予算の項目が無い。
     //   広報ならは4月号の「当初予算規模」は会計別の総額（一般会計は1行）だけ。
     code: "075426", name: "楢葉町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["no-material"],
+    categories: ["no-material", "format-mismatch"],
     reason: "町のウェブサイトに予算書・予算の概要が掲載されていない（国立国会図書館の保存記録で2019年以降を確認）。令和3〜8年度の広報誌の当初予算の記事は会計別の総額だけで、款別の表が無い。",
     url: "https://www.town.naraha.lg.jp/admin/cat327/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
