@@ -57463,6 +57463,72 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "南知多町公式ホームページに掲載されています情報（文章、写真、イラストなど）の著作権は、原則として南知多町に帰属し、法律によって保護されています（一部の画像などの著作権は、原著作者が所有しています）。南知多町公式ホームページの全部もしくは一部の情報について、「私的使用」や「引用」などの著作権法上認められている場合を除き、南知多町の許可なく複製・転用することはできません。",
     "target": "file"
   },
+  "/sources/hayashima-yosan-gaiyou-r7/R7tousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hayashima.lg.jp/soshiki/machizukuri_kikaku/gyomu/gyozaisei/zaisei_yosan_kessan/yosan/r7/4972.html",
+    "license": "早島町ウェブサイトに掲載されている情報（文章、写真、イラスト、画像、プログラム等）は、著作権の対象であり、法律によって保護されています。また、早島町ウェブサイト全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されます。無断で複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/hayashima-yosan-gaiyou-r6/R6tousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hayashima.lg.jp/soshiki/machizukuri_kikaku/gyomu/gyozaisei/zaisei_yosan_kessan/yosan/r6/4479.html",
+    "license": "早島町ウェブサイトに掲載されている情報（文章、写真、イラスト、画像、プログラム等）は、著作権の対象であり、法律によって保護されています。また、早島町ウェブサイト全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されます。無断で複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/hayashima-yosan-gaiyou-r5/R5tousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hayashima.lg.jp/soshiki/machizukuri_kikaku/gyomu/gyozaisei/zaisei_yosan_kessan/yosan/r5/4050.html",
+    "license": "早島町ウェブサイトに掲載されている情報（文章、写真、イラスト、画像、プログラム等）は、著作権の対象であり、法律によって保護されています。また、早島町ウェブサイト全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されます。無断で複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/hayashima-yosan-gaiyou-r4/R4tousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hayashima.lg.jp/gyosei_joho/gyozaisei/zaisei_yosan_kessan/yosan/r4/3156.html",
+    "license": "早島町ウェブサイトに掲載されている情報（文章、写真、イラスト、画像、プログラム等）は、著作権の対象であり、法律によって保護されています。また、早島町ウェブサイト全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されます。無断で複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/hayashima-yosan-gaiyou-r3/R3tousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hayashima.lg.jp/gyosei_joho/gyozaisei/zaisei_yosan_kessan/yosan/r3/3151.html",
+    "license": "早島町ウェブサイトに掲載されている情報（文章、写真、イラスト、画像、プログラム等）は、著作権の対象であり、法律によって保護されています。また、早島町ウェブサイト全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されます。無断で複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/hayashima-yosan-gaiyou-r2/tousyoyosanngaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hayashima.lg.jp/gyosei_joho/gyozaisei/zaisei_yosan_kessan/yosan/r2/3143.html",
+    "license": "早島町ウェブサイトに掲載されている情報（文章、写真、イラスト、画像、プログラム等）は、著作権の対象であり、法律によって保護されています。また、早島町ウェブサイト全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されます。無断で複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/misaki-okayama-yosansho-r8/reiwa8nentousyoyosannsyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okayama-misaki.lg.jp/gyoseijoho/gyosei-unei/2/3/1/1814.html",
+    "license": "美咲町ホームページのコンテンツ（文章・写真・画像などの情報）の著作権は、原則として美咲町に属します。一部の写真やイラストなどは、外部に著作権がある場合があります。このため、著作権法上認められている場合を除き、本サイトのコンテンツに関して、無断で複製、転載、改変、編集、頒布、販売などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/misaki-okayama-yosansho-r7/17304.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okayama-misaki.lg.jp/gyoseijoho/gyosei-unei/2/3/1/1814.html",
+    "license": "美咲町ホームページのコンテンツ（文章・写真・画像などの情報）の著作権は、原則として美咲町に属します。一部の写真やイラストなどは、外部に著作権がある場合があります。このため、著作権法上認められている場合を除き、本サイトのコンテンツに関して、無断で複製、転載、改変、編集、頒布、販売などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/misaki-okayama-yosansho-r6/15426.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okayama-misaki.lg.jp/gyoseijoho/gyosei-unei/2/3/1/1814.html",
+    "license": "美咲町ホームページのコンテンツ（文章・写真・画像などの情報）の著作権は、原則として美咲町に属します。一部の写真やイラストなどは、外部に著作権がある場合があります。このため、著作権法上認められている場合を除き、本サイトのコンテンツに関して、無断で複製、転載、改変、編集、頒布、販売などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/wake-yosansho-r8/yosansyoR8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.wake.lg.jp/material/files/group/1/yosansyoR8.pdf",
+    "license": "Copyright (c) 2024 Wake Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kibichuo-yosan-aramashi-r8/19937_53117_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kibichuo.lg.jp/soshiki/2/19937.html",
+    "license": "「吉備中央町ウェブサイト」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として吉備中央町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、吉備中央町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
   "/sources/tohnosho-yosansho-r8/R8yosansho.pdf": {
     "mode": "origin",
     "href": "https://www.town.tohnosho.chiba.jp/material/files/group/4/R8yosansho.pdf",
