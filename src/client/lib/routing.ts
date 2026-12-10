@@ -619,6 +619,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "384020": "tobe",
   "432059": "minamata",
   "342157": "etajima",
+  // 第154巡（2026-12-10・§13-172）
+  "015458": "shari",
+  "024465": "hashikami",
+  "024015": "noheji",
+  "014290": "kuriyama",
+  "012165": "ashibetsu",
+  // ---- 第154巡ここまで ----
   // 第144巡（2026-12-10・§13-162）
   "012203": "shibetsu", // 北海道士別市。⚠ 標津町 016926 を足すときは "shibetsu-cho"
   "075213": "miharu",
