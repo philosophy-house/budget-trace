@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1231,
+  "budgetCount": 1232,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8129,
-  "fileCount": 10850,
-  "archivedCount": 5308,
+  "sourceCount": 8121,
+  "fileCount": 10842,
+  "archivedCount": 5307,
   "licenseOpen": 162,
-  "licensePermission": 7870,
+  "licensePermission": 7862,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -905,12 +905,6 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
-      "name": "津別町",
-      "code": "015440",
-      "years": 7,
-      "range": "R2〜R8（7年度）"
-    },
-    {
       "name": "斜里町",
       "code": "015458",
       "years": 7,
@@ -931,12 +925,6 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "芽室町",
       "code": "016373",
-      "years": 7,
-      "range": "R2〜R8（7年度）"
-    },
-    {
-      "name": "浦幌町",
-      "code": "016497",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1171,6 +1159,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "新庄市",
       "code": "062057",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "朝日町",
+      "code": "063231",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4133,12 +4127,6 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
-      "name": "厚真町",
-      "code": "015814",
-      "years": 6,
-      "range": "R3〜R8（6年度）"
-    },
-    {
       "name": "新ひだか町",
       "code": "016101",
       "years": 6,
@@ -4171,12 +4159,6 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "野辺地町",
       "code": "024015",
-      "years": 6,
-      "range": "R3〜R8（6年度）"
-    },
-    {
-      "name": "横浜町",
-      "code": "024066",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -4237,6 +4219,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "寒河江市",
       "code": "062065",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "金山町",
+      "code": "063614",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -6581,6 +6569,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R7〜R8（2年度）"
     },
     {
+      "name": "西川町",
+      "code": "063223",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
       "name": "最上町",
       "code": "063622",
       "years": 2,
@@ -6601,6 +6595,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "会津坂下町",
       "code": "074217",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "双葉町",
+      "code": "075469",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
