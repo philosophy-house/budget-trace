@@ -3,7 +3,7 @@
   "sourceId": "iide-tosho-gaiyou-r8",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-10T13:37:51.645Z",
+  "parsedAt": "2026-12-10T13:48:40.082Z",
   "unit": "thousandYen",
   "fiscalYear": "R8",
   "account": "一般会計",
@@ -12,6 +12,7 @@
   "prevRevenueTotal": 7446000,
   "prevExpenditureTotal": 7446000,
   "prevBasis": "当初",
+  "prevNote": "本年度（令和8年度）の一般会計当初予算は、3月定例会で原案が否決され、一部を修正して再度提出した予算が3月23日の臨時会で可決されて成立しています（町長メッセージ「町民の皆様へ」）。ここでの本年度額は、その可決された予算の額です（資料の表紙は「（案）（内示資料）」のままです）。",
   "facts": [
     {
       "side": "revenue",
