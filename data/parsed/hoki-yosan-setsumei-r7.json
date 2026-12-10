@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "hoki-yosan-setsumei-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T12:47:22.968Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 8110000,
+  "expenditureTotal": 8110000,
+  "prevRevenueTotal": 7437000,
+  "prevExpenditureTotal": 7437000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1350581,
+      "prevAmount": 1290610,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 90117,
+      "prevAmount": 88072,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 918,
+      "prevAmount": 616,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 6977,
+      "prevAmount": 5383,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 8227,
+      "prevAmount": 4889,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 14776,
+      "prevAmount": 13546,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 266892,
+      "prevAmount": 250042,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 26304,
+      "prevAmount": 25295,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "自動車税環境性能割交付金",
+      "amount": 11241,
+      "prevAmount": 8189,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "国有提供施設等所在市町村助成交付金",
+      "amount": 1319,
+      "prevAmount": 1326,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方特例交付金",
+      "amount": 7544,
+      "prevAmount": 47599,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "地方交付税",
+      "amount": 3757000,
+      "prevAmount": 3732000,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 816,
+      "prevAmount": 839,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "分担金及び負担金",
+      "amount": 74340,
+      "prevAmount": 63651,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "使用料及び手数料",
+      "amount": 60382,
+      "prevAmount": 58736,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "国庫支出金",
+      "amount": 831778,
+      "prevAmount": 553771,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "県支出金",
+      "amount": 631177,
+      "prevAmount": 616684,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "財産収入",
+      "amount": 54521,
+      "prevAmount": 51288,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "寄附金",
+      "amount": 40010,
+      "prevAmount": 30010,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰入金",
+      "amount": 351942,
+      "prevAmount": 226747,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "繰越金",
+      "amount": 10,
+      "prevAmount": 10,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "諸収入",
+      "amount": 102028,
+      "prevAmount": 84497,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 23,
+      "kanName": "町債",
+      "amount": 421100,
+      "prevAmount": 283200,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 96731,
+      "prevAmount": 89617,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1411516,
+      "prevAmount": 1146139,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 2653054,
+      "prevAmount": 2360600,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 652226,
+      "prevAmount": 611727,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 740387,
+      "prevAmount": 735859,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 95442,
+      "prevAmount": 97918,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 539642,
+      "prevAmount": 490227,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 276286,
+      "prevAmount": 253003,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 767750,
+      "prevAmount": 705856,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 12000,
+      "prevAmount": 13666,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 841239,
+      "prevAmount": 914728,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "予備費",
+      "amount": 23727,
+      "prevAmount": 17660,
+      "locator": {
+        "file": "dang-chu-yu-suan-shuo-ming-zi-liao-gai-yao.pdf",
+        "page": 13
+      }
+    }
+  ]
+}
