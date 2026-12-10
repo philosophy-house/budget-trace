@@ -5254,6 +5254,31 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `oguni-kumamoto-yosansho-${fy}`, muniCode: "434248", muniName: "小国町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第183巡ここまで ----
+    // 第179巡（§13-197）。鷹栖町は財政運営の状況（下半期版）の当初予算の状況、羽幌町・八峰町は予算の概要・説明資料、
+    //   新十津川町は予算書の総括（R4〜R2 は1ページの「一般会計の予算額」）、夕張市は各会計当初予算概要（R8 は予算編成説明資料）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `takasu-zaisei-unei-${fy}`, muniCode: "014524", muniName: "鷹栖町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `haboro-yosan-gaiyou-${fy}`, muniCode: "014842", muniName: "羽幌町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `shintotsukawa-yosansho-${fy}`, muniCode: "014320", muniName: "新十津川町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shintotsukawa-ippan-yosangaku-${fy}`, muniCode: "014320", muniName: "新十津川町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yubari-yosan-gaiyou-${fy}`, muniCode: "012092", muniName: "夕張市", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `happo-yosan-setsumei-${fy}`, muniCode: "053490", muniName: "八峰町", prefName: "秋田県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `teshikaga-yosan-setsumeisho-${fy}`, muniCode: "016659", muniName: "弟子屈町", prefName: "北海道", isPref: false,
+    })),
+    { srcId: "honbetsu-yosansho-r8", muniCode: "016462", muniName: "本別町", prefName: "北海道", isPref: false },
+    // ---- 第179巡ここまで ----
     // 第181巡（§13-199）。一般会計当初予算。
     // 河津町は当初予算概要書（R4・R3 は性質別と目的別が同じページ、R2 は前年度列の誤植 ⇒ unrecordable.ts）。
     ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
