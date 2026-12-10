@@ -7151,6 +7151,70 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-172",
   },
   // ---- 第154巡ここまで ----
+  // ---- 第171巡（2026-12-10・docs/data-sources.md §13-189）----
+  {
+    // 山形村（長野県・204501）。現行サイトの「村政情報 > 財政」は財政状況資料集・固定資産台帳・財務書類4表・普通会計決算の状況の4件だけで、
+    //   Wayback の URL 台帳（11,052 件）にも予算書・予算の概要は無い。広報やまがた・議会だよりの当初予算の記事は総額と主な事業だけ。
+    code: "204501", name: "山形村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに予算書・款別の当初予算の資料が掲載されていない（広報・議会だよりの当初予算の記事は総額と主な事業だけ）。",
+    url: "https://www.vill.yamagata.nagano.jp/government/finance/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-189",
+  },
+  {
+    // 坂祝町（岐阜県・215015）R7。「坂祝町財政状況」の予算の章の歳出表の前年度列が、前年の版の前年度列（＝R5 当初・計 3,668,000）の写しで、
+    //   R6 当初（3,809,000）になっていない。同じ表の歳入の前年度は 3,809,000 で正しく、Σ は両列とも差0 で通る。予算書の p.1 は当年度の列だけ。
+    code: "215015", name: "坂祝町", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["format-mismatch"],
+    reason: "この年度の款別の予算表は、歳出の前年度の列が前年度（令和6年度）ではなく前々年度の当初予算額になっていて、前年度との比較に使えない。予算書は当年度の額だけ。",
+    url: "https://www.town.sakahogi.gifu.jp/administration/pdf/kakeibo/r7/yk01.pdf",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-189",
+  },
+  {
+    // 坂祝町（215015）R8。R8 版の「坂祝町財政状況」（令和7年度下半期・8ページ）には予算の章が無い。予算書 y02 の p.1 は当年度の列だけ、
+    //   予算の概要 y01 は万円の丸めで歳入が自主財源・依存財源の区分。
+    code: "215015", name: "坂祝町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["format-mismatch"],
+    reason: "この年度は款別に前年度の当初予算額を並べた表が公表されていない（予算書は当年度の額だけ、予算の概要は万円単位で歳入が款別でない）。",
+    url: "https://www.town.sakahogi.gifu.jp/administration/administration11_r8.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-189",
+  },
+  {
+    // 琴平町（香川県・374032）R6・R5。「当初予算関係資料」は R8・R7・R4〜R2 と同じ様式だが、この2年度だけ 200dpi のスキャン画像（pdftotext は空）。
+    code: "374032", name: "琴平町", dataset: "budget", fiscalYears: ["R6", "R5"],
+    categories: ["scanned-image"],
+    reason: "この年度の当初予算関係資料は紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.town.kotohira.kagawa.jp/soshiki/4/1695.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-189",
+  },
+  {
+    // 神石高原町（広島県・345458）R2。過年度予算のページにあるのは「会計別予算総括表」1枚（一般会計の総額だけ）と主要施策の概要で、
+    //   R3 以降の「当初予算の概況」（款別の比較表）にあたる資料が無い。Wayback の URL 台帳にも無い。
+    code: "345458", name: "神石高原町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度は款別の当初予算の資料が掲載されていない（会計別の総額の表と主要施策の概要だけ）。",
+    url: "https://www.jinsekigun.jp/town/formation/soumu/04/gaiyou/kakoyosan/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-189",
+  },
+  {
+    // 原村（長野県・203637）R8・R4。「当初予算の概要」は R7・R6・R5・R3・R2 と同じ様式だが、この2年度は全ページスキャン画像
+    //   （R8 は 300dpi の JPEG・2026-04-09 に差し替えられ、4/1 版は 404 で Wayback にも無い。R4 は 1bit）。「財政事情の公表」第1表は当年度の列だけ。
+    code: "203637", name: "原村", dataset: "budget", fiscalYears: ["R8", "R4"],
+    categories: ["scanned-image"],
+    reason: "この年度の当初予算の概要は紙をスキャンした画像で、文字として読み取れない（財政事情の公表の款別の表は前年度の額が無い）。",
+    url: "https://www.vill.hara.lg.jp/sonsei/zaisei/yosan/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-189",
+  },
+  {
+    // 宮田村（長野県・203882）R7・R6・R5。現行サイト（znote）の「村の予算」は年度ごとにページを作り直していて今は R8 だけ。
+    //   議会ページの「令和5〜7年度宮田村一般会計予算を定めることについて」の議案 PDF は3本とも 404 で、Wayback・WARP にも写しが無い。
+    code: "203882", name: "宮田村", dataset: "budget", fiscalYears: ["R7", "R6", "R5"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の資料はウェブから削除されていて（議会ページの議案のリンクも切れている）、ウェブアーカイブにも写しが無い。",
+    url: "https://www.vill.miyada.nagano.jp/government-pages/c-10480-021-002",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-189",
+  },
+  // ---- 第171巡ここまで ----
   // ---- 第173巡（§13-191）----
   {
     // 南関町（433675）。財政のページ（/tyosei/zaisei/zaisei/）は財政状況資料集・財務書類・健全化判断比率・予算編成方針だけで、予算書・予算の概要は無い。
