@@ -13,17 +13,17 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1090,
+  "budgetCount": 1097,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7386,
-  "fileCount": 10096,
-  "archivedCount": 5274,
+  "sourceCount": 7429,
+  "fileCount": 10139,
+  "archivedCount": 5279,
   "licenseOpen": 162,
-  "licensePermission": 7127,
-  "licenseUnverified": 97,
+  "licensePermission": 7163,
+  "licenseUnverified": 104,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
   "kofuBudgetYears": 7,
@@ -2033,6 +2033,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "美浜町",
+      "code": "184420",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "おおい町",
+      "code": "184837",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "甲府市",
       "code": "192015",
       "years": 7,
@@ -2507,6 +2519,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "大台町",
+      "code": "244431",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "彦根市",
       "code": "252026",
       "years": 7,
@@ -2905,6 +2923,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "紀の川市",
       "code": "302082",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "紀美野町",
+      "code": "303046",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4379,6 +4403,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "日高町",
+      "code": "303828",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "串本町",
       "code": "304280",
       "years": 6,
@@ -4949,6 +4979,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "田尻町",
+      "code": "273627",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
+    },
+    {
       "name": "姫路市",
       "code": "282014",
       "years": 5,
@@ -5361,6 +5397,12 @@ export const ROADMAP_PROGRESS = {
       "code": "254258",
       "years": 4,
       "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "宇治田原町",
+      "code": "263443",
+      "years": 4,
+      "range": "R2〜R5（4年度）"
     },
     {
       "name": "忠岡町",
