@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 970,
+  "budgetCount": 976,
   "councilCount": 474,
-  "latestFetchedAt": "2026-12-09",
+  "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6735,
-  "fileCount": 9445,
+  "sourceCount": 6773,
+  "fileCount": 9483,
   "archivedCount": 5211,
   "licenseOpen": 151,
-  "licensePermission": 6487,
+  "licensePermission": 6525,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1103,6 +1103,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "浪江町",
+      "code": "075477",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "下妻市",
       "code": "082104",
       "years": 7,
@@ -1889,6 +1895,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "市川三郷町",
+      "code": "193461",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "上田市",
       "code": "202037",
       "years": 7,
@@ -2503,6 +2515,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "熊取町",
       "code": "273619",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "河南町",
+      "code": "273821",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3419,6 +3437,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "八雲町",
+      "code": "013463",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "新ひだか町",
       "code": "016101",
       "years": 6,
@@ -3535,6 +3559,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "神栖市",
       "code": "082325",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "大子町",
+      "code": "083640",
       "years": 6,
       "range": "R2〜R8（6年度）"
     },
@@ -4369,6 +4399,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "垂井町",
       "code": "213616",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "安八町",
+      "code": "213837",
       "years": 5,
       "range": "R4〜R8（5年度）"
     },
