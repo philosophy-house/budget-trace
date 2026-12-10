@@ -5423,6 +5423,46 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
   },
   // ---- 第137巡ここまで ----
+  // ---- 第151巡（2026-12-10・docs/data-sources.md §13-169）ここから ----
+  {
+    // 那珂川町（栃木県・094111）R6〜R2。R8・R7 は「各会計予算の概要」で収録済み。R6 以前は年度ごとの分割ファイル
+    //   （あらまし・総括表・歳入内訳・性質別内訳・節別内訳）だけで、歳出は款を列・節を行にした「節別内訳」にしか款別の値が無い。
+    //   kofu-yosansho を当てると R6 は Σ 不一致でゲートに捕まり、R3・R2 は文字層が化けて（ToUnicode 無し）見出しが見つからない。
+    code: "094111", name: "那珂川町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "broken-text-layer"],
+    reason: "この年度は款を行に並べた歳出の表が公表されておらず、歳出の款別の値は款を列に並べた節別の内訳表にしか無い。令和3・2年度はその表の文字も化けている。",
+    url: "https://www.town.tochigi-nakagawa.lg.jp/0121/info-0000000654-0.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-169",
+  },
+  {
+    // 板倉町（群馬県・105210）R4。R8〜R5・R3・R2 は「当初予算の概要」で収録済み。R4 の概要（R04yosan.pdf）は p.1〜6 が
+    //   DocuWorks の画像でテキスト層が無い。R4 の予算書はウェブに無い（現行サイト・WARP 2022〜2025）。
+    code: "105210", name: "板倉町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算の概要は款別の表のページが画像で、機械で読める文字が入っていない。予算書はウェブに掲載されていない。",
+    url: "https://www.town.itakura.gunma.jp/cont/s005000/d005010/20121210104235.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-169",
+  },
+  {
+    // 中之条町（群馬県・104213）R8〜R2。「当初予算の概要」p.5 に歳入22款・歳出13款と前年度当初額があり、7年度とも Σ 差0・
+    //   前年度列は当初（R3・R2 は WARP）。合計行「予算総額」が表の先頭に1行だけあって歳入・歳出で共用し、歳入合計・歳出合計の行が無い。
+    //   kofu-yosansho は合計行より後ろを読まないので 7年度とも throw する（samePage でも throw）。先頭の合計を両側で共用する分岐が要る。
+    code: "104213", name: "中之条町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "款別の表は公表されているが、歳入と歳出の合計が表の先頭の「予算総額」1行にまとめてあり、こちらの抽出処理が対応していない。",
+    url: "https://www.town.nakanojo.gunma.jp/soshiki/2/1286.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-169",
+  },
+  {
+    // 富士川町（山梨県・193682）R8〜R2。町が公表する当初予算の資料は広報ふじかわ5月号の特集と議会だよりだけ。
+    //   広報の歳入は款別でない（国・県支出金を合算・「その他」に一括）、議会だよりは万円四捨五入。どちらも款ごとの前年度額が無い。
+    code: "193682", name: "富士川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "町が公表している当初予算の資料は広報と議会だよりの記事だけで、款ごとの前年度額が無く、広報の歳入は款別になっていない。予算書・予算の概要は掲載されていない。",
+    url: "https://www.town.fujikawa.yamanashi.jp/category/bunya/chousei/information/efforts/finance/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-169",
+  },
+  // ---- 第151巡ここまで ----
   // ---- 第152巡（2026-12-10・docs/data-sources.md §13-170） ----
   {
     // 若狭町（185019）。R6・R7 の広報の抜粋は文字が輪郭化されていてテキスト層も無い。
