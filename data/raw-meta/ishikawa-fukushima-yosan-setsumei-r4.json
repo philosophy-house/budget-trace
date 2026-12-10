@@ -1,0 +1,12 @@
+{
+  "sourceId": "ishikawa-fukushima-yosan-setsumei-r4",
+  "files": [
+    {
+      "filename": "r04tousyo_setsumei.pdf",
+      "sha256": "808a80b4ee6e4613b307b9d74a296a13a1b03d8bf2ca91169f98a2cb8462848b",
+      "bytes": 1884096,
+      "fetchedAt": "2026-12-10T10:22:32.938Z",
+      "fetchedFrom": "https://www.town.ishikawa.fukushima.jp/admin/admin/PDF/r04tousyo_setsumei.pdf"
+    }
+  ]
+}

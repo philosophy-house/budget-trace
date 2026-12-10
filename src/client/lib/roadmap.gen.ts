@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 985,
+  "budgetCount": 991,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6827,
-  "fileCount": 9537,
+  "sourceCount": 6856,
+  "fileCount": 9566,
   "archivedCount": 5220,
   "licenseOpen": 151,
-  "licensePermission": 6579,
+  "licensePermission": 6608,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -845,6 +845,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "森町",
+      "code": "013455",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "倶知安町",
       "code": "014001",
       "years": 7,
@@ -889,6 +895,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "平川市",
       "code": "022101",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "七戸町",
+      "code": "024023",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1099,6 +1111,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "矢吹町",
       "code": "074667",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "石川町",
+      "code": "075019",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4727,6 +4745,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "涌谷町",
+      "code": "045012",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
       "name": "天童市",
       "code": "062103",
       "years": 4,
@@ -5249,6 +5273,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R7〜R8（2年度）"
     },
     {
+      "name": "藤崎町",
+      "code": "023612",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
       "name": "北上市",
       "code": "032069",
       "years": 2,
@@ -5275,6 +5305,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "二本松市",
       "code": "072109",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "会津坂下町",
+      "code": "074217",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
