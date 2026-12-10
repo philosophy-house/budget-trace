@@ -309,4 +309,15 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "白馬村", license: "2018 © Hakuba village." },
   { who: "川辺町", license: "Copyright © KAWABE TOWN All Rights Reserved." },
   { who: "輪之内町", license: "© 2020 WANOUCHI TOWN. ALL RIGHTS RESERVED." },
+  // 第154巡（2026-12-10・docs/data-sources.md §13-172）: 著作権・利用条件の条項がサイトに無く、フッターだけ（「このサイトについて」はリンクとアプリの2項目）
+  { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
+  //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
+  { who: "芦別市", license: "Copyright © Ashibetsu City 2018 All Rights Reserved." },
+  // 第159巡（2026-12-10・docs/data-sources.md §13-177）: 朝日町（三重県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ。
+  //   オープンデータ規約は「本規約は、掲載データにおいてのみ適用されます。」で、掲載データ6件に予算・財政は無い ⇒ 要許可へ倒す
+  { who: "朝日町（三重県）", license: "Copyright © Asahi Town. All Rights Reserved." },
+  // 第155巡（2026-12-10・docs/data-sources.md §13-173）: 丸森町のサイトポリシーは著作権の帰属だけを書き、許諾の述語が無い
+  { who: "丸森町", license: "このホームページに掲載されているコンテンツ等の著作権は、原則として丸森町または現権利者に帰属しています。" },
+  //   一戸町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "一戸町", license: "Copyright (c) 2020 Ichinohe town. All Rights Reserved." },
 ];
