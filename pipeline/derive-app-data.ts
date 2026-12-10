@@ -5419,6 +5419,32 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `fujisaki-yosansho-${fy}`, muniCode: "023612", muniName: "藤崎町", prefName: "青森県", isPref: false,
     })),
     // ---- 第150巡ここまで ----
+    // 第157巡（§13-175）。一般会計当初予算。甘楽町は R3・R2、明和町（群馬）は R8・R7、箱根町は R5〜R2、一宮町（千葉）は R8 だけ（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `chosei-yosansho-${fy}`, muniCode: "124231", muniName: "長生村", prefName: "千葉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tohnosho-yosansho-${fy}`, muniCode: "123498", muniName: "東庄町", prefName: "千葉県", isPref: false,
+    })),
+    ...(["r8"] as const).map((fy) => ({
+      srcId: `ichinomiya-chiba-yosansho-${fy}`, muniCode: "124214", muniName: "一宮町", prefName: "千葉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shirako-yosansho-${fy}`, muniCode: "124249", muniName: "白子町", prefName: "千葉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ichikai-yosan-gaiyou-${fy}`, muniCode: "093441", muniName: "市貝町", prefName: "栃木県", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `meiwa-gunma-yosangaiyou-${fy}`, muniCode: "105228", muniName: "明和町", prefName: "群馬県", isPref: false,
+    })),
+    ...(["r3", "r2"] as const).map((fy) => ({
+      srcId: `kanra-ippan-yosansho-${fy}`, muniCode: "103845", muniName: "甘楽町", prefName: "群馬県", isPref: false,
+    })),
+    ...(["r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hakone-yosangaiyou-${fy}`, muniCode: "143821", muniName: "箱根町", prefName: "神奈川県", isPref: false,
+    })),
+    // ---- 第157巡ここまで ----
     // 第153巡（§13-171）。一般会計当初予算。波佐見町・南会津町は当初予算概要、ほかは予算書の総括。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `hasami-yosan-gaiyou-${fy}`, muniCode: "423238", muniName: "波佐見町", prefName: "長崎県", isPref: false,
