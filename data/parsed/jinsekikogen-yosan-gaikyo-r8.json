@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "jinsekikogen-yosan-gaikyo-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T12:53:06.901Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 10820000,
+  "expenditureTotal": 10820000,
+  "prevRevenueTotal": 11956000,
+  "prevExpenditureTotal": 11956000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 969070,
+      "prevAmount": 951650,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 286120,
+      "prevAmount": 289860,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 2700,
+      "prevAmount": 810,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 6960,
+      "prevAmount": 5620,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 9970,
+      "prevAmount": 8350,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 19010,
+      "prevAmount": 19760,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 239310,
+      "prevAmount": 207340,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 4770,
+      "prevAmount": 5100,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 10,
+      "prevAmount": 40130,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 5050000,
+      "prevAmount": 5100000,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1680,
+      "prevAmount": 1840,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "地方特例交付金",
+      "amount": 54140,
+      "prevAmount": 4320,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 9960,
+      "prevAmount": 12620,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 141320,
+      "prevAmount": 137270,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 692070,
+      "prevAmount": 996750,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 961290,
+      "prevAmount": 777590,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 81930,
+      "prevAmount": 77510,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 717930,
+      "prevAmount": 792930,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 1015670,
+      "prevAmount": 1669490,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 10,
+      "prevAmount": 10,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 86980,
+      "prevAmount": 117250,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "町債",
+      "amount": 469100,
+      "prevAmount": 739800,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 81780,
+      "prevAmount": 84450,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 2412320,
+      "prevAmount": 2889370,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 2120110,
+      "prevAmount": 2150980,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 1372360,
+      "prevAmount": 1456890,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 1120260,
+      "prevAmount": 986910,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 108190,
+      "prevAmount": 241440,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 501240,
+      "prevAmount": 844790,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 464970,
+      "prevAmount": 462810,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 823930,
+      "prevAmount": 971310,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 58470,
+      "prevAmount": 53990,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 1266970,
+      "prevAmount": 1308230,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "諸支出金",
+      "amount": 449400,
+      "prevAmount": 464830,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 40000,
+      "prevAmount": 40000,
+      "locator": {
+        "file": "dang-chu-yu-suan-nogai-kuang.pdf",
+        "page": 4
+      }
+    }
+  ]
+}
