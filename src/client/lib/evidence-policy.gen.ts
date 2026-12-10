@@ -58249,6 +58249,150 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "ライセンス表示のない画像ファイルや添付ファイルは著作権の対象となっているため、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、上記著作権の対象に該当するコンテンツを複製・転用する際は、必ず事前にそれぞれのコンテンツを所管する各担当にご相談ください。",
     "target": "file"
   },
+  "/sources/tsuwano-yosansho-r8/R08_ippan_H00.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsuwano.lg.jp/material/files/group/2/R08_ippan_H00.pdf",
+    "license": "Copyright (c) 2026 TSUWANO TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsuwano-yosansho-r7/R07_ippan_H00.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsuwano.lg.jp/material/files/group/2/R07_ippan_H00.pdf",
+    "license": "Copyright (c) 2026 TSUWANO TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsuwano-yosansho-r6/R06_ippan_H00.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsuwano.lg.jp/material/files/group/2/R06_ippan_H00.pdf",
+    "license": "Copyright (c) 2026 TSUWANO TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsuwano-yosansho-r5/R05_ippan_H00.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsuwano.lg.jp/material/files/group/2/R05_ippan_H00.pdf",
+    "license": "Copyright (c) 2026 TSUWANO TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsuwano-yosansho-r4/R04_ippan_H00.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsuwano.lg.jp/material/files/group/2/R04_ippan_H00.pdf",
+    "license": "Copyright (c) 2026 TSUWANO TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsuwano-yosansho-r3/R03_ippan_14113628.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsuwano.lg.jp/material/files/group/2/R03_ippan_14113628.pdf",
+    "license": "Copyright (c) 2026 TSUWANO TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsuwano-yosansho-r2/R02_ippan_71891350.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsuwano.lg.jp/material/files/group/2/R02_ippan_71891350.pdf",
+    "license": "Copyright (c) 2026 TSUWANO TOWN. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/takatori-yosansho-r7/R7ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2394/R7ippan.pdf",
+    "license": "Copyright (C) Takatori Town All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/takatori-yosansho-r6/R6ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000002/2099/R6ippan.pdf",
+    "license": "Copyright (C) Takatori Town All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/takatori-yosansho-r5/R5ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000000/702/R5ippan.pdf",
+    "license": "Copyright (C) Takatori Town All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/takatori-yosansho-r4/R4ippan-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000001/1781/R4ippan-yosan.pdf",
+    "license": "Copyright (C) Takatori Town All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/takatori-yosansho-r3/R3ippan-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000001/1782/R3ippan-yosan.pdf",
+    "license": "Copyright (C) Takatori Town All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/takatori-yosansho-r2/2020ippan-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takatori.nara.jp/cmsfiles/contents/0000001/1788/2020ippan-yosan.pdf",
+    "license": "Copyright (C) Takatori Town All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kora-yosan-gaiyou-r8/R8toushoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/gyosei/zaisei/1387848320502.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kora-yosan-gaiyou-r7/R07yosangaiyo1.pdf": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/gyosei/zaisei/1387848320502.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kora-yosan-gaiyou-r6/R06yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/gyosei/zaisei/1387848320502.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kora-yosan-gaiyou-r5/R05yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/gyosei/zaisei/1387848320502.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kora-yosan-gaiyou-r5/R05syuuseigiketu.pdf": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/gyosei/zaisei/1387848320502.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kora-yosan-gaiyou-r4/R04yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/gyosei/zaisei/1387848320502.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kora-yosan-gaiyou-r4/R04syuuseigiketu.pdf": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/gyosei/zaisei/1387848320502.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/miyake-nara-yosansho-r8/8848_14171_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyake.lg.jp/uploaded/life/8848_14171_misc.pdf",
+    "license": "「三宅町ホームページ」に掲載されている個々の情報（文字、写真、イラスト等）は著作権の対象となっています。また、「三宅町ホームページ」全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されています。当ホームページの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。当ホームページの内容の全部または一部について、三宅町に無断で改変を行うことはできません。",
+    "target": "file"
+  },
+  "/sources/miyake-nara-yosansho-r6/3118.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyake.lg.jp/uploaded/attachment/3118.pdf",
+    "license": "「三宅町ホームページ」に掲載されている個々の情報（文字、写真、イラスト等）は著作権の対象となっています。また、「三宅町ホームページ」全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されています。当ホームページの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。当ホームページの内容の全部または一部について、三宅町に無断で改変を行うことはできません。",
+    "target": "file"
+  },
+  "/sources/miyake-nara-yosansho-r5/2505.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyake.lg.jp/uploaded/attachment/2505.pdf",
+    "license": "「三宅町ホームページ」に掲載されている個々の情報（文字、写真、イラスト等）は著作権の対象となっています。また、「三宅町ホームページ」全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されています。当ホームページの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。当ホームページの内容の全部または一部について、三宅町に無断で改変を行うことはできません。",
+    "target": "file"
+  },
+  "/sources/miyake-nara-yosansho-r2/2182.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyake.lg.jp/uploaded/attachment/2182.pdf",
+    "license": "「三宅町ホームページ」に掲載されている個々の情報（文字、写真、イラスト等）は著作権の対象となっています。また、「三宅町ホームページ」全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されています。当ホームページの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。当ホームページの内容の全部または一部について、三宅町に無断で改変を行うことはできません。",
+    "target": "file"
+  },
   "/sources/tarumizu-yosansho-r8/r08tousyosann.pdf": {
     "mode": "origin",
     "href": "https://www.city.tarumizu.lg.jp/",
