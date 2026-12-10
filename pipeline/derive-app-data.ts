@@ -5641,6 +5641,23 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kimino-yosan-gaiyou-${fy}`, muniCode: "303046", muniName: "紀美野町", prefName: "和歌山県", isPref: false,
     })),
     // ---- 第172巡ここまで ----
+    // 第182巡（§13-200）。一般会計当初予算。
+    // 甲良町 R5・R4 は議会修正後（amended-budget-book）。R3・R2 は成立額の款別が未掲載（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `kora-yosan-gaiyou-${fy}`, muniCode: "254428", muniName: "甲良町", prefName: "滋賀県", isPref: false,
+    })),
+    // 高取町 R8 は予算書がスキャン＋OCR（unrecordable.ts）。
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `takatori-yosansho-${fy}`, muniCode: "294012", muniName: "高取町", prefName: "奈良県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tsuwano-yosansho-${fy}`, muniCode: "325015", muniName: "津和野町", prefName: "島根県", isPref: false,
+    })),
+    // 三宅町 R7 は可決版がウェブに無い・R4 はスキャン・R3 は未掲載（unrecordable.ts）。
+    ...(["r8", "r6", "r5", "r2"] as const).map((fy) => ({
+      srcId: `miyake-nara-yosansho-${fy}`, muniCode: "293628", muniName: "三宅町", prefName: "奈良県", isPref: false,
+    })),
+    // ---- 第182巡ここまで ----
     // ---- 第147巡（§13-165）。一般会計当初予算 ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `shimanto-cho-yosan-${fy}`, muniCode: "394122", muniName: "四万十町", prefName: "高知県", isPref: false,
