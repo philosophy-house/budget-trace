@@ -276,6 +276,16 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "大木町（福岡県）", license: "Copyright (c)2020 Oki Town.All Rights Reserved." },
   { who: "川西町（山形県）", license: "Copyright (c) Town of Kawanishi All rights reserved" },
   { who: "南会津町", license: "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved." },
+  // 第160巡（2026-12-10・docs/data-sources.md §13-178）: 奥出雲町・坂町は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  { who: "奥出雲町", license: "©OKUIZUMO TOWN" },
+  { who: "坂町", license: "© Saka Town All Rights Reserved." },
+  // 太子町（大阪府）も著作権・利用条件・リンクの条項がサイトに無くフッターだけ（兵庫県太子町の原文とは別）
+  { who: "太子町（大阪府）", license: "Copyright (c) Taishi Town" },
+  // 第162巡（2026-12-10・docs/data-sources.md §13-180）: 小豆島町は宇陀・西海と同文で許諾の述語が無い。
+  //   桂川町は「許可なく…使用しないでください」型（福智町・宮若市と同型）で語彙に当たらない。川棚町は著作権・利用条件の条項がサイトに無くフッターだけ
+  { who: "小豆島町", license: "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。" },
+  { who: "桂川町", license: "桂川町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり桂川町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。" },
+  { who: "川棚町", license: "© 2021 Kawatana Town." },
   // 第161巡（2026-12-10・docs/data-sources.md §13-179）: 和気町は現行サイトに著作権・利用条件・リンクの条項が無くフッターだけ
   //   （「サイトポリシー」は href の無いリンク。旧サイトのサイトポリシーは許可制だったが撤去済み）
   { who: "和気町", license: "Copyright (c) 2024 Wake Town. All Rights Reserved." },

@@ -1,0 +1,12 @@
+{
+  "sourceId": "okinoshima-yosangaiyou-r5",
+  "files": [
+    {
+      "filename": "tousyoyosangaiyou.pdf",
+      "sha256": "6ca362fd68bf0c849ff0bcde29751af6e2f49e325ec487ef2576c3581ca94b8a",
+      "bytes": 1495785,
+      "fetchedAt": "2026-12-10T11:47:11.392Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20230308/20230307111339id_/https://www.town.okinoshima.shimane.jp/www/contents/1613699017816/simple/tousyoyosangaiyou.pdf"
+    }
+  ]
+}
