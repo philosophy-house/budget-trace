@@ -92,6 +92,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "232017": "toyohashi",
   "102024": "takasaki",
   "294276": "kawai",
+  // 第152巡（2026-12-10・§13-170）
+  "273660": "misaki",
+  "313726": "hokuei",
+  "304280": "kushimoto",
+  "244414": "taki",
+  "284815": "kamigori",
+  "353051": "suooshima",
+  "304212": "nachikatsuura",
   // 第149巡（2026-12-10・§13-167）
   "193461": "ichikawamisato",
   "083640": "daigo",
