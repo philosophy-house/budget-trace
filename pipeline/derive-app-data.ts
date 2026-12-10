@@ -6144,6 +6144,19 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kaneyama-yamagata-yosan-naiji-${fy}`, muniCode: "063614", muniName: "金山町", prefName: "山形県", isPref: false,
     })),
     // ---- 第189巡ここまで ----
+    // 第190巡（§13-208）。一般会計当初予算書の総括。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `okutama-yosansho-${fy}`, muniCode: "133086", muniName: "奥多摩町", prefName: "東京都", isPref: false,
+    })),
+    // 長野原町は広報ながのはら4月号の当初予算の款別表（予算書・概要はサイトに無い）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `naganohara-koho-tousho-yosan-${fy}`, muniCode: "104248", muniName: "長野原町", prefName: "群馬県", isPref: false,
+    })),
+    // 下郷町は予算書の総括。R4〜R2 は発行元から消えていて Wayback の写し
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shimogo-yosansho-${fy}`, muniCode: "073628", muniName: "下郷町", prefName: "福島県", isPref: false,
+    })),
+    // ---- 第190巡ここまで ----
     // 第165巡（§13-183）。一般会計当初予算。皆野町 R6〜R2・山北町 R8〜R4 はスキャン画像で収録しない。
     ...(["r8", "r7"] as const).map((fy) => ({
       srcId: `minano-yosansho-${fy}`, muniCode: "113620", muniName: "皆野町", prefName: "埼玉県", isPref: false,

@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1229,
+  "budgetCount": 1232,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8100,
-  "fileCount": 10821,
-  "archivedCount": 5304,
+  "sourceCount": 8121,
+  "fileCount": 10842,
+  "archivedCount": 5307,
   "licenseOpen": 162,
-  "licensePermission": 7841,
+  "licensePermission": 7862,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1223,6 +1223,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "下郷町",
+      "code": "073628",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "南会津町",
       "code": "073687",
       "years": 7,
@@ -1471,6 +1477,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "吉岡町",
       "code": "103454",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "長野原町",
+      "code": "104248",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1933,6 +1945,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "日の出町",
       "code": "133051",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "奥多摩町",
+      "code": "133086",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
