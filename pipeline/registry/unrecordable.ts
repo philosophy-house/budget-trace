@@ -6701,7 +6701,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   「予算・決算の概要」の R2 版（/uploaded/attachment/1106.pdf）は款別と前年度（R1）の列があるが、構成比が % の無い小数・皆増皆減の行が空欄の別様式で、
     //   既存の読み取り処理では款行を1件も拾えない（try-parse で throw）。年度延伸のためのパーサ改修はしない方針。
     code: "406023", name: "添田町", dataset: "budget", fiscalYears: ["R2"],
-    categories: ["parser-unsupported"],
+    categories: ["no-material", "parser-unsupported"],
     reason: "この年度の予算書はウェブに掲載されていない。予算・決算の概要には款別の表があるが、ほかの年度と違う様式で、いまの読み取り処理では読めない。",
     url: "https://www.town.soeda.fukuoka.jp/page/1009.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-191",
@@ -6722,7 +6722,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   概要 p.2 は当年度だけの円グラフで前年度の列が無く、歳入は「その他依存財源（地方消費税交付金・地方譲与税ほか）」とまとめていて款に分けられない（8年度とも同じ）。
     //   概要に R7・R3 は骨格予算と明記（町長・町議の任期満了）。
     code: "464520", name: "湧水町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["format-mismatch"],
+    categories: ["no-material", "format-mismatch"],
     reason: "公開されている当初予算の概要は当年度だけの円グラフで、款ごとの前年度の額が無い。歳入はいくつかの款を「その他依存財源」にまとめている。予算書はウェブに掲載されていない。",
     url: "https://www.town.yusui.kagoshima.jp/soshiki/28/2622.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-191",
