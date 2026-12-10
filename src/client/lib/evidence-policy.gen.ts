@@ -55362,5 +55362,179 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.tadaoka.osaka.jp/material/files/group/6/r5i.pdf",
     "license": "法律上の「私的利用」、その他法律によって認められる範囲を超えて、本ホームページに掲載されているコンテンツの全部または一部を許可なく使用（複製、引用、改変、掲示、送信、頒布、販売等を含む）することはできません。",
     "target": "file"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r8/58a6ea0c98935ba02d30eb1a45584990.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r7/r7tousyo02.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r6/bf1e2acb10f5d1a43233c9dbacfa4f18.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r5/9d0ba02c538542edf70fdb1811caab3a.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r4/r04tousyo_setsumei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r3/r03tousyo_setsumei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r2/r02tousyo_setsumei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/wakuya-yosansho-r8/r8_00_ippanyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.wakuya.miyagi.jp/",
+    "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/wakuya-yosansho-r7/r7_00_ippanyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.wakuya.miyagi.jp/",
+    "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/wakuya-yosansho-r6/r6_00_ippanyosan_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.wakuya.miyagi.jp/",
+    "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/wakuya-yosansho-r5/r5_00_ippanyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.wakuya.miyagi.jp/",
+    "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/aizubange-yosansho-r8/10932.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aizubange.fukushima.jp/uploaded/attachment/10932.pdf",
+    "license": "会津坂下町ホームページ上の写真、文章、写真、イラストは全て、会津坂下町に著作権があり、許可なく複製・公開すること禁じます。ただし、個人・組織内で閲覧する場合にはハードコピーが可能です。",
+    "target": "file"
+  },
+  "/sources/aizubange-yosansho-r7/17463_81137_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aizubange.fukushima.jp/uploaded/life/17463_81137_misc.pdf",
+    "license": "会津坂下町ホームページ上の写真、文章、写真、イラストは全て、会津坂下町に著作権があり、許可なく複製・公開すること禁じます。ただし、個人・組織内で閲覧する場合にはハードコピーが可能です。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r8/8d4dbfacfed5975728c8818ea9a8ad44.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/8d4dbfacfed5975728c8818ea9a8ad44.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r7/cd2ef86f0eceb5b09ac47563449490f4_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/cd2ef86f0eceb5b09ac47563449490f4_1.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r6/7fb26a0d790a537fe7d9fad9133a094e.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/7fb26a0d790a537fe7d9fad9133a094e.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r5/70a7a3b4b8a1e6cc0318c9c4f31ff2bb.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/70a7a3b4b8a1e6cc0318c9c4f31ff2bb.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r4/79bb8be6e78d435347a25ec0b1f0d1db.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/79bb8be6e78d435347a25ec0b1f0d1db.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r3/b29c805eb379d7578edb65b8ccd831aa_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/b29c805eb379d7578edb65b8ccd831aa_1.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r2/0e361df325d8580026efee5326ed38d8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/0e361df325d8580026efee5326ed38d8.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r8/R8yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/R8yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r7/R7yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/R7yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r6/R6yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/R6yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r5/r5_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/r5_yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r4/r4_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/r4_yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r3/r3_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/r3_yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r2/r2yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/r2yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/fujisaki-yosansho-r8/20260225-164949.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fujisaki.lg.jp/",
+    "license": "藤崎町ホームページに掲載されている記事・写真等の著作権は、基本的に藤崎町に帰属します。藤崎町ホームページに掲載されている記事・写真等を権利者の許可なく利用することを禁止いたします。記事・写真等の利用を希望される場合は、藤崎町役場経営戦略課企画調整係までお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/fujisaki-yosansho-r7/20250313-110619.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fujisaki.lg.jp/",
+    "license": "藤崎町ホームページに掲載されている記事・写真等の著作権は、基本的に藤崎町に帰属します。藤崎町ホームページに掲載されている記事・写真等を権利者の許可なく利用することを禁止いたします。記事・写真等の利用を希望される場合は、藤崎町役場経営戦略課企画調整係までお問い合わせください。",
+    "target": "page"
   }
 };
