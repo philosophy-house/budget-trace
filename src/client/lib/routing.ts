@@ -86,6 +86,9 @@ const MUNI_SLUGS: Record<string, string> = {
   "073016": "koori",
   "064611": "yuza",
   // ---- 第156巡ここまで ----
+  // 第165巡（2026-12-10・§13-183）
+  "113620": "minano", "113654": "ogano", "193658": "minobu", "143618": "nakai", "143642": "yamakita",
+  "093840": "shioya",
   // 第150巡（§13-168）
   "075019": "ishikawa-fukushima", // ⚠ 石川県のスラグ "ishikawa" と区別
   "045012": "wakuya",
