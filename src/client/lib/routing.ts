@@ -731,6 +731,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "465321": "isen",
   "434248": "oguni-kumamoto", // ⚠ 山形県小国町 064017 を足すときは "oguni-yamagata" など。南小国町 434230 とは別団体
   // ---- 第183巡ここまで ----
+  // 第194巡（2026-12-11・§13-212）
+  "465313": "amagi",
+  "434841": "tsunagi",
+  "465356": "yoron",
+  "433641": "gyokuto",
+  "465348": "china",
+  "454311": "misato-miyazaki", // ⚠ 三郷市 112372 が "misato"。秋田（misato-akita）・島根の美郷町、宮城・埼玉・熊本の美里町とは別団体
+  // ---- 第194巡ここまで ----
   // 第191巡（2026-12-11・§13-209）
   "203866": "nakagawa-nagano", // ⚠ 福岡県那珂川市 402311 が "nakagawa-fukuoka"、栃木県那珂川町 094111 が "nakagawa-tochigi"
   "123421": "kozaki", // 千葉県神崎町（佐賀県神埼市 412104 が "kanzaki"）
@@ -756,6 +764,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "016659": "teshikaga",
   "016462": "honbetsu",
   // ---- 第179巡ここまで ----
+  // 第187巡（2026-12-11・§13-205）
+  "016497": "urahoro",
+  "015440": "tsubetsu",
+  "024066": "yokohama-aomori", // ⚠ 神奈川県横浜市 141003 が "yokohama"
+  "015814": "atsuma",
+  // ---- 第187巡ここまで ----
   // 第181巡（2026-12-10・§13-199）
   "223026": "kawazu",
   "113638": "nagatoro",
