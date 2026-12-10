@@ -6106,6 +6106,78 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-179",
   },
   // ---- 第161巡ここまで ----
+  // ---- 第158巡（2026-12-10・docs/data-sources.md §13-176）ここから ----
+  {
+    // 東伊豆町（223018）。「一般会計及び特別会計 当初予算書」（/gyoseijyoho/zaiseijokyo/yosansyo/）は R8〜R2 とも全ページが
+    //   CCITT 圧縮の白黒スキャン（200dpi）で、テキスト層はノンブルだけ。款別の前年度比較は「歳入歳出予算事項別明細書 1 総括」
+    //   （R8 物理 p.19・p.20）にあるが画像のみ。R8 は議会修正（3月6日・6,356,000千円から6,347,180千円）の手書き訂正が印字に重なる。
+    //   広報ひがしいず 2026年4月号の当初予算の記事は款別が円グラフで、款別の前年度額が無い。
+    code: "223018", name: "東伊豆町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "町が掲載している当初予算書は全ページがスキャン画像で、機械で読める文字が入っていない。広報紙の当初予算の記事は款別がグラフだけで、前年度の金額が無い。",
+    url: "https://www.town.higashiizu.lg.jp/gyoseijyoho/zaiseijokyo/yosansyo/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-176",
+  },
+  {
+    // 越生町（113271）R8・R7。「予算について」（/chousei/unei/zaisei/1453290412121.html）の一般会計予算書は、款別の表
+    //   （第1表・事項別明細書の総括 p.14）の文字がアウトライン化されていてテキスト層が無い（pdftotext はノンブルだけ・pdfimages 0件）。
+    //   テキスト層のある「予算書附属説明資料」の歳入状況・歳出状況（R8 p.4〜57）は款・項・目・節と積算根拠が混ざった数十ページの表で、
+    //   合計行が無く、単一項の款は所属課つきの1行にまとまる ⇒ kofu-yosansho は「歳入合計 行が見つかりません」で throw。
+    //   附属説明資料の構成割合表（R8 p.3）は合計があるが前年度列が無い。広報おごせ R8.5月号は円グラフで当年度だけ。
+    code: "113271", name: "越生町", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["broken-text-layer", "parser-unsupported"],
+    reason: "予算書の款別の表は文字が図形として描かれていて読み取れない。文字を読める附属説明資料は款・項・目・節が数十ページに混ざった明細で、款別の合計の表になっていない。",
+    url: "https://www.town.ogose.saitama.jp/chousei/unei/zaisei/1453290412121.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-176",
+  },
+  {
+    // 越生町（113271）R6〜R2。予算書・附属説明資料とも複合機のスキャン（Canon iR-ADV C7565）で、全ページのテキスト層が空。
+    code: "113271", name: "越生町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書と附属説明資料は全ページがスキャン画像で、機械で読める文字が入っていない。",
+    url: "https://www.town.ogose.saitama.jp/chousei/unei/zaisei/1453290412121.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-176",
+  },
+  {
+    // 松田町（143634）R6〜R2。R8・R7 は予算書の総括で収録済み。R6〜R2 の予算書（全会計1冊・/soshiki/1/r6yosan.html 等）は文字が
+    //   アウトライン化されていて総括のページは pdftotext で「-」だけ（R6 p.17 は Tj 23・画像0）。
+    //   「当初予算案の概要」の計数資料はテキスト層があるが万円の四捨五入で、項の行が款に混ざる（R6 で Σ 差 +150,148 万円）。
+    code: "143634", name: "松田町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["broken-text-layer", "parser-unsupported"],
+    reason: "この年度の予算書は文字が図形として描かれていて読み取れない。予算の概要の表は万円単位に丸められていて、款と項が同じ表に混ざっている。",
+    url: "https://town.matsuda.kanagawa.jp/soshiki/1/yosan.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-176",
+  },
+  {
+    // 鳩山町（113484）R4〜R2。R8〜R5 は予算書の総括で収録済み。R4・R3 の予算書（r04_yosan/・r03_yosan/）、R2 の分割 PDF（総括 P11〜13 ほか）、
+    //   参考資料・議員全員協議会資料（R2 の歳入・歳出款別概要を含む）はすべて複合機（Canon iR-ADV 4545）のスキャンでテキスト層が無い。
+    code: "113484", name: "鳩山町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書と参考資料は全ページがスキャン画像で、機械で読める文字が入っていない。",
+    url: "https://www.town.hatoyama.saitama.jp/gyousei/yosan_kessan/yosan/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-176",
+  },
+  {
+    // 美里町（埼玉・113816）R4〜R2。R8〜R5 は予算書の総括で収録済み。予算のページ（/0000001650.html）は R5 から掲載で、
+    //   Wayback の最古の捕捉（2023-10-01）も R5 だけ。旧サイト（/admini/finance/）とドメイン全体の PDF の CDX（5,356件）にも予算書は無い。
+    //   広報みさと4月号（2020〜2022）の予算概要は款別の当年度額だけで前年度の款別額が無い。WARP は未確認（2026-12-10）。
+    code: "113816", name: "美里町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町の予算のページは令和5年度から始まっていて、それより前の予算書は掲載されていない。広報紙の予算の記事は款別に前年度の金額が無い。",
+    url: "https://www.town.saitama-misato.lg.jp/0000001650.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-176",
+  },
+  {
+    // ときがわ町（113492）R6・R3。R8・R7・R5・R4・R2 は収録済み。R6 の予算書（R6_ippankaikei_P1_29.pdf）は総括 p.18・p.19 の文字が
+    //   図形化されていて pdftotext はページ番号だけ（pdfimages 0件）。R3 の予算書（歳入分冊 1_ippan_yosan_R3.1.pdf）は全37ページが
+    //   CCITT 300dpi のスキャン。どちらも Wayback の CDX は0件、WARP は未確認（2026-12-10）。
+    code: "113492", name: "ときがわ町", dataset: "budget", fiscalYears: ["R6", "R3"],
+    categories: ["broken-text-layer", "scanned-image"],
+    reason: "令和6年度の予算書は款別の表の文字が図形として描かれていて読み取れない。令和3年度の予算書はスキャン画像で、機械で読める文字が入っていない。",
+    url: "https://www.town.tokigawa.lg.jp/info/2337",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-176",
+  },
+  // ---- 第158巡ここまで ----
   // ==== 第163巡（2026-12-10・docs §13-181）====
   {
     // 嘉手納町（473251）R8〜R5。企画財政課（departments/kak10.html）の「予算書」は R8・R7 を掲載（R6・R5 はリンクが外れたがファイルは 200）。
