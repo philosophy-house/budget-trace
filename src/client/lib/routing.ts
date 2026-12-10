@@ -143,6 +143,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "343099": "saka",
   "353442": "hirao",
   "273813": "taishi-osaka", // ⚠ 兵庫県太子町 284645 が "taishi"
+  // 第170巡（2026-12-10・§13-188）
+  "074837": "hanawa",
+  "085421": "goka",
+  "084476": "kawachi-ibaraki", // ⚠ 大阪の河内長野市 272167 が "kawachinagano"
+  "124419": "otaki",
   // 第149巡（2026-12-10・§13-167）
   "193461": "ichikawamisato",
   "083640": "daigo",
@@ -681,6 +686,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "465259": "setouchi-kagoshima", // ⚠ 岡山県瀬戸内市 332127 が "setouchi"
   "433489": "misato-kumamoto", // ⚠ 三郷市 112372 が "misato"。宮城・埼玉の美里町、秋田の美郷町とは別団体
   // ---- 第173巡ここまで ----
+  // 第181巡（2026-12-10・§13-199）
+  "223026": "kawazu",
+  "113638": "nagatoro",
+  "124222": "mutsuzawa",
+  "143839": "manazuru",
+  "204161": "toyooka-nagano", // ⚠ 兵庫県豊岡市 282090 が "toyooka"
+  "205435": "takayama-nagano", // ⚠ 岐阜県高山市 212032 が "takayama"。群馬県高山村 104281 は未収録
+  "124265": "nagara",
+  // ---- 第181巡ここまで ----
   // 第174巡（2026-12-10・§13-192）
   "016641": "shibecha",
   // ---- 第174巡ここまで ----
@@ -832,7 +846,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "362069": "awa",
   "382141": "seiyo",
   "332071": "ibara",
-  "052078": "yuzawa", // ⚠ 新潟県湯沢町 154610 とは別団体（湯沢町は未収録）
+  "052078": "yuzawa", // ⚠ 新潟県湯沢町 154610（"yuzawa-niigata"）とは別団体
   "423076": "nagayo",
   "062065": "sagae",
   "282286": "kato",
@@ -1015,6 +1029,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "405035": "tachiarai",
   "413275": "yoshinogari",
   // ---- 第148巡ここまで ----
+  // 第171巡（2026-12-10・§13-189）
+  "203840": "iijima",
+  "154822": "tsunan",
+  "154610": "yuzawa-niigata", // ⚠ 秋田県湯沢市 052078 が "yuzawa"
+  "215015": "sakahogi",
+  "374032": "kotohira",
+  "384429": "ikata",
+  "345458": "jinsekikogen",
+  "203637": "haramura",
+  "203882": "miyada",
+  // ---- 第171巡ここまで ----
   // 第127巡（2026-12-03・§13-145）
   "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本（misato-kumamoto）の美里町とは別団体
   "012238": "nemuro",
