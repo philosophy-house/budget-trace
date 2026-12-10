@@ -493,6 +493,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "124630": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度・令和3年度・令和2年度",
+        "reason": "この年度の予算書は複合機でスキャンした画像だけで、文字として読み取れない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "131016": {
     "budget": [
       {
@@ -987,6 +996,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和6年度・令和5年度・令和3年度・令和2年度",
         "reason": "当初予算資料は原典としては健全だが、こちらの読み取りでは歳出の款の名前の文字の順番が入れ替わってしまい、正しく読める方法ではまだ表を切り分けられない。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "153427": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度・令和6年度・令和5年度",
+        "reason": "この年度の予算書は、文字が図形として描かれていて読み取れない。予算の説明書には款別の一覧表が無く、万円に丸めた歳出の表だけがある。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の予算書・説明書・概要は紙をスキャンした画像で、文字として読み取れない。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -4828,6 +4851,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "034029": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度・令和6年度",
+        "reason": "この年度の当初予算分析書と予算書は紙をスキャンした画像で、文字として読み取れない。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和8年度・令和5年度",
+        "reason": "この年度の当初予算分析書と予算書は紙のスキャンで、上に乗った文字の層が壊れていて正しく読み取れない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "034827": {
     "budget": [
       {
@@ -4994,6 +5031,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度",
         "reason": "町のウェブサイトに予算書や予算の概要が無く、広報誌の図解だけが載っている。図解は歳入を10区分に束ね、歳出に前年度の額が無く、金額を万円に丸めているので、款別の前年度比較にならない。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "044229": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "町のウェブサイトに予算書・当初予算の概要が掲載されていない。広報紙の当初予算の記事は、款ごとの当年度額を万円に丸めた棒グラフで、小さい款を「その他」にまとめ、款ごとの前年度の額が無い。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -5187,6 +5233,29 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "063240": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算の概要は前年度と並べた款別の表を載せていて健全だが、歳入の一部の款が3行に折り返して金額だけの行が深く字下げされる組み方で、いまの読み取り処理では1つの款が落ちて合計が合わない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "063622": {
+    "budget": [
+      {
+        "fyLabel": "令和3年度",
+        "reason": "この年度の予算の概要は紙をスキャンした画像で、文字として読み取れない。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和7年度・令和6年度・令和5年度・令和4年度",
+        "reason": "この年度の予算の概要は町のウェブサイトに一度も掲載されていない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "063819": {
     "budget": [
       {
@@ -5211,6 +5280,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       {
         "fyLabel": "令和4年度・令和3年度・令和2年度",
         "reason": "この年度の予算書は町のサイトに掲載されていない。掲載されている当初予算の内示資料は財源別・性質別の表で、款別の前年度比較が無い。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "064262": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度",
+        "reason": "町の概況の当初予算の表は健全だが、当年度が空欄で前年度の額だけがある款の行を、いまの読み取り処理では拾えず、款が1つ欠ける。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和7年度",
+        "reason": "この年度の版の町の概況は発行されていない。同じ年度のわかりやすい予算書と町政資料は円グラフと説明文だけで、前年度と並べた款別の表が無い。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -5626,6 +5709,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       {
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "町は当初予算書や予算の概要をウェブに掲載していない。広報紙の当初予算の記事は円グラフで、金額は万円単位に丸められ、歳入は複数の款をまとめた区分で、款ごとの前年度の額が無い。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "075612": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の広報紙の当初予算の表には前年度の列が無く、町税と地方交付税を内訳の行に分け、通常予算と復興予算を別に立てている。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -6257,6 +6349,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "043621": [
     "budget"
   ],
+  "044229": [
+    "budget"
+  ],
   "060003": [
     "budget"
   ],
@@ -6273,6 +6368,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "063215": [
+    "budget"
+  ],
+  "063240": [
     "budget"
   ],
   "053481": [

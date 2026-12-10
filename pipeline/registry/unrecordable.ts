@@ -6862,6 +6862,107 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-191",
   },
   // ---- 第173巡ここまで ----
+  // ---- 第175巡（§13-193）----
+  {
+    // 大郷町（044229）。「町の予算・決算」の当初予算は R8〜R1 とも広報おおさと5月号の見開き「大郷町の予算」だけ（款別は横棒グラフの当年度額・万円・
+    //   小さい款は「その他」・前年度の款別額なし）。R6〜R1 はスキャン。予算書・概要は現行サイトにも Wayback にも無い。
+    code: "044229", name: "大郷町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・当初予算の概要が掲載されていない。広報紙の当初予算の記事は、款ごとの当年度額を万円に丸めた棒グラフで、小さい款を「その他」にまとめ、款ごとの前年度の額が無い。",
+    url: "https://www.town.miyagi-osato.lg.jp/soshiki/zaisei/yosan-kessan.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 大江町（山形 063240）。予算の概要（R8〜R2・H31）の歳入で、款5 株式等譲渡所得割交付金が「番号＋上段／金額だけの行／下段」の3行組で、
+    //   kanIndentMax に金額行が捨てられ Σ差 −1。kanFragmentsIndented でも直らない（#553）。歳出は読める。
+    code: "063240", name: "大江町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "予算の概要は前年度と並べた款別の表を載せていて健全だが、歳入の一部の款が3行に折り返して金額だけの行が深く字下げされる組み方で、いまの読み取り処理では1つの款が落ちて合計が合わない。",
+    url: "https://www.town.oe.yamagata.jp/government/information-statistics/zaisei/223",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 新地町（075612）R2。R8〜R3 は広報しんち4月5日号の見開きで収録済み。R2 号（koho2020.04.05.pdf）の表は前年度の列が無く、
+    //   町税・地方交付税が内訳行に分かれ、通常予算／復興予算の別建て。
+    code: "075612", name: "新地町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["format-mismatch"],
+    reason: "この年度の広報紙の当初予算の表には前年度の列が無く、町税と地方交付税を内訳の行に分け、通常予算と復興予算を別に立てている。",
+    url: "https://www.shinchi-town.jp/site/koho/koho-r020405.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 鋸南町（124630）R4・R3・R2。R8〜R5 は予算書の総括で収録済み。R4 3950.pdf・R3 5433_7064_misc.pdf・R2 2113.pdf は複合機のスキャン（テキスト層なし）。
+    code: "124630", name: "鋸南町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は複合機でスキャンした画像だけで、文字として読み取れない。",
+    url: "https://www.town.kyonan.chiba.jp/soshiki/6/7263.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 平泉町（034029）R7・R6。R4〜R2 は当初予算分析書で収録済み。R7・R6 は分析書・予算書ともテキスト層の無いスキャン。
+    code: "034029", name: "平泉町", dataset: "budget", fiscalYears: ["R7", "R6"],
+    categories: ["scanned-image"],
+    reason: "この年度の当初予算分析書と予算書は紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.town.hiraizumi.iwate.jp/%e4%ba%88%e7%ae%97%e3%83%bb%e6%b1%ba%e7%ae%97-21555/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 平泉町（034029）R8・R5。分析書・予算書はスキャンに OCR の層が乗るが壊れている（R5 歳入 Σ −2,171,582・款名「款ヽ議｀云費」、R8 は合計行が見つからず throw）。
+    code: "034029", name: "平泉町", dataset: "budget", fiscalYears: ["R8", "R5"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の当初予算分析書と予算書は紙のスキャンで、上に乗った文字の層が壊れていて正しく読み取れない。",
+    url: "https://www.town.hiraizumi.iwate.jp/%e4%ba%88%e7%ae%97%e3%83%bb%e6%b1%ba%e7%ae%97-21555/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 弥彦村（153427）R7・R6・R5。予算書の第1表・事項別明細書は文字がアウトライン化された図形（テキスト層・画像・フォントとも0）。説明書に款別一覧表が無い。
+    code: "153427", name: "弥彦村", dataset: "budget", fiscalYears: ["R7", "R6", "R5"],
+    categories: ["broken-text-layer", "format-mismatch"],
+    reason: "この年度の予算書は、文字が図形として描かれていて読み取れない。予算の説明書には款別の一覧表が無く、万円に丸めた歳出の表だけがある。",
+    url: "https://www.vill.yahiko.niigata.jp/administration/?category=119",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 弥彦村（153427）R2。予算書・説明書・概要がすべて JBIG2 のスキャン。
+    code: "153427", name: "弥彦村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書・説明書・概要は紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.vill.yahiko.niigata.jp/administration/?content=268",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 三川町（064262）R8。概況 R8gaikyo_11.pdf の款8 自動車取得税交付金（当年度空欄・前年度 1・増減率だけ）が落ちて前年度 Σ −1（#554）。
+    code: "064262", name: "三川町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["parser-unsupported"],
+    reason: "町の概況の当初予算の表は健全だが、当年度が空欄で前年度の額だけがある款の行を、いまの読み取り処理では拾えず、款が1つ欠ける。",
+    url: "https://www.town.mikawa.yamagata.jp/town/matisiryou/gaikyou.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 三川町（064262）R7。概況の令和7年版が出ていない（WARP: R6 版の掲載が 2026-04 まで、2026-07 から R8 版）。わかりやすい予算書・町政資料は円グラフと説明文だけ。
+    code: "064262", name: "三川町", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の版の町の概況は発行されていない。同じ年度のわかりやすい予算書と町政資料は円グラフと説明文だけで、前年度と並べた款別の表が無い。",
+    url: "https://www.town.mikawa.yamagata.jp/town/matisiryou/gaikyou.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 最上町（063622）R3。予算の概要（2023-02-13_13-49-42_2.pdf）は DocuCentre-V C4476 のスキャンでテキスト0文字。
+    code: "063622", name: "最上町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算の概要は紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://town.mogami.lg.jp/admin/03koukai-shiryou/01soumu-data.php",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  {
+    // 最上町（063622）R7〜R4。公開資料のページにも予算の概要のページにも掲載が無く、Wayback の 2023-02-11〜2026-01-18 の取得分でも一度も載っていない。
+    code: "063622", name: "最上町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4"],
+    categories: ["no-material"],
+    reason: "この年度の予算の概要は町のウェブサイトに一度も掲載されていない。",
+    url: "https://town.mogami.lg.jp/admin/03koukai-shiryou/01soumu-data.php",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
+  },
+  // ---- 第175巡ここまで ----
   // ==== 第159巡（2026-12-10・docs §13-177）====
   {
     // 山ノ内町（205613）。財政状況のページ（/gyosei_joho/gyozaisei/1374.html）は決算・健全化判断比率・財務書類・予算の執行状況だけで、当初予算の資料が無い。

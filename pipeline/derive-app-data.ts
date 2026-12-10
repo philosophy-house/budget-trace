@@ -5191,6 +5191,40 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第175巡（§13-193）。長南町は予算大綱（予算概要）の一般会計予算【歳入】【歳出】（予算書は全年度スキャン）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `chonan-yosan-taikou-${fy}`, muniCode: "124273", muniName: "長南町", prefName: "千葉県", isPref: false,
+    })),
+    // 鋸南町は予算書の総括（R4〜R2 はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `kyonan-yosansho-${fy}`, muniCode: "124630", muniName: "鋸南町", prefName: "千葉県", isPref: false,
+    })),
+    // 新地町は広報しんち4月5日号の当初予算の見開き（予算書・概要はサイトに無い。R2 は前年度列が無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `shinchi-koho-tousho-yosan-${fy}`, muniCode: "075612", muniName: "新地町", prefName: "福島県", isPref: false,
+    })),
+    // 平泉町は一般会計当初予算分析書（R8〜R5 はスキャン ⇒ unrecordable.ts）。
+    ...(["r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hiraizumi-bunseki-${fy}`, muniCode: "034029", muniName: "平泉町", prefName: "岩手県", isPref: false,
+    })),
+    // 弥彦村は R8 が当初予算案説明書の款別一覧表、R4・R3 が予算書の総括（R7〜R5 はアウトライン化、R2 はスキャン ⇒ unrecordable.ts）。
+    { srcId: "yahiko-yosan-setsumei-r8", muniCode: "153427", muniName: "弥彦村", prefName: "新潟県", isPref: false },
+    ...(["r4", "r3"] as const).map((fy) => ({
+      srcId: `yahiko-yosansho-${fy}`, muniCode: "153427", muniName: "弥彦村", prefName: "新潟県", isPref: false,
+    })),
+    // 三川町は三川町概況 第11章の一般会計予算（WARP。R8 はパーサ未対応、R7 は版が無い ⇒ unrecordable.ts）。
+    ...(["r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `mikawa-yamagata-gaikyo-${fy}`, muniCode: "064262", muniName: "三川町", prefName: "山形県", isPref: false,
+    })),
+    // 最上町は予算の概要（R3 はスキャン、R4〜R7 は未公開 ⇒ unrecordable.ts）。
+    ...(["r8", "r2"] as const).map((fy) => ({
+      srcId: `mogami-yosan-gaiyou-${fy}`, muniCode: "063622", muniName: "最上町", prefName: "山形県", isPref: false,
+    })),
+    // 御宿町は予算書の総括（R7・R2 に prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `onjuku-yosansho-${fy}`, muniCode: "124435", muniName: "御宿町", prefName: "千葉県", isPref: false,
+    })),
+    // ---- 第175巡ここまで ----
     // 第173巡（§13-191）。添田町は一般会計予算書の事項別明細書の総括（R2 は予算書がウェブに無い ⇒ unrecordable.ts）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
       srcId: `soeda-yosansho-${fy}`, muniCode: "406023", muniName: "添田町", prefName: "福岡県", isPref: false,
