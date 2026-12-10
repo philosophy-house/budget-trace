@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1233,
+  "budgetCount": 1238,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8129,
-  "fileCount": 10850,
+  "sourceCount": 8147,
+  "fileCount": 10868,
   "archivedCount": 5309,
   "licenseOpen": 162,
-  "licensePermission": 7870,
+  "licensePermission": 7888,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1159,6 +1159,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "新庄市",
       "code": "062057",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "朝日町",
+      "code": "063231",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4229,6 +4235,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "金山町",
+      "code": "063614",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "桑折町",
       "code": "073016",
       "years": 6,
@@ -6581,6 +6593,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R7〜R8（2年度）"
     },
     {
+      "name": "西川町",
+      "code": "063223",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
       "name": "最上町",
       "code": "063622",
       "years": 2,
@@ -6601,6 +6619,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "会津坂下町",
       "code": "074217",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "双葉町",
+      "code": "075469",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
