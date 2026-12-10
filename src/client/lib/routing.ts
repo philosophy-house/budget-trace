@@ -756,6 +756,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "464686": "osaki-kagoshima", // ⚠ 宮城県大崎市 042153 が "osaki"
   "473111": "onna",
   "434426": "kashima-kumamoto", // ⚠ 茨城県鹿嶋市 082228 が "kashima"・佐賀県鹿島市 412074 が "kashima-saga"
+  // 第168巡（2026-12-10）
+  "434442": "kosa",
+  "473065": "nakijin",
+  "435015": "nishiki-kumamoto", // ⚠ 山口県の旧錦町（現・岩国市）・鹿児島県錦江町と紛れないよう県名つき
+  "433691": "nagomi",
+  "414247": "kohoku",
+  "434337": "minamiaso",
   "443417": "hiji",
   "413461": "miyaki",
   "422096": "tsushima-nagasaki", // ⚠ 愛知県津島市 232084 が "tsushima"
