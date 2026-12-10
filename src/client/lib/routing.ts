@@ -950,6 +950,9 @@ const MUNI_SLUGS: Record<string, string> = {
   "341002": "hiroshima",
   "281000": "kobe",
   "263036": "oyamazaki",
+  // 第151巡（2026-12-10）
+  "084425": "miho", "203629": "fujimi-nagano", "153079": "seiro", "094111": "nakagawa-tochigi",
+  "123471": "tako", "205214": "sakaki", "105210": "itakura", "124036": "kujukuri",
   "261009": "kyoto",
   "401005": "kitakyushu",
   "121002": "chiba",
