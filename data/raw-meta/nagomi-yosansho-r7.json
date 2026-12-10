@@ -1,0 +1,12 @@
+{
+  "sourceId": "nagomi-yosansho-r7",
+  "files": [
+    {
+      "filename": "01-r7-ippan-yosan.pdf",
+      "sha256": "a7eec07599f78c61e7914bf8a7d998c580dfa2d807417763fac3c8908ba25eb7",
+      "bytes": 1427690,
+      "fetchedAt": "2026-12-10T12:50:35.525Z",
+      "fetchedFrom": "https://www.town.nagomi.lg.jp/nagomitown/001_soumu/zaisei/r7-yosan/yosannsyo/01-r7-ippan-yosan.pdf"
+    }
+  ]
+}

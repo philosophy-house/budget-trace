@@ -309,6 +309,15 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "黒潮町", license: "Copyright© Kuroshio-Town All Rights Reserved." },
   // 鬼北町は帰属を述べるだけで許諾の述語が無い（富山市・豊田市と同型）
   { who: "鬼北町", license: "「鬼北町ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として鬼北町に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
+  // 第168巡（2026-12-10・docs/data-sources.md §13-186）: 甲佐町は権利の所在だけで許諾の述語が無い（御嵩町と同じ文型）、
+  //   今帰仁村は「許可無く…出来ません」が語彙（なく・できません）に当たらず unverified に落ちる、
+  //   錦町（熊本県）・和水町・江北町・南阿蘇村は著作権・利用条件の条項がサイトに無くフッターだけ
+  { who: "甲佐町", license: "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。" },
+  { who: "今帰仁村", license: "今帰仁村公式ホームページに掲載されているすべての情報（文章・写真・イラスト等）については、著作権法で認められる場合を除き、今帰仁村の許可無く複製・転載・販売することは出来ません。" },
+  { who: "錦町（熊本県）", license: "Copyrights(c)2023 Nishiki Town All Rights Reserved" },
+  { who: "和水町", license: "Copyright (C) Town Nagomi All rights reserved" },
+  { who: "江北町", license: "Copyrights(c)2018 town kouhoku All Rights Reserved" },
+  { who: "南阿蘇村", license: "Copyright 2020 Minami Aso village. All rights reserved." },
   // 第154巡（2026-12-10・docs/data-sources.md §13-172）: 著作権・利用条件の条項がサイトに無く、フッターだけ（「このサイトについて」はリンクとアプリの2項目）
   { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
   //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
