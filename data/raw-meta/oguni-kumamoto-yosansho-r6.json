@@ -1,0 +1,12 @@
+{
+  "sourceId": "oguni-kumamoto-yosansho-r6",
+  "files": [
+    {
+      "filename": "oguni-kumamoto_yosansho_r6.pdf",
+      "sha256": "c5436a69a1cbf7100af8e6fede6492e909b9b22f4932b0f7782107460c80af63",
+      "bytes": 977288,
+      "fetchedAt": "2026-12-10T13:42:26.106Z",
+      "fetchedFrom": "https://www.town.kumamoto-oguni.lg.jp/resource.php?e=9d44781669b32c5237fbef72c201b75bdf4c7b2282c69d38fff433a76bf4fb88ee37c669980367c1e30d8776e3140ace"
+    }
+  ]
+}
