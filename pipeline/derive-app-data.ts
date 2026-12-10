@@ -6147,6 +6147,25 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `shimonita-yosansho-${fy}`, muniCode: "103829", muniName: "下仁田町", prefName: "群馬県", isPref: false,
     })),
     // ---- 第180巡ここまで ----
+    // 第189巡（§13-207）。一般会計当初予算。朝日町（山形）は報道用資料の款別表、西川町（山形）・双葉町は予算書・予算説明書の総括、平田村は当初予算概要。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `asahi-yamagata-yosan-gaiyou-${fy}`, muniCode: "063231", muniName: "朝日町", prefName: "山形県", isPref: false,
+    })),
+    // 西川町 R8 は骨格予算（skeleton-budgets.ts）。R6 以前はウェブに無い
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `nishikawa-yamagata-yosansho-${fy}`, muniCode: "063223", muniName: "西川町", prefName: "山形県", isPref: false,
+    })),
+    // 平田村は R7 だけ（ほかの年度はスキャン画像。unrecordable.ts）
+    { srcId: "hirata-fukushima-yosan-gaiyo-r7", muniCode: "075035", muniName: "平田村", prefName: "福島県", isPref: false },
+    // 双葉町は R8・R7 だけ（R6 以前は予算書の掲載なし）
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `futaba-yosan-setsumei-${fy}`, muniCode: "075469", muniName: "双葉町", prefName: "福島県", isPref: false,
+    })),
+    // 金山町（山形）は予算内示会資料。R2 は年度ページが無い
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `kaneyama-yamagata-yosan-naiji-${fy}`, muniCode: "063614", muniName: "金山町", prefName: "山形県", isPref: false,
+    })),
+    // ---- 第189巡ここまで ----
     // 第190巡（§13-208）。一般会計当初予算書の総括。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `okutama-yosansho-${fy}`, muniCode: "133086", muniName: "奥多摩町", prefName: "東京都", isPref: false,
@@ -8517,10 +8536,6 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = ${JSON.stringify(wh
       // 八千代（§13-19）— 原典が款番号順ではなく「自主財源→依存財源」の順に並べる様式。
       // ⚠ 検証の原文は「行の取り違えの可能性」と書くが、**収録時に款番号と款名の対応を
       //   全年度目視して実態どおりと確かめてある**。原文は残しつつ、その旨を市民向けに言い換える。
-      // 奈義 R8（§13-211）— 歳出で資料が款番号順に並べていない（12公債費・13予備費・11災害復旧費の順）。歳入の類型順の言い換えは当たらない。
-      if (m.includes("款番号が昇順ではありません") && m.startsWith("歳出")) {
-        return "歳出の款が、番号の順ではなく資料に載っている並びのまま載っています。資料どおりで、行の取り違えではありません。";
-      }
       if (m.includes("款番号が昇順ではありません")) {
         return "款が、番号の順ではなく資料の並び（自治体の自前の収入 → 国や県から来る収入、など）のまま載っています。資料どおりで、行の取り違えではありません。";
       }
