@@ -113,6 +113,25 @@ const MUNI_SLUGS: Record<string, string> = {
   "284815": "kamigori",
   "353051": "suooshima",
   "304212": "nachikatsuura",
+  // 第167巡（2026-12-10・§13-185）
+  "284467": "kamikawa-hyogo", // ⚠ 埼玉県神川町 113832 が "kamikawa-saitama"
+  "406015": "kawara",
+  "403482": "hisayama",
+  "313904": "hoki",
+  "394289": "kuroshio",
+  "303925": "hidakagawa",
+  "273228": "nose",
+  "313891": "nanbu-tottori", // ⚠ 青森県南部町 024457 が "nanbu-aomori"
+  "384887": "kihoku", // ⚠ 三重県紀北町 245437 とは別団体
+  // ---- 第167巡ここまで ----
+  // 第172巡（2026-12-10・§13-190）
+  "184837": "ohi",
+  "184420": "mihama-fukui", // ⚠ 愛知県美浜町 234460 が "mihama-aichi"・和歌山県美浜町 303810 は未収録
+  "244431": "odai",
+  "273627": "tajiri",
+  "263443": "ujitawara",
+  "303046": "kimino",
+  "303828": "hidaka-wakayama", // ⚠ 埼玉県日高市 112429 が "hidaka"
   // 第160巡（2026-12-10・§13-178）
   "303917": "minabe",
   "285862": "shinonsen",
@@ -640,6 +659,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "384020": "tobe",
   "432059": "minamata",
   "342157": "etajima",
+  // 第169巡（2026-12-10・§13-187）
+  "024414": "sannohe",
+  "014231": "nanporo",
+  "023621": "owani",
+  "016365": "shimizu-hokkaido", // ⚠ 静岡県清水町 223417 が "shimizu-shizuoka"
+  // ---- 第169巡ここまで ----
   // 第154巡（2026-12-10・§13-172）
   "015458": "shari",
   "024465": "hashikami",
@@ -788,7 +813,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "184233": "echizen-cho", // ⚠ 越前市 182095 が "echizen"
   "214035": "ono-gifu", // ⚠ 福井県大野市 182052 が "ono-fukui"・兵庫県小野市 282189 が "ono-hyogo"
   "182061": "katsuyama",
-  "234460": "mihama-aichi", // ⚠ 福井県美浜町 184420・和歌山県美浜町 303810 とは別団体（未収録）
+  "234460": "mihama-aichi", // ⚠ 福井県美浜町 184420（"mihama-fukui"）・和歌山県美浜町 303810（未収録）とは別団体
   "172073": "hakui",
   // 第133巡（2026-12-03・§13-151）
   "213811": "godo", // 岐阜県神戸町（ごうどちょう）。神戸市 281000 は "kobe"
@@ -873,7 +898,7 @@ const MUNI_SLUGS: Record<string, string> = {
   // ---- 第115巡ここまで ----
   // 第112巡（2026-11-26）
   "283827": "harima",
-  "223417": "shimizu-shizuoka", // ⚠ 北海道清水町 016365 とは別団体（北海道清水町は未収録）
+  "223417": "shimizu-shizuoka", // ⚠ 北海道清水町 016365（"shimizu-hokkaido"）とは別団体
   "212211": "kaizu", // ⚠ 大阪府貝塚市 272086 が "kaizuka"
   "293636": "tawaramoto",
   "202100": "komagane",
