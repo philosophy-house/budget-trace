@@ -1,0 +1,12 @@
+{
+  "sourceId": "osaki-kagoshima-yosansho-r8",
+  "files": [
+    {
+      "filename": "r8_tousyo.pdf",
+      "sha256": "947c1fce169507fb83760ee524bca7ec9fbde83b652ccf48bafebe95cde7becf",
+      "bytes": 1688132,
+      "fetchedAt": "2026-12-10T11:42:02.543Z",
+      "fetchedFrom": "https://www.town.kagoshima-osaki.lg.jp/so_zaisei/documents/r8_tousyo.pdf"
+    }
+  ]
+}
