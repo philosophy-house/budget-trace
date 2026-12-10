@@ -1,0 +1,12 @@
+{
+  "sourceId": "ooki-yosansho-r3",
+  "files": [
+    {
+      "filename": "3tousyo.pdf",
+      "sha256": "e84226540e04b8cde54588f1a028c90b18c6bc922c180beae49841880ed20beb",
+      "bytes": 1617050,
+      "fetchedAt": "2026-12-10T10:25:46.148Z",
+      "fetchedFrom": "https://www.town.ooki.lg.jp/material/files/group/4/3tousyo.pdf"
+    }
+  ]
+}
