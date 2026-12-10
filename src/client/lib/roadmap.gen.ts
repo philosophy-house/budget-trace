@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1116,
+  "budgetCount": 1120,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7520,
-  "fileCount": 10237,
+  "sourceCount": 7540,
+  "fileCount": 10257,
   "archivedCount": 5279,
   "licenseOpen": 162,
-  "licensePermission": 7261,
+  "licensePermission": 7281,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3551,6 +3551,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "太良町",
+      "code": "414417",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "大村市",
       "code": "422053",
       "years": 7,
@@ -4595,6 +4601,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "添田町",
+      "code": "406023",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "苅田町",
       "code": "406210",
       "years": 6,
@@ -5217,6 +5229,12 @@ export const ROADMAP_PROGRESS = {
       "code": "462250",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "瀬戸内町",
+      "code": "465259",
+      "years": 5,
+      "range": "R3〜R7（5年度）"
     },
     {
       "name": "うるま市",
@@ -6207,6 +6225,12 @@ export const ROADMAP_PROGRESS = {
       "code": "414247",
       "years": 2,
       "range": "R2〜R3（2年度）"
+    },
+    {
+      "name": "美里町",
+      "code": "433489",
+      "years": 2,
+      "range": "R5〜R6（2年度）"
     },
     {
       "name": "国富町",
