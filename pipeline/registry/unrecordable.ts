@@ -5452,7 +5452,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 川南町（454052）R5〜R2。財政状況の公表の6月版がサイトに無い（Wayback・WARP は未確認）。
     code: "454052", name: "川南町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
     categories: ["no-material"],
-    reason: "予算書・事項別明細書をウェブに出しておらず、款別の当初予算が載る財政状況の公表（6月版）も令和6年版より前はサイトに無い。",
+    reason: "予算書・事項別明細書をウェブに出していない。款別の当初予算が載る財政状況の公表（6月版）は令和6年版より前がサイトに無く、令和5年度の当初額は令和6年版の前年度予算の表にあるが、その前年度（令和4年度）の当初額と比べられる資料が無い。",
     url: "https://www.town.kawaminami.miyazaki.jp/soshiki/14/16329.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
   },
