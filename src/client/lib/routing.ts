@@ -86,6 +86,9 @@ const MUNI_SLUGS: Record<string, string> = {
   "073016": "koori",
   "064611": "yuza",
   // ---- 第156巡ここまで ----
+  // 第165巡（2026-12-10・§13-183）
+  "113620": "minano", "113654": "ogano", "193658": "minobu", "143618": "nakai", "143642": "yamakita",
+  "093840": "shioya",
   // 第150巡（§13-168）
   "075019": "ishikawa-fukushima", // ⚠ 石川県のスラグ "ishikawa" と区別
   "045012": "wakuya",
@@ -693,6 +696,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "063622": "mogami",
   "124435": "onjuku",
   // ---- 第175巡ここまで ----
+  // 第177巡（2026-12-10・§13-195）
+  "215066": "shirakawa-gifu", // 大野郡白川村とは別団体
+  "244708": "watarai",
+  "293458": "ando",
+  "263435": "ide",
+  "303909": "inami-wakayama", // ⚠ 兵庫県稲美町 283819 が "inami-hyogo"
+  "344311": "osakikamijima",
+  // ---- 第177巡ここまで ----
   // 第183巡（2026-12-10・§13-201）
   "464902": "kinko",
   "464911": "minamiosumi",
@@ -1082,7 +1093,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "042064": "shiroishi-miyagi", // ⚠ 佐賀県白石町 414255（"shiroishi-saga"）とは別団体
   "113859": "kamisato",
   "083020": "ibarakimachi", // ⚠ 大阪府茨木市 272116 とは別団体
-  "283819": "inami-hyogo", // ⚠ 和歌山県印南町 303909 とは別団体（印南町は未収録）
+  "283819": "inami-hyogo", // ⚠ 和歌山県印南町 303909（inami-wakayama）とは別団体
   "012149": "wakkanai",
   "122238": "kamogawa",
   "202061": "suwa",
