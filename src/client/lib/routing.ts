@@ -651,6 +651,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "384020": "tobe",
   "432059": "minamata",
   "342157": "etajima",
+  // 第154巡（2026-12-10・§13-172）
+  "015458": "shari",
+  "024465": "hashikami",
+  "024015": "noheji",
+  "014290": "kuriyama",
+  "012165": "ashibetsu",
+  // ---- 第154巡ここまで ----
   // 第144巡（2026-12-10・§13-162）
   "012203": "shibetsu", // 北海道士別市。⚠ 標津町 016926 を足すときは "shibetsu-cho"
   "075213": "miharu",
@@ -727,6 +734,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "464929": "kimotsuki",
   "063827": "kawanishi-yamagata", // ⚠ 兵庫県川西市 282171 が "kawanishi"
   "073687": "minamiaizu",
+  "204030": "takamori-nagano", // ⚠ 熊本県高森町 434281 とは別団体
+  "204021": "matsukawa-nagano", // ⚠ 北安曇郡松川村 204820 とは別団体
+  "205419": "obuse",
+  "205907": "iizuna",
+  "172057": "suzu",
+  "243434": "asahi-mie", // ⚠ 千葉県旭市 122157 が "asahi"。富山県・山形県にも朝日町がある
+  "244724": "minamiise",
+  "253847": "ryuoh",
+  "264075": "kyotamba",
   "473146": "kin",
   "434477": "yamato-kumamoto", // ⚠ 神奈川県大和市 142131 が "yamato"
   "465054": "yakushima",
