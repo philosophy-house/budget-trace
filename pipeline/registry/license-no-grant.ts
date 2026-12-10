@@ -235,4 +235,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "御船町", license: "Copyrights(c)2017 MifuneTown All Rights Reserved" },
   // 御嵩町（2026-12-03・docs/data-sources.md §13-154）: 権利の所在だけで許諾の述語が無い（日野町・陸前高田と同じ型）
   { who: "御嵩町", license: "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。" },
+  { who: "熊野市", license: "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。" },
+  { who: "安芸市", license: "© Aki City" },
+  { who: "玉城町", license: "Copyright © Tamaki Town. All Rights Reserved.（玉城町ポータルサイト フッター）。著作権・利用条件に関する規約のページは町サイトに存在しない（2026-12-10 時点で確認）。" },
 ];
