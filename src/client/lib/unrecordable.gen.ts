@@ -3414,7 +3414,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
     "budget": [
       {
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
-        "reason": "町は予算書・予算の概要をウェブに掲載していない。広報紙の予算の記事は款をまとめた額と構成比だけで、前年度との比較は総額しか無い。",
+        "reason": "町の財政のページに予算書・予算の概要の掲載が無い。広報紙の予算の記事は款をまとめた額と構成比だけで、前年度との比較は総額しか無い。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -3650,7 +3650,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
     "budget": [
       {
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度",
-        "reason": "町は予算書・予算の概要をウェブに掲載していない。財政事情の公表は款別の当初額を円グラフで示すだけで前年度の款別の額が無く、広報紙の予算特集は会計別と性質別の内訳だけ。",
+        "reason": "町の財政のページに予算書・予算の概要の掲載が無い。財政事情の公表は款別の当初額を円グラフで示すだけで前年度の款別の額が無く、広報紙の予算特集は会計別と性質別の内訳だけ。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -3778,7 +3778,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
     "budget": [
       {
         "fyLabel": "令和7年度",
-        "reason": "この年度の予算書は文字の対応表が無く文字として読み取れない。事業計画書の款別の表は画像で、文字として読み取れない。",
+        "reason": "この年度の予算書は文字の対応表が無く、数字も別の記号に置き換わっていて、現時点では復号できていない。事業計画書の款別の表は画像で、文字として読み取れない。",
         "checkedOn": "2026-12-10"
       }
     ]
