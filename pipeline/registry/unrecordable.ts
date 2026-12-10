@@ -6667,4 +6667,79 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-172",
   },
   // ---- 第154巡ここまで ----
+  // ---- 第169巡（§13-187）----
+  {
+    // 赤平市（012181）。財政のページの「予算の概要」（8頁・テキスト層あり・R8〜H31 同型）だけ。金額は「１２０億８，５０７万円」の億・万円の表記で、
+    //   kofu-yosansho は「億」で数字を2つに割って Σ が合わない（偵察の try-parse で実測）。予算書（事項別明細書）は市のサイトに無い。別海町（§13-168）と同じ型。
+    code: "012181", name: "赤平市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "公表されている「予算の概要」は金額が億・万円の表記に丸められていて、千円単位の款別の表が無い。予算書はウェブに掲載されていない。",
+    url: "https://www.city.akabira.hokkaido.jp/docs/2013012300141.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
+  },
+  {
+    // 東川町（014583）。款別の内訳は「予算の概要」（R4〜R2）と広報ひがしかわ4月号の予算特集（R5〜R8）にあるが、列は当年度の額と伸び率（％）だけ。
+    //   予算書はウェブに無い。邑楽町 R4〜R2・若狭町・深谷市と同じ型。
+    code: "014583", name: "東川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "款別の内訳は当年度の額と伸び率（％）だけで、前年度の額の列が無い。予算書はウェブに掲載されていない。",
+    url: "https://higashikawa-town.jp/portal/machi/panel/70",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
+  },
+  {
+    // 洞爺湖町（015849）R8〜R3。予算書はウェブに無い。「予算からみる洞爺湖町のしごと」は款を7つほどのグループにまとめたグラフと文章（R8 は6月の肉付け後の額）。
+    //   広報とうやこ4月号は円グラフのラベルだけで款ごとの前年度額が無く、財政状況の公表は予算現額（補正後）で前年度の列が無い。
+    //   R2 は Wayback に「予算からみる」があるが開いていない ⇒ 載せない。
+    code: "015849", name: "洞爺湖町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・款別の予算の表がウェブに掲載されていない。町の予算の解説は款をまとめたグラフで、広報の当初予算の記事にも款ごとの前年度の額が無い。",
+    url: "http://www.town.toyako.hokkaido.jp/town_administration/finance/zaisei001/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
+  },
+  {
+    // 湧別町（015598）R8〜R6。財政のカテゴリに予算のページが無く、予算書・予算説明書・予算の概要のどれも無い。広報（2024〜2026年の予算・財政の号）と
+    //   議会だよりは会計別の総額と主な事業だけ。R5 以前は Wayback が停止・WARP が 403（アクセス集中）で旧サイトを確かめていない ⇒ 載せない。
+    code: "015598", name: "湧別町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["no-material"],
+    reason: "当初予算の款別の資料がウェブに掲載されていない。広報と議会だよりの予算の記事は、会計別の総額と主な事業だけ。",
+    url: "https://www.town.yubetsu.lg.jp/administration/town/category/?category=16",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
+  },
+  {
+    // 鰺ケ沢町（023213）。財政のページは決算・財政状況資料集・健全化判断比率・財務諸表だけで、予算書・予算の概要が無い（Wayback 2021-05-08 の財政ページにも無い）。
+    //   広報あじがさわ4月号（R8〜R5 は p.6）の当初予算は万円の円グラフで、歳入は「地方譲与税など」に複数の款をまとめ、款ごとの前年度額は無い。
+    code: "023213", name: "鰺ケ沢町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "一般会計の予算書・予算の概要がウェブに掲載されていない。広報の当初予算の記事は、万円単位の円グラフで歳入の款をまとめていて、前年度は総額しか無い。",
+    url: "https://www.town.ajigasawa.lg.jp/gyosei_jyoho/zaisei.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
+  },
+  {
+    // 三戸町（024414）R5。「当初予算の概要」が全10頁スキャン画像（Wayback 2026-01-14 の写しも同じハッシュ）。予算書（テキスト層あり）は第1表（款・項）だけで前年度の列が無い。
+    code: "024414", name: "三戸町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["scanned-image", "format-mismatch"],
+    reason: "この年度の当初予算の概要は全ページが画像で、テキストが入っていない。予算書は款・項の表だけで、前年度の列が無い。",
+    url: "https://www.town.sannohe.aomori.jp/choseijoho/3_1/724.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
+  },
+  {
+    // 大鰐町（023621）R3・R2。参考資料（R4 以降の款別比較表）の代わりに「一般会計財政状況」の円グラフ（％だけ・CCITT のスキャン画像）があるだけ。
+    //   同じ年度ページの「当初予算の概要」にも款別の表は無い（概要文・主要事項・事業費）。予算書は WARP の旧予算ページにも無い。
+    code: "023621", name: "大鰐町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["scanned-image", "format-mismatch"],
+    reason: "この年度は款別の比較表が無く、構成比（％）だけの円グラフのスキャン画像しか無い。当初予算の概要にも款別の表は無い。",
+    url: "https://warp.ndl.go.jp/collections/timemap/http://www.town.owani.lg.jp/index.cfm/9,7237,49,html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
+  },
+  {
+    // 厚岸町（016624）R6・R5。予算資料のページは最新年度の1冊を差し替える運用で、WARP の 2022-07〜2025-07 の捕捉は令和4年度のまま、
+    //   r5／r6yosansiryou.pdf は WARP で 404・Wayback CDX にも無い。「予算状況」は第1表（款・項）だけで前年度の列が無い（R6 はテキスト層も崩れている）。
+    //   R8・R7・R4〜R2 の予算資料は款別＋前年度当初で既存パーサに乗るが、発行元が自動取得に 403（Imperva）を返すため取得は人の判断待ち（§13-187）。
+    code: "016624", name: "厚岸町", dataset: "budget", fiscalYears: ["R6", "R5"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の一般会計予算資料はウェブに掲載された記録が無い。予算状況は款・項の表だけで、前年度の列が無い。",
+    url: "https://www.akkeshi-town.jp/gyosei/zaisei/yosanshiryou/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
+  },
+  // ---- 第169巡ここまで ----
 ];

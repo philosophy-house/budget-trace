@@ -5191,6 +5191,22 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第169巡（§13-187）。三戸町は当初予算の概要（R5 はスキャン画像で unrecordable.ts）、南幌町は予算資料の事項別明細書。
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `sannohe-yosan-gaiyou-${fy}`, muniCode: "024414", muniName: "三戸町", prefName: "青森県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nanporo-yosan-shiryo-${fy}`, muniCode: "014231", muniName: "南幌町", prefName: "北海道", isPref: false,
+    })),
+    // 清水町（北海道）は一般会計歳入・歳出予算額（1頁）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shimizu-hokkaido-yosangaku-${fy}`, muniCode: "016365", muniName: "清水町", prefName: "北海道", isPref: false,
+    })),
+    // 大鰐町は一般会計予算（参考資料）（R5・R4 は WARP から。R3・R2 は円グラフのスキャン画像で unrecordable.ts）
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `owani-yosan-sankou-${fy}`, muniCode: "023621", muniName: "大鰐町", prefName: "青森県", isPref: false,
+    })),
+    // ---- 第169巡ここまで ----
     // 第154巡（§13-172）。斜里町は R8・R7 が予算説明書、R6〜R2 が予算の概要。階上町は R8 の予算に関する説明書だけ（R7〜R2 は unrecordable.ts）。
     ...(["r8", "r7"] as const).map((fy) => ({
       srcId: `shari-yosansho-${fy}`, muniCode: "015458", muniName: "斜里町", prefName: "北海道", isPref: false,
