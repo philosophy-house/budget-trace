@@ -6948,7 +6948,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 綾町（453838）R8・R6・R5・R4・R2。財政課のページの予算資料は R7（9578.html・2025-09-04 公開）だけ。WARP の財政課ページの写し（2023-06〜2026-06）にも R7 以外は無い。
     code: "453838", name: "綾町", dataset: "budget", fiscalYears: ["R8", "R6", "R5", "R4", "R2"],
     categories: ["no-material"],
-    reason: "款別に前年度当初と比べた予算資料は令和7年度の「一般会計予算資料」と令和3年度の「町政だより」第50号だけで、この年度のものは町のウェブサイトにも国立国会図書館の保存した財政課のページにも無い。",
+    reason: "財政課のページで款別に前年度当初と比べた予算資料は令和7年度の「一般会計予算資料」と令和3年度の「町政だより」第50号だけで、この年度のものは財政課のページにも、国立国会図書館が保存した財政課のページの写しにも無い。",
     url: "https://www.town.aya.miyazaki.jp/soshiki/zaiseika/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
   },
