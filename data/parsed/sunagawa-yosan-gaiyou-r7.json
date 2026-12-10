@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "sunagawa-yosan-gaiyou-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T10:19:18.104Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 23598000,
+  "expenditureTotal": 23598000,
+  "prevRevenueTotal": 15636000,
+  "prevExpenditureTotal": 15636000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "市税",
+      "amount": 2053617,
+      "prevAmount": 1942836,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 104755,
+      "prevAmount": 107072,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 837,
+      "prevAmount": 625,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 5717,
+      "prevAmount": 4788,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 5139,
+      "prevAmount": 4400,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 45168,
+      "prevAmount": 38222,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 479000,
+      "prevAmount": 470000,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 11715,
+      "prevAmount": 9895,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 12537,
+      "prevAmount": 76688,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 5629000,
+      "prevAmount": 5373000,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1810,
+      "prevAmount": 1527,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 179643,
+      "prevAmount": 158154,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 344630,
+      "prevAmount": 352488,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 4869061,
+      "prevAmount": 2059501,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "道支出金",
+      "amount": 701906,
+      "prevAmount": 607930,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 25432,
+      "prevAmount": 19449,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 4,
+      "prevAmount": 4,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 1892248,
+      "prevAmount": 1270047,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 50000,
+      "prevAmount": 50000,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 794481,
+      "prevAmount": 849274,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "市債",
+      "amount": 6391300,
+      "prevAmount": 2240100,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 132378,
+      "prevAmount": 132022,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 2065521,
+      "prevAmount": 1686177,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 2897259,
+      "prevAmount": 2894004,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 815096,
+      "prevAmount": 764045,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "労働費",
+      "amount": 20904,
+      "prevAmount": 21301,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林費",
+      "amount": 215241,
+      "prevAmount": 207274,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 331915,
+      "prevAmount": 1294996,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 1812765,
+      "prevAmount": 1667644,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 532424,
+      "prevAmount": 398220,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 9868336,
+      "prevAmount": 1897518,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 1462900,
+      "prevAmount": 1357208,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "諸支出金",
+      "amount": 3438261,
+      "prevAmount": 3310591,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "r7yosannsoukatu.pdf",
+        "page": 3
+      }
+    }
+  ]
+}
