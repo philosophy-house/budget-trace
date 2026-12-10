@@ -73,6 +73,10 @@ const MUNI_SLUGS: Record<string, string> = {
   "272035": "toyonaka",
   "232114": "toyota",
   "232025": "okazaki",
+  // 第157巡（2026-12-10・§13-175）
+  "124231": "chosei", "123498": "tonosho", "124249": "shirako", "093441": "ichikai", "103845": "kanra", "143821": "hakone",
+  "124214": "ichinomiya-chiba", // ⚠ 愛知県一宮市 232033 が "ichinomiya"
+  "105228": "meiwa-gunma", // ⚠ 三重県明和町 244422 が "meiwa-mie"
   // 第150巡（§13-168）
   "075019": "ishikawa-fukushima", // ⚠ 石川県のスラグ "ishikawa" と区別
   "045012": "wakuya",
@@ -716,7 +720,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "302040": "arida", // ⚠ 佐賀県有田町 414018 が "arita"
   "292087": "gose", // ⚠ 新潟県五泉市 152188 が "gosen"
   "294250": "oji",
-  "244422": "meiwa-mie", // ⚠ 群馬県明和町 105228 とは別団体（未収録）
+  "244422": "meiwa-mie", // ⚠ 群馬県明和町 105228（meiwa-gunma）とは別団体
   "173657": "uchinada",
   "233617": "oguchi",
   // 第129巡（2026-12-03・§13-147）
