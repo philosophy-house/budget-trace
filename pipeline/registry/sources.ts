@@ -73592,7 +73592,8 @@ export const SOURCES: SourceEntry[] = [
   // ---- 第154巡（§13-172）----
   // 斜里町（北海道斜里郡・団体コード 015458 ＝ 総務省 R6.json から実引き）。千円。ランディングは「斜里町予算の概要について」。
   //   R8・R7: 「一般会計等 予算説明書」の「歳入歳出予算事項別明細書 １ 総括」。歳入 p.9（印字7）・歳出 p.10（印字8）。歳入21款・歳出13款（款12 職員給与費）。
-  //     ⚠ 歳出は右に財源内訳（国道支出金・地方債・その他／一般財源）が並び、CropX が無いと款1が「一般財源国道支出金地方債その他議会費」になる（Σ差0・validate 素通り）
+  //     ⚠ 歳出は右に財源内訳（国道支出金・地方債・その他／一般財源）が並び、CropX が無いと款1が「一般財源国道支出金地方債その他議会費」になる（Σ差0。
+  //       「一般財源」が付くので validate は止めるが、見出し語を「一般財源」にすると「国道支出金地方債その他議会費」が素通りする）
   //       ⇒ expenditureCropX {0,514}（比較列の右端 508・「国」の左端 518 を bbox で実測）。
   //   R6〜R2: 「予算の概要」p.4（印字2）「一般会計予算(案)総括表」。歳入（左）と歳出（右）が同じ頁の左右2段 ⇒ CropX を 423 で割る。合計は「合計」。
   //     R4 は ToUnicode 欠落の化け ⇒ decodeGarble＋帯 +0x3EAC（=16044）。
@@ -73684,7 +73685,7 @@ export const SOURCES: SourceEntry[] = [
     ["R3", "5190", 1, 2, 455],
   ] as const).map(([fy, dl, rp, ep, rcrop]) => ({
     id: `noheji-yosan-gaiyo-${fy.toLowerCase()}`,
-    title: `${eraYear(fy)}年度 野辺地町一般会計当初予算の概要（歳入・歳出）`,
+    title: `${eraYear(fy)}年度 野辺地町一般会計当初予算（案）の概要（歳入・歳出）`,
     publisher: "野辺地町",
     url: `https://www.town.noheji.aomori.jp/download_file/view/${dl}/648`,
     landingPage: "https://www.town.noheji.aomori.jp/life/chosei/zaisei/yosan",
@@ -73721,7 +73722,7 @@ export const SOURCES: SourceEntry[] = [
     { fy: "R2", att: 2696, rev: 11, exp: 13, a3: 546 },
   ] as const).map(({ fy, att, rev, exp, ...o }) => ({
     id: `kuriyama-yosan-setsumei-${fy.toLowerCase()}`,
-    title: `${eraYear(fy)}年度 栗山町予算説明書（一般会計 歳入・歳出）`,
+    title: `${eraYear(fy)}年度 栗山町${fy === "R7" || fy === "R6" ? "予算案概要" : "予算説明書「知っておきたい！まちの予算」"}（一般会計 歳入・歳出）`,
     publisher: "栗山町",
     url: `https://www.town.kuriyama.hokkaido.jp/uploaded/attachment/${att}.pdf`,
     landingPage: "https://www.town.kuriyama.hokkaido.jp/soshiki/32/604.html",

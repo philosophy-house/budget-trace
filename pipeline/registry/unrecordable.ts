@@ -6156,9 +6156,9 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   {
     // 浦河町（016071）R7〜R2。毎年度の「各会計予算総括」（記者発表資料）は R7 以前は会計別の1ページだけで款別の表が無い
     //   （R7 は 2025-03-31 の当初版・7月の差し替え版とも）。広報うらかわ4月号の当初予算特集は万円の円グラフで、
-    //   議会費・労働費・災害復旧費・予備費を「その他」にまとめ、款別の前年度額が無い。R2 は年度ページが無く広報だけ。
+    //   議会費・労働費・災害復旧費・予備費を「その他」にまとめ、款別の前年度額が無い。R2 は年度ページが無く広報だけで、予算総括の有無を確かめていない ⇒ 載せない。
     //   R8 は予算総括に款別の表があるが、町の robots.txt が資料の置き場所（/assets/images/・*.pdf）への巡回を拒んでいて、取得は人の判断待ち（§13-172）。
-    code: "016071", name: "浦河町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    code: "016071", name: "浦河町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3"],
     categories: ["format-mismatch"],
     reason: "この年度の予算総括は会計別の総額だけで、款別の表が無い。広報の当初予算特集は、いくつかの款を「その他」にまとめた円グラフで、款ごとの前年度の額も無い。",
     url: "https://www.town.urakawa.hokkaido.jp/gyosei/administration/?category=140",
