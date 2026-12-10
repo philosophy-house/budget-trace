@@ -1,0 +1,12 @@
+{
+  "sourceId": "asahi-yamagata-yosan-gaiyou-r2",
+  "files": [
+    {
+      "filename": "R2tousyo.pdf",
+      "sha256": "d6441745d2bdae0f95985a9631afd13a0bff3dc9c26f374f38809949635b6d12",
+      "bytes": 405165,
+      "fetchedAt": "2026-12-10T15:19:57.090Z",
+      "fetchedFrom": "https://www.town.asahi.yamagata.jp/material/files/group/2/R2tousyo.pdf"
+    }
+  ]
+}
