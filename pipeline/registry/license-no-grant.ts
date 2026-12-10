@@ -303,6 +303,12 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "嘉島町", license: "Copyright © 2016 KASHIMA TOWN All rights reserved." },
   // 第156巡（2026-12-10・docs/data-sources.md §13-174）: 白鷹町は南陽市とほぼ同文（引用・転載は「ご相談ください」）で、許諾の述語が無く unverified に落ちる
   { who: "白鷹町", license: "白鷹町ホームページに掲載されている個々の情報（文章、写真、イラストなど）は、原則として白鷹町に帰属し、著作権の対象となっています。（一部の画像等の著作権は、原著作者が所有しています。）また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当町ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメール(kikaku@so.town.shirataka.yamagata.jp)などでご相談ください。（加工についてはお断りする場合があります。）" },
+  // 第165巡（2026-12-10・docs/data-sources.md §13-183）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  //   （中井町はサイトマップを走査・小鹿野町はリンク基準のページだけがある。どちらも予算資料に及ぶオープンデータの規約は無い）
+  { who: "中井町", license: "Copyright (c) 2022 Nakai Town. All Rights Reserved." },
+  { who: "小鹿野町", license: "Copyright(C) 2009-2026 OGANO Town All Rights Reserved." },
+  //   塩谷町は「このサイトについて」の著作権が帰属だけで、利用を認める述語が無い
+  { who: "塩谷町", license: "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。" },
   // 第164巡（2026-12-10・docs/data-sources.md §13-182）: 村田町は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
   //   （オープンデータ規約の CC BY は「オープンデータライブラリ」掲載分に限ると規約自身が明記し、予算・財政は0件）
   { who: "村田町", license: "© Murata Town. All Rights Reserved." },
@@ -352,6 +358,13 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   //   （平泉町の © の後には異体字セレクタ U+FE0E が付く。原文どおり）
   { who: "平泉町", license: "\u00A9\uFE0ETOWN OF HIRAIZUMI ALL RIGHTS RESERVED." },
   { who: "御宿町", license: "Copyright (C) ONJUKU All Rights Reserved" },
+  // 第177巡（2026-12-10・docs/data-sources.md §13-195）: 白川町（岐阜県）は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "白川町（岐阜県）", license: "Copyright © Shirakawa Town. All Rights Reserved." },
+  //   安堵町はサイトポリシーが免責事項だけで、著作権・利用規約・リンクのページが無くフッターだけ（オープンデータの CC BY は5件のデータに限られる）
+  { who: "安堵町", license: "Copyright (C) Ando Town All Rights Reserved." },
+  //   大崎上島町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "大崎上島町", license: "Copy right（C)2020 Hiroshima-Osakikamijima town. All Rights reserved." },
+  // ---- 第177巡ここまで ----
   // 第183巡（2026-12-10・docs/data-sources.md §13-201）: 苓北町・小国町（熊本県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
   //   （苓北町のプライバシーポリシーから辿れる利用規約は観光サイトのもの。オープンデータ規約はどちらも公開データに限られ予算・財政は無い）
   { who: "苓北町", license: "Copyright (c) Reihoku Town. All Rights Reserved." },
