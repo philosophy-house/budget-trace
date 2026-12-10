@@ -1375,7 +1375,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
     "budget": [
       {
         "fyLabel": "令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
-        "reason": "村が当初予算書をウェブに載せたのは令和8年度が初めてで、この年度の予算書・予算の概要がウェブに無い（国立国会図書館と Internet Archive の過去の写しにも無い）。",
+        "reason": "この年度の予算書・予算の概要が村のウェブに無い。国立国会図書館の過去の写し（2024年8月〜2026年2月）と Internet Archive の写しにも予算書の掲載は無い。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -1461,7 +1461,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
     "budget": [
       {
         "fyLabel": "令和4年度・令和3年度・令和2年度",
-        "reason": "町が予算書をウェブに載せ始めたのは令和5年度からで、この年度の予算書がウェブに無い（Internet Archive の過去の写しにも無い）。広報紙の当初予算の記事は主な款の円グラフだけで、全款の表が無い。",
+        "reason": "この年度の予算書が町のウェブに無い。Internet Archive の過去の写し（2023年9月の予算書のページは令和5年度だけを掲載）にも無い。広報紙の当初予算の記事は主な款の円グラフだけで、全款の表が無い。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -1957,7 +1957,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
     "budget": [
       {
         "fyLabel": "令和5年度・令和4年度・令和3年度・令和2年度",
-        "reason": "町が予算書をウェブに載せ始めたのは令和6年度からで、この年度の予算書・予算の概要がウェブに無い（国立国会図書館の過去の写しにも無い）。",
+        "reason": "この年度の予算書・予算の概要が町のウェブに無い。国立国会図書館の過去の写し（財政のページ 2018年8月〜2024年2月）にも予算書の掲載は無い。",
         "checkedOn": "2026-12-10"
       }
     ]
