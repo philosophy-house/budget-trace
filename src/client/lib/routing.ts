@@ -1328,6 +1328,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "063649": "mamurogawa",
   "064033": "iide",
   "103829": "shimonita",
+  // 第189巡（2026-12-11・docs/data-sources.md §13-207）
+  "063231": "asahi-yamagata", // ⚠ 旭市 122157 が "asahi"・三重 "asahi-mie"・富山 "asahi-toyama"
+  "063223": "nishikawa",
+  "075035": "hirata",
+  "075469": "futaba",
+  "063614": "kaneyama-yamagata", // ⚠ 福島県金山町 074454 とは別
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }

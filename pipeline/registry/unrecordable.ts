@@ -8277,4 +8277,60 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
   },
   // ---- 第183巡ここまで ----
+  // ---- 第189巡（2026-12-11・docs/data-sources.md §13-207） ----
+  {
+    // 舟形町（山形・063631）。財政のページは健全化判断比率・財政状況説明書・財政状況資料集・財務4表・地方消費税交付金の充当事業だけで、予算のページが無い。
+    //   財政状況説明書（地方自治法243条の3・R5.10〜R8.10）は款別の当初予算額を載せるが、前年度の当初予算の列が無い（try-parse は「款行が1件も抽出できません」で throw）。
+    //   広報ふながたの予算特集（R2〜R8）は円グラフ（万円・構成比）と目的別の1人あたり額だけ。
+    code: "063631", name: "舟形町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。財政状況説明書は款別の当初予算額を載せているが、前年度の当初予算の額の列が無い。広報紙の当初予算の記事は円グラフで、款別の前年度の金額が無い。",
+    url: "https://www.town.funagata.yamagata.jp/li/sugata/100/index.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-207",
+  },
+  {
+    // 井川町（秋田・053660）。予算・決算のページは財政状況資料集と健全化判断比率の2件だけ。広報いかわ4月号（R8・R7 は実物で確認）の当初予算の記事は当年度の円グラフで、
+    //   歳入は「繰入金・繰越金」「その他交付金」のように款をまとめた区分、前年度との比較は総額だけ。旧サイトの「当初予算資料」は H20〜H25 だけ。
+    code: "053660", name: "井川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに令和の年度の予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は当年度だけの円グラフで、歳入は複数の款をまとめた区分になっており、款別の前年度の金額も無い。",
+    url: "https://www.town.ikawa.akita.jp/life/6/30/111/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-207",
+  },
+  {
+    // 浅川町（福島・075043）。財政状況等のページは健全化判断比率・財政状況資料集・財務書類だけ。議会のページにも予算書は無い。
+    //   広報あさかわ4月号の財政公表（R8・R7 は紙面を確認）はスキャン画像で、歳出は当年度の円グラフ（災害復旧費・諸支出金・予備費は「その他」）、前年度は会計別の総額だけ。
+    code: "075043", name: "浅川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事はスキャン画像の円グラフで、一部の款を「その他」にまとめており、前年度は会計ごとの総額しか無い。",
+    url: "https://www.town.asakawa.fukushima.jp/data/000021.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-207",
+  },
+  {
+    // 西会津町（福島・074055）。財政の一覧は決算の状況・財務書類・財政状況資料集などだけで、予算のページが無い。
+    //   広報にしあいづ5月号の当初予算の特集（R8〜R5 を確認）は歳入が科目別・歳出が性質別の円グラフ（万円・構成比）で、款名が無い。議会だよりは家計簿に換算した図解。
+    code: "074055", name: "西会津町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は、歳出を性質別（人件費・扶助費など）に分けた円グラフで、款別の金額が無い。",
+    url: "https://www.town.nishiaizu.fukushima.jp/life/5/33/88/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-207",
+  },
+  {
+    // 平田村（福島・075035）R8・R6〜R3。R7 は当初予算概要で収録済み。ほかの年度は概要・予算書とも複合機のスキャン画像（pdftotext は0字・フォント0件）。
+    code: "075035", name: "平田村", dataset: "budget", fiscalYears: ["R8", "R6", "R5", "R4", "R3"],
+    categories: ["scanned-image"],
+    reason: "この年度の当初予算の概要と予算書は、紙をスキャンした画像で、文字のデータが入っていない。",
+    url: "https://www.vill.hirata.fukushima.jp/soshiki/2/174.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-207",
+  },
+  {
+    // 天栄村（福島・073440）。財政情報のページは財政状況資料集・健全化判断比率・社会保障施策の経費（「当初予算」と名の付く表は社会保障財源化分の充当の表）・財務書類だけ。
+    //   広報てんえい4月号の「当初予算公表」は画像だけのウェブブックで、歳出は当年度の円グラフ（一部の款を「その他」）。議会だよりは総額と会計別の表だけ。
+    code: "073440", name: "天栄村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は画像の円グラフで、一部の款を「その他」にまとめており、款別の前年度の金額が無い。",
+    url: "https://www.vill.tenei.fukushima.jp/soshiki/2/zaiseijouhou.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-207",
+  },
+  // ---- 第189巡ここまで ----
 ];
