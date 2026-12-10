@@ -5423,6 +5423,88 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
   },
   // ---- 第137巡ここまで ----
+  // 第149巡（2026-12-10・docs/data-sources.md §13-167）
+  {
+    // 世羅町（344621）。広報4月号の円グラフだけ。WARP は未確認。
+    code: "344621", name: "世羅町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "町の当初予算の公表は毎年4月号の広報せらの円グラフだけで、歳入は「地方譲与税ほか」「繰入金ほか」、歳出は「議会費、労働費、災害復旧費…」を合算している。款別の前年度額も無い。財政課・行財政・議会のページに予算書や款別の前年度比較表は無い。",
+    url: "https://www.town.sera.hiroshima.jp/site/kouhou/list17.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
+  },
+  {
+    // 松茂町（364011）。予算の状況は広報の見開き記事の画像（全年度テキスト層なし）。
+    code: "364011", name: "松茂町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "scanned-image"],
+    reason: "財政状況等の公表の「予算の状況」は広報まつしげ4月号の見開き「松茂町の家計簿【予算】」で、款別の金額は円グラフに万円単位で書かれているだけ。前年度の額が無く、歳入は複数の款が「その他」にまとめられている。全年度でテキスト層が無い。予算書・予算の概要はサイトに無い。",
+    url: "https://www.town.matsushige.tokushima.jp/docs/2015111700952/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
+  },
+  {
+    // 川南町（454052）R8〜R6。財政状況の公表6月版の第6節に前年度列が無い。第1節の当初列と款番号でつなぐオプションがあれば取れる。
+    code: "454052", name: "川南町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["format-mismatch", "parser-unsupported"],
+    reason: "予算書・事項別明細書をウェブに出していない。款別の当初予算が載る財政状況の公表（6月版）の来年度予算の表は当年度額と構成比だけで前年度列が無い。同じ資料の前年度予算の表の「当初予算額」列とつなげば前年度当初が取れるが、こちらの抽出処理が対応していない。",
+    url: "https://www.town.kawaminami.miyazaki.jp/soshiki/14/16329.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
+  },
+  {
+    // 川南町（454052）R5〜R2。財政状況の公表の6月版がサイトに無い（Wayback・WARP は未確認）。
+    code: "454052", name: "川南町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算書・事項別明細書をウェブに出していない。款別の当初予算が載る財政状況の公表（6月版）は令和6年版より前がサイトに無く、令和5年度の当初額は令和6年版の前年度予算の表にあるが、その前年度（令和4年度）の当初額と比べられる資料が無い。",
+    url: "https://www.town.kawaminami.miyazaki.jp/soshiki/14/16329.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
+  },
+  {
+    // 大子町（083640）R4。総括・第1表がスキャン画像。R8〜R5・R3・R2 は収録済み。
+    code: "083640", name: "大子町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は総括・第1表のページがスキャン画像で文字層が無い（明細のページだけ文字層がある）。",
+    url: "https://www.town.daigo.ibaraki.jp/page/page002539.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
+  },
+  {
+    // 八雲町（013463）R7。地方譲与税の欄に画面に出ない微小な字が重なる。R8・R6〜R2 は収録済み。
+    code: "013463", name: "八雲町", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算編成の概要は、地方譲与税の欄に画面に出ない微小な字「予算規模（町長査定後）」が重なっていて、款名が「予地算方規模譲与（町長査定後）税」に壊れる（金額は正しく、合計の検算は通ってしまう）。",
+    url: "https://www.town.yakumo.lg.jp/soshiki/zaimu/content0142.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
+  },
+  {
+    // 安八町（213837）R3。旧ファイルが複合機のスキャン。R8〜R4 は収録済み。
+    code: "213837", name: "安八町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は複合機のスキャン（フォント0）でテキスト層が無い。現行サイトでは404で、Wayback の写しだけがある。",
+    url: "https://www.town.anpachi.lg.jp/0000000675.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
+  },
+  {
+    // 安八町（213837）R2。現行・Wayback・WARP の年度ページに無い。
+    code: "213837", name: "安八町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書は、町のウェブサイトにも、Wayback・WARP（最古 2022-05-13）の年度ページにも見当たらない。",
+    url: "https://www.town.anpachi.lg.jp/0000000675.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
+  },
+  {
+    // 能登町（174637）R6。公開版の予算書が議決額と合わない。R8・R7・R5・R4 は収録済み。
+    code: "174637", name: "能登町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["format-mismatch"],
+    reason: "町が公開している予算書は総額 21,370,000千円の「令和６年３月１９日提出」の版で、議決された当初予算 21,820,000千円（会議録・議会だより・県の調査・補正1号の補正前の額・翌年度予算書の前年度列が一致）と合わない（民生費・繰入金が各 450,000千円少ない）。議決額の版はウェブ上に見つからない。",
+    url: "https://www.town.noto.lg.jp/chosei/gyozaisei/4/1/2821.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
+  },
+  {
+    // 能登町（174637）R3・R2。旧サイトの予算・決算の一覧に当初予算のページが無い（WARP）。
+    code: "174637", name: "能登町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書は掲載されていない（国立国会図書館が保存した旧サイトの予算・決算の一覧（2020年2月・2021年2月）に当初予算のページが無く、当初予算のページの最古の保存（2022年5月）は令和4年度だけを載せている）。",
+    url: "https://www.town.noto.lg.jp/chosei/gyozaisei/4/1/2821.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-167",
+  },
+  // ---- 第149巡ここまで ----
   // ---- 第148巡（2026-12-10・docs/data-sources.md §13-166）----
   {
     // 新富町（454028）。当初予算の公表資料は広報向けのチラシ「当初予算についてお知らせします」（R8〜R2）だけ。
