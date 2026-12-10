@@ -1,0 +1,12 @@
+{
+  "sourceId": "kinko-yosansho-r8",
+  "files": [
+    {
+      "filename": "10yosann.pdf",
+      "sha256": "7444e491e2b8c92e3c4464f3fa10fecfd5a6417692dd4c396f12feb0b3d27c9a",
+      "bytes": 1516420,
+      "fetchedAt": "2026-12-10T13:38:33.410Z",
+      "fetchedFrom": "https://www.town.kinko.lg.jp/documents/4216/10yosann.pdf"
+    }
+  ]
+}
