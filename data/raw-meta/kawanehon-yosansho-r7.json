@@ -1,0 +1,19 @@
+{
+  "sourceId": "kawanehon-yosansho-r7",
+  "files": [
+    {
+      "filename": "R7yosannsetumeisiryou.pdf",
+      "sha256": "28b256797e9252de9755b00cc78c6b4257ffa7cd76099b579a54472d74bcaf54",
+      "bytes": 1062358,
+      "fetchedAt": "2026-12-10T15:14:47.888Z",
+      "fetchedFrom": "https://www.town.kawanehon.shizuoka.jp/material/files/group/3/R7yosannsetumeisiryou.pdf"
+    },
+    {
+      "filename": "R7ippannkaikeiyosannsetumei.pdf",
+      "sha256": "db9dbbbe253c8b23221fd0729bc65caabcf43aae56e5adfe97fff9c351f8b7d1",
+      "bytes": 878719,
+      "fetchedAt": "2026-12-10T15:14:48.740Z",
+      "fetchedFrom": "https://www.town.kawanehon.shizuoka.jp/material/files/group/3/R7ippannkaikeiyosannsetumei.pdf"
+    }
+  ]
+}
