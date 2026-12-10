@@ -1,0 +1,19 @@
+{
+  "sourceId": "ugo-yosan-kanbetsu-r4",
+  "files": [
+    {
+      "filename": "Ｒ4歳入予算額の前年度対比.pdf",
+      "sha256": "b7dcab2c292eae93569cd9641ad9b824e76c9f735aeab917ca92e884af9a5f6a",
+      "bytes": 72805,
+      "fetchedAt": "2026-12-10T11:46:19.162Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%EF%BC%B24%E4%BA%88%E7%AE%97/%EF%BC%B24%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf"
+    },
+    {
+      "filename": "Ｒ4歳出（目的別）予算額の前年度対比.pdf",
+      "sha256": "ffc30f0791ffeae01b8a87d183d7584c1029ba121d96e5030cbeaf459f8b347c",
+      "bytes": 61081,
+      "fetchedAt": "2026-12-10T11:46:19.525Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%EF%BC%B24%E4%BA%88%E7%AE%97/%EF%BC%B24%E6%AD%B3%E5%87%BA%EF%BC%88%E7%9B%AE%E7%9A%84%E5%88%A5%EF%BC%89%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf"
+    }
+  ]
+}
