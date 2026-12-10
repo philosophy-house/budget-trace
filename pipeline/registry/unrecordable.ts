@@ -5993,6 +5993,58 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-171",
   },
   // ---- 第153巡ここまで ----
+  // ---- 第160巡（2026-12-10・docs/data-sources.md §13-178） ----
+  {
+    // 湯浅町（303615）。町政情報 > 財政は「決算」「財政状況」だけ。財政事情（半期）は予算現額・収入済額、広報の当初予算報告は会計別総額の前年比と円グラフ（万円）。
+    //   ⚠ Wayback の全件検索はタイムアウトし、WARP は見ていない（過去に予算書を出していた時期が無いかは未確認。覆すならそこから）。
+    code: "303615", name: "湯浅町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・款別の予算資料がウェブに無い。広報の当初予算報告は前年度との比較が会計ごとの総額だけで、款別は当年度の金額（万円）と構成比だけ、歳入は区分をまとめてある。",
+    url: "https://www.town.yuasa.wakayama.jp/life/7/26/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-178",
+  },
+  {
+    // 市川町（兵庫県・284424）R8〜R6。予算書（01R8ippann.pdf ほか）は文字がアウトライン化（テキストも画像も0）。
+    //   概要説明書の款別比較表は普通会計（一般会計＋学校給食特別会計の純計）で、try-parse は Σ差0 で通ってしまう ⇒ 使わない。
+    code: "284424", name: "市川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["broken-text-layer", "format-mismatch"],
+    reason: "一般会計予算書の文字が図形として描かれていて、文字として読み取れない。文字の読める予算の概要説明書の款別の表は、一般会計ではなく普通会計（一般会計と学校給食特別会計の純計）のもの。",
+    url: "https://www.town.ichikawa.lg.jp/info/1434",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-178",
+  },
+  {
+    // 市川町（兵庫県・284424）R5・R4。予算書・概要説明書ともスキャン画像（Fuji Xerox DocuCentre）。
+    code: "284424", name: "市川町", dataset: "budget", fiscalYears: ["R5", "R4"],
+    categories: ["scanned-image"],
+    reason: "一般会計予算書と予算の概要説明書が紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.town.ichikawa.lg.jp/info/1434",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-178",
+  },
+  {
+    // 岩美町（313025）R5〜R2。「一般会計歳入歳出予算構成表」（1枚もの）は予算額と構成比だけ。
+    code: "313025", name: "岩美町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "款別の予算資料は予算額と構成比だけの構成表で、前年度当初の列が無い。予算書・事項別明細書はウェブに無い。",
+    url: "https://www.iwami.gr.jp/1223.htm",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-178",
+  },
+  {
+    // 岩美町（313025）R8〜R6。年度ページの構成表（/secure/12649/）が発行元で 404。Wayback は0件、WARP は館内限定。
+    code: "313025", name: "岩美町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["no-material"],
+    reason: "年度ページの予算資料が発行元で消えていて（404）、インターネットで見られる写しも無い（国立国会図書館の保存は館内限定）。",
+    url: "https://www.iwami.gr.jp/4403.htm",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-178",
+  },
+  {
+    // 新温泉町（285862）R5〜R3。R8・R7・R6・R2 は予算書の総括で収録済み。議会の修正可決で予算書は見え消し、概要の款別表は原案のまま。
+    code: "285862", name: "新温泉町", dataset: "budget", fiscalYears: ["R5", "R4", "R3"],
+    categories: ["parser-unsupported", "format-mismatch"],
+    reason: "当初予算が議会で修正可決された年度で、予算書は原案の数字に取消線を引いて修正後を重ねた見え消しになっている。同じ年度の予算概要の款別表は修正前の原案のまま。",
+    url: "https://www.town.shinonsen.hyogo.jp/p/list/C2605/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-178",
+  },
+  // ---- 第160巡ここまで ----
   // ==== 第162巡（2026-12-10・docs §13-180）====
   {
     // 上板町（364053）。総務課の記事一覧（p1〜p4）・カテゴリに当初予算の記事が無い（財政事情の公表・健全化判断比率・財政状況資料集・財務書類だけ）。
