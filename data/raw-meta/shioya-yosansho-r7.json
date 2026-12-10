@@ -1,0 +1,12 @@
+{
+  "sourceId": "shioya-yosansho-r7",
+  "files": [
+    {
+      "filename": "r7ippan.pdf",
+      "sha256": "8ac91d9e983a99d99b4141fb99259522889bc857d2b78f385500facd8c43b807",
+      "bytes": 1184230,
+      "fetchedAt": "2026-12-10T12:50:45.993Z",
+      "fetchedFrom": "https://www.town.shioya.tochigi.jp/div/kikaku/pdf/yosan/r7ippan.pdf"
+    }
+  ]
+}

@@ -5224,6 +5224,32 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `misato-kumamoto-yosansho-${fy}`, muniCode: "433489", muniName: "美里町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第173巡ここまで ----
+    // 第177巡（§13-195）。白川町（岐阜）は一般会計予算書の事項別明細書の総括。R6 以前はウェブに無い（unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `shirakawa-gifu-yosansho-${fy}`, muniCode: "215066", muniName: "白川町", prefName: "岐阜県", isPref: false,
+    })),
+    // 度会町は一般会計予算の事項別明細書の総括（R6・R2 は前年度が骨格予算＝prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `watarai-yosansho-${fy}`, muniCode: "244708", muniName: "度会町", prefName: "三重県", isPref: false,
+    })),
+    // 安堵町は R8〜R3 が予算書の総括、R2 は当初予算案の概要（予算書が文字化け）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `ando-yosansho-${fy}`, muniCode: "293458", muniName: "安堵町", prefName: "奈良県", isPref: false,
+    })),
+    { srcId: "ando-yosan-gaiyou-r2", muniCode: "293458", muniName: "安堵町", prefName: "奈良県", isPref: false },
+    // 井手町は予算書参考諸表の款別予算額（予算書本体は R7・R5 の総括がアウトライン化。R4 以前はウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `ide-yosan-sankoushohyou-${fy}`, muniCode: "263435", muniName: "井手町", prefName: "京都府", isPref: false,
+    })),
+    // 印南町（和歌山）は予算書の総括。R8〜R4 は総括の歳出ページがアウトライン化（unrecordable.ts）。
+    ...(["r3", "r2"] as const).map((fy) => ({
+      srcId: `inami-wakayama-yosansho-${fy}`, muniCode: "303909", muniName: "印南町", prefName: "和歌山県", isPref: false,
+    })),
+    // 大崎上島町は当初予算の概要（R6 は前年度が骨格予算＝prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `osakikamijima-yosan-gaiyou-${fy}`, muniCode: "344311", muniName: "大崎上島町", prefName: "広島県", isPref: false,
+    })),
+    // ---- 第177巡ここまで ----
     // 第183巡（§13-201）。一般会計当初予算。伊仙町は広報いせん6月号の款別表、和泊町は当初予算説明資料の別表1、ほかは予算書の総括。
     // 錦江町は R8〜R2 の予算書の総括。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
@@ -5975,6 +6001,27 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `yuza-gaiyou-${fy}`, muniCode: "064611", muniName: "遊佐町", prefName: "山形県", isPref: false,
     })),
     // ---- 第156巡ここまで ----
+    // 第165巡（§13-183）。一般会計当初予算。皆野町 R6〜R2・山北町 R8〜R4 はスキャン画像で収録しない。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `minano-yosansho-${fy}`, muniCode: "113620", muniName: "皆野町", prefName: "埼玉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ogano-yosansho-${fy}`, muniCode: "113654", muniName: "小鹿野町", prefName: "埼玉県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `minobu-yosansho-${fy}`, muniCode: "193658", muniName: "身延町", prefName: "山梨県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nakai-yosan-gaiyou-${fy}`, muniCode: "143618", muniName: "中井町", prefName: "神奈川県", isPref: false,
+    })),
+    ...(["r3", "r2"] as const).map((fy) => ({
+      srcId: `yamakita-yosansho-${fy}`, muniCode: "143642", muniName: "山北町", prefName: "神奈川県", isPref: false,
+    })),
+    // 塩谷町は R8・R7・R3（R6 は原本なし・R5・R4 はアウトライン化・R2 は未公開）
+    ...(["r8", "r7", "r3"] as const).map((fy) => ({
+      srcId: `shioya-yosansho-${fy}`, muniCode: "093840", muniName: "塩谷町", prefName: "栃木県", isPref: false,
+    })),
+    // ---- 第165巡ここまで ----
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,
