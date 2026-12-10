@@ -59671,6 +59671,156 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
     "target": "file"
   },
+  "/sources/hanawa-yosan-setsumei-r8/1773722168_doc_40_3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/data/doc/1773722168_doc_40_3.pdf",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/hanawa-yosan-setsumei-r7/1742368852_doc_40_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/data/doc/1742368852_doc_40_0.pdf",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/hanawa-yosan-setsumei-r6/1710475728_doc_40_3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/data/doc/1710475728_doc_40_3.pdf",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/hanawa-yosan-setsumei-r5/1678878067_doc_40_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/data/doc/1678878067_doc_40_1.pdf",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/hanawa-yosan-setsumei-r4/1652145240_doc_59_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/data/doc/1652145240_doc_59_1.pdf",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/goka-yosansho-r8/1772430653_doc_9_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/data/doc/1772430653_doc_9_0.pdf",
+    "license": "© GOKA TOWN.",
+    "target": "file"
+  },
+  "/sources/goka-yosansho-r7/1742358685_doc_9_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/data/doc/1742358685_doc_9_0.pdf",
+    "license": "© GOKA TOWN.",
+    "target": "file"
+  },
+  "/sources/goka-yosansho-r6/1710740443_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/data/doc/1710740443_doc_44_0.pdf",
+    "license": "© GOKA TOWN.",
+    "target": "file"
+  },
+  "/sources/goka-yosansho-r5/1678774445_doc_44_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/data/doc/1678774445_doc_44_1.pdf",
+    "license": "© GOKA TOWN.",
+    "target": "file"
+  },
+  "/sources/goka-yosansho-r4/1647234187_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/data/doc/1647234187_doc_44_0.pdf",
+    "license": "© GOKA TOWN.",
+    "target": "file"
+  },
+  "/sources/goka-yosansho-r3/1616028696_doc_45_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/data/doc/1616028696_doc_45_0.pdf",
+    "license": "© GOKA TOWN.",
+    "target": "file"
+  },
+  "/sources/goka-yosan-gaiyou-r2/1746752000_doc_9_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/data/doc/1746752000_doc_9_0.pdf",
+    "license": "© GOKA TOWN.",
+    "target": "file"
+  },
+  "/sources/kawachi-ibaraki-yosansho-r8/1773627961_doc_22_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1773627961_doc_22_0.pdf",
+    "license": "©KAWACHI TOWN.",
+    "target": "file"
+  },
+  "/sources/kawachi-ibaraki-yosansho-r7/1742282303_doc_22_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1742282303_doc_22_0.pdf",
+    "license": "©KAWACHI TOWN.",
+    "target": "file"
+  },
+  "/sources/kawachi-ibaraki-yosansho-r6/1710476107_doc_22_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1710476107_doc_22_0.pdf",
+    "license": "©KAWACHI TOWN.",
+    "target": "file"
+  },
+  "/sources/kawachi-ibaraki-yosansho-r5/1678945429_doc_22_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1678945429_doc_22_0.pdf",
+    "license": "©KAWACHI TOWN.",
+    "target": "file"
+  },
+  "/sources/kawachi-ibaraki-yosansho-r4/1647412703_doc_22_2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1647412703_doc_22_2.pdf",
+    "license": "©KAWACHI TOWN.",
+    "target": "file"
+  },
+  "/sources/kawachi-ibaraki-yosansho-r3/1615524172_doc_22_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1615524172_doc_22_0.pdf",
+    "license": "©KAWACHI TOWN.",
+    "target": "file"
+  },
+  "/sources/otaki-yosansho-r8/202602241347.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otaki.chiba.jp/material/files/group/6/202602241347.pdf",
+    "license": "大多喜町ホームページに掲載されている文章、画像等の著作権は、大多喜町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/otaki-yosansho-r7/2025031902.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otaki.chiba.jp/material/files/group/6/2025031902.pdf",
+    "license": "大多喜町ホームページに掲載されている文章、画像等の著作権は、大多喜町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/otaki-yosansho-r6/202403272.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otaki.chiba.jp/material/files/group/6/202403272.pdf",
+    "license": "大多喜町ホームページに掲載されている文章、画像等の著作権は、大多喜町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/otaki-yosansho-r5/20230315-135331.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otaki.chiba.jp/material/files/group/6/20230315-135331.pdf",
+    "license": "大多喜町ホームページに掲載されている文章、画像等の著作権は、大多喜町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/otaki-yosansho-r4/20220317-094007.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otaki.chiba.jp/material/files/group/6/20220317-094007.pdf",
+    "license": "大多喜町ホームページに掲載されている文章、画像等の著作権は、大多喜町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/otaki-yosansho-r3/20210318-090642.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otaki.chiba.jp/material/files/group/6/20210318-090642.pdf",
+    "license": "大多喜町ホームページに掲載されている文章、画像等の著作権は、大多喜町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/otaki-yosansho-r2/20200319-144231.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.otaki.chiba.jp/material/files/group/6/20200319-144231.pdf",
+    "license": "大多喜町ホームページに掲載されている文章、画像等の著作権は、大多喜町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
   "/sources/soeda-yosansho-r8/5051.pdf": {
     "mode": "origin",
     "href": "https://www.town.soeda.fukuoka.jp/uploaded/attachment/5051.pdf",
