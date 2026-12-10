@@ -56827,6 +56827,198 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
     "target": "page"
   },
+  "/sources/kin-yosansho-r8/r8toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kin.okinawa.jp/material/files/group/3/r8toushoyosan.pdf",
+    "license": "Copyright (c) 2022 Kin Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kin-yosansho-r7/r7toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kin.okinawa.jp/material/files/group/3/r7toushoyosan.pdf",
+    "license": "Copyright (c) 2022 Kin Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kin-yosansho-r6/R6ippankaikeitousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kin.okinawa.jp/material/files/group/3/R6ippankaikeitousyoyosan.pdf",
+    "license": "Copyright (c) 2022 Kin Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kin-yosansho-r5/R5kincho-ippankaikei-tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kin.okinawa.jp/material/files/group/3/R5kincho-ippankaikei-tousyoyosan.pdf",
+    "license": "Copyright (c) 2022 Kin Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kin-yosansho-r4/R4tousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kin.okinawa.jp/material/files/group/3/R4tousyoyosann.pdf",
+    "license": "Copyright (c) 2022 Kin Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kin-yosansho-r2/R2kinchotousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kin.okinawa.jp/material/files/group/3/R2kinchotousyoyosan.pdf",
+    "license": "Copyright (c) 2022 Kin Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/yamato-kumamoto-yosansho-r8/3_4673_28432_up_4tr0md35.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/kiji0034673/3_4673_28432_up_4tr0md35.pdf",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/yamato-kumamoto-yosansho-r7/3_4673_23535_up_2cxx46xl.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/kiji0034673/3_4673_23535_up_2cxx46xl.pdf",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/yamato-kumamoto-yosansho-r6/3_4673_18369_up_j33v6c72.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/kiji0034673/3_4673_18369_up_j33v6c72.pdf",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/yamato-kumamoto-yosansho-r5/3_4673_14436_up_6q7nrepe.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/kiji0034673/3_4673_14436_up_6q7nrepe.pdf",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/yamato-kumamoto-yosansho-r4/3_4673_10406_up_z4nv2yno.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/kiji0034673/3_4673_10406_up_z4nv2yno.pdf",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/yamato-kumamoto-yosansho-r3/3_4673_6038_up_jqbuzxg7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/kiji0034673/3_4673_6038_up_jqbuzxg7.pdf",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/yamato-kumamoto-yosansho-r2/3_4673_2624_up_x7rmqhrc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/kiji0034673/3_4673_2624_up_x7rmqhrc.pdf",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/yakushima-jigyou-keikaku-r8/R08_jigyoukeikakusyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakushima.kagoshima.jp/gyosei/zaiseijokyo/2/3/3286.html",
+    "license": "屋久島町ホームページ上において提供している情報（文書や画像等の各ファイル及びその内容）などの全てのコンテンツデータについては、「私的使用のための複製」や「引用」といった、著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/yakushima-jigyou-keikaku-r6/1b4a5f38a427dee62239ab04770c4311.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakushima.kagoshima.jp/gyosei/zaiseijokyo/2/3/2020.html",
+    "license": "屋久島町ホームページ上において提供している情報（文書や画像等の各ファイル及びその内容）などの全てのコンテンツデータについては、「私的使用のための複製」や「引用」といった、著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/yakushima-jigyou-keikaku-r5/9b3b75c54022d02225577d85edf91323.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakushima.kagoshima.jp/gyosei/zaiseijokyo/2/3/2019.html",
+    "license": "屋久島町ホームページ上において提供している情報（文書や画像等の各ファイル及びその内容）などの全てのコンテンツデータについては、「私的使用のための複製」や「引用」といった、著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/yakushima-jigyou-keikaku-r4/6c86fe08e36ea4b368bd4f6a4c71d21b.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakushima.kagoshima.jp/gyosei/zaiseijokyo/2/3/2018.html",
+    "license": "屋久島町ホームページ上において提供している情報（文書や画像等の各ファイル及びその内容）などの全てのコンテンツデータについては、「私的使用のための複製」や「引用」といった、著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/yakushima-yosansho-r3/8194fd08115ab61c4780b4236a4c34ec.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakushima.kagoshima.jp/gyosei/zaiseijokyo/2/3/2017.html",
+    "license": "屋久島町ホームページ上において提供している情報（文書や画像等の各ファイル及びその内容）などの全てのコンテンツデータについては、「私的使用のための複製」や「引用」といった、著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/yakushima-yosansho-r2/356f9880380025132498dec1281ed90d.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakushima.kagoshima.jp/gyosei/zaiseijokyo/2/3/2016.html",
+    "license": "屋久島町ホームページ上において提供している情報（文書や画像等の各ファイル及びその内容）などの全てのコンテンツデータについては、「私的使用のための複製」や「引用」といった、著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/osaki-kagoshima-yosansho-r8/r8_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kagoshima-osaki.lg.jp/so_zaisei/documents/r8_tousyo.pdf",
+    "license": "本町サイトに掲載している情報（文章、写真、イラストなど）は著作権の対象となっており、著作権により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/osaki-kagoshima-yosansho-r7/r7_tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kagoshima-osaki.lg.jp/so_zaisei/documents/r7_tousyo.pdf",
+    "license": "本町サイトに掲載している情報（文章、写真、イラストなど）は著作権の対象となっており、著作権により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/osaki-kagoshima-yosansho-r6/r6_tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kagoshima-osaki.lg.jp/so_zaisei/documents/r6_tousyoyosan.pdf",
+    "license": "本町サイトに掲載している情報（文章、写真、イラストなど）は著作権の対象となっており、著作権により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/onna-yosansho-r8/0bfb2ef7-f9a0-4c86-a6ba-42c18ec89eb2.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.onna.okinawa.jp/politics/finance/1484740191/",
+    "license": "当サイトの文書や画像などのファイル、デザイン、及びその内容に関する諸権利は、原則として恩納村に帰属します。当サイトの文書や画像などのファイル、デザイン、及びその内容の無断転用、転載は原則として禁止します。",
+    "target": "page"
+  },
+  "/sources/onna-yosansho-r6/R6tousyoyosan_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.onna.okinawa.jp/politics/finance/1484740191/",
+    "license": "当サイトの文書や画像などのファイル、デザイン、及びその内容に関する諸権利は、原則として恩納村に帰属します。当サイトの文書や画像などのファイル、デザイン、及びその内容の無断転用、転載は原則として禁止します。",
+    "target": "page"
+  },
+  "/sources/onna-yosansho-r5/yosan_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.onna.okinawa.jp/politics/finance/1484740191/",
+    "license": "当サイトの文書や画像などのファイル、デザイン、及びその内容に関する諸権利は、原則として恩納村に帰属します。当サイトの文書や画像などのファイル、デザイン、及びその内容の無断転用、転載は原則として禁止します。",
+    "target": "page"
+  },
+  "/sources/onna-yosansho-r4/R4_yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.onna.okinawa.jp/politics/finance/1484740191/",
+    "license": "当サイトの文書や画像などのファイル、デザイン、及びその内容に関する諸権利は、原則として恩納村に帰属します。当サイトの文書や画像などのファイル、デザイン、及びその内容の無断転用、転載は原則として禁止します。",
+    "target": "page"
+  },
+  "/sources/onna-yosansho-r3/R3tousyo_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.onna.okinawa.jp/politics/finance/1484740191/",
+    "license": "当サイトの文書や画像などのファイル、デザイン、及びその内容に関する諸権利は、原則として恩納村に帰属します。当サイトの文書や画像などのファイル、デザイン、及びその内容の無断転用、転載は原則として禁止します。",
+    "target": "page"
+  },
+  "/sources/onna-yosansho-r2/reiwa2yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.onna.okinawa.jp/politics/finance/1484740191/",
+    "license": "当サイトの文書や画像などのファイル、デザイン、及びその内容に関する諸権利は、原則として恩納村に帰属します。当サイトの文書や画像などのファイル、デザイン、及びその内容の無断転用、転載は原則として禁止します。",
+    "target": "page"
+  },
+  "/sources/kumamoto-kashima-yosansho-r6/kashima_kumamoto_yosansho_R6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-kashima.lg.jp/dl?q=27883_filelib_aaf4fdbbaf4ed173fd608f3c882744ce.pdf",
+    "license": "Copyright © 2016 KASHIMA TOWN All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kumamoto-kashima-yosansho-r5/kashima_kumamoto_yosansho_R5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-kashima.lg.jp/dl?q=22679_filelib_38ccaf57d035ba448328961652e58f6e.pdf",
+    "license": "Copyright © 2016 KASHIMA TOWN All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kumamoto-kashima-yosansho-r4/kashima_kumamoto_yosansho_R4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-kashima.lg.jp/dl?q=20967_filelib_83e8dc64c940c4ca11edc5114cf7f56a.pdf",
+    "license": "Copyright © 2016 KASHIMA TOWN All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kumamoto-kashima-yosansho-r2/kashima_kumamoto_yosansho_R2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-kashima.lg.jp/dl?q=7367_filelib_157695b71102660cdfc9ad8fb9bf9bbc.pdf",
+    "license": "Copyright © 2016 KASHIMA TOWN All rights reserved.",
+    "target": "file"
+  },
   "/sources/katsuura-chiba-yosansho-r8/4945_23959_misc.pdf": {
     "mode": "origin",
     "href": "https://www.city.katsuura.lg.jp/uploaded/life/4945_23959_misc.pdf",
