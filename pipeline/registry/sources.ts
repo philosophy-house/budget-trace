@@ -70982,6 +70982,37 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
 
+  // 忠岡町（大阪府泉北郡・団体コード273414）。一般会計予算書の「歳入歳出予算事項別明細書 １ 総括」R8〜R5。千円（歳入は全角数字）。
+  //   歳入は2ページにまたがる（款1〜15 と 款16〜21＋歳入合計）⇒ revenuePages。歳出は1ページで財源内訳の列つき。
+  //   見出しは半角括弧の「(歳    入)」（原典どおり）。物理ページ: R8・R7 は 14〜15/16、R6 は 19〜20/21（印字14・+5）、R5 は 20〜21/22（+6）。
+  //   現行サイトの予算書は R8〜R5 だけ。R4・R3 は Wayback に旧サイトの「当初予算の概要」があるが、款別表が会計別・性質別の表と同じページの下にあり
+  //   パーサが見出しより前の表を読む ⇒ unrecordable（parser-unsupported）。R2 は単独の資料が見つからない（no-material）。
+  // 前年度列は当初（R8↔R7・R7↔R6・R6↔R5 で款別33行が全件一致）。「骨格」は0件。町長選は2024年10月と2025年5月で、R7 当初（2025年3月議決）は選挙前に現職が編成、
+  //   R8 の前年度列は R7 当初と一致（肉付け後ではない）。
+  // ライセンス: 「忠岡町ホームページについて」（/about_tadaoka.html・確認日 2026-12-10）＝「許可なく使用（複製、引用…）することはできません」で要許可。
+  //   リンク「原則として自由です。事前の連絡も必要ありません。」（トップページ以外の URL が変わり得るという注意だけ）⇒ `noDeepLink` は立てない。
+  ...([
+    ["R8", "r8i", "5742", 14],
+    ["R7", "r7i", "4930", 14],
+    ["R6", "R6ippan", "4324", 19],
+    ["R5", "r5i", "3432", 20],
+  ] as const).map(([fy, file, page, p]) => ({
+    id: `tadaoka-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 忠岡町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "忠岡町",
+    url: `https://www.town.tadaoka.osaka.jp/material/files/group/6/${file}.pdf`,
+    landingPage: `https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/yosann/yosannsyo/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "忠岡町（一般会計・団体コード273414）",
+    license: "法律上の「私的利用」、その他法律によって認められる範囲を超えて、本ホームページに掲載されているコンテンツの全部または一部を許可なく使用（複製、引用、改変、掲示、送信、頒布、販売等を含む）することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: p, to: p + 1 }, expenditurePage: p + 2,
+      revenueHeading: "(歳入)", expenditureHeading: "(歳出)",
+    },
+  } satisfies SourceEntry)),
+
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

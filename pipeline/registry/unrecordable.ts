@@ -5452,4 +5452,22 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.oyodo.lg.jp/category/4-5-1-0-0-0-0-0-0-0.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-164",
   },
+  {
+    // 忠岡町（273414）R4・R3。R8〜R5 は予算書の総括で収録済み。現行サイトの予算書は R8〜R5 だけ。R4・R3 は Wayback に旧サイトの「当初予算の概要」
+    //   （?attachment_id=47515・40612）があり款別＋前年度もあるが、款別表が会計別・性質別の表と同じページの下にあり、kofu-yosansho は見出しより前の表を読む（Σ で止まる）。
+    code: "273414", name: "忠岡町", dataset: "budget", fiscalYears: ["R4", "R3"],
+    categories: ["parser-unsupported"],
+    reason: "この年度の款別の表は、町の旧サイトの予算の概要に別の表と同じページで載っていて、こちらの抽出処理が対応していない。",
+    url: "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/yosann/yosannsyo/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-164",
+  },
+  {
+    // 忠岡町（273414）R2。予算書は現行サイトに無く（推測したファイル名は 404）、旧サイトの財政課ページの捕捉に2020年のものが無い。WARP は館内限定。
+    //   R2 当初の款別は R3 概要の前年度列にだけ残る。
+    code: "273414", name: "忠岡町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算の資料は、町のウェブサイトにもインターネットアーカイブにも見当たらない。",
+    url: "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/yosann/yosannsyo/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-164",
+  },
 ];

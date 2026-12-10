@@ -5213,6 +5213,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kamitonda-yosansho-${fy}`, muniCode: "304042", muniName: "上富田町", prefName: "和歌山県", isPref: false,
     })),
+    // 忠岡町は予算書の総括（R8〜R5 の4年度。R4 以前は現行サイトに無い）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `tadaoka-yosansho-${fy}`, muniCode: "273414", muniName: "忠岡町", prefName: "大阪府", isPref: false,
+    })),
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,

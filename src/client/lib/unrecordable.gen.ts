@@ -1946,6 +1946,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "273414": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度・令和3年度",
+        "reason": "この年度の款別の表は、町の旧サイトの予算の概要に別の表と同じページで載っていて、こちらの抽出処理が対応していない。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の当初予算の資料は、町のウェブサイトにもインターネットアーカイブにも見当たらない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "280003": {
     "budget": [
       {

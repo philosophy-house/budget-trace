@@ -1054,6 +1054,7 @@ const MUNI_SLUGS: Record<string, string> = {
   // 第146巡（2026-12-10・docs/data-sources.md §13-164）
   "242110": "toba",
   "242098": "owase",
+  "273414": "tadaoka",
   "262056": "miyazu",
   "243442": "kawagoe-cho", // ⚠ 埼玉県川越市 112011 が "kawagoe"
   "304042": "kamitonda",

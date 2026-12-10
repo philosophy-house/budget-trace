@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 977,
+  "budgetCount": 978,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6784,
-  "fileCount": 9494,
+  "sourceCount": 6788,
+  "fileCount": 9498,
   "archivedCount": 5220,
   "licenseOpen": 151,
-  "licensePermission": 6536,
+  "licensePermission": 6540,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4861,6 +4861,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "愛荘町",
       "code": "254258",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "忠岡町",
+      "code": "273414",
       "years": 4,
       "range": "R5〜R8（4年度）"
     },
