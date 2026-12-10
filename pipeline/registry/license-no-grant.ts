@@ -309,6 +309,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "白馬村", license: "2018 © Hakuba village." },
   { who: "川辺町", license: "Copyright © KAWABE TOWN All Rights Reserved." },
   { who: "輪之内町", license: "© 2020 WANOUCHI TOWN. ALL RIGHTS RESERVED." },
+  // 第164巡（2026-12-10・docs/data-sources.md §13-182）: 村田町は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  //   （オープンデータ規約の CC BY は「オープンデータライブラリ」掲載分に限ると規約自身が明記し、予算・財政は0件）
+  { who: "村田町", license: "© Murata Town. All Rights Reserved." },
   // 第167巡（2026-12-10・docs/data-sources.md §13-185）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   { who: "神河町", license: "Copyright(C) Kamikawa Town. All Rights Reserved." },
   { who: "香春町", license: "Copyright © Kawara Town. All Rights Reserved." },

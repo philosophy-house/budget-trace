@@ -989,6 +989,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "343692": "kitahiroshima-hiroshima", // 北海道北広島市が kitahiroshima
   "074667": "yabuki",
   "016373": "memuro",
+  // 第164巡（2026-12-10・§13-182）
+  "043222": "murata", // 宮城県村田町
+  "014591": "biei",
+  "075221": "ono-fukushima", // ⚠ 兵庫県小野市 282189 が "ono-hyogo"
+  "023876": "nakadomari",
+  // 第164巡ここまで
   // 第161巡（2026-12-10・§13-179）
   "334235": "hayashima",
   "336661": "misaki-okayama", // ⚠ 大阪府岬町 273660 が "misaki"

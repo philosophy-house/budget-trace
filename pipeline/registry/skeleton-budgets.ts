@@ -627,6 +627,8 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "204820", name: "松川村", fy: "R2", evidence: "「令和8年度当初予算の概要」（/assets/images/content/content_20260213_113333.pdf）p.1 の注記「令和2年度、令和6年度は骨格予算」・長野県「令和２年度市町村当初予算の概要」（200430pres_r2tousyoyosan.pdf）の骨格予算の7市町村に松川村（2026-12-10 に照合）。松川村の R2 は未収録", ref: "docs/data-sources.md §13-184" },
   { code: "184811", name: "高浜町", fy: "R6", evidence: "福井県「令和６年度市町普通会計当初予算の概要」（/doc/sityousinkou/r6zaiseiyouran_d/fil/10-00R6.pdf）「首長選挙のため骨格予算を編成した高浜町を除いた 16 市町の比較」（2026-12-10 に pdftotext で照合）。高浜町の R6 は未収録（画像 PDF・unrecordable.ts）", ref: "docs/data-sources.md §13-184" },
   { code: "184811", name: "高浜町", fy: "R2", evidence: "福井県「市町普通会計当初予算の概要」（/doc/sityousinkou/r2zaiseiyouran_d/fil/10.pdf）「令和 2 年度当初予算において骨格予算を編成した高浜町については、令和2 年度の肉付け後の予算額を用いています。」（2026-12-10 に pdftotext で照合）。高浜町の R2 は未収録（画像 PDF・unrecordable.ts）", ref: "docs/data-sources.md §13-184" },
+  // 第164巡（2026-12-10・docs/data-sources.md §13-182）
+  { code: "014591", name: "美瑛町", fy: "R5", evidence: "「令和５年度予算編成及び各会計予算説明書」（/files/00000000/00000062/r5_yosansetsumeisyo.pdf）物理 p.3「本年４月は、統一地方選挙の年に当たり、町長並びに町議会議員の改選期となりますので、今定例会に提出した予算案は骨格予算で編成することとし、経常的経費あるいは継続的な施策事業を中心に盛り込み」・財政ページの見出し「令和５年度（骨格予算）」（2026-12-10 に偵察が発行元から取得して pdftotext で照合）。R6 の前年度列はこの骨格の当初額", ref: "docs/data-sources.md §13-182" },
   // 第167巡（2026-12-10・docs/data-sources.md §13-185）
   { code: "384887", name: "鬼北町", fy: "R7", evidence: "「令和7年度当初予算資料」（/uploaded/life/30237_58432_misc.pdf）p.1「今回計上した当初予算は、4月13日に町長選挙を控えているため、人件費・扶助費・公債費などの義務的経費及び毎年度継続的に発生する経常的な経費、補助採択予定の補助事業に係る経費、並びに年度当初に措置する必要がある経費などを基本として編成した「骨格予算」としています。」（2026-12-10 に偵察が発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-185" },
   // 第169巡（2026-12-10・docs/data-sources.md §13-187）
