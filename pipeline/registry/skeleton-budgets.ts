@@ -557,4 +557,9 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第138巡（2026-12-09・docs/data-sources.md §13-156）
   { code: "343692", name: "北広島町", fy: "R7", evidence: "町の当初予算の概要（/uploaded/attachment/24774.pdf）物理 p.2「令和７年度当初予算（骨格）編成方針」", ref: "docs/data-sources.md §13-156" },
   { code: "343692", name: "北広島町", fy: "R3", evidence: "町の当初予算の概要（/uploaded/attachment/14170.pdf）「必要最小限度の経費を中心とした骨格予算を編成しました。」", ref: "docs/data-sources.md §13-156" },
+  // 第146巡（2026-12-10・docs/data-sources.md §13-164）
+  { code: "242098", name: "尾鷲市", fy: "R7", evidence: "三重県「県内市町の令和７年度普通会計当初予算の概要について」（/SHICHOS/HP/m0010800059.htm）「首長選挙の関係で、骨格予算を編成した尾鷲市、鳥羽市、木曽岬町、大紀町を除いた25市町での当初予算」・市の令和7年度所信表明（/cmsfiles/contents/0000023/23111/R7-1syoshin.pdf）「市長の改選を控えた骨格予算ではありますが」（2026-12-10 に取得して照合）", ref: "docs/data-sources.md §13-164" },
+  { code: "242098", name: "尾鷲市", fy: "R3", evidence: "三重県「県内市町の令和３年度普通会計当初予算の概要について」（/SHICHOS/HP/000202328_00004.htm）「首長選挙の関係で、骨格予算を編成した尾鷲市、鳥羽市、木曽岬町、大紀町を除いた25市町での当初予算総額は」・市の令和3年度所信表明（/cmsfiles/contents/0000018/18195/R3_01.pdf）「市長の改選期であることから骨格予算としているものの」（2026-12-10 に取得して照合）", ref: "docs/data-sources.md §13-164" },
+  { code: "242110", name: "鳥羽市", fy: "R7", evidence: "市の「令和7年度当初予算説明資料（概要）」（/material/files/group/4/R7gaiyou2.pdf）p.5「市長選挙が４月に行われる予定であることから、一般会計においては骨格予算を編成しました。」・令和8年度の同資料 p.5「※令和７年度予算は骨格予算として編成したため、前年度比較は６月補正（第２号）後の予算と比較しています。」・三重県「県内市町の令和７年度普通会計当初予算の概要について」（2026-12-10 に取得して pdftotext で照合）", ref: "docs/data-sources.md §13-164" },
+  { code: "242110", name: "鳥羽市", fy: "R3", evidence: "市の「令和3年度当初予算説明資料（概要）」（WARP・/material/files/group/4/R3gaiyou.pdf）p.5「市長の任期満了による市長選挙が行われることから骨格予算として編成し」・令和4年度の同資料 p.5「※令和３年度は骨格予算として編成したため、前年度比較は６月補正（第３号）後の予算と比較しています。」（2026-12-10 に取得して pdftotext で照合）", ref: "docs/data-sources.md §13-164" },
 ];
