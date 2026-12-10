@@ -5758,6 +5758,19 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `yuza-gaiyou-${fy}`, muniCode: "064611", muniName: "遊佐町", prefName: "山形県", isPref: false,
     })),
     // ---- 第156巡ここまで ----
+    // 第180巡（§13-198）。一般会計当初予算。真室川町は当初予算概要説明書、飯豊町は当初予算概要（内示資料）の総括表。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `mamurogawa-yosan-gaiyo-${fy}`, muniCode: "063649", muniName: "真室川町", prefName: "山形県", isPref: false,
+    })),
+    // 飯豊町 R8 は3月定例会で否決後、臨時会で修正可決した当初予算
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `iide-tosho-gaiyou-${fy}`, muniCode: "064033", muniName: "飯豊町", prefName: "山形県", isPref: false,
+    })),
+    // 下仁田町は予算書の総括。R5（Type3 の化け）・R2（赤字修正の二重レイヤ）は unrecordable.ts
+    ...(["r8", "r7", "r6", "r4", "r3"] as const).map((fy) => ({
+      srcId: `shimonita-yosansho-${fy}`, muniCode: "103829", muniName: "下仁田町", prefName: "群馬県", isPref: false,
+    })),
+    // ---- 第180巡ここまで ----
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,

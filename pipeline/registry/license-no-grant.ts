@@ -334,4 +334,6 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "丸森町", license: "このホームページに掲載されているコンテンツ等の著作権は、原則として丸森町または現権利者に帰属しています。" },
   //   一戸町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   { who: "一戸町", license: "Copyright (c) 2020 Ichinohe town. All Rights Reserved." },
+  // 第180巡（2026-12-10・docs/data-sources.md §13-198）: 真室川町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "真室川町", license: "Copyright (c) 2024 Mamurogawa town. All Rights Reserved." },
 ];
