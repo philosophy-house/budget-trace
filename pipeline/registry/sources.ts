@@ -78919,6 +78919,116 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第159巡ここまで ----
+  // ---- 第180巡（2026-12-10・docs/data-sources.md §13-198） ----
+  // 真室川町（山形県最上郡・団体コード 063649 ＝ 総務省 R6.json から実引き）。「当初予算概要説明書」p.7「歳入 款別」・p.9「歳出 款別」（千円）。
+  //   列は [前年度, 当年度, 比較増減, 増減率, 構成比] の逆順 ⇒ prevColumnFirst。合計行は歳入・歳出とも「合計」。物理 p.7・p.9 は R8〜R2 で同じ。
+  //   歳入の町税の下に「うち個人町民税現年分」などの内訳行がある（款に数えない）。p.9 は款別の下に性質別の表が続く（最初の「合計」で止まる）。
+  //   前年度列は当初（R8↔R7〜R3↔R2 の6組で全35款一致・偵察の実測）。「骨格」「肉付」は7年度とも0件（町長選は11月）。
+  //   R3 の資料ページは表題が「【重複】令和3年度当初予算概要説明書」だが、R3 の資料ページはこれ1つだけで、中身は R3（表紙で確認）。
+  // ライセンス: 現行サイトはフッター「Copyright (c) 2024 Mamurogawa town. All Rights Reserved.」だけで、著作権・利用条件・リンクのページは
+  //   サイト内に無い（確認日 2026-12-10）。オープンデータのページも無い ⇒ license-no-grant.ts で要許可。リンクの条項が無い ⇒ `noDeepLink` なし。
+  ...([
+    ["R8", "R8yosangaiyo.pdf", "17_3/5341"],
+    ["R7", "R7yosangaiyo.pdf", "17_2/4504"],
+    ["R6", "R06outline.pdf", "17_1/3121"],
+    ["R5", "5.pdf", "17/1882"],
+    ["R4", "1_61639280.pdf", "16/1993"],
+    ["R3", "3.pdf", "15/2038"],
+    ["R2", "R2yosangaiyou.pdf", "14/2109"],
+  ] as const).map(([fy, file, page]) => ({
+    id: `mamurogawa-yosan-gaiyo-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 真室川町当初予算概要説明書（一般会計 歳入・歳出 款別）`,
+    publisher: "真室川町",
+    url: `https://www.town.mamurogawa.yamagata.jp/material/files/group/2/${file}`,
+    landingPage: `https://www.town.mamurogawa.yamagata.jp/chosei/zaisei/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "真室川町（一般会計・団体コード063649）",
+    license: "Copyright (c) 2024 Mamurogawa town. All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 7, expenditurePage: 9,
+      revenueHeading: "歳入 款別", expenditureHeading: "歳出 款別",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      prevColumnFirst: true,
+    },
+  } satisfies SourceEntry)),
+  // 飯豊町（山形県西置賜郡・団体コード 064033 ＝ 総務省 R6.json から実引き）。予算のページ（/iidemachiwoshiru/machinozaisei/ → 年度ページ）の
+  //   「令和N年度 当初予算（案）概要（内示資料）」。物理 p.7「一般会計予算総括表 １．歳 入」、p.8〜9「２．歳 出」（2ページにまたがる）。千円。歳入21款・歳出13款。
+  //   ⚠ textSource "raw": -layout では左余白の印字ノンブル（「-3-」「-5-」）が款の行頭に付き、R8 歳入の款11、R5 歳出の款10 などが落ちる（Σ が割れて大声で落ちる側）。
+  //   ⚠ 歳出の p.9 冒頭で、右欄（本年度予算の主な事業）の続きが款の行として読まれる年度がある:
+  //     R4 は p.8 末のノンブル「4」が単独行として残り、次の事業行が款4 になる ⇒ "^4$"。
+  //     R3・R2 は p.9 に「6 農林水産業費 農家レストラン運営事業 …」と款名が繰り返し印字されている ⇒ 「^6農林水産業費農家レストラン運営事業」。
+  //   前年度列は当初（R8↔R7〜R3↔R2 の6組で全34款一致）。R2 の歳入に廃止款「自動車取得税交付金」（前年度 9,000）。
+  //   ⚠ R8 は3月定例会で否決され、修正のうえ再提出して 3/23 の臨時会で可決（町長メッセージ /001/HPgenan.pdf・/001/R8seiritsu.pdf）。
+  //     掲載の概要は可決後の額（7,992,524。表紙は「（案）（内示資料）」のまま）で、施政方針の 8,132,000 は否決された原案。山形県の市町村当初予算額調も 7,993 百万円。
+  //     ⇒ R9 を足すときは、前年度列が 7,992,524 かを確かめる。
+  //   「骨格」「肉付」は0件。町長選は10月。R8 の拡張子は原典のまま「.pdf.pdf」。
+  // ライセンス: 「著作権」（/chosakuken/index.html・確認日 2026-12-10）＝`無断`・「許可なく…禁止」で要許可。オープンデータのページは無い。
+  //   リンク（/link/index.html）「原則フリー」＋「フレーム内で表示することはご遠慮ください」＝§11e 第3群 ⇒ `noDeepLink` なし。
+  ...([
+    ["R8", "R8tousyogaiyou.pdf.pdf", "R08yosan_shiseihoushin", {}],
+    ["R7", "R7tousyogaiyou.pdf", "R07yosan_shiseihoushin", {}],
+    ["R6", "R6tousyogaiyou.pdf", "R06yosan_shiseihoushin", {}],
+    ["R5", "R5tousyogaiyou.pdf", "R5yosan_siseihoushin_00", {}],
+    ["R4", "R4yosanzenkaikei.pdf", "R4yosan_siseihoushin", { expenditureHeaderExtra: "^4$" }],
+    ["R3", "r3toshoyosangaiyover3.pdf", "R3yosan-siseihoushin", { expenditureHeaderExtra: "^6農林水産業費農家レストラン運営事業" }],
+    ["R2", "R02_yosannaiji.pdf", "R2yosan_siseihoushin", { expenditureHeaderExtra: "^6農林水産業費農家レストラン運営事業" }],
+  ] as const).map(([fy, file, landing, extra]) => ({
+    id: `iide-tosho-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 飯豊町当初予算概要（一般会計予算総括表）`,
+    publisher: "飯豊町",
+    url: `https://www.town.iide.yamagata.jp/013/${file}`,
+    landingPage: `https://www.town.iide.yamagata.jp/013/${landing}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "飯豊町（一般会計・団体コード064033）",
+    license: "飯豊町ホームページに掲載されている個々の情報(文章、写真、イラストなど)は、原則として飯豊町に帰属し、著作権の対象となっています。(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、飯豊町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 7, expenditurePages: { from: 8, to: 9 },
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      textSource: "raw" as const,
+      ...extra,
+      ...(fy === "R8" ? { prevNote: "本年度（令和8年度）の一般会計当初予算は、3月定例会で原案が否決され、一部を修正して再度提出した予算が3月23日の臨時会で可決されて成立しています（3月23日の町長メッセージ「町民の皆様へ」）。ここでの本年度額は、その可決された予算の額です（資料の表紙は「（案）（内示資料）」のままです）。" } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 下仁田町（群馬県甘楽郡・団体コード 103829 ＝ 総務省 R6.json から実引き）。当初予算書（/soumu/m03/m11/m01/20211025151503.html・R8〜R2）の
+  //   「歳入歳出予算事項別明細書 １総括」（千円）。見出しは半角括弧の「(歳 入)」「(歳 出)」、合計行は「歳 入 合 計」「歳 出 合 計」。歳入22款・歳出14款。
+  //   ⚠ HeaderExtra は両側とも必須 — 無いと款1 が「歳入歳出予算事項別明細書総括町税」「一般財源国県支出金地方債その他議会費」になり Σ差0 のまま通る（偵察の実測）。
+  //   R8・R7 は歳入の款21・22 と歳入合計が歳出と同じページに来る ⇒ samePage "byHeading"（歳入・歳出とも locator はページ範囲の先頭＝総括表の歳入のページになる。R8 の歳出の表は p.9、R7 は p.10）。
+  //   前年度列は当初（R4→R3・R7→R6・R8→R7 で全36款一致。R3 の前年度列は R2 の原案一部修正後の可決額 5,176,000）。「骨格」「肉付」は0件。
+  //   R5 は予算書が Type3 フォントで化け（decodeGarble でも見出しが出ない）、代わりの「一般会計予算の概要」は前年度列の国庫支出金・県支出金が R4 当初と ±150 ずれる ⇒ 入れない。
+  //   R2 は執行側の原案一部修正（5,178,000→5,176,000・R2.3.18 可決）が赤字と取消線で重ね書きされ、テキスト層に両方の数字が入る ⇒ 入れない（unrecordable.ts）。
+  //   過年度の相対パス `../../../content/` は /soumu/content/ に解決される。
+  // ライセンス: 「下仁田町ホームページに関するガイドライン」（/02.html・確認日 2026-12-10）＝`無断` で要許可。オープンデータのページは無い。
+  //   リンクは「当サイトのトップページへのリンクを設定してください。ページ内の個々のコンテンツへの直接リンクなどはご遠慮ください。」＝§11e 第2群 ⇒ `noDeepLink`。
+  ...([
+    ["R8", "soumu/m03/m11/m01/01_R08_ippan.pdf", { revenuePages: { from: 8, to: 9 }, expenditurePages: { from: 8, to: 9 }, samePage: "byHeading" as const }],
+    ["R7", "soumu/m03/m11/m01/01_R07_ippan.pdf", { revenuePages: { from: 9, to: 10 }, expenditurePages: { from: 9, to: 10 }, samePage: "byHeading" as const }],
+    ["R6", "soumu/content/R06_01_ippan.pdf", { revenuePages: { from: 8, to: 9 }, expenditurePage: 10 }],
+    ["R4", "soumu/content/R04_01_ippan.pdf", { revenuePages: { from: 8, to: 9 }, expenditurePage: 10 }],
+    ["R3", "soumu/content/R03_01_ippan.pdf", { revenuePages: { from: 8, to: 9 }, expenditurePage: 10 }],
+  ] as const).map(([fy, path, pages]) => ({
+    id: `shimonita-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 下仁田町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "下仁田町",
+    url: `https://www.town.shimonita.lg.jp/${path}`,
+    landingPage: "https://www.town.shimonita.lg.jp/soumu/m03/m11/m01/20211025151503.html",
+    noDeepLink: true,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "下仁田町（一般会計・団体コード103829）",
+    license: "下仁田町ホームページに掲載されている個々の情報（文字、写真、イラストなど）の著作権は、原則として下仁田町にあります（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、著作権法上認められている場合を除き、当サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売等を行うことは禁止します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      ...pages,
+      revenueHeading: "(歳入)", expenditureHeading: "(歳出)",
+      revenueHeaderExtra: "明細書|総括",
+      expenditureHeaderExtra: "一般財源|国県支出金",
+    },
+  } satisfies SourceEntry)),
+  // ---- 第180巡ここまで（この巡の団体はこの行の直前に足す） ----
   // ==== 第177巡（2026-12-10・docs/data-sources.md §13-195）====
   // 白川町（岐阜県加茂郡・団体コード215066 ＝ 総務省 R6.json から実引き。大野郡白川村とは別団体）。
   //   一般会計予算書（予算書及び説明書・全会計合本）の「歳入歳出予算事項別明細書 １ 総括」（千円・本年度／前年度／比較）。
