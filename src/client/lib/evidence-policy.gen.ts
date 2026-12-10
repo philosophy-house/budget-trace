@@ -60469,6 +60469,180 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (C) ONJUKU All Rights Reserved",
     "target": "file"
   },
+  "/sources/kawazu-tousho-yosan-gaiyousho-r8/R8tousyoyosangaiyousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawazu.shizuoka.jp/gyousei/zaisei-kyuyo/",
+    "license": "「河津町ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、一部の画像などの著作権は原著作者が所有しています。「私的使用のための複製」や「引用」といった著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。著作権法上の「私的使用」や「引用」の範囲を越えて、本ページのコンテンツの使用を希望する場合は事前にお問い合わせください。事前の許可なく、転載、変更、発行、配布、掲示などは一切できません。",
+    "target": "page"
+  },
+  "/sources/kawazu-tousho-yosan-gaiyousho-r7/R7_toushoyosangaiyousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawazu.shizuoka.jp/gyousei/zaisei-kyuyo/",
+    "license": "「河津町ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、一部の画像などの著作権は原著作者が所有しています。「私的使用のための複製」や「引用」といった著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。著作権法上の「私的使用」や「引用」の範囲を越えて、本ページのコンテンツの使用を希望する場合は事前にお問い合わせください。事前の許可なく、転載、変更、発行、配布、掲示などは一切できません。",
+    "target": "page"
+  },
+  "/sources/kawazu-tousho-yosan-gaiyousho-r6/R6toushoyosanyosangaiyousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawazu.shizuoka.jp/gyousei/zaisei-kyuyo/",
+    "license": "「河津町ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、一部の画像などの著作権は原著作者が所有しています。「私的使用のための複製」や「引用」といった著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。著作権法上の「私的使用」や「引用」の範囲を越えて、本ページのコンテンツの使用を希望する場合は事前にお問い合わせください。事前の許可なく、転載、変更、発行、配布、掲示などは一切できません。",
+    "target": "page"
+  },
+  "/sources/kawazu-tousho-yosan-gaiyousho-r5/R5yosangaiyosyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawazu.shizuoka.jp/gyousei/zaisei-kyuyo/",
+    "license": "「河津町ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、一部の画像などの著作権は原著作者が所有しています。「私的使用のための複製」や「引用」といった著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。著作権法上の「私的使用」や「引用」の範囲を越えて、本ページのコンテンツの使用を希望する場合は事前にお問い合わせください。事前の許可なく、転載、変更、発行、配布、掲示などは一切できません。",
+    "target": "page"
+  },
+  "/sources/nagatoro-yosan-gaiyou-r8/R8yosan-gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2026/03/R8yosan-gaiyou.pdf",
+    "license": "Copyright(C) 2026 Nagatoro Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nagatoro-yosan-gaiyou-r7/R7yosan-gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2025/03/R7yosan-gaiyou.pdf",
+    "license": "Copyright(C) 2026 Nagatoro Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nagatoro-yosan-gaiyou-r6/R6yosan-gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2024/03/R6yosan-gaiyou.pdf",
+    "license": "Copyright(C) 2026 Nagatoro Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nagatoro-yosan-gaiyou-r5/04b58b24a5afbd3d77e27d97ab5cd8fb.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2023/03/04b58b24a5afbd3d77e27d97ab5cd8fb.pdf",
+    "license": "Copyright(C) 2026 Nagatoro Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nagatoro-yosan-gaiyou-r4/R4-yosan_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2022/05/R4-yosan_gaiyou.pdf",
+    "license": "Copyright(C) 2026 Nagatoro Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nagatoro-yosan-gaiyou-r3/R3_yosan_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2022/05/R3_yosan_gaiyou.pdf",
+    "license": "Copyright(C) 2026 Nagatoro Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/nagatoro-yosansho-r2/R2yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2022/05/R2yosan.pdf",
+    "license": "Copyright(C) 2026 Nagatoro Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/mutsuzawa-yosansho-r8/6f2c7835ddac39172b1475e105ffdc82.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mutsuzawa.chiba.jp/wp-content/uploads/2020/03/6f2c7835ddac39172b1475e105ffdc82.pdf",
+    "license": "睦沢町ホームページに掲載されている文章、画像等の著作権は、睦沢町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/mutsuzawa-yosansho-r7/7bcd5b1f7bedc5f4d248127e262077ad.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mutsuzawa.chiba.jp/wp-content/uploads/2020/03/7bcd5b1f7bedc5f4d248127e262077ad.pdf",
+    "license": "睦沢町ホームページに掲載されている文章、画像等の著作権は、睦沢町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/mutsuzawa-yosansho-r4/4c3794ce4ae4d29bbcd86c5ae3f8669f.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mutsuzawa.chiba.jp/wp-content/uploads/2020/03/4c3794ce4ae4d29bbcd86c5ae3f8669f.pdf",
+    "license": "睦沢町ホームページに掲載されている文章、画像等の著作権は、睦沢町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/manazuru-yosansho-r8/R8yosansho_ippan_shusei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.manazuru.kanagawa.jp/material/files/group/30/R8yosansho_ippan_shusei.pdf",
+    "license": "(C) 2017 Manazuru Town",
+    "target": "file"
+  },
+  "/sources/manazuru-yosansho-r7/R7yosansho_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.manazuru.kanagawa.jp/material/files/group/30/R7yosansho_ippan.pdf",
+    "license": "(C) 2017 Manazuru Town",
+    "target": "file"
+  },
+  "/sources/manazuru-yosansho-r6/Manazuru_yosansho_R6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.manazuru.kanagawa.jp/material/files/group/30/Manazuru_yosansho_R6.pdf",
+    "license": "(C) 2017 Manazuru Town",
+    "target": "file"
+  },
+  "/sources/toyooka-nagano-gaiyou-r5/filesR5wakariyasuiyosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nagano-toyooka.lg.jp/19gyousei/02zaisei/01yosan/filesR5wakariyasuiyosansyo.pdf",
+    "license": "Copyright @ Village of Toyooka　All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/toyooka-nagano-gaiyou-r4/filesR4wakariyasuiyosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nagano-toyooka.lg.jp/19gyousei/02zaisei/01yosan/filesR4wakariyasuiyosansyo.pdf",
+    "license": "Copyright @ Village of Toyooka　All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/toyooka-nagano-gaiyou-r3/R3wakariyasuiyosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nagano-toyooka.lg.jp/19gyousei/02zaisei/01yosan/R3wakariyasuiyosansyo.pdf",
+    "license": "Copyright @ Village of Toyooka　All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/toyooka-nagano-gaiyou-r2/files2yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nagano-toyooka.lg.jp/19gyousei/02zaisei/01yosan/files2yosangaiyo.pdf",
+    "license": "Copyright @ Village of Toyooka　All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/takayama-nagano-yosan-gaiyou-r7/03_yosanngaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.takayama.nagano.jp/fs/4/3/3/2/0/2/_/03_yosanngaiyou.pdf",
+    "license": "Copyright © Takayama Village All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/takayama-nagano-yosan-gaiyou-r6/02_dai1kai.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240808/20240807215414id_/https://www.vill.takayama.nagano.jp/fs/4/3/0/4/0/2/_/02_dai1kai.pdf",
+    "license": "Copyright © Takayama Village All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nagara-yosansho-r8/6689.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nagara-yosansho-r7/5679.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nagara-yosansho-r6/4857.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nagara-yosansho-r5/4248.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240720224631/https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nagara-yosansho-r4/3649.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20221201053217/https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nagara-yosansho-r3/2793.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20221201053217/https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
   "/sources/shibecha-yosan-setsumei-r8/R8_yosansetumei_siryo.pdf": {
     "mode": "origin",
     "href": "https://town.shibecha.hokkaido.jp/gyousei/sesaku_keikaku_kouhyoushiryou/zaisei/yosansetsumei.html",
