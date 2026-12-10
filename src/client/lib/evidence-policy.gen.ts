@@ -54800,14 +54800,14 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "target": "page"
   },
   "/sources/daisen-tottori-yosan-gaiyou-r3/yi-an-shuo-ming-zi-liao-yi-an-di-16hao-ling-he-3nian-du-da-shan-ting-yi-ban-hui-ji-yu-suan.pdf": {
-    "mode": "origin",
-    "href": "https://www.daisen.jp/",
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220606/20220605000220/https://www.daisen.jp/1/10/34/48/2/z711/",
     "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
   "/sources/daisen-tottori-yosan-gaiyou-r2/atc_1582795935.pdf": {
-    "mode": "origin",
-    "href": "https://www.daisen.jp/",
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220606/20220605000220/https://www.daisen.jp/1/10/34/48/2/85/1/",
     "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   }
