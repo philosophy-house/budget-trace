@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1202,
+  "budgetCount": 1206,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7965,
-  "fileCount": 10682,
+  "sourceCount": 7987,
+  "fileCount": 10706,
   "archivedCount": 5303,
   "licenseOpen": 162,
-  "licensePermission": 7706,
+  "licensePermission": 7728,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3215,6 +3215,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "津和野町",
+      "code": "325015",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "隠岐の島町",
       "code": "325287",
       "years": 7,
@@ -4679,6 +4685,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "高取町",
+      "code": "294012",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
+    },
+    {
       "name": "海南市",
       "code": "302023",
       "years": 6,
@@ -5327,6 +5339,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "甲良町",
+      "code": "254428",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "舞鶴市",
       "code": "262021",
       "years": 5,
@@ -5889,6 +5907,12 @@ export const ROADMAP_PROGRESS = {
       "code": "293431",
       "years": 4,
       "range": "R3〜R6（4年度）"
+    },
+    {
+      "name": "三宅町",
+      "code": "293628",
+      "years": 4,
+      "range": "R2〜R8（4年度）"
     },
     {
       "name": "田原本町",
