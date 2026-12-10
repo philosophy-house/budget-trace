@@ -5615,6 +5615,48 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `minamiaizu-gaiyou-${fy}`, muniCode: "073687", muniName: "南会津町", prefName: "福島県", isPref: false,
     })),
+    // 第159巡（§13-177）。一般会計当初予算。山ノ内町は資料が無く見送り（unrecordable.ts）。
+    // 高森町（長野）R3・珠洲市 R6・朝日町（三重）R4〜R2・竜王町 R7・R3・R2 は収録できず（unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `takamori-nagano-yosansho-${fy}`, muniCode: "204030", muniName: "高森町", prefName: "長野県", isPref: false,
+    })),
+    ...(["r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `takamori-nagano-gaiyou-${fy}`, muniCode: "204030", muniName: "高森町", prefName: "長野県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `matsukawa-nagano-yosansho-${fy}`, muniCode: "204021", muniName: "松川町", prefName: "長野県", isPref: false,
+    })),
+    ...(["r3", "r2"] as const).map((fy) => ({
+      srcId: `matsukawa-nagano-yosan-gaiyou-${fy}`, muniCode: "204021", muniName: "松川町", prefName: "長野県", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `obuse-zaisei-jijou-${fy}`, muniCode: "205419", muniName: "小布施町", prefName: "長野県", isPref: false,
+    })),
+    ...(["r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `obuse-yosan-gaiyou-${fy}`, muniCode: "205419", muniName: "小布施町", prefName: "長野県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `iizuna-yosan-uchiwake-${fy}`, muniCode: "205907", muniName: "飯綱町", prefName: "長野県", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `suzu-yosan-setsumeisho-${fy}`, muniCode: "172057", muniName: "珠洲市", prefName: "石川県", isPref: false,
+    })),
+    ...(["r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `suzu-yosan-shiryou-${fy}`, muniCode: "172057", muniName: "珠洲市", prefName: "石川県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `asahi-mie-yosansho-${fy}`, muniCode: "243434", muniName: "朝日町", prefName: "三重県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `minamiise-yosansho-${fy}`, muniCode: "244724", muniName: "南伊勢町", prefName: "三重県", isPref: false,
+    })),
+    ...(["r8", "r6", "r5"] as const).map((fy) => ({
+      srcId: `ryuoh-zaisei-jijyou-${fy}`, muniCode: "253847", muniName: "竜王町", prefName: "滋賀県", isPref: false,
+    })),
+    { srcId: "ryuoh-yosan-gaiyou-r4", muniCode: "253847", muniName: "竜王町", prefName: "滋賀県", isPref: false },
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kyotamba-yosan-gaiyou-${fy}`, muniCode: "264075", muniName: "京丹波町", prefName: "京都府", isPref: false,
+    })),
     // 第156巡（§13-174）。一般会計当初予算。
     // 川俣町は予算の概要（7年度。R3 は骨格予算、R4 の前年度列は肉付け後）
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
