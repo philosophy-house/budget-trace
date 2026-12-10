@@ -352,4 +352,12 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   //   （津和野町の「個人情報について」に著作権の語は無い。高取町はサイトマップ158リンクにサイトポリシー・著作権の項目が無い）
   { who: "津和野町", license: "Copyright (c) 2026 TSUWANO TOWN. All Rights Reserved." },
   { who: "高取町", license: "Copyright (C) Takatori Town All rights Reserved." },
+  // 第181巡（2026-12-10・docs/data-sources.md §13-199）: 3団体とも著作権・利用条件の条項がサイトに無く、フッターだけ
+  { who: "長瀞町", license: "Copyright(C) 2026 Nagatoro Town. All rights reserved." },
+  //   真鶴町のオープンデータ図書館の CC BY 4.0 は「本サイトのデータ」に限る規約で、予算書 PDF は載っていない
+  { who: "真鶴町", license: "(C) 2017 Manazuru Town" },
+  //   豊丘村は予算ページのフッターの版（`@`・全角スペースは原文のまま）
+  { who: "豊丘村", license: "Copyright @ Village of Toyooka　All Rights Reserved" },
+  //   高山村（長野県）はサイトマップに著作権・リンク・サイトポリシーのページが無い
+  { who: "高山村（長野県）", license: "Copyright © Takayama Village All rights Reserved." },
 ];
