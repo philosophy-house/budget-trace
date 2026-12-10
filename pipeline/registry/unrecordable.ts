@@ -5423,4 +5423,61 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
   },
   // ---- 第137巡ここまで ----
+  // ==== 第144巡（2026-12-10・docs §13-162）====
+  {
+    // 東北町（024082）。財政のページ（/chousei/zaisei/zaisei.html）は財政状況資料集・健全化判断比率・財務書類・社会保障財源化分だけで予算の項目が無い。
+    //   Wayback の CDX（town.tohoku.lg.jp/* の 18,659 URL）にも予算書・予算の概要は無い。広報とうほく5月号・議会だよりの当初予算は
+    //   款を「ほか」にまとめた円グラフで、前年度は会計別の総額だけ。
+    code: "024082", name: "東北町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "当初予算書・予算の概要がウェブに掲載されていない。広報と議会だよりの当初予算の記事は、款をまとめた円グラフで、前年度の額は会計ごとの総額だけ。",
+    url: "https://www.town.tohoku.lg.jp/chousei/zaisei/zaisei.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-162",
+  },
+  {
+    // 南部町（青森・024457）R7〜R2。予算書のウェブ掲載は R8（2026-03-16）から。「令和7年度予算」（page/10810）は3月補正だけ。
+    //   WARP の財政カテゴリ（旧サイト 2023-07-05・新サイト 2024-04〜2026-01）にも予算のページが無い。広報4月号は円グラフ・万円・「その他」にまとめた款。
+    code: "024457", name: "南部町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "当初予算書のウェブ掲載は令和8年度からで、それより前の年度の予算書・款別の資料は見つからない（国立国会図書館の保存した町のサイトにも無い）。",
+    url: "https://www.town.aomori-nanbu.lg.jp/life/5/27/129/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-162",
+  },
+  {
+    // 金ケ崎町（033812）R6〜R2。「当初予算について」（/docs/2026022000031/）は R8・R7 だけ。WARP の財政カテゴリ（2020-07〜2024-07）・Wayback にも予算書の記事が無い。
+    //   広報の予算特集は円グラフ・万円・款のまとめ。財政事情（/docs/2017112800037/）は決算見込みと執行状況で当初の前年度比較が無い。
+    code: "033812", name: "金ケ崎町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "当初予算書のウェブ掲載は令和7年度からで、それより前の年度の予算書・款別の資料は見つからない（国立国会図書館の保存した町のサイトにも無い）。",
+    url: "https://www.town.kanegasaki.iwate.jp/docs/2026022000031/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-162",
+  },
+  {
+    // 五戸町（024422）R6〜R2。「予算」のページは 2025-03 の新設で R7 当初から。議会の年度ページは会期日程・議案一覧・審議結果・会議録だけ。
+    //   WARP の財政のページ（2025-01-09）にも予算の項目が無い。広報ごのへ4月号は万円・款のまとめで、前年度は総額だけ。
+    code: "024422", name: "五戸町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "当初予算書のウェブ掲載は令和7年度からで、それより前の年度の予算書・款別の資料は見つからない。広報の当初予算の記事は万円単位で、前年度の額は総額だけ。",
+    url: "https://www.town.gonohe.aomori.jp/chosei/2025-0317-1354-99.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-162",
+  },
+  {
+    // 白老町（015784）R5。骨格予算の年度で、ウェブにある予算の概要は「骨格予算+肉付け予算版」だけ（当年度の列が5月・6月補正後）。
+    //   WARP の最古の写し（20230707）も同じ版。七飯町 R4 と同じ型。
+    code: "015784", name: "白老町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["format-mismatch"],
+    reason: "この年度の当初予算は骨格予算で、ウェブにある予算の概要は5月・6月の補正（肉付け予算）を加えた後の額だけを載せている。当初予算そのものの款別の額が見当たらない。",
+    url: "https://www.town.shiraoi.hokkaido.jp/docs/page2013012100048.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-162",
+  },
+  {
+    // 雫石町（033014）R2。財政状況5月号の第７表（0205ippann.pdf p.24）の廃止款の行「（9）自動車取得税交付金 0 - 33,000 … 皆減」で、
+    //   款番号「（9）」が金額として読まれ、歳入の前年度 Σ が −32,991 ずれる（warning 止まり）。原典は健全。
+    code: "033014", name: "雫石町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "財政状況の款別予算の表で、廃止された款の行の括弧書きの款番号を、こちらの抽出処理が金額として読んでしまう。",
+    url: "https://www.town.shizukuishi.iwate.jp/docs/2014121000083/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-162",
+  },
+  // ---- 第144巡ここまで ----
 ];

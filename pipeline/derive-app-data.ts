@@ -5191,6 +5191,35 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第144巡（§13-162）。士別市・三春町は予算書、砂川市・当別町・白老町は予算の概要、金ケ崎町・五戸町・南部町は予算書（R8・R7 から公開）、雫石町は財政状況の第７表。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `miharu-yosansho-${fy}`, muniCode: "075213", muniName: "三春町", prefName: "福島県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `sunagawa-yosan-gaiyou-${fy}`, muniCode: "012262", muniName: "砂川市", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tobetsu-yosan-gaiyou-${fy}`, muniCode: "013030", muniName: "当別町", prefName: "北海道", isPref: false,
+    })),
+    // 白老町 R5 は骨格予算で、ウェブには肉付け後の版しか無い
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shiraoi-yosan-gaiyou-${fy}`, muniCode: "015784", muniName: "白老町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `kanegasaki-yosansho-${fy}`, muniCode: "033812", muniName: "金ケ崎町", prefName: "岩手県", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `gonohe-yosansho-${fy}`, muniCode: "024422", muniName: "五戸町", prefName: "青森県", isPref: false,
+    })),
+    { srcId: "nanbu-aomori-yosansho-r8", muniCode: "024457", muniName: "南部町", prefName: "青森県", isPref: false },
+    // 士別市の R4・R3 は旧サイトの Wayback の写し、R2 は旧サイトで R3 に上書きされ未入手
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `shibetsu-yosansho-${fy}`, muniCode: "012203", muniName: "士別市", prefName: "北海道", isPref: false,
+    })),
+    // 雫石町 R2 は廃止款の括弧書きの款番号でパーサ待ち
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `shizukuishi-zaisei-jokyo-${fy}`, muniCode: "033014", muniName: "雫石町", prefName: "岩手県", isPref: false,
+    })),
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,

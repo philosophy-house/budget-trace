@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 970,
+  "budgetCount": 979,
   "councilCount": 474,
-  "latestFetchedAt": "2026-12-09",
+  "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6735,
-  "fileCount": 9445,
-  "archivedCount": 5211,
-  "licenseOpen": 151,
-  "licensePermission": 6487,
+  "sourceCount": 6779,
+  "fileCount": 9489,
+  "archivedCount": 5213,
+  "licenseOpen": 155,
+  "licensePermission": 6527,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -815,6 +815,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "砂川市",
+      "code": "012262",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "深川市",
       "code": "012289",
       "years": 7,
@@ -841,6 +847,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "石狩市",
       "code": "012351",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "当別町",
+      "code": "013030",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1099,6 +1111,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "矢吹町",
       "code": "074667",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "三春町",
+      "code": "075213",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3413,8 +3431,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "士別市",
+      "code": "012203",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "伊達市",
       "code": "012335",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "白老町",
+      "code": "015784",
       "years": 6,
       "range": "R2〜R8（6年度）"
     },
@@ -3453,6 +3483,12 @@ export const ROADMAP_PROGRESS = {
       "code": "032140",
       "years": 6,
       "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "雫石町",
+      "code": "033014",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
     },
     {
       "name": "矢巾町",
@@ -5165,8 +5201,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R7〜R8（2年度）"
     },
     {
+      "name": "五戸町",
+      "code": "024422",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
       "name": "北上市",
       "code": "032069",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "金ケ崎町",
+      "code": "033812",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
