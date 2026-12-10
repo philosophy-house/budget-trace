@@ -6045,6 +6045,80 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-178",
   },
   // ---- 第160巡ここまで ----
+  // ---- 第170巡（2026-12-10・docs/data-sources.md §13-188） ----
+  {
+    // 大玉村（073229）。財政のページは財政状況資料集・健全化判断比率だけ。Wayback の CDX（ドメイン全体）にも予算書・議案の URL は無い。
+    code: "073229", name: "大玉村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報おおたま5月号の予算の表は歳出の目的別だけで、前年度の列も歳入の款別の表も無い。",
+    url: "https://www.vill.otama.fukushima.jp/gyousei_jouhou/zaisei/zaiseijyokyo/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-188",
+  },
+  {
+    // 国見町（073032）R8〜R4。歳入は巻末の第７表が款の区分で読めるが、パーサは歳入・歳出の両方を要る。八頭町（313297）と同じ扱い。
+    code: "073032", name: "国見町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["format-mismatch"],
+    reason: "予算書はウェブに無い。一般会計当初予算の概要の歳出の目的別の表は、資料自身が「目的別の合計は決算統計に準じた集計としたため予算書の款と異なる場合があります」と注記していて、予算書の款ではない。",
+    url: "https://www.town.kunimi.fukushima.jp/life/5/22/75/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-188",
+  },
+  {
+    // 国見町（073032）R3・R2。概要は複合機のスキャン画像（テキスト層0字）。予算のあらましは款別に前年度列が無い。
+    code: "073032", name: "国見町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "一般会計当初予算の概要が紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.town.kunimi.fukushima.jp/life/5/22/75/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-188",
+  },
+  {
+    // 塙町（074837）R3・R2。R8〜R4 は予算説明書で収録済み。
+    code: "074837", name: "塙町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "予算書・予算説明書が掲載されていない。当初予算の概要の款別の表は10年分を横に並べた推移表で、今の読み取りの仕組みが対応していない。",
+    url: "https://www.town.hanawa.fukushima.jp/page/page000080.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-188",
+  },
+  {
+    // 川崎町（宮城県・043249。福岡県川崎町 406058・川崎市 141305 とは別団体）R8〜R4。予算説明資料の XLSX（/uploaded/attachment/9182.xlsx ほか）は Σ差0・年度間で全款一致を偵察が実測。新パーサ（款行だけを読む XLSX）は人の判断待ち。R3・R2 は Wayback が停止中で未確認なので載せない。
+    code: "043249", name: "川崎町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["broken-text-layer", "parser-unsupported"],
+    reason: "予算書の総括の表は文字が図形として描かれていて、文字として読み取れない。款別の当年度・前年度の額は予算説明資料（Excel）にあるが、款・項・目・節の階層の行が繰り返される様式で、今の読み取りの仕組みが対応していない。",
+    url: "https://www.town.kawasaki.miyagi.jp/life/6/33/133/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-188",
+  },
+  {
+    // 軽米町（035017）。財政のページに予算は無く、sitemap.xml（4,318 URL）に予算のページは0件。Wayback（article/docs/ 以下 2,496 URL）にも予算書は無い。
+    code: "035017", name: "軽米町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算書・予算の概要がウェブに無い。広報かるまい4月号の当初予算は万円単位の円グラフで、款ごとの前年度額が無く、小さい款は「その他」にまとめてある。",
+    url: "https://www.town.karumai.iwate.jp/article/gyosei/somuzaisei/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-188",
+  },
+  {
+    // 岩泉町（034835）。予算の概要は R8〜H31 の HTML ページ（/docs/2026032600047/ ほか）。表は Σ差0・年度間で全款一致を偵察が実測。HTML・万円の表を読むパーサは人の判断待ち（千円への換算が等価かは予算書が無く確かめられない）。
+    code: "034835", name: "岩泉町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "予算書はウェブに無い。款別の当年度・前年度の比較は予算の概要のページの表だけで、金額が万円単位のため、今の読み取りの仕組みでは千円単位にそろえられない。",
+    url: "https://www.town.iwaizumi.lg.jp/category/attribute/town/seisaku-zaisei/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-188",
+  },
+  {
+    // 五城目町（053619）。当初予算の概要は H29〜R8 にあるが、議会費・民生費などの款名は全ファイルで0件。
+    code: "053619", name: "五城目町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "予算書がウェブに無い。当初予算の概要は歳入が財源別、歳出が性質別（百万円）だけで、款別の表が無い。",
+    url: "https://www.town.gojome.akita.jp/town/toukei/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-188",
+  },
+  {
+    // 河内町（茨城県・084476）R2。R8〜R3 は予算書で収録済み。
+    code: "084476", name: "河内町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "予算書・予算概要が紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.town.ibaraki-kawachi.lg.jp/page/page000047.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-188",
+  },
+  // ---- 第170巡ここまで ----
   // ---- 第172巡（2026-12-10・docs/data-sources.md §13-190） ----
   {
     // 御浜町（三重県・245615）。財政ページ（/gyoseijoho/gyozaisei/562.html）の予算資料は「当初予算の概要」R8〜R3 の6本だけで、歳入は財源の区分、歳出は性質別。
