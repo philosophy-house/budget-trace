@@ -5540,6 +5540,36 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `minamiaizu-gaiyou-${fy}`, muniCode: "073687", muniName: "南会津町", prefName: "福島県", isPref: false,
     })),
+    // 第156巡（§13-174）。一般会計当初予算。
+    // 川俣町は予算の概要（7年度。R3 は骨格予算、R4 の前年度列は肉付け後）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kawamata-yosan-gaiyou-${fy}`, muniCode: "073083", muniName: "川俣町", prefName: "福島県", isPref: false,
+    })),
+    // 棚倉町は当初予算説明書の総括（R5 だけ。ほかの年度はスキャン画像）
+    ...(["r5"] as const).map((fy) => ({
+      srcId: `tanagura-yosansho-${fy}`, muniCode: "074811", muniName: "棚倉町", prefName: "福島県", isPref: false,
+    })),
+    // 猪苗代町は予算書の総括（R7・R3。R6〜R4 は化けのノンブルで throw・R8 はアウトライン化・R2 はスキャン）
+    ...(["r7", "r3"] as const).map((fy) => ({
+      srcId: `inawashiro-yosansho-${fy}`, muniCode: "074080", muniName: "猪苗代町", prefName: "福島県", isPref: false,
+    })),
+    // 白鷹町は予算書の総括（R8・R7・R5。R6 は文字が図形・R4〜R2 は予算書の掲載なし）
+    ...(["r8", "r7", "r5"] as const).map((fy) => ({
+      srcId: `shirataka-yosansho-${fy}`, muniCode: "064025", muniName: "白鷹町", prefName: "山形県", isPref: false,
+    })),
+    // 茂木町は当初予算の1枚もの（R8〜R4）と予算のあらまし（R3・R2）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `motegi-yosan-${fy}`, muniCode: "093432", muniName: "茂木町", prefName: "栃木県", isPref: false,
+    })),
+    // 桑折町は予算書の総括（R8〜R3。R4・R3 は WARP。R2 は化け×見開きで throw）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `koori-yosansho-${fy}`, muniCode: "073016", muniName: "桑折町", prefName: "福島県", isPref: false,
+    })),
+    // 遊佐町は当初予算の概要（R8〜R6。R7 は議会修正後の額。R5〜R2 はスキャン画像）
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `yuza-gaiyou-${fy}`, muniCode: "064611", muniName: "遊佐町", prefName: "山形県", isPref: false,
+    })),
+    // ---- 第156巡ここまで ----
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,
