@@ -842,7 +842,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "362069": "awa",
   "382141": "seiyo",
   "332071": "ibara",
-  "052078": "yuzawa", // ⚠ 新潟県湯沢町 154610 とは別団体（湯沢町は未収録）
+  "052078": "yuzawa", // ⚠ 新潟県湯沢町 154610（"yuzawa-niigata"）とは別団体
   "423076": "nagayo",
   "062065": "sagae",
   "282286": "kato",
@@ -1025,6 +1025,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "405035": "tachiarai",
   "413275": "yoshinogari",
   // ---- 第148巡ここまで ----
+  // 第171巡（2026-12-10・§13-189）
+  "203840": "iijima",
+  "154822": "tsunan",
+  "154610": "yuzawa-niigata", // ⚠ 秋田県湯沢市 052078 が "yuzawa"
+  "215015": "sakahogi",
+  "374032": "kotohira",
+  "384429": "ikata",
+  "345458": "jinsekikogen",
+  "203637": "haramura",
+  "203882": "miyada",
+  // ---- 第171巡ここまで ----
   // 第127巡（2026-12-03・§13-145）
   "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本（misato-kumamoto）の美里町とは別団体
   "012238": "nemuro",
