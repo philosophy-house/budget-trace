@@ -308,4 +308,21 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "大台町", license: "Copyright (c) 2021 Odai Town. All Rights Reserved." },
   { who: "美浜町（福井県）", license: "Copyright(C) Mihama Town. All rights reserved." },
   { who: "田尻町", license: "Copyright (c) 2022 Tajiri Town. All Rights Reserved." },
+  // 第154巡（2026-12-10・docs/data-sources.md §13-172）: 著作権・利用条件の条項がサイトに無く、フッターだけ（「このサイトについて」はリンクとアプリの2項目）
+  { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
+  //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
+  { who: "芦別市", license: "Copyright © Ashibetsu City 2018 All Rights Reserved." },
+  // 第173巡（2026-12-10・docs/data-sources.md §13-191）: 添田町は「許可を得なければならない」型で、許諾の語彙（を得て…必要・を得ず…禁止）に当たらず unverified に落ちる
+  { who: "添田町", license: "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。" },
+  //   太良町はサイトポリシーが「このサイトポリシーにしたがってご利用いただくことを条件として」と言うだけで、複製・転載を認める述語も禁じる語も無い（リンクの規定だけ）
+  { who: "太良町", license: "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。" },
+  //   美里町（熊本県）は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "美里町（熊本県）", license: "Copyright (c) 2024 Misato town. All Rights Reserved." },
+  // 第159巡（2026-12-10・docs/data-sources.md §13-177）: 朝日町（三重県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ。
+  //   オープンデータ規約は「本規約は、掲載データにおいてのみ適用されます。」で、掲載データ6件に予算・財政は無い ⇒ 要許可へ倒す
+  { who: "朝日町（三重県）", license: "Copyright © Asahi Town. All Rights Reserved." },
+  // 第155巡（2026-12-10・docs/data-sources.md §13-173）: 丸森町のサイトポリシーは著作権の帰属だけを書き、許諾の述語が無い
+  { who: "丸森町", license: "このホームページに掲載されているコンテンツ等の著作権は、原則として丸森町または現権利者に帰属しています。" },
+  //   一戸町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "一戸町", license: "Copyright (c) 2020 Ichinohe town. All Rights Reserved." },
 ];
