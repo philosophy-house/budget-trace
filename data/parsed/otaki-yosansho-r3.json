@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "otaki-yosansho-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T12:54:40.006Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 4909000,
+  "expenditureTotal": 4909000,
+  "prevRevenueTotal": 5190000,
+  "prevExpenditureTotal": 5190000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1074677,
+      "prevAmount": 1113763,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 64562,
+      "prevAmount": 67090,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 450,
+      "prevAmount": 450,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 3000,
+      "prevAmount": 3500,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 2700,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 6500,
+      "prevAmount": 5500,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 230000,
+      "prevAmount": 207000,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 98000,
+      "prevAmount": 98000,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 4600,
+      "prevAmount": 3500,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 16607,
+      "prevAmount": 6940,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 1539279,
+      "prevAmount": 1580109,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1500,
+      "prevAmount": 1500,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 61088,
+      "prevAmount": 75387,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 91407,
+      "prevAmount": 93153,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 256005,
+      "prevAmount": 355371,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 368049,
+      "prevAmount": 461254,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 68673,
+      "prevAmount": 69372,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 120000,
+      "prevAmount": 90200,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 339772,
+      "prevAmount": 374997,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 100000,
+      "prevAmount": 100000,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 55231,
+      "prevAmount": 63314,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "町債",
+      "amount": 406900,
+      "prevAmount": 416600,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 76889,
+      "prevAmount": 76783,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1021288,
+      "prevAmount": 979337,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1290051,
+      "prevAmount": 1275075,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 490995,
+      "prevAmount": 475152,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 210516,
+      "prevAmount": 228990,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 181445,
+      "prevAmount": 201201,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 376580,
+      "prevAmount": 477016,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 332981,
+      "prevAmount": 321161,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 408966,
+      "prevAmount": 498761,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 71097,
+      "prevAmount": 191231,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 443192,
+      "prevAmount": 460293,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "予備費",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "20210318-090642.pdf",
+        "page": 19
+      }
+    }
+  ]
+}
