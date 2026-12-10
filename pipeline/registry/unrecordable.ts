@@ -6274,7 +6274,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   旧サイト（2024-08 の WARP）に予算のページが無い。Wayback の assets 一覧にも予算書は無い。
     code: "204820", name: "松川村", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material"],
-    reason: "村が当初予算書をウェブに載せたのは令和8年度が初めてで、この年度の予算書・予算の概要がウェブに無い（国立国会図書館と Internet Archive の過去の写しにも無い）。",
+    reason: "この年度の予算書・予算の概要が村のウェブに無い。国立国会図書館の過去の写し（2024年8月〜2026年2月）と Internet Archive の写しにも予算書の掲載は無い。",
     url: "https://www.vill.matsukawa.nagano.jp/administration/?content=1259",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-184",
   },
@@ -6301,7 +6301,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   予算書ページの初出は 2024-05。財政のページにあるのは財政状況資料集だけ。
     code: "245623", name: "紀宝町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
     categories: ["no-material"],
-    reason: "町が予算書をウェブに載せ始めたのは令和6年度からで、この年度の予算書・予算の概要がウェブに無い（国立国会図書館の過去の写しにも無い）。",
+    reason: "この年度の予算書・予算の概要が町のウェブに無い。国立国会図書館の過去の写し（財政のページ 2018年8月〜2024年2月）にも予算書の掲載は無い。",
     url: "https://www.town.kiho.lg.jp/government/finance/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-184",
   },
@@ -6311,7 +6311,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   広報わのうち4月号の円グラフは主な款だけで、全款の表ではない。
     code: "213829", name: "輪之内町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
     categories: ["no-material"],
-    reason: "町が予算書をウェブに載せ始めたのは令和5年度からで、この年度の予算書がウェブに無い（Internet Archive の過去の写しにも無い）。広報紙の当初予算の記事は主な款の円グラフだけで、全款の表が無い。",
+    reason: "この年度の予算書が町のウェブに無い。Internet Archive の過去の写し（2023年9月の予算書のページは令和5年度だけを掲載）にも無い。広報紙の当初予算の記事は主な款の円グラフだけで、全款の表が無い。",
     url: "https://town.wanouchi.gifu.jp/portal/town/finance/post0045689/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-184",
   },
