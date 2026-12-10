@@ -729,7 +729,7 @@ const MUNI_SLUGS: Record<string, string> = {
   // 第192巡（2026-12-11・§13-210）
   "325058": "yoshika",
   "204528": "chikuhoku",
-  "324485": "misato-shimane", // ⚠ 秋田県美郷町 054348 が "misato-akita"・宮崎県美郷町 454311 は "misato-miyazaki"（第194巡）・三郷市 112372 が "misato"
+  "324485": "misato-shimane", // ⚠ 秋田県美郷町 054348 が "misato-akita"・三郷市 112372 が "misato"。宮崎県美郷町 454311 とも別団体
   "323861": "iinan",
   "273830": "chihayaakasaka",
   "303836": "yura",
