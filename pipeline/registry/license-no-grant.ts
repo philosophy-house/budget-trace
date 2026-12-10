@@ -391,4 +391,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "豊丘村", license: "Copyright @ Village of Toyooka　All Rights Reserved" },
   //   高山村（長野県）はサイトマップに著作権・リンク・サイトポリシーのページが無い
   { who: "高山村（長野県）", license: "Copyright © Takayama Village All rights Reserved." },
+  // 第188巡（2026-12-11・docs/data-sources.md §13-206）: 外ヶ浜町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （/policy.html は使い方と個人情報だけ。オープンデータ利用規約は CC ライセンスを付けたデータに限り、町の一覧は公衆無線LAN の1件）
+  { who: "外ヶ浜町", license: "Copyright(C) SOTOGAHAMA TOWN. All Rights Reserved." },
+  //   西和賀町も著作権・利用条件・リンクの条項がサイトに無く、フッターだけ（「町ホームページについて」は広告・アクセシビリティ・個人情報だけ）
+  { who: "西和賀町", license: "Copyright (c) 2020 Nishiwaga town. All Rights Reserved." },
 ];
