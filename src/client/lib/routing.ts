@@ -696,6 +696,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "464929": "kimotsuki",
   "063827": "kawanishi-yamagata", // ⚠ 兵庫県川西市 282171 が "kawanishi"
   "073687": "minamiaizu",
+  "473146": "kin",
+  "434477": "yamato-kumamoto", // ⚠ 神奈川県大和市 142131 が "yamato"
+  "465054": "yakushima",
+  "464686": "osaki-kagoshima", // ⚠ 宮城県大崎市 042153 が "osaki"
+  "473111": "onna",
+  "434426": "kashima-kumamoto", // ⚠ 茨城県鹿嶋市 082228 が "kashima"・佐賀県鹿島市 412074 が "kashima-saga"
   "443417": "hiji",
   "413461": "miyaki",
   "422096": "tsushima-nagasaki", // ⚠ 愛知県津島市 232084 が "tsushima"

@@ -5439,6 +5439,30 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `fujisaki-yosansho-${fy}`, muniCode: "023612", muniName: "藤崎町", prefName: "青森県", isPref: false,
     })),
     // ---- 第150巡ここまで ----
+    // 第163巡（§13-181）。一般会計当初予算。屋久島町の R8・R6〜R4 は事業計画書の款別表、ほかは予算書の総括。
+    // 金武町 R3・屋久島町 R7・恩納村 R7・嘉島町 R8・R7・R3 は収録できない（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `kin-yosansho-${fy}`, muniCode: "473146", muniName: "金武町", prefName: "沖縄県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yamato-kumamoto-yosansho-${fy}`, muniCode: "434477", muniName: "山都町", prefName: "熊本県", isPref: false,
+    })),
+    ...(["r8", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `yakushima-jigyou-keikaku-${fy}`, muniCode: "465054", muniName: "屋久島町", prefName: "鹿児島県", isPref: false,
+    })),
+    ...(["r3", "r2"] as const).map((fy) => ({
+      srcId: `yakushima-yosansho-${fy}`, muniCode: "465054", muniName: "屋久島町", prefName: "鹿児島県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `osaki-kagoshima-yosansho-${fy}`, muniCode: "464686", muniName: "大崎町", prefName: "鹿児島県", isPref: false,
+    })),
+    ...(["r8", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `onna-yosansho-${fy}`, muniCode: "473111", muniName: "恩納村", prefName: "沖縄県", isPref: false,
+    })),
+    ...(["r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `kumamoto-kashima-yosansho-${fy}`, muniCode: "434426", muniName: "嘉島町", prefName: "熊本県", isPref: false,
+    })),
+    // ---- 第163巡ここまで ----
     // 第153巡（§13-171）。一般会計当初予算。波佐見町・南会津町は当初予算概要、ほかは予算書の総括。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `hasami-yosan-gaiyou-${fy}`, muniCode: "423238", muniName: "波佐見町", prefName: "長崎県", isPref: false,
