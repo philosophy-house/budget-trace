@@ -5210,6 +5210,9 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `namie-yosan-shiryou-${fy}`, muniCode: "075477", muniName: "浪江町", prefName: "福島県", isPref: false,
     })),
+    ...(["r8", "r7", "r5", "r4"] as const).map((fy) => ({
+      srcId: `noto-town-yosansho-${fy}`, muniCode: "174637", muniName: "能登町", prefName: "石川県", isPref: false,
+    })),
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,

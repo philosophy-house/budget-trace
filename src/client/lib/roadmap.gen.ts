@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 976,
+  "budgetCount": 977,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6773,
-  "fileCount": 9483,
-  "archivedCount": 5211,
+  "sourceCount": 6777,
+  "fileCount": 9487,
+  "archivedCount": 5212,
   "licenseOpen": 151,
-  "licensePermission": 6525,
+  "licensePermission": 6529,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4809,6 +4809,12 @@ export const ROADMAP_PROGRESS = {
       "code": "152170",
       "years": 4,
       "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "能登町",
+      "code": "174637",
+      "years": 4,
+      "range": "R4〜R8（4年度）"
     },
     {
       "name": "諏訪市",

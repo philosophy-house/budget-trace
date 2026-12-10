@@ -559,4 +559,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "343692", name: "北広島町", fy: "R3", evidence: "町の当初予算の概要（/uploaded/attachment/14170.pdf）「必要最小限度の経費を中心とした骨格予算を編成しました。」", ref: "docs/data-sources.md §13-156" },
   // 第149巡（2026-12-10・docs/data-sources.md §13-167）
   { code: "213837", name: "安八町", fy: "R5", evidence: "「安八町令和５年度予算（案）の概要」（/cmsfiles/contents/0000000/675/R5yosan01.pdf）p.1「首長改選の時期に当たり、骨格予算を前提とした編成に努めました。」（2026-12-10 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-167" },
+  { code: "174637", name: "能登町", fy: "R6", evidence: "石川県「令和６年度市町普通会計当初予算について」（/sichousien/documents/r6tousyo.pdf）p.1「令和６年度当初予算においては、令和６年１月１日に発生した令和６年能登半島地震の対応のため、９市町が骨格予算を計上」「→骨格予算編成団体 七尾市、輪島市、珠洲市、かほく市、内灘町、志賀町、中能登町、穴水町、能登町」（2026-12-10 に発行元から取得して pdftotext で照合）。能登町の R6 は未収録（公開版の予算書が議決額と合わない・unrecordable.ts）", ref: "docs/data-sources.md §13-167" },
+  { code: "174637", name: "能登町", fy: "R3", evidence: "石川県「令和３年度市町普通会計当初予算について」（/sichousien/documents/r3tousyo.pdf）p.1「令和３年度当初予算においては、首長選挙等のため、７市町が骨格予算を計上」「→骨格予算編成団体 小松市、能美市、内灘町、宝達志水町、中能登町、穴水町※、能登町」（2026-12-10 に発行元から取得して pdftotext で照合）。能登町の R3 は未収録（予算書の掲載なし）", ref: "docs/data-sources.md §13-167" },
 ];

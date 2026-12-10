@@ -92,6 +92,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "013463": "yakumo",
   "273821": "kanan",
   "075477": "namie",
+  "174637": "noto",
   "292010": "nara",
   "112011": "kawagoe",
   "272078": "takatsuki",

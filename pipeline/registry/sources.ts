@@ -1493,6 +1493,9 @@ const KANAN_LICENSE =
 // 浪江町「Webサイトについて」（/soshiki/1/website.html）の「著作権について」
 const NAMIE_LICENSE =
   "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。";
+// 能登町「リンク・著作権・免責事項」（/kakuka/1011/gyomu/7/hp/3308.html）の著作権の条項
+const NOTO_TOWN_LICENSE =
+  "私的使用のための複製や引用など著作権法上認められた場合を除き、能登町ホームページに掲載されている写真、イラスト、音声、動画、記事等は、無断で複製・転用することはできません。";
 // ---- 第149巡のライセンス原文ここまで ----
 
 /**
@@ -70930,6 +70933,45 @@ export const SOURCES: SourceEntry[] = [
       revenueTotalLabel: `合計${total}`, expenditureTotalLabel: "合計",
       kanNoless: true,
       revenueHeaderExtra: "^(一般会計|文化及びスポーツ|国民健康保険|特国民健康保険|公共下水道|別公共下水道|別工業団地|工業団地|農業集落排水|別農業集落|会農業集落|会介護保険|介護保険|財産区管理|計財産区|計後期高齢者|後期高齢者|小計|合計|特|別|会|計)",
+    },
+  } satisfies SourceEntry)),
+
+  // 能登町（石川県・団体コード174637）。当初予算書・予算説明書の「歳入歳出予算事項別明細書 １．総括」（千円）。
+  // 歳入 p.N・歳出 p.N+1。⚠ 歳入の款1 に題、歳出の款1 に財源内訳の列見出しが付く ⇒ HeaderExtra（無いと Σ差0 のまま壊れる）。
+  // R4 は発行元から消えていて WARP にだけある（旧サイト /open/info/）。R2・R3 は予算書の掲載なし。
+  // ⚠ R3・R6 は骨格予算（skeleton-budgets.ts）⇒ R4・R7 に prevNote。
+  // ⚠ R6 は町が公開している予算書（21,370,000千円・3月19日提出の版）が議決額 21,820,000千円と合わず、
+  //   民生費・繰入金が各 450,000 少ない。議決額の版はウェブに無いので R6 は収録しない（unrecordable.ts）。
+  //   R7 の前年度列は議決額（会議録・議会だより・県の調査・R6 補正1号の補正前の額と一致）。
+  // リンクは「サイト内のどのコンテンツにリンクいただいても結構です」⇒ noDeepLink なし。
+  ...([
+    ["R8", "https://www.town.noto.lg.jp/material/files/group/11/R8yosansyo.pdf", 16],
+    ["R7", "https://www.town.noto.lg.jp/material/files/group/1/R7.pdf", 15],
+    ["R5", "https://www.town.noto.lg.jp/material/files/group/11/0000022969.pdf", 13],
+    ["R4", "https://warp.ndl.go.jp/20220512/20220511093348id_/http://www.town.noto.lg.jp/open/info/0000021344.pdf", 13],
+  ] as const).map(([fy, url, rp]) => ({
+    id: `noto-town-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 能登町当初予算書・予算説明書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "能登町",
+    url,
+    landingPage: fy === "R4"
+      ? "https://warp.ndl.go.jp/20230208/20230207170109/http://www.town.noto.lg.jp/www/info/detail.jsp?common_id=18186"
+      : "https://www.town.noto.lg.jp/chosei/gyozaisei/4/1/2821.html",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "能登町（一般会計・団体コード174637）",
+    license: NOTO_TOWN_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueHeaderExtra: "事項別明細書|総括",
+      expenditureHeaderExtra: "一般財源|財源内訳|国県支出金地方債",
+      ...(fy === "R4" ? {
+        prevNote: "前年度額は令和3年度の当初予算の額です。令和3年度の当初予算は町長選挙のため骨格予算として編成されました（石川県「令和３年度市町普通会計当初予算について」）。",
+      } : {}),
+      ...(fy === "R7" ? {
+        prevNote: "前年度額は令和6年度の当初予算の額です。令和6年度の当初予算は令和6年能登半島地震への対応のため骨格予算として編成されました（石川県「令和６年度市町普通会計当初予算について」）。令和6年度は、町が公開している予算書の額（213億7,000万円）が議決された当初予算（218億2,000万円）と異なるため収録していません。",
+      } : {}),
     },
   } satisfies SourceEntry)),
 
