@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1228,
+  "budgetCount": 1227,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8108,
-  "fileCount": 10829,
-  "archivedCount": 5305,
+  "sourceCount": 8103,
+  "fileCount": 10824,
+  "archivedCount": 5307,
   "licenseOpen": 162,
-  "licensePermission": 7849,
+  "licensePermission": 7844,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -905,12 +905,6 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
-      "name": "津別町",
-      "code": "015440",
-      "years": 7,
-      "range": "R2〜R8（7年度）"
-    },
-    {
       "name": "斜里町",
       "code": "015458",
       "years": 7,
@@ -931,12 +925,6 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "芽室町",
       "code": "016373",
-      "years": 7,
-      "range": "R2〜R8（7年度）"
-    },
-    {
-      "name": "浦幌町",
-      "code": "016497",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1229,6 +1217,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "下郷町",
+      "code": "073628",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "南会津町",
       "code": "073687",
       "years": 7,
@@ -1477,6 +1471,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "吉岡町",
       "code": "103454",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "長野原町",
+      "code": "104248",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1939,6 +1939,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "日の出町",
       "code": "133051",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "奥多摩町",
+      "code": "133086",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4115,12 +4121,6 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
-      "name": "厚真町",
-      "code": "015814",
-      "years": 6,
-      "range": "R3〜R8（6年度）"
-    },
-    {
       "name": "新ひだか町",
       "code": "016101",
       "years": 6,
@@ -4153,12 +4153,6 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "野辺地町",
       "code": "024015",
-      "years": 6,
-      "range": "R3〜R8（6年度）"
-    },
-    {
-      "name": "横浜町",
-      "code": "024066",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
