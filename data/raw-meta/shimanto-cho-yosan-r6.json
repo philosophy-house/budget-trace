@@ -1,0 +1,15 @@
+{
+  "sourceId": "shimanto-cho-yosan-r6",
+  "files": [
+    {
+      "filename": "shimanto_cho_yosan_r6.pdf",
+      "sha256": "2538656c0cb508c30cba4fd2d66b6f8b50ed617ca11c84fb36bf990d1e10557e",
+      "bytes": 3991765,
+      "fetchedAt": "2026-12-10T10:18:04.454Z",
+      "fetchedFrom": "https://www.town.shimanto.lg.jp/download/?t=LD&id=11323&fid=56730",
+      "transform": [
+        "ext:.pdf"
+      ]
+    }
+  ]
+}

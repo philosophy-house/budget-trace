@@ -1,0 +1,15 @@
+{
+  "sourceId": "aki-yosansho-r7",
+  "files": [
+    {
+      "filename": "aki_yosansho_r7.pdf",
+      "sha256": "759d490dfb2ae2baf3e3087807d4a091038fc2df15fdbcf976723183b400372a",
+      "bytes": 2133024,
+      "fetchedAt": "2026-12-10T10:23:58.388Z",
+      "fetchedFrom": "https://www.city.aki.kochi.jp/download/?t=LD&id=6836&fid=72292",
+      "transform": [
+        "ext:.pdf"
+      ]
+    }
+  ]
+}
