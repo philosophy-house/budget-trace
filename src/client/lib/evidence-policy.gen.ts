@@ -54552,5 +54552,269 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.oyamazaki.kyoto.jp/material/files/group/23/R8tousyo_syuuseikketu.pdf",
     "license": "大山崎町ホームページに掲載されている個々の情報（文章、写真、イラストなど）についての著作権は原則として大山崎町に属します。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合のほか、教育目的の場合以外の目的について、無断で複製・転用することはできません。また、別サイトへの転載はご遠慮下さい。",
     "target": "file"
+  },
+  "/sources/kawanishi-yamagata-yosansho-r8/r8tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawanishi.yamagata.jp/machinojoho/zaisei/r8tousyo.pdf",
+    "license": "Copyright (c) Town of Kawanishi All rights reserved",
+    "target": "file"
+  },
+  "/sources/kawanishi-yamagata-yosansho-r7/r7tousyo_i.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawanishi.yamagata.jp/machinojoho/zaisei/r7tousyo_i.pdf",
+    "license": "Copyright (c) Town of Kawanishi All rights reserved",
+    "target": "file"
+  },
+  "/sources/kawanishi-yamagata-yosansho-r6/r6tousyoyosann_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawanishi.yamagata.jp/machinojoho/zaisei/r6tousyoyosann_ippan.pdf",
+    "license": "Copyright (c) Town of Kawanishi All rights reserved",
+    "target": "file"
+  },
+  "/sources/kawanishi-yamagata-yosansho-r5/r5yosanippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawanishi.yamagata.jp/machinojoho/zaisei/r5yosanippan.pdf",
+    "license": "Copyright (c) Town of Kawanishi All rights reserved",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r8/R8ippantousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/R8ippantousyo.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r7/R7ippanntousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/R7ippanntousyo.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r6/R6ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/R6ippann.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r5/20230220.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/20230220.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r4/9024.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/9024.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r3/8279.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/8279.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r8/3_1869_2923_up_zhwxpclg.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_2923_up_zhwxpclg.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r7/3_1869_613_up_q24nie4h.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_613_up_q24nie4h.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r6/3_1869_1_R6gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_1_R6gaiyou.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r5/3_1869_2_r5tousyogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_2_r5tousyogaiyou.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r4/3_1869_3_up_0BVJXTNV.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_3_up_0BVJXTNV.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r3/3_1869_4_R3tousyoyosanngaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_4_R3tousyoyosanngaiyo.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r2/3_1869_5_r2yosangaiyou02.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_5_r2yosangaiyou02.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/ooki-yosansho-r8/R8_tousyoyosannsyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_8/9584.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r7/r7_tousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_7/9055.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r6/r6tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_6/8370.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r5/r5tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_5/7877.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r4/r4tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_4/7440.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r3/3tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_2/6658.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r2/2tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_1/5000.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/saza-yosansho-r8/3_6161_shiryou1_dpinc4a6.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0036161/3_6161_shiryou1_dpinc4a6.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-yosansho-r6/3_5296_shiryou1_jhauatjk.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0035296/3_5296_shiryou1_jhauatjk.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-yosansho-r5/3_4486_shiryou1_e2v74iez.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0034486/3_4486_shiryou1_e2v74iez.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-yosansho-r4/3_3952_shiryou1_varuguv7.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0033952/3_3952_shiryou1_varuguv7.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-yosansho-r3/3_3473_shiryou1_4552xo7b.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0033473/3_3473_shiryou1_4552xo7b.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-yosansho-r2/3_3172_shiryou1_4m8lgdqw.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0033172/3_3172_shiryou1_4m8lgdqw.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kimotsuki-yosansho-r8/R8iltupan.pdf": {
+    "mode": "origin",
+    "href": "https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r7/R7_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20250907/20250906204336/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r6/R6_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240810/20240809105612/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r5/R5_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230907/20230906135228/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r4/R4_ippan1.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220908/20220907133810/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r3/r3_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210913/20210912212547/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r2/r2_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200915/20200915043254/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r8/2026030401.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/2675.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r7/R7gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20250420020108/https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/2675.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r6/01_R6gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240707/20240706220339/https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/2675.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r5/01_minamiaizu_gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230707/20230707032808/https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/2675.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r4/01R4gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220707193624/https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/1401.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r3/gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210711/20210711024717/https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/1401.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r2/20200313090855.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200413/20200412174537/http://www.minamiaizu.org/gyousei/cat11/000223.php",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
   }
 };
