@@ -3,7 +3,7 @@
   "sourceId": "daisen-tottori-yosan-gaiyou-r7",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-10T10:25:42.875Z",
+  "parsedAt": "2026-12-10T10:35:23.080Z",
   "unit": "thousandYen",
   "fiscalYear": "R7",
   "account": "一般会計",
@@ -12,7 +12,7 @@
   "prevRevenueTotal": 11460000,
   "prevExpenditureTotal": 11460000,
   "prevBasis": "当初",
-  "prevNote": "当年度は町長選挙に伴う骨格予算（政策的経費の計上を見送った予算）の当初額です。",
+  "prevNote": "当年度は政策的経費の計上を見送った骨格予算の当初額です。",
   "facts": [
     {
       "side": "revenue",

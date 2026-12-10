@@ -70991,10 +70991,15 @@ export const SOURCES: SourceEntry[] = [
     ["R2", "https://warp.ndl.go.jp/20220606/20220605000220id_/https://www.daisen.jp/system/site/upload/live/27399/atc_1582795935.pdf", 17, 75, 485],
   ] as const).map(([fy, url, page, cropFrom, cropTo]) => ({
     id: `daisen-tottori-yosan-gaiyou-${fy.toLowerCase()}`,
-    title: `${eraYear(fy)}年度 大山町当初予算の概要（一般会計の歳入・歳出の状況）`,
+    title: fy === "R3" ? "令和3年度 大山町議案説明資料（議案第16号 一般会計予算・当初予算の概要）"
+      : `${eraYear(fy)}年度 大山町当初予算の概要（一般会計の歳入・歳出の状況）`,
     publisher: "大山町",
     url,
-    landingPage: "https://www.daisen.jp/", noDeepLink: true,
+    // R3・R2 は発行元から削除済み ⇒ landingPage を WARP の旧サイトの概要ページにする（トップページへ振り替えても資料に着けない）。
+    landingPage: fy === "R3" ? "https://warp.ndl.go.jp/20220606/20220605000220/https://www.daisen.jp/1/10/34/48/2/z711/"
+      : fy === "R2" ? "https://warp.ndl.go.jp/20220606/20220605000220/https://www.daisen.jp/1/10/34/48/2/85/1/"
+      : "https://www.daisen.jp/",
+    noDeepLink: true,
     kind: "pdf" as const, fiscalYear: fy, scope: "大山町（一般会計・団体コード313866）",
     license: "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     parser: "kofu-yosansho" as const,
@@ -71005,7 +71010,7 @@ export const SOURCES: SourceEntry[] = [
       kanNoless: true,
       revenueHeaderExtra: "^計(?!.*,000100\\.0)|^うち",
       revenueCropX: { from: cropFrom, to: cropTo }, expenditureCropX: { from: cropFrom, to: cropTo },
-      ...(fy === "R7" || fy === "R3" ? { prevNote: "当年度は町長選挙に伴う骨格予算（政策的経費の計上を見送った予算）の当初額です。" } : {}),
+      ...(fy === "R7" || fy === "R3" ? { prevNote: "当年度は政策的経費の計上を見送った骨格予算の当初額です。" } : {}),
       ...(fy === "R8" ? { prevNote: "前年度額は令和7年度の骨格予算の当初額です。" } : {}),
       ...(fy === "R4" ? { prevNote: "前年度額は令和3年度の骨格予算の当初額です。" } : {}),
     },
