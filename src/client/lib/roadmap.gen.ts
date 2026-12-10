@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1057,
+  "budgetCount": 1065,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7235,
-  "fileCount": 9945,
+  "sourceCount": 7278,
+  "fileCount": 9988,
   "archivedCount": 5265,
   "licenseOpen": 162,
-  "licensePermission": 6976,
+  "licensePermission": 7019,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1475,6 +1475,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "神川町",
+      "code": "113832",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "上里町",
       "code": "113859",
       "years": 7,
@@ -1859,6 +1865,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "田上町",
+      "code": "153613",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "滑川市",
       "code": "162060",
       "years": 7,
@@ -1901,6 +1913,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "朝日町",
+      "code": "163431",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "七尾市",
       "code": "172022",
       "years": 7,
@@ -1939,6 +1957,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "内灘町",
       "code": "173657",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "宝達志水町",
+      "code": "173860",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4715,6 +4739,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（5年度）"
     },
     {
+      "name": "ときがわ町",
+      "code": "113492",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
+    },
+    {
       "name": "品川区",
       "code": "131091",
       "years": 5,
@@ -5127,6 +5157,18 @@ export const ROADMAP_PROGRESS = {
       "code": "113018",
       "years": 4,
       "range": "R2〜R8（4年度）"
+    },
+    {
+      "name": "鳩山町",
+      "code": "113484",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "美里町",
+      "code": "113816",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
     },
     {
       "name": "渋谷区",
@@ -5761,6 +5803,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "鎌倉市",
       "code": "142042",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "松田町",
+      "code": "143634",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },

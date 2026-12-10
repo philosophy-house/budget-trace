@@ -1,0 +1,12 @@
+{
+  "sourceId": "asahi-toyama-yosan-gaiyou-r3",
+  "files": [
+    {
+      "filename": "01.pdf",
+      "sha256": "5681cbb59b0664965e1c5efee36440daadac92995f763bf7356e31e4db2acc7f",
+      "bytes": 356011,
+      "fetchedAt": "2026-12-10T11:37:39.477Z",
+      "fetchedFrom": "https://www.town.asahi.toyama.jp/material/files/group/2/01.pdf"
+    }
+  ]
+}
