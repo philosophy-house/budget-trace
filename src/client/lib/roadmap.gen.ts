@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1044,
+  "budgetCount": 1053,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7157,
-  "fileCount": 9867,
-  "archivedCount": 5254,
+  "sourceCount": 7212,
+  "fileCount": 9922,
+  "archivedCount": 5255,
   "licenseOpen": 155,
-  "licensePermission": 6905,
+  "licensePermission": 6960,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2075,8 +2075,26 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "松川町",
+      "code": "204021",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "坂城町",
       "code": "205214",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "小布施町",
+      "code": "205419",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "飯綱町",
+      "code": "205907",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2447,6 +2465,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "南伊勢町",
+      "code": "244724",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "彦根市",
       "code": "252026",
       "years": 7,
@@ -2551,6 +2575,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "精華町",
       "code": "263664",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "京丹波町",
+      "code": "264075",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4013,6 +4043,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "珠洲市",
+      "code": "172057",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "かほく市",
       "code": "172090",
       "years": 6,
@@ -4051,6 +4087,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "駒ケ根市",
       "code": "202100",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "高森町",
+      "code": "204030",
       "years": 6,
       "range": "R2〜R8（6年度）"
     },
@@ -5169,6 +5211,18 @@ export const ROADMAP_PROGRESS = {
       "code": "243418",
       "years": 4,
       "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "朝日町",
+      "code": "243434",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "竜王町",
+      "code": "253847",
+      "years": 4,
+      "range": "R4〜R8（4年度）"
     },
     {
       "name": "愛荘町",

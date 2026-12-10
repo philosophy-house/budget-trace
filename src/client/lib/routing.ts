@@ -689,6 +689,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "464929": "kimotsuki",
   "063827": "kawanishi-yamagata", // ⚠ 兵庫県川西市 282171 が "kawanishi"
   "073687": "minamiaizu",
+  "204030": "takamori-nagano", // ⚠ 熊本県高森町 434281 とは別団体
+  "204021": "matsukawa-nagano", // ⚠ 北安曇郡松川村 204820 とは別団体
+  "205419": "obuse",
+  "205907": "iizuna",
+  "172057": "suzu",
+  "243434": "asahi-mie", // ⚠ 千葉県旭市 122157 が "asahi"。富山県・山形県にも朝日町がある
+  "244724": "minamiise",
+  "253847": "ryuoh",
+  "264075": "kyotamba",
   "443417": "hiji",
   "413461": "miyaki",
   "422096": "tsushima-nagasaki", // ⚠ 愛知県津島市 232084 が "tsushima"
