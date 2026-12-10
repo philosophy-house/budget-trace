@@ -54555,67 +54555,67 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/ishikawa-fukushima-yosan-setsumei-r8/58a6ea0c98935ba02d30eb1a45584990.pdf": {
     "mode": "origin",
-    "href": "https://www.town.ishikawa.fukushima.jp/admin/admin/03/8yosan.html.html",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
     "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
     "target": "page"
   },
   "/sources/ishikawa-fukushima-yosan-setsumei-r7/r7tousyo02.pdf": {
     "mode": "origin",
-    "href": "https://www.town.ishikawa.fukushima.jp/admin/7yosan.html",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
     "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
     "target": "page"
   },
   "/sources/ishikawa-fukushima-yosan-setsumei-r6/bf1e2acb10f5d1a43233c9dbacfa4f18.pdf": {
     "mode": "origin",
-    "href": "https://www.town.ishikawa.fukushima.jp/admin/6yosan.html",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
     "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
     "target": "page"
   },
   "/sources/ishikawa-fukushima-yosan-setsumei-r5/9d0ba02c538542edf70fdb1811caab3a.pdf": {
     "mode": "origin",
-    "href": "https://www.town.ishikawa.fukushima.jp/admin/5yosan.html",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
     "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
     "target": "page"
   },
   "/sources/ishikawa-fukushima-yosan-setsumei-r4/r04tousyo_setsumei.pdf": {
     "mode": "origin",
-    "href": "https://www.town.ishikawa.fukushima.jp/admin/admin/03/01/r4.html",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
     "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
     "target": "page"
   },
   "/sources/ishikawa-fukushima-yosan-setsumei-r3/r03tousyo_setsumei.pdf": {
     "mode": "origin",
-    "href": "https://www.town.ishikawa.fukushima.jp/admin/admin/03/01/r3.html",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
     "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
     "target": "page"
   },
   "/sources/ishikawa-fukushima-yosan-setsumei-r2/r02tousyo_setsumei.pdf": {
     "mode": "origin",
-    "href": "https://www.town.ishikawa.fukushima.jp/admin/admin/03/01/r2.html",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
     "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
     "target": "page"
   },
   "/sources/wakuya-yosansho-r8/r8_00_ippanyosan.pdf": {
     "mode": "origin",
-    "href": "https://www.town.wakuya.miyagi.jp/gyose/zaise/jokyo.html",
+    "href": "https://www.town.wakuya.miyagi.jp/",
     "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
   "/sources/wakuya-yosansho-r7/r7_00_ippanyosan.pdf": {
     "mode": "origin",
-    "href": "https://www.town.wakuya.miyagi.jp/gyose/zaise/jokyo.html",
+    "href": "https://www.town.wakuya.miyagi.jp/",
     "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
   "/sources/wakuya-yosansho-r6/r6_00_ippanyosan_1.pdf": {
     "mode": "origin",
-    "href": "https://www.town.wakuya.miyagi.jp/gyose/zaise/jokyo.html",
+    "href": "https://www.town.wakuya.miyagi.jp/",
     "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
   "/sources/wakuya-yosansho-r5/r5_00_ippanyosan.pdf": {
     "mode": "origin",
-    "href": "https://www.town.wakuya.miyagi.jp/gyose/zaise/jokyo.html",
+    "href": "https://www.town.wakuya.miyagi.jp/",
     "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
@@ -54717,13 +54717,13 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/fujisaki-yosansho-r8/20260225-164949.pdf": {
     "mode": "origin",
-    "href": "https://www.town.fujisaki.lg.jp/index.cfm/9,20672,35,209,html",
+    "href": "https://www.town.fujisaki.lg.jp/",
     "license": "藤崎町ホームページに掲載されている記事・写真等の著作権は、基本的に藤崎町に帰属します。藤崎町ホームページに掲載されている記事・写真等を権利者の許可なく利用することを禁止いたします。記事・写真等の利用を希望される場合は、藤崎町役場経営戦略課企画調整係までお問い合わせください。",
     "target": "page"
   },
   "/sources/fujisaki-yosansho-r7/20250313-110619.pdf": {
     "mode": "origin",
-    "href": "https://www.town.fujisaki.lg.jp/index.cfm/9,20672,35,209,html",
+    "href": "https://www.town.fujisaki.lg.jp/",
     "license": "藤崎町ホームページに掲載されている記事・写真等の著作権は、基本的に藤崎町に帰属します。藤崎町ホームページに掲載されている記事・写真等を権利者の許可なく利用することを禁止いたします。記事・写真等の利用を希望される場合は、藤崎町役場経営戦略課企画調整係までお問い合わせください。",
     "target": "page"
   }
