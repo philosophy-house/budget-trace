@@ -1,0 +1,12 @@
+{
+  "sourceId": "ono-fukushima-yosansho-r4",
+  "files": [
+    {
+      "filename": "11630.pdf",
+      "sha256": "04f4c00785d85b2072e5b24c40a5777649a90782fb9e690731eada5d372e527a",
+      "bytes": 11340632,
+      "fetchedAt": "2026-12-10T12:50:32.534Z",
+      "fetchedFrom": "https://www.town.ono.fukushima.jp/uploaded/attachment/11630.pdf"
+    }
+  ]
+}
