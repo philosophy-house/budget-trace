@@ -739,6 +739,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "016497": "urahoro",
   "015440": "tsubetsu",
   "024066": "yokohama-aomori", // ⚠ 神奈川県横浜市 141003 が "yokohama"
+  "015814": "atsuma",
   // ---- 第187巡ここまで ----
   // 第181巡（2026-12-10・§13-199）
   "223026": "kawazu",
