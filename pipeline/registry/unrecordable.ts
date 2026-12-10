@@ -6078,10 +6078,11 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   },
   {
     // 東みよし町（364894）。財政・行政改革（/chosei/zaisei/）は財政状況資料集・健全化判断比率・財務書類・決算状況（H17〜H21）だけ。Wayback の CDX（19,948行）にも予算書の名前は無い。WARP は未確認。
-    //   款別に近いのは「広報東みよし」4月号の当初予算特集（R8〜R2）だけで、7年度ともテキスト層が無く、歳入は「譲与税等」にまとめられ、金額は万円。
+    //   款別に近いのは「広報東みよし」4月号の当初予算特集（R8〜R2）だけで、歳入は「譲与税等」にまとめられ、金額は万円。
+    //   R7〜R2 の号はフォント0件で文字がすべて画像、R8（2026年4・5月号）はフォント2件とも ToUnicode が無く、どの号も pdftotext は20〜37バイト（2026-12-10 実測）。
     code: "364894", name: "東みよし町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["no-material", "scanned-image", "format-mismatch"],
-    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の当初予算の記事は、文字が画像で読み取れず、歳入は複数の款がまとめられ、金額は万円単位に丸められている。",
+    categories: ["no-material", "format-mismatch", "scanned-image", "broken-text-layer"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の当初予算の記事は、文字として読み取れず（令和7年度以前の号は文字が画像、令和8年度の号は文字の対応表が無い）、歳入は複数の款がまとめられ、金額は万円単位に丸められている。",
     url: "https://www.town.higashimiyoshi.lg.jp/chosei/zaisei/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-179",
   },
