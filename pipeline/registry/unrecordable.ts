@@ -6710,7 +6710,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   広報あじがさわ4月号（R8〜R5 は p.6）の当初予算は万円の円グラフで、歳入は「地方譲与税など」に複数の款をまとめ、款ごとの前年度額は無い。
     code: "023213", name: "鰺ケ沢町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "一般会計の予算書・予算の概要がウェブに掲載されていない。広報の当初予算の記事は、万円単位の円グラフで歳入の款をまとめていて、前年度は総額しか無い。",
+    reason: "一般会計の予算書・予算の概要がウェブに掲載されていない。広報の当初予算の記事は、万円単位の円グラフで歳入の款をまとめていて、款ごとの前年度の額が無い。",
     url: "https://www.town.ajigasawa.lg.jp/gyosei_jyoho/zaisei.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
   },
