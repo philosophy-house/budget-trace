@@ -1623,6 +1623,9 @@ const MUTSUZAWA_LICENSE =
   "睦沢町ホームページに掲載されている文章、画像等の著作権は、睦沢町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。";
 // 豊丘村は著作権・利用条件の条項がサイトに無く、フッターだけ（予算ページの版。`@` と全角スペースは原文のまま・license-no-grant.ts）
 const TOYOOKA_NAGANO_LICENSE = "Copyright @ Village of Toyooka　All Rights Reserved";
+// 長柄町「リンク・著作権・免責事項」の「著作権について」（/site/userguide/560.html・2026-12-10）
+const NAGARA_LICENSE =
+  "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。";
 // 第181巡のライセンス原文ここまで
 
 // 第159巡（docs/data-sources.md §13-177）のライセンス原文
@@ -76289,6 +76292,42 @@ export const SOURCES: SourceEntry[] = [
       revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
     },
   } satisfies SourceEntry,
+  // 長柄町（千葉県長生郡・団体コード124265 ＝ 総務省 R6.json から実引き）。「長柄町予算書」（一般会計＋特別会計の合冊）の「歳入歳出予算事項別明細書 １．総括」。千円。
+  //   歳入23款・歳出13款。歳入は見開き（款名＋本年度のページと、前年度＋比較のページ）⇒ revenueSpread。
+  //   見出しは「総括」（「歳入」だと先頭行の「歳入歳出予算事項別明細書」に当たり「１．総括」を款1 に数えて throw）。
+  //   物理ページ: R8・R7・R6・R4 は 15/16/17、R5・R3 は 14/15/16（印字は全年度 10/11/12）。
+  //   R5・R4・R3 は現行 404 ⇒ Wayback の写し。⚠ R3 の 2021-05 の捕捉は 1,048,576 バイトで切れている（使わない）。
+  //   前年度列は当初（R8←R7〜R4←R3 の5組×36款が全件一致。R3 の前年度は R2 のスキャン画像と町税・地方譲与税・合計で一致）。「骨格」「肉付」0件。町長選は8月。
+  //   R2 は予算書がスキャン画像 ⇒ unrecordable.ts。
+  //   リンク「ただし、リンク設定はトップページ…へお願いします。他のページへのリンクは…ご遠慮ください。」（山口・香芝・坂戸と同じ型）⇒ noDeepLink。
+  ...([
+    ["R8", "https://www.town.nagara.chiba.jp/uploaded/attachment/6689.pdf", "https://www.town.nagara.chiba.jp/soshiki/2/51.html", 15],
+    ["R7", "https://www.town.nagara.chiba.jp/uploaded/attachment/5679.pdf", "https://www.town.nagara.chiba.jp/soshiki/2/51.html", 15],
+    ["R6", "https://www.town.nagara.chiba.jp/uploaded/attachment/4857.pdf", "https://www.town.nagara.chiba.jp/soshiki/2/51.html", 15],
+    ["R5", "https://web.archive.org/web/20230508174258id_/https://www.town.nagara.chiba.jp/uploaded/attachment/4248.pdf",
+      "https://web.archive.org/web/20240720224631/https://www.town.nagara.chiba.jp/soshiki/2/51.html", 14],
+    ["R4", "https://web.archive.org/web/20221222213730id_/https://www.town.nagara.chiba.jp/uploaded/attachment/3649.pdf",
+      "https://web.archive.org/web/20221201053217/https://www.town.nagara.chiba.jp/soshiki/2/51.html", 15],
+    ["R3", "https://web.archive.org/web/20211229013849id_/https://www.town.nagara.chiba.jp/uploaded/attachment/2793.pdf",
+      "https://web.archive.org/web/20221201053217/https://www.town.nagara.chiba.jp/soshiki/2/51.html", 14],
+  ] as const).map(([fy, url, landingPage, np]) => ({
+    id: `nagara-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 長柄町予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "長柄町",
+    url, landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "長柄町（一般会計・団体コード124265）",
+    license: NAGARA_LICENSE,
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenueSpread: { namePage: np, amountPage: np + 1 },
+      expenditurePage: np + 2,
+      revenueHeading: "総括",
+      expenditureHeading: "歳出",
+    },
+  } satisfies SourceEntry)),
   // ---- 第181巡ここまで ----
   // ==== 第159巡（2026-12-10・docs/data-sources.md §13-177）====
   // 高森町（長野県下伊那郡・団体コード204030。⚠ 熊本県高森町 434281 とは別団体）。

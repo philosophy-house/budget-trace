@@ -7020,6 +7020,14 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.vill.takayama.nagano.jp/docs/7089746.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-199",
   },
+  {
+    // 長柄町（千葉県）R2。R8〜R3 は予算書の総括で収録済み。R2 の予算書（2112.pdf・Wayback 20211229013843・53.8MB）は表紙以外が 600dpi の画像でテキスト層が無い。
+    code: "124265", name: "長柄町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "予算書がスキャン画像で、テキストが入っていない。",
+    url: "https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-199",
+  },
   // ---- 第181巡ここまで ----
   // ==== 第159巡（2026-12-10・docs §13-177）====
   {
