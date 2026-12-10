@@ -287,6 +287,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "113271": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度",
+        "reason": "予算書の款別の表は文字が図形として描かれていて読み取れない。文字を読める附属説明資料は款・項・目・節が数十ページに混ざった明細で、款別の合計の表になっていない。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "この年度の予算書と附属説明資料は全ページがスキャン画像で、機械で読める文字が入っていない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "113417": {
     "budget": [
       {
@@ -312,6 +326,33 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和6年度",
         "reason": "当初予算書の款別の表（歳入歳出予算事項別明細書の総括）は掲載されているが、文字が図形として書き出されていて、文字の情報が入っていない。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "113484": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度・令和3年度・令和2年度",
+        "reason": "この年度の予算書と参考資料は全ページがスキャン画像で、機械で読める文字が入っていない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "113492": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和3年度",
+        "reason": "令和6年度の予算書は款別の表の文字が図形として描かれていて読み取れない。令和3年度の予算書はスキャン画像で、機械で読める文字が入っていない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "113816": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度・令和3年度・令和2年度",
+        "reason": "町の予算のページは令和5年度から始まっていて、それより前の予算書は掲載されていない。広報紙の予算の記事は款別に前年度の金額が無い。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -769,6 +810,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度",
         "reason": "当初予算は町議会で修正可決されたが、掲載されている予算の概要・予算書は修正前の原案で、修正後の款別の表が無い。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "143634": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "この年度の予算書は文字が図形として描かれていて読み取れない。予算の概要の表は万円単位に丸められていて、款と項が同じ表に混ざっている。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -1445,6 +1495,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和2年度",
         "reason": "令和2年度の当初予算の資料は紙をスキャンした画像だけで文字の情報が無く、予算書は見当たらない（発行元のページも消えている）。",
         "checkedOn": "2026-10-26"
+      }
+    ]
+  },
+  "223018": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "町が掲載している当初予算書は全ページがスキャン画像で、機械で読める文字が入っていない。広報紙の当初予算の記事は款別がグラフだけで、前年度の金額が無い。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -5132,6 +5191,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "112186": [
     "budget"
   ],
+  "113271": [
+    "budget"
+  ],
   "121002": [
     "report"
   ],
@@ -5193,6 +5255,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "222194": [
+    "budget"
+  ],
+  "223018": [
     "budget"
   ],
   "233421": [
