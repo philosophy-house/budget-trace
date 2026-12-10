@@ -7363,6 +7363,55 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-191",
   },
   // ---- 第173巡ここまで ----
+  // ==== 第179巡（2026-12-10・docs/data-sources.md §13-197）====
+  {
+    // 大空町（015644）。財政課「当初予算状況」の年度ページ（H18〜R8）の添付は「今年のまちの予算」1件だけで、予算書は無い。
+    //   p.3 の一般会計予算の内訳は当年度の万円だけで、歳入は複数の款を「各交付金等」にまとめる。p.7「前年度予算との比較」は千万円の棒グラフ。
+    //   「財政状況公表（上）」（p.4 歳入状況調・p.5 歳出状況調・千円）に款別の当初予算額があるが1冊1年度分で前年度の列が無い（2列目は補正額）。
+    code: "015644", name: "大空町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書がウェブに無い。毎年度の予算の概要は款別が当年度の万円だけで、歳入の複数の款をまとめており、前年度との比較はグラフだけ。財政状況の公表には款別の当初予算額があるが、1冊に1年度分だけで、前年度の額の列が無い。",
+    url: "https://www.town.ozora.hokkaido.jp/machinoshirase/gyozaisei/1/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-197",
+  },
+  {
+    // 当麻町（014541）。財政カテゴリ（/all-about/01/06）の7件に予算の資料が無く、サイト内検索で「当初予算」「予算書」は0件。
+    //   予算は広報とうま5月号の特集だけ（R8〜R5 を確認）。歳入は「諸収入等」「その他」にまとめた円グラフ、歳出は当年度の万円と増減率だけで合計の行も無い。
+    code: "014541", name: "当麻町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。予算は広報の特集だけで、歳入は款をまとめた円グラフ、歳出は当年度の額と増減率だけで、前年度の額が無い。",
+    url: "https://www.town.tohma.hokkaido.jp/all-about/01/06",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-197",
+  },
+  {
+    // 足寄町（016471）。財政情報（/kurashi/about-town/gyosei/zaisei/）は健全化判断比率・財務書類・交付金の使途などで、予算・財政事情の公表が無い。
+    //   広報あしょろ5月号「まちの予算 主要事業」（R8・R7・R6・R4・R3・R2 を確認）は円グラフで当年度の額と構成比だけ、歳出は小さい款を「その他」にまとめる。
+    //   前年度との比較は会計ごとの総額の増減だけ。R5 の特集の号は特定できていない。
+    code: "016471", name: "足寄町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。款別の額は広報の円グラフだけで、当年度の額と構成比のみ（歳出は小さい款を「その他」にまとめている）。前年度との比較は会計ごとの総額だけ。",
+    url: "https://www.town.ashoro.hokkaido.jp/kurashi/about-town/gyosei/zaisei/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-197",
+  },
+  {
+    // 八峰町（053490）R6〜R4。年度ページ（R6 /archive/p20240318140836・R5 /archive/p20230405143947・R4 /archive/contents-622）には予算書と補正だけで説明資料が無い。
+    //   予算書は Producer「Microsoft: Print To PDF」の画像だけの PDF（テキストは全体で255〜1,231文字）。広報はっぽうの予算特集は前年度を「％増」だけで示す。
+    code: "053490", name: "八峰町", dataset: "budget", fiscalYears: ["R6", "R5", "R4"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は画像だけの PDF で文字が入っておらず、款別の前年度の額がわかる説明資料もウェブに無い。",
+    url: "https://www.town.happo.lg.jp/genre/kurashi/ghosei/zaisei",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-197",
+  },
+  {
+    // 本別町（016462）R7〜R2。予算書をウェブに載せたのは R8（議会のページの第1回定例会の配布資料）が初めて。議会のページの Wayback（2021-03〜2025-05）と
+    //   /web/ 配下の CDX（7,218 URL）に予算書・予算概要の PDF は無い。広報ほんべつは電子ブックの JPEG だけで、4月号の予算特集は歳出の当年度の円グラフだけ。
+    code: "016462", name: "本別町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算書がウェブに載ったのは令和8年度が初めてで、それより前の年度の予算書・予算の概要は見つからない。広報の予算特集は画像で、前年度の款別の額が無い。",
+    url: "https://www.town.honbetsu.hokkaido.jp/web/parliament/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-197",
+  },
+  // ---- 第179巡ここまで ----
   // ---- 第181巡（§13-199）----
   {
     // 川北町（石川県）。予算書・予算説明書・予算概要はウェブに無い（財政ページ /gyosei1/soumu/entry-172.html とサイトマップで確認）。

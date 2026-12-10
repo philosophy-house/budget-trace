@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1169,
+  "budgetCount": 1176,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7800,
-  "fileCount": 10519,
-  "archivedCount": 5290,
+  "sourceCount": 7838,
+  "fileCount": 10557,
+  "archivedCount": 5296,
   "licenseOpen": 162,
-  "licensePermission": 7541,
+  "licensePermission": 7579,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -767,6 +767,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "夕張市",
+      "code": "012092",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "岩見沢市",
       "code": "012106",
       "years": 7,
@@ -881,6 +887,24 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "新十津川町",
+      "code": "014320",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "鷹栖町",
+      "code": "014524",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "羽幌町",
+      "code": "014842",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "斜里町",
       "code": "015458",
       "years": 7,
@@ -901,6 +925,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "芽室町",
       "code": "016373",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "弟子屈町",
+      "code": "016659",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -6241,6 +6271,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "栗原市",
       "code": "042137",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "八峰町",
+      "code": "053490",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
