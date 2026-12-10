@@ -1,0 +1,12 @@
+{
+  "sourceId": "katsuura-tokushima-yosansho-r5",
+  "files": [
+    {
+      "filename": "1.pdf",
+      "sha256": "3074d47dc08cf0db475f7b402cae2031f2566c7a61793f52ee1feaefadabca56",
+      "bytes": 1357690,
+      "fetchedAt": "2026-12-10T15:14:32.355Z",
+      "fetchedFrom": "https://www.town.katsuura.lg.jp/docs/2023041400040/file_contents/1.pdf"
+    }
+  ]
+}
