@@ -310,4 +310,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第170巡（2026-12-10・docs/data-sources.md §13-188）: 著作権・利用条件・リンクのページがサイトに無く、フッターだけ
   { who: "河内町（茨城）", license: "©KAWACHI TOWN." },
   { who: "五霞町", license: "© GOKA TOWN." },
+  // 第159巡（2026-12-10・docs/data-sources.md §13-177）: 朝日町（三重県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ。
+  //   オープンデータ規約は「本規約は、掲載データにおいてのみ適用されます。」で、掲載データ6件に予算・財政は無い ⇒ 要許可へ倒す
+  { who: "朝日町（三重県）", license: "Copyright © Asahi Town. All Rights Reserved." },
+  // 第155巡（2026-12-10・docs/data-sources.md §13-173）: 丸森町のサイトポリシーは著作権の帰属だけを書き、許諾の述語が無い
+  { who: "丸森町", license: "このホームページに掲載されているコンテンツ等の著作権は、原則として丸森町または現権利者に帰属しています。" },
+  //   一戸町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "一戸町", license: "Copyright (c) 2020 Ichinohe town. All Rights Reserved." },
 ];
