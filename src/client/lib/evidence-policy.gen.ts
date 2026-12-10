@@ -57703,6 +57703,48 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当ホームページに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として日高町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、日高町の許可なく、当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "page"
   },
+  "/sources/kimino-yosan-gaiyou-r8/R8_toshoyosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimino.wakayama.jp/material/files/group/2/R8_toshoyosangaiyo.pdf",
+    "license": "ライセンス表示のない画像ファイルや添付ファイルは著作権の対象となっているため、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、上記著作権の対象に該当するコンテンツを複製・転用する際は、必ず事前にそれぞれのコンテンツを所管する各担当にご相談ください。",
+    "target": "file"
+  },
+  "/sources/kimino-yosan-gaiyou-r7/R7_toshoyosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimino.wakayama.jp/material/files/group/2/R7_toshoyosangaiyo.pdf",
+    "license": "ライセンス表示のない画像ファイルや添付ファイルは著作権の対象となっているため、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、上記著作権の対象に該当するコンテンツを複製・転用する際は、必ず事前にそれぞれのコンテンツを所管する各担当にご相談ください。",
+    "target": "file"
+  },
+  "/sources/kimino-yosan-gaiyou-r6/R6_yosangaiyousetumeisyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimino.wakayama.jp/material/files/group/2/R6_yosangaiyousetumeisyo.pdf",
+    "license": "ライセンス表示のない画像ファイルや添付ファイルは著作権の対象となっているため、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、上記著作権の対象に該当するコンテンツを複製・転用する際は、必ず事前にそれぞれのコンテンツを所管する各担当にご相談ください。",
+    "target": "file"
+  },
+  "/sources/kimino-yosan-gaiyou-r5/R5_yosangaiyousetumeisyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimino.wakayama.jp/material/files/group/1/R5_yosangaiyousetumeisyo.pdf",
+    "license": "ライセンス表示のない画像ファイルや添付ファイルは著作権の対象となっているため、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、上記著作権の対象に該当するコンテンツを複製・転用する際は、必ず事前にそれぞれのコンテンツを所管する各担当にご相談ください。",
+    "target": "file"
+  },
+  "/sources/kimino-yosan-gaiyou-r4/R4_yosangaiyousyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220305/20220305050055id_/https://www.town.kimino.wakayama.jp/material/files/group/2/R4_yosangaiyousyo.pdf",
+    "license": "ライセンス表示のない画像ファイルや添付ファイルは著作権の対象となっているため、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、上記著作権の対象に該当するコンテンツを複製・転用する際は、必ず事前にそれぞれのコンテンツを所管する各担当にご相談ください。",
+    "target": "file"
+  },
+  "/sources/kimino-yosan-gaiyou-r3/R3_yosangaiyousyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210307/20210306182037id_/https://www.town.kimino.wakayama.jp/material/files/group/2/R3_yosangaiyousyo.pdf",
+    "license": "ライセンス表示のない画像ファイルや添付ファイルは著作権の対象となっているため、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、上記著作権の対象に該当するコンテンツを複製・転用する際は、必ず事前にそれぞれのコンテンツを所管する各担当にご相談ください。",
+    "target": "file"
+  },
+  "/sources/kimino-yosan-gaiyou-r2/R2_yosangaiyousyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200312/20200311162513id_/https://www.town.kimino.wakayama.jp/material/files/group/2/R2_yosangaiyousyo.pdf",
+    "license": "ライセンス表示のない画像ファイルや添付ファイルは著作権の対象となっているため、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、上記著作権の対象に該当するコンテンツを複製・転用する際は、必ず事前にそれぞれのコンテンツを所管する各担当にご相談ください。",
+    "target": "file"
+  },
   "/sources/tarumizu-yosansho-r8/r08tousyosann.pdf": {
     "mode": "origin",
     "href": "https://www.city.tarumizu.lg.jp/",
