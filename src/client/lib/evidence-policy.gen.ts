@@ -62251,6 +62251,180 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "個人的な利用を目的として印字や保存等する場合、その他著作権法により認められる場合を除き、コンテンツをサイト運営者、原著作者またはその他の権利者の許諾を得ることなく、複製、公衆送信、改変、切除、お客様のウェブサイトへの転載等する行為は著作権法により禁止されていますので、事前にサイト運営者にご連絡の上、許諾を得ていただくようお願いいたします。なお、肖像、第三者の著作物・商標等が含まれている場合、サイト運営者が不適切と判断する場合等、ご利用をお断りする場合もあります。",
     "target": "page"
   },
+  "/sources/yoshika-yosansho-r8/202602.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshika.lg.jp/about/zaiseijohou/reiwa8nendoyosan.data/202602.pdf",
+    "license": "Copyright© Yoshika Town. All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/yoshika-yosansho-r7/20250301.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshika.lg.jp/about/zaiseijohou/reiwa7nendoyosan.data/20250301.pdf",
+    "license": "Copyright© Yoshika Town. All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/yoshika-yosansho-r6/060301.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshika.lg.jp/about/zaiseijohou/yosan06.data/060301.pdf",
+    "license": "Copyright© Yoshika Town. All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/yoshika-yosansho-r4/04tosyo01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshika.lg.jp/about/zaiseijohou/yosan04.data/04tosyo01.pdf",
+    "license": "Copyright© Yoshika Town. All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/yoshika-yosansho-r3/03tosyo01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshika.lg.jp/about/zaiseijohou/yosan03.data/03tosyo01.pdf",
+    "license": "Copyright© Yoshika Town. All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/yoshika-yosansho-r2/02tosyo01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshika.lg.jp/about/zaiseijohou/yosan02.data/02tosyo01.pdf",
+    "license": "Copyright© Yoshika Town. All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/chikuhoku-yosansho-r8/01一般R8当初.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/3360.html",
+    "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
+    "target": "page"
+  },
+  "/sources/chikuhoku-yosansho-r7/01R7当初（R7年3月17日議決）.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/3360.html",
+    "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
+    "target": "page"
+  },
+  "/sources/chikuhoku-yosansho-r6/33586a597223df625524d4d17b51b9e0-7.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/3360.html",
+    "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
+    "target": "page"
+  },
+  "/sources/chikuhoku-yosansho-r5/d542a2c65caf3ea0352cb673cfb2b4a9.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/3360.html",
+    "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
+    "target": "page"
+  },
+  "/sources/chikuhoku-yosan-shiryou-r4/0cfbfac374ab25480a588ff807b50a91.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/3360.html",
+    "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
+    "target": "page"
+  },
+  "/sources/misato-shimane-yosan-gaiyou-r8/20260317120104673449ce785.pdf": {
+    "mode": "origin",
+    "href": "https://gov.town.shimane-misato.lg.jp/files/original/20260317120104673449ce785.pdf",
+    "license": "当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/misato-shimane-yosan-gaiyou-r7/202503141704152087600bdb9.pdf": {
+    "mode": "origin",
+    "href": "https://gov.town.shimane-misato.lg.jp/files/original/202503141704152087600bdb9.pdf",
+    "license": "当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/misato-shimane-yosan-gaiyou-r6/202403131124297736abf99b8.pdf": {
+    "mode": "origin",
+    "href": "https://gov.town.shimane-misato.lg.jp/files/original/202403131124297736abf99b8.pdf",
+    "license": "当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/misato-shimane-yosan-gaiyou-r5/20230321094647839a3829164.pdf": {
+    "mode": "origin",
+    "href": "https://gov.town.shimane-misato.lg.jp/files/original/20230321094647839a3829164.pdf",
+    "license": "当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/misato-shimane-yosan-gaiyou-r4/2022031508395154267159655.pdf": {
+    "mode": "origin",
+    "href": "https://gov.town.shimane-misato.lg.jp/files/original/2022031508395154267159655.pdf",
+    "license": "当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/misato-shimane-yosan-gaiyou-r3/20210330164814047719327a6.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210721/20210720054536/https://gov.town.shimane-misato.lg.jp/files/original/20210330164814047719327a6.pdf",
+    "license": "当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/iinan-yosansho-r8/7587.pdf": {
+    "mode": "origin",
+    "href": "https://www.iinan.jp/uploaded/attachment/7587.pdf",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/iinan-yosansho-r7/6242.pdf": {
+    "mode": "origin",
+    "href": "https://www.iinan.jp/uploaded/attachment/6242.pdf",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/iinan-yosansho-r6/5214.pdf": {
+    "mode": "origin",
+    "href": "https://www.iinan.jp/uploaded/attachment/5214.pdf",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/iinan-yosansho-r5/4329.pdf": {
+    "mode": "origin",
+    "href": "https://www.iinan.jp/uploaded/attachment/4329.pdf",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/iinan-yosansho-r4/2880.pdf": {
+    "mode": "origin",
+    "href": "https://www.iinan.jp/uploaded/attachment/2880.pdf",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/chihayaakasaka-yosan-gaiyou-r8/hatinennhuzoku.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/hishozaisei/zaisei/nendobetu/yosan/12070.html",
+    "license": "千早赤阪村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、千早赤阪村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/chihayaakasaka-yosan-gaiyou-r7/huzoku.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/hishozaisei/zaisei/nendobetu/yosan/9562.html",
+    "license": "千早赤阪村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、千早赤阪村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/chihayaakasaka-yosan-gaiyou-r6/R6gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/hishozaisei/zaisei/nendobetu/yosan/8741.html",
+    "license": "千早赤阪村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、千早赤阪村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/chihayaakasaka-yosan-gaiyou-r5/fuzokusetumeiR5.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/hishozaisei/zaisei/nendobetu/yosan/7799.html",
+    "license": "千早赤阪村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、千早赤阪村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/chihayaakasaka-yosan-gaiyou-r4/R03yosan_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/soumu/hishozaisei/zaisei/nendobetu/yosan/7168.html",
+    "license": "千早赤阪村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、千早赤阪村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/yura-wakayama-yosansho-r8/ippantousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yura.lg.jp/tyousei/06/2026031200019.html",
+    "license": "当ホームページに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として由良町に帰属し、国際条約・法律等によって保護されています。（一部の画像等の著作権は、原著作者が所有しています。）また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、由良町の許可なく、当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/shimoichi-yosansho-r7/R7_ippann_tosyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimoichi.lg.jp/cmsfiles/contents/0000001/1709/R7_ippann_tosyo.pdf",
+    "license": "Copyright (C) Shimoichi town All Rights Reserved.",
+    "target": "file"
+  },
   "/sources/amagi-yosan-gaiyou-r8/R8______________.pdf": {
     "mode": "origin",
     "href": "https://www.town.amagi.lg.jp/fs/2/8/8/3/0/_/R8______________.pdf",
