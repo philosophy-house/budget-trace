@@ -3,7 +3,7 @@
   "sourceId": "tagami-yosan-sankou-r5",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-10T11:38:45.705Z",
+  "parsedAt": "2026-12-10T11:57:18.955Z",
   "unit": "thousandYen",
   "fiscalYear": "R5",
   "account": "一般会計",
@@ -12,7 +12,7 @@
   "prevRevenueTotal": 4840000,
   "prevExpenditureTotal": 4840000,
   "prevBasis": "当初",
-  "prevNote": "前年度（令和4年度）の歳出の額は、令和4年度の資料の当年度の額と農林水産業費・土木費の2款で139万3千円ずつ食い違います（合計は同じです）。令和5年度の予算書の総括も同じ額で、原典に組み替えの注記はありません。",
+  "prevNote": "前年度（令和4年度）の歳出の額は、令和4年度の資料の当年度の額と農林水産業費・土木費の2款で139万3千円ずつ食い違います（合計は同じです）。原典に組み替えの注記はありません。",
   "facts": [
     {
       "side": "revenue",
