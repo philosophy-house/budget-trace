@@ -6117,6 +6117,40 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kumamoto-kashima-yosansho-${fy}`, muniCode: "434426", muniName: "嘉島町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第163巡ここまで ----
+    // 第166巡（§13-184）。一般会計当初予算。白馬村は予算の概要、高浜町は歳入内訳・歳出内訳、ほかは予算書の総括。南越前町は収録できず（unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `kiso-nagano-yosansho-${fy}`, muniCode: "204323", muniName: "木曽町", prefName: "長野県", isPref: false,
+    })),
+    // 松川村（北安曇郡）。下伊那郡の松川町 204021 とは別団体。
+    ...(["r8"] as const).map((fy) => ({
+      srcId: `matsukawa-mura-yosansho-${fy}`, muniCode: "204820", muniName: "松川村", prefName: "長野県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hakuba-yosan-gaiyou-${fy}`, muniCode: "204854", muniName: "白馬村", prefName: "長野県", isPref: false,
+    })),
+    // 池田町（長野県北安曇郡）。大阪府池田市 272043 ほか各地の池田町とは別団体。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ikeda-nagano-yosansho-${fy}`, muniCode: "204811", muniName: "池田町", prefName: "長野県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `yaotsu-yosansho-${fy}`, muniCode: "215058", muniName: "八百津町", prefName: "岐阜県", isPref: false,
+    })),
+    // 川辺町 R6〜R4 は予算書がスキャン画像（unrecordable.ts）。
+    ...(["r8", "r7", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kawabe-gifu-yosansho-${fy}`, muniCode: "215031", muniName: "川辺町", prefName: "岐阜県", isPref: false,
+    })),
+    // 高浜町（福井県大飯郡）。愛知県高浜市 232271 とは別団体。R6〜R2 は画像 PDF（unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `takahama-fukui-tosho-${fy}`, muniCode: "184811", muniName: "高浜町", prefName: "福井県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `kiho-mie-yosansho-${fy}`, muniCode: "245623", muniName: "紀宝町", prefName: "三重県", isPref: false,
+    })),
+    // 輪之内町 R7〜R5 は化けた予算書を decodeGarble で読む。R4 以前は予算書がウェブに無い（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `wanouchi-yosansho-${fy}`, muniCode: "213829", muniName: "輪之内町", prefName: "岐阜県", isPref: false,
+    })),
+    // ---- 第166巡ここまで ----
     // 第153巡（§13-171）。一般会計当初予算。波佐見町・南会津町は当初予算概要、ほかは予算書の総括。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `hasami-yosan-gaiyou-${fy}`, muniCode: "423238", muniName: "波佐見町", prefName: "長崎県", isPref: false,

@@ -1,0 +1,19 @@
+{
+  "sourceId": "takahama-fukui-tosho-r8",
+  "files": [
+    {
+      "filename": "08toushosainyu.pdf",
+      "sha256": "89c4f405d9d856808b4033dc2af41b486d2f54fde87242b9973d8e9613e023ae",
+      "bytes": 85085,
+      "fetchedAt": "2026-12-10T12:49:03.566Z",
+      "fetchedFrom": "https://www.town.takahama.fukui.jp/page/soumuka/yosankessan2_d/fil/08toushosainyu.pdf"
+    },
+    {
+      "filename": "08toushosaishutu.pdf",
+      "sha256": "94129ec7f0307f3b9c2f93a0e4cd782df6a09181dc281ac9ad0361d727295a73",
+      "bytes": 86058,
+      "fetchedAt": "2026-12-10T12:49:03.995Z",
+      "fetchedFrom": "https://www.town.takahama.fukui.jp/page/soumuka/yosankessan2_d/fil/08toushosaishutu.pdf"
+    }
+  ]
+}

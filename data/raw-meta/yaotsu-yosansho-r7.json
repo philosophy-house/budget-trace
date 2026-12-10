@@ -1,0 +1,12 @@
+{
+  "sourceId": "yaotsu-yosansho-r7",
+  "files": [
+    {
+      "filename": "toshoyosan.pdf",
+      "sha256": "8c163b3ba1c76782030c962ed634929a53bafcfd05b34528e663ef8c3e72b83a",
+      "bytes": 3510414,
+      "fetchedAt": "2026-12-10T12:48:50.418Z",
+      "fetchedFrom": "https://www.town.yaotsu.lg.jp/secure/12211/toshoyosan.pdf"
+    }
+  ]
+}
