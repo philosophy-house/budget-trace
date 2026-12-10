@@ -8277,4 +8277,96 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
   },
   // ---- 第183巡ここまで ----
+  // ---- 第190巡（2026-12-11・docs/data-sources.md §13-208） ----
+  {
+    // 中島村（福島・074659）。財政状況の年度ページ（R8〜H19）にあるのは2ページの「当初予算の公表」だけ。款別は円グラフのラベル（当年度のみ）で、
+    //   表は歳入が自主財源・依存財源の8区分、歳出が性質別（人件費・扶助費など）。サイト内検索「予算書」0件。広報・議会だよりも同じ表と円グラフの転載。白河市（§13-88）と同型。
+    code: "074659", name: "中島村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書が掲載されていない。掲載されている「当初予算の公表」は、款別の金額が円グラフに当年度分だけ載り、前年度と比べた表は財源の区分と性質別になっていて、款別ではない。",
+    url: "https://www.vill-nakajima.jp/page/dir000275.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
+  },
+  {
+    // 広野町（福島・075418）。「予算・決算」のページは決算状況と健全化判断比率だけ。議案一覧（R4〜R8）の一般会計予算は件名だけで添付が無い。
+    //   広報ひろの4月号「予算のあらまし」と議会だよりは円グラフで、款の一部を「その他議会費等」「労働費・予備費等」にまとめ、款別の前年度額が無い。
+    code: "075418", name: "広野町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙と議会だよりの当初予算の記事は円グラフで、一部の款をまとめており、款別の前年度の金額が無い。",
+    url: "https://www.town.hirono.fukushima.jp/chousei/zaisei/1001663/index.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
+  },
+  {
+    // 古殿町（福島・075051）。広報ふるどの4月号「古殿町の設計図」は万円の円グラフ（前年度は総額のみ）。議会だよりは歳出の款別が千円だが前年度額が無く、歳入は款をまとめた区分。
+    //   町政情報の「予算編成状況について」（HTML 表・千円・前年度比較つき）は平成31年度のまま更新されず（Wayback で 2023-11 まで確認）、現在は削除されている。
+    code: "075051", name: "古殿町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は万円に丸めたグラフで、議会だよりの表も款別の前年度の金額が無い。",
+    url: "https://www.town.furudono.fukushima.jp/kouhou/222",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
+  },
+  {
+    // 飯舘村（福島・075647）。「予算・財政」のページは財政状況資料集・公共施設等総合管理計画・地方消費税交付金の使途・臨時交付金だけ。
+    //   広報いいたて4月号「当初予算と主な事業」は万円の円グラフで、款の一部を「その他」にまとめ、款別の前年度額が無い（R8〜R2 同じ作り）。
+    code: "075647", name: "飯舘村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は万円に丸めた円グラフで、一部の款を「その他」にまとめており、款別の前年度の金額が無い。",
+    url: "https://www.vill.iitate.fukushima.jp/life/5/20/80/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
+  },
+  {
+    // 関川村（新潟・155811）。予算書（R8〜R2）と当初予算の概要（同）の14本すべてがスキャナー（CIP1.2）出力の CCITT 二値画像で、フォント0・テキスト層なし。
+    //   予算書の総括（R8 物理 p.10・11）に本年度・前年度・比較の列はある。
+    code: "155811", name: "関川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "予算書と当初予算の概要は、どの年度もスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.vill.sekikawa.niigata.jp/politics/272/575/index.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
+  },
+  {
+    // 刈羽村（新潟・155047）。予算書の総括（R8〜R2）は揃っていて Σ・前年度当初の鎖も成り立つが、総括のページが非埋め込みの MS-Mincho で、
+    //   -layout では金額の桁が縦に割れ、visibleTextOnly で描き直すと「2, 919, 394」とカンマの後に空白が入って金額が割れる（Σ で止まる）。
+    //   連結する opt-in オプションが要る ⇒ issue #565。年度をそろえて入れられるようになったらこの記録を消す（derive が止める）。
+    code: "155047", name: "刈羽村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "予算書の款別の総括表は掲載されているが、文字の配置の情報が崩れていて、いまの読み取り処理では金額を正しく読めない。",
+    url: "https://www.vill.kariwa.niigata.jp/www/gov/result.jsp?life_genre=074",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
+  },
+  {
+    // 矢祭町（福島・074829）R8・R7。一般会計予算書が全ページスキャン画像（R8 は72ページに画像72枚・R7 は145ページに画像145枚。pdftotext は改ページだけ）。
+    //   広報やまつり4月号の予算記事は歳入が主要科目、歳出が性質別の構成比で、款別の表と前年度比較が無い（R2〜R8 同じ型）。
+    code: "074829", name: "矢祭町", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は、全ページがスキャン画像で、文字のデータが入っていない。広報紙の当初予算の記事は、款別の表と前年度との比較が無い。",
+    url: "https://www.town.yamatsuri.fukushima.jp/page/dir000056.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
+  },
+  {
+    // 矢祭町 R6。予算書（発行元は 404・Wayback の写し 20240516082449 の1つだけ）は文字を持つが、総括表（物理 p.11〜14）に款番号と金額しか無く、
+    //   款名の文字が無い（本文全体でも「町税」「地方交付税」が0件）。原因（図形化かフォントか）は特定していない。
+    code: "074829", name: "矢祭町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算書は、款別の総括表に款の名前が文字のデータとして入っていない。発行元のウェブサイトからは削除されていて、外部のアーカイブの写しで確認した。",
+    url: "https://www.town.yamatsuri.fukushima.jp/page/dir000056.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
+  },
+  {
+    // 矢祭町 R5。予算書（発行元は 404・Wayback 20230526053705）はテキスト層が健全で款名もきれいだが、款行の金額が「967, 444」とカンマの後で割れる ⇒ 刈羽村と同じ issue #565。
+    code: "074829", name: "矢祭町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["parser-unsupported"],
+    reason: "この年度の予算書の款別の総括表は、金額の数字の間に空白が入っていて、いまの読み取り処理では金額を正しく読めない。発行元のウェブサイトからは削除されていて、外部のアーカイブの写しで確認した。",
+    url: "https://www.town.yamatsuri.fukushima.jp/page/dir000056.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
+  },
+  {
+    // 矢祭町 R4〜R2。町の財政のページの Wayback 3時点（2021-04-16・2022-07-07・2024-05-27）に当初予算の公表ページは R5（page000857）より前のものが無い。
+    //   広報4月号（R2〜R4）にも款別の表は無い（「議会費」0件・性質別の構成比だけ）。CDX の一覧と WARP は時間切れで見ていない。
+    code: "074829", name: "矢祭町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の概要は、町のウェブサイトの財政のページに掲載された記録が無い（外部のアーカイブで3時点を確認）。広報紙の当初予算の記事は、款別の表が無い。",
+    url: "https://www.town.yamatsuri.fukushima.jp/page/dir000056.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
+  },
+  // ---- 第190巡ここまで ----
 ];
