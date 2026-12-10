@@ -5346,6 +5346,28 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `oguni-kumamoto-yosansho-${fy}`, muniCode: "434248", muniName: "小国町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第183巡ここまで ----
+    // 第193巡（§13-211）。一般会計当初予算。
+    // 久米南町は当初予算資料の歳入・歳出総括表（R8〜R3。R2 はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `kumenan-yosan-shiryo-${fy}`, muniCode: "336637", muniName: "久米南町", prefName: "岡山県", isPref: false,
+    })),
+    // 安芸太田町は予算説明資料の一般会計当初予算の状況（R8〜R2）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `akiota-yosan-setsumei-${fy}`, muniCode: "343684", muniName: "安芸太田町", prefName: "広島県", isPref: false,
+    })),
+    // 奈義町は予算書の総括（R8・R7・R5〜R2。R6 は発行元のリンクが R7 のファイルを指す ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nagi-yosansho-${fy}`, muniCode: "336238", muniName: "奈義町", prefName: "岡山県", isPref: false,
+    })),
+    // 勝浦町（徳島）は予算書の総括（R8〜R3。R4・R3 は Wayback の写し。R2 は掲載なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `katsuura-tokushima-yosansho-${fy}`, muniCode: "363014", muniName: "勝浦町", prefName: "徳島県", isPref: false,
+    })),
+    // 中土佐町は一般会計等予算の概要（歳入予算額の状況・全会計当初予算額の一般会計）。R8〜R2（R7〜R4 は Wayback、R3・R2 は WARP）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nakatosa-yosan-gaiyou-${fy}`, muniCode: "394017", muniName: "中土佐町", prefName: "高知県", isPref: false,
+    })),
+    // ---- 第193巡ここまで ----
     // 第192巡（§13-210）。一般会計当初予算。
     // 吉賀町 R5 は予算書の総括がアウトライン化（unrecordable.ts）。
     ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({

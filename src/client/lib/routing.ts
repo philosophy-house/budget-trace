@@ -731,6 +731,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "465321": "isen",
   "434248": "oguni-kumamoto", // ⚠ 山形県小国町 064017 を足すときは "oguni-yamagata" など。南小国町 434230 とは別団体
   // ---- 第183巡ここまで ----
+  // 第193巡（2026-12-11・§13-211）
+  "336637": "kumenan",
+  "343684": "akiota",
+  "336238": "nagi",
+  "363014": "katsuura-tokushima", // ⚠ 千葉県勝浦市 122181 が "katsuura"・那智勝浦町 304212 が "nachikatsuura"
+  "394017": "nakatosa",
+  // ---- 第193巡ここまで ----
   // 第192巡（2026-12-11・§13-210）
   "325058": "yoshika",
   "204528": "chikuhoku",
