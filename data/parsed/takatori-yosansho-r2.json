@@ -3,7 +3,7 @@
   "sourceId": "takatori-yosansho-r2",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-10T13:36:43.745Z",
+  "parsedAt": "2026-12-10T13:48:58.374Z",
   "unit": "thousandYen",
   "fiscalYear": "R2",
   "account": "一般会計",
@@ -12,6 +12,7 @@
   "prevRevenueTotal": 3325000,
   "prevExpenditureTotal": 3324988,
   "prevBasis": "当初",
+  "prevNote": "発行元の予算書の前年度（平成31年度）の教育費は361,511千円で、平成31年度当初予算書の教育費361,523千円と12千円違います。このため前年度の歳出合計（3,324,988千円）は歳入合計（3,325,000千円）と一致しません。数値は原典のままです。",
   "facts": [
     {
       "side": "revenue",
