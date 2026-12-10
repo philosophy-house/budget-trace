@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "nakatosa-yosan-gaiyou-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T15:23:11.945Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 7164064,
+  "expenditureTotal": 7164064,
+  "prevRevenueTotal": 7060625,
+  "prevExpenditureTotal": 7060625,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 508968,
+      "prevAmount": 511214,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 22204,
+      "prevAmount": 20066,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 75370,
+      "prevAmount": 73999,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 30372,
+      "prevAmount": 63447,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄付金",
+      "amount": 156001,
+      "prevAmount": 111001,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 909506,
+      "prevAmount": 876500,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 71287,
+      "prevAmount": 72364,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 93505,
+      "prevAmount": 86554,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 1970,
+      "prevAmount": 549,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 4115,
+      "prevAmount": 4292,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 6558,
+      "prevAmount": 5013,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 7644,
+      "prevAmount": 7217,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 175891,
+      "prevAmount": 158387,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 48,
+      "prevAmount": 4089,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 4200,
+      "prevAmount": 1900,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 3721000,
+      "prevAmount": 3560000,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 500,
+      "prevAmount": 500,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 400221,
+      "prevAmount": 520366,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "県支出金",
+      "amount": 455303,
+      "prevAmount": 492766,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 519400,
+      "prevAmount": 490400,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 72147,
+      "prevAmount": 73751,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1709241,
+      "prevAmount": 1354208,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1528329,
+      "prevAmount": 1523040,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 418396,
+      "prevAmount": 429726,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 431917,
+      "prevAmount": 422493,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 158548,
+      "prevAmount": 105298,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 416089,
+      "prevAmount": 629535,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 506604,
+      "prevAmount": 556719,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 549490,
+      "prevAmount": 613144,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 5012,
+      "prevAmount": 5012,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 1363290,
+      "prevAmount": 1342698,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "諸支出金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "nakatosa_yosan_gaiyou_r8.pdf",
+        "page": 13
+      }
+    }
+  ]
+}

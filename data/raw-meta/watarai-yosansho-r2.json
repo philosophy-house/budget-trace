@@ -1,0 +1,12 @@
+{
+  "sourceId": "watarai-yosansho-r2",
+  "files": [
+    {
+      "filename": "toushoyosann.pdf",
+      "sha256": "0499383c4d91303003f9e1d2d436751d710f33018a5c0040de08297923358e42",
+      "bytes": 6185252,
+      "fetchedAt": "2026-12-10T13:32:40.664Z",
+      "fetchedFrom": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000002/2278/toushoyosann.pdf"
+    }
+  ]
+}
