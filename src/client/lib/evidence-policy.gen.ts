@@ -58508,26 +58508,26 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "target": "page"
   },
   "/sources/ogano-yosansho-r5/R5yosan.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.ogano.lg.jp/chousei-jouhou/finance/",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240507151432/https://www.town.ogano.lg.jp/chousei-jouhou/finance/",
     "license": "Copyright(C) 2009-2026 OGANO Town All Rights Reserved.",
     "target": "page"
   },
   "/sources/ogano-yosansho-r4/r4yosan.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.ogano.lg.jp/chousei-jouhou/finance/",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220930165836/https://www.town.ogano.lg.jp/chousei-jouhou/finance/",
     "license": "Copyright(C) 2009-2026 OGANO Town All Rights Reserved.",
     "target": "page"
   },
   "/sources/ogano-yosansho-r3/r3yosan.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.ogano.lg.jp/chousei-jouhou/finance/",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220930165836/https://www.town.ogano.lg.jp/chousei-jouhou/finance/",
     "license": "Copyright(C) 2009-2026 OGANO Town All Rights Reserved.",
     "target": "page"
   },
   "/sources/ogano-yosansho-r2/r2yosan.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.ogano.lg.jp/chousei-jouhou/finance/",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220930165836/https://www.town.ogano.lg.jp/chousei-jouhou/finance/",
     "license": "Copyright(C) 2009-2026 OGANO Town All Rights Reserved.",
     "target": "page"
   },
@@ -58538,28 +58538,28 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "target": "page"
   },
   "/sources/yamakita-yosansho-r2/R02_01.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.yamakita.kanagawa.jp/0000004206.html",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20231203114900/http://www.town.yamakita.kanagawa.jp/0000004206.html",
     "license": "当ホームページの全部もしくは一部の情報について、「私的使用」や「引用」などの著作権法上認められる場合を除き、山北町の許可なく複製・転用することはできません。",
     "target": "page"
   },
   "/sources/shioya-yosansho-r8/r8_ippan_tousho.pdf": {
     "mode": "origin",
-    "href": "https://www.town.shioya.tochigi.jp/div/kikaku/pdf/zaisei/r8_ippan_tousho.pdf",
+    "href": "https://www.town.shioya.tochigi.jp/info/2739",
     "license": "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
-    "target": "file"
+    "target": "page"
   },
   "/sources/shioya-yosansho-r7/r7ippan.pdf": {
     "mode": "origin",
-    "href": "https://www.town.shioya.tochigi.jp/div/kikaku/pdf/yosan/r7ippan.pdf",
+    "href": "https://www.town.shioya.tochigi.jp/info/1610",
     "license": "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
-    "target": "file"
+    "target": "page"
   },
   "/sources/shioya-yosansho-r3/r3ittpannkaikei1.pdf": {
     "mode": "archive",
-    "href": "https://warp.ndl.go.jp/20220109/20220109013658id_/https://www.town.shioya.tochigi.jp/div/kikaku/pdf/yosan/r3ittpannkaikei1.pdf",
+    "href": "https://warp.ndl.go.jp/20210705/20210705001635/https://www.town.shioya.tochigi.jp/info/1610",
     "license": "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
-    "target": "file"
+    "target": "page"
   },
   "/sources/shari-yosansho-r8/R8yosan_setumeisyo.pdf": {
     "mode": "origin",
