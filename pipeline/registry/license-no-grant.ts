@@ -354,6 +354,17 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "丸森町", license: "このホームページに掲載されているコンテンツ等の著作権は、原則として丸森町または現権利者に帰属しています。" },
   //   一戸町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   { who: "一戸町", license: "Copyright (c) 2020 Ichinohe town. All Rights Reserved." },
+  // 第177巡（2026-12-10・docs/data-sources.md §13-195）: 白川町（岐阜県）は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "白川町（岐阜県）", license: "Copyright © Shirakawa Town. All Rights Reserved." },
+  //   安堵町はサイトポリシーが免責事項だけで、著作権・利用規約・リンクのページが無くフッターだけ（オープンデータの CC BY は5件のデータに限られる）
+  { who: "安堵町", license: "Copyright (C) Ando Town All Rights Reserved." },
+  //   大崎上島町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "大崎上島町", license: "Copy right（C)2020 Hiroshima-Osakikamijima town. All Rights reserved." },
+  // ---- 第177巡ここまで ----
+  // 第183巡（2026-12-10・docs/data-sources.md §13-201）: 苓北町・小国町（熊本県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  //   （苓北町のプライバシーポリシーから辿れる利用規約は観光サイトのもの。オープンデータ規約はどちらも公開データに限られ予算・財政は無い）
+  { who: "苓北町", license: "Copyright (c) Reihoku Town. All Rights Reserved." },
+  { who: "小国町（熊本県）", license: "Copyright © OGUNI TOWN All rights reserved." },
   // 第179巡（2026-12-10・docs/data-sources.md §13-197）: 夕張市は著作権・利用規約のページがサイトに無く、フッターだけ
   { who: "夕張市", license: "Copyright © Yubari City. All rights reserved." },
   // 第181巡（2026-12-10・docs/data-sources.md §13-199）: 3団体とも著作権・利用条件の条項がサイトに無く、フッターだけ
