@@ -79874,6 +79874,45 @@ export const SOURCES: SourceEntry[] = [
       expenditureAmountColumns: { top: 545, bottom: 773, name: [56, 125], current: [125, 167], previous: [167, 213] },
     },
   } satisfies SourceEntry)),
+  // 高森町（熊本県阿蘇郡・団体コード434281 ＝ 総務省 R6.json から実引き。⚠ 長野県高森町 204030（takamori-nagano）とは別団体 ⇒ id・スラグは takamori-kumamoto）。
+  //   ⚠ 2025 年のリニューアルでドメインが www.town.takamori.kumamoto.jp → www.town.kumamoto-takamori.lg.jp に変わり、旧ドメインは NXDOMAIN（2026-12-10 実測）。
+  //   財政＞予算（年度）（/life/5/20/84/）の年度ページ（R8〜R3）の「一般会計当初予算書」の「歳入歳出予算事項別明細書 １ 総括」。千円。
+  //   歳入は2ページ（款の行は総括のページ、歳入合計の行は次のページ）⇒ revenuePages。歳入22款（R2 は ○自動車取得税交付金 の廃款行つき）・歳出13款。
+  //   物理ページは R8〜R6 が歳入 p.12〜13・歳出 p.14、R5〜R2 が p.11〜12・p.13。
+  //   ⚠ revenueHeaderExtra が無いと R5〜R3 の款1 が「歳入歳出予算事項別明細書総括町税」になったまま Σ差0 で通る。expenditureHeaderExtra は財源内訳の列見出し対策。
+  //   前年度列は当初（R8→R2 の6組で全款一致）。R5 は骨格予算（R5 概要書・会議録）・H31 も骨格（R2 概要書）⇒ R6・R2 に prevNote、skeleton-budgets.ts に R5・H31。
+  //   ⚠ R8 は議会で修正可決（3/19。民生費の子育て支援センター改修工事費 140,000→5,134 千円、総額 8,890,000→8,755,134 千円）。掲載の予算書は修正後の版（第１条 8,755,134 千円）。
+  //   R7 は原案可決、R6〜R2 は委員長報告どおり可決（修正案なし）。
+  //   R2 は旧サイト（2021/03/post-55.html）にしか無く、Wayback の id_ から取る（20220308 と 20240703 の写しは sha256 同一）。
+  //   ライセンス: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ ⇒ license-no-grant.ts。オープンデータのページも無い。リンクの条項が無いので noDeepLink なし。
+  ...([
+    ["R8", "https://www.town.kumamoto-takamori.lg.jp/uploaded/life/10133_18627_misc.pdf", "https://www.town.kumamoto-takamori.lg.jp/page/10133.html", 12, null],
+    ["R7", "https://www.town.kumamoto-takamori.lg.jp/uploaded/life/7594_14406_misc.pdf", "https://www.town.kumamoto-takamori.lg.jp/page/7594.html", 12, null],
+    ["R6", "https://www.town.kumamoto-takamori.lg.jp/uploaded/life/7606_14412_misc.pdf", "https://www.town.kumamoto-takamori.lg.jp/page/7606.html", 12,
+      "前年度（令和5年度）の当初予算は、町長・町議会議員の改選に伴う骨格予算でした（町「令和５年度高森町一般会計当初予算概要書」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。"],
+    ["R5", "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/1191.pdf", "https://www.town.kumamoto-takamori.lg.jp/page/1195.html", 11, null],
+    ["R4", "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/1217.pdf", "https://www.town.kumamoto-takamori.lg.jp/page/1229.html", 11, null],
+    ["R3", "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/1253.pdf", "https://www.town.kumamoto-takamori.lg.jp/page/1240.html", 11, null],
+    ["R2", "https://web.archive.org/web/20240703194642id_/https://www.town.takamori.kumamoto.jp/chosha/somu/upload/6531b3c8b450ab8006c0546acb38d488913a1676.pdf",
+      "https://web.archive.org/web/20220308064242/https://www.town.takamori.kumamoto.jp/chosha/somu/2021/03/post-55.html", 11,
+      "前年度（平成31年度）の当初予算は骨格予算でした（町「令和2年度高森町一般会計当初予算概要書」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。"],
+  ] as const).map(([fy, url, landingPage, p, note]) => ({
+    id: `takamori-kumamoto-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 高森町一般会計予算書（熊本県高森町・歳入歳出予算事項別明細書 総括）`,
+    publisher: "高森町（熊本県）",
+    url, landingPage,
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "高森町（一般会計・団体コード434281）",
+    license: "Copyrights© Town Takamori All rights reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: p, to: p + 1 }, expenditurePage: p + 2,
+      revenueHeading: "（歳 入）", expenditureHeading: "（歳 出）",
+      revenueHeaderExtra: "^歳入歳出予算事項別明細書$|^[1１]総括$",
+      expenditureHeaderExtra: "^一般財源$|^国県支出金",
+      ...(note ? { prevNote: note } : {}),
+    },
+  } satisfies SourceEntry)),
   // ---- 第184巡ここまで ----
 ];
 

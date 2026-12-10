@@ -62412,5 +62412,47 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.misasa.tottori.jp/files/51721.pdf",
     "license": "Copyright © 2016 三朝町役場. All Rights Reserved.",
     "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r8/10133_18627_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/life/10133_18627_misc.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r7/7594_14406_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/life/7594_14406_misc.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r6/7606_14412_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/life/7606_14412_misc.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r5/1191.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/1191.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r4/1217.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/1217.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r3/1253.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/1253.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-yosansho-r2/6531b3c8b450ab8006c0546acb38d488913a1676.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240703194642id_/https://www.town.takamori.kumamoto.jp/chosha/somu/upload/6531b3c8b450ab8006c0546acb38d488913a1676.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
   }
 };
