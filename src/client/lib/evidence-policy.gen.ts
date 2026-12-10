@@ -57169,6 +57169,150 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright © 2016 KASHIMA TOWN All rights reserved.",
     "target": "file"
   },
+  "/sources/kosa-yosansho-r8/kosa_yosansho_R8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/dl?q=240968_filelib_1dfdda30b0fbd921aeb62d029a10ca7d.pdf",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/kosa-yosansho-r7/kosa_yosansho_R7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/dl?q=170977_filelib_cd049a7e94b7848a047d9503be9f4340.pdf",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/kosa-yosansho-r6/kosa_yosansho_R6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/dl?q=133371_filelib_7f26e85bc8d5ea7e296f599509204db2.pdf",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/kosa-yosansho-r5/kosa_yosansho_R5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/dl?q=107363_filelib_7690fb56f38eef47655a698bf0073fe9.pdf",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/kosa-yosansho-r4/kosa_yosansho_R4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/dl?q=73340_filelib_d9b318c6e49c4f9822fcd4140ee3499d.pdf",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/kosa-yosansho-r3/kosa_yosansho_R3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/dl?q=48822_filelib_d9d6fcbf3ed5b26bf0c891391ede7011.pdf",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/kosa-yosansho-r2/kosa_yosansho_R2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/dl?q=30460_filelib_5ba65d106ea991aad961efcc66587761.pdf",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/nakijin-yosansho-r8/giansyoteireiR8_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.nakijin.jp/pagtop/kakuka/gikai/2/2/2/teireikai/reiwanananenteireikai_1/5251.html",
+    "license": "今帰仁村公式ホームページに掲載されているすべての情報（文章・写真・イラスト等）については、著作権法で認められる場合を除き、今帰仁村の許可無く複製・転載・販売することは出来ません。",
+    "target": "page"
+  },
+  "/sources/nakijin-yosansho-r7/giansyoteireiR701-2.pdf": {
+    "mode": "origin",
+    "href": "https://www.nakijin.jp/pagtop/kakuka/gikai/2/2/2/teireikai/reiwanananenteireikai/5068.html",
+    "license": "今帰仁村公式ホームページに掲載されているすべての情報（文章・写真・イラスト等）については、著作権法で認められる場合を除き、今帰仁村の許可無く複製・転載・販売することは出来ません。",
+    "target": "page"
+  },
+  "/sources/nishiki-kumamoto-yosansho-r8/3_1173_up_q0ljyiod.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031173/3_1173_up_q0ljyiod.pdf",
+    "license": "Copyrights(c)2023 Nishiki Town All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/nishiki-kumamoto-yosansho-r7/3_1015_1964_up_qwg8siqs.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031015/3_1015_1964_up_qwg8siqs.pdf",
+    "license": "Copyrights(c)2023 Nishiki Town All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/nishiki-kumamoto-yosansho-r6/3_837_1206_up_n8gbmavm.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-nishiki.lg.jp/kiji003837/3_837_1206_up_n8gbmavm.pdf",
+    "license": "Copyrights(c)2023 Nishiki Town All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/nagomi-yosansho-r8/01-r8-ippan-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/001_soumu/zaisei/r8-yosan/yosansyo/01-r8-ippan-yosan.pdf",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "file"
+  },
+  "/sources/nagomi-yosansho-r7/01-r7-ippan-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/001_soumu/zaisei/r7-yosan/yosannsyo/01-r7-ippan-yosan.pdf",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "file"
+  },
+  "/sources/nagomi-yosansho-r6/3_4512_18423_up_S4E0A6HW.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/switch/3_4512_18423_up_S4E0A6HW.pdf",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "file"
+  },
+  "/sources/nagomi-yosansho-r5/3_4102_16227_up_VUT7YOGV.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/switch/3_4102_16227_up_VUT7YOGV.pdf",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "file"
+  },
+  "/sources/nagomi-yosansho-r4/3_3697_14233_up_5ZDBQYCA.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/switch/3_3697_14233_up_5ZDBQYCA.pdf",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "file"
+  },
+  "/sources/kohoku-yosansho-r3/3_1994_2950_up_jzdjtird.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kouhoku.saga.jp/kiji0031994/3_1994_2950_up_jzdjtird.pdf",
+    "license": "Copyrights(c)2018 town kouhoku All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/kohoku-yosansho-r2/3_1683_2049_up_68u6koze.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kouhoku.saga.jp/kiji0031683/3_1683_2049_up_68u6koze.pdf",
+    "license": "Copyrights(c)2018 town kouhoku All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/minamiaso-yosansho-r8/3_4429_10595_up_11g7skgk.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/kiji0034429/3_4429_10595_up_11g7skgk.pdf",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/minamiaso-yosansho-r7/3_3758_8818_up_7z3oypxo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/kiji0033758/3_3758_8818_up_7z3oypxo.pdf",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/minamiaso-yosansho-r4/3_1805_2660_up_v5t5lqnv.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/kiji0031805/3_1805_2660_up_v5t5lqnv.pdf",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/minamiaso-yosan-gaiyou-r5/3_2380_4776_up_dp0g1cjp.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/kiji0032380/3_2380_4776_up_dp0g1cjp.pdf",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/minamiaso-yosan-gaiyou-r2/3_507_5_13718_54741_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/kiji003507/3_507_5_13718_54741_misc.pdf",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "file"
+  },
   "/sources/marumori-yosansho-r8/content_20260330_202121.pdf": {
     "mode": "origin",
     "href": "https://www.town.marumori.miyagi.jp/town/detail.php?content=1721",
