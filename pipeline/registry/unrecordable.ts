@@ -8359,6 +8359,87 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
   },
   // ---- 第183巡ここまで ----
+  // ---- 第191巡（§13-209）----
+  {
+    // 松崎町（223051）。財政情報の開示（/docs/2016011900282/）の「一般会計財政事情報告書」（下期・6月公表）p.7「５ その他」に款別の当初予算額（千円）があるが、
+    //   1冊に1年度分で前年度の列が無い（郡上・板野と同じ型）。歳入・目的別歳出・性質別歳出の3表が横に並ぶ。予算書・事項別明細書はウェブに無い。
+    //   広報まつざき4月号の当初予算の記事は円グラフ（当年度の千円だけ）。
+    code: "223051", name: "松崎町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書が掲載されていない。款別の当初予算額が載る財政事情報告書は1冊に1年度分だけで、前年度の額の列が無い。広報紙の当初予算の記事は当年度だけの円グラフである。",
+    url: "https://www.town.matsuzaki.shizuoka.jp/docs/2016011900282/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-209",
+  },
+  {
+    // 青木村（203491）。当初予算の資料は広報あおき4月号の「当初予算の概要／ポイント」だけ（予算書・事項別明細書はウェブに無い）。
+    //   歳入は地方交付税・村税など8区分と、複数の款を合算した「その他」の9行。金額は「33 億 5,600 万 円」の億万表記。
+    code: "203491", name: "青木村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書が掲載されていない。当初予算の資料は広報紙の記事だけで、歳入の複数の款が「その他」にまとめられており、款別になっていない。",
+    url: "https://www.vill.aoki.nagano.jp/kouhou.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-209",
+  },
+  {
+    // 木島平村（205621）。公開データ集（/categories/kubun/gyousei/koukai/data/）にあるのは財政状況の公表（予算現額＝補正後・前年度列なし）・財務書類・行政評価だけで、
+    //   予算書・予算の概要は無い。当初予算の款別は広報きじま平4月号の円グラフ（万円・構成比）だけで、款ごとの前年度額が無い。
+    code: "205621", name: "木島平村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・当初予算の概要が掲載されていない。広報紙の当初予算の記事は万円単位に丸めた額の円グラフで、款ごとの前年度の額が無い。",
+    url: "https://www.vill.kijimadaira.lg.jp/categories/kubun/gyousei/koukai/data/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-209",
+  },
+  {
+    // 中川村（203866）R2。R8〜R3 は予算書の総括で収録済み。R2 は予算書の掲載が無く、予算の概要（4007.pdf）は万円単位で、歳出は款と項が混ざる。
+    code: "203866", name: "中川村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "令和2年度は予算書が掲載されていない。予算の概要の款別表は万円単位で、千円単位の款別の額が無い。",
+    url: "https://www.vill.nakagawa.nagano.jp/soshiki/soumu/1895.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-209",
+  },
+  {
+    // 川根本町（224294）R4・R3・R2。R8〜R5 は収録済み。R4 以前の予算書・事項別明細書・説明資料はスキャン画像（CCITT 600dpi・テキスト層なし）。
+    code: "224294", name: "川根本町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書・説明資料はスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.town.kawanehon.shizuoka.jp/chosei/tyousei_1/16191.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-209",
+  },
+  {
+    // 朝日村（204510）R6・R5・R4。年度ページの5ファイル（編成方針・概要・普通会計ベース円グラフ・主な事業一覧・社会保障関係経費）のどれにも款別の表が無い。
+    //   概要は性質別の「主な項目」だけ。
+    code: "204510", name: "朝日村", dataset: "budget", fiscalYears: ["R6", "R5", "R4"],
+    categories: ["format-mismatch"],
+    reason: "この年度に公開されている当初予算の資料には款別の表が無く、性質別の主な項目と円グラフだけである。",
+    url: "https://www.vill.asahi.nagano.jp/official/sonseijoho/zaisei/yosan/index.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-209",
+  },
+  {
+    // 朝日村（204510）R3。「一般会計予算概要（歳入・歳出）」の歳入ページの合計行が R2 版の値（3,342,000 / 2,600,600）のまま残っていて、列見出しも「令和２年度／令和元年度」のまま。
+    //   款ごとの値は R3 のもの（歳入 Σ 2,577,000 は歳出合計・長野県の集計と一致）で、合計行と合わないので検証ゲートで止まる。合計を上書きするオプションは作らない。
+    code: "204510", name: "朝日村", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["format-mismatch"],
+    reason: "令和3年度の予算概要は、歳入の合計の行と列の見出しが前年度の版のまま残っていて、款の額の合計と合計の行が一致しない。",
+    url: "https://www.vill.asahi.nagano.jp/official/sonseijoho/zaisei/yosan/2821.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-209",
+  },
+  {
+    // 小海町（203033）R7・R6・R5・R4・R2。R3 は予算概要で収録済み。ほかの年度の予算概要はスキャン画像（pdftotext の出力が2〜3文字）。
+    code: "203033", name: "小海町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算概要はスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.koumi-town.jp/office2/archives/political-info/zaisei/post-73.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-209",
+  },
+  {
+    // 小海町（203033）R8。予算・決算の状況のページに R8 の予算概要が無い（R7 決算概要まで載っている）。広報こうみ第567号の予算の記事はグラフだけで、
+    //   歳入は「その他」「交付金等」に束ねてあり款別の前年度額が無い。
+    code: "203033", name: "小海町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "令和8年度の予算概要が掲載されていない。広報紙の予算の記事はグラフだけで、款別の前年度の額が無い。",
+    url: "https://www.koumi-town.jp/office2/archives/political-info/zaisei/post-73.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-209",
+  },
+  // ---- 第191巡ここまで ----
   // ---- 第184巡（§13-202）----
   {
     // 木曽岬町（243035）。町サイトに予算書・予算説明書・当初予算の概要のページが無い（財政の所管ページ /soshiki/8-13-0-0-0_3.html・サイトマップ・Wayback の全 URL 17,993件を確認）。
