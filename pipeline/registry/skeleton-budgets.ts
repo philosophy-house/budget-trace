@@ -557,4 +557,7 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第138巡（2026-12-09・docs/data-sources.md §13-156）
   { code: "343692", name: "北広島町", fy: "R7", evidence: "町の当初予算の概要（/uploaded/attachment/24774.pdf）物理 p.2「令和７年度当初予算（骨格）編成方針」", ref: "docs/data-sources.md §13-156" },
   { code: "343692", name: "北広島町", fy: "R3", evidence: "町の当初予算の概要（/uploaded/attachment/14170.pdf）「必要最小限度の経費を中心とした骨格予算を編成しました。」", ref: "docs/data-sources.md §13-156" },
+  // 第145巡（2026-12-10・docs/data-sources.md §13-163）
+  { code: "203858", name: "南箕輪村", fy: "R7", evidence: "R7 骨格予算（当初予算）案の報道発表資料「令和７年度は、４月に村長選挙を控えているため、一般会計当初予算は経常経費および継続事業を中心とした骨格予算ですが…」・R8 報道発表資料 p.2「当初予算規模の推移 (◎印は骨格予算)」で令和７年度に◎（2026-12-10 に偵察が発行元から取得して照合）。南箕輪村の R7 は未収録（XLSX だけ）", ref: "docs/data-sources.md §13-163" },
+  { code: "203858", name: "南箕輪村", fy: "R3", evidence: "R3 骨格予算（当初予算）案の報道発表資料 p.1「令和３年度は、４月に村長選挙を控えているため、一般会計当初予算は経常経費を中心とした骨格予算であり…」・R8 報道発表資料 p.2 の推移表で令和３年度に◎（2026-12-10 に偵察が発行元から取得して照合）", ref: "docs/data-sources.md §13-163" },
 ];

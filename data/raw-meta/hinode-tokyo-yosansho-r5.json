@@ -1,0 +1,12 @@
+{
+  "sourceId": "hinode-tokyo-yosansho-r5",
+  "files": [
+    {
+      "filename": "R5_yosansyo.pdf",
+      "sha256": "350cc4166d1ca3d9c07d5ba77c35eea91b16bdb9c3be9cbe93b0982c0c37073a",
+      "bytes": 1932703,
+      "fetchedAt": "2026-12-10T10:18:44.372Z",
+      "fetchedFrom": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000001/1754/R5_yosansyo.pdf"
+    }
+  ]
+}
