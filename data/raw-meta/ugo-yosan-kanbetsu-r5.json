@@ -1,0 +1,19 @@
+{
+  "sourceId": "ugo-yosan-kanbetsu-r5",
+  "files": [
+    {
+      "filename": "R5歳入予算額の前年度対比③.pdf",
+      "sha256": "fbf6f454f5d3c64c1792e1f795f57407b2cf12031bc95b7e8736adc77efe007c",
+      "bytes": 83847,
+      "fetchedAt": "2026-12-10T11:46:17.292Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/R%EF%BC%95%E4%BA%88%E7%AE%97/R5%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94%E2%91%A2.pdf"
+    },
+    {
+      "filename": "R5歳出予算額の前年度対比④.pdf",
+      "sha256": "defe28c2bb035c70e4802b025a5a35eb581663097479e018b74318e0f06fcc48",
+      "bytes": 63387,
+      "fetchedAt": "2026-12-10T11:46:17.668Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/R%EF%BC%95%E4%BA%88%E7%AE%97/R5%E6%AD%B3%E5%87%BA%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94%E2%91%A3.pdf"
+    }
+  ]
+}

@@ -5257,6 +5257,26 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
       srcId: `shizukuishi-zaisei-jokyo-${fy}`, muniCode: "033014", muniName: "雫石町", prefName: "岩手県", isPref: false,
     })),
+    // 第155巡（§13-173）。一般会計予算書の事項別明細書の総括。丸森町は R6 から公表、南三陸町の R7〜R2 はスキャン画像（unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `marumori-yosansho-${fy}`, muniCode: "043419", muniName: "丸森町", prefName: "宮城県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `otsuchi-yosansho-${fy}`, muniCode: "034614", muniName: "大槌町", prefName: "岩手県", isPref: false,
+    })),
+    { srcId: "minamisanriku-yosansho-r8", muniCode: "046060", muniName: "南三陸町", prefName: "宮城県", isPref: false },
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ugo-yosan-kanbetsu-${fy}`, muniCode: "054631", muniName: "羽後町", prefName: "秋田県", isPref: false,
+    })),
+    // 一戸町 R3・R2 は WARP の写し
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ichinohe-yosan-setsumei-${fy}`, muniCode: "035246", muniName: "一戸町", prefName: "岩手県", isPref: false,
+    })),
+    // 松島町 R5・R4 は旧サイトの Wayback の写し。R7・R3・R2 はテキスト層なし、R6 は写しが無い（unrecordable.ts）
+    ...(["r8", "r5", "r4"] as const).map((fy) => ({
+      srcId: `matsushima-town-yosan-setsumei-${fy}`, muniCode: "044016", muniName: "松島町", prefName: "宮城県", isPref: false,
+    })),
+    // ---- 第155巡ここまで ----
     // 第151巡（§13-169）。一般会計当初予算。那珂川町は R8・R7 だけ、板倉町は R4 を除く（unrecordable.ts）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `miho-yosansho-${fy}`, muniCode: "084425", muniName: "美浦村", prefName: "茨城県", isPref: false,
