@@ -7732,6 +7732,16 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.yokohama.lg.jp/index.cfm/9,1157,27,150,html",
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-205",
   },
+  {
+    // 厚真町（015814）R2。予算書は 2026-03-12 のサイト改修で消え、WARP の旧サイト（/office/content/uploads/…/9d08fc69a5cd9d36e190748aa7796af0.pdf）にだけある。
+    //   歳入の総括（物理 p.15）は読めるが、歳出の総括（物理 p.16）と財源内訳（p.17）は文字コードの対応が壊れていて、款名が別の字に化け、金額が1つも抽出できない。
+    //   第1表の歳出（p.8〜9）は読めるが前年度の列が無い。
+    code: "015814", name: "厚真町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算書は、歳出の総括のページの文字が化けていて、款名も金額も抽出できない。予算書の第1表は読めるが、前年度の額の列が無い。",
+    url: "https://warp.ndl.go.jp/web/20260108163722/https://www.town.atsuma.lg.jp/office/politics/finance/financial/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-205",
+  },
   // ---- 第187巡ここまで ----
   // ---- 第181巡（§13-199）----
   {
