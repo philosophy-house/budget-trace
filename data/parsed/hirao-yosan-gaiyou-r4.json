@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "hirao-yosan-gaiyou-r4",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T11:41:10.763Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R4",
+  "account": "一般会計",
+  "revenueTotal": 5693000,
+  "expenditureTotal": 5693000,
+  "prevRevenueTotal": 5798000,
+  "prevExpenditureTotal": 5798000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1255775,
+      "prevAmount": 1223591,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 53588,
+      "prevAmount": 49070,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 4000,
+      "prevAmount": 4000,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 6000,
+      "prevAmount": 6000,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 9000,
+      "prevAmount": 9000,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 16000,
+      "prevAmount": 7631,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 298000,
+      "prevAmount": 268500,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 6000,
+      "prevAmount": 6000,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 14000,
+      "prevAmount": 28500,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 2146000,
+      "prevAmount": 1959000,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1000,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 23230,
+      "prevAmount": 23567,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 42677,
+      "prevAmount": 43587,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 662530,
+      "prevAmount": 547936,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 433370,
+      "prevAmount": 459818,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 11276,
+      "prevAmount": 11669,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 38000,
+      "prevAmount": 36000,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 94323,
+      "prevAmount": 107515,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 30000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 67631,
+      "prevAmount": 69916,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 480600,
+      "prevAmount": 905700,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 64775,
+      "prevAmount": 62479,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1154779,
+      "prevAmount": 1441300,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1649793,
+      "prevAmount": 1583495,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 399705,
+      "prevAmount": 380896,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 4248,
+      "prevAmount": 4260,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 299142,
+      "prevAmount": 352256,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 38049,
+      "prevAmount": 37896,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 795034,
+      "prevAmount": 673681,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 279245,
+      "prevAmount": 275085,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 368389,
+      "prevAmount": 368274,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 10622,
+      "prevAmount": 6622,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 501617,
+      "prevAmount": 499660,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 109602,
+      "prevAmount": 94096,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 18000,
+      "prevAmount": 18000,
+      "locator": {
+        "file": "tousyoyosann_gaiyou_2022.pdf",
+        "page": 8
+      }
+    }
+  ]
+}

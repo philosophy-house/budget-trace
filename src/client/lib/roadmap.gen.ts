@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1088,
+  "budgetCount": 1095,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7367,
-  "fileCount": 10077,
-  "archivedCount": 5263,
-  "licenseOpen": 155,
-  "licensePermission": 7115,
+  "sourceCount": 7413,
+  "fileCount": 10123,
+  "archivedCount": 5274,
+  "licenseOpen": 162,
+  "licensePermission": 7154,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2723,6 +2723,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "太子町",
+      "code": "273813",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "河南町",
       "code": "273821",
       "years": 7,
@@ -2921,6 +2927,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "みなべ町",
+      "code": "303917",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "上富田町",
       "code": "304042",
       "years": 7,
@@ -2977,6 +2989,18 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "雲南市",
       "code": "322091",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "奥出雲町",
+      "code": "323438",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "隠岐の島町",
+      "code": "325287",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3083,6 +3107,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "坂町",
+      "code": "343099",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "北広島町",
       "code": "343692",
       "years": 7,
@@ -3103,6 +3133,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "山陽小野田市",
       "code": "352161",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "平生町",
+      "code": "353442",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -5355,6 +5391,12 @@ export const ROADMAP_PROGRESS = {
       "code": "273414",
       "years": 4,
       "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "新温泉町",
+      "code": "285862",
+      "years": 4,
+      "range": "R2〜R8（4年度）"
     },
     {
       "name": "橿原市",
