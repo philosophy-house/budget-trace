@@ -62250,5 +62250,47 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.isen.kagoshima.jp/mirai/kouhoushi/r_3.html",
     "license": "個人的な利用を目的として印字や保存等する場合、その他著作権法により認められる場合を除き、コンテンツをサイト運営者、原著作者またはその他の権利者の許諾を得ることなく、複製、公衆送信、改変、切除、お客様のウェブサイトへの転載等する行為は著作権法により禁止されていますので、事前にサイト運営者にご連絡の上、許諾を得ていただくようお願いいたします。なお、肖像、第三者の著作物・商標等が含まれている場合、サイト運営者が不適切と判断する場合等、ご利用をお断りする場合もあります。",
     "target": "page"
+  },
+  "/sources/urahoro-yosan-gaiyou-r8/content_20260311_150523.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20260311_150523.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r7/content_20250321_091538.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20250321_091538.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r6/content_20240309_154309.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20240309_154309.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r5/content_20240309_154307.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20240309_154307.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r4/content_20240309_154305.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20240309_154305.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r3/content_20240309_154303.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20240309_154303.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r2/content_20240309_154259.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20240309_154259.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
   }
 };
