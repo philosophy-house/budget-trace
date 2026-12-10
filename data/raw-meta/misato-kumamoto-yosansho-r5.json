@@ -1,0 +1,12 @@
+{
+  "sourceId": "misato-kumamoto-yosansho-r5",
+  "files": [
+    {
+      "filename": "577-2.pdf",
+      "sha256": "7b721467bafb3666f7fb984bac4efa4187408a1c9e7a0878a71e564478526176",
+      "bytes": 1351336,
+      "fetchedAt": "2026-12-10T12:55:50.732Z",
+      "fetchedFrom": "https://www.town.kumamoto-misato.lg.jp/material/files/group/2/577-2.pdf"
+    }
+  ]
+}
