@@ -73375,7 +73375,8 @@ export const SOURCES: SourceEntry[] = [
   //   R2 は表題がテキスト層に無い ⇒ 見出しは表の1行目「単位：千円」。R2 の自動車取得税交付金は廃止款。
   //   前年度列は当初（本文に「前年度当初予算額」。隣接年度の総額は全部一致）。
   //   ⚠ R5 の前年度列は R4 当初と2款だけ違う（農林水産業費 236,678／R4 当年度 238,071、土木費 596,722／595,329。合計は同じ）。
-  //     R5 予算書の総括も同じ値で、理由は原典に無い ⇒ R5 に事実だけの prevNote（三芳町 R8 型）。
+  //     R5 予算書（/fs/3/8/2/2/3/_/R5yosansho.pdf）の総括も同じ値で、理由は原典に無い ⇒ R5 に事実だけの prevNote（三芳町 R8 型。
+  //     注記は収録した参考資料で確かめられることだけにした）。県資料 r3 の「首長選挙等」の「等」は穴水町（療養）のためで、宝達志水町は首長選挙。
   //   骨格・肉付の語は R2〜R8 で0件（R4・R8 は町長選の年だが新規事業を計上）。R2〜R8 の一般会計予算は全て原案可決（議会「議決案件」）。
   //   ライセンスは「このサイトについて」（/site/about.html・確認日 2026-12-10）。リンク条項は無い ⇒ noDeepLink なし。
   ...([
@@ -73403,7 +73404,7 @@ export const SOURCES: SourceEntry[] = [
         : { revenueHeading: "歳入目的別の増減", expenditureHeading: "目的別経費の増減" }),
       amountIntIndex: 0, prevIntIndex: 2,
       ...(fy === "R5"
-        ? { prevNote: "前年度（令和4年度）の歳出の額は、令和4年度の資料の当年度の額と農林水産業費・土木費の2款で139万3千円ずつ食い違います（合計は同じです）。令和5年度の予算書の総括も同じ額で、原典に組み替えの注記はありません。" }
+        ? { prevNote: "前年度（令和4年度）の歳出の額は、令和4年度の資料の当年度の額と農林水産業費・土木費の2款で139万3千円ずつ食い違います（合計は同じです）。原典に組み替えの注記はありません。" }
         : {}),
     },
   } satisfies SourceEntry)),
@@ -73566,7 +73567,7 @@ export const SOURCES: SourceEntry[] = [
         ? { revenuePage: 44, expenditurePage: 48, revenueHeading: "一般会計歳入予算", expenditureHeading: "一般会計歳出予算（目的別）", revenueTotalLabel: "合計", expenditureTotalLabel: "合計" }
         : { revenueSpread: { namePage: p0, amountPage: p0 + 1 }, expenditurePage: p0 + 2, revenueHeading: "(歳入)", expenditureHeading: "(歳出）", revenueTotalLabel: "計", expenditureTotalLabel: "計" }),
       ...(fy === "R4"
-        ? { prevNote: "前年度額は令和3年度の当初予算の額です。令和3年度の当初予算は首長選挙等のため骨格予算として編成されました（石川県「令和３年度市町普通会計当初予算について」）。" }
+        ? { prevNote: "前年度額は令和3年度の当初予算の額です。令和3年度の当初予算は首長選挙のため骨格予算として編成されました（石川県「令和３年度市町普通会計当初予算について」）。" }
         : fy === "R8"
           ? { prevNote: "前年度額は令和7年度の当初予算の額です。令和7年度の当初予算は首長選挙のため骨格予算として編成されました（石川県「令和７年度市町普通会計当初予算について」）。" }
           : {}),
