@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1050,
+  "budgetCount": 1051,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7183,
-  "fileCount": 9893,
+  "sourceCount": 7186,
+  "fileCount": 9896,
   "archivedCount": 5256,
   "licenseOpen": 155,
-  "licensePermission": 6931,
+  "licensePermission": 6934,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -5379,6 +5379,12 @@ export const ROADMAP_PROGRESS = {
       "code": "064025",
       "years": 3,
       "range": "R5〜R8（3年度）"
+    },
+    {
+      "name": "遊佐町",
+      "code": "064611",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
     },
     {
       "name": "会津美里町",

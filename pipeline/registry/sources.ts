@@ -73531,6 +73531,38 @@ export const SOURCES: SourceEntry[] = [
       revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
     },
   } satisfies SourceEntry)),
+  // 遊佐町（山形県飽海郡・団体コード 064611 ＝ 総務省 R6.json から実引き。秋田県湯沢市 yuzawa- とは別団体）。
+  //   「一般会計当初予算の概要」（DocuWorks 出力・テキスト層あり）。物理 p.5「１．目的別歳入」21款・p.6「２．目的別歳出」14款（R6 は災害復旧費の行が無く13款）。千円。
+  //   p.4 は「各会計予算の概要」（特別会計を含む）なので使わない。合計ラベルは「歳 入 合 計」（空白入り）で、既定のラベルで当たる。
+  //   現行サイトの予算・決算資料のページ（archive/contents-1154）は R8〜R6 だけを載せる。R5〜R2 は旧サイト（/ou/somu/zaisei/files/3146/）から
+  //   消えていて WARP にだけ残るが、スキャン画像でテキスト層が無い ⇒ unrecordable.ts。
+  //   前年度列は当初（R8↔R7、R7↔R6 で全35款一致。R6 の前年度列は R5 のスキャン画像の総額・主な款と目視で一致）。
+  //   ⚠ R7 は議会が修正して可決（第578回定例会の議決結果「【修正動議】議第8号_令和7年度一般会計予算書_修正動議について」）。
+  //     掲載中の概要は修正後の議決額（総額 9,937,640）で、R8 の前年度列もそれと一致する ⇒ R8 に prevNote。
+  //   R6 は町長の死去（2024-02）で職務代理者が提出した予算だが、施政方針（第571回定例会の会議録）で「政策実現予算」としており、「骨格」0件。
+  // ライセンス: 「このサイトのご利用について」（archive/contents-1436）「…無断で複製、転用することはできません。」⇒ 要許可。オープンデータのページは無い。
+  //   リンク「当サイトへのリンクは、ご自由に行っていただけますが、原則としてトップページ（…）へのリンクをお願いしております。」
+  //   ＝自由と明言したうえでの依頼形（清瀬・福山・沼津型）⇒ noDeepLink は立てない。
+  ...([
+    ["R8", "R8%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81.pdf"],
+    ["R7", "R7_toushoyosangaiyo.pdf"],
+    ["R6", "R6_toushoyosangaiyou.pdf"],
+  ] as const).map(([fy, file]) => ({
+    id: `yuza-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 遊佐町一般会計当初予算の概要（目的別歳入・目的別歳出）`,
+    publisher: "遊佐町",
+    url: `https://www.town.yuza.yamagata.jp/uploads/public/archive_0000001152_00/${file}`,
+    landingPage: "https://www.town.yuza.yamagata.jp/archive/contents-1154",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "遊佐町（一般会計・団体コード064611）",
+    license: "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 5, expenditurePage: 6, revenueHeading: "目的別歳入", expenditureHeading: "目的別歳出",
+      ...(fy === "R8" ? { prevNote: "前年度（令和7年度）の一般会計当初予算は、町議会で修正のうえ可決されています（第578回定例会で議第8号の修正動議が可決）。ここでの前年度額は修正後の額です。" } : {}),
+    },
+  } satisfies SourceEntry)),
   // ---- 第156巡ここまで ----
 ];
 

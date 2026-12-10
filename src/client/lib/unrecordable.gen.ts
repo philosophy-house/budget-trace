@@ -4516,6 +4516,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "064611": {
+    "budget": [
+      {
+        "fyLabel": "令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "この年度の当初予算の概要は紙をスキャンした画像で、文字として読み取れない（町のサイトからは消えており、国立国会図書館の保存分だけが残る）。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "052116": {
     "budget": [
       {
