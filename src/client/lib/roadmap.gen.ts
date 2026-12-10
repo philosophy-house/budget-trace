@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1154,
+  "budgetCount": 1158,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7709,
-  "fileCount": 10428,
+  "sourceCount": 7734,
+  "fileCount": 10453,
   "archivedCount": 5289,
   "licenseOpen": 162,
-  "licensePermission": 7450,
+  "licensePermission": 7475,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1319,6 +1319,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "五霞町",
+      "code": "085421",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "佐野市",
       "code": "092045",
       "years": 7,
@@ -1741,6 +1747,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "白子町",
       "code": "124249",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "大多喜町",
+      "code": "124419",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4079,6 +4091,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "河内町",
+      "code": "084476",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "八千代町",
       "code": "085219",
       "years": 6,
@@ -4959,6 +4977,12 @@ export const ROADMAP_PROGRESS = {
       "code": "074616",
       "years": 5,
       "range": "R3〜R7（5年度）"
+    },
+    {
+      "name": "塙町",
+      "code": "074837",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
     },
     {
       "name": "小野町",

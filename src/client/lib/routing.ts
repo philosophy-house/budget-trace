@@ -150,6 +150,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "184811": "takahama-fukui", // ⚠ 愛知県高浜市 232271 が "takahama"
   "245623": "kiho",
   "213829": "wanouchi",
+  // 第170巡（2026-12-10・§13-188）
+  "074837": "hanawa",
+  "085421": "goka",
+  "084476": "kawachi-ibaraki", // ⚠ 大阪の河内長野市 272167 が "kawachinagano"
+  "124419": "otaki",
   // 第149巡（2026-12-10・§13-167）
   "193461": "ichikawamisato",
   "083640": "daigo",
