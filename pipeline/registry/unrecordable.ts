@@ -7068,4 +7068,87 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-173",
   },
   // ---- 第155巡ここまで ----
+  // ---- 第180巡（2026-12-10・docs/data-sources.md §13-198） ----
+  {
+    // 色麻町（宮城・044440）。財政のページは健全化判断比率・財政状況資料集・財務書類・財政計画などだけで、予算書・予算の概要が無い。
+    //   議会の定例会のページは議決結果と一般質問の通告書だけ。広報しかま4月号・議会だよりの当初予算の記事は万円の円グラフ・棒グラフで、款別の前年度額が無い。
+    code: "044440", name: "色麻町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに当初予算の予算書・予算の概要が掲載されていない。広報紙と議会だよりの当初予算の記事は金額を万円に丸めたグラフで、款別の前年度の金額が無い。",
+    url: "https://www.town.shikama.miyagi.jp/chosei/zaisei/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
+  },
+  {
+    // 玉川村（福島・075027）。財政状況のページは健全化判断比率・財政状況資料集・地方消費税交付金の充当状況・財務書類だけ。Wayback の CDX にも予算書が無い。
+    //   広報たまかわ4月号「当初予算のあらまし」は歳入が12区分（各種交付金・その他にまとめる）、歳出は諸支出金・予備費を「その他」にまとめた表。
+    code: "075027", name: "玉川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報誌の当初予算の表は、歳入を款でない区分にまとめ、歳出の一部の款を「その他」にまとめているため、款別になっていない。",
+    url: "https://www.vill.tamakawa.fukushima.jp/outline/finance.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
+  },
+  {
+    // 泉崎村（福島・074641）。財政情報のページに予算の資料が無い（サイト内検索「予算書」0件）。
+    //   広報いずみざき4月号の当初予算の記事は円グラフで、歳出は当年度だけ（前年度は総額のみ）、歳入は自主財源・依存財源の区分で、合計行も無い。
+    code: "074641", name: "泉崎村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報誌の当初予算の記事は円グラフで、款別の前年度の金額が無く、歳入は款別になっていない。",
+    url: "https://www.vill.izumizaki.fukushima.jp/gyosei/zaiseijoho/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
+  },
+  {
+    // 草津町（群馬・104264。滋賀県草津市 252069 とは別）。財政状況のページは財務書類と財政状況資料集だけ。
+    //   広報いでゆ4月号の当初予算の表は歳出・歳入とも上位5款と「その他」の6行（R8 は民生費と教育費も1行に合算）。
+    code: "104264", name: "草津町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報誌の当初予算の表は、歳出・歳入とも金額の大きい5つの款と「その他」にまとめてあり、全部の款の額が取れない。",
+    url: "https://www.town.kusatsu.gunma.jp/s001/100/030/1485405716712/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
+  },
+  {
+    // 大石田町（山形・063410）R8。予算書の公表は R8 から（ページ新設 2026年）。259ページすべての文字がアウトライン化されていて、pdftotext は改ページ記号だけ（フォント0・画像0）。
+    //   R7 以前は WARP のサイトマップ・町政情報の一覧に予算のリンクが無いが、Wayback を確かめていないので載せない。
+    code: "063410", name: "大石田町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["broken-text-layer"],
+    reason: "予算書は文字が図形として描かれていて、文字として読み取れない。",
+    url: "https://www.town.oishida.yamagata.jp/chousei/somu20260406.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
+  },
+  {
+    // 小国町（山形・064017。熊本県小国町 434248 とは別）。財政のページは財政状況等一覧表・財務書類・消費税の使途・公告だけ。
+    //   予算書は役場で閲覧（旧サイトの H29 予算ページの記述）、「予算のあらまし」は駐在員文書で紙配布（広報おぐに 2026年4月号 p.7）。広報の予算記事は円グラフのラベルだけ。
+    code: "064017", name: "小国町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない（予算書は役場で閲覧、予算のあらましは紙で配布）。広報誌の当初予算の記事には款別の表が無い。",
+    url: "https://www.town.oguni.yamagata.jp/life/5/25/91/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
+  },
+  {
+    // 楢葉町（福島・075426）。「予算・決算」のページは決算・財政状況資料集・財務書類だけ。WARP の収集 2019-07〜2026-10 のどの回にも予算の項目が無い。
+    //   広報ならは4月号の「当初予算規模」は会計別の総額（一般会計は1行）だけ。
+    code: "075426", name: "楢葉町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報誌の当初予算の記事は会計別の総額だけで、款別の表が無い。",
+    url: "https://www.town.naraha.lg.jp/admin/cat327/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
+  },
+  {
+    // 下仁田町（群馬・103829）R5。予算書（/soumu/content/R05_01_ippan.pdf）は Type3 フォントで ToUnicode が無く文字化けする（decodeGarble でも見出しが出ない）。
+    //   代わりの「一般会計予算の概要」（R05_yosangaiyou.pdf）は前年度列の国庫支出金・県支出金が R4 当初と ±150 千円ずれる（合計は同じ）ので使わない。
+    code: "103829", name: "下仁田町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算書は文字が化けていて、文字として読み取れない。予算の概要は前年度の欄の一部が前年度の当初予算と合わない。",
+    url: "https://www.town.shimonita.lg.jp/soumu/m03/m11/m01/20211025151503.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
+  },
+  {
+    // 下仁田町（群馬・103829）R2。予算書の総額・総括に、執行側の原案一部修正（5,178,000→5,176,000 千円・R2.3.18 可決）が赤字と取消線で重ね書きされ、
+    //   テキスト層に修正前と修正後の両方の数字が入る（取消線の 436,971・188,840 などが前年度額として読まれて Σ が割れる）。
+    code: "103829", name: "下仁田町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算書は、修正前の数字に取消線を引いて修正後の数字を重ね書きしてあり、テキストに両方の数字が入っていて正しく読み取れない。",
+    url: "https://www.town.shimonita.lg.jp/soumu/m03/m11/m01/20211025151503.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-198",
+  },
+  // ---- 第180巡ここまで ----
 ];
