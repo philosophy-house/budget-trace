@@ -330,7 +330,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   //   一戸町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   { who: "一戸町", license: "Copyright (c) 2020 Ichinohe town. All Rights Reserved." },
   // 第176巡（2026-12-10・docs/data-sources.md §13-194）: 昭和村（群馬県）・八丈町は著作権・利用条件の条項がサイトに無くフッターだけ
-  //   （昭和村は免責事項・リンク集・サイトマップ、八丈町はサイトポリシーの子ページ5本を確認。八丈町のオープンデータは温泉・観光の2件だけ）
+  //   （昭和村は免責事項・リンク集・サイトマップ、八丈町はサイトポリシーの子ページ5本を確認。SNS 運用方針の「10.知的財産権」の「無断で複製・転用」は対象が「本ページ」で、サイト全体には及ばない。八丈町のオープンデータは温泉・観光の2件だけ）
   { who: "昭和村（群馬県）", license: "copyright © Showa Village All Rights Reserved." },
   { who: "八丈町", license: "Copyright © Hachijo Town. All rights reserved." },
   //   信濃町は「私的に利用する場合を除き、一般に著作権者の許諾が必要」で、許諾の語彙（を得て…必要）にも「無断」にも当たらず unverified に落ちる
