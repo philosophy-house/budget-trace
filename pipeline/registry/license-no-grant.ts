@@ -391,6 +391,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "豊丘村", license: "Copyright @ Village of Toyooka　All Rights Reserved" },
   //   高山村（長野県）はサイトマップに著作権・リンク・サイトポリシーのページが無い
   { who: "高山村（長野県）", license: "Copyright © Takayama Village All rights Reserved." },
+  // 第194巡（2026-12-11・docs/data-sources.md §13-212）。3町ともサイトに著作権・利用条件・リンクの条項が無く、フッターの表記だけ
+  { who: "津奈木町", license: "CopyRights 2015 town tsunagi Allrights Reserved." },
+  { who: "与論町", license: "Copyright (C)2023 Yoron Town." },
+  { who: "玉東町", license: "Copyrights(c)2021 Gyokuto Town All Rights Reserved" },
   // 第190巡（2026-12-11・docs/data-sources.md §13-208）: 長野原町は著作権・利用条件のページがサイトに無く、フッターの帰属表示だけ
   { who: "長野原町", license: "© NAGANOHARA TOWN" },
   // 第191巡（2026-12-11・docs/data-sources.md §13-209）: 長和町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ。
@@ -404,6 +408,13 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   //   高森町（熊本県）は 2025 年のドメイン変更後のサイトに著作権・利用条件・リンクの条項が無くフッターだけ
   { who: "高森町（熊本県）", license: "Copyrights© Town Takamori All rights reserved." },
   { who: "吉野町（奈良県）", license: "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。" },
+  // 第187巡（2026-12-11・docs/data-sources.md §13-205）: 浦幌町は「このサイトの考え方」の著作権の段が許諾の述語を持たず、
+  //   「当該ページの問い合わせ先に利用可能かご確認ください」と確認を求める書き方（open・要許可どちらの語彙にも当たらない）
+  { who: "浦幌町", license: "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。" },
+  //   横浜町（青森県）は著作権・利用条件・リンクの条項がサイトに無く（サイトマップ全体で0件）、全ページ共通のフッターだけ
+  { who: "横浜町（青森県）", license: "Copyright (C) Yokohama Town, All Rights Reserved." },
+  //   厚真町は著作権・利用条件・リンクの条項がサイトに無く（2026-03-12 改修の前後とも）、現行サイトのフッターだけ
+  { who: "厚真町", license: "Copyright © Atsuma Town,All Rights Reserved." },
   // 第186巡（2026-12-11・docs/data-sources.md §13-204）: 今金町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   //   （/gyousei/ 配下の一覧ページ269本を巡回して0件。オープンデータの CC BY 4.0 は道のポータルの3件だけ）
   { who: "今金町", license: "©2009-2014 今金町役場. All rights reserved." },

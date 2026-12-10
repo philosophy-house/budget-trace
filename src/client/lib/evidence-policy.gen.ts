@@ -62299,6 +62299,162 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "個人的な利用を目的として印字や保存等する場合、その他著作権法により認められる場合を除き、コンテンツをサイト運営者、原著作者またはその他の権利者の許諾を得ることなく、複製、公衆送信、改変、切除、お客様のウェブサイトへの転載等する行為は著作権法により禁止されていますので、事前にサイト運営者にご連絡の上、許諾を得ていただくようお願いいたします。なお、肖像、第三者の著作物・商標等が含まれている場合、サイト運営者が不適切と判断する場合等、ご利用をお断りする場合もあります。",
     "target": "page"
   },
+  "/sources/amagi-yosan-gaiyou-r8/R8______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.amagi.lg.jp/fs/2/8/8/3/0/_/R8______________.pdf",
+    "license": "本ページの内容の無断転載・借用について固く禁じます。",
+    "target": "file"
+  },
+  "/sources/amagi-yosan-gaiyou-r7/R7______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.amagi.lg.jp/fs/2/4/7/3/0/_/R7______________.pdf",
+    "license": "本ページの内容の無断転載・借用について固く禁じます。",
+    "target": "file"
+  },
+  "/sources/amagi-yosan-gaiyou-r6/R6______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.amagi.lg.jp/fs/2/0/1/5/6/_/R6______________.pdf",
+    "license": "本ページの内容の無断転載・借用について固く禁じます。",
+    "target": "file"
+  },
+  "/sources/amagi-yosan-gaiyou-r5/R5______________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.amagi.lg.jp/fs/1/7/7/9/5/_/R5______________.pdf",
+    "license": "本ページの内容の無断転載・借用について固く禁じます。",
+    "target": "file"
+  },
+  "/sources/amagi-yosan-gaiyou-r4/R4____________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.amagi.lg.jp/fs/1/3/9/2/0/_/R4____________.pdf",
+    "license": "本ページの内容の無断転載・借用について固く禁じます。",
+    "target": "file"
+  },
+  "/sources/amagi-yosan-gaiyou-r3/R3_____________.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.amagi.lg.jp/fs/1/3/9/1/6/_/R3_____________.pdf",
+    "license": "本ページの内容の無断転載・借用について固く禁じます。",
+    "target": "file"
+  },
+  "/sources/amagi-yosan-gaiyou-r2/R2__HP___.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.amagi.lg.jp/fs/6/6/1/2/_/R2__HP___.pdf",
+    "license": "本ページの内容の無断転載・借用について固く禁じます。",
+    "target": "file"
+  },
+  "/sources/tsunagi-yosansho-r8/tsunagi_yosansho_r8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4616&sub_id=1&flid=15291",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsunagi-yosansho-r7/tsunagi_yosansho_r7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4343&sub_id=1&flid=13976",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsunagi-yosansho-r6/tsunagi_yosansho_r6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4056&sub_id=1&flid=12755",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsunagi-yosansho-r5/tsunagi_yosansho_r5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=3715&sub_id=1&flid=11259",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsunagi-yosansho-r4/tsunagi_yosansho_r4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=3452&sub_id=1&flid=10007",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsunagi-yosansho-r3/tsunagi_yosansho_r3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=3132&sub_id=1&flid=8624",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsunagi-yosansho-r2/tsunagi_yosansho_r2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=2707&sub_id=1&flid=7501",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/yoron-yosansho-r8/3_9168_2947_up_qpcvx6jh.pdf": {
+    "mode": "origin",
+    "href": "https://www.yoron.jp/kiji0039168/3_9168_2947_up_qpcvx6jh.pdf",
+    "license": "Copyright (C)2023 Yoron Town.",
+    "target": "file"
+  },
+  "/sources/yoron-yosansho-r7/3_8734_2363_up_p1ev5kds.pdf": {
+    "mode": "origin",
+    "href": "https://www.yoron.jp/kiji0038734/3_8734_2363_up_p1ev5kds.pdf",
+    "license": "Copyright (C)2023 Yoron Town.",
+    "target": "file"
+  },
+  "/sources/yoron-yosansho-r6/3_8128_752_up_712q68ci.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20250307/20250307121133/https://www.yoron.jp/kiji0038128/3_8128_752_up_712q68ci.pdf",
+    "license": "Copyright (C)2023 Yoron Town.",
+    "target": "file"
+  },
+  "/sources/yoron-yosansho-r5/3_7994_2361_up_w0yzy7sd.pdf": {
+    "mode": "origin",
+    "href": "https://www.yoron.jp/kiji0037994/3_7994_2361_up_w0yzy7sd.pdf",
+    "license": "Copyright (C)2023 Yoron Town.",
+    "target": "file"
+  },
+  "/sources/yoron-yosansho-r4/3_69_2358_up_p1t5l57e.pdf": {
+    "mode": "origin",
+    "href": "https://www.yoron.jp/kiji00369/3_69_2358_up_p1t5l57e.pdf",
+    "license": "Copyright (C)2023 Yoron Town.",
+    "target": "file"
+  },
+  "/sources/yoron-yosansho-r3/3_66_2352_up_5jmue7sq.pdf": {
+    "mode": "origin",
+    "href": "https://www.yoron.jp/kiji00366/3_66_2352_up_5jmue7sq.pdf",
+    "license": "Copyright (C)2023 Yoron Town.",
+    "target": "file"
+  },
+  "/sources/gyokuto-yosansho-r6/3_1424_up_unc5qy8t.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20250304/20250304100122/https://www.town.gyokuto.kumamoto.jp/kiji0031424/3_1424_up_unc5qy8t.pdf",
+    "license": "Copyrights(c)2021 Gyokuto Town All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/china-yosansho-r3/reiwa3nendo_tousyoyosannsyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.china.lg.jp/material/files/group/2/reiwa3nendo_tousyoyosannsyo.pdf",
+    "license": "本サイトは知名町の公式サイトです。著作権は知名町に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/china-yosansho-r2/reiwa2nendo_tousyoyosannsyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.china.lg.jp/material/files/group/2/reiwa2nendo_tousyoyosannsyo.pdf",
+    "license": "本サイトは知名町の公式サイトです。著作権は知名町に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/misato-miyazaki-yosansho-r8/3_1283_6687_up_j06nrdqj.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyazaki-misato.lg.jp/kiji0031283/index.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は美郷町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/misato-miyazaki-yosansho-r7/3_1142_5185_up_0mjyi758.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyazaki-misato.lg.jp/kiji0031142/index.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は美郷町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/misato-miyazaki-yosansho-r5/3_851_2653_up_aiv2rb6r.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyazaki-misato.lg.jp/gikai/kiji003851/index.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は美郷町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
   "/sources/asahi-yamagata-yosan-gaiyou-r8/R8yosangaiyou2.pdf": {
     "mode": "origin",
     "href": "https://www.town.asahi.yamagata.jp/material/files/group/2/R8yosangaiyou2.pdf",
@@ -62915,6 +63071,162 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "mode": "archive",
     "href": "https://web.archive.org/web/20240703194642id_/https://www.town.takamori.kumamoto.jp/chosha/somu/upload/6531b3c8b450ab8006c0546acb38d488913a1676.pdf",
     "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r8/content_20260311_150523.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20260311_150523.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r7/content_20250321_091538.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20250321_091538.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r6/content_20240309_154309.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20240309_154309.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r5/content_20240309_154307.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20240309_154307.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r4/content_20240309_154305.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20240309_154305.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r3/content_20240309_154303.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20240309_154303.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/urahoro-yosan-gaiyou-r2/content_20240309_154259.pdf": {
+    "mode": "origin",
+    "href": "https://www.urahoro.jp/assets/images/content/content_20240309_154259.pdf",
+    "license": "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。",
+    "target": "file"
+  },
+  "/sources/tsubetsu-yosan-gaiyou-r8/R8yosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsubetsu.hokkaido.jp/material/files/group/14/R8yosann.pdf",
+    "license": "「津別町」で提供する内容の著作権は、北海道網走郡津別町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/tsubetsu-yosan-gaiyou-r7/r7yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsubetsu.hokkaido.jp/material/files/group/14/r7yosan.pdf",
+    "license": "「津別町」で提供する内容の著作権は、北海道網走郡津別町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/tsubetsu-yosan-gaiyou-r6/R6yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsubetsu.hokkaido.jp/material/files/group/4/R6yosan.pdf",
+    "license": "「津別町」で提供する内容の著作権は、北海道網走郡津別町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/tsubetsu-yosan-gaiyou-r5/r5yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsubetsu.hokkaido.jp/material/files/group/4/r5yosan.pdf",
+    "license": "「津別町」で提供する内容の著作権は、北海道網走郡津別町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/tsubetsu-yosan-gaiyou-r4/R4yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsubetsu.hokkaido.jp/material/files/group/4/R4yosan.pdf",
+    "license": "「津別町」で提供する内容の著作権は、北海道網走郡津別町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/tsubetsu-yosan-gaiyou-r3/R3yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsubetsu.hokkaido.jp/material/files/group/4/R3yosan.pdf",
+    "license": "「津別町」で提供する内容の著作権は、北海道網走郡津別町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/tsubetsu-yosan-gaiyou-r2/R2yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsubetsu.hokkaido.jp/material/files/group/4/R2yosan.pdf",
+    "license": "「津別町」で提供する内容の著作権は、北海道網走郡津別町が所有しております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/yokohama-aomori-yosansho-r8/20260305-134241.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokohama.lg.jp/index.cfm/9,11678,c,html/11678/20260305-134241.pdf",
+    "license": "Copyright (C) Yokohama Town, All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/yokohama-aomori-yosansho-r7/20250325-094842.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokohama.lg.jp/index.cfm/9,11678,c,html/11678/20250325-094842.pdf",
+    "license": "Copyright (C) Yokohama Town, All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/yokohama-aomori-yosansho-r6/20240326-160928.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokohama.lg.jp/index.cfm/9,11678,c,html/11678/20240326-160928.pdf",
+    "license": "Copyright (C) Yokohama Town, All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/yokohama-aomori-yosansho-r5/20240326-163410.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokohama.lg.jp/index.cfm/9,11678,c,html/11678/20240326-163410.pdf",
+    "license": "Copyright (C) Yokohama Town, All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/yokohama-aomori-zaisei-setsumeisho-r4/20230106-140656.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokohama.lg.jp/index.cfm/9,1157,c,html/1157/20230106-140656.pdf",
+    "license": "Copyright (C) Yokohama Town, All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/yokohama-aomori-zaisei-setsumeisho-r3/20210507-093727.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokohama.lg.jp/index.cfm/9,1157,c,html/1157/20210507-093727.pdf",
+    "license": "Copyright (C) Yokohama Town, All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/atsuma-yosansho-r8/4642.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.atsuma.lg.jp/uploaded/attachment/4642.pdf",
+    "license": "Copyright © Atsuma Town,All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/atsuma-yosansho-r7/1636.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.atsuma.lg.jp/uploaded/attachment/1636.pdf",
+    "license": "Copyright © Atsuma Town,All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/atsuma-yosansho-r6/1640.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.atsuma.lg.jp/uploaded/attachment/1640.pdf",
+    "license": "Copyright © Atsuma Town,All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/atsuma-yosansho-r5/1644.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.atsuma.lg.jp/uploaded/attachment/1644.pdf",
+    "license": "Copyright © Atsuma Town,All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/atsuma-yosansho-r4/1646.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.atsuma.lg.jp/uploaded/attachment/1646.pdf",
+    "license": "Copyright © Atsuma Town,All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/atsuma-yosansho-r3/3d61adff109ae3a8870c27fd69a0cb67.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260109/20260108184317id_/http://www.town.atsuma.lg.jp/office/content/uploads/2017/02/3d61adff109ae3a8870c27fd69a0cb67.pdf",
+    "license": "Copyright © Atsuma Town,All Rights Reserved.",
     "target": "file"
   }
 };
