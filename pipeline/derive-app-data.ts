@@ -5466,6 +5466,28 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `fujisaki-yosansho-${fy}`, muniCode: "023612", muniName: "藤崎町", prefName: "青森県", isPref: false,
     })),
     // ---- 第150巡ここまで ----
+    // 第162巡（§13-180）。一般会計当初予算。小豆島町は予算データ、川棚町は予算概要、ほかは予算書の総括。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `tarumizu-yosansho-${fy}`, muniCode: "462144", muniName: "垂水市", prefName: "鹿児島県", isPref: false,
+    })),
+    // 小豆島町 R4 は前年度列が前々年度の値のまま（原典の誤り・unrecordable.ts）。R4 は骨格予算。
+    ...(["r8", "r7", "r6", "r5", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shodoshima-yosan-data-${fy}`, muniCode: "373249", muniName: "小豆島町", prefName: "香川県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `keisen-yosansho-${fy}`, muniCode: "404217", muniName: "桂川町", prefName: "福岡県", isPref: false,
+    })),
+    ...(["r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `tosashimizu-yosansho-${fy}`, muniCode: "392090", muniName: "土佐清水市", prefName: "高知県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r4", "r3"] as const).map((fy) => ({
+      srcId: `kawatana-yosan-gaiyou-${fy}`, muniCode: "423220", muniName: "川棚町", prefName: "長崎県", isPref: false,
+    })),
+    // 芦屋町（福岡県）。兵庫県芦屋市（282065）とは別団体。
+    ...(["r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `ashiya-fukuoka-yosan-${fy}`, muniCode: "403814", muniName: "芦屋町", prefName: "福岡県", isPref: false,
+    })),
+    // ---- 第162巡ここまで ----
     // 第161巡（§13-179）。一般会計当初予算。早島町は当初予算概要、ほかは予算書の総括。
     // 早島町 R8 は概要が Microsoft Print To PDF のアウトライン化で収録できない（unrecordable.ts）。
     ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
