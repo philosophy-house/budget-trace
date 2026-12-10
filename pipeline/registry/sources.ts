@@ -1636,6 +1636,12 @@ const TARA_LICENSE =
   "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。";
 // 第173巡のライセンス原文ここまで
 
+// 第174巡のライセンス原文（§13-192）
+// 標茶町「サイトポリシー」（/website/policy.html）の「著作権」の原文
+const SHIBECHA_LICENSE =
+  "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き標茶町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。";
+// 第174巡のライセンス原文ここまで
+
 // 第159巡（docs/data-sources.md §13-177）のライセンス原文
 const TAKAMORI_NAGANO_LICENSE = "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、高森町の許可なく無断で複製・転用することはできません。高森町ホームページに掲載されている情報を複製・転用する場合は、必ず事前に各ページを所管する各担当課にご相談ください。";
 const MATSUKAWA_NAGANO_LICENSE =
@@ -76584,6 +76590,44 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第173巡ここまで ----
+  // ==== 第174巡（2026-12-10・docs/data-sources.md §13-192）====
+  // 標茶町（北海道川上郡・団体コード016641 ＝ 総務省 R6.json から実引き）。企画財政課「予算説明資料」p.3「一般会計予算（歳入）」・p.4「（歳出）」（千円）。
+  //   列 [当年度当初, 構成比, 前年度当初, 構成比, 前年度12月末, 構成比, 当初比較, %, 12月末比較, %] ⇒ 既定の列順で読める。
+  //   款番号の後ろに全角「．」（`1 ．町税`）⇒ stripChars で消す（外すと款名が「．町税」のまま Σ差0 で通る。R8 は「0．」の廃止款2つも落ちる）。
+  //   表題「一般会計予算」が款1 の頭に付く ⇒ HeaderExtra。R6 の見出しは「歳 入 ）」（開き括弧なし）なので見出し語は「歳入）」。
+  //   歳出に「職員費」（職員給与の一括計上の款）がある。前年度列は当初（列見出し「当初」。R8→R7、R5→R4、R4→R3、R3→R2 で全款一致）。
+  //   ⚠ R6 は見送り（unrecordable.ts）: p.4 の衛生費 1,911,520・土木費 965,287 が、同じ PDF の p.10 の款項目別表と R7 資料の前年度列（1,590,095／1,286,712）と
+  //     ±321,425 食い違う（合計は一致＝Σ では捕まらない）。どちらが正しいか原典の中で決まらない。
+  //   町長選は10月で、原典に「骨格」「肉付」は0件。
+  //   新ドメイン hokkaido.shibecha.jp は Cloudflare のチャレンジで 403（回避していない）。資料は旧ドメイン town.shibecha.hokkaido.jp にあり、そのまま取れる。
+  //   リンク: 「サイト内の個別ページへのリンクは行わないでください」⇒ noDeepLink。
+  ...([
+    ["R8", "R8_yosansetumei_siryo.pdf"],
+    ["R7", "R7_yosansetumei_siryo.pdf"],
+    ["R5", "R5_yosansetumei_siryo.pdf"],
+    ["R4", "R4_yosansiryo.pdf"],
+    ["R3", "R3_yosansiryo.pdf"],
+    ["R2", "R2_yosansiryo.pdf"],
+  ] as const).map(([fy, file]) => ({
+    id: `shibecha-yosan-setsumei-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 標茶町予算説明資料（一般会計予算 歳入・歳出）`,
+    publisher: "標茶町",
+    url: `https://town.shibecha.hokkaido.jp/gyousei/sesaku_keikaku_kouhyoushiryou/zaisei/files/${file}`,
+    landingPage: "https://town.shibecha.hokkaido.jp/gyousei/sesaku_keikaku_kouhyoushiryou/zaisei/yosansetsumei.html",
+    noDeepLink: true,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "標茶町（一般会計・団体コード016641）",
+    license: SHIBECHA_LICENSE,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 4,
+      revenueHeading: "歳入）", expenditureHeading: "歳出）",
+      revenueHeaderExtra: "^一般会計予算$", expenditureHeaderExtra: "^一般会計予算$",
+      stripChars: { revenue: "．", expenditure: "．" },
+    },
+  } satisfies SourceEntry)),
+  // ---- 第174巡ここまで ----
   // ==== 第159巡（2026-12-10・docs/data-sources.md §13-177）====
   // 高森町（長野県下伊那郡・団体コード204030。⚠ 熊本県高森町 434281 とは別団体）。
   //   R8・R7 = 一般会計予算書「歳入歳出予算事項別明細書 １ 総括」（千円）。歳入2ページ（合計行が次ページ）・歳出1ページ。
