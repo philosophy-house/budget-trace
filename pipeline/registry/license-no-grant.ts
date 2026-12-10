@@ -280,4 +280,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "白子町", license: "Copyright (C) Shirako Town All Rights Reserved." },
   { who: "明和町（群馬県）", license: "Copyright (c) 2026 Meiwa Town. All Rights Reserved." },
   { who: "長生村", license: "Copyright (C) CHOSEI VILLAGE All Rights Reserved." },
+  // 第163巡（2026-12-10・docs/data-sources.md §13-181）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （金武町のプライバシーポリシーは本文が空・嘉島町の「このホームページについて」に著作権の項は無い）
+  { who: "金武町", license: "Copyright (c) 2022 Kin Town. All Rights Reserved." },
+  { who: "山都町", license: "Copyrights(c)2019 Town-Yamato Allrights Reserved." },
+  { who: "嘉島町", license: "Copyright © 2016 KASHIMA TOWN All rights reserved." },
 ];
