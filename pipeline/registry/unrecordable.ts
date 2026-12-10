@@ -8061,7 +8061,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   広報おしゃまんべ4月号の予算特集は当年度だけ（歳入は9区分にまとめる）、議会だより5月号は会計別の総額だけ。6月号の予算執行状況は補正後の現計。
     code: "013471", name: "長万部町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "予算書・予算の概要がウェブに無い。広報紙の予算特集は当年度の額だけで歳入を区分にまとめており、議会だよりは会計ごとの総額だけ。",
+    reason: "予算書・予算の概要がウェブに無い。確認できた年度（令和8年度・7年度）の広報紙の予算特集は当年度の額だけで歳入を区分にまとめており、議会だよりは会計ごとの総額だけ。",
     url: "https://www.town.oshamambe.lg.jp/life/7/28/105/",
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
   },
@@ -8097,7 +8097,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   広報なかふらの4月号「令和N年度の予算」は会計別の総額の比較と一般会計の円グラフ（歳出は「給与費」を別立て）で、款ごとの前年度額は無い（R8・R6 を確認）。
     code: "014613", name: "中富良野町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は、前年度との比較が会計ごとの総額だけで、一般会計の内訳は円グラフだけ。",
+    reason: "予算書・予算の概要がウェブに無い。確認できた年度（令和8年度・6年度）の広報紙の当初予算の記事は、前年度との比較が会計ごとの総額だけで、一般会計の内訳は円グラフだけ。",
     url: "https://www.town.nakafurano.lg.jp/hotnews/category/134.html",
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
   },

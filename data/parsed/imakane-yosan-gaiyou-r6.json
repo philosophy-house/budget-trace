@@ -3,7 +3,7 @@
   "sourceId": "imakane-yosan-gaiyou-r6",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-10T15:16:41.867Z",
+  "parsedAt": "2026-12-10T15:31:11.838Z",
   "unit": "thousandYen",
   "fiscalYear": "R6",
   "account": "一般会計",
@@ -12,7 +12,7 @@
   "prevRevenueTotal": 6567481,
   "prevExpenditureTotal": 6567481,
   "prevBasis": "補正後",
-  "prevNote": "令和5年度の当初予算は町長・町議会議員の改選期のため政策的な事業を計上しない骨格予算だったので、前年度の額は政策的な事業を計上した6月補正後の額です（資料に明記）。",
+  "prevNote": "令和5年度の当初予算は町長・町議会議員の改選期のため政策的な事業を計上しない骨格予算だったので、前年度の額は政策的な事業を計上した6月補正後の額です。",
   "facts": [
     {
       "side": "revenue",
