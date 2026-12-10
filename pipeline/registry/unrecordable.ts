@@ -5993,4 +5993,70 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-171",
   },
   // ---- 第153巡ここまで ----
+  // ==== 第157巡（2026-12-10・docs §13-175）====
+  {
+    // 東吾妻町（104299）。財政情報のページ（/www/genre/1243571230174/）は健全化判断比率・財政状況資料集・財務書類など4件だけで、予算書・予算の概要が無い。
+    //   Wayback の CDX（/www/contents/* 4,771 URL）にも yosan を含む URL は0件。広報5月号の当初予算の記事（R8・R6・R5 で確認）は上位の款と「その他」を
+    //   万円単位で示した円グラフで、款ごとの前年度額が無い。議会だよりは会計別の総額だけ。R7 の広報はテキスト層が無く、R4・R2 は未確認（記録に入れない）。
+    code: "104299", name: "東吾妻町", dataset: "budget", fiscalYears: ["R8", "R6", "R5"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。確かめた年度（令和5・6・8年度）の広報の当初予算の記事は、上位の款と「その他」を万円単位で示したグラフで、款ごとの前年度の額が無い。",
+    url: "https://www.town.higashiagatsuma.gunma.jp/www/genre/1243571230174/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-175",
+  },
+  {
+    // 千代田町（群馬県・105236）R8〜R2。「当初予算の概要」（2ページ・7年度とも同型・テキスト層あり）は歳入21款・歳出14款に前年度当初の列があり Σ差0 だが、
+    //   表の右上が「(単位：万円、％)」。kofu-yosansho の unit は thousandYen / millionYen だけで、指定しないと Σ差0 のまま 1/10 の額が入る（富岡市と同じ型）。
+    //   千円単位の予算書はウェブに無い。財政事情の公表も万円単位で補正後。
+    code: "105236", name: "千代田町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "款別に前年度と比べた当初予算の概要は公開されているが、金額が万円単位のため、今の読み取りの仕組みでは千円単位にそろえられない。千円単位の予算書はウェブに掲載されていない。",
+    url: "https://www.town.chiyoda.gunma.jp/soumu/zaisei/zaisei002.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-175",
+  },
+  {
+    // 甘楽町（103845）R8〜R6。R3・R2 は予算書の総括で収録済み。R8〜R6 の一般会計予算書は Microsoft Print To PDF で文字がアウトライン化（テキスト層は印字ノンブルだけ）。
+    //   当初予算概要は歳入を「譲与税・交付金」「その他」にまとめ、歳出の款別表が無い。
+    code: "103845", name: "甘楽町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["broken-text-layer", "format-mismatch"],
+    reason: "予算書の款別の表は文字が図形として描かれていて、文字として読み取れない。当初予算の概要は歳入の複数款をまとめていて、歳出の款別の表が無い。",
+    url: "https://www.town.kanra.lg.jp/gyosei/zaisei/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-175",
+  },
+  {
+    // 甘楽町（103845）R5・R4。予算書（503ippanyosan2.pdf・4ippanyosansho.pdf）は OCR なしのスキャン（CCITT 600dpi・テキスト0バイト）。概要は R8〜R6 と同じく款別でない。
+    code: "103845", name: "甘楽町", dataset: "budget", fiscalYears: ["R5", "R4"],
+    categories: ["scanned-image", "format-mismatch"],
+    reason: "予算書は紙をスキャンした画像で、文字の情報が入っていない。当初予算の概要は歳入の複数款をまとめていて、歳出の款別の表が無い。",
+    url: "https://www.town.kanra.lg.jp/gyosei/zaisei/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-175",
+  },
+  {
+    // 明和町（群馬県・105228）R6〜R2。R8・R7 は予算の概要で収録済み。旧サイトの「財政関係」を WARP で 2023-04〜2025-04 まで辿ったが、予算の概要は R7 が最初。
+    //   予算書は「役場総務課政策室でご覧いただけます」でウェブに無い。広報めいわ R6 4月号は性質別の円グラフ（万円）だけ。R5 以前の旧々サイトは一部しか辿っていない。
+    code: "105228", name: "明和町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町のサイトに、この年度の予算書・予算の概要が掲載されていない（予算書は役場での閲覧）。広報の当初予算の記事は性質別のグラフだけで、款別の表が無い。",
+    url: "https://www.town.meiwa.gunma.jp/life/gyoseijoho/12/1/4124.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-175",
+  },
+  {
+    // 箱根町（143821）R8〜R6。R5〜R2 は予算概要で収録済み。款別の総括は予算書にあるが、予算書は全会計の zip（.../simple/R8.zip 等）でしか配られない
+    //   （中の一般会計 PDF は try-parse で Σ差0）。同じ年度の予算概要（記者会見資料）は歳入を「その他（Ａ）」「その他（Ｂ）」にまとめている。
+    code: "143821", name: "箱根町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["parser-unsupported", "format-mismatch"],
+    reason: "予算書が全会計をまとめた圧縮ファイル（zip）で配られていて、こちらの抽出処理はその中の一般会計のファイルを取り出して読む手順を持っていない（中の資料は健全）。同じ年度の予算概要は、歳入の款の一部をまとめていて款別になっていない。",
+    url: "https://www.town.hakone.kanagawa.jp/www/contents/1100000001055/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-175",
+  },
+  {
+    // 一宮町（千葉県・124214）R7・R6・R5・R3・R2。R8 は予算書の総括で収録済み。過年度の予算書は発行元に残っている（WARP の捕捉から URL を引いて 200）が、
+    //   どれも画像だけ（R7_yosansho.pdf・令和６年度一宮町予算書CD.pdf・令和5年度一宮町予算書.pdf・R3_Yosansho-圧縮.pdf・R2 Yosansho.pdf）。R4 は所在を確認できず記録に入れない。
+    code: "124214", name: "一宮町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は紙をスキャンした画像で、文字の情報が入っていない。",
+    url: "https://www.town.ichinomiya.chiba.jp/machizukuri/zaisei/1.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-175",
+  },
+  // ---- 第157巡ここまで ----
 ];

@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1044,
+  "budgetCount": 1052,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7157,
-  "fileCount": 9867,
-  "archivedCount": 5254,
+  "sourceCount": 7194,
+  "fileCount": 9904,
+  "archivedCount": 5259,
   "licenseOpen": 155,
-  "licensePermission": 6905,
+  "licensePermission": 6942,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1307,6 +1307,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "市貝町",
+      "code": "093441",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "芳賀町",
       "code": "093459",
       "years": 7,
@@ -1643,6 +1649,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "東庄町",
+      "code": "123498",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "九十九里町",
       "code": "124036",
       "years": 7,
@@ -1651,6 +1663,18 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "横芝光町",
       "code": "124109",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "長生村",
+      "code": "124231",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "白子町",
+      "code": "124249",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -5105,6 +5129,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R5（4年度）"
     },
     {
+      "name": "箱根町",
+      "code": "143821",
+      "years": 4,
+      "range": "R2〜R5（4年度）"
+    },
+    {
       "name": "湯河原町",
       "code": "143847",
       "years": 4,
@@ -5641,6 +5671,18 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "みどり市",
       "code": "102121",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "甘楽町",
+      "code": "103845",
+      "years": 2,
+      "range": "R2〜R3（2年度）"
+    },
+    {
+      "name": "明和町",
+      "code": "105228",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
