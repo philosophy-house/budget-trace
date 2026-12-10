@@ -1,0 +1,392 @@
+{
+  "docType": "budget-book",
+  "sourceId": "takamori-nagano-gaiyou-r2",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T11:48:51.682Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R2",
+  "account": "一般会計",
+  "revenueTotal": 6363000,
+  "expenditureTotal": 6363000,
+  "prevRevenueTotal": 6830000,
+  "prevExpenditureTotal": 6830000,
+  "prevBasis": "当初",
+  "prevNote": "前年度額のうち自動車環境性能割交付金の1,110万円は、令和元年度の予算の概要では自動車取得税交付金として計上されていた額です。",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1417100,
+      "prevAmount": 1379800,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 74902,
+      "prevAmount": 72400,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 1000,
+      "prevAmount": 1500,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 4000,
+      "prevAmount": 4000,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式譲渡所得割交付金",
+      "amount": 2800,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 7000,
+      "prevAmount": 0,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 290000,
+      "prevAmount": 245800,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "自動車環境性能割交付金",
+      "amount": 6000,
+      "prevAmount": 11100,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 6000,
+      "prevAmount": 18900,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 2070000,
+      "prevAmount": 2035000,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1200,
+      "prevAmount": 1500,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 130701,
+      "prevAmount": 175605,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 111462,
+      "prevAmount": 117546,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 566995,
+      "prevAmount": 556065,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 335604,
+      "prevAmount": 414770,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 15069,
+      "prevAmount": 568855,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄付金",
+      "amount": 300100,
+      "prevAmount": 330100,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 131366,
+      "prevAmount": 236984,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 235183,
+      "prevAmount": 198000,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 174418,
+      "prevAmount": 123275,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "町債",
+      "amount": 472100,
+      "prevAmount": 325800,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 73754,
+      "prevAmount": 71757,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1051783,
+      "prevAmount": 1164409,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1829080,
+      "prevAmount": 1910596,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 760995,
+      "prevAmount": 794599,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 3799,
+      "prevAmount": 3777,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 283660,
+      "prevAmount": 290600,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 183443,
+      "prevAmount": 774991,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 569242,
+      "prevAmount": 457529,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 403139,
+      "prevAmount": 256533,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 616719,
+      "prevAmount": 553715,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 528034,
+      "prevAmount": 525253,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 59352,
+      "prevAmount": 26241,
+      "locator": {
+        "file": "R2予算の概要.pdf",
+        "page": 6
+      }
+    }
+  ]
+}
