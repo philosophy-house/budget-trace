@@ -7149,16 +7149,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-197",
   },
   {
-    // 新十津川町（014320）R4〜R2。予算書（04/03/02yosansho.pdf）は 404。「一般会計の予算額」（02_0Nippanyosan.pdf・A3 横1枚）だけで、
-    //   款番号なし。長い款名は上段・下段の2行に割れ、その間に金額だけの行が挟まる3行組。歳出は CropX＋kanNoless で読めるが、歳入は金額だけの行を款として拾えず
-    //   名前が次の款に連結し3款が欠落する（Σ ゲートで止まる）。パーサ改修が要る（年度延伸のための改修はしない）。
-    code: "014320", name: "新十津川町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason: "この年度の予算書はウェブに無い。代わりの1ページの予算額の表は、款名が2行に分かれた後に金額だけの行が続く形で、いまの読み取りでは歳入の款が欠ける。",
-    url: "https://www.town.shintotsukawa.lg.jp/hotnews/detail/00000599.html",
-    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-197",
-  },
-  {
     // 八峰町（053490）R6〜R4。年度ページ（R6 /archive/p20240318140836・R5 /archive/p20230405143947・R4 /archive/contents-622）には予算書と補正だけで説明資料が無い。
     //   予算書は Producer「Microsoft: Print To PDF」の画像だけの PDF（テキストは全体で255〜1,231文字）。広報はっぽうの予算特集は前年度を「％増」だけで示す。
     code: "053490", name: "八峰町", dataset: "budget", fiscalYears: ["R6", "R5", "R4"],
