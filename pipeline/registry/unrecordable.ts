@@ -6117,6 +6117,113 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-190",
   },
   // ---- 第172巡ここまで ----
+  // ---- 第182巡（2026-12-10・docs/data-sources.md §13-200） ----
+  {
+    // 広川町（和歌山県・303623。福岡県広川町 405442 とは別団体）。情報公開ページの財政の項目は財政状況資料集・主要施策成果報告・健全化判断比率・財務書類などで、予算書・予算の概要が無い。
+    //   広報ひろがわ4月号の予算特集は款別が当年度の金額（万円）と構成比の円グラフだけで、前年度との比較は会計ごとの総額だけ（R8・R7・R2 を目視）。Wayback の CDX にも予算書の URL は無い。WARP は見ていない。
+    code: "303623", name: "広川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書と款別の予算資料がウェブに無い。広報の当初予算特集は、款別が当年度の金額（万円）と構成比の円グラフだけで、前年度との比較は会計ごとの総額だけ。",
+    url: "https://www.town.hirogawa.wakayama.jp/hirogawa/jouhoukoukai/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 美浜町（和歌山県・303810）。一般会計予算書 files/R{n}_ippan.pdf は R8〜R2 とも複合機のスキャン画像（pdffonts 0行・pdftotext 0文字）。総括（R8 は物理 p.10/p.11）は前年度予算額の列を持つ様式。
+    //   財政事情書は決算と予算現額（補正後）だけ、広報みはま5月号は歳入がまとめた区分で前年度の款別が無い。R5 は骨格予算（skeleton-budgets.ts）。
+    code: "303810", name: "美浜町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "予算書は前年度の額の列がある様式だが、全年度がスキャンした画像で文字のデータが無い。",
+    url: "https://www.town.wakayama-mihama.lg.jp/tyousei/05/03/2014032700119.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 吉富町（福岡県・406422）。予算・決算のページは財政事情の公表と財務書類だけ。財政事情の公表は「現計予算額」の列で当初額が無い。
+    //   広報よしとみ4月号「まちの予算」は万円で、歳入はまとめた区分、歳出は R4 以降が性質別だけ（款別は R3 の歳出だけで前年度の列が無い）。Wayback の CDX にも予算書は無い。R5 は骨格予算（skeleton-budgets.ts）。
+    code: "406422", name: "吉富町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書と款別の当初予算の資料がウェブに無い。財政事情の公表は補正後の予算額だけで当初の額が無く、広報の予算の記事は万円単位で、歳入がまとめた区分、歳出が性質別になっている。",
+    url: "https://www.town.yoshitomi.lg.jp/gyosei/chosei/e111/w711/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 上島町（愛媛県・383562。広島県大崎上島町とは別団体）。予算説明資料 No.1-2「予算編成基本方針とその概要」の「当初予算比較表」（款別・前年度当初の列あり）と予算書（R8・R7）は
+    //   Canon 複合機のスキャンに OCR の文字層を付けた PDF。比較表は1年度1か所の OCR の誤り（R8 公債費の前年度 1,133,341＝正 1,133,841、R7 款名「地方特例交付企」、R6「2.000」）を
+    //   amountTypos で直せば Σ差0 になるが、OCR の数字は Σ が合っても信用しない先例（茅ヶ崎・山形・下田）に従って見送った。直して収録するかは人の判断待ち（opts は data-sources.md §13-200）。
+    code: "383562", name: "上島町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["broken-text-layer"],
+    reason: "款別の当初予算の比較表は、紙をスキャンして文字を自動で読み取った版だけで、読み取った数字と款名に誤りがある。",
+    url: "https://www.town.kamijima.lg.jp/soshiki/2/12027.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 上島町（383562）R5〜R2。予算書・予算の概要が現行サイトに無く（主要事業概要だけ）、Wayback の 2019〜2022 の捕捉でも同じ。WARP は見ていない。
+    code: "383562", name: "上島町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算書と款別の予算資料がウェブに無い。掲載されているのは主要事業の概要だけ。",
+    url: "https://www.town.kamijima.lg.jp/soshiki/2/12027.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 高取町（奈良県・294012）R8。予算書（0000002/2576/R8ippan.pdf・173頁）はスキャンに OCR の文字層を付けた版で、総括（p.13/p.14）の数字が化ける（「2,3⏎18」「C⏎l,402」）。
+    //   予算の概要は円グラフだけ。R9 の予算書が出れば前年度列として R8 当初が入る。
+    code: "294012", name: "高取町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["broken-text-layer"],
+    reason: "予算書は紙をスキャンして文字を自動で読み取った版で、数字が崩れている。予算の概要は円グラフで前年度の額が無い。",
+    url: "https://www.town.takatori.nara.jp/category_list.php?frmCd=3-15-1-0-0",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 甲良町（滋賀県・254428）R3・R2。概要の当年度の款別が翌年度の概要の前年度列と食い違う（R3 4,005,770 と R4 の前年度列 4,004,550・R2 4,081,000 と R3 の前年度列 4,060,579）。
+    //   R4・R5 と同じ議会修正の型に見えるが、R3・R2 の修正議決書は掲載されておらず、成立した額の款別表が無い（修正の原典も未確認）。
+    code: "254428", name: "甲良町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["no-material"],
+    reason: "掲載されている予算の概要の款別の額が、翌年度の資料にある前年度の額と食い違い、成立した予算の款別の表がウェブに無い。",
+    url: "https://www.kouratown.jp/gyosei/zaisei/1387848320502.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 智頭町（鳥取県・313289）。「当初予算概要」（4頁）の歳出（目的別13款）は前年度列つきで Σ差0 だが、歳入は集約表（「地方特例交付金等」に地方消費税交付金ほか複数の款、
+    //   R6〜R2 は「財産収入等」に財産収入と寄附金）。予算書はウェブに無い。水戸 R3・鳥取市・斑鳩町と同じ扱い。歳出だけ・集約表で収録するかは人の判断待ち（opts は data-sources.md §13-200）。
+    code: "313289", name: "智頭町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "予算書がウェブに無い。予算の概要の歳入の表は、複数の款を1行にまとめた区分になっていて、款別になっていない。",
+    url: "https://www1.town.chizu.tottori.jp/chizu/soumu/zaimu/yosan_kessan/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 大町町（佐賀県・414239。長野県大町市とは別団体）。「当初予算概要」p.3 は当年度の額と対前年比（％）だけで前年度の額の列が無く、歳入は「交付金等」「その他」にまとめた13区分。
+    //   予算書は財政・議会・広報のどこにも無い。R3・R2 は旧サイト（2023-02 まで）にあったか未確認のため載せない。R5 は骨格予算（skeleton-budgets.ts）。
+    code: "414239", name: "大町町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["format-mismatch"],
+    reason: "予算書がウェブに無い。予算の概要の表は、当年度の額と前年度に対する増減率だけで前年度の額が無く、歳入は複数の款をまとめた区分になっている。",
+    url: "https://www.town.omachi.lg.jp/list00749.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 三宅町（奈良県・293628）R7。議案第1号（4,530,000）が撤回され、再提出の議案第34号が修正可決（4,507,750）。掲載の予算書・プレスリリースは撤回された原案で、可決された予算の款別資料が無い。
+    code: "293628", name: "三宅町", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["no-material"],
+    reason: "当初予算案が撤回され、出し直した予算案が修正のうえ可決された年度で、掲載されている予算書は撤回された案のもの。可決された予算の款別の資料がウェブに無い。",
+    url: "https://www.town.miyake.lg.jp/site/gikai/list8-26.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 三宅町（293628）R4。予算書（uploaded/attachment/2327.pdf・138頁）は 200dpi の白黒スキャンで文字のデータが無い。
+    code: "293628", name: "三宅町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["scanned-image"],
+    reason: "予算書がスキャンした画像で、文字のデータが無い。",
+    url: "https://www.town.miyake.lg.jp/life/4/20/97/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  {
+    // 三宅町（293628）R3。令和3年3月定例会の議案ページは (3)(4) しか残らず、一般会計予算の議案が無い。WARP の最古は 2024-06、Wayback にも無い。
+    code: "293628", name: "三宅町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["no-material"],
+    reason: "予算書がウェブに無い（議会の議案のページに一般会計予算の議案が残っていない）。",
+    url: "https://www.town.miyake.lg.jp/site/gikai/list8-26.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-200",
+  },
+  // ---- 第182巡ここまで ----
   // ==== 第162巡（2026-12-10・docs §13-180）====
   {
     // 上板町（364053）。総務課の記事一覧（p1〜p4）・カテゴリに当初予算の記事が無い（財政事情の公表・健全化判断比率・財政状況資料集・財務書類だけ）。

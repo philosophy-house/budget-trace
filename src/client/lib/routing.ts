@@ -113,6 +113,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "284815": "kamigori",
   "353051": "suooshima",
   "304212": "nachikatsuura",
+  // 第182巡（2026-12-10・§13-200）
+  "254428": "kora",
+  "293628": "miyake-nara", // ⚠ 東京都三宅村 133817 とは別団体（未収録）
+  "294012": "takatori",
+  "325015": "tsuwano",
   // 第172巡（2026-12-10・§13-190）
   "184837": "ohi",
   "184420": "mihama-fukui", // ⚠ 愛知県美浜町 234460 が "mihama-aichi"・和歌山県美浜町 303810 は未収録
