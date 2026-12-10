@@ -687,6 +687,9 @@ const MUNI_SLUGS: Record<string, string> = {
   "016659": "teshikaga",
   "016462": "honbetsu",
   // ---- 第179巡ここまで ----
+  // 第174巡（2026-12-10・§13-192）
+  "016641": "shibecha",
+  // ---- 第174巡ここまで ----
   // 第144巡（2026-12-10・§13-162）
   "012203": "shibetsu", // 北海道士別市。⚠ 標津町 016926 を足すときは "shibetsu-cho"
   "075213": "miharu",
@@ -988,6 +991,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "343692": "kitahiroshima-hiroshima", // 北海道北広島市が kitahiroshima
   "074667": "yabuki",
   "016373": "memuro",
+  // 第164巡（2026-12-10・§13-182）
+  "043222": "murata", // 宮城県村田町
+  "014591": "biei",
+  "075221": "ono-fukushima", // ⚠ 兵庫県小野市 282189 が "ono-hyogo"
+  "023876": "nakadomari",
+  // 第164巡ここまで
   // 第161巡（2026-12-10・§13-179）
   "334235": "hayashima",
   "336661": "misaki-okayama", // ⚠ 大阪府岬町 273660 が "misaki"
