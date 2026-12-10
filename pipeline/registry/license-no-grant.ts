@@ -276,11 +276,23 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "大木町（福岡県）", license: "Copyright (c)2020 Oki Town.All Rights Reserved." },
   { who: "川西町（山形県）", license: "Copyright (c) Town of Kawanishi All rights reserved" },
   { who: "南会津町", license: "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved." },
+  // 第161巡（2026-12-10・docs/data-sources.md §13-179）: 和気町は現行サイトに著作権・利用条件・リンクの条項が無くフッターだけ
+  //   （「サイトポリシー」は href の無いリンク。旧サイトのサイトポリシーは許可制だったが撤去済み）
+  { who: "和気町", license: "Copyright (c) 2024 Wake Town. All Rights Reserved." },
+  // 第157巡（2026-12-10・docs/data-sources.md §13-175）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  { who: "白子町", license: "Copyright (C) Shirako Town All Rights Reserved." },
+  { who: "明和町（群馬県）", license: "Copyright (c) 2026 Meiwa Town. All Rights Reserved." },
+  { who: "長生村", license: "Copyright (C) CHOSEI VILLAGE All Rights Reserved." },
+  // 第158巡（2026-12-10・docs/data-sources.md §13-176）: ときがわ町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （サイトマップ・/menu/1〜129 を走査。県オープンデータポータルのときがわ町は2件で予算は0件）
+  { who: "ときがわ町", license: "©Tokigawa Town" },
   // 第163巡（2026-12-10・docs/data-sources.md §13-181）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   //   （金武町のプライバシーポリシーは本文が空・嘉島町の「このホームページについて」に著作権の項は無い）
   { who: "金武町", license: "Copyright (c) 2022 Kin Town. All Rights Reserved." },
   { who: "山都町", license: "Copyrights(c)2019 Town-Yamato Allrights Reserved." },
   { who: "嘉島町", license: "Copyright © 2016 KASHIMA TOWN All rights reserved." },
+  // 第156巡（2026-12-10・docs/data-sources.md §13-174）: 白鷹町は南陽市とほぼ同文（引用・転載は「ご相談ください」）で、許諾の述語が無く unverified に落ちる
+  { who: "白鷹町", license: "白鷹町ホームページに掲載されている個々の情報（文章、写真、イラストなど）は、原則として白鷹町に帰属し、著作権の対象となっています。（一部の画像等の著作権は、原著作者が所有しています。）また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当町ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメール(kikaku@so.town.shirataka.yamagata.jp)などでご相談ください。（加工についてはお断りする場合があります。）" },
   // 第154巡（2026-12-10・docs/data-sources.md §13-172）: 著作権・利用条件の条項がサイトに無く、フッターだけ（「このサイトについて」はリンクとアプリの2項目）
   { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
   //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
