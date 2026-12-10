@@ -1899,6 +1899,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "245615": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書と款別の予算資料がウェブに無い。当初予算の概要（令和3〜8年度）は、歳入が財源の区分、歳出が性質別（人件費・扶助費など）の表で、款別になっていない。広報の目的別の円グラフは億円単位で、前年度の額が無い。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "252042": {
     "budget": [
       {
@@ -2018,6 +2027,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       {
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "款別の前年度との比較が載っている予算書は、紙をスキャンした画像で文字が入っていない。文字のある予算の概要には款別の前年度比較が無い。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "263443": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度",
+        "reason": "当初予算概要の歳出の表で、議会費の款名と金額が別々の行として取り出され、こちらの抽出処理が議会費の額を読めない。一般会計予算書は文字化けしていて数字を読み取れない。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -2201,6 +2219,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       {
         "fyLabel": "令和2年度",
         "reason": "この年度の当初予算の資料は、町のウェブサイトにもインターネットアーカイブにも見当たらない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "273627": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度",
+        "reason": "当初予算案が否決され、修正した予算案が可決された年度で、款別の予算資料がウェブに無い。掲載されているのは経過の説明（一般会計の総額だけ）と主要事業の一覧だけ。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和2年度",
+        "reason": "款別の予算は旧ホームページのウェブページの表としてだけ残っていて（国立国会図書館の保存）、こちらの抽出処理がウェブページの表に対応していない。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -2441,6 +2473,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "293610": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書と予算の概要がウェブに無い。財政公表には款別の当初予算額があるが、1冊に1年度分だけで、前年度の額の列が無い。広報の予算特集は円グラフで、歳入の複数の款をまとめている。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "293636": {
     "budget": [
       {
@@ -2542,6 +2583,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       {
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "予算書・款別の予算資料がウェブに無い。広報の当初予算報告は前年度との比較が会計ごとの総額だけで、款別は当年度の金額（万円）と構成比だけ、歳入は区分をまとめてある。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "303828": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "予算書の掲載は令和3年度からで、令和2年度の予算書は現在のホームページにも国立国会図書館の保存にも無い。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -3012,6 +3062,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "町のサイトに当初予算の資料（予算書・予算の概要）が無い。款別に近いものは広報紙の円グラフの記事だけで、前年度の列が無く、歳出は議会費などがまとめられ、歳入は款ではなく財源の区分で示されている。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "363880": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書と予算の概要がウェブに無い。議会だよりの当初予算の記事は、款別の歳出を万円単位に丸めた額だけで、款別の歳入と款ごとの前年度の額が無い。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -5650,6 +5709,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "245437": [
     "budget"
   ],
+  "245615": [
+    "budget"
+  ],
   "252107": [
     "budget"
   ],
@@ -5678,6 +5740,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "293440": [
+    "budget"
+  ],
+  "293610": [
     "budget"
   ],
   "294241": [
@@ -5729,6 +5794,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "363413": [
+    "budget"
+  ],
+  "363880": [
     "budget"
   ],
   "364011": [

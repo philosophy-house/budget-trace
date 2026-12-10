@@ -113,6 +113,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "284815": "kamigori",
   "353051": "suooshima",
   "304212": "nachikatsuura",
+  // 第172巡（2026-12-10・§13-190）
+  "184837": "ohi",
+  "184420": "mihama-fukui", // ⚠ 愛知県美浜町 234460 が "mihama-aichi"・和歌山県美浜町 303810 は未収録
+  "244431": "odai",
+  "273627": "tajiri",
+  "263443": "ujitawara",
+  "303046": "kimino",
+  "303828": "hidaka-wakayama", // ⚠ 埼玉県日高市 112429 が "hidaka"
   // 第160巡（2026-12-10・§13-178）
   "303917": "minabe",
   "285862": "shinonsen",
