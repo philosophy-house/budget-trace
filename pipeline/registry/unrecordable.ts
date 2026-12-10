@@ -6045,6 +6045,97 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-178",
   },
   // ---- 第160巡ここまで ----
+  // ==== 第162巡（2026-12-10・docs §13-180）====
+  {
+    // 上板町（364053）。総務課の記事一覧（p1〜p4）・カテゴリに当初予算の記事が無い（財政事情の公表・健全化判断比率・財政状況資料集・財務書類だけ）。
+    //   款別は「広報かみいた」4月号の「当初予算の概要」の円グラフ（R2〜R8・千円）だけで、前年度との比較は総額の1行だけ。
+    //   財政事情の公表の款別表は「予算現額」（現年分＋繰越）で当初予算ではない。
+    code: "364053", name: "上板町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の当初予算の記事は円グラフだけで、款別の前年度額が無く（前年度との比較は総額だけ）、歳入は複数の款をまとめた区分、歳出には款でない「繰出金」「その他」の区分がある。",
+    url: "https://www.townkamiita.jp/docs/2011020900018/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
+  },
+  {
+    // 小豆島町（373249）R4。R8・R7・R6・R5・R3・R2 は予算データで収録済み。R4（group/6/R04yosanshiryo.pdf）は資料３（歳出予算目的別総括表）の
+    //   前年度列が R2 当初の値（合計 9,658,000）のまま。同じ PDF の資料１・目別明細の前年度は R3 当初（9,497,000）。validate の「前年度の歳入 ≠ 歳出」で止まる。
+    code: "373249", name: "小豆島町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["format-mismatch"],
+    reason: "この年度の予算データは、歳出の款別表の前年度の列が前々年度（令和2年度）の当初額のまま印字されていて、同じ資料の歳入の前年度額（令和3年度の当初額）と合わない。歳出の款別に正しい前年度額を載せた表が無い。",
+    url: "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/zaisei/3153.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
+  },
+  {
+    // 土庄町（373222）。「予算・決算」（/gyosei/chosei/zaisei/624.html）に載っているのは広報の「予算のあらまし」（R2〜R8）だけ。
+    //   款別は円グラフのラベル（万円）で、歳入・歳出とも小さな款が「その他」にまとめられ、前年度との比較は総額だけ。R7・R8 は文字の無い画像 PDF。
+    code: "373222", name: "土庄町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "町が公開している当初予算は広報紙の「予算のあらまし」だけで、款別の額は円グラフの万円単位のラベルしか無い。歳入・歳出とも小さな款が「その他」にまとめられ、款別の前年度額が無い（前年度との比較は総額だけ）。令和7・8年度は文字の入っていない画像。",
+    url: "https://www.town.tonosho.kagawa.jp/gyosei/chosei/zaisei/624.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
+  },
+  {
+    // 佐川町（394025）。財政のページ（/life/dtl.php?hdnKey=829）は財務諸表・健全化判断比率・繰上償還だけ。
+    //   当初予算の公表は「広報さかわ」4月号の特集（R2〜R8）で、性質別歳出・財源別歳入の円グラフ（億円）と会計別予算額表だけ。款名は全年度で0件。
+    code: "394025", name: "佐川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに予算書・予算の概要が無い。広報紙の当初予算の特集は、歳出を性質別（人件費・扶助費など）、歳入を財源別に示した円グラフと会計ごとの総額だけで、款別の表が無い。",
+    url: "https://www.town.sakawa.lg.jp/life/dtl.php?hdnKey=829",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
+  },
+  {
+    // 土佐清水市（392090）R8。R7〜R5 は予算書の総括で収録済み。R8 の一般会計予算は3月会議で修正可決され、公開の予算書は原案の版面に
+    //   PDF 注釈（取り消し線＋タイプライタ注釈・164個）で修正を書き込んだもの。テキスト層は原案と修正後の両方を拾い、Σ が割れる。
+    code: "392090", name: "土佐清水市", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["parser-unsupported"],
+    reason: "この年度の予算は議会で修正可決され、公開されている予算書は原案の上に修正を注釈で書き込んだもの。原案と修正後の数字が重なっていて、修正後の額だけを読み取る処理に対応していない。",
+    url: "https://www.city.tosashimizu.kochi.jp/kurashi/section/kikaku/18025.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
+  },
+  {
+    // 室戸市（392022）。財政のページ（/navi/t0024.php）は健全化判断比率・財務書類・財政状況資料集・施政方針だけ。サイト内検索で予算書・予算の概要は0件。
+    //   当初予算は「広報むろと」6月号の特集（R2〜R8）だけで、歳入は7区分の円グラフ、目的別歳出は当年度の額（億・万円）と構成比だけ。
+    code: "392022", name: "室戸市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "市のサイトに予算書・予算の概要が無い。広報紙の財政状況の特集は、歳入が款別でなく（市税・地方交付税など7区分）、目的別の歳出には款ごとの前年度額が無い。金額は万円単位に丸められている。",
+    url: "https://www.city.muroto.kochi.jp/navi/t0024.php",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
+  },
+  {
+    // 桂川町（404217）R2。R8〜R3 は予算書の総括で収録済み。R2（pdf/zaisei/tousyoR02.pdf・318p）は Type 3 フォントで ToUnicode が無く、pdftotext は全ページ空。
+    code: "404217", name: "桂川町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算書は文字の読み取り情報が入っておらず、文字として読み取れない。",
+    url: "https://www.town.keisen.fukuoka.jp/tyousei/zaisei/zaisei_yosan.php",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
+  },
+  {
+    // 川棚町（423220）R5。R8・R7・R6・R4・R3 は予算概要で収録済み。R5（item/29952632ce52b703c8f595683edde8af_1.pdf）は複合機のスキャン（CCITT・テキスト層なし）。
+    code: "423220", name: "川棚町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算概要は紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.kawatana.jp/cat05/c5-02/5_1/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
+  },
+  {
+    // 川棚町（423220）R2。旧サイトの財政管財係のページ（WARP 20201212 のみ）に歳入・歳出が別々の1枚 PDF（4_2_r02.pdf・4_2_r03.pdf）。
+    //   合計行「歳入総額」が表の先頭にあり、項の行が混在する。kofu-yosansho は「款行が1件も抽出できませんでした」で throw。
+    code: "423220", name: "川棚町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "この年度の資料は歳入と歳出が別々の1枚の表で、合計の行が表の先頭にあり、款と項の行が混ざっている。この様式の読み取りに対応していない。",
+    url: "https://warp.ndl.go.jp/20201212/20201212032101/https://www.kawatana.jp/yakuba/section/4_2.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
+  },
+  {
+    // 芦屋町（福岡県・403814）R8。R7〜R3 は「一般会計及び特別会計予算」で収録済み。R8 はこの表が「町の予算を公表します」（38524.html）に未掲載で、
+    //   款別表は予算書（attachment/20763.pdf・177p）の総括 p.11・p.12 にしか無い。その総括は図形化されていて、pdftotext は印字ノンブルしか出ない。
+    code: "403814", name: "芦屋町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["broken-text-layer"],
+    reason: "この年度は款別の前年度比較の表が公開されておらず、款別の表がある予算書は文字が図形として描かれていて、文字として読み取れない。",
+    url: "https://www.town.ashiya.lg.jp/soshiki/4/39452.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-180",
+  },
+  // ---- 第162巡ここまで ----
   // ---- 第161巡（2026-12-10・docs/data-sources.md §13-179） ----
   {
     // 矢掛町（334618）。財政・人事状況（/gyosei/zaisei/zaisei.html）は財政状況資料集・公営企業経営比較分析表・財務書類・財政運営適正化計画・給与だけ。

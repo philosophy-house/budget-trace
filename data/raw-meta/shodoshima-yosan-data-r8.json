@@ -1,0 +1,12 @@
+{
+  "sourceId": "shodoshima-yosan-data-r8",
+  "files": [
+    {
+      "filename": "r8yosan.pdf",
+      "sha256": "f256fe3519ae7b1896f9d695c80c2c9c7ac1546ba982c0d07365c800b6728f85",
+      "bytes": 362253,
+      "fetchedAt": "2026-12-10T11:43:18.481Z",
+      "fetchedFrom": "https://www.town.shodoshima.lg.jp/material/files/group/1/r8yosan.pdf"
+    }
+  ]
+}

@@ -57487,6 +57487,192 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (c) Taishi Town",
     "target": "file"
   },
+  "/sources/tarumizu-yosansho-r8/r08tousyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tarumizu.lg.jp/",
+    "license": "本サイトに掲載している文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として垂水市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）また本サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用による複製」や「引用」など著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像等を、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/tarumizu-yosansho-r7/r7ippanyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tarumizu.lg.jp/",
+    "license": "本サイトに掲載している文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として垂水市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）また本サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用による複製」や「引用」など著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像等を、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/tarumizu-yosansho-r6/r6ippanyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tarumizu.lg.jp/",
+    "license": "本サイトに掲載している文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として垂水市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）また本サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用による複製」や「引用」など著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像等を、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/tarumizu-yosansho-r5/r5ippanyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tarumizu.lg.jp/",
+    "license": "本サイトに掲載している文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として垂水市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）また本サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用による複製」や「引用」など著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像等を、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/tarumizu-yosansho-r4/r4yosan_2.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tarumizu.lg.jp/",
+    "license": "本サイトに掲載している文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として垂水市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）また本サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用による複製」や「引用」など著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像等を、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/tarumizu-yosansho-r3/r3yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tarumizu.lg.jp/",
+    "license": "本サイトに掲載している文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として垂水市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）また本サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用による複製」や「引用」など著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像等を、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/shodoshima-yosan-data-r8/r8yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/material/files/group/1/r8yosan.pdf",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/shodoshima-yosan-data-r7/r7tousyotosanndeta.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/material/files/group/1/r7tousyotosanndeta.pdf",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/shodoshima-yosan-data-r6/R06yosangaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/material/files/group/1/R06yosangaiyo.pdf",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/shodoshima-yosan-data-r5/R05yosanshiryo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/material/files/group/6/R05yosanshiryo.pdf",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/shodoshima-yosan-data-r3/R03yosanshiryo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/material/files/group/1/R03yosanshiryo.pdf",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/shodoshima-yosan-data-r2/R02yosanshiryo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/material/files/group/6/R02yosanshiryo.pdf",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/keisen-yosansho-r8/tousyoR08.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.keisen.fukuoka.jp/",
+    "license": "桂川町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり桂川町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/keisen-yosansho-r7/tousyoR07.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.keisen.fukuoka.jp/",
+    "license": "桂川町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり桂川町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/keisen-yosansho-r6/tousyoR06.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.keisen.fukuoka.jp/",
+    "license": "桂川町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり桂川町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/keisen-yosansho-r5/tousyoR05.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.keisen.fukuoka.jp/",
+    "license": "桂川町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり桂川町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/keisen-yosansho-r4/tousyoR04.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.keisen.fukuoka.jp/",
+    "license": "桂川町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり桂川町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/keisen-yosansho-r3/tousyoR03.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.keisen.fukuoka.jp/",
+    "license": "桂川町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり桂川町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。",
+    "target": "page"
+  },
+  "/sources/tosashimizu-yosansho-r7/_________.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tosashimizu.kochi.jp/",
+    "license": "「土佐清水市ホームページ」に掲載されている、文字、写真、イラストなどの個々の情報に関する著作権は、原則として土佐清水市に帰属します。ただし、一部の画像などにおいては原著作者が著作権を所有しています。「土佐清水市ホームページ」の内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた場合を除き、無断で複製・転用などの利用をすることは出来ません。",
+    "target": "page"
+  },
+  "/sources/tosashimizu-yosansho-r6/_________.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tosashimizu.kochi.jp/",
+    "license": "「土佐清水市ホームページ」に掲載されている、文字、写真、イラストなどの個々の情報に関する著作権は、原則として土佐清水市に帰属します。ただし、一部の画像などにおいては原著作者が著作権を所有しています。「土佐清水市ホームページ」の内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた場合を除き、無断で複製・転用などの利用をすることは出来ません。",
+    "target": "page"
+  },
+  "/sources/tosashimizu-yosansho-r5/R5tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tosashimizu.kochi.jp/",
+    "license": "「土佐清水市ホームページ」に掲載されている、文字、写真、イラストなどの個々の情報に関する著作権は、原則として土佐清水市に帰属します。ただし、一部の画像などにおいては原著作者が著作権を所有しています。「土佐清水市ホームページ」の内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた場合を除き、無断で複製・転用などの利用をすることは出来ません。",
+    "target": "page"
+  },
+  "/sources/kawatana-yosan-gaiyou-r8/f78445d2b33f25217c96913350fd7464_2.pdf": {
+    "mode": "origin",
+    "href": "https://www.kawatana.jp/item/f78445d2b33f25217c96913350fd7464_2.pdf",
+    "license": "© 2021 Kawatana Town.",
+    "target": "file"
+  },
+  "/sources/kawatana-yosan-gaiyou-r7/cac1a09ded4f8453ac1de85111012715_3.pdf": {
+    "mode": "origin",
+    "href": "https://www.kawatana.jp/item/cac1a09ded4f8453ac1de85111012715_3.pdf",
+    "license": "© 2021 Kawatana Town.",
+    "target": "file"
+  },
+  "/sources/kawatana-yosan-gaiyou-r6/396a68b54fc3270642f3572966e778bc_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.kawatana.jp/item/396a68b54fc3270642f3572966e778bc_1.pdf",
+    "license": "© 2021 Kawatana Town.",
+    "target": "file"
+  },
+  "/sources/kawatana-yosan-gaiyou-r4/84de484361f03548ca282f74cd7d5117_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.kawatana.jp/item/84de484361f03548ca282f74cd7d5117_1.pdf",
+    "license": "© 2021 Kawatana Town.",
+    "target": "file"
+  },
+  "/sources/kawatana-yosan-gaiyou-r3/7_0_r03_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.kawatana.jp/items/7_0_r03_yosan.pdf",
+    "license": "© 2021 Kawatana Town.",
+    "target": "file"
+  },
+  "/sources/ashiya-fukuoka-yosan-r7/19215.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ashiya.lg.jp/uploaded/attachment/19215.pdf",
+    "license": "芦屋町ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は芦屋町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）芦屋町ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/ashiya-fukuoka-yosan-r6/19216.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ashiya.lg.jp/uploaded/attachment/19216.pdf",
+    "license": "芦屋町ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は芦屋町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）芦屋町ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/ashiya-fukuoka-yosan-r5/19217.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ashiya.lg.jp/uploaded/attachment/19217.pdf",
+    "license": "芦屋町ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は芦屋町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）芦屋町ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/ashiya-fukuoka-yosan-r4/11943.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20230425185551id_/https://www.town.ashiya.lg.jp/uploaded/attachment/11943.pdf",
+    "license": "芦屋町ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は芦屋町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）芦屋町ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/ashiya-fukuoka-yosan-r3/11942.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220704100402id_/https://www.town.ashiya.lg.jp/uploaded/attachment/11942.pdf",
+    "license": "芦屋町ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は芦屋町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）芦屋町ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
   "/sources/hayashima-yosan-gaiyou-r7/R7tousyoyosangaiyou.pdf": {
     "mode": "origin",
     "href": "https://www.town.hayashima.lg.jp/soshiki/machizukuri_kikaku/gyomu/gyozaisei/zaisei_yosan_kessan/yosan/r7/4972.html",
