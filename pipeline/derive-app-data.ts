@@ -5208,6 +5208,33 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `misato-kumamoto-yosansho-${fy}`, muniCode: "433489", muniName: "美里町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第173巡ここまで ----
+    // 第181巡（§13-199）。一般会計当初予算。
+    // 河津町は当初予算概要書（R4・R3 は性質別と目的別が同じページ、R2 は前年度列の誤植 ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `kawazu-tousho-yosan-gaiyousho-${fy}`, muniCode: "223026", muniName: "河津町", prefName: "静岡県", isPref: false,
+    })),
+    // 長瀞町は R8〜R3 が当初予算の概要、R2 が予算書の総括（R2 の概要はスキャン）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `nagatoro-yosan-gaiyou-${fy}`, muniCode: "113638", muniName: "長瀞町", prefName: "埼玉県", isPref: false,
+    })),
+    { srcId: "nagatoro-yosansho-r2", muniCode: "113638", muniName: "長瀞町", prefName: "埼玉県", isPref: false },
+    // 睦沢町は予算書の総括。R6・R5・R3・R2 はスキャン画像（unrecordable.ts）。
+    ...(["r8", "r7", "r4"] as const).map((fy) => ({
+      srcId: `mutsuzawa-yosansho-${fy}`, muniCode: "124222", muniName: "睦沢町", prefName: "千葉県", isPref: false,
+    })),
+    // 真鶴町は予算書の総括（R8・R7 は議会修正後の版）。R5・R4・R3・R2 は unrecordable.ts。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `manazuru-yosansho-${fy}`, muniCode: "143839", muniName: "真鶴町", prefName: "神奈川県", isPref: false,
+    })),
+    // 豊丘村は当初予算説明資料。R8〜R6 は歳入の前年度が読めない（unrecordable.ts）。
+    ...(["r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `toyooka-nagano-gaiyou-${fy}`, muniCode: "204161", muniName: "豊丘村", prefName: "長野県", isPref: false,
+    })),
+    // 高山村（長野）は区長会資料の当初予算概要。R6 は WARP。R8・R5〜R2 は款別の資料が無い（unrecordable.ts）。
+    ...(["r7", "r6"] as const).map((fy) => ({
+      srcId: `takayama-nagano-yosan-gaiyou-${fy}`, muniCode: "205435", muniName: "高山村", prefName: "長野県", isPref: false,
+    })),
+    // ---- 第181巡ここまで ----
     // 第154巡（§13-172）。斜里町は R8・R7 が予算説明書、R6〜R2 が予算の概要。階上町は R8 の予算に関する説明書だけ（R7〜R2 は unrecordable.ts）。
     ...(["r8", "r7"] as const).map((fy) => ({
       srcId: `shari-yosansho-${fy}`, muniCode: "015458", muniName: "斜里町", prefName: "北海道", isPref: false,
