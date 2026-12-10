@@ -1,0 +1,12 @@
+{
+  "sourceId": "odai-yosan-gaiyou-r2",
+  "files": [
+    {
+      "filename": "tousho2.pdf",
+      "sha256": "3ecbf79b563e8b286f82c26311425243d3a2e11cbd4c9c223509128efda2cae3",
+      "bytes": 950199,
+      "fetchedAt": "2026-12-10T12:49:14.938Z",
+      "fetchedFrom": "https://www.odaitown.jp/material/files/group/2/tousho2.pdf"
+    }
+  ]
+}
