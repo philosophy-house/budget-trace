@@ -79818,7 +79818,7 @@ export const SOURCES: SourceEntry[] = [
   //   ⚠ expenditureHeaderExtra を外すと、Σ差0 のまま歳出の款1 が「一般財源国県支出金地方債その他議会費」になる。
   //   前年度列は当初（前年度合計 5,460,267 が広報ぎょくとう R5 5月号の一般会計「54億6,027万円」と一致。R7 予算書の総括（画像）の前年度列は R6 の当年度と全款一致）。
   //   予算書に「骨格」「肉付」0件。
-  //   R8・R7 の予算書は事項別明細書のページの文字が図形（Tj 0・曲線約2万・フォント0）、R5 以前は掲載されたことが無い ⇒ unrecordable.ts。
+  //   R8・R7 の予算書は事項別明細書のページの文字が図形（Tj 0・曲線約2万・フォント0）、R5 以前は確認できた範囲（現行サイト・WARP の 2024年の写し）で掲載が見つからない ⇒ unrecordable.ts。
   //   ライセンス: 著作権・利用条件・リンクの条項がサイトに無く（サイトマップで確認）、フッター「Copyrights(c)2021 Gyokuto Town All Rights Reserved」だけ ⇒ license-no-grant.ts。
   //   リンクの条項が無い ⇒ noDeepLink なし。
   {
@@ -79848,7 +79848,7 @@ export const SOURCES: SourceEntry[] = [
   //   ライセンス: 「このサイトについて」（/soshiki/1001/9/1/563.html・2026-12-11）「無断転載を禁じます」⇒ 要許可。
   //   リンクは「フリー」＋トップページへのリンクを「お勧めします」だけ ⇒ noDeepLink なし（南大隅・瀬戸内と同じ「注意だけ」の型）。
   ...([
-    ["R3", "reiwa3nendo_tousyoyosannsyo.pdf", { revenuePage: 17, expenditurePage: 18, expenditureHeading: "歳出", prevNote: "前年度（令和2年度）の法人事業税交付金の額（9,163千円）は、令和2年度の予算書では自動車取得税交付金の款に計上されていました。原典に組替の注記はありません。" }],
+    ["R3", "reiwa3nendo_tousyoyosannsyo.pdf", { revenuePage: 17, expenditurePage: 18, expenditureHeading: "歳出", prevNote: "前年度（令和2年度）の法人事業税交付金の額（9,163千円）は、令和2年度の予算書では自動車取得税交付金の款に計上されていました。原典にはこの付け替えについての説明はありません。" }],
     ["R2", "reiwa2nendo_tousyoyosannsyo.pdf", { revenuePages: { from: 19, to: 20 }, expenditurePage: 21, expenditureHeading: "（歳出）", kanNameContinues: { revenue: [9] }, kanNameContinuesAcrossBlank: true }],
   ] as const).map(([fy, file, po]) => ({
     id: `china-yosansho-${fy.toLowerCase()}`,
