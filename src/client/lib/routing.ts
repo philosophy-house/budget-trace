@@ -86,6 +86,9 @@ const MUNI_SLUGS: Record<string, string> = {
   "073016": "koori",
   "064611": "yuza",
   // ---- 第156巡ここまで ----
+  // 第165巡（2026-12-10・§13-183）
+  "113620": "minano", "113654": "ogano", "193658": "minobu", "143618": "nakai", "143642": "yamakita",
+  "093840": "shioya",
   // 第150巡（§13-168）
   "075019": "ishikawa-fukushima", // ⚠ 石川県のスラグ "ishikawa" と区別
   "045012": "wakuya",
@@ -124,6 +127,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "313891": "nanbu-tottori", // ⚠ 青森県南部町 024457 が "nanbu-aomori"
   "384887": "kihoku", // ⚠ 三重県紀北町 245437 とは別団体
   // ---- 第167巡ここまで ----
+  // 第182巡（2026-12-10・§13-200）
+  "254428": "kora",
+  "293628": "miyake-nara", // ⚠ 東京都三宅村 133817 とは別団体（未収録）
+  "294012": "takatori",
+  "325015": "tsuwano",
   // 第172巡（2026-12-10・§13-190）
   "184837": "ohi",
   "184420": "mihama-fukui", // ⚠ 愛知県美浜町 234460 が "mihama-aichi"・和歌山県美浜町 303810 は未収録
@@ -687,12 +695,43 @@ const MUNI_SLUGS: Record<string, string> = {
   "014290": "kuriyama",
   "012165": "ashibetsu",
   // ---- 第154巡ここまで ----
+  // 第176巡（2026-12-10・§13-194）
+  "113611": "yokoze",
+  "104485": "showa-gunma", // ⚠ 山梨県昭和町 193844 が "showa-yamanashi"。福島県昭和村 074462 とは別団体
+  "134015": "hachijo",
+  "124095": "shibayama",
+  "205834": "shinano",
+  "223042": "minamiizu",
+  // ---- 第176巡ここまで ----
+  // 第186巡（2026-12-11・§13-204）
+  "013706": "imakane",
+  "015491": "kunneppu",
+  "016021": "biratori",
+  // ---- 第186巡ここまで ----
   // 第173巡（2026-12-10・§13-191）
   "406023": "soeda",
   "414417": "tara",
   "465259": "setouchi-kagoshima", // ⚠ 岡山県瀬戸内市 332127 が "setouchi"
   "433489": "misato-kumamoto", // ⚠ 三郷市 112372 が "misato"。宮城・埼玉の美里町、秋田の美郷町とは別団体
   // ---- 第173巡ここまで ----
+  // 第175巡（2026-12-10・§13-193）
+  "124273": "chonan",
+  "124630": "kyonan",
+  "075612": "shinchi",
+  "034029": "hiraizumi",
+  "153427": "yahiko",
+  "064262": "mikawa", // 山形県三川町。⚠ 栃木県上三川町 093017 とは別団体
+  "063622": "mogami",
+  "124435": "onjuku",
+  // ---- 第175巡ここまで ----
+  // 第177巡（2026-12-10・§13-195）
+  "215066": "shirakawa-gifu", // 大野郡白川村とは別団体
+  "244708": "watarai",
+  "293458": "ando",
+  "263435": "ide",
+  "303909": "inami-wakayama", // ⚠ 兵庫県稲美町 283819 が "inami-hyogo"
+  "344311": "osakikamijima",
+  // ---- 第177巡ここまで ----
   // 第183巡（2026-12-10・§13-201）
   "464902": "kinko",
   "464911": "minamiosumi",
@@ -702,6 +741,46 @@ const MUNI_SLUGS: Record<string, string> = {
   "465321": "isen",
   "434248": "oguni-kumamoto", // ⚠ 山形県小国町 064017 を足すときは "oguni-yamagata" など。南小国町 434230 とは別団体
   // ---- 第183巡ここまで ----
+  // 第193巡（2026-12-11・§13-211）
+  "336637": "kumenan",
+  "343684": "akiota",
+  "336238": "nagi",
+  "363014": "katsuura-tokushima", // ⚠ 千葉県勝浦市 122181 が "katsuura"・那智勝浦町 304212 が "nachikatsuura"
+  "394017": "nakatosa",
+  // ---- 第193巡ここまで ----
+  // 第192巡（2026-12-11・§13-210）
+  "325058": "yoshika",
+  "204528": "chikuhoku",
+  "324485": "misato-shimane", // ⚠ 秋田県美郷町 054348 が "misato-akita"・三郷市 112372 が "misato"。宮崎県美郷町 454311 とも別団体
+  "323861": "iinan",
+  "273830": "chihayaakasaka",
+  "303836": "yura",
+  "294438": "shimoichi",
+  // ---- 第192巡ここまで ----
+  // 第194巡（2026-12-11・§13-212）
+  "465313": "amagi",
+  "434841": "tsunagi",
+  "465356": "yoron",
+  "433641": "gyokuto",
+  "465348": "china",
+  "454311": "misato-miyazaki", // ⚠ 三郷市 112372 が "misato"。秋田（misato-akita）・島根の美郷町、宮城・埼玉・熊本の美里町とは別団体
+  // ---- 第194巡ここまで ----
+  // 第191巡（2026-12-11・§13-209）
+  "203866": "nakagawa-nagano", // ⚠ 福岡県那珂川市 402311 が "nakagawa-fukuoka"、栃木県那珂川町 094111 が "nakagawa-tochigi"
+  "123421": "kozaki", // 千葉県神崎町（佐賀県神埼市 412104 が "kanzaki"）
+  "203505": "nagawa",
+  "224294": "kawanehon",
+  "204510": "asahi-nagano", // ⚠ 千葉県旭市 122157 が "asahi"
+  "203033": "koumi",
+  // ---- 第191巡ここまで ----
+  // 第184巡（2026-12-10・§13-202）
+  "215023": "tomika",
+  "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"
+  "204153": "takagi",
+  "045811": "onagawa",
+  "313645": "misasa",
+  "434281": "takamori-kumamoto", // ⚠ 長野県高森町 204030 が "takamori-nagano"
+  // ---- 第184巡ここまで ----
   // 第179巡（2026-12-10・§13-197）
   "014524": "takasu",
   "014842": "haboro",
@@ -711,6 +790,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "016659": "teshikaga",
   "016462": "honbetsu",
   // ---- 第179巡ここまで ----
+  // 第187巡（2026-12-11・§13-205）
+  "016497": "urahoro",
+  "015440": "tsubetsu",
+  "024066": "yokohama-aomori", // ⚠ 神奈川県横浜市 141003 が "yokohama"
+  "015814": "atsuma",
+  // ---- 第187巡ここまで ----
   // 第181巡（2026-12-10・§13-199）
   "223026": "kawazu",
   "113638": "nagatoro",
@@ -1082,7 +1167,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "042064": "shiroishi-miyagi", // ⚠ 佐賀県白石町 414255（"shiroishi-saga"）とは別団体
   "113859": "kamisato",
   "083020": "ibarakimachi", // ⚠ 大阪府茨木市 272116 とは別団体
-  "283819": "inami-hyogo", // ⚠ 和歌山県印南町 303909 とは別団体（印南町は未収録）
+  "283819": "inami-hyogo", // ⚠ 和歌山県印南町 303909（inami-wakayama）とは別団体
   "012149": "wakkanai",
   "122238": "kamogawa",
   "202061": "suwa",
@@ -1300,6 +1385,25 @@ const MUNI_SLUGS: Record<string, string> = {
   "304042": "kamitonda",
   "285854": "kami-hyogo", // ⚠ 香美市 392120 が "kami-kochi"・加美町 044458 が "kami-miyagi"
   "303411": "katsuragi-cho", // ⚠ 奈良県葛城市 292117 が "katsuragi"
+  // 第180巡（2026-12-10・docs/data-sources.md §13-198）
+  "063649": "mamurogawa",
+  "064033": "iide",
+  "103829": "shimonita",
+  // 第189巡（2026-12-11・docs/data-sources.md §13-207）
+  "063231": "asahi-yamagata", // ⚠ 旭市 122157 が "asahi"・三重 "asahi-mie"・富山 "asahi-toyama"
+  "063223": "nishikawa",
+  "075035": "hirata",
+  "075469": "futaba",
+  "063614": "kaneyama-yamagata", // ⚠ 福島県金山町 074454 とは別
+  // 第190巡（2026-12-11・docs/data-sources.md §13-208）
+  "133086": "okutama",
+  "104248": "naganohara",
+  "073628": "shimogo",
+  // 第188巡（2026-12-11・docs/data-sources.md §13-206）
+  "023078": "sotogahama",
+  "033669": "nishiwaga",
+  "034410": "sumita",
+  // ---- 第188巡ここまで ----
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }

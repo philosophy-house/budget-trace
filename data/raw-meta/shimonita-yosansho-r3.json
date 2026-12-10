@@ -1,0 +1,12 @@
+{
+  "sourceId": "shimonita-yosansho-r3",
+  "files": [
+    {
+      "filename": "R03_01_ippan.pdf",
+      "sha256": "0a9aa5075da03e18f7190d1385ed17f778f79f80357b59c7d11785697c209ff1",
+      "bytes": 1510460,
+      "fetchedAt": "2026-12-10T13:40:09.134Z",
+      "fetchedFrom": "https://www.town.shimonita.lg.jp/soumu/content/R03_01_ippan.pdf"
+    }
+  ]
+}

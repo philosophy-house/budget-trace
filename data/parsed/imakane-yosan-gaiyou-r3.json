@@ -1,0 +1,380 @@
+{
+  "docType": "budget-book",
+  "sourceId": "imakane-yosan-gaiyou-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T15:16:43.325Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 6225566,
+  "expenditureTotal": 6225566,
+  "prevRevenueTotal": 5708927,
+  "prevExpenditureTotal": 5708927,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 493192,
+      "prevAmount": 504179,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 106848,
+      "prevAmount": 116050,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 320,
+      "prevAmount": 272,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 1107,
+      "prevAmount": 994,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1181,
+      "prevAmount": 783,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 2772,
+      "prevAmount": 0,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 127429,
+      "prevAmount": 118622,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 4892,
+      "prevAmount": 4800,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 1400,
+      "prevAmount": 842,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 2596000,
+      "prevAmount": 2569000,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策交付金",
+      "amount": 500,
+      "prevAmount": 500,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 93955,
+      "prevAmount": 78232,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 99145,
+      "prevAmount": 104490,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 581904,
+      "prevAmount": 454644,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "道支出金",
+      "amount": 382897,
+      "prevAmount": 364385,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 36696,
+      "prevAmount": 36326,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 12001,
+      "prevAmount": 12001,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 161501,
+      "prevAmount": 215771,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 1000,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 533705,
+      "prevAmount": 375122,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 987121,
+      "prevAmount": 750914,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 67596,
+      "prevAmount": 67945,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 858902,
+      "prevAmount": 881864,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 1235052,
+      "prevAmount": 1143630,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 675691,
+      "prevAmount": 658583,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "労働費",
+      "amount": 328,
+      "prevAmount": 334,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林水産業費",
+      "amount": 501437,
+      "prevAmount": 478739,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 94102,
+      "prevAmount": 89716,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 704456,
+      "prevAmount": 825792,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 255366,
+      "prevAmount": 541810,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 1222023,
+      "prevAmount": 519352,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 607613,
+      "prevAmount": 498162,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 3000,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "今年のまちづくり2021.pdf",
+        "page": 3
+      }
+    }
+  ]
+}

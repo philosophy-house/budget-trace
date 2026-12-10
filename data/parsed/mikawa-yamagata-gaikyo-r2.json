@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "mikawa-yamagata-gaikyo-r2",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T13:34:45.504Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R2",
+  "account": "一般会計",
+  "revenueTotal": 5395000,
+  "expenditureTotal": 5395000,
+  "prevRevenueTotal": 5720000,
+  "prevExpenditureTotal": 5720000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 984270,
+      "prevAmount": 974108,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 36601,
+      "prevAmount": 38393,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 700,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 1500,
+      "prevAmount": 2000,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1500,
+      "prevAmount": 2000,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 9000,
+      "prevAmount": 0,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 170000,
+      "prevAmount": 158000,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "自動車取得税交付金",
+      "amount": 1,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 6000,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 6300,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 1450000,
+      "prevAmount": 1430000,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1300,
+      "prevAmount": 1300,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 34342,
+      "prevAmount": 40584,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 21316,
+      "prevAmount": 19911,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 536403,
+      "prevAmount": 342292,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 398930,
+      "prevAmount": 334116,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 3910,
+      "prevAmount": 2811,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄付金",
+      "amount": 600002,
+      "prevAmount": 520002,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 461397,
+      "prevAmount": 833054,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 60000,
+      "prevAmount": 60000,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 98428,
+      "prevAmount": 26329,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "町債",
+      "amount": 513100,
+      "prevAmount": 916100,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 70193,
+      "prevAmount": 69754,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 769668,
+      "prevAmount": 650664,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1374187,
+      "prevAmount": 2212273,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 162565,
+      "prevAmount": 157712,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 4227,
+      "prevAmount": 4193,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 389174,
+      "prevAmount": 366089,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 492472,
+      "prevAmount": 461200,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 652549,
+      "prevAmount": 561319,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 236588,
+      "prevAmount": 234520,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 783060,
+      "prevAmount": 503059,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 25,
+      "prevAmount": 25,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 450292,
+      "prevAmount": 489192,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "R2gaikyo_11.pdf",
+        "page": 1
+      }
+    }
+  ]
+}

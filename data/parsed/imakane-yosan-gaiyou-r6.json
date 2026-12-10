@@ -1,0 +1,381 @@
+{
+  "docType": "budget-book",
+  "sourceId": "imakane-yosan-gaiyou-r6",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T15:31:11.838Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R6",
+  "account": "一般会計",
+  "revenueTotal": 6342862,
+  "expenditureTotal": 6342862,
+  "prevRevenueTotal": 6567481,
+  "prevExpenditureTotal": 6567481,
+  "prevBasis": "補正後",
+  "prevNote": "令和5年度の当初予算は町長・町議会議員の改選期のため政策的な事業を計上しない骨格予算だったので、前年度の額は政策的な事業を計上した6月補正後の額です。",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 540370,
+      "prevAmount": 542807,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 131228,
+      "prevAmount": 117423,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 166,
+      "prevAmount": 173,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 1313,
+      "prevAmount": 3157,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1315,
+      "prevAmount": 2195,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 8516,
+      "prevAmount": 8109,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 126906,
+      "prevAmount": 143145,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 13778,
+      "prevAmount": 5803,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 1137,
+      "prevAmount": 1351,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 2894000,
+      "prevAmount": 3082000,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策交付金",
+      "amount": 518,
+      "prevAmount": 582,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 73649,
+      "prevAmount": 92402,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 94945,
+      "prevAmount": 96032,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 507385,
+      "prevAmount": 774909,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "道支出金",
+      "amount": 410263,
+      "prevAmount": 422713,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 35135,
+      "prevAmount": 34941,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 25001,
+      "prevAmount": 23501,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 246075,
+      "prevAmount": 97481,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 1000,
+      "prevAmount": 9945,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 374184,
+      "prevAmount": 554920,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 855978,
+      "prevAmount": 553892,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 67017,
+      "prevAmount": 66234,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 892619,
+      "prevAmount": 922657,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 1241839,
+      "prevAmount": 1431357,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 1021902,
+      "prevAmount": 855842,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "労働費",
+      "amount": 364,
+      "prevAmount": 373,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林水産業費",
+      "amount": 515622,
+      "prevAmount": 527908,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 115017,
+      "prevAmount": 102360,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 785443,
+      "prevAmount": 820633,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 218299,
+      "prevAmount": 210383,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 787582,
+      "prevAmount": 907866,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 694158,
+      "prevAmount": 718868,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 3000,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "2024財政編(ＨＰ) (1).pdf",
+        "page": 3
+      }
+    }
+  ]
+}
