@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1051,
+  "budgetCount": 1057,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7203,
-  "fileCount": 9913,
+  "sourceCount": 7235,
+  "fileCount": 9945,
   "archivedCount": 5265,
   "licenseOpen": 162,
-  "licensePermission": 6944,
+  "licensePermission": 6976,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3515,6 +3515,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "山都町",
+      "code": "434477",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "別府市",
       "code": "442020",
       "years": 7,
@@ -4523,6 +4529,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "屋久島町",
+      "code": "465054",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "宜野湾市",
       "code": "472051",
       "years": 6,
@@ -4539,6 +4551,18 @@ export const ROADMAP_PROGRESS = {
       "code": "472093",
       "years": 6,
       "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "恩納村",
+      "code": "473111",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "金武町",
+      "code": "473146",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
     },
     {
       "name": "八重瀬町",
@@ -5327,6 +5351,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（4年度）"
     },
     {
+      "name": "嘉島町",
+      "code": "434426",
+      "years": 4,
+      "range": "R2〜R6（4年度）"
+    },
+    {
       "name": "国東市",
       "code": "442143",
       "years": 4,
@@ -5587,6 +5617,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "南九州市",
       "code": "462233",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "大崎町",
+      "code": "464686",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },
