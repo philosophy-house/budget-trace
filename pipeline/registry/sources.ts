@@ -73445,7 +73445,9 @@ export const SOURCES: SourceEntry[] = [
       "https://warp.ndl.go.jp/20250410/20250409201215/https://www.town.meiwa.gunma.jp/life/soshiki/seisaku/zaisei/3514.html"],
   ] as const).map(([fy, url, landingPage]) => ({
     id: `meiwa-gunma-yosangaiyou-${fy.toLowerCase()}`,
-    title: `${eraYear(fy)}年度 明和町予算の概要（一般会計歳入歳出予算）`,
+    title: fy === "R7"
+      ? "令和7年度 明和町予算の概要（一般会計歳入歳出予算・議決前の内示資料）"
+      : `${eraYear(fy)}年度 明和町予算の概要（一般会計歳入歳出予算）`,
     publisher: "明和町（群馬県）", url, landingPage,
     kind: "pdf" as const, fiscalYear: fy,
     scope: "明和町（一般会計・団体コード105228）",
