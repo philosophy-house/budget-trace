@@ -1377,6 +1377,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "133086": "okutama",
   "104248": "naganohara",
   "073628": "shimogo",
+  // 第188巡（2026-12-11・docs/data-sources.md §13-206）
+  "023078": "sotogahama",
+  "033669": "nishiwaga",
+  "034410": "sumita",
+  // ---- 第188巡ここまで ----
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }
