@@ -276,6 +276,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "大木町（福岡県）", license: "Copyright (c)2020 Oki Town.All Rights Reserved." },
   { who: "川西町（山形県）", license: "Copyright (c) Town of Kawanishi All rights reserved" },
   { who: "南会津町", license: "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved." },
+  // 第161巡（2026-12-10・docs/data-sources.md §13-179）: 和気町は現行サイトに著作権・利用条件・リンクの条項が無くフッターだけ
+  //   （「サイトポリシー」は href の無いリンク。旧サイトのサイトポリシーは許可制だったが撤去済み）
+  { who: "和気町", license: "Copyright (c) 2024 Wake Town. All Rights Reserved." },
   // 第157巡（2026-12-10・docs/data-sources.md §13-175）: 著作権・利用条件の条項がサイトに無く、フッターだけ
   { who: "白子町", license: "Copyright (C) Shirako Town All Rights Reserved." },
   { who: "明和町（群馬県）", license: "Copyright (c) 2026 Meiwa Town. All Rights Reserved." },
