@@ -239,6 +239,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "周防大島町", license: "Copyright(C) Suo-Oshima Town All Rights Reserved." },
   // 第152巡: 那智勝浦町も著作権・利用条件・リンクの条項がサイトに無くフッターだけ
   { who: "那智勝浦町", license: "©Nachikatsuura Town" },
+  // 第145巡（2026-12-10・docs/data-sources.md §13-163）: 芳賀町は福智町・宮若市と同じ「許可なく…使用しないでください」型（語彙に当たらない）。
+  //   南箕輪村は著作権・利用条件の条項がサイトに無くフッターだけ。
+  { who: "芳賀町", license: "芳賀町ホームページに掲載されている情報（文字、写真、イラストなど）の著作権は、特にそのページに記載がない限り芳賀町に帰属します。また、これらの情報について、個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。詳しくは、芳賀町企画課広報広聴係へお問い合わせください。" },
+  { who: "南箕輪村", license: "Copyright © Minamiminowa Village, All rights reserved." },
   // 第149巡（2026-12-10・docs/data-sources.md §13-167）: 市川三郷町・安八町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   { who: "市川三郷町", license: "Copyright © 2009　市川三郷町　All Rights Reserved." },
   { who: "安八町", license: "Copyright (C) Anpachi Town. All rights reserved." },
