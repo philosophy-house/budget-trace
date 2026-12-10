@@ -557,4 +557,11 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第138巡（2026-12-09・docs/data-sources.md §13-156）
   { code: "343692", name: "北広島町", fy: "R7", evidence: "町の当初予算の概要（/uploaded/attachment/24774.pdf）物理 p.2「令和７年度当初予算（骨格）編成方針」", ref: "docs/data-sources.md §13-156" },
   { code: "343692", name: "北広島町", fy: "R3", evidence: "町の当初予算の概要（/uploaded/attachment/14170.pdf）「必要最小限度の経費を中心とした骨格予算を編成しました。」", ref: "docs/data-sources.md §13-156" },
+  // 第152巡（2026-12-10・docs/data-sources.md §13-170）
+  { code: "304280", name: "串本町", fy: "R7", evidence: "広報くしもと 2025年4月号（/gyosei/kouhou/files/koho_2025_4_HP.pdf）物理 p.4「４月に町長・町議会議員の改選期となることから、原則として新規事業や投資的経費などの政策的な判断を要する経費を計上しない「骨格予算」を編成することとし」", ref: "docs/data-sources.md §13-170" },
+  { code: "304280", name: "串本町", fy: "R3", evidence: "広報くしもと 2021年4月号（/gyosei/kouhou/files/koho_2021_4_.pdf）物理 p.5「４月に町長・町議会議員の改選期となることから、原則として新規事業や投資的経費などの政策的な判断を要する経費を計上しない「骨格予算」を編成することとし」", ref: "docs/data-sources.md §13-170" },
+  { code: "244414", name: "多気町", fy: "R8", evidence: "町の年度ページ「令和8年度予算」（/life/soshiki/zaimuseisaku/gyozaisei/3/3/5291.html）「令和8年度は町長選挙があったため、3月時点では義務的な経費を中心とした『骨格予算』を組んでいました。」。三重県「県内市町の令和８年度普通会計当初予算の概要」も骨格予算編成として多気町を挙げる", ref: "docs/data-sources.md §13-170" },
+  { code: "304212", name: "那智勝浦町", fy: "R8", evidence: "広報なちかつうら 2026年4月号（/div/kikaku/pdf/kikaku/koho/2026/ko-ho202604.pdf）p.2「令和８年度は、4 月に町長選挙を予定しているため、新規事業等の政策的経費の予算計上は控え、喫緊の課題である防災・減災対策事業及び継続事業を中心とした骨格予算となっています。」", ref: "docs/data-sources.md §13-170" },
+  { code: "185019", name: "若狭町", fy: "R7", evidence: "広報わかさの予算特集 R8（広報わかさ No.253 p.4）「※令和 7 年度当初予算額は骨格予算のため令和 7 年度 6 月補正後の予算額と比較しています。」。R7 の特集（/material/files/group/3/20250415.pdf・画像で目視）「令和７年度の当初予算（骨格予算）が成立しました。」。若狭町は未収録", ref: "docs/data-sources.md §13-170" },
+  { code: "185019", name: "若狭町", fy: "R3", evidence: "広報わかさの予算特集 R3（/material/files/group/3/21.pdf）「令和３年度予算については、４月に町長選挙を控えていたことから、当初予算を骨格予算として編成し、補正予算で肉付け予算として政策的事業を追加する予定です。」。若狭町は未収録", ref: "docs/data-sources.md §13-170" },
 ];

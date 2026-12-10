@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 970,
+  "budgetCount": 977,
   "councilCount": 474,
-  "latestFetchedAt": "2026-12-09",
+  "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6735,
-  "fileCount": 9445,
-  "archivedCount": 5211,
+  "sourceCount": 6774,
+  "fileCount": 9484,
+  "archivedCount": 5215,
   "licenseOpen": 151,
-  "licensePermission": 6487,
+  "licensePermission": 6526,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2507,6 +2507,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "岬町",
+      "code": "273660",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "明石市",
       "code": "282031",
       "years": 7,
@@ -3959,6 +3965,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R7（6年度）"
     },
     {
+      "name": "上郡町",
+      "code": "284815",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "大和高田市",
       "code": "292028",
       "years": 6,
@@ -3985,6 +3997,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "有田川町",
       "code": "303666",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "串本町",
+      "code": "304280",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -4021,6 +4039,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "下松市",
       "code": "352071",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "周防大島町",
+      "code": "353051",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -4433,6 +4457,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R7（5年度）"
     },
     {
+      "name": "多気町",
+      "code": "244414",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "大津市",
       "code": "252018",
       "years": 5,
@@ -4497,6 +4527,12 @@ export const ROADMAP_PROGRESS = {
       "code": "293423",
       "years": 5,
       "range": "R2〜R8（5年度）"
+    },
+    {
+      "name": "北栄町",
+      "code": "313726",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
     },
     {
       "name": "倉敷市",
@@ -4843,6 +4879,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "広陵町",
       "code": "294268",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "那智勝浦町",
+      "code": "304212",
       "years": 4,
       "range": "R5〜R8（4年度）"
     },

@@ -1,0 +1,12 @@
+{
+  "sourceId": "taki-yosansho-r4",
+  "files": [
+    {
+      "filename": "ippan.pdf",
+      "sha256": "8d471ffb87d1cdc5796af0e7e493f8421a8e5df1ac0eb33de239d6bc79b5ba47",
+      "bytes": 1910234,
+      "fetchedAt": "2026-12-10T10:26:07.669Z",
+      "fetchedFrom": "https://www.town.taki.mie.jp/material/files/group/3/ippan.pdf"
+    }
+  ]
+}
