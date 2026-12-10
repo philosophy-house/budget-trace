@@ -6019,7 +6019,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   R3・R2 は電子ブックの広報を確かめていないので記録に入れない。
     code: "454419", name: "高千穂町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
     categories: ["no-material", "format-mismatch"],
-    reason: "町は予算書・予算の概要をウェブに掲載していない。財政事情の公表は款別の当初額を円グラフで示すだけで前年度の款別の額が無く、広報紙の予算特集は会計別と性質別の内訳だけ。",
+    reason: "町の財政のページに予算書・予算の概要の掲載が無い。財政事情の公表は款別の当初額を円グラフで示すだけで前年度の款別の額が無く、広報紙の予算特集は会計別と性質別の内訳だけ。",
     url: "https://www.town-takachiho.jp/top/soshiki/zaisei/3/zaisei/index.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
   },
@@ -6029,7 +6029,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   議会だよりの款別表は前年度列が無く、テキスト層も無い。
     code: "434680", name: "氷川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "町は予算書・予算の概要をウェブに掲載していない。広報紙の予算の記事は款をまとめた額と構成比だけで、前年度との比較は総額しか無い。",
+    reason: "町の財政のページに予算書・予算の概要の掲載が無い。広報紙の予算の記事は款をまとめた額と構成比だけで、前年度との比較は総額しか無い。",
     url: "https://www.town.hikawa.kumamoto.jp/list00207.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
   },
@@ -6046,8 +6046,8 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 屋久島町（465054）R7。R8・R6〜R4 は事業計画書、R3・R2 は予算書で収録済み。
     //   R7 の予算書（01_r07_ippann_tosho.pdf）は Type3 フォントで ToUnicode が無く数字も置換されている。事業計画書（00_r7_jigyokeiaku.pdf）の款別表 p.12〜19 は画像。
     code: "465054", name: "屋久島町", dataset: "budget", fiscalYears: ["R7"],
-    categories: ["broken-text-layer", "scanned-image"],
-    reason: "この年度の予算書は文字の対応表が無く文字として読み取れない。事業計画書の款別の表は画像で、文字として読み取れない。",
+    categories: ["broken-text-layer", "scanned-image", "parser-unsupported"],
+    reason: "この年度の予算書は文字の対応表が無く、数字も別の記号に置き換わっていて、現時点では復号できていない。事業計画書の款別の表は画像で、文字として読み取れない。",
     url: "https://www.town.yakushima.kagoshima.jp/gyosei/zaiseijokyo/2/3/2021.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
   },
