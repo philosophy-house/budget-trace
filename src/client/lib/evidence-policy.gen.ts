@@ -57019,6 +57019,24 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (c) 2020 Ichinohe town. All Rights Reserved.",
     "target": "file"
   },
+  "/sources/matsushima-town-yosan-setsumei-r8/5020.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miyagi-matsushima.lg.jp/page/3348.html",
+    "license": "松島町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/matsushima-town-yosan-setsumei-r5/20230316-100859.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/2024/https://www.town.miyagi-matsushima.lg.jp/index.cfm/7,37204,77,236,html",
+    "license": "松島町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/matsushima-town-yosan-setsumei-r4/20220322-154606.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/2025/https://www.town.miyagi-matsushima.lg.jp/index.cfm/7,34757,77,236,html",
+    "license": "松島町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
   "/sources/katsuura-chiba-yosansho-r8/4945_23959_misc.pdf": {
     "mode": "origin",
     "href": "https://www.city.katsuura.lg.jp/uploaded/life/4945_23959_misc.pdf",

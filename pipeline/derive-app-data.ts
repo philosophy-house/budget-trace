@@ -5235,6 +5235,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `ichinohe-yosan-setsumei-${fy}`, muniCode: "035246", muniName: "一戸町", prefName: "岩手県", isPref: false,
     })),
+    // 松島町 R5・R4 は旧サイトの Wayback の写し。R7・R3・R2 はテキスト層なし、R6 は写しが無い（unrecordable.ts）
+    ...(["r8", "r5", "r4"] as const).map((fy) => ({
+      srcId: `matsushima-town-yosan-setsumei-${fy}`, muniCode: "044016", muniName: "松島町", prefName: "宮城県", isPref: false,
+    })),
     // ---- 第155巡ここまで ----
     // 第151巡（§13-169）。一般会計当初予算。那珂川町は R8・R7 だけ、板倉町は R4 を除く（unrecordable.ts）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

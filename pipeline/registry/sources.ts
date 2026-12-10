@@ -73247,6 +73247,44 @@ export const SOURCES: SourceEntry[] = [
       revenueHeading: "〔歳入〕", expenditureHeading: "〔歳出〕",
     },
   } satisfies SourceEntry)),
+  // 松島町（宮城県宮城郡・団体コード 044016 ＝ 総務省 R6.json から実引き。東松島市ではない）。「松島町各種会計予算説明書」の
+  //   「歳入歳出予算事項別明細書 １ 総括」。千円。物理ページ: 歳入 p.4〜5（印字 -1-・-2-）、歳出 p.6（印字 -3-）。R8・R5・R4 で同じ位置。
+  //   ⚠ 歳入の款11 は「国有提供施設等所在市町村助成交 / 付金」と2行に折り返す ⇒ kanNameContinues（指定しないと款12 が「付金地方特例交付金」になり Σ差0 のまま通る）。
+  //   ⚠ 歳出は財源内訳の列見出しが款1 に付く（「一般財源国県支出金地方債その他議会費」）⇒ expenditureHeaderExtra。
+  //   R4 は ToUnicode 欠落の化け ⇒ decodeGarble。見出しの「財源」の「源」が「※」で残るので、R4 の HeaderExtra は「一般財※」。
+  //   前年度列は当初（R8 の前年度列は R7 当初（画像を目視・37款）と一致、R5 の前年度列は R4 の当年度と37款一致）。「骨格」は R8・R5 とも0件。
+  //   R8 以外は現行サイトに無く、旧サイトの年度ページ（/index.cfm/7,NNNNN,77,236,html）の Wayback の写しから取る。
+  //   R7（Illustrator 書き出しの画像）・R3（文字のアウトライン化）・R2（スキャン）はテキスト層なし。R6 は Wayback 未捕捉・WARP 館内限定。
+  // ライセンス: 「リンク・著作権・免責事項」（/page/3398.html・確認日 2026-12-10）＝`無断` で要許可。オープンデータの掲載は0件。
+  //   リンクは「原則として、リンクはフリーです。」としつつ「リンクを設定する場合は、リンク先のURLを松島町ホームページのトップページ（…）としてください。」
+  //   ＝§11e 第2群（指示形）⇒ `noDeepLink`。
+  ...([
+    ["R8", "https://www.town.miyagi-matsushima.lg.jp/uploaded/attachment/5020.pdf",
+      "https://www.town.miyagi-matsushima.lg.jp/page/3348.html"],
+    ["R5", "https://web.archive.org/web/20240329180641id_/https://www.town.miyagi-matsushima.lg.jp/index.cfm/7,37204,c,html/37204/20230316-100859.pdf",
+      "https://web.archive.org/web/2024/https://www.town.miyagi-matsushima.lg.jp/index.cfm/7,37204,77,236,html"],
+    ["R4", "https://web.archive.org/web/20250809124043id_/https://www.town.miyagi-matsushima.lg.jp/index.cfm/7,34757,c,html/34757/20220322-154606.pdf",
+      "https://web.archive.org/web/2025/https://www.town.miyagi-matsushima.lg.jp/index.cfm/7,34757,77,236,html"],
+  ] as const).map(([fy, url, landingPage]) => ({
+    id: `matsushima-town-yosan-setsumei-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 松島町各種会計予算説明書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "松島町",
+    url,
+    landingPage,
+    noDeepLink: true,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "松島町（一般会計・団体コード044016）",
+    license: "松島町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: 4, to: 5 }, expenditurePage: 6,
+      revenueHeading: "総括", expenditureHeading: "歳出",
+      kanNameContinues: { revenue: [11] },
+      expenditureHeaderExtra: fy === "R4" ? "一般財※|国県支出金|地方債|その他" : "一般財源|国県支出金|地方債|その他",
+      ...(fy === "R4" ? { decodeGarble: true } : {}),
+    },
+  } satisfies SourceEntry)),
   // ---- 第155巡ここまで（この巡の団体はこの行の直前に足す） ----
 
   // ---- 第145巡（2026-12-10・docs/data-sources.md §13-163） ----
