@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1095,
+  "budgetCount": 1103,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7413,
-  "fileCount": 10123,
+  "sourceCount": 7460,
+  "fileCount": 10170,
   "archivedCount": 5274,
   "licenseOpen": 162,
-  "licensePermission": 7154,
+  "licensePermission": 7201,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1919,6 +1919,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "湯沢町",
+      "code": "154610",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "津南町",
+      "code": "154822",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "滑川市",
       "code": "162060",
       "years": 7,
@@ -2143,6 +2155,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "箕輪町",
       "code": "203831",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "飯島町",
+      "code": "203840",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4439,6 +4457,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "神石高原町",
+      "code": "345458",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "防府市",
       "code": "352063",
       "years": 6,
@@ -4865,6 +4889,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（5年度）"
     },
     {
+      "name": "原村",
+      "code": "203637",
+      "years": 5,
+      "range": "R2〜R7（5年度）"
+    },
+    {
       "name": "垂井町",
       "code": "213616",
       "years": 5,
@@ -4875,6 +4905,12 @@ export const ROADMAP_PROGRESS = {
       "code": "213837",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "坂祝町",
+      "code": "215015",
+      "years": 5,
+      "range": "R2〜R6（5年度）"
     },
     {
       "name": "御嵩町",
@@ -5029,6 +5065,18 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "廿日市市",
       "code": "342131",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "琴平町",
+      "code": "374032",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
+    },
+    {
+      "name": "伊方町",
+      "code": "384429",
       "years": 5,
       "range": "R4〜R8（5年度）"
     },
