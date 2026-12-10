@@ -557,6 +557,8 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第138巡（2026-12-09・docs/data-sources.md §13-156）
   { code: "343692", name: "北広島町", fy: "R7", evidence: "町の当初予算の概要（/uploaded/attachment/24774.pdf）物理 p.2「令和７年度当初予算（骨格）編成方針」", ref: "docs/data-sources.md §13-156" },
   { code: "343692", name: "北広島町", fy: "R3", evidence: "町の当初予算の概要（/uploaded/attachment/14170.pdf）「必要最小限度の経費を中心とした骨格予算を編成しました。」", ref: "docs/data-sources.md §13-156" },
+  // 第151巡（2026-12-10・docs/data-sources.md §13-169）
+  { code: "205214", name: "坂城町", fy: "R5", evidence: "長野県「市町村の令和5年度普通会計当初予算の概要」（https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/zaise/gaiyo/documents/r5tousyo.pdf）の坂城町の行「坂 城 町 ◯ 6,360 7,280 △ 12.6」と注「(注2）「骨格又は暫定」欄中、○は令和５年度当初予算において、骨格予算を編成した団体です。」（2026-12-10 に県から取得して pdftotext で照合。町の当初予算資料に「骨格」の語は無い）", ref: "docs/data-sources.md §13-169" },
   // 第152巡（2026-12-10・docs/data-sources.md §13-170）
   { code: "304280", name: "串本町", fy: "R7", evidence: "広報くしもと 2025年4月号（/gyosei/kouhou/files/koho_2025_4_HP.pdf）物理 p.4「４月に町長・町議会議員の改選期となることから、原則として新規事業や投資的経費などの政策的な判断を要する経費を計上しない「骨格予算」を編成することとし」", ref: "docs/data-sources.md §13-170" },
   { code: "304280", name: "串本町", fy: "R3", evidence: "広報くしもと 2021年4月号（/gyosei/kouhou/files/koho_2021_4_.pdf）物理 p.5「４月に町長・町議会議員の改選期となることから、原則として新規事業や投資的経費などの政策的な判断を要する経費を計上しない「骨格予算」を編成することとし」", ref: "docs/data-sources.md §13-170" },
