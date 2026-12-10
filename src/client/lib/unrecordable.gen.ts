@@ -4125,6 +4125,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "033014": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "財政状況の款別予算の表で、廃止された款の行の括弧書きの款番号を、こちらの抽出処理が金額として読んでしまう。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "033219": {
     "budget": [
       {
@@ -4140,6 +4149,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和5年度",
         "reason": "予算書・当初予算に関する説明書・広報の概要のどれも、文字が図形に変換されていて文字の情報が入っていない。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "033812": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "当初予算書のウェブ掲載は令和7年度からで、それより前の年度の予算書・款別の資料は見つからない（国立国会図書館の保存した町のサイトにも無い）。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -4557,6 +4575,33 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "024082": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "当初予算書・予算の概要がウェブに掲載されていない。広報と議会だよりの当初予算の記事は、款をまとめた円グラフで、前年度の額は会計ごとの総額だけ。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "024422": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "当初予算書のウェブ掲載は令和7年度からで、それより前の年度の予算書・款別の資料は見つからない。広報の当初予算の記事は万円単位で、前年度の額は総額だけ。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "024457": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "当初予算書のウェブ掲載は令和8年度からで、それより前の年度の予算書・款別の資料は見つからない（国立国会図書館の保存した町のサイトにも無い）。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "092011": {
     "budget": [
       {
@@ -4915,6 +4960,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "015784": {
+    "budget": [
+      {
+        "fyLabel": "令和5年度",
+        "reason": "この年度の当初予算は骨格予算で、ウェブにある予算の概要は5月・6月の補正（肉付け予算）を加えた後の額だけを載せている。当初予算そのものの款別の額が見当たらない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "016101": {
     "budget": [
       {
@@ -5236,6 +5290,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "022098": [
+    "budget"
+  ],
+  "024082": [
     "budget"
   ],
   "072052": [

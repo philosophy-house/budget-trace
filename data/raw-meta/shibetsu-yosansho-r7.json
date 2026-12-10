@@ -1,0 +1,12 @@
+{
+  "sourceId": "shibetsu-yosansho-r7",
+  "files": [
+    {
+      "filename": "yosansho.pdf",
+      "sha256": "936c56299a0a495f91c49534ad5549d56164d574e6be6a2ab9ca6169d580493b",
+      "bytes": 5138933,
+      "fetchedAt": "2026-12-10T10:24:45.984Z",
+      "fetchedFrom": "https://www.city.shibetsu.lg.jp/material/files/group/4/yosansho.pdf"
+    }
+  ]
+}

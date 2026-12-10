@@ -1,0 +1,12 @@
+{
+  "sourceId": "gonohe-yosansho-r7",
+  "files": [
+    {
+      "filename": "r7tousyo.pdf",
+      "sha256": "218866a1fcb6876f6f37892470b3cdc659dda662d8e87ca112b7424c752b5495",
+      "bytes": 3057842,
+      "fetchedAt": "2026-12-10T10:20:24.268Z",
+      "fetchedFrom": "https://www.town.gonohe.aomori.jp/chosei/r7tousyo.pdf"
+    }
+  ]
+}
