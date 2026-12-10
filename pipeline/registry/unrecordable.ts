@@ -7341,6 +7341,69 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-191",
   },
   // ---- 第173巡ここまで ----
+  // ---- 第177巡（§13-195）----
+  {
+    // 大紀町（244716）R8〜R3。予算のページ（/gyoseijoho/gyozaisei/1493.html）の「一般会計予算書【当初】」は6年度とも複合機（ApeosPort-VI・DocuCentre-VI C7771）のスキャンで、
+    //   pdffonts 0件・pdftotext の出力が空。広報たいき5月号の「予算のあらまし」は円グラフで前年度の額が無い。R2 は予算のページに無い（載せない）。
+    code: "244716", name: "大紀町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3"],
+    categories: ["scanned-image"],
+    reason: "予算書が紙をスキャンした画像で、文字の情報が入っていない。広報紙の予算の記事は円グラフで、款ごとの前年度の額が無い。",
+    url: "https://www.town.taiki.mie.jp/gyoseijoho/gyozaisei/1493.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-195",
+  },
+  {
+    // 多賀町（254436）R8〜R2。予算書はウェブに無い。「まちの予算」第１表の歳入は款3「県税交付金」に法定の交付金の款（地方消費税・利子割・配当割・株式等譲渡所得割・法人事業税・環境性能割）を束ねた16区分。
+    //   ⚠ try-parse は kanIndentMax:2 で Σ差0・款名クリーンのまま素通りする（野洲 §13-102 と同じ静かに通る型）。歳出は款別で鎖も一致。R5 は表のページがスキャン画像。
+    code: "254436", name: "多賀町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "予算書はウェブに掲載されていない。予算の資料の歳出は款別の比較表だが、歳入は複数の交付金の款を「県税交付金」の1行にまとめた区分で、款別になっていない。",
+    url: "https://www.town.taga.lg.jp/choseijoho/gyozaisei/4/1292.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-195",
+  },
+  {
+    // 豊郷町（254410）R8〜R2。予算書・概要はウェブに無い。財政事情（5月版）の付表は、歳入が自主財源・依存財源の財源区分（6つの交付金を「県税交付金」に合算）、歳出が款別で、どちらも万円。
+    //   ⚠ revenueHeaderExtra で小計行を落とすと財源区分のまま・万円を千円として Σ差0 で通る（偵察の実測）。11月版の補正状況の表は千円・款別だが前年度列が無い。
+    code: "254410", name: "豊郷町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・当初予算の概要がウェブに掲載されていない。財政事情の公表の当初予算の表は、歳入を財源の区分にまとめていて款別でなく、金額も万円単位。",
+    url: "https://www.town.toyosato.shiga.jp/0000000182.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-195",
+  },
+  {
+    // 穴水町（174611）R8〜R2。予算・決算のページに予算書・概要が無い。旧サイト（Wayback）の R2〜R5yosan.pdf は広報4月号1ページの転載（会計別の総額・主な事業）。
+    //   財政事情（旧サイト・R2〜R4）は当初・補正・繰越・現計の表で前年度当初の列が無い。広報あなみず4月号（R6〜R8）も総額と主な事業だけ。R6・R4・R3 は骨格予算（skeleton-budgets.ts）。
+    code: "174611", name: "穴水町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・当初予算の概要が掲載されていない。広報紙の当初予算の記事は会計ごとの総額と主な事業だけで、款別の表が無い。",
+    url: "https://www.town.anamizu.lg.jp/life/4/26/99/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-195",
+  },
+  {
+    // 井手町（263435）R4〜R2。R8〜R5 は予算書参考諸表で収録済み。予算書・参考諸表の掲載は R5 から（R4〜R2 のファイル名は 404、Wayback の CDX にも無い）。
+    code: "263435", name: "井手町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算参考諸表はウェブに掲載されていない（掲載は令和5年度から）。",
+    url: "https://www.town.ide.kyoto.jp/soshiki/kikakuzaiseika/zaisei/yosansho/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-195",
+  },
+  {
+    // 白川町（岐阜・215066）R6〜R2。R8・R7 は予算書の総括で収録済み。予算のページの初出は2025年（r6〜r4_yosansho.pdf は 404、WARP 20240508 の財務・会計一覧に予算のページが無い）。
+    code: "215066", name: "白川町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書はウェブに掲載されていない（予算のページは令和7年度と令和8年度の予算書だけ）。",
+    url: "https://www.town.shirakawa.lg.jp/chousei/zaimu/1002876.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-195",
+  },
+  {
+    // 印南町（和歌山・303909）R8〜R4。R3・R2 は予算書の総括で収録済み。R8・R7・R5・R4 は総括の歳出ページ（物理 p.8）の文字がアウトライン化（フォント0・画像0。R4 は p.8 だけ）、
+    //   R6 は p.1〜99 がすべてアウトライン化。try-parse は「p.8: 「歳出」の見出しがありません」で throw（静かには通らない）。当初予算の概要に款別の前年度比較表は無い。
+    code: "303909", name: "印南町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["broken-text-layer"],
+    reason: "予算書の歳出の総括のページ（令和6年度は予算書の大部分）が文字を図形にした形で作られていて、文字の情報が無い。当初予算の概要には款別の前年度との比較表が無い。",
+    url: "https://www.town.wakayama-inami.lg.jp/0000001086.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-195",
+  },
+  // ---- 第177巡ここまで ----
   // ==== 第179巡（2026-12-10・docs/data-sources.md §13-197）====
   {
     // 大空町（015644）。財政課「当初予算状況」の年度ページ（H18〜R8）の添付は「今年のまちの予算」1件だけで、予算書は無い。
@@ -7776,4 +7839,86 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
   },
   // ---- 第169巡ここまで ----
+  // ---- 第183巡（§13-201）----
+  {
+    // 宜野座村（473138）。総務課「予算・財政」（/soshiki/1001/yosanzaisei/）は財務諸表・決算の概要・財政状況資料集・財務書類・健全化判断比率だけで、
+    //   当初予算・予算書・予算の概要は無い。旧サイト（Wayback 2024-01 の総務課ページ）も地方消費税交付金の充当先・健全化判断比率だけ。
+    //   議会だより（3月定例会の号）はテキスト層が無く、款別の予算表も無い。
+    code: "473138", name: "宜野座村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに当初予算の資料（予算書・予算の概要）が掲載されていない。「予算・財政」のページにあるのは決算と財政状況の資料だけ。",
+    url: "https://www.vill.ginoza.okinawa.jp/soshiki/1001/yosanzaisei/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 東串良町（464821）。「一般会計予算及び特別会計予算について」（/docs/2020052200010/）は R8〜H31 とも議決書＋第1表（款・項・本年度金額のみ）で前年度の列が無い。
+    //   R8・R7・R4・R3・R2 はスキャン画像。事項別明細書の総括は公開されていない。財政事情の公表（R8〜H30 の17版）にも当初と前年度当初を並べた款別表は無い。
+    code: "464821", name: "東串良町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "scanned-image"],
+    reason: "公開されている当初予算は議決書と第1表（款・項ごとの本年度の金額）だけで、前年度の額の列が無い。多くの年度はスキャン画像でもある。",
+    url: "https://www.higashikushira.com/docs/2020052200010/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 龍郷町（465275）。「財政」ページの「一般会計・特別会計当初予算」（H25〜R8 の14年度）は、一般会計が款・予算額・構成比の単年度表で前年度列が無い
+    //   （前年度比較は特別会計・公営企業会計の表だけ）。予算書・事項別明細書・予算の概要は掲載されていない。
+    code: "465275", name: "龍郷町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "一般会計の款別の当初予算は単年度の表だけで、前年度の予算額と並べた表が公開されていない。",
+    url: "https://www.town.tatsugo.lg.jp/somu/chose/yosan-zaise/zaise.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 南大隅町（464911）R3・R2。R8〜R4 は予算書の総括で収録済み。R3（ippanr3_1.pdf）は総括のページにテキスト層が無く、R2（ippanr2.pdf）は全ページがスキャン画像。
+    code: "464911", name: "南大隅町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書はスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.town.minamiosumi.lg.jp/soumu/20190719.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 喜界町（465291）R5・R2。R5 の予算書（r5yosannsyo.pdf）は 1bit 画像でテキスト層が無い。R2 は予算書の掲載が無く、
+    //   概要資料（r2sainyuusaisyutukessan.pdf）の歳入は自主財源・依存財源の区分にまとめられていて款別でない。
+    code: "465291", name: "喜界町", dataset: "budget", fiscalYears: ["R5", "R2"],
+    categories: ["scanned-image", "no-material", "format-mismatch"],
+    reason: "令和5年度の予算書はスキャン画像で、文字のデータが入っていない。令和2年度は予算書が掲載されておらず、概要資料の歳入は款別になっていない。",
+    url: "https://www.town.kikai.lg.jp/zaisei/machi/yosan-zaise/toshoyosan.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 苓北町（435317）R5〜R2。予算書・予算編成に関する説明書・財政事情の公表がすべて CCITT 白黒画像でテキスト層が無い（R4 の説明書だけテキストだが款別の表が無い散文）。
+    code: "435317", name: "苓北町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書はスキャン画像で、文字のデータが入っていない。財政事情の公表もスキャン画像で、文字のデータがある説明書（令和4年度）には款別の表が無い。",
+    url: "https://reihoku-kumamoto.jp/kiji003829/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 和泊町（465330）R8・R6・R4。R8 は当初予算説明資料の別表1が画像・本文はアウトライン化、予算書もアウトライン化（フォント0）。
+    //   R6 は説明資料の歳入（p.15）が画像で、予算書はアウトライン化。R4 は説明資料・予算書とも全ページスキャン。
+    code: "465330", name: "和泊町", dataset: "budget", fiscalYears: ["R8", "R6", "R4"],
+    categories: ["broken-text-layer", "scanned-image"],
+    reason: "この年度の当初予算説明資料と予算書は、表が画像になっているか文字が図形に変換されていて、文字のデータとして読めない。",
+    url: "https://www.town.wadomari.lg.jp/soumu/wadomaricho/yosan/yosan/yosan.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 伊仙町（465321）R2。予算書はウェブに無く、広報いせん 2020年6月号の款別表は廃款行「自動車取得税交付金（廃款）」の当年度が空欄で、
+    //   既存の読み取り処理が前年度の 12,705 を当年度として拾う（error で止まる）。年度延伸のためのパーサ改修はしない方針。
+    //   なお R2 の一般会計予算は3月定例会で成立せず、専決処分（5月の臨時会で不承認）で定まった。
+    code: "465321", name: "伊仙町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "この年度の予算書はウェブに無い。広報紙の款別の表はあるが、廃止された款の行の書き方がほかの年度と違い、いまの読み取り処理では正しく読めない。",
+    url: "https://www.town.isen.kagoshima.jp/mirai/kouhoushi/r_2.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 小国町（熊本・434248）R2。R8〜R3 は予算書の総括で収録済み。R2 の予算書は総括のページ（p.11〜12）がスキャン画像でテキスト層が無い（H31〜H29 は全ページ画像）。
+    code: "434248", name: "小国町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は、款別の総括のページがスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_kakukanojyoho/gyosei_somuka/gyosei_somuka_zaisei/352758",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  // ---- 第183巡ここまで ----
 ];
