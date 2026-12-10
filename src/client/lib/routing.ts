@@ -691,6 +691,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "303909": "inami-wakayama", // ⚠ 兵庫県稲美町 283819 が "inami-hyogo"
   "344311": "osakikamijima",
   // ---- 第177巡ここまで ----
+  // 第179巡（2026-12-10・§13-197）
+  "014524": "takasu",
+  "014842": "haboro",
+  "014320": "shintotsukawa",
+  "012092": "yubari",
+  "053490": "happo",
+  "016659": "teshikaga",
+  "016462": "honbetsu",
+  // ---- 第179巡ここまで ----
   // 第181巡（2026-12-10・§13-199）
   "223026": "kawazu",
   "113638": "nagatoro",
