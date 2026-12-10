@@ -7171,7 +7171,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
   },
   {
-    // 弥彦村（153427）R7・R6・R5。予算書の第1表・事項別明細書は文字がアウトライン化された図形（テキスト層・画像・フォントとも0）。説明書に款別一覧表が無い。
+    // 弥彦村（153427）R7・R6・R5。予算書の第1表・事項別明細書は文字がアウトライン化された図形（テキスト層・画像・フォントとも0）。説明書には前年度と並べた款別の表が無い（R7 p.63 の款別性質別財源内訳は当年度だけ）。
     code: "153427", name: "弥彦村", dataset: "budget", fiscalYears: ["R7", "R6", "R5"],
     categories: ["broken-text-layer", "format-mismatch"],
     reason: "この年度の予算書は、文字が図形として描かれていて読み取れない。予算の説明書には、前年度と並べた款別の表が無い。",
