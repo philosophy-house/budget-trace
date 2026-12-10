@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1028,
+  "budgetCount": 1035,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7069,
-  "fileCount": 9779,
-  "archivedCount": 5240,
+  "sourceCount": 7113,
+  "fileCount": 9823,
+  "archivedCount": 5252,
   "licenseOpen": 151,
-  "licensePermission": 6821,
+  "licensePermission": 6865,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1105,6 +1105,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "南相馬市",
       "code": "072125",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "南会津町",
+      "code": "073687",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3317,6 +3323,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "大木町",
+      "code": "405221",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "福智町",
       "code": "406104",
       "years": 7,
@@ -3397,6 +3409,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "長与町",
       "code": "423076",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "波佐見町",
+      "code": "423238",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3553,6 +3571,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "伊佐市",
       "code": "462241",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "肝付町",
+      "code": "464929",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4361,6 +4385,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "佐々町",
+      "code": "423912",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "天草市",
       "code": "432156",
       "years": 6,
@@ -4411,6 +4441,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "鹿屋市",
       "code": "462039",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "西之表市",
+      "code": "462136",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -4927,6 +4963,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "天童市",
       "code": "062103",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "川西町",
+      "code": "063827",
       "years": 4,
       "range": "R5〜R8（4年度）"
     },

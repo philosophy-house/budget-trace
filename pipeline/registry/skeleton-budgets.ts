@@ -593,4 +593,8 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第150巡（2026-12-10・docs/data-sources.md §13-168）
   { code: "023612", name: "藤崎町", fy: "R8", evidence: "「広報ふじさき」2026年5月号（/index.cfm/9,20598,c,html/7243/kohofujisaki202605.pdf）p.4「予算編成にあたっては、４月に町長選挙を控えた時期であったことから、…政策的経費を極力計上しない骨格予算として編成しました。今後、栩内新町長の政策を６月補正予算で反映することとなります（肉付け予算）。」・青森県「令和８年度市町村普通会計当初予算の概要について」（/release/files/2026/80491.pdf）の「藤崎町※」「※骨格予算編成」（2026-12-10 に偵察が取得して pdftotext で照合）。予算書そのものに「骨格」の語は無い", ref: "docs/data-sources.md §13-168" },
   { code: "016918", name: "別海町", fy: "R2", evidence: "「令和２年度 当初予算の概要」（/resources/output/contents/file/release/675/6963/R02yosangaiyou.pdf）p.3「令和２年度は、町長の改選年であり、当初予算は義務的経費など町政運営の基本となる経費を中心とした、いわゆる「骨格予算」として編成していますが、…今後６月補正予算で新規事業などの政策的予算が肉付される予定です。」（2026-12-10 に偵察が取得して pdftotext で照合）。別海町は未収録（金額が億・万円の表記・unrecordable.ts）", ref: "docs/data-sources.md §13-168" },
+  // 第153巡（2026-12-10・docs/data-sources.md §13-171）
+  { code: "423912", name: "佐々町", fy: "R7", evidence: "「令和7年度 施政の概要と予算説明書」（/kiji0035710/3_5710_shiryou1_o2cz8uru.pdf）「令和7年度当初予算は骨格予算であり、義務的経費の経常的経費や継続事業、補助事業を主として編成しています」「令和７年度当初予算額は、骨格予算として編成しており7,463,000千円」（2026-12-10 に pdftotext で照合）", ref: "docs/data-sources.md §13-171" },
+  { code: "423912", name: "佐々町", fy: "R3", evidence: "「令和3年度 施政の概要と予算説明書」（/kiji0033472/3_3472_shiryou1_45cb6hil.pdf）「令和３年度当初予算は骨格予算であり、義務的経費の経常的経費や継続事業、補助事業を主として編成しています」（2026-12-10 に pdftotext で照合）", ref: "docs/data-sources.md §13-171" },
+  { code: "435147", name: "あさぎり町", fy: "R5", evidence: "「広報あさぎり」令和5年5月号 p.9「４月に町長選挙が行われることから、義務的経費や継続事業を中心とした「骨格予算」として編成しました」（2026-12-10 に pdftotext で照合）。あさぎり町は未収録（予算書がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-171" },
 ];
