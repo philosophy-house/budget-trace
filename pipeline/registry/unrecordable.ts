@@ -7754,4 +7754,86 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-187",
   },
   // ---- 第169巡ここまで ----
+  // ---- 第183巡（§13-201）----
+  {
+    // 宜野座村（473138）。総務課「予算・財政」（/soshiki/1001/yosanzaisei/）は財務諸表・決算の概要・財政状況資料集・財務書類・健全化判断比率だけで、
+    //   当初予算・予算書・予算の概要は無い。旧サイト（Wayback 2024-01 の総務課ページ）も地方消費税交付金の充当先・健全化判断比率だけ。
+    //   議会だより（3月定例会の号）はテキスト層が無く、款別の予算表も無い。
+    code: "473138", name: "宜野座村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに当初予算の資料（予算書・予算の概要）が掲載されていない。「予算・財政」のページにあるのは決算と財政状況の資料だけ。",
+    url: "https://www.vill.ginoza.okinawa.jp/soshiki/1001/yosanzaisei/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 東串良町（464821）。「一般会計予算及び特別会計予算について」（/docs/2020052200010/）は R8〜H31 とも議決書＋第1表（款・項・本年度金額のみ）で前年度の列が無い。
+    //   R8・R7・R4・R3・R2 はスキャン画像。事項別明細書の総括は公開されていない。財政事情の公表（R8〜H30 の17版）にも当初と前年度当初を並べた款別表は無い。
+    code: "464821", name: "東串良町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "scanned-image"],
+    reason: "公開されている当初予算は議決書と第1表（款・項ごとの本年度の金額）だけで、前年度の額の列が無い。多くの年度はスキャン画像でもある。",
+    url: "https://www.higashikushira.com/docs/2020052200010/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 龍郷町（465275）。「財政」ページの「一般会計・特別会計当初予算」（H25〜R8 の14年度）は、一般会計が款・予算額・構成比の単年度表で前年度列が無い
+    //   （前年度比較は特別会計・公営企業会計の表だけ）。予算書・事項別明細書・予算の概要は掲載されていない。
+    code: "465275", name: "龍郷町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "一般会計の款別の当初予算は単年度の表だけで、前年度の予算額と並べた表が公開されていない。",
+    url: "https://www.town.tatsugo.lg.jp/somu/chose/yosan-zaise/zaise.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 南大隅町（464911）R3・R2。R8〜R4 は予算書の総括で収録済み。R3（ippanr3_1.pdf）は総括のページにテキスト層が無く、R2（ippanr2.pdf）は全ページがスキャン画像。
+    code: "464911", name: "南大隅町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書はスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.town.minamiosumi.lg.jp/soumu/20190719.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 喜界町（465291）R5・R2。R5 の予算書（r5yosannsyo.pdf）は 1bit 画像でテキスト層が無い。R2 は予算書の掲載が無く、
+    //   概要資料（r2sainyuusaisyutukessan.pdf）の歳入は自主財源・依存財源の区分にまとめられていて款別でない。
+    code: "465291", name: "喜界町", dataset: "budget", fiscalYears: ["R5", "R2"],
+    categories: ["scanned-image", "no-material", "format-mismatch"],
+    reason: "令和5年度の予算書はスキャン画像で、文字のデータが入っていない。令和2年度は予算書が掲載されておらず、概要資料の歳入は款別になっていない。",
+    url: "https://www.town.kikai.lg.jp/zaisei/machi/yosan-zaise/toshoyosan.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 苓北町（435317）R5〜R2。予算書・予算編成に関する説明書・財政事情の公表がすべて CCITT 白黒画像でテキスト層が無い（R4 の説明書だけテキストだが款別の表が無い散文）。
+    code: "435317", name: "苓北町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書はスキャン画像で、文字のデータが入っていない。財政事情の公表もスキャン画像で、文字のデータがある説明書（令和4年度）には款別の表が無い。",
+    url: "https://reihoku-kumamoto.jp/kiji003829/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 和泊町（465330）R8・R6・R4。R8 は当初予算説明資料の別表1が画像・本文はアウトライン化、予算書もアウトライン化（フォント0）。
+    //   R6 は説明資料の歳入（p.15）が画像で、予算書はアウトライン化。R4 は説明資料・予算書とも全ページスキャン。
+    code: "465330", name: "和泊町", dataset: "budget", fiscalYears: ["R8", "R6", "R4"],
+    categories: ["broken-text-layer", "scanned-image"],
+    reason: "この年度の当初予算説明資料と予算書は、表が画像になっているか文字が図形に変換されていて、文字のデータとして読めない。",
+    url: "https://www.town.wadomari.lg.jp/soumu/wadomaricho/yosan/yosan/yosan.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 伊仙町（465321）R2。予算書はウェブに無く、広報いせん 2020年6月号の款別表は廃款行「自動車取得税交付金（廃款）」の当年度が空欄で、
+    //   既存の読み取り処理が前年度の 12,705 を当年度として拾う（error で止まる）。年度延伸のためのパーサ改修はしない方針。
+    //   なお R2 の一般会計予算は3月定例会で成立せず、専決処分（5月の臨時会で不承認）で定まった。
+    code: "465321", name: "伊仙町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "この年度の予算書はウェブに無い。広報紙の款別の表はあるが、廃止された款の行の書き方がほかの年度と違い、いまの読み取り処理では正しく読めない。",
+    url: "https://www.town.isen.kagoshima.jp/mirai/kouhoushi/r_2.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  {
+    // 小国町（熊本・434248）R2。R8〜R3 は予算書の総括で収録済み。R2 の予算書は総括のページ（p.11〜12）がスキャン画像でテキスト層が無い（H31〜H29 は全ページ画像）。
+    code: "434248", name: "小国町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は、款別の総括のページがスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.town.kumamoto-oguni.lg.jp/gyoseijyoho/gyosei_kakukanojyoho/gyosei_somuka/gyosei_somuka_zaisei/352758",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
+  },
+  // ---- 第183巡ここまで ----
 ];
