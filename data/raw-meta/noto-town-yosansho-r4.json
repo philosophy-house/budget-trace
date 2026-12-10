@@ -1,0 +1,12 @@
+{
+  "sourceId": "noto-town-yosansho-r4",
+  "files": [
+    {
+      "filename": "0000021344.pdf",
+      "sha256": "96140fc934ea8f853477a4112155cf9c15766a075ceb676aca2b155c9458610b",
+      "bytes": 3407401,
+      "fetchedAt": "2026-12-10T10:24:10.055Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20220512/20220511093348id_/http://www.town.noto.lg.jp/open/info/0000021344.pdf"
+    }
+  ]
+}
