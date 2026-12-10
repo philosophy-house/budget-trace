@@ -79713,6 +79713,106 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第183巡ここまで ----
+  // ==== 第188巡（2026-12-11・docs/data-sources.md §13-206）====
+  // 外ヶ浜町（青森県東津軽郡・団体コード 023078 ＝ 総務省 R6.json から実引き）。行財政情報「予算・決算」の「当初予算の概要」の
+  //   「＜参考２＞ 歳入歳出予算の前年度比較」。歳入 p.13（見出し「<歳入>」）・歳出（目的別）p.14（見出し「<歳出（目的別）>」）。千円。
+  //   列は [前年度当初, 構成比, 当年度当初, 構成比, 増減額, 増減率] ⇒ prevColumnFirst。p.14 の下段の性質別の表は最初の「歳 出 合 計」で打ち切られる。
+  //   歳入21款（R2 は末尾の廃款「22 自動車取得税交付金」前年 2,200／当年 0 を含めて22）・歳出13款。物理 p.13・p.14 は全年度同じ。
+  //   前年度列は当初（R7↔R6〜R3↔R2 の全区間で合計一致）。全年度 p.1 に「年間総合予算として編成」（骨格ではない）。
+  //   R8 は予算・決算のページに未掲載（2026-12-11 時点。広報 2026年4月号の特集は財源グラフ・性質別だけで款別の表が無い）。
+  //   H31・H30・H29 も同型で載っているが、平成は入れない（年度延伸しない方針）。R4 だけファイル名が「.pdf.pdf」、R7 だけ「R07_tousyo.pdf」。
+  // ライセンス: 著作権・リンクの条項がサイトに無く（/policy.html は使い方と個人情報だけ）、全ページのフッターだけ（確認日 2026-12-11）。
+  //   オープンデータ利用規約は「クリエイティブ・コモンズ・ライセンスが付与されているデータ」に限り、町の一覧は公衆無線LAN の1件 ⇒ 予算に及ばない。
+  //   ⇒ license-no-grant.ts で要許可。リンクの条項が無い ⇒ `noDeepLink` なし。
+  ...([
+    ["R7", "R07_tousyo.pdf"],
+    ["R6", "R06_tousyoyosan.pdf"],
+    ["R5", "R05_tousyoyosan.pdf"],
+    ["R4", "R04_tousyoyosan.pdf.pdf"],
+    ["R3", "R03_tousyoyosan.pdf"],
+    ["R2", "R02_tousyoyosan.pdf"],
+  ] as const).map(([fy, file]) => ({
+    id: `sotogahama-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 外ヶ浜町当初予算の概要（歳入歳出予算の前年度比較）`,
+    publisher: "外ヶ浜町",
+    url: `https://www.town.sotogahama.lg.jp/gyosei/gyouzaisei/files/${file}`,
+    landingPage: "https://www.town.sotogahama.lg.jp/gyosei/gyouzaisei/yosan_kessan.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "外ヶ浜町（一般会計・団体コード023078）",
+    license: "Copyright(C) SOTOGAHAMA TOWN. All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 13, expenditurePage: 14,
+      revenueHeading: "<歳入>", expenditureHeading: "<歳出（目的別）>",
+      prevColumnFirst: true,
+    },
+  } satisfies SourceEntry)),
+  // 西和賀町（岩手県和賀郡・団体コード 033669 ＝ 総務省 R6.json から実引き）。行財政 > 財政・予算・決算 > 予算（/gyosei_shigoto_sangyo/gyozaisei/4/2247.html）の
+  //   年度ページ「令和N年度_当初予算」の「令和N年度西和賀町一般会計予算」。事項別明細書「１ 総括」（千円）。(歳入) は2ページにまたがり（款23 と合計が次ページ）、(歳出) は1ページ。
+  //   見出しは「(歳入)」「(歳出)」で、両側とも "(歳" で当てる。合計行は「歳 入 合 計」「歳 出 合 計」。歳入23款・歳出14款（7年度とも同じ款構成）。
+  //   前年度列は当初（R8↔R7〜R3↔R2 の各組で全款一致・偵察の実測。R5 の資料を介した R6↔R5↔R4 も一致）。予算説明書 R8〜R2 に「骨格」0件。
+  //   R2 の前年度列は法人事業税交付金・環境性能割交付金が「0」（原典の印字どおり）。年度ページの URL と PDF の置き場は年度ごとに揺れる（group/24 と group/4）。
+  //   R5 は予算書が Aspose 製の化け PDF で、decodeGarble の GARBLE_CHAR_MAP に無い字（㈡＝賀）があり throw する ⇒ 入れない（unrecordable.ts）。
+  //   H31 以前は予算説明書のみ（平成は入れない）。
+  // ライセンス: 著作権・利用規約・リンクのページがサイトに無く（「町ホームページについて」は広告・アクセシビリティ・個人情報だけ）、フッターだけ（確認日 2026-12-11）。
+  //   オープンデータのページも無い ⇒ license-no-grant.ts で要許可。リンクの条項が無い ⇒ `noDeepLink` なし。
+  ...([
+    ["R8", "24/01_R08ippan.pdf", "R08/4156", 13, 15],
+    ["R7", "24/R07ippan.pdf", "R07/3933", 12, 14],
+    ["R6", "4/R06ippan.pdf", "1_4/3632", 13, 15],
+    ["R4", "4/01_R4_ippann.pdf", "1_2/3102", 11, 13],
+    ["R3", "4/01_R3_ippann.pdf", "1_1/2743", 12, 14],
+    ["R2", "4/2020_tousyo_ippan.pdf", "1/2427", 13, 15],
+  ] as const).map(([fy, path, page, rev, exp]) => ({
+    id: `nishiwaga-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 西和賀町一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "西和賀町",
+    url: `https://www.town.nishiwaga.lg.jp/material/files/group/${path}`,
+    landingPage: `https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kikakuzaisei/2/4/2/2/1_1/${page}.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "西和賀町（一般会計・団体コード033669）",
+    license: "Copyright (c) 2020 Nishiwaga town. All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: rev, to: rev + 1 }, expenditurePage: exp,
+      revenueHeading: "(歳", expenditureHeading: "(歳",
+    },
+  } satisfies SourceEntry)),
+  // 住田町（岩手県気仙郡・団体コード 034410 ＝ 総務省 R6.json から実引き）。財政状況一覧（/docs/2015021300020/）→ 年度ページの「一般会計」予算書。
+  //   事項別明細書「１ 総括」（千円）。歳入21款（R2 は合計の直前に廃止款「（自動車取得税交付金）」当年 0／前年 3,600）・歳出14款（款6 は「農林業費」）。
+  //   R8 は歳入 p.13・歳出 p.14。R3・R2 は歳入合計だけ次ページ（p.13-14）、歳出は p.15。
+  //   ⚠ revenueHeaderExtra は必須 — 無いと款1 が「総括町税」「歳入歳出予算事項別明細書町税」になったまま Σ差0 で通る（偵察の実測）。
+  //   前年度列は当初（「予算の概要」で R8↔R7〜R3↔R2 の全款一致・偵察の実測）。全 PDF で「骨格」0件。
+  //   R7〜R4 は予算書の歳入総括が画像（R7・R6 は歳入合計の行、R5・R4 はページ全体）で読めない ⇒ 入れない（unrecordable.ts）。
+  //   R2 は現行の財政状況一覧からリンクが外れているが、同じ /docs/2015021300020/files/ でまだ配信されている（Wayback 2025-08-05 の旧一覧にリンクあり）。
+  // ライセンス: 「住田町ホームページについて」（/about.html・確認日 2026-12-11）＝`無断` で要許可。オープンデータのページは無い。
+  //   リンクは「トップページへのリンクについては、原則フリーとします。」＋フレーム内リンクのお断り。先例が割れる型（docs §13-173）なので
+  //   閉じる側（`noDeepLink`）に倒す（人の判断待ち）。
+  ...([
+    ["R8", "2026022500012/files/R08ippan.pdf", "2026022500012", { revenuePage: 13, expenditurePage: 14 }],
+    ["R3", "2025100200011/files/R03_yosan_01ippan.pdf", "2025100200011", { revenuePages: { from: 13, to: 14 }, expenditurePage: 15 }],
+    ["R2", "2015021300020/files/R02_yosan_01ippan.pdf", "2015021300020", { revenuePages: { from: 13, to: 14 }, expenditurePage: 15 }],
+  ] as const).map(([fy, path, landing, pages]) => ({
+    id: `sumita-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 住田町一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "住田町",
+    url: `https://www.town.sumita.iwate.jp/docs/${path}`,
+    landingPage: `https://www.town.sumita.iwate.jp/docs/${landing}/`,
+    noDeepLink: true,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "住田町（一般会計・団体コード034410）",
+    license: "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      ...pages,
+      revenueHeading: "事項別明細書", expenditureHeading: "歳出",
+      revenueHeaderExtra: "歳入歳出予算事項別明細書|総括",
+    },
+  } satisfies SourceEntry)),
+  // ---- 第188巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
