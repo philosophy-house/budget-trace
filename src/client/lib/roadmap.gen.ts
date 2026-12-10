@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 977,
+  "budgetCount": 985,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6777,
-  "fileCount": 9487,
-  "archivedCount": 5212,
+  "sourceCount": 6830,
+  "fileCount": 9540,
+  "archivedCount": 5221,
   "licenseOpen": 151,
-  "licensePermission": 6529,
+  "licensePermission": 6582,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2303,8 +2303,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "尾鷲市",
+      "code": "242098",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "亀山市",
       "code": "242101",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "鳥羽市",
+      "code": "242110",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2323,6 +2335,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "東員町",
       "code": "243248",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "川越町",
+      "code": "243442",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2365,6 +2383,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "綾部市",
       "code": "262030",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "宮津市",
+      "code": "262056",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2651,6 +2675,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "香美町",
+      "code": "285854",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "大和郡山市",
       "code": "292036",
       "years": 7,
@@ -2701,6 +2731,18 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "紀の川市",
       "code": "302082",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "かつらぎ町",
+      "code": "303411",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "上富田町",
+      "code": "304042",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4861,6 +4903,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "愛荘町",
       "code": "254258",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "忠岡町",
+      "code": "273414",
       "years": 4,
       "range": "R5〜R8（4年度）"
     },

@@ -238,4 +238,8 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第149巡（2026-12-10・docs/data-sources.md §13-167）: 市川三郷町・安八町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   { who: "市川三郷町", license: "Copyright © 2009　市川三郷町　All Rights Reserved." },
   { who: "安八町", license: "Copyright (C) Anpachi Town. All rights reserved." },
+  // 第146巡（2026-12-10・docs/data-sources.md §13-164）: 香美町（兵庫県）は営利目的の二次利用に許可が要ると書くが、
+  //   「許可を要します」はどの語彙にも当たらず unverified に落ちる。宮津市は著作権・利用条件の条項がサイトに無く、フッターだけ
+  { who: "香美町（兵庫県）", license: "本サイト掲載の文書、画像、イラスト、データ等の著作権は本町に帰属します。個人利用および家庭内利用の範囲で転載・引用することは可能ですが、営利目的での二次利用は原則として許可を要します。利用に際しては、出典として「香美町公式ホームページ」と明記してください。" },
+  { who: "宮津市", license: "Copyright © Miyazu City. All Rights Reserved." },
 ];
