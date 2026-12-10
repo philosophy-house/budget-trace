@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1249,
+  "budgetCount": 1252,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8202,
-  "fileCount": 10923,
+  "sourceCount": 8217,
+  "fileCount": 10938,
   "archivedCount": 5311,
   "licenseOpen": 162,
-  "licensePermission": 7943,
+  "licensePermission": 7958,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4187,6 +4187,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "外ヶ浜町",
+      "code": "023078",
+      "years": 6,
+      "range": "R2〜R7（6年度）"
+    },
+    {
       "name": "野辺地町",
       "code": "024015",
       "years": 6,
@@ -4225,6 +4231,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "矢巾町",
       "code": "033227",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "西和賀町",
+      "code": "033669",
       "years": 6,
       "range": "R2〜R8（6年度）"
     },
@@ -6243,6 +6255,12 @@ export const ROADMAP_PROGRESS = {
       "code": "034029",
       "years": 3,
       "range": "R2〜R4（3年度）"
+    },
+    {
+      "name": "住田町",
+      "code": "034410",
+      "years": 3,
+      "range": "R2〜R8（3年度）"
     },
     {
       "name": "丸森町",
