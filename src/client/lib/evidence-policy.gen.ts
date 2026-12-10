@@ -19,6 +19,156 @@ export interface RestrictedEvidenceLink {
 
 /** キー: 自サーバー配信コピーのパス（/sources/<sourceId>/<filename>。フラグメント無し） */
 export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
+  "/sources/sannohe-yosan-gaiyou-r8/R8gaiyou_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sannohe.aomori.jp/material/files/group/3/R8gaiyou_yosan.pdf",
+    "license": "※本サイトに掲載している馬場のぼるのイラスト、写真等の無断転載を禁じます。 © 2018 Sannohe Town",
+    "target": "file"
+  },
+  "/sources/sannohe-yosan-gaiyou-r7/R7gaiyou_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sannohe.aomori.jp/material/files/group/3/R7gaiyou_yosan.pdf",
+    "license": "※本サイトに掲載している馬場のぼるのイラスト、写真等の無断転載を禁じます。 © 2018 Sannohe Town",
+    "target": "file"
+  },
+  "/sources/sannohe-yosan-gaiyou-r6/R6gaiyou_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sannohe.aomori.jp/material/files/group/3/R6gaiyou_yosan.pdf",
+    "license": "※本サイトに掲載している馬場のぼるのイラスト、写真等の無断転載を禁じます。 © 2018 Sannohe Town",
+    "target": "file"
+  },
+  "/sources/sannohe-yosan-gaiyou-r4/r4gaiyou_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sannohe.aomori.jp/material/files/group/3/r4gaiyou_yosan.pdf",
+    "license": "※本サイトに掲載している馬場のぼるのイラスト、写真等の無断転載を禁じます。 © 2018 Sannohe Town",
+    "target": "file"
+  },
+  "/sources/sannohe-yosan-gaiyou-r3/R3gaiyou_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sannohe.aomori.jp/material/files/group/3/R3gaiyou_yosan.pdf",
+    "license": "※本サイトに掲載している馬場のぼるのイラスト、写真等の無断転載を禁じます。 © 2018 Sannohe Town",
+    "target": "file"
+  },
+  "/sources/sannohe-yosan-gaiyou-r2/R2gaiyou_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sannohe.aomori.jp/material/files/group/3/R2gaiyou_yosan.pdf",
+    "license": "※本サイトに掲載している馬場のぼるのイラスト、写真等の無断転載を禁じます。 © 2018 Sannohe Town",
+    "target": "file"
+  },
+  "/sources/nanporo-yosan-shiryo-r8/R08-予算資料.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nanporo.hokkaido.jp/files/2026/03/R08-予算資料.pdf",
+    "license": "南幌町公式ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は南幌町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）南幌町公式ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/nanporo-yosan-shiryo-r7/R07yosannsiryou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nanporo.hokkaido.jp/files/2025/03/R07yosannsiryou.pdf",
+    "license": "南幌町公式ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は南幌町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）南幌町公式ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/nanporo-yosan-shiryo-r6/R06-予算資料.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nanporo.hokkaido.jp/files/2024/03/R06-予算資料.pdf",
+    "license": "南幌町公式ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は南幌町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）南幌町公式ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/nanporo-yosan-shiryo-r5/R5yosansiryou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nanporo.hokkaido.jp/files/2023/09/R5yosansiryou.pdf",
+    "license": "南幌町公式ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は南幌町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）南幌町公式ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/nanporo-yosan-shiryo-r4/令和4年度予算資料-3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nanporo.hokkaido.jp/files/2022/03/令和4年度予算資料-3.pdf",
+    "license": "南幌町公式ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は南幌町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）南幌町公式ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/nanporo-yosan-shiryo-r3/令和3年度予算資料.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nanporo.hokkaido.jp/files/2021/07/令和3年度予算資料.pdf",
+    "license": "南幌町公式ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は南幌町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）南幌町公式ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/nanporo-yosan-shiryo-r2/R02yosansiryo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nanporo.hokkaido.jp/files/seisaku/zaisei/zaisei_005/R02yosansiryo.pdf",
+    "license": "南幌町公式ホームページに掲載している内容（写真・イラスト・音声・動画及び記事、その他のデータ）の著作権は南幌町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）南幌町公式ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/shimizu-hokkaido-yosangaku-r8/3cf3f83b2bc419e514fda5107e721352.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimizu.hokkaido.jp/finance/01/details/post_49.html",
+    "license": "「清水町ホームページ（https://www.town.shimizu.hokkaido.jp/）」に掲載されている文書や写真、画像等の各ファイル及びその内容に関する著作権は原則清水町またはコンテンツ提供者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められている場合を除き無断で複製・転載することはできません。",
+    "target": "page"
+  },
+  "/sources/shimizu-hokkaido-yosangaku-r7/96af6c841f825a6fbdc9e13dcecccb72.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimizu.hokkaido.jp/finance/01/details/post_46.html",
+    "license": "「清水町ホームページ（https://www.town.shimizu.hokkaido.jp/）」に掲載されている文書や写真、画像等の各ファイル及びその内容に関する著作権は原則清水町またはコンテンツ提供者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められている場合を除き無断で複製・転載することはできません。",
+    "target": "page"
+  },
+  "/sources/shimizu-hokkaido-yosangaku-r6/1f583492ebb851014e51f0e3cca21388.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimizu.hokkaido.jp/finance/01/details/post_44.html",
+    "license": "「清水町ホームページ（https://www.town.shimizu.hokkaido.jp/）」に掲載されている文書や写真、画像等の各ファイル及びその内容に関する著作権は原則清水町またはコンテンツ提供者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められている場合を除き無断で複製・転載することはできません。",
+    "target": "page"
+  },
+  "/sources/shimizu-hokkaido-yosangaku-r5/c2ac199862e8cc5c48d6321d092e0b16.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimizu.hokkaido.jp/finance/01/details/post_41.html",
+    "license": "「清水町ホームページ（https://www.town.shimizu.hokkaido.jp/）」に掲載されている文書や写真、画像等の各ファイル及びその内容に関する著作権は原則清水町またはコンテンツ提供者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められている場合を除き無断で複製・転載することはできません。",
+    "target": "page"
+  },
+  "/sources/shimizu-hokkaido-yosangaku-r4/02362544abd63f0f7e2bf0bfbc0ff3ba.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimizu.hokkaido.jp/finance/01/details/post_39.html",
+    "license": "「清水町ホームページ（https://www.town.shimizu.hokkaido.jp/）」に掲載されている文書や写真、画像等の各ファイル及びその内容に関する著作権は原則清水町またはコンテンツ提供者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められている場合を除き無断で複製・転載することはできません。",
+    "target": "page"
+  },
+  "/sources/shimizu-hokkaido-yosangaku-r3/030405R3nendnosaisyutusainyuu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimizu.hokkaido.jp/finance/01/details/post_19.html",
+    "license": "「清水町ホームページ（https://www.town.shimizu.hokkaido.jp/）」に掲載されている文書や写真、画像等の各ファイル及びその内容に関する著作権は原則清水町またはコンテンツ提供者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められている場合を除き無断で複製・転載することはできません。",
+    "target": "page"
+  },
+  "/sources/shimizu-hokkaido-yosangaku-r2/reiwa2ippankaikeisainyusaisyutuyosangaku.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimizu.hokkaido.jp/finance/01/details/post_18.html",
+    "license": "「清水町ホームページ（https://www.town.shimizu.hokkaido.jp/）」に掲載されている文書や写真、画像等の各ファイル及びその内容に関する著作権は原則清水町またはコンテンツ提供者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められている場合を除き無断で複製・転載することはできません。",
+    "target": "page"
+  },
+  "/sources/owani-yosan-sankou-r8/R8ippannkaikeisannkousiryou.pdf": {
+    "mode": "origin",
+    "href": "http://www.town.owani.lg.jp/gyousei/zaisei/files/R8ippannkaikeisannkousiryou.pdf",
+    "license": "「大鰐町ホームページ」に掲載されている情報（文章、画像、イラストなど）は、著作権の対象となっています。また、「大鰐町ホームページ」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/owani-yosan-sankou-r7/20250321-105910.pdf": {
+    "mode": "origin",
+    "href": "http://www.town.owani.lg.jp/gyousei/zaisei/files/20250321-105910.pdf",
+    "license": "「大鰐町ホームページ」に掲載されている情報（文章、画像、イラストなど）は、著作権の対象となっています。また、「大鰐町ホームページ」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/owani-yosan-sankou-r6/20240322-131937.pdf": {
+    "mode": "origin",
+    "href": "http://www.town.owani.lg.jp/gyousei/zaisei/files/20240322-131937.pdf",
+    "license": "「大鰐町ホームページ」に掲載されている情報（文章、画像、イラストなど）は、著作権の対象となっています。また、「大鰐町ホームページ」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/owani-yosan-sankou-r5/20230330-142614.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230706/20230706120731/http://www.town.owani.lg.jp/index.cfm/9,7237,c,html/7237/20230330-142614.pdf",
+    "license": "「大鰐町ホームページ」に掲載されている情報（文章、画像、イラストなど）は、著作権の対象となっています。また、「大鰐町ホームページ」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/owani-yosan-sankou-r4/20220329-140717.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220707/20220707011549/http://www.town.owani.lg.jp/index.cfm/9,7237,c,html/7237/20220329-140717.pdf",
+    "license": "「大鰐町ホームページ」に掲載されている情報（文章、画像、イラストなど）は、著作権の対象となっています。また、「大鰐町ホームページ」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
   "/sources/toyokawa-yosansho-r7/R7_yosann.pdf": {
     "mode": "origin",
     "href": "https://www.city.toyokawa.lg.jp/material/files/group/10/R7_yosann.pdf",

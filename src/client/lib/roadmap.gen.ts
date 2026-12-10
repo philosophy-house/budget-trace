@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1136,
+  "budgetCount": 1140,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7619,
-  "fileCount": 10338,
-  "archivedCount": 5287,
+  "sourceCount": 7644,
+  "fileCount": 10363,
+  "archivedCount": 5289,
   "licenseOpen": 162,
-  "licensePermission": 7360,
+  "licensePermission": 7385,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -869,6 +869,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "南幌町",
+      "code": "014231",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "栗山町",
       "code": "014290",
       "years": 7,
@@ -883,6 +889,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "遠軽町",
       "code": "015555",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "清水町",
+      "code": "016365",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3917,6 +3929,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "三戸町",
+      "code": "024414",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "花巻市",
       "code": "032051",
       "years": 6,
@@ -4831,6 +4849,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "弘前市",
       "code": "022021",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "大鰐町",
+      "code": "023621",
       "years": 5,
       "range": "R4〜R8（5年度）"
     },
