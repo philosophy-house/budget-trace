@@ -5366,6 +5366,30 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     // 下市町は R7 だけ（R8 はスキャン、R6 以前は掲載なし。unrecordable.ts）。
     { srcId: "shimoichi-yosansho-r7", muniCode: "294438", muniName: "下市町", prefName: "奈良県", isPref: false },
     // ---- 第192巡ここまで ----
+    // 第194巡（§13-212）。一般会計当初予算。天城町は当初予算(概要)、ほかは予算書の総括。
+    // 天城町は R8〜R2（R2 は前年度の歳入に廃款の行が無く prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `amagi-yosan-gaiyou-${fy}`, muniCode: "465313", muniName: "天城町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 津奈木町は R8〜R2。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tsunagi-yosansho-${fy}`, muniCode: "434841", muniName: "津奈木町", prefName: "熊本県", isPref: false,
+    })),
+    // 与論町は R8〜R3（R6 は WARP。R2 はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `yoron-yosansho-${fy}`, muniCode: "465356", muniName: "与論町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 玉東町は R6 だけ（WARP。R8・R7 は文字が図形、R5 以前は掲載なし ⇒ unrecordable.ts）。
+    { srcId: "gyokuto-yosansho-r6", muniCode: "433641", muniName: "玉東町", prefName: "熊本県", isPref: false },
+    // 知名町は R3・R2（R8〜R4 は総括がスキャン ⇒ unrecordable.ts）。
+    ...(["r3", "r2"] as const).map((fy) => ({
+      srcId: `china-yosansho-${fy}`, muniCode: "465348", muniName: "知名町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 美郷町（宮崎）は R8・R7・R5（R8 は骨格予算。R6 は文字が取れず、R4〜R2 は資料なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r5"] as const).map((fy) => ({
+      srcId: `misato-miyazaki-yosansho-${fy}`, muniCode: "454311", muniName: "美郷町", prefName: "宮崎県", isPref: false,
+    })),
+    // ---- 第194巡ここまで ----
     // 第191巡（§13-209）。一般会計当初予算。
     // 中川村は R8〜R3 の予算書の総括（R2 は予算書なし・概要が万円 ⇒ unrecordable.ts）。R7・R3 は骨格予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
