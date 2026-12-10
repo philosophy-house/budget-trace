@@ -73,6 +73,19 @@ const MUNI_SLUGS: Record<string, string> = {
   "272035": "toyonaka",
   "232114": "toyota",
   "232025": "okazaki",
+  // 第157巡（2026-12-10・§13-175）
+  "124231": "chosei", "123498": "tonosho", "124249": "shirako", "093441": "ichikai", "103845": "kanra", "143821": "hakone",
+  "124214": "ichinomiya-chiba", // ⚠ 愛知県一宮市 232033 が "ichinomiya"
+  "105228": "meiwa-gunma", // ⚠ 三重県明和町 244422 が "meiwa-mie"
+  // 第156巡（§13-174）
+  "073083": "kawamata",
+  "074811": "tanagura",
+  "074080": "inawashiro",
+  "064025": "shirataka",
+  "093432": "motegi",
+  "073016": "koori",
+  "064611": "yuza",
+  // ---- 第156巡ここまで ----
   // 第150巡（§13-168）
   "075019": "ishikawa-fukushima", // ⚠ 石川県のスラグ "ishikawa" と区別
   "045012": "wakuya",
@@ -714,7 +727,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "302040": "arida", // ⚠ 佐賀県有田町 414018 が "arita"
   "292087": "gose", // ⚠ 新潟県五泉市 152188 が "gosen"
   "294250": "oji",
-  "244422": "meiwa-mie", // ⚠ 群馬県明和町 105228 とは別団体（未収録）
+  "244422": "meiwa-mie", // ⚠ 群馬県明和町 105228（meiwa-gunma）とは別団体
   "173657": "uchinada",
   "233617": "oguchi",
   // 第129巡（2026-12-03・§13-147）
@@ -898,6 +911,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "343692": "kitahiroshima-hiroshima", // 北海道北広島市が kitahiroshima
   "074667": "yabuki",
   "016373": "memuro",
+  // 第161巡（2026-12-10・§13-179）
+  "334235": "hayashima",
+  "336661": "misaki-okayama", // ⚠ 大阪府岬町 273660 が "misaki"
+  "333468": "wake",
+  "336815": "kibichuo",
+  // 第161巡ここまで
   // 第145巡（2026-12-10・§13-163）
   "122181": "katsuura", // 千葉県勝浦市（和歌山・徳島の勝浦町とは別団体）
   "133051": "hinode", // 東京都日の出町（大分県日出町 443417 は "hiji"）
@@ -1021,6 +1040,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "341002": "hiroshima",
   "281000": "kobe",
   "263036": "oyamazaki",
+  // 第158巡（2026-12-10）
+  "113484": "hatoyama",
+  "113832": "kamikawa-saitama", // ⚠ 北海道上川町と読みが同じ
+  "113816": "misato-saitama", // ⚠ 三郷市 112372 が "misato"
+  "113492": "tokigawa",
+  "143634": "matsuda",
+  "153613": "tagami",
+  "163431": "asahi-toyama", // ⚠ 旭市 122157 が "asahi"
+  "173860": "hodatsushimizu",
   // 第151巡（2026-12-10）
   "084425": "miho", "203629": "fujimi-nagano", "153079": "seiro", "094111": "nakagawa-tochigi",
   "123471": "tako", "205214": "sakaki", "105210": "itakura", "124036": "kujukuri",

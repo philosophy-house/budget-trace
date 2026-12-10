@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "tokigawa-yosan-zennendohi-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T11:44:41.049Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 6515770,
+  "expenditureTotal": 6515770,
+  "prevRevenueTotal": 6559616,
+  "prevExpenditureTotal": 6559616,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1302018,
+      "prevAmount": 1305612,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 78900,
+      "prevAmount": 75000,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 500,
+      "prevAmount": 400,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 10300,
+      "prevAmount": 7400,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 14800,
+      "prevAmount": 8600,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 24700,
+      "prevAmount": 24700,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 275000,
+      "prevAmount": 261500,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 60600,
+      "prevAmount": 60700,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 14900,
+      "prevAmount": 12500,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 3500,
+      "prevAmount": 4700,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 2571000,
+      "prevAmount": 2520948,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1347,
+      "prevAmount": 1800,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 20856,
+      "prevAmount": 21856,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 17958,
+      "prevAmount": 17920,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 584199,
+      "prevAmount": 606239,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 431830,
+      "prevAmount": 408716,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 75564,
+      "prevAmount": 95764,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 35020,
+      "prevAmount": 25220,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 392584,
+      "prevAmount": 321743,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 100000,
+      "prevAmount": 100000,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 100794,
+      "prevAmount": 102298,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "町債",
+      "amount": 399400,
+      "prevAmount": 576000,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 87024,
+      "prevAmount": 79133,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1327385,
+      "prevAmount": 1415664,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1909624,
+      "prevAmount": 1751633,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 649034,
+      "prevAmount": 651973,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 2854,
+      "prevAmount": 2974,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 182741,
+      "prevAmount": 180303,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 137901,
+      "prevAmount": 131917,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 412275,
+      "prevAmount": 437292,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 354082,
+      "prevAmount": 345650,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 737434,
+      "prevAmount": 875930,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 722,
+      "prevAmount": 2,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 694694,
+      "prevAmount": 667145,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 20000,
+      "prevAmount": 20000,
+      "locator": {
+        "file": "R8toushozennendohi.pdf",
+        "page": 3
+      }
+    }
+  ]
+}
