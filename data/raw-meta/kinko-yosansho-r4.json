@@ -1,0 +1,12 @@
+{
+  "sourceId": "kinko-yosansho-r4",
+  "files": [
+    {
+      "filename": "2022tousyoyosan.pdf",
+      "sha256": "4daa0023124166b34aa566a8c60c16cc62f545d7dbbb00e93b61d52542152c47",
+      "bytes": 2148668,
+      "fetchedAt": "2026-12-10T13:39:10.625Z",
+      "fetchedFrom": "https://www.town.kinko.lg.jp/documents/3291/2022tousyoyosan.pdf"
+    }
+  ]
+}

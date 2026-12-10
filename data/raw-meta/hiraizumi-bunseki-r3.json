@@ -1,0 +1,12 @@
+{
+  "sourceId": "hiraizumi-bunseki-r3",
+  "files": [
+    {
+      "filename": "20210315-154622.pdf",
+      "sha256": "e0755007b15fcdcb7832b94c87a0bf71520b6634b94736fd4dfbc80bd1752302",
+      "bytes": 448949,
+      "fetchedAt": "2026-12-10T13:34:07.530Z",
+      "fetchedFrom": "https://hi-hp-production.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2025/03/20123429/20210315-154622.pdf"
+    }
+  ]
+}
