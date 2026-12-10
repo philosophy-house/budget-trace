@@ -1,0 +1,424 @@
+{
+  "docType": "budget-book",
+  "sourceId": "chikujo-zaisei-hakusho-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T10:16:24.787Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 11610400,
+  "expenditureTotal": 11610400,
+  "prevRevenueTotal": 13710400,
+  "prevExpenditureTotal": 13710400,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1479683,
+      "prevAmount": 1499483,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 123886,
+      "prevAmount": 125306,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 924,
+      "prevAmount": 2104,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 4959,
+      "prevAmount": 4372,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 3216,
+      "prevAmount": 4261,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 2264,
+      "prevAmount": 1,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 244075,
+      "prevAmount": 245029,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 9635,
+      "prevAmount": 9691,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "自動車取得税交付金",
+      "amount": 9182,
+      "prevAmount": 9356,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "国有提供施設等所在市町村助成交付金",
+      "amount": 189242,
+      "prevAmount": 189242,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方特例交付金",
+      "amount": 9019,
+      "prevAmount": 5115,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "地方交付税",
+      "amount": 3301890,
+      "prevAmount": 3105631,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 4880,
+      "prevAmount": 4880,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "分担金及び負担金",
+      "amount": 54817,
+      "prevAmount": 66184,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "使用料及び手数料",
+      "amount": 203828,
+      "prevAmount": 210120,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "国庫支出金",
+      "amount": 1647022,
+      "prevAmount": 1790774,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "県支出金",
+      "amount": 915324,
+      "prevAmount": 964939,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "財産収入",
+      "amount": 11317,
+      "prevAmount": 12587,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "寄付金",
+      "amount": 70002,
+      "prevAmount": 50002,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰入金",
+      "amount": 1528283,
+      "prevAmount": 1889442,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "繰越金",
+      "amount": 500000,
+      "prevAmount": 555203,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "諸収入",
+      "amount": 165952,
+      "prevAmount": 173523,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 23,
+      "kanName": "町債",
+      "amount": 1131000,
+      "prevAmount": 2793155,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 102162,
+      "prevAmount": 104807,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1340580,
+      "prevAmount": 4142974,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 3423134,
+      "prevAmount": 3415106,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 892046,
+      "prevAmount": 861742,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 813,
+      "prevAmount": 922,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産費",
+      "amount": 778157,
+      "prevAmount": 821495,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 59769,
+      "prevAmount": 58488,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 1413257,
+      "prevAmount": 1486791,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 417874,
+      "prevAmount": 398445,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1797067,
+      "prevAmount": 1099410,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 12932,
+      "prevAmount": 14963,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 1216462,
+      "prevAmount": 1093457,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 121147,
+      "prevAmount": 176800,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 35000,
+      "prevAmount": 35000,
+      "locator": {
+        "file": "zaiseihakusyo_202103.pdf",
+        "page": 18
+      }
+    }
+  ]
+}
