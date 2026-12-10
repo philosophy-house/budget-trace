@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1036,
+  "budgetCount": 1044,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7107,
-  "fileCount": 9817,
-  "archivedCount": 5250,
+  "sourceCount": 7157,
+  "fileCount": 9867,
+  "archivedCount": 5254,
   "licenseOpen": 155,
-  "licensePermission": 6855,
+  "licensePermission": 6905,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1253,6 +1253,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "美浦村",
+      "code": "084425",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "阿見町",
       "code": "084433",
       "years": 7,
@@ -1631,6 +1637,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "多古町",
+      "code": "123471",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "九十九里町",
+      "code": "124036",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "横芝光町",
       "code": "124109",
       "years": 7,
@@ -1835,6 +1853,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "聖籠町",
+      "code": "153079",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "滑川市",
       "code": "162060",
       "years": 7,
@@ -2033,6 +2057,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "富士見町",
+      "code": "203629",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "辰野町",
       "code": "203823",
       "years": 7,
@@ -2041,6 +2071,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "箕輪町",
       "code": "203831",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "坂城町",
+      "code": "205214",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -3783,6 +3819,12 @@ export const ROADMAP_PROGRESS = {
       "code": "104493",
       "years": 6,
       "range": "R2〜R7（6年度）"
+    },
+    {
+      "name": "板倉町",
+      "code": "105210",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
     },
     {
       "name": "羽生市",
@@ -5589,6 +5631,12 @@ export const ROADMAP_PROGRESS = {
       "code": "093611",
       "years": 2,
       "range": "R3〜R4（2年度）"
+    },
+    {
+      "name": "那珂川町",
+      "code": "094111",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
     },
     {
       "name": "みどり市",
