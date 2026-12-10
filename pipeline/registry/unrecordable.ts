@@ -5423,4 +5423,62 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
   },
   // ---- 第137巡ここまで ----
+  // ---- 第145巡（2026-12-10・docs/data-sources.md §13-163） ----
+  {
+    // 南箕輪村（203858）R7〜R4。R8・R3・R2 は PDF の款別表で収録済み。この4年度は同じ表を XLSX だけで掲載（2025-08 の Wayback の写しでも PDF 版は無い）。
+    //   kofu-yosansho は PDF しか読めず、既存の Excel パーサ（nerima-kanbetsu-xlsx など）は列構成が違って throw する（R6 で実測）。
+    //   ⚠ R4 の XLSX は前年度が「当初予算額(B)」と「肉付予算額(B')」の2列で、肉付けの列を読んでも Σ が立つ（作るなら見出しで列を引く）。
+    code: "203858", name: "南箕輪村", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4"],
+    categories: ["parser-unsupported"],
+    reason: "この年度の款別の当初予算は Excel ファイルだけで掲載されていて、こちらの抽出処理（PDF の表を読む）が対応していない。",
+    url: "https://www.vill.minamiminowa.lg.jp/soshiki/zaimu/yosankankei.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-163",
+  },
+  {
+    // 大洗町（083097）R3・R2。R8〜R4 は「当初予算の概要」で収録済み。概要は R4 から。R3・R2 の予算書と当初予算資料はスキャン画像
+    //   （R3 予算書は141ページ中3文字、R2 予算書は ToUnicode の壊れた文字層）。
+    code: "083097", name: "大洗町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["scanned-image", "broken-text-layer"],
+    reason: "この年度は「当初予算の概要」が発行されておらず、予算書と当初予算資料は紙をスキャンした画像（令和2年度の予算書は一部の文字が化けている）。",
+    url: "https://www.town.oarai.lg.jp/chouseijouhou/machinozaisei/yosann/2756/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-163",
+  },
+  {
+    // 榛東村（103446）。財政のページに予算書・予算の概要が無く、2020 年の旧サイト（Wayback）にも無い。全款の当初予算額が並ぶのは
+    //   「財政状況等の公表」（R5上・R5下・R6上の3本）だけで、前年度の列が無く、当初予算額が前年度からの繰越分を含む。広報4月号は上位の款の円グラフ。
+    code: "103446", name: "榛東村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。全部の款の当初予算額が並ぶ「財政状況等の公表」は前年度の列が無く、額に前年度からの繰越分を含み、2年度分しかない。",
+    url: "https://www.vill.shinto.gunma.jp/administration/000350/000353/p000087.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-163",
+  },
+  {
+    // 洋野町（035076）。財政のカテゴリ（全104件）に令和の予算書・予算の概要が無く、「当初予算の公表」の連載は平成18〜26年度で止まっている。
+    //   広報4月号の「町の予算」（R8〜R6 で確認）は上位8款と「その他」の万円単位のグラフで前年度額が無い。本会議録の提案理由は総額と前年度比だけ。
+    code: "035076", name: "洋野町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに令和の年度の予算書・予算の概要が掲載されていない。広報の「町の予算」は上位の款と「その他」を万円単位で示したグラフで、前年度の額が無い。",
+    url: "https://www.town.hirono.iwate.jp/category/bunya/gyosei/zaisei/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-163",
+  },
+  {
+    // 利根町（085642）R5。R8〜R6 は予算書で収録済み。R5 の予算書は議会の議案ページ（令和5年第1回定例会 page006768）の PDF だけで、
+    //   複合機のスキャン（pdftotext の出力0バイト・フォント無し）。R4〜R2 は発行元に無く、Wayback・WARP は偵察時に引けず未確認のため記録しない。
+    code: "085642", name: "利根町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は議会の議案のページに掲載された紙のスキャン画像で、機械で読める文字が入っていない。",
+    url: "https://www.town.tone.ibaraki.jp/data/doc/1759104857_doc_150_0.pdf",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-163",
+  },
+  {
+    // 豊山町（233421）。発行元は Incapsula のボット判定で取れないので WARP（2021-08・2023-08・2026-05・2026-08 の収集）で確認。
+    //   「行財政の状況」に予算の項目が一度も無く、議会のページは議案一覧と議決結果だけ。当初予算は広報の特集（R8 2026年5月号・R7 2025年4月号）の
+    //   円グラフだけで、万円単位・小さい款は「その他」・款ごとの前年度額なし。
+    code: "233421", name: "豊山町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報の当初予算の特集は万円単位の円グラフで、小さい款を「その他」にまとめ、款ごとの前年度の額が無い。",
+    url: "https://www.town.toyoyama.lg.jp/chosei/zaisei/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-163",
+  },
+  // ---- 第145巡ここまで ----
 ];
