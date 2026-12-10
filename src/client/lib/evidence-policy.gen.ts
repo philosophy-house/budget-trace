@@ -54853,6 +54853,264 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "本サイトに掲載されている情報については、原則として九十九里町が著作権を有しています。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
     "target": "file"
   },
+  "/sources/shimanto-cho-yosan-r8/shimanto_cho_yosan_r8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=12238&fid=64657",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r7/shimanto_cho_yosan_r7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=11705&fid=60524",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r6/shimanto_cho_yosan_r6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=11323&fid=56730",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r5/shimanto_cho_yosan_r5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=10831&fid=51888",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r4/shimanto_cho_yosan_r4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=10822&fid=51654",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r3/shimanto_cho_yosan_r3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=10499&fid=48942",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r2/shimanto_cho_yosan_r2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=9755&fid=43774",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kotoura-yosan-r8/R8_tousyoyosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r7/00_tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r6/R06_ippanntousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r5/yosannsyosyuuseigo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r4/R4tousyoyosan1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r3/01yosannshoshuuseigo3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r2/R2toushoyosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/yurihama-yosansho-r8/15372.pdf": {
+    "mode": "origin",
+    "href": "https://www.yurihama.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、湯梨浜町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yurihama-yosansho-r7/14082.pdf": {
+    "mode": "origin",
+    "href": "https://www.yurihama.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、湯梨浜町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yurihama-yosansho-r6/12965.pdf": {
+    "mode": "origin",
+    "href": "https://www.yurihama.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、湯梨浜町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yurihama-yosansho-r5/11917.pdf": {
+    "mode": "origin",
+    "href": "https://www.yurihama.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、湯梨浜町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r8/content_20260312_130101.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r6/content_20240318_142815.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r5/content_20230328_135226.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r4/content_20230316_155122.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r3/content_20230316_153858.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r2/content_20230316_152302.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/uchiko-yosansho-r8/110229.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/attachment/110229.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r7/108940.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/attachment/108940.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r6/107426.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/attachment/107426.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r5/106310.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/attachment/106310.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r4/105020.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/attachment/105020.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r3/103943.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220307/20220306031828id_/https://www.town.uchiko.ehime.jp/uploaded/attachment/103943.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r2/102967.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220307/20220306031833id_/https://www.town.uchiko.ehime.jp/uploaded/attachment/102967.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/aki-yosansho-r8/aki_yosansho_r8.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.aki.kochi.jp/download/?t=LD&id=6836&fid=79092",
+    "license": "© Aki City",
+    "target": "file"
+  },
+  "/sources/aki-yosansho-r7/aki_yosansho_r7.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.aki.kochi.jp/download/?t=LD&id=6836&fid=72292",
+    "license": "© Aki City",
+    "target": "file"
+  },
+  "/sources/aki-yosansho-r6/aki_yosansho_r6.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.aki.kochi.jp/download/?t=LD&id=6836&fid=65341",
+    "license": "© Aki City",
+    "target": "file"
+  },
+  "/sources/tamaki-yosansho-r8/R8ippan_tousho.pdf": {
+    "mode": "origin",
+    "href": "https://kizuna.town.tamaki.mie.jp/chosei/gyokaku/zaisei/yosankessan/documents/R8ippan_tousho.pdf",
+    "license": "Copyright © Tamaki Town. All Rights Reserved.（玉城町ポータルサイト フッター）。著作権・利用条件に関する規約のページは町サイトに存在しない（2026-12-10 時点で確認）。",
+    "target": "file"
+  },
+  "/sources/tamaki-yosansho-r7/r7_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://kizuna.town.tamaki.mie.jp/chosei/gyokaku/zaisei/yosankessan/documents/r7_ippan.pdf",
+    "license": "Copyright © Tamaki Town. All Rights Reserved.（玉城町ポータルサイト フッター）。著作権・利用条件に関する規約のページは町サイトに存在しない（2026-12-10 時点で確認）。",
+    "target": "file"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r8/reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r7/gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r6/gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r5/gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r4/gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r3/yi-an-shuo-ming-zi-liao-yi-an-di-16hao-ling-he-3nian-du-da-shan-ting-yi-ban-hui-ji-yu-suan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220606/20220605000220/https://www.daisen.jp/1/10/34/48/2/z711/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r2/atc_1582795935.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220606/20220605000220/https://www.daisen.jp/1/10/34/48/2/85/1/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
   "/sources/tsukumi-tosho-yosan-r8/17773.pdf": {
     "mode": "origin",
     "href": "https://www.city.tsukumi.oita.jp/soshiki/10/188.html",

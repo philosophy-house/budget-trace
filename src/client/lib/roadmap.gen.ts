@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1013,
+  "budgetCount": 1021,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6987,
-  "fileCount": 9697,
-  "archivedCount": 5232,
+  "sourceCount": 7030,
+  "fileCount": 9740,
+  "archivedCount": 5236,
   "licenseOpen": 151,
-  "licensePermission": 6739,
+  "licensePermission": 6782,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2837,6 +2837,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "琴浦町",
+      "code": "313718",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "大山町",
+      "code": "313866",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "浜田市",
       "code": "322024",
       "years": 7,
@@ -3107,8 +3119,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "内子町",
+      "code": "384224",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "香南市",
       "code": "392111",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "四万十町",
+      "code": "394122",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4045,6 +4069,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "幸田町",
       "code": "235016",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "熊野市",
+      "code": "242128",
       "years": 6,
       "range": "R2〜R8（6年度）"
     },
@@ -5063,6 +5093,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "湯梨浜町",
+      "code": "313700",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
       "name": "大田市",
       "code": "322059",
       "years": 4,
@@ -5369,6 +5405,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（3年度）"
     },
     {
+      "name": "安芸市",
+      "code": "392031",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "四万十市",
       "code": "392103",
       "years": 3,
@@ -5583,6 +5625,12 @@ export const ROADMAP_PROGRESS = {
       "code": "242080",
       "years": 2,
       "range": "R2〜R8（2年度）"
+    },
+    {
+      "name": "玉城町",
+      "code": "244619",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
     },
     {
       "name": "与謝野町",
