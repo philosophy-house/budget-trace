@@ -3,7 +3,7 @@
   "sourceId": "toyooka-nagano-gaiyou-r2",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-10T13:38:46.231Z",
+  "parsedAt": "2026-12-10T13:53:01.147Z",
   "unit": "thousandYen",
   "fiscalYear": "R2",
   "account": "一般会計",
@@ -12,7 +12,7 @@
   "prevRevenueTotal": 4510000,
   "prevExpenditureTotal": 4510000,
   "prevBasis": "当初",
-  "prevNote": "前年度（平成31年度）の当初予算は、年度初めに村長選挙を控えて骨格予算として編成されています（村の「平成31年度当初予算説明資料」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。",
+  "prevNote": "前年度（平成31年度）の当初予算は、村長選挙を控えて骨格予算として編成されています（この資料の予備費の説明「前年度は村長選挙を控えた骨格予算として編成したため」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。",
   "facts": [
     {
       "side": "revenue",
