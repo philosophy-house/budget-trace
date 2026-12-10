@@ -6125,6 +6125,19 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `shimonita-yosansho-${fy}`, muniCode: "103829", muniName: "下仁田町", prefName: "群馬県", isPref: false,
     })),
     // ---- 第180巡ここまで ----
+    // 第190巡（§13-208）。一般会計当初予算書の総括。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `okutama-yosansho-${fy}`, muniCode: "133086", muniName: "奥多摩町", prefName: "東京都", isPref: false,
+    })),
+    // 長野原町は広報ながのはら4月号の当初予算の款別表（予算書・概要はサイトに無い）
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `naganohara-koho-tousho-yosan-${fy}`, muniCode: "104248", muniName: "長野原町", prefName: "群馬県", isPref: false,
+    })),
+    // 下郷町は予算書の総括。R4〜R2 は発行元から消えていて Wayback の写し
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shimogo-yosansho-${fy}`, muniCode: "073628", muniName: "下郷町", prefName: "福島県", isPref: false,
+    })),
+    // ---- 第190巡ここまで ----
     // 第188巡（§13-206）。一般会計当初予算。外ヶ浜町は当初予算の概要の「歳入歳出予算の前年度比較」。R8 は未掲載。
     ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `sotogahama-yosan-gaiyou-${fy}`, muniCode: "023078", muniName: "外ヶ浜町", prefName: "青森県", isPref: false,
