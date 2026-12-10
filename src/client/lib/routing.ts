@@ -668,6 +668,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "024422": "gonohe",
   "024457": "nanbu-aomori", // ⚠ 山梨県南部町 193666・鳥取県南部町 313891 とは別団体
   "033014": "shizukuishi",
+  // 第155巡（2026-12-10・§13-173）
+  "043419": "marumori",
+  "034614": "otsuchi",
+  "046060": "minamisanriku",
+  "054631": "ugo",
+  "035246": "ichinohe", // ⚠ 七戸町 024023 は "shichinohe"
+  "044016": "matsushima", // ⚠ 東松島市 042145 は "higashimatsushima"
   // 第132巡（2026-12-03・§13-150）
   "113468": "kawajima", // 埼玉県川島町
   "064289": "shonai", // 山形県庄内町
