@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1044,
+  "budgetCount": 1049,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7157,
-  "fileCount": 9867,
-  "archivedCount": 5254,
+  "sourceCount": 7182,
+  "fileCount": 9899,
+  "archivedCount": 5256,
   "licenseOpen": 155,
-  "licensePermission": 6905,
+  "licensePermission": 6930,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -977,6 +977,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "大槌町",
+      "code": "034614",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "一戸町",
+      "code": "035246",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "塩竈市",
       "code": "042030",
       "years": 7,
@@ -1069,6 +1081,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "美郷町",
       "code": "054348",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "羽後町",
+      "code": "054631",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -5325,6 +5343,12 @@ export const ROADMAP_PROGRESS = {
       "code": "015431",
       "years": 3,
       "range": "R3〜R8（3年度）"
+    },
+    {
+      "name": "丸森町",
+      "code": "043419",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
     },
     {
       "name": "七ケ浜町",
