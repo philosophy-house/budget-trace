@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1232,
+  "budgetCount": 1238,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8121,
-  "fileCount": 10842,
-  "archivedCount": 5307,
+  "sourceCount": 8147,
+  "fileCount": 10868,
+  "archivedCount": 5309,
   "licenseOpen": 162,
-  "licensePermission": 7862,
+  "licensePermission": 7888,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3917,6 +3917,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "津奈木町",
+      "code": "434841",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "別府市",
       "code": "442020",
       "years": 7,
@@ -4039,6 +4045,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "肝付町",
       "code": "464929",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "天城町",
+      "code": "465313",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -5083,6 +5095,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "伊仙町",
       "code": "465321",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "与論町",
+      "code": "465356",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -6497,6 +6515,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "美郷町",
+      "code": "454311",
+      "years": 3,
+      "range": "R5〜R8（3年度）"
+    },
+    {
       "name": "南九州市",
       "code": "462233",
       "years": 3,
@@ -6879,6 +6903,12 @@ export const ROADMAP_PROGRESS = {
       "code": "453820",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "知名町",
+      "code": "465348",
+      "years": 2,
+      "range": "R2〜R3（2年度）"
     },
     {
       "name": "糸満市",
