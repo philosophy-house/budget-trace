@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1218,
+  "budgetCount": 1224,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8054,
-  "fileCount": 10773,
+  "sourceCount": 8082,
+  "fileCount": 10803,
   "archivedCount": 5304,
   "licenseOpen": 162,
-  "licensePermission": 7795,
+  "licensePermission": 7823,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1775,6 +1775,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "神崎町",
+      "code": "123421",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "多古町",
       "code": "123471",
       "years": 7,
@@ -2293,6 +2299,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "御代田町",
       "code": "203238",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "長和町",
+      "code": "203505",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4523,6 +4535,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "中川村",
+      "code": "203866",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "高森町",
       "code": "204030",
       "years": 6,
@@ -5885,6 +5903,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "川根本町",
+      "code": "224294",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
       "name": "豊橋市",
       "code": "232017",
       "years": 4,
@@ -6247,6 +6271,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "南箕輪村",
       "code": "203858",
+      "years": 3,
+      "range": "R2〜R8（3年度）"
+    },
+    {
+      "name": "朝日村",
+      "code": "204510",
       "years": 3,
       "range": "R2〜R8（3年度）"
     },
