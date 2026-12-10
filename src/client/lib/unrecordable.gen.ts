@@ -5693,6 +5693,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "053490": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和5年度・令和4年度",
+        "reason": "この年度の予算書は画像だけの PDF で文字が入っておらず、款別の前年度の額がわかる説明資料もウェブに無い。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "053619": {
     "budget": [
       {
@@ -6398,6 +6407,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "014541": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書・予算の概要がウェブに無い。予算は広報の特集だけで、歳入は款をまとめた円グラフ、歳出は当年度の額と増減率だけで、前年度の額が無い。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "014583": {
     "budget": [
       {
@@ -6463,6 +6481,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       {
         "fyLabel": "令和8年度・令和7年度・令和6年度",
         "reason": "当初予算の款別の資料がウェブに掲載されていない。広報と議会だよりの予算の記事は、会計別の総額と主な事業だけ。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "015644": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書がウェブに無い。毎年度の予算の概要は款別が当年度の万円だけで、歳入の複数の款をまとめており、前年度との比較はグラフだけ。財政状況の公表には款別の当初予算額があるが、1冊に1年度分だけで、前年度の額の列が無い。",
         "checkedOn": "2026-12-10"
       }
     ]
@@ -6545,6 +6572,24 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和5年度・令和2年度",
         "reason": "款別の予算額の資料がウェブに残っておらず、予算書の款別の表（総括）の歳入のページは文字が図形として書き出されていて、文字の情報が入っていない。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "016462": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書がウェブに載ったのは令和8年度が初めてで、それより前の年度の予算書・予算の概要は見つからない。広報の予算特集は画像で、前年度の款別の額が無い。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "016471": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書・予算の概要がウェブに無い。款別の額は広報の円グラフだけで、当年度の額と構成比のみ（歳出は小さい款を「その他」にまとめている）。前年度との比較は会計ごとの総額だけ。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -7102,6 +7147,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "014532": [
     "budget"
   ],
+  "014541": [
+    "budget"
+  ],
   "014583": [
     "budget"
   ],
@@ -7112,6 +7160,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "015598": [
+    "budget"
+  ],
+  "015644": [
     "budget"
   ],
   "015849": [
@@ -7130,6 +7181,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "016314": [
+    "budget"
+  ],
+  "016471": [
     "budget"
   ],
   "016624": [
