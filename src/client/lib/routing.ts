@@ -647,6 +647,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "014290": "kuriyama",
   "012165": "ashibetsu",
   // ---- 第154巡ここまで ----
+  // 第173巡（2026-12-10・§13-191）
+  "406023": "soeda",
+  "414417": "tara",
+  "465259": "setouchi-kagoshima", // ⚠ 岡山県瀬戸内市 332127 が "setouchi"
+  "433489": "misato-kumamoto", // ⚠ 三郷市 112372 が "misato"。宮城・埼玉の美里町、秋田の美郷町とは別団体
+  // ---- 第173巡ここまで ----
   // 第144巡（2026-12-10・§13-162）
   "012203": "shibetsu", // 北海道士別市。⚠ 標津町 016926 を足すときは "shibetsu-cho"
   "075213": "miharu",
@@ -780,7 +786,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "304018": "shirahama",
   // 第133巡ここまで
   "362051": "yoshinogawa",
-  "332127": "setouchi", // ⚠ 鹿児島県瀬戸内町 465259 とは別団体（瀬戸内町は未収録）
+  "332127": "setouchi", // ⚠ 鹿児島県瀬戸内町 465259 は "setouchi-kagoshima"
   "322067": "yasugi",
   "342084": "fuchu-hiroshima", // ⚠ 東京都府中市 132063 が "fuchu-tokyo"・広島県府中町 343021 が "fuchucho"
   "382108": "iyo",
@@ -972,7 +978,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "413275": "yoshinogari",
   // ---- 第148巡ここまで ----
   // 第127巡（2026-12-03・§13-145）
-  "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本の美里町とは別団体
+  "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本（misato-kumamoto）の美里町とは別団体
   "012238": "nemuro",
   "016926": "nakashibetsu",
   "052141": "nikaho",
