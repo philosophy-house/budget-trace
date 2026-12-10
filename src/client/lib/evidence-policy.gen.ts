@@ -59791,6 +59791,42 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (c) 2024 Misato town. All Rights Reserved.",
     "target": "file"
   },
+  "/sources/shibecha-yosan-setsumei-r8/R8_yosansetumei_siryo.pdf": {
+    "mode": "origin",
+    "href": "https://town.shibecha.hokkaido.jp/gyousei/sesaku_keikaku_kouhyoushiryou/zaisei/yosansetsumei.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き標茶町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/shibecha-yosan-setsumei-r7/R7_yosansetumei_siryo.pdf": {
+    "mode": "origin",
+    "href": "https://town.shibecha.hokkaido.jp/gyousei/sesaku_keikaku_kouhyoushiryou/zaisei/yosansetsumei.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き標茶町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/shibecha-yosan-setsumei-r5/R5_yosansetumei_siryo.pdf": {
+    "mode": "origin",
+    "href": "https://town.shibecha.hokkaido.jp/gyousei/sesaku_keikaku_kouhyoushiryou/zaisei/yosansetsumei.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き標茶町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/shibecha-yosan-setsumei-r4/R4_yosansiryo.pdf": {
+    "mode": "origin",
+    "href": "https://town.shibecha.hokkaido.jp/gyousei/sesaku_keikaku_kouhyoushiryou/zaisei/yosansetsumei.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き標茶町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/shibecha-yosan-setsumei-r3/R3_yosansiryo.pdf": {
+    "mode": "origin",
+    "href": "https://town.shibecha.hokkaido.jp/gyousei/sesaku_keikaku_kouhyoushiryou/zaisei/yosansetsumei.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き標茶町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/shibecha-yosan-setsumei-r2/R2_yosansiryo.pdf": {
+    "mode": "origin",
+    "href": "https://town.shibecha.hokkaido.jp/gyousei/sesaku_keikaku_kouhyoushiryou/zaisei/yosansetsumei.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き標茶町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
   "/sources/takamori-nagano-yosansho-r8/令和8年度　高森町一般会計予算書.pdf": {
     "mode": "origin",
     "href": "https://www.town.nagano-takamori.lg.jp/fs/7/4/3/4/7/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E3%80%80%E9%AB%98%E6%A3%AE%E7%94%BA%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",

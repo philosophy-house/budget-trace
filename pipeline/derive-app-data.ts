@@ -5249,6 +5249,11 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `misato-kumamoto-yosansho-${fy}`, muniCode: "433489", muniName: "美里町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第173巡ここまで ----
+    // 第174巡（§13-192）。標茶町は企画財政課の予算説明資料（R6 は款別表が同じ PDF の款項目別表・R7 の前年度列と食い違うので見送り ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shibecha-yosan-setsumei-${fy}`, muniCode: "016641", muniName: "標茶町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第174巡ここまで ----
     // 第154巡（§13-172）。斜里町は R8・R7 が予算説明書、R6〜R2 が予算の概要。階上町は R8 の予算に関する説明書だけ（R7〜R2 は unrecordable.ts）。
     ...(["r8", "r7"] as const).map((fy) => ({
       srcId: `shari-yosansho-${fy}`, muniCode: "015458", muniName: "斜里町", prefName: "北海道", isPref: false,
