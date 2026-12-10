@@ -603,4 +603,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "423912", name: "佐々町", fy: "R7", evidence: "「令和7年度 施政の概要と予算説明書」（/kiji0035710/3_5710_shiryou1_o2cz8uru.pdf）「令和7年度当初予算は骨格予算であり、義務的経費の経常的経費や継続事業、補助事業を主として編成しています」「令和７年度当初予算額は、骨格予算として編成しており7,463,000千円」（2026-12-10 に pdftotext で照合）", ref: "docs/data-sources.md §13-171" },
   { code: "423912", name: "佐々町", fy: "R3", evidence: "「令和3年度 施政の概要と予算説明書」（/kiji0033472/3_3472_shiryou1_45cb6hil.pdf）「令和３年度当初予算は骨格予算であり、義務的経費の経常的経費や継続事業、補助事業を主として編成しています」（2026-12-10 に pdftotext で照合）", ref: "docs/data-sources.md §13-171" },
   { code: "435147", name: "あさぎり町", fy: "R5", evidence: "「広報あさぎり」令和5年5月号 p.9「４月に町長選挙が行われることから、義務的経費や継続事業を中心とした「骨格予算」として編成しました」（2026-12-10 に pdftotext で照合）。あさぎり町は未収録（予算書がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-171" },
+  // 第162巡（2026-12-10・docs/data-sources.md §13-180）
+  { code: "373249", name: "小豆島町", fy: "R4", evidence: "「令和4年度予算の概要」（/material/files/group/6/R04yosangaiyo.pdf）見出し「令和４年度一般会計当初予算 100億3，800万円を骨格予算で編成」・本文「今年度の当初予算は、４月に町長選挙および町議会議員選挙が控えていたことから、骨格予算（※）として編成しています。」（2026-12-10 に偵察が発行元から取得して pdftotext で照合）。小豆島町の R4 は未収録（前年度列が前々年度の値・unrecordable.ts）", ref: "docs/data-sources.md §13-180" },
 ];
