@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1250,
+  "budgetCount": 1257,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8220,
-  "fileCount": 10941,
-  "archivedCount": 5318,
+  "sourceCount": 8249,
+  "fileCount": 10970,
+  "archivedCount": 5319,
   "licenseOpen": 162,
-  "licensePermission": 7961,
+  "licensePermission": 7990,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4883,6 +4883,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "美郷町",
+      "code": "324485",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "吉賀町",
+      "code": "325058",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "玉野市",
       "code": "332046",
       "years": 6,
@@ -5429,6 +5441,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "筑北村",
+      "code": "204528",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "垂井町",
       "code": "213616",
       "years": 5,
@@ -5555,6 +5573,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（5年度）"
     },
     {
+      "name": "千早赤阪村",
+      "code": "273830",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "姫路市",
       "code": "282014",
       "years": 5,
@@ -5599,6 +5623,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "北栄町",
       "code": "313726",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "飯南町",
+      "code": "323861",
       "years": 5,
       "range": "R4〜R8（5年度）"
     },
