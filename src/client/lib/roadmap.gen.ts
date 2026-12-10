@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1255,
+  "budgetCount": 1260,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8225,
-  "fileCount": 10946,
-  "archivedCount": 5311,
+  "sourceCount": 8257,
+  "fileCount": 10978,
+  "archivedCount": 5319,
   "licenseOpen": 162,
-  "licensePermission": 7966,
+  "licensePermission": 7998,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3419,6 +3419,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "安芸太田町",
+      "code": "343684",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "北広島町",
       "code": "343692",
       "years": 7,
@@ -3577,6 +3583,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "香南市",
       "code": "392111",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "中土佐町",
+      "code": "394017",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4913,6 +4925,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R7（6年度）"
     },
     {
+      "name": "奈義町",
+      "code": "336238",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
+      "name": "久米南町",
+      "code": "336637",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "呉市",
       "code": "342025",
       "years": 6,
@@ -4945,6 +4969,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "鳴門市",
       "code": "362026",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "勝浦町",
+      "code": "363014",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },

@@ -8459,6 +8459,75 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-201",
   },
   // ---- 第183巡ここまで ----
+  // ---- 第193巡（§13-211）----
+  {
+    // 久米南町（336637）R2。R8〜R3 は当初予算資料の総括表で収録済み。R2 の当初予算資料（r2yosanshiryo.pdf）は複合機のスキャン画像でテキスト層が無い。
+    code: "336637", name: "久米南町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の当初予算資料はスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.town.kumenan.lg.jp/administration/gyouzaisei/gyouzaisei/yosan.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-211",
+  },
+  {
+    // 奈義町（336238）R6。掲載ページ「予算書の公表」の「令和6年度当初予算書」のリンクが r07ippan.pdf（R7 と同じファイル）を指す。
+    //   2024年の掲載ページにあった r06ippan.pdf は現行サイトで 404・Wayback に保存が無い。R6 として R7 のファイルを登録すると R7 の数字が静かに入る。
+    code: "336238", name: "奈義町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["no-material"],
+    reason: "この年度の予算書のリンクが別の年度（令和7年度）のファイルを指していて、この年度の予算書はウェブ上で見つからない。",
+    url: "https://www.town.nagi.okayama.jp/gyousei/chousei/gyouzaisei/yosansyo.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-211",
+  },
+  {
+    // 勝浦町（徳島・363014）R2。R8〜R3 は予算書の総括で収録済み（R4・R3 は Wayback の写し）。財政カテゴリの一覧（Wayback 2021-12・WARP 2020-09）に
+    //   R2 の当初予算の記事が無く、「令和２年度一般会計補正予算について」だけ。CDX にも当初予算書の PDF が無い。
+    code: "363014", name: "勝浦町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算書が町のウェブサイトに掲載されていない（過去の写しにも補正予算の記事しか無い）。",
+    url: "https://www.town.katsuura.lg.jp/category/bunya/gyoseimachizukuri/zaisei/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-211",
+  },
+  {
+    // 神山町（363421）。財務状況（/docs/2025071500011/）の当初予算は広報用の1枚図「令和○年度の予算が決まりました」だけ（R8〜R2・R4 はスキャン）。
+    //   歳入は9区分・歳出は8款と「その他」（議会費・商工費・災害復旧費・諸支出金・予備費を合算）で、前年度の列が無い。予算書・予算説明書はウェブに無い。
+    code: "363421", name: "神山町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "公開されている当初予算は広報用の1枚の図だけで、いくつかの款が「その他」にまとめられ、前年度の額の列が無い。予算書は掲載されていない。",
+    url: "https://www.town.kamiyama.lg.jp/docs/2025071500011/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-211",
+  },
+  {
+    // 美波町（363871）。「美波町のわかりやすい予算書」（R8〜H29。中身を開いたのは R8〜H31）は歳出が款別の当年度額だけ、歳入は8区分の集約で、前年度の列が無い。予算書本体（約218ページ）はウェブに無い。
+    code: "363871", name: "美波町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "公開されているのは「わかりやすい予算書」だけで、前年度の額の列が無く、歳入も款別でない。予算書は掲載されていない。",
+    url: "https://www.town.minami.lg.jp/chosei/zaisei/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-211",
+  },
+  {
+    // 越知町（394033）。予算書・予算の概要の掲載が無い。広報おち4月号は歳入が財源別・歳出が性質別の円グラフ、議会だより5月号は款別の円グラフ（万円・当年度だけ・災害復旧費を合算。R7・R8 は会計の総額だけ）。
+    code: "394033", name: "越知町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報と議会だよりの予算記事には、款ごとの前年度の額が無い。",
+    url: "https://www.town.ochi.kochi.jp/soumu/564",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-211",
+  },
+  {
+    // 日高村（394106）。「村の財政」は財政状況資料集（決算）と財務書類だけ（WARP 2017・2020・2023 も同じ）。広報ひだか5月号の予算記事は歳出が当年度だけ（万円）・歳入は財源別。
+    code: "394106", name: "日高村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報の予算記事は款ごとの前年度の額が無く、歳入も款別でない。",
+    url: "https://www.vill.hidaka.kochi.jp/kurashi/category_page.cgi?CATEGORY_ID=6",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-211",
+  },
+  {
+    // 津野町（394114）。予算書・予算の概要がサイト（WordPress の全メディア・固定ページ・投稿）に無い。当初予算は議会だより5月号の円グラフ（万円・款別の前年度額なし）だけ。R4〜R2 の号はスキャン。R7 は骨格予算（skeleton-budgets.ts）。
+    code: "394114", name: "津野町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。議会だよりの予算特集は円グラフで、款ごとの前年度の額が無い。",
+    url: "https://town.kochi-tsuno.lg.jp/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-211",
+  },
+  // ---- 第193巡ここまで ----
   // ---- 第192巡（2026-12-11・docs/data-sources.md §13-210） ----
   {
     // 明日香村（294021）。款別の歳入歳出と前年度当初の比較は年度ページ（/gyosei_ippan_zaisei_ichiran_NNyosan.html）本文の HTML の表だけで、
