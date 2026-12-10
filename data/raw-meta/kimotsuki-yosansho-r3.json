@@ -1,0 +1,12 @@
+{
+  "sourceId": "kimotsuki-yosansho-r3",
+  "files": [
+    {
+      "filename": "r3_ippan.pdf",
+      "sha256": "daf1af0a8f8605905f67b7d3259fb9579c7fa642ff87e56edcbc6ed65f799617",
+      "bytes": 1296013,
+      "fetchedAt": "2026-12-10T10:28:44.308Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20210913/20210912221541id_/https://kimotsuki-town.jp/material/files/group/5/r3_ippan.pdf"
+    }
+  ]
+}

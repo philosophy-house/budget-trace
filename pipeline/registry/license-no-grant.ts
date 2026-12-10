@@ -262,4 +262,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第150巡（2026-12-10・docs/data-sources.md §13-168）: 森町（北海道）は現行サイトに著作権・利用条件・リンクの条項が無くフッターだけ。
   //   オープンデータのページが参照する旧「このサイトの利用について」（CC BY 4.0）は撤去済み（現行 404）で、一覧に予算・財政のデータは無い ⇒ 要許可へ倒す
   { who: "森町（北海道）", license: "Copyright (c) 2025 Mori town. All Rights Reserved." },
+  // 第153巡（2026-12-10・docs/data-sources.md §13-171）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  //   （波佐見町は「ホームページについて」「プライバシーポリシー」のリンク先が 404）
+  { who: "波佐見町", license: "©2025 Hasami Town" },
+  { who: "佐々町", license: "Copyright(C)2018 town saza. All rights reserved." },
+  { who: "大木町（福岡県）", license: "Copyright (c)2020 Oki Town.All Rights Reserved." },
+  { who: "川西町（山形県）", license: "Copyright (c) Town of Kawanishi All rights reserved" },
+  { who: "南会津町", license: "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved." },
 ];

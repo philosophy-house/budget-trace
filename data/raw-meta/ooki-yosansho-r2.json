@@ -1,0 +1,12 @@
+{
+  "sourceId": "ooki-yosansho-r2",
+  "files": [
+    {
+      "filename": "2tousyo.pdf",
+      "sha256": "4db46c7d21f94f003f68f4966d5540b3744f8ae7ef49bb2023663a58e4bca5bf",
+      "bytes": 1682396,
+      "fetchedAt": "2026-12-10T10:25:49.137Z",
+      "fetchedFrom": "https://www.town.ooki.lg.jp/material/files/group/4/2tousyo.pdf"
+    }
+  ]
+}

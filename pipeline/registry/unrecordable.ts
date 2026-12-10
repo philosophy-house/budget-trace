@@ -5854,4 +5854,45 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-168",
   },
   // ---- 第150巡ここまで ----
+  // ==== 第153巡（2026-12-10・docs §13-171）====
+  {
+    // 玖珠町（444626）。財政のページ（/choseijoho/machinoseisaku/3/index.html）は財政状況資料集・健全化判断比率・行財政改革・財務書類・決算等の公表だけ。
+    //   款別に近いのは「広報くす」4月号の当初予算特集（R8〜R4）だが、歳入は6区分、歳出は14費目の額（万円）と伸び率％だけ。R2・R3 の広報は年別一覧に無く未確認。
+    code: "444626", name: "玖珠町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町は予算書・予算の概要をウェブに掲載していない。広報紙の当初予算特集は、歳入を町税・地方交付税・国県支出金・繰入金・町債・その他の6区分にまとめ、歳出も前年度の額でなく伸び率だけを載せており、款別に前年度当初額と比較できる表が無い。",
+    url: "https://www.town.kusu.oita.jp/choseijoho/machinoseisaku/3/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-171",
+  },
+  {
+    // あさぎり町（435147）。予算の分類（list00253）は財政状況資料集へ自動転送され、サイト内検索（当初予算・予算書・予算の概要）でも予算書・款別表は0件。
+    //   予算書・当初予算性質分類別比較表は議会に配っただけ（R7年度第8回会議の会議録 p.106〜107）。広報5月号はグラフと会計別の合計だけ。
+    //   R3・R2 は広報の特集を確かめていないので記録に入れない（玖珠町と同じ扱い）。
+    //   過去の掲載: Wayback の CDX（PDF 2,000件で打ち切り・ファイル名は無意味な文字列）に予算の語を含む名前は無い。WARP は未確認（2026-12-10）。
+    code: "435147", name: "あさぎり町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["no-material"],
+    reason: "町は当初予算書と款別の前年度比較の資料をウェブに掲載していない。広報紙の当初予算特集は款別がグラフだけで、前年度との比較は会計ごとの合計しか無い。",
+    url: "https://www.town.asagiri.lg.jp/list00253.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-171",
+  },
+  {
+    // 山辺町（063011）。「予算・決算」の分類（/life/5/35/125/）は掲載0件。財政状況のページは健全化判断比率・財政状況資料集・財務書類だけ。
+    //   款別は「広報やまのべ」4月15日号（R8〜R3）の歳出14款の額（万円）と前年度比％だけで、歳入は円グラフと本文にまとめられている。R2 号は性質別だけ。
+    //   過去の掲載: Wayback の「予算・決算」分類の 2022-03-02 の捕捉は取得がタイムアウト、CDX もタイムアウト。WARP は未確認（2026-12-10）。
+    code: "063011", name: "山辺町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の当初予算の記事は、歳出の款別に前年度の金額が無く（前年度比の割合だけ）、歳入は複数の款がまとめられ、金額は万円単位に丸められている。",
+    url: "https://www.town.yamanobe.yamagata.jp/life/5/35/125/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-171",
+  },
+  {
+    // 佐々町（423912）R7。R8・R6〜R2 は予算書の総括で収録済み。R7（kiji0035711）は Microsoft Print To PDF 製で本文がすべてアウトライン（Tj/TJ 0・pdffonts 0件）。
+    //   Wayback の写し（20251217125820）は 5,242,880 バイトで途中で切れている。
+    code: "423912", name: "佐々町", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算書は文字が図形として描かれていて、文字として読み取れない。",
+    url: "https://www.sazacho-nagasaki.jp/list01328.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-171",
+  },
+  // ---- 第153巡ここまで ----
 ];
