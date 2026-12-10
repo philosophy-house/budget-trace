@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1127,
+  "budgetCount": 1133,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7583,
-  "fileCount": 10300,
-  "archivedCount": 5284,
+  "sourceCount": 7606,
+  "fileCount": 10323,
+  "archivedCount": 5285,
   "licenseOpen": 162,
-  "licensePermission": 7324,
+  "licensePermission": 7347,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1519,6 +1519,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "川島町",
       "code": "113468",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "長瀞町",
+      "code": "113638",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -5489,10 +5495,22 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "豊丘村",
+      "code": "204161",
+      "years": 4,
+      "range": "R2〜R5（4年度）"
+    },
+    {
       "name": "藤枝市",
       "code": "222143",
       "years": 4,
       "range": "H30〜R8（4年度）"
+    },
+    {
+      "name": "河津町",
+      "code": "223026",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
     },
     {
       "name": "豊橋市",
@@ -5783,8 +5801,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "睦沢町",
+      "code": "124222",
+      "years": 3,
+      "range": "R4〜R8（3年度）"
+    },
+    {
       "name": "座間市",
       "code": "142166",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "真鶴町",
+      "code": "143839",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },
@@ -6159,6 +6189,12 @@ export const ROADMAP_PROGRESS = {
       "code": "203211",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "高山村",
+      "code": "205435",
+      "years": 2,
+      "range": "R6〜R7（2年度）"
     },
     {
       "name": "沼津市",

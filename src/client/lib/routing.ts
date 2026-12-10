@@ -661,6 +661,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "465259": "setouchi-kagoshima", // ⚠ 岡山県瀬戸内市 332127 が "setouchi"
   "433489": "misato-kumamoto", // ⚠ 三郷市 112372 が "misato"。宮城・埼玉の美里町、秋田の美郷町とは別団体
   // ---- 第173巡ここまで ----
+  // 第181巡（2026-12-10・§13-199）
+  "223026": "kawazu",
+  "113638": "nagatoro",
+  "124222": "mutsuzawa",
+  "143839": "manazuru",
+  "204161": "toyooka-nagano", // ⚠ 兵庫県豊岡市 282090 が "toyooka"
+  "205435": "takayama-nagano", // ⚠ 岐阜県高山市 212032 が "takayama"。群馬県高山村 104281 は未収録
+  // ---- 第181巡ここまで ----
   // 第144巡（2026-12-10・§13-162）
   "012203": "shibetsu", // 北海道士別市。⚠ 標津町 016926 を足すときは "shibetsu-cho"
   "075213": "miharu",
