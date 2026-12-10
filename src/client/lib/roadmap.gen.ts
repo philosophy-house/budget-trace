@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1044,
+  "budgetCount": 1050,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7157,
-  "fileCount": 9867,
-  "archivedCount": 5254,
+  "sourceCount": 7188,
+  "fileCount": 9898,
+  "archivedCount": 5256,
   "licenseOpen": 155,
-  "licensePermission": 6905,
+  "licensePermission": 6936,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4331,6 +4331,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "小豆島町",
+      "code": "373249",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "今治市",
       "code": "382027",
       "years": 6,
@@ -4375,6 +4381,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "志免町",
       "code": "403431",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "桂川町",
+      "code": "404217",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -4483,6 +4495,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "西之表市",
       "code": "462136",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "垂水市",
+      "code": "462144",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -4865,6 +4883,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（5年度）"
     },
     {
+      "name": "芦屋町",
+      "code": "403814",
+      "years": 5,
+      "range": "R3〜R7（5年度）"
+    },
+    {
       "name": "広川町",
       "code": "405442",
       "years": 5,
@@ -4887,6 +4911,12 @@ export const ROADMAP_PROGRESS = {
       "code": "422118",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "川棚町",
+      "code": "423220",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
     },
     {
       "name": "水俣市",
@@ -5529,6 +5559,12 @@ export const ROADMAP_PROGRESS = {
       "code": "392031",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "土佐清水市",
+      "code": "392090",
+      "years": 3,
+      "range": "R5〜R7（3年度）"
     },
     {
       "name": "四万十市",
