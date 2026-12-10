@@ -5191,6 +5191,32 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第146巡（§13-164）。一般会計当初予算。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `toba-yosan-gaiyou-${fy}`, muniCode: "242110", muniName: "鳥羽市", prefName: "三重県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `owase-yosansho-${fy}`, muniCode: "242098", muniName: "尾鷲市", prefName: "三重県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kawagoe-mie-yosan-gaiyou-${fy}`, muniCode: "243442", muniName: "川越町", prefName: "三重県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `miyazu-yosan-${fy}`, muniCode: "262056", muniName: "宮津市", prefName: "京都府", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `mikata-kami-yosangaiyou-${fy}`, muniCode: "285854", muniName: "香美町", prefName: "兵庫県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `katsuragi-wakayama-yosansho-${fy}`, muniCode: "303411", muniName: "かつらぎ町", prefName: "和歌山県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kamitonda-yosansho-${fy}`, muniCode: "304042", muniName: "上富田町", prefName: "和歌山県", isPref: false,
+    })),
+    // 忠岡町は予算書の総括（R8〜R5 の4年度。R4 以前は現行サイトに無い）
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `tadaoka-yosansho-${fy}`, muniCode: "273414", muniName: "忠岡町", prefName: "大阪府", isPref: false,
+    })),
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,
