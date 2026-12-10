@@ -1,0 +1,424 @@
+{
+  "docType": "budget-book",
+  "sourceId": "higashisonogi-gaiyou-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T13:35:08.692Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 6576800,
+  "expenditureTotal": 6576800,
+  "prevRevenueTotal": 7240000,
+  "prevExpenditureTotal": 7240000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 938196,
+      "prevAmount": 915761,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 70252,
+      "prevAmount": 67398,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 410,
+      "prevAmount": 445,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 2540,
+      "prevAmount": 2920,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 7700,
+      "prevAmount": 2185,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 11000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 199000,
+      "prevAmount": 198000,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 6500,
+      "prevAmount": 7100,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 6600,
+      "prevAmount": 3740,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "国有提供施設等所在市町村助成交付金",
+      "amount": 1410,
+      "prevAmount": 1400,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方特例交付金",
+      "amount": 4150,
+      "prevAmount": 30378,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "地方交付税",
+      "amount": 2120000,
+      "prevAmount": 2020000,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 783,
+      "prevAmount": 990,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "分担金及び負担金",
+      "amount": 4986,
+      "prevAmount": 7594,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "使用料及び手数料",
+      "amount": 58085,
+      "prevAmount": 56669,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "国庫支出金",
+      "amount": 759765,
+      "prevAmount": 974711,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "県支出金",
+      "amount": 490933,
+      "prevAmount": 465883,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "財産収入",
+      "amount": 15083,
+      "prevAmount": 14366,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "寄附金",
+      "amount": 400052,
+      "prevAmount": 400132,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰入金",
+      "amount": 512160,
+      "prevAmount": 445705,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "繰越金",
+      "amount": 44000,
+      "prevAmount": 34000,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "諸収入",
+      "amount": 246395,
+      "prevAmount": 230023,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 23,
+      "kanName": "町債",
+      "amount": 676800,
+      "prevAmount": 1350600,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 6
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 67687,
+      "prevAmount": 65618,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1577404,
+      "prevAmount": 1178143,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1748475,
+      "prevAmount": 1679652,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 431151,
+      "prevAmount": 396886,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 10,
+      "prevAmount": 10,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 312482,
+      "prevAmount": 387565,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 101274,
+      "prevAmount": 196036,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 885681,
+      "prevAmount": 1853552,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 250211,
+      "prevAmount": 310593,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 753095,
+      "prevAmount": 726128,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 3757,
+      "prevAmount": 3760,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 435846,
+      "prevAmount": 431503,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 9726,
+      "prevAmount": 10553,
+      "locator": {
+        "file": "R7-ippanyosangaiyo_gikaisyusei.pdf",
+        "page": 13
+      }
+    }
+  ]
+}

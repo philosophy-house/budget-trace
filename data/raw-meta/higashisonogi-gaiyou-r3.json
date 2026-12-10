@@ -1,0 +1,12 @@
+{
+  "sourceId": "higashisonogi-gaiyou-r3",
+  "files": [
+    {
+      "filename": "gaiyousho.pdf",
+      "sha256": "995c63f33d217c1510c6a165d2f3daf69432296456bed599f5d2b6193bfc2a18",
+      "bytes": 1588636,
+      "fetchedAt": "2026-12-10T13:35:11.304Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20240306/20240306150256id_/https://www.town.higashisonogi.lg.jp/material/files/group/32/gaiyousho.pdf"
+    }
+  ]
+}
