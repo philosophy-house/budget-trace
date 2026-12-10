@@ -71,6 +71,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "104213": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "款別の表は公表されているが、歳入と歳出の合計が表の先頭の「予算総額」1行にまとめてあり、こちらの抽出処理が対応していない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "104493": {
     "budget": [
       {
@@ -86,6 +95,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "予算書がウェブに掲載されておらず（役場などでの閲覧のみ）、ウェブにある款別は万円単位の円グラフで前年度の額が無い。",
         "checkedOn": "2026-11-12"
+      }
+    ]
+  },
+  "105210": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度",
+        "reason": "この年度の予算の概要は款別の表のページが画像で、機械で読める文字が入っていない。予算書はウェブに掲載されていない。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -1058,6 +1076,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度",
         "reason": "公開されているのは269ページの予算説明書のみで、款別の概況表が無い。",
         "checkedOn": "2026-07-14"
+      }
+    ]
+  },
+  "193682": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "町が公表している当初予算の資料は広報と議会だよりの記事だけで、款ごとの前年度額が無く、広報の歳入は款別になっていない。予算書・予算の概要は掲載されていない。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -4177,6 +4204,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "094111": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "この年度は款を行に並べた歳出の表が公表されておらず、歳出の款別の値は款を列に並べた節別の内訳表にしか無い。令和3・2年度はその表の文字も化けている。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "072044": {
     "budget": [
       {
@@ -4486,6 +4522,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "102083": [
     "budget"
   ],
+  "104213": [
+    "budget"
+  ],
   "104647": [
     "budget"
   ],
@@ -4529,6 +4568,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "192147": [
+    "budget"
+  ],
+  "193682": [
     "budget"
   ],
   "212113": [

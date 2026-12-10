@@ -235,4 +235,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "御船町", license: "Copyrights(c)2017 MifuneTown All Rights Reserved" },
   // 御嵩町（2026-12-03・docs/data-sources.md §13-154）: 権利の所在だけで許諾の述語が無い（日野町・陸前高田と同じ型）
   { who: "御嵩町", license: "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。" },
+  // 第151巡（2026-12-10・docs/data-sources.md §13-169）: 聖籠町・多古町・板倉町（群馬県）は著作権・利用条件の条項がサイトに無く、フッターだけ
+  //   （多古町のオープンデータ利用規約は「オープンデータ」ページの掲載データに、板倉町のは県の統計サイトに範囲を限っている）
+  { who: "聖籠町", license: "Copyright © 2025 SEIRO TOWN. All Rights Reserved." },
+  { who: "多古町", license: "Copyright © 2018 TAKO Town. All Rights Reserved." },
+  { who: "板倉町（群馬県）", license: "Copyright © Itakura town All Rights Reserved." },
 ];
