@@ -330,6 +330,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
   //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
   { who: "芦別市", license: "Copyright © Ashibetsu City 2018 All Rights Reserved." },
+  // 第170巡（2026-12-10・docs/data-sources.md §13-188）: 著作権・利用条件・リンクのページがサイトに無く、フッターだけ
+  { who: "河内町（茨城）", license: "©KAWACHI TOWN." },
+  { who: "五霞町", license: "© GOKA TOWN." },
   // 第173巡（2026-12-10・docs/data-sources.md §13-191）: 添田町は「許可を得なければならない」型で、許諾の語彙（を得て…必要・を得ず…禁止）に当たらず unverified に落ちる
   { who: "添田町", license: "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。" },
   //   太良町はサイトポリシーが「このサイトポリシーにしたがってご利用いただくことを条件として」と言うだけで、複製・転載を認める述語も禁じる語も無い（リンクの規定だけ）
