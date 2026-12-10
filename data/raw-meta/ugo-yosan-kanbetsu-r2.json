@@ -1,0 +1,19 @@
+{
+  "sourceId": "ugo-yosan-kanbetsu-r2",
+  "files": [
+    {
+      "filename": "R2歳入予算額の前年度対比.pdf",
+      "sha256": "b6c88c72d3148fd446b63c07089893c611453caa89e4fd70e167d46644857fc9",
+      "bytes": 62924,
+      "fetchedAt": "2026-12-10T11:46:23.506Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/R2/R2%E6%AD%B3%E5%85%A5%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf"
+    },
+    {
+      "filename": "R2歳出（目的別）予算額の前年度対比.pdf",
+      "sha256": "14dd4c34e1043ccac3b0790010f5207c0865fdab039edb51d0a54a0d83d1661a",
+      "bytes": 53321,
+      "fetchedAt": "2026-12-10T11:46:23.872Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/%E4%BA%88%E7%AE%97/R2/R2%E6%AD%B3%E5%87%BA%EF%BC%88%E7%9B%AE%E7%9A%84%E5%88%A5%EF%BC%89%E4%BA%88%E7%AE%97%E9%A1%8D%E3%81%AE%E5%89%8D%E5%B9%B4%E5%BA%A6%E5%AF%BE%E6%AF%94.pdf"
+    }
+  ]
+}
