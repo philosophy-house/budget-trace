@@ -1,0 +1,12 @@
+{
+  "sourceId": "shirako-yosansho-r2",
+  "files": [
+    {
+      "filename": "2yosan.pdf",
+      "sha256": "60b0802ed49a36d5ec6358879384ebdac10b48c1b03db30f9910facd560434a5",
+      "bytes": 2000148,
+      "fetchedAt": "2026-12-10T11:45:22.708Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20200504/20200506213109id_/https://www.town.shirako.lg.jp/cmsfiles/contents/0000000/788/2yosan.pdf"
+    }
+  ]
+}
