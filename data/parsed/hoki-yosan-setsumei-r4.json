@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "hoki-yosan-setsumei-r4",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T12:47:39.679Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R4",
+  "account": "一般会計",
+  "revenueTotal": 7300000,
+  "expenditureTotal": 7300000,
+  "prevRevenueTotal": 7418000,
+  "prevExpenditureTotal": 7418000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1297527,
+      "prevAmount": 1253255,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 83113,
+      "prevAmount": 70334,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 1057,
+      "prevAmount": 1258,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 6827,
+      "prevAmount": 4571,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 6640,
+      "prevAmount": 4539,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 11051,
+      "prevAmount": 4729,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 234559,
+      "prevAmount": 239893,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 22402,
+      "prevAmount": 22402,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "自動車税環境性能割交付金",
+      "amount": 6381,
+      "prevAmount": 4757,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "国有提供施設等所在市町村助成交付金",
+      "amount": 1279,
+      "prevAmount": 1299,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方特例交付金",
+      "amount": 6948,
+      "prevAmount": 29845,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "地方交付税",
+      "amount": 3650100,
+      "prevAmount": 3456123,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1120,
+      "prevAmount": 1216,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "分担金及び負担金",
+      "amount": 64032,
+      "prevAmount": 66260,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "使用料及び手数料",
+      "amount": 37316,
+      "prevAmount": 53411,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "国庫支出金",
+      "amount": 532409,
+      "prevAmount": 615526,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "県支出金",
+      "amount": 592407,
+      "prevAmount": 552043,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "財産収入",
+      "amount": 55753,
+      "prevAmount": 48328,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "寄附金",
+      "amount": 20010,
+      "prevAmount": 22010,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰入金",
+      "amount": 23675,
+      "prevAmount": 140397,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "繰越金",
+      "amount": 10,
+      "prevAmount": 10,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "諸収入",
+      "amount": 75384,
+      "prevAmount": 70594,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 23,
+      "kanName": "町債",
+      "amount": 570000,
+      "prevAmount": 755200,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 90777,
+      "prevAmount": 90832,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1027648,
+      "prevAmount": 1207350,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 2382144,
+      "prevAmount": 2138999,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 570935,
+      "prevAmount": 750693,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 704069,
+      "prevAmount": 704627,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 85836,
+      "prevAmount": 64554,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 509361,
+      "prevAmount": 429602,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 236220,
+      "prevAmount": 232030,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 624772,
+      "prevAmount": 765467,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 12000,
+      "prevAmount": 12000,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 1013200,
+      "prevAmount": 983592,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "予備費",
+      "amount": 43038,
+      "prevAmount": 38254,
+      "locator": {
+        "file": "yu-suan-shuo-ming-zi-liao-r4.pdf",
+        "page": 12
+      }
+    }
+  ]
+}
