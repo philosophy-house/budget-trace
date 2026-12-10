@@ -5290,6 +5290,41 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `misato-kumamoto-yosansho-${fy}`, muniCode: "433489", muniName: "美里町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第173巡ここまで ----
+    // 第178巡（§13-196）。久万高原町は「当初予算の概要」の款別集計表（R6 は原典で歳入の諸収入が欠落、R3 は前年度空欄の新設款 ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `kumakogen-yosan-gaiyou-${fy}`, muniCode: "383864", muniName: "久万高原町", prefName: "愛媛県", isPref: false,
+    })),
+    // 西原村（熊本）は一般会計予算書の総括（沖縄県西原町 473294 とは別団体）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nishihara-kumamoto-yosansho-${fy}`, muniCode: "434329", muniName: "西原村", prefName: "熊本県", isPref: false,
+    })),
+    // 小竹町は一般会計予算書の総括。R6 は否決後の骨格予算（R4〜R2 は予算書がウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `kotake-yosansho-${fy}`, muniCode: "404012", muniName: "小竹町", prefName: "福岡県", isPref: false,
+    })),
+    // 久米島町は一般会計予算書の総括（R3 以前はウェブに無い）。
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `kumejima-yosansho-${fy}`, muniCode: "473618", muniName: "久米島町", prefName: "沖縄県", isPref: false,
+    })),
+    // 東彼杵町は予算書の総括（R5・R4 は WARP）。R7 は議会修正で予算書が見え消しなので概要（議会修正反映）、R3 は概要だけ（WARP）。R5 は骨格。
+    ...(["r8", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `higashisonogi-yosansho-${fy}`, muniCode: "423211", muniName: "東彼杵町", prefName: "長崎県", isPref: false,
+    })),
+    ...(["r7", "r3"] as const).map((fy) => ({
+      srcId: `higashisonogi-gaiyou-${fy}`, muniCode: "423211", muniName: "東彼杵町", prefName: "長崎県", isPref: false,
+    })),
+    // 中種子町は予算書の総括。R8・R7 だけ（R6〜R2 は WARP の館内限定公開 ⇒ unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `nakatane-yosansho-${fy}`, muniCode: "465011", muniName: "中種子町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 綾町は R7 の一般会計予算資料と R3 の町政だより第50号（WARP）。ほかの年度は款別の予算資料がウェブに無い ⇒ unrecordable.ts。
+    ...(["r7"] as const).map((fy) => ({
+      srcId: `aya-yosan-shiryou-${fy}`, muniCode: "453838", muniName: "綾町", prefName: "宮崎県", isPref: false,
+    })),
+    ...(["r3"] as const).map((fy) => ({
+      srcId: `aya-chouseidayori-${fy}`, muniCode: "453838", muniName: "綾町", prefName: "宮崎県", isPref: false,
+    })),
+    // ---- 第178巡ここまで ----
     // 第177巡（§13-195）。白川町（岐阜）は一般会計予算書の事項別明細書の総括。R6 以前はウェブに無い（unrecordable.ts）。
     ...(["r8", "r7"] as const).map((fy) => ({
       srcId: `shirakawa-gifu-yosansho-${fy}`, muniCode: "215066", muniName: "白川町", prefName: "岐阜県", isPref: false,

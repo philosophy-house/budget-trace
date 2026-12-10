@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1269,
+  "budgetCount": 1276,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8293,
-  "fileCount": 11016,
-  "archivedCount": 5322,
-  "licenseOpen": 162,
-  "licensePermission": 8034,
+  "sourceCount": 8324,
+  "fileCount": 11047,
+  "archivedCount": 5326,
+  "licenseOpen": 164,
+  "licensePermission": 8063,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3935,6 +3935,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "西原村",
+      "code": "434329",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "益城町",
       "code": "434434",
       "years": 7,
@@ -5111,6 +5117,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "東彼杵町",
+      "code": "423211",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "佐々町",
       "code": "423912",
       "years": 6,
@@ -5681,6 +5693,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（5年度）"
     },
     {
+      "name": "久万高原町",
+      "code": "383864",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
+    },
+    {
       "name": "伊方町",
       "code": "384429",
       "years": 5,
@@ -5851,6 +5869,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "南風原町",
       "code": "473502",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "久米島町",
+      "code": "473618",
       "years": 5,
       "range": "R4〜R8（5年度）"
     },
@@ -6243,6 +6267,12 @@ export const ROADMAP_PROGRESS = {
       "code": "403822",
       "years": 4,
       "range": "R3〜R8（4年度）"
+    },
+    {
+      "name": "小竹町",
+      "code": "404012",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
     },
     {
       "name": "川崎町",
@@ -7057,6 +7087,18 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "国富町",
       "code": "453820",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "綾町",
+      "code": "453838",
+      "years": 2,
+      "range": "R3〜R7（2年度）"
+    },
+    {
+      "name": "中種子町",
+      "code": "465011",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },

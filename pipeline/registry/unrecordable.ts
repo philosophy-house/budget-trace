@@ -7515,6 +7515,97 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-191",
   },
   // ---- 第173巡ここまで ----
+  // ==== 第178巡（2026-12-10・docs §13-196）====
+  {
+    // つるぎ町（364681）。町サイトに予算のページが無く、当初予算は広報つるぎ4月号「まちの予算決まる!!」の見開きだけ（R8〜R4。フォントの ToUnicode が無く pdftotext は記号の列）。
+    code: "364681", name: "つるぎ町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["format-mismatch"],
+    reason: "当初予算は広報つるぎ4月号の見開きだけで、歳出は性質別、歳入はいくつかの款をまとめた区分の円グラフ、前年度比は総額だけ。款別に前年度当初額と並べた表はウェブに無い。",
+    url: "https://www.town.tokushima-tsurugi.lg.jp/docs/3553.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  {
+    // つるぎ町 R3・R2。広報の R3 年度ページは 2021年8月号から始まり4月号が無い。R2 は年度ページ自体が無い。財政状況等のページは H17〜H27 で止まっている。
+    code: "364681", name: "つるぎ町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["no-material"],
+    reason: "当初予算を載せた広報の号も、予算書・予算の概要も町のウェブサイトに無い。",
+    url: "https://www.town.tokushima-tsurugi.lg.jp/chosei/zaisei/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  {
+    // 那賀町（363685）。財政状況「予算」のページ（H17〜R8）は広報なかの記事「那賀町当初予算のお知らせ」だけ。既存パーサは「歳入合計」行が無く throw。
+    code: "363685", name: "那賀町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "当初予算の資料は広報なかの記事「那賀町当初予算のお知らせ」だけで、款別の表は予算額と構成比だけで前年度の額が無い（前年度比は総額だけ）。予算書・予算の概要はサイトに無い。",
+    url: "https://www.town.tokushima-naka.lg.jp/gyosei/chosei/gyozaisei/1/2170.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  {
+    // 上毛町（406465）。財政情報のページは財務書類・財政状況資料集・その他だけで、Wayback の 2021-10 版も同じ。広報こうげは R8・R7 の2年度ぶんだけ（R7 4月号はテキスト層なし）。
+    code: "406465", name: "上毛町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要などの当初予算の款別資料が町のウェブサイトに無い。広報こうげ4月号の図解は款別の金額を万円に丸め、前年度は増減額だけで、合計行も無い。",
+    url: "https://www.town.koge.lg.jp/chosei/zaisei/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  {
+    // 久万高原町（383864）R6。歳入の款20 繰越金の次が款22 町債で、款21 諸収入の行が無い（構成率の合計 99.8%・グラフに #REF!）。validate の歳入合計≠歳出合計で error。
+    code: "383864", name: "久万高原町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["format-mismatch"],
+    reason: "当初予算の概要の歳入の表から款21「諸収入」の行が抜けていて、印字された歳入合計（8,762,019千円）が歳出合計（8,901,216千円）と一致しない。",
+    url: "https://www.kumakogen.jp/uploaded/attachment/12065.pdf",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  {
+    // 久万高原町 R3。歳入「法人事業税交付金」の前年度が空欄で、列順 [前年度, 本年度] の表では比較列の 2,000 を前年度に読む（前年度 Σ +2,000・warning 止まり）。
+    code: "383864", name: "久万高原町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["parser-unsupported"],
+    reason: "前年度の列が先に来る表で、新設の款（法人事業税交付金）の前年度が空欄のため、こちらの抽出が前年度の額を正しく読めない。",
+    url: "https://www.kumakogen.jp/uploaded/attachment/8678.pdf",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  {
+    // 小竹町（404012）R4・R3・R2。年度ページ（class_id 863・853・803）には財政事情・健全化判断比率などだけで予算書の記事が無い。Wayback の 2022〜2024 年の年度記事にも無い。WARP は未確認。
+    code: "404012", name: "小竹町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書は町のウェブサイトの財政状況のページに掲載されていない。財政事情の公表の予算額は補正後の額で、前年度の列も無い。",
+    url: "https://town.kotake.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=634",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  {
+    // 久米島町（473618）R3・R2。R3_0.pdf・R2_0.pdf は 404。Wayback の CDX（/docs/ 配下）にも無い。WARP は未確認。
+    code: "473618", name: "久米島町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算書のページは令和4年度以降だけで、この年度の予算書は町のウェブサイトにも Wayback Machine にも無い。",
+    url: "https://www.town.kumejima.okinawa.jp/docs/2025032600026/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  {
+    // 東彼杵町（423211）R2。年度ページ（WARP）は概要だけ。歳入の新設款の前年度が「－」、歳出は表の上の円グラフのラベルが款として拾われる（どちらも Σ で止まる）。
+    code: "423211", name: "東彼杵町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "予算書は掲載されておらず、予算概要の表は新設の款の前年度が「－」で、表の上の円グラフのラベルも同じページにあるため、こちらの抽出が款別の額を正しく読めない。",
+    url: "https://warp.ndl.go.jp/collections/timemap/https://www.town.higashisonogi.lg.jp/gyoseijoho/zaisei/yosan/1431.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  {
+    // 中種子町（465011）R6〜R2。年度ページは古い年度を消していく方式で、R6 は R7 と同じ ippankaikei.pdf に上書きされた。R4〜R2 の r0Ntousyo.pdf は 404。
+    //   Wayback は予算書 PDF を捕捉していない。WARP は捕捉があるが館内限定公開（館外から 403）。R5 はファイル名も分からない。
+    code: "465011", name: "中種子町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書は町のウェブサイトから消えていて、国立国会図書館の保存（WARP）は館内限定公開、Wayback Machine にも無い。広報なかたねの予算特集は万円単位で歳入の款をまとめている。",
+    url: "https://town.nakatane.kagoshima.jp/zaisei/machinojoho/yosan-zaise/yosan-kessan/yosan.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  {
+    // 綾町（453838）R8・R6・R5・R4・R2。財政課のページの予算資料は R7（9578.html・2025-09-04 公開）だけ。WARP の財政課ページの写し（2023-06〜2026-06）にも R7 以外は無い。
+    code: "453838", name: "綾町", dataset: "budget", fiscalYears: ["R8", "R6", "R5", "R4", "R2"],
+    categories: ["no-material"],
+    reason: "財政課のページで款別に前年度当初と比べた予算資料は令和7年度の「一般会計予算資料」と令和3年度の「町政だより」第50号だけで、この年度のものは財政課のページにも、国立国会図書館が保存した財政課のページの写しにも無い。",
+    url: "https://www.town.aya.miyazaki.jp/soshiki/zaiseika/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-196",
+  },
+  // ---- 第178巡ここまで ----
   // ---- 第175巡（§13-193）----
   {
     // 大郷町（044229）。「町の予算・決算」の当初予算は R8〜R1 とも広報おおさと5月号の見開き「大郷町の予算」だけ（款別は横棒グラフの当年度額・万円・
