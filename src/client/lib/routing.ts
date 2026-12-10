@@ -691,6 +691,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "303909": "inami-wakayama", // ⚠ 兵庫県稲美町 283819 が "inami-hyogo"
   "344311": "osakikamijima",
   // ---- 第177巡ここまで ----
+  // 第181巡（2026-12-10・§13-199）
+  "223026": "kawazu",
+  "113638": "nagatoro",
+  "124222": "mutsuzawa",
+  "143839": "manazuru",
+  "204161": "toyooka-nagano", // ⚠ 兵庫県豊岡市 282090 が "toyooka"
+  "205435": "takayama-nagano", // ⚠ 岐阜県高山市 212032 が "takayama"。群馬県高山村 104281 は未収録
+  "124265": "nagara",
+  // ---- 第181巡ここまで ----
   // 第174巡（2026-12-10・§13-192）
   "016641": "shibecha",
   // ---- 第174巡ここまで ----
