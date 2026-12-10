@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "takamori-nagano-gaiyou-r4",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T11:48:51.308Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R4",
+  "account": "一般会計",
+  "revenueTotal": 7140000,
+  "expenditureTotal": 7140000,
+  "prevRevenueTotal": 7050000,
+  "prevExpenditureTotal": 7050000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1353020,
+      "prevAmount": 1317750,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 75656,
+      "prevAmount": 72402,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 700,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 3000,
+      "prevAmount": 3800,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式譲渡所得割交付金",
+      "amount": 2000,
+      "prevAmount": 2600,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 12000,
+      "prevAmount": 6500,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 296000,
+      "prevAmount": 293000,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 9000,
+      "prevAmount": 8500,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "自動車税環境性能割交付金",
+      "amount": 5800,
+      "prevAmount": 5500,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 16300,
+      "prevAmount": 27000,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 2160000,
+      "prevAmount": 2160000,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1100,
+      "prevAmount": 1100,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 117408,
+      "prevAmount": 148885,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 98476,
+      "prevAmount": 101662,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 983593,
+      "prevAmount": 993667,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 376489,
+      "prevAmount": 349891,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 14760,
+      "prevAmount": 13212,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄付金",
+      "amount": 353100,
+      "prevAmount": 330100,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 520000,
+      "prevAmount": 391764,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 340000,
+      "prevAmount": 333350,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 127498,
+      "prevAmount": 108217,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "町債",
+      "amount": 274100,
+      "prevAmount": 380100,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 71531,
+      "prevAmount": 72528,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1163572,
+      "prevAmount": 1172255,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 2394456,
+      "prevAmount": 2345976,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 908745,
+      "prevAmount": 894964,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 3868,
+      "prevAmount": 3856,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 207262,
+      "prevAmount": 250693,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 169874,
+      "prevAmount": 202126,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 769219,
+      "prevAmount": 681080,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 264205,
+      "prevAmount": 243058,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 590419,
+      "prevAmount": 575087,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 555944,
+      "prevAmount": 549377,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 40905,
+      "prevAmount": 59000,
+      "locator": {
+        "file": "R4予算の概要.pdf",
+        "page": 11
+      }
+    }
+  ]
+}
