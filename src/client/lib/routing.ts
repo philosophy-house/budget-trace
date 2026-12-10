@@ -73,6 +73,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "272035": "toyonaka",
   "232114": "toyota",
   "232025": "okazaki",
+  // 第150巡（§13-168）
+  "075019": "ishikawa-fukushima", // ⚠ 石川県のスラグ "ishikawa" と区別
+  "045012": "wakuya",
+  "074217": "aizubange",
+  "024023": "shichinohe",
+  "023612": "fujisaki",
+  "013455": "mori-hokkaido", // ⚠ 静岡県森町 224618 が "mori-shizuoka"
   "424111": "shinkamigoto",
   "422011": "nagasaki",
   "272108": "hirakata",
