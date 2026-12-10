@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "oguni-kumamoto-yosansho-r5",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T13:42:43.292Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R5",
+  "account": "一般会計",
+  "revenueTotal": 5112000,
+  "expenditureTotal": 5112000,
+  "prevRevenueTotal": 5962000,
+  "prevExpenditureTotal": 5962000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 617900,
+      "prevAmount": 616900,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 105441,
+      "prevAmount": 100086,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 500,
+      "prevAmount": 500,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 1000,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1000,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 1500,
+      "prevAmount": 1500,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 138000,
+      "prevAmount": 130000,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 1500,
+      "prevAmount": 1500,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 2510000,
+      "prevAmount": 2440000,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 800,
+      "prevAmount": 800,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 24394,
+      "prevAmount": 25880,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 148836,
+      "prevAmount": 155397,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 470515,
+      "prevAmount": 1089524,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 347114,
+      "prevAmount": 378885,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 3310,
+      "prevAmount": 11352,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 104035,
+      "prevAmount": 80501,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 201737,
+      "prevAmount": 135978,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 50000,
+      "prevAmount": 50000,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 72054,
+      "prevAmount": 77597,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 307364,
+      "prevAmount": 658600,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 63374,
+      "prevAmount": 63368,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1199792,
+      "prevAmount": 1069129,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1152539,
+      "prevAmount": 1201135,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 298066,
+      "prevAmount": 330859,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 310143,
+      "prevAmount": 325281,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 194611,
+      "prevAmount": 192340,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 255733,
+      "prevAmount": 653379,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 200038,
+      "prevAmount": 200915,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 350688,
+      "prevAmount": 351898,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 120651,
+      "prevAmount": 627762,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 601976,
+      "prevAmount": 577564,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "諸支出金",
+      "amount": 359389,
+      "prevAmount": 363370,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "oguni-kumamoto_yosansho_r5.pdf",
+        "page": 12
+      }
+    }
+  ]
+}
