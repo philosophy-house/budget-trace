@@ -1,0 +1,403 @@
+{
+  "docType": "budget-book",
+  "sourceId": "noto-town-yosansho-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T10:24:00.874Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 68150000,
+  "expenditureTotal": 68150000,
+  "prevRevenueTotal": 21820000,
+  "prevExpenditureTotal": 21820000,
+  "prevBasis": "当初",
+  "prevNote": "前年度額は令和6年度の当初予算の額です。令和6年度の当初予算は令和6年能登半島地震への対応のため骨格予算として編成されました（石川県「令和６年度市町普通会計当初予算について」）。令和6年度は、町が公開している予算書の額（213億7,000万円）が議決された当初予算（218億2,000万円）と異なるため収録していません。",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1489105,
+      "prevAmount": 1573388,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 188114,
+      "prevAmount": 199712,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 600,
+      "prevAmount": 500,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 8200,
+      "prevAmount": 7100,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 8900,
+      "prevAmount": 6600,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 37100,
+      "prevAmount": 31000,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 391500,
+      "prevAmount": 378000,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 27400,
+      "prevAmount": 24200,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 4600,
+      "prevAmount": 4600,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 9100000,
+      "prevAmount": 7700000,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1800,
+      "prevAmount": 2200,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 267116,
+      "prevAmount": 80528,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 386631,
+      "prevAmount": 307977,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 26036921,
+      "prevAmount": 3652755,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 8567992,
+      "prevAmount": 2991542,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 27246,
+      "prevAmount": 21525,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 310102,
+      "prevAmount": 183810,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 2025532,
+      "prevAmount": 1582026,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 65440,
+      "prevAmount": 71736,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 19205700,
+      "prevAmount": 3000800,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 111475,
+      "prevAmount": 103497,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 5376187,
+      "prevAmount": 2831116,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 3522300,
+      "prevAmount": 4340624,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 16288702,
+      "prevAmount": 6994535,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 61169,
+      "prevAmount": 28823,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 2621082,
+      "prevAmount": 1316897,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 341867,
+      "prevAmount": 257317,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 2548715,
+      "prevAmount": 870582,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 793055,
+      "prevAmount": 540595,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 1336337,
+      "prevAmount": 828601,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 32430966,
+      "prevAmount": 1535160,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 2618144,
+      "prevAmount": 2072252,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 100000,
+      "prevAmount": 100000,
+      "locator": {
+        "file": "R7.pdf",
+        "page": 16
+      }
+    }
+  ]
+}
