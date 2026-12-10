@@ -5316,6 +5316,30 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `nachikatsuura-yosan-${fy}`, muniCode: "304212", muniName: "那智勝浦町", prefName: "和歌山県", isPref: false,
     })),
     // ---- 第152巡ここまで ----
+    // 第160巡（§13-178）。一般会計当初予算。新温泉町 R5〜R3 は議会修正の見え消しで収録しない。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `minabe-yosansho-${fy}`, muniCode: "303917", muniName: "みなべ町", prefName: "和歌山県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r2"] as const).map((fy) => ({
+      srcId: `shinonsen-yosansho-${fy}`, muniCode: "285862", muniName: "新温泉町", prefName: "兵庫県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `okinoshima-yosangaiyou-${fy}`, muniCode: "325287", muniName: "隠岐の島町", prefName: "島根県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `okuizumo-yosan-gaiyou-${fy}`, muniCode: "323438", muniName: "奥出雲町", prefName: "島根県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `saka-yosan-setsumei-${fy}`, muniCode: "343099", muniName: "坂町", prefName: "広島県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hirao-yosan-gaiyou-${fy}`, muniCode: "353442", muniName: "平生町", prefName: "山口県", isPref: false,
+    })),
+    // 太子町（大阪府）は R7・R5・R4 が附属説明資料、ほかは予算書の総括（srcId が年度で2系統）。
+    ...([["r8", "sokatsu"], ["r7", "fuzoku"], ["r6", "sokatsu"], ["r5", "fuzoku"], ["r4", "fuzoku"], ["r3", "sokatsu"], ["r2", "sokatsu"]] as const).map(([fy, kind]) => ({
+      srcId: `taishi-osaka-yosan-${kind}-${fy}`, muniCode: "273813", muniName: "太子町", prefName: "大阪府", isPref: false,
+    })),
+    // ---- 第160巡ここまで ----
     // ---- 第147巡（§13-165）。一般会計当初予算 ----
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `shimanto-cho-yosan-${fy}`, muniCode: "394122", muniName: "四万十町", prefName: "高知県", isPref: false,
