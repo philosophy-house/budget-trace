@@ -5363,6 +5363,32 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `misato-miyazaki-yosansho-${fy}`, muniCode: "454311", muniName: "美郷町", prefName: "宮崎県", isPref: false,
     })),
     // ---- 第194巡ここまで ----
+    // 第191巡（§13-209）。一般会計当初予算。
+    // 中川村は R8〜R3 の予算書の総括（R2 は予算書なし・概要が万円 ⇒ unrecordable.ts）。R7・R3 は骨格予算。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `nakagawa-nagano-yosansho-${fy}`, muniCode: "203866", muniName: "中川村", prefName: "長野県", isPref: false,
+    })),
+    // 神崎町（千葉）は R8〜R2 の予算書の総括。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kozaki-yosansho-${fy}`, muniCode: "123421", muniName: "神崎町", prefName: "千葉県", isPref: false,
+    })),
+    // 長和町は R8〜R2 の当初予算概要の集計表。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nagawa-yosan-gaiyou-${fy}`, muniCode: "203505", muniName: "長和町", prefName: "長野県", isPref: false,
+    })),
+    // 川根本町は R8〜R5（R8・R7 は歳入が説明資料・歳出が説明書の2ファイル。R4 以前はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `kawanehon-yosansho-${fy}`, muniCode: "224294", muniName: "川根本町", prefName: "静岡県", isPref: false,
+    })),
+    // 朝日村（長野）は R8・R7・R2（R6〜R4 は款別の表なし、R3 は合計行が前年度版のまま ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r2"] as const).map((fy) => ({
+      srcId: `asahi-nagano-yosan-gaiyou-${fy}`, muniCode: "204510", muniName: "朝日村", prefName: "長野県", isPref: false,
+    })),
+    // 小海町は R3 だけ（R7〜R4・R2 はスキャン、R8 は概要なし ⇒ unrecordable.ts）。
+    ...(["r3"] as const).map((fy) => ({
+      srcId: `koumi-yosan-gaiyou-${fy}`, muniCode: "203033", muniName: "小海町", prefName: "長野県", isPref: false,
+    })),
+    // ---- 第191巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
