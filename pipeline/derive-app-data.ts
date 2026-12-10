@@ -5491,6 +5491,20 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `ashiya-fukuoka-yosan-${fy}`, muniCode: "403814", muniName: "芦屋町", prefName: "福岡県", isPref: false,
     })),
     // ---- 第162巡ここまで ----
+    // 第164巡（§13-182）。一般会計当初予算。村田町は予算のあらまし、美瑛町・小野町は予算書の総括。
+    // 美瑛町 R2 は予算書が画像だけ、小野町 R3・R2 はウェブに掲載が無い（unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `murata-miyagi-yosan-aramashi-${fy}`, muniCode: "043222", muniName: "村田町", prefName: "宮城県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `biei-yosansho-${fy}`, muniCode: "014591", muniName: "美瑛町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `ono-fukushima-yosansho-${fy}`, muniCode: "075221", muniName: "小野町", prefName: "福島県", isPref: false,
+    })),
+    // 中泊町は R8 だけ（R7〜R2 はウェブに無い・unrecordable.ts）。
+    { srcId: "nakadomari-yosansho-r8", muniCode: "023876", muniName: "中泊町", prefName: "青森県", isPref: false },
+    // ---- 第164巡ここまで ----
     // 第161巡（§13-179）。一般会計当初予算。早島町は当初予算概要、ほかは予算書の総括。
     // 早島町 R8 は概要が Microsoft Print To PDF のアウトライン化で収録できない（unrecordable.ts）。
     ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
