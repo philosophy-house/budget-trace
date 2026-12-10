@@ -1,0 +1,12 @@
+{
+  "sourceId": "keisen-yosansho-r3",
+  "files": [
+    {
+      "filename": "tousyoR03.pdf",
+      "sha256": "093dc8fe62e17803fe9a9d7122c5ee3f3da551a2f58767c53c52cc358456bcd1",
+      "bytes": 2508090,
+      "fetchedAt": "2026-12-10T11:44:05.487Z",
+      "fetchedFrom": "https://www.town.keisen.fukuoka.jp/pdf/zaisei/tousyoR03.pdf"
+    }
+  ]
+}

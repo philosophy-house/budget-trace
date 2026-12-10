@@ -703,6 +703,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "442101": "kitsuki",
   "402265": "miyawaka",
   "406104": "fukuchi",
+  "462144": "tarumizu",
+  "373249": "shodoshima",
+  "404217": "keisen",
+  "392090": "tosashimizu",
+  "423220": "kawatana",
+  "403814": "ashiya-fukuoka", // ⚠ 兵庫県芦屋市 282065 が "ashiya"
   "423238": "hasami",
   "462136": "nishinoomote",
   "423912": "saza",
