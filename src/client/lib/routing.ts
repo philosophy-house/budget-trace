@@ -113,6 +113,17 @@ const MUNI_SLUGS: Record<string, string> = {
   "284815": "kamigori",
   "353051": "suooshima",
   "304212": "nachikatsuura",
+  // 第167巡（2026-12-10・§13-185）
+  "284467": "kamikawa-hyogo", // ⚠ 埼玉県神川町 113832 が "kamikawa-saitama"
+  "406015": "kawara",
+  "403482": "hisayama",
+  "313904": "hoki",
+  "394289": "kuroshio",
+  "303925": "hidakagawa",
+  "273228": "nose",
+  "313891": "nanbu-tottori", // ⚠ 青森県南部町 024457 が "nanbu-aomori"
+  "384887": "kihoku", // ⚠ 三重県紀北町 245437 とは別団体
+  // ---- 第167巡ここまで ----
   // 第172巡（2026-12-10・§13-190）
   "184837": "ohi",
   "184420": "mihama-fukui", // ⚠ 愛知県美浜町 234460 が "mihama-aichi"・和歌山県美浜町 303810 は未収録
