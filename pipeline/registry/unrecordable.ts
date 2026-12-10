@@ -6534,10 +6534,11 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   },
   {
     // 和水町（433691）R3・R2。R8〜R4 は予算書の総括で収録済み。R3・R2 の年度ページは「当初予算概要説明資料」だけで予算書が無い。
-    //   説明資料の款別表は列が [前年度, 当年度] の逆順で、try-parse では歳出が列を取り違えたまま Σ差0 で通り、歳入は自主・依存財源の組み替えで Σ が合わない。
+    //   説明資料の款別表は列が [前年度, 当年度] の逆順で、try-parse では歳出が列を取り違えたまま Σ差0 で通る（歳出だけなら prevColumnFirst で読める）。
+    //   収録できない理由は歳入のほうで、自主・依存財源の組み替えで Σ が合わない。
     code: "433691", name: "和水町", dataset: "budget", fiscalYears: ["R3", "R2"],
-    categories: ["no-material", "parser-unsupported"],
-    reason: "この年度は予算書が載っておらず、当初予算概要説明資料だけがある。その款別表は前年度と本年度の列の順が逆で、歳入は財源の区分に組み替えてあり、今のパーサでは正しく読めない。",
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度は予算書が載っておらず、当初予算概要説明資料だけがある。その歳入の表は款ごとでなく自主財源・依存財源の区分に組み替えてあり、款別の額と合計が合わない。",
     url: "https://www.town.nagomi.lg.jp/chousei/machizaisei/yosan/",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-186",
   },
