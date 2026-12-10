@@ -307,4 +307,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
   //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
   { who: "芦別市", license: "Copyright © Ashibetsu City 2018 All Rights Reserved." },
+  // 第159巡（2026-12-10・docs/data-sources.md §13-177）: 朝日町（三重県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ。
+  //   オープンデータ規約は「本規約は、掲載データにおいてのみ適用されます。」で、掲載データ6件に予算・財政は無い ⇒ 要許可へ倒す
+  { who: "朝日町（三重県）", license: "Copyright © Asahi Town. All Rights Reserved." },
 ];
