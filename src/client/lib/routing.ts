@@ -1316,6 +1316,10 @@ const MUNI_SLUGS: Record<string, string> = {
   "304042": "kamitonda",
   "285854": "kami-hyogo", // ⚠ 香美市 392120 が "kami-kochi"・加美町 044458 が "kami-miyagi"
   "303411": "katsuragi-cho", // ⚠ 奈良県葛城市 292117 が "katsuragi"
+  // 第180巡（2026-12-10・docs/data-sources.md §13-198）
+  "063649": "mamurogawa",
+  "064033": "iide",
+  "103829": "shimonita",
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }
