@@ -5607,6 +5607,40 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `ashiya-fukuoka-yosan-${fy}`, muniCode: "403814", muniName: "芦屋町", prefName: "福岡県", isPref: false,
     })),
     // ---- 第162巡ここまで ----
+    // 第167巡（§13-185）。一般会計当初予算。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kamikawa-hyogo-yosan-gaiyou-${fy}`, muniCode: "284467", muniName: "神河町", prefName: "兵庫県", isPref: false,
+    })),
+    // 香春町 R2 の歳入は番号なしの廃止款を含む。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kawara-yosansho-${fy}`, muniCode: "406015", muniName: "香春町", prefName: "福岡県", isPref: false,
+    })),
+    // 久山町 R5〜R2 は町サイトでは zip だけ（unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `hisayama-yosansho-${fy}`, muniCode: "403482", muniName: "久山町", prefName: "福岡県", isPref: false,
+    })),
+    // 伯耆町 R6 はテキスト層の無い PDF（unrecordable.ts）。
+    ...(["r8", "r7", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hoki-yosan-setsumei-${fy}`, muniCode: "313904", muniName: "伯耆町", prefName: "鳥取県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `kuroshio-yosansho-${fy}`, muniCode: "394289", muniName: "黒潮町", prefName: "高知県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `hidakagawa-yosansho-${fy}`, muniCode: "303925", muniName: "日高川町", prefName: "和歌山県", isPref: false,
+    })),
+    // 能勢町 R3 は当初予算説明資料（予算書が掲載されていない）。R5・R4・R2 はスキャン画像（unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `nose-yosansho-${fy}`, muniCode: "273228", muniName: "能勢町", prefName: "大阪府", isPref: false,
+    })),
+    { srcId: "nose-yosan-setsumei-r3", muniCode: "273228", muniName: "能勢町", prefName: "大阪府", isPref: false },
+    // 南部町（鳥取県）。青森県南部町 024457・山梨県南部町 193666 とは別団体。
+    { srcId: "nanbu-tottori-yosansho-r6", muniCode: "313891", muniName: "南部町", prefName: "鳥取県", isPref: false },
+    // 鬼北町 R7 は骨格予算（skeleton-budgets.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `kihoku-yosansho-${fy}`, muniCode: "384887", muniName: "鬼北町", prefName: "愛媛県", isPref: false,
+    })),
+    // ---- 第167巡ここまで ----
     // 第161巡（§13-179）。一般会計当初予算。早島町は当初予算概要、ほかは予算書の総括。
     // 早島町 R8 は概要が Microsoft Print To PDF のアウトライン化で収録できない（unrecordable.ts）。
     ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
