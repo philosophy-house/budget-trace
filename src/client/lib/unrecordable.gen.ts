@@ -1353,6 +1353,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "203882": {
+    "budget": [
+      {
+        "fyLabel": "令和7年度・令和6年度・令和5年度",
+        "reason": "この年度の予算書・予算の資料はウェブから削除されていて（議会ページの議案のリンクも切れている）、ウェブアーカイブにも写しが無い。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "204501": {
     "budget": [
       {

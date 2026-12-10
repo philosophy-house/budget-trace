@@ -75503,6 +75503,69 @@ export const SOURCES: SourceEntry[] = [
       stripChars: { revenue: "☆" },
     },
   } satisfies SourceEntry)),
+  // 宮田村（長野県上伊那郡・団体コード 203882 ＝ 総務省 R6.json から実引き）。千円。
+  //   R8: 現行サイト（znote の SPA・本文は API の JSON）の「令和8年度宮田村予算」の一般会計予算書。R4: 旧サイト /ck/2/files/ に残る一般会計予算書（WARP にも写し）。
+  //     どちらも「歳入歳出予算事項別明細書 １ 総括」。R8 は物理 p.10/p.11、R4 は p.8/p.9。歳入は R8 22款・R4 21款（款8 は欠番）、歳出13款（労働費なし）。
+  //     ⚠ `expenditureHeaderExtra` が無いと歳出款1 が「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る。
+  //   R3・R2: 旧サイトの「当初予算の概要」p.2「■一般会計 歳入」・p.3「■一般会計 歳出【目的別】」。歳出の合計ラベルは「合計」。
+  //     ⚠ 右側の「おもな増減内容」欄が款名に混ざる（R3 の歳出款7 が「国定公園化事業など観光振興事業費の減商工費」のまま Σ差0 で通る）⇒ CropX。
+  //       境界は年度で違う（R3 は歳入 412・歳出 419。歳入を 419 にすると「個村税」が残る。R2 は 385・358）。R2 は金額欄だけに切ったうえで dashAsZero。
+  //     R3 は款番号の 6・7 が R4 以降と逆（6 法人事業税交付金・7 地方消費税交付金。原典どおり）。R2 の款9 は「自動車税環境性能割交付金」（原典どおり）。
+  //   前年度列は当初（R2→R3 で全34款一致。R3→R4 は歳出全款一致、⚠ 歳入の県支出金・財産収入だけ 1 千円ずつずれる＝R3 概要 262,216・11,845 と
+  //     R4 予算書の前年度列 262,217・11,844、合計は同じ。R3 の予算書がウェブに無くどちらが正しいか決められない ⇒ 各資料の印字のまま）。
+  //     長野県「市町村の普通会計当初予算の概要」R2〜R6 の宮田村の行（総額）とも一致。県の資料で「骨格又は暫定」の印なし、4本に「骨格」「肉付」0件。
+  //   R8 の前年度列（計 5,685,000）は R7 の資料が無く照合できない（同じ様式の R4 で当初と確認。村のページ「前年比5億1,400万円減」とも一致）。R8 は原案可決（3月定例会の閉会会議録）。
+  //   ⚠ R7・R6・R5 は予算書・議会の議案 PDF とも 404 で Wayback・WARP にも無い ⇒ unrecordable.ts。
+  // ライセンス: 「著作権と免責事項について」（/government-pages/c-copyright-disclaimer・確認日 2026-12-10）は権利の帰属だけで許諾の述語が無く unverified に落ちる
+  //   ⇒ license-no-grant.ts で要許可。オープンデータ（三遠南信オープンデータポータル）の村のデータに予算・決算は0件。
+  //   リンク「原則としてリンクフリーとなります。…ただし、トップページ以外のページへリンク設定などの利用にあたってはページが正常に表示されない場合があります。」⇒ `noDeepLink` は立てない。
+  ...([
+    ["R8", "yosansho", "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/a5ea0aa192e08521cea7952182d8f1cb4efe5897-1775624220148.pdf",
+      "https://www.vill.miyada.nagano.jp/government-pages/c-r08yosansyo"],
+    ["R4", "yosansho", "https://www.vill.miyada.nagano.jp/ck/2/files/%E4%BB%A4%E5%92%8C4%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97.pdf",
+      "https://warp.ndl.go.jp/web/20220808214433/https://www.vill.miyada.nagano.jp/government/pages/root/10480-006/10480-021/R04yosansyo"],
+    ["R3", "gaiyou", "https://www.vill.miyada.nagano.jp/ck/2/files/%E4%BB%A4%E5%92%8C3%E5%B9%B4%E5%BA%A6%E5%AE%AE%E7%94%B0%E6%9D%91%E4%BA%88%E7%AE%97%E6%A6%82%E8%A6%81.pdf",
+      "https://warp.ndl.go.jp/web/20210812130043/https://www.vill.miyada.nagano.jp/government/pages/root/10480-006/10480-021/R03yosangaiyou"],
+    ["R2", "gaiyou", "https://www.vill.miyada.nagano.jp/ck/2/files/459773415e4dd063607df.pdf",
+      "https://warp.ndl.go.jp/web/20210512172455/https://www.vill.miyada.nagano.jp/government/pages/root/10480-006/10480-021/R02yosangaiyou"],
+  ] as const).map(([fy, kind, url, landingPage]) => ({
+    id: `miyada-${kind}-${fy.toLowerCase()}`,
+    title:
+      kind === "yosansho"
+        ? `${eraYear(fy)}年度 宮田村一般会計予算書（歳入歳出予算事項別明細書 総括）`
+        : `${eraYear(fy)}年度 宮田村当初予算の概要（一般会計 歳入・歳出【目的別】）`,
+    publisher: "宮田村",
+    url,
+    landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "宮田村（一般会計・団体コード203882）",
+    license: "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions:
+      kind === "yosansho"
+        ? {
+            revenuePage: fy === "R8" ? 10 : 8,
+            expenditurePage: fy === "R8" ? 11 : 9,
+            revenueHeading: "歳入",
+            expenditureHeading: "歳出",
+            revenueHeaderExtra: "事項別明細書|総括",
+            expenditureHeaderExtra: "特定財源|一般財源|国県支出金",
+            ...(fy === "R4"
+              ? { prevNote: "前年度（令和3年度）の歳入の額のうち、県支出金（2億6,221万7千円）と財産収入（1,184万4千円）は、令和3年度の当初予算の概要に載っている額（県支出金2億6,221万6千円・財産収入1,184万5千円）と1千円ずつ異なります（合計は同じです）。ここでは令和4年度の予算書に載っている額をそのまま示しています。" }
+              : {}),
+          }
+        : {
+            revenuePage: 2,
+            expenditurePage: 3,
+            revenueHeading: "歳入",
+            expenditureHeading: "歳出【目的別】",
+            expenditureTotalLabel: "合計",
+            ...(fy === "R3"
+              ? { revenueCropX: { from: 0, to: 412 }, expenditureCropX: { from: 0, to: 419 } }
+              : { revenueCropX: { from: 0, to: 385 }, expenditureCropX: { from: 0, to: 358 }, dashAsZero: true }),
+          },
+  } satisfies SourceEntry)),
   // ---- 第171巡ここまで ----
 ];
 

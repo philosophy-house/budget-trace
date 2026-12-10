@@ -58836,5 +58836,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.vill.hara.lg.jp/fs/4/6/5/2/0/_/R2_______.pdf",
     "license": "当サイトの内容について、以下の行為を無断で行うことを固く禁じます。▼複製、転載、印刷、配布 ▼放送、翻訳、貸与、販売など",
     "target": "file"
+  },
+  "/sources/miyada-yosansho-r8/a5ea0aa192e08521cea7952182d8f1cb4efe5897-1775624220148.pdf": {
+    "mode": "origin",
+    "href": "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/a5ea0aa192e08521cea7952182d8f1cb4efe5897-1775624220148.pdf",
+    "license": "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。",
+    "target": "file"
+  },
+  "/sources/miyada-yosansho-r4/令和4年度一般会計予算.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.miyada.nagano.jp/ck/2/files/%E4%BB%A4%E5%92%8C4%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97.pdf",
+    "license": "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。",
+    "target": "file"
+  },
+  "/sources/miyada-gaiyou-r3/令和3年度宮田村予算概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.miyada.nagano.jp/ck/2/files/%E4%BB%A4%E5%92%8C3%E5%B9%B4%E5%BA%A6%E5%AE%AE%E7%94%B0%E6%9D%91%E4%BA%88%E7%AE%97%E6%A6%82%E8%A6%81.pdf",
+    "license": "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。",
+    "target": "file"
+  },
+  "/sources/miyada-gaiyou-r2/459773415e4dd063607df.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.miyada.nagano.jp/ck/2/files/459773415e4dd063607df.pdf",
+    "license": "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。",
+    "target": "file"
   }
 };

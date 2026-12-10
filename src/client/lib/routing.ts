@@ -958,6 +958,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "384429": "ikata",
   "345458": "jinsekikogen",
   "203637": "haramura",
+  "203882": "miyada",
   // ---- 第171巡ここまで ----
   // 第127巡（2026-12-03・§13-145）
   "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本の美里町とは別団体

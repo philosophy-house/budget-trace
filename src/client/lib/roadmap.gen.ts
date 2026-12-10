@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1103,
+  "budgetCount": 1104,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7460,
-  "fileCount": 10170,
+  "sourceCount": 7464,
+  "fileCount": 10174,
   "archivedCount": 5274,
   "licenseOpen": 162,
-  "licensePermission": 7201,
+  "licensePermission": 7205,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -5403,6 +5403,12 @@ export const ROADMAP_PROGRESS = {
       "code": "202177",
       "years": 4,
       "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "宮田村",
+      "code": "203882",
+      "years": 4,
+      "range": "R2〜R8（4年度）"
     },
     {
       "name": "藤枝市",
