@@ -5207,6 +5207,23 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `owani-yosan-sankou-${fy}`, muniCode: "023621", muniName: "大鰐町", prefName: "青森県", isPref: false,
     })),
     // ---- 第169巡ここまで ----
+    // 第173巡（§13-191）。添田町は一般会計予算書の事項別明細書の総括（R2 は予算書がウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `soeda-yosansho-${fy}`, muniCode: "406023", muniName: "添田町", prefName: "福岡県", isPref: false,
+    })),
+    // 太良町は当初予算資料（資料1 概要）の歳入構成・歳出構成（目的別）。予算書は全年度スキャン画像。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tara-yosan-gaiyou-${fy}`, muniCode: "414417", muniName: "太良町", prefName: "佐賀県", isPref: false,
+    })),
+    // 瀬戸内町（鹿児島）は財政状況の公表（下半期版）の翌年度当初予算の第６表・第７表（予算書はアウトライン化。R8 は議会修正・R2 はスキャン ⇒ unrecordable.ts）。
+    ...(["r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `setouchicho-zaisei-kohyo-${fy}`, muniCode: "465259", muniName: "瀬戸内町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 美里町（熊本）は一般会計予算書の総括。R6・R5 だけ（R4・R2 はスキャン、R3・R7・R8 は未掲載 ⇒ unrecordable.ts）。
+    ...(["r6", "r5"] as const).map((fy) => ({
+      srcId: `misato-kumamoto-yosansho-${fy}`, muniCode: "433489", muniName: "美里町", prefName: "熊本県", isPref: false,
+    })),
+    // ---- 第173巡ここまで ----
     // 第154巡（§13-172）。斜里町は R8・R7 が予算説明書、R6〜R2 が予算の概要。階上町は R8 の予算に関する説明書だけ（R7〜R2 は unrecordable.ts）。
     ...(["r8", "r7"] as const).map((fy) => ({
       srcId: `shari-yosansho-${fy}`, muniCode: "015458", muniName: "斜里町", prefName: "北海道", isPref: false,
