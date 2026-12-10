@@ -1,0 +1,12 @@
+{
+  "sourceId": "odai-yosansho-r5",
+  "files": [
+    {
+      "filename": "01ippann.pdf",
+      "sha256": "d68c0f0fc7f5230d551473eed407b37d062b8e230c9041326a7085be8d37a19a",
+      "bytes": 2026860,
+      "fetchedAt": "2026-12-10T12:49:05.126Z",
+      "fetchedFrom": "https://www.odaitown.jp/material/files/group/2/01ippann.pdf"
+    }
+  ]
+}
