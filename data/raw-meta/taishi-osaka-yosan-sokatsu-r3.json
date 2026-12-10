@@ -1,0 +1,12 @@
+{
+  "sourceId": "taishi-osaka-yosan-sokatsu-r3",
+  "files": [
+    {
+      "filename": "R03ippan.pdf",
+      "sha256": "32d689831b32a09def5590935dcdf2cb1ae6698fb7ae2ed791150641237529ad",
+      "bytes": 1862122,
+      "fetchedAt": "2026-12-10T11:53:01.097Z",
+      "fetchedFrom": "https://www.town.taishi.osaka.jp/material/files/group/8/R03ippan.pdf"
+    }
+  ]
+}
