@@ -2869,6 +2869,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "406058": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度・令和3年度・令和2年度",
+        "reason": "予算書の総括のページがスキャン画像で、テキスト層が無い（R4 は第1表・第2表の11ページだけ文字があり、R3・R2 は全ページ画像）。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "406210": {
     "budget": [
       {
@@ -3133,6 +3142,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "433683": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "町が公開する一般会計予算（R5〜R1）は款別の当年度の当初額（年度により補正の各号と予算現額の列が付く）だけで、前年度の当初額の列が無い。R6 以降は款別の予算資料がウェブに無く、広報の当初予算特集は歳入をまとめ、歳出は性質別。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "434035": {
     "budget": [
       {
@@ -3148,6 +3166,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和2年度",
         "reason": "この年度の当初予算書は、町のウェブサイトにも、インターネットアーカイブ・国立国会図書館の保存にも見当たらない（町は最新の1年度分だけを掲載している）。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "434825": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度",
+        "reason": "町のサイトに当初予算の予算書・予算の概要が無い。財政事情の公表は会計別の当初額か補正後の予算現額、広報の当初予算特集は万円単位の円グラフで款がまとめられている。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -3269,6 +3296,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "452076": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の「当初予算の概要」はスキャン画像で、テキスト層が無い。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "452092": {
     "budget": [
       {
@@ -3307,6 +3343,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "当初予算書・予算の概要がウェブに掲載されていない。広報の予算の記事は款別の額がグラフの画像だけで、前年度の額が無い。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "454028": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "町のサイトに予算書・予算説明書が無い。公表されているチラシ「当初予算についてお知らせします」は、款の金額が百万円単位の円グラフ（R3 以降の歳出は目的別のまとまり）で、前年度との比較は会計別の総額だけ。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -4712,6 +4757,12 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "432041": [
     "budget"
   ],
+  "433683": [
+    "budget"
+  ],
+  "434825": [
+    "budget"
+  ],
   "442062": [
     "budget"
   ],
@@ -4722,6 +4773,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "454010": [
+    "budget"
+  ],
+  "454028": [
     "budget"
   ],
   "454214": [
