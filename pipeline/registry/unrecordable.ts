@@ -8333,4 +8333,70 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-207",
   },
   // ---- 第189巡ここまで ----
+  // ---- 第184巡（§13-202）----
+  {
+    // 木曽岬町（243035）。町サイトに予算書・予算説明書・当初予算の概要のページが無い（財政の所管ページ /soshiki/8-13-0-0-0_3.html・サイトマップ・Wayback の全 URL 17,993件を確認）。
+    //   広報きそさき5月号の当初予算特集は R8〜R5 が会計別の総額と主要事業だけ、R4 は歳出の款別を万円で示すだけで歳入と前年度額が無く、R3・R2 は歳入の款をまとめた円グラフと性質別の歳出。
+    code: "243035", name: "木曽岬町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・当初予算の概要が掲載されていない。広報紙の当初予算の記事は、款別の前年度の額を載せていない。",
+    url: "https://www.town.kisosaki.lg.jp/soshiki/8-13-0-0-0_3.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-202",
+  },
+  {
+    // 広尾町（016420）。予算（/gyousei/zaisei/yosan/）にあるのは2ページの「予算の概要」（R8・R7・R6）だけで、歳出は款別の当年度額だけ、歳入は自主財源・依存財源の区分で、前年度は総額の1行だけ。
+    //   Wayback に残る R2・R3 の「予算書」という名前のファイルも中身は概要（R2 はスキャン画像）。予算書（事項別明細書）はどの年度にも無い。
+    code: "016420", name: "広尾町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書が掲載されていない。予算の概要は款ごとの前年度の額を載せていない。",
+    url: "https://www.town.hiroo.lg.jp/gyousei/zaisei/yosan/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-202",
+  },
+  {
+    // 松前町（北海道・013315）。予算書は町議会「議案・議決結果」ページの ZIP（全会計まとめ・10〜20MB）の中にしか無い（R8 20260303170833.zip・R7 07_1tei_4-9.zip・
+    //   R6 06_1tei_3-18.zip・R5 05_1tei_1-6.zip・R4 04_1tei_2-7.zip・R3 03_1tei2-7.zip・R2 02_1tei_1-6.zip）。中の一般会計予算書の総括は try-parse で Σ差0（偵察）だが、
+    //   kofu-yosansho は zip の中のエントリを選べない（栗原・箱根と同じ）。財政状況ページの単体 PDF「まちの予算書」は広報用の要約で款別の前年度額が無い。
+    code: "013315", name: "松前町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason:
+      "予算書が全会計をまとめた圧縮ファイル（zip）で配られていて、こちらの抽出処理はその中の一般会計のファイルを取り出して読む手順を持っていない。中の資料は健全。",
+    url: "https://www.town.matsumae.hokkaido.jp/hotnews/category/369.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-202",
+  },
+  {
+    // 山中湖村（194255）。当初予算のページ（/info/1525）にある予算書は R7（R7yosan_tousyo.pdf）だけで、総括（p.9〜11）と歳入の明細の文字はアウトライン化された図形（テキスト層はノンブルだけ）。
+    //   R8 と R6 以前の予算書はウェブに無い（広報やまなかこの予算概要は画像で款別の前年度額が無い）。
+    code: "194255", name: "山中湖村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "broken-text-layer"],
+    reason: "ウェブにある予算書は令和7年度だけで、その款別の総括は文字が図形に変換されていて文字のデータとして読めない。ほかの年度の予算書は掲載されていない。",
+    url: "https://www.vill.yamanakako.lg.jp/info/1525",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-202",
+  },
+  {
+    // 喬木村（204153）R3・R2。予算書（R3 /doc/2022070700022/・R2 /doc/2022072100028/）は IPAMincho（Identity-H・ToUnicode なし）で化けていて、
+    //   decodeGlyphIds の表（IPAMincho-003.03）に無い字があり throw する。数字は復号でき、隣の年度と全款一致する（偵察）。年度延伸のためのパーサ改修はしない方針。
+    code: "204153", name: "喬木村", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["broken-text-layer", "parser-unsupported"],
+    reason: "この年度の予算書は文字の対応表が欠けていて文字化けし、いまの読み取り処理の復号表に無い字が含まれている。",
+    url: "https://www.vill.takagi.lg.jp/doc/2022070700022/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-202",
+  },
+  {
+    // 女川町（045811）R5〜R2。R5・R4・R3 の予算書（05_19_02_r0Nyosansyo.pdf）はスキャン画像（DocuCentre-V 5080・テキスト0文字）。R2 以前は年度ページが無く予算書の掲載も無い。
+    code: "045811", name: "女川町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["scanned-image", "no-material"],
+    reason: "令和5〜3年度の予算書はスキャン画像で、文字のデータが入っていない。令和2年度の予算書は掲載されていない。",
+    url: "https://www.town.onagawa.miyagi.jp/05_19_02.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-202",
+  },
+  {
+    // 三朝町（313645）R3・R2。予算説明資料の一般会計予算総括表は、皆増・皆減の空欄セルと2行に割れた款名（交通安全対策／特別交付金）で readBudgetColumns が throw する。
+    //   年度延伸のためのパーサ改修はしない方針。
+    code: "313645", name: "三朝町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "款別の総括表はあるが、空欄のセルと2行に分かれた款名があり、いまの読み取り処理では読めない。",
+    url: "https://www.town.misasa.tottori.jp/315/319/323/340/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-202",
+  },
+  // ---- 第184巡ここまで ----
 ];
