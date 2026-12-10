@@ -5224,6 +5224,36 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `misato-kumamoto-yosansho-${fy}`, muniCode: "433489", muniName: "美里町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第173巡ここまで ----
+    // 第183巡（§13-201）。一般会計当初予算。伊仙町は広報いせん6月号の款別表、和泊町は当初予算説明資料の別表1、ほかは予算書の総括。
+    // 錦江町は R8〜R2 の予算書の総括。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kinko-yosansho-${fy}`, muniCode: "464902", muniName: "錦江町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 南大隅町は R8〜R4（R3・R2 はスキャン ⇒ unrecordable.ts）。R7・R3 は骨格予算。
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `minamiosumi-yosansho-${fy}`, muniCode: "464911", muniName: "南大隅町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 喜界町は R8・R7・R6・R4・R3（R5 はスキャン、R2 は予算書の掲載なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r4", "r3"] as const).map((fy) => ({
+      srcId: `kikai-yosansho-${fy}`, muniCode: "465291", muniName: "喜界町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 苓北町は R8〜R6（R5〜R2 はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `reihoku-yosansho-${fy}`, muniCode: "435317", muniName: "苓北町", prefName: "熊本県", isPref: false,
+    })),
+    // 和泊町は R7・R5・R3・R2（R8 はアウトライン化、R6 は歳入が画像、R4 はスキャン ⇒ unrecordable.ts）。
+    ...(["r7", "r5", "r3", "r2"] as const).map((fy) => ({
+      srcId: `wadomari-yosan-setsumei-${fy}`, muniCode: "465330", muniName: "和泊町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 伊仙町は R8〜R3 の広報（予算書はウェブに無い。R2 は廃款行が読めず unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `isen-koho-yosan-${fy}`, muniCode: "465321", muniName: "伊仙町", prefName: "鹿児島県", isPref: false,
+    })),
+    // 小国町（熊本）は R8〜R3（R2 以前はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `oguni-kumamoto-yosansho-${fy}`, muniCode: "434248", muniName: "小国町", prefName: "熊本県", isPref: false,
+    })),
+    // ---- 第183巡ここまで ----
     // 第179巡（§13-197）。鷹栖町は財政運営の状況（下半期版）の当初予算の状況、羽幌町・八峰町は予算の概要・説明資料、
     //   新十津川町は予算書の総括（R4〜R2 は1ページの「一般会計の予算額」）、夕張市は各会計当初予算概要（R8 は予算編成説明資料）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
