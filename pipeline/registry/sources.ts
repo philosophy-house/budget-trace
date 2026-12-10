@@ -70992,6 +70992,29 @@ export const SOURCES: SourceEntry[] = [
       ...(fy === "R7" ? { prevNote: TACHIARAI_PREVNOTE_R6 } : {}),
     },
   } satisfies SourceEntry)),
+  // 吉野ヶ里町（佐賀県神埼郡・団体コード413275）。財政課の「令和8年度予算」の「令和8年度一般会計予算（当初）」（議案第18号）。千円。
+  //   「歳入歳出予算事項別明細書 １ 総括」物理 p.10（歳入22款）・p.11（歳出14款）。款8 は原文どおり「環境性能割交付金(自動車取得税交付金)」。
+  //   ⚠ 歳出は財源内訳の列見出しが款1 に付き「一般財源国県支出金地方債その他議会費」になる（Σ差0 のまま）⇒ expenditureHeaderExtra（基山 R8 と同じ形）。
+  //   前年度列は当初（R7 の予算書が無いので款単位のクロスチェックはできない。「広報よしのがり」2025年5月号の R7 当初総額 163億1,971万9千円・
+  //   総務費・民生費と一致）。「骨格」「肉付」「修正案」0件。
+  //   R7〜R2 は町のサイトに予算書が無い（`R0[2-7]0100.pdf` は 404・Wayback に財政課のファイル0件）。WARP は 403 で未確認 ⇒ unrecordable.ts には載せない。
+  //   ライセンスは「無断使用…禁止」で要許可。リンクは「原則として自由」⇒ noDeepLink は立てない。
+  {
+    id: "yoshinogari-yosansho-r8",
+    title: "令和8年度 吉野ヶ里町一般会計予算（歳入歳出予算事項別明細書 総括）",
+    publisher: "吉野ヶ里町",
+    url: "https://www.town.yoshinogari.lg.jp/material/files/group/6/R080100.pdf",
+    landingPage: "https://www.town.yoshinogari.lg.jp/lifeinfo/oshirase/gyozaisei/5413.html",
+    kind: "pdf", fiscalYear: "R8",
+    scope: "吉野ヶ里町（一般会計・団体コード413275）",
+    license: "当ホームページに掲載されている情報（文書、画像、その他のデータ）は原則として吉野ヶ里町に帰属し、国際条約・法律等によって保護されています。また、一部の画像などの著作権は原著作者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、吉野ヶ里町の許可なく当ホームページに掲載されている情報の無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 10, expenditurePage: 11,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      expenditureHeaderExtra: "一般財源|国県支出金",
+    },
+  } satisfies SourceEntry,
   // ---- 第148巡ここまで ----
 
 ];

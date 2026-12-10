@@ -852,6 +852,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "452076": "kushima",
   "406473": "chikujo",
   "405035": "tachiarai",
+  "413275": "yoshinogari",
   // ---- 第148巡ここまで ----
   // 第127巡（2026-12-03・§13-145）
   "045055": "misato-miyagi", // ⚠ 三郷市 112372 が "misato"。埼玉・熊本の美里町とは別団体

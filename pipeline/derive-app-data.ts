@@ -5216,6 +5216,7 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r7", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `tachiarai-yosansho-${fy}`, muniCode: "405035", muniName: "大刀洗町", prefName: "福岡県", isPref: false,
     })),
+    { srcId: "yoshinogari-yosansho-r8", muniCode: "413275", muniName: "吉野ヶ里町", prefName: "佐賀県", isPref: false },
     // ---- 第148巡ここまで ----
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
