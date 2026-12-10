@@ -1,0 +1,12 @@
+{
+  "sourceId": "sakahogi-zaisei-jokyo-r3",
+  "files": [
+    {
+      "filename": "yk01.pdf",
+      "sha256": "3ef8e12f11317c28622cd414123867b74238cbb4dd34b96382cf0e5897b9bfcb",
+      "bytes": 424485,
+      "fetchedAt": "2026-12-10T12:51:35.157Z",
+      "fetchedFrom": "manual:yk01.pdf"
+    }
+  ]
+}
