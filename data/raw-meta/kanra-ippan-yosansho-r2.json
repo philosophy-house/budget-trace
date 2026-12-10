@@ -1,0 +1,12 @@
+{
+  "sourceId": "kanra-ippan-yosansho-r2",
+  "files": [
+    {
+      "filename": "ipan.pdf",
+      "sha256": "621861b76ae848665c4d06b1b151e07b2c1d65f573eb23a9c6cd944652797fdb",
+      "bytes": 5340077,
+      "fetchedAt": "2026-12-10T11:44:21.116Z",
+      "fetchedFrom": "https://www.town.kanra.lg.jp/kikaku/zaisei/finance/ipan.pdf"
+    }
+  ]
+}
