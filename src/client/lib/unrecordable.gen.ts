@@ -1768,6 +1768,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "263222": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "款別の前年度との比較が載っている予算書は、紙をスキャンした画像で文字が入っていない。文字のある予算の概要には款別の前年度比較が無い。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "264652": {
     "budget": [
       {
@@ -1934,6 +1943,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "当初予算書が全年度、紙をスキャンした画像で、文字の情報が入っていない。財政事情の公表と広報は款別の当初額と前年度額がそろわない。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "273414": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度・令和3年度",
+        "reason": "この年度の款別の表は、町の旧サイトの予算の概要に別の表と同じページで載っていて、こちらの抽出処理が対応していない。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の当初予算の資料は、町のウェブサイトにもインターネットアーカイブにも見当たらない。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -2170,6 +2193,20 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和3年度・令和2年度",
         "reason": "当初予算書がウェブに掲載されていない（残っているのは予算要求の査定状況の表だけ）。",
         "checkedOn": "2026-11-12"
+      }
+    ]
+  },
+  "294420": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "款別の前年度比較は財政事情の公表にある。歳入の表は款の名前が2段に分かれ、金額の単位が円の年度もあり、こちらの抽出処理が対応していない。",
+        "checkedOn": "2026-12-10"
+      },
+      {
+        "fyLabel": "令和6年度",
+        "reason": "この年度の財政事情の公表の款別表は、前年度の表の数字がそのまま載っていて、同じ資料の総額と合わない。",
+        "checkedOn": "2026-12-10"
       }
     ]
   },
@@ -4609,6 +4646,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "262048": [
     "budget"
   ],
+  "263222": [
+    "budget"
+  ],
   "272116": [
     "budget"
   ],
@@ -4625,6 +4665,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "294241": [
+    "budget"
+  ],
+  "294420": [
     "budget"
   ],
   "312011": [
