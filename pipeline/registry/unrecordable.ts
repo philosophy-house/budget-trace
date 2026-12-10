@@ -6065,4 +6065,99 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-176",
   },
   // ---- 第158巡ここまで ----
+  // ==== 第163巡（2026-12-10・docs §13-181）====
+  {
+    // 嘉手納町（473251）R8〜R5。企画財政課（departments/kak10.html）の「予算書」は R8・R7 を掲載（R6・R5 はリンクが外れたがファイルは 200）。
+    //   4年度とも複合機のスキャン（pdffonts 0件・pdftotext は改ページだけ）。総括（本年度・前年度・比較）は画像にはある（R8 p.20〜21）。
+    //   R4 以前は 2022-05-29 の魚拓に予算書の欄が無い（掲載を確認できないので記録しない）。広報かでな5月号は上位10款＋「その他」で款別の前年度額が無い。
+    code: "473251", name: "嘉手納町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5"],
+    categories: ["scanned-image"],
+    reason: "町が公開している当初予算書は紙をスキャンした画像で、文字として読み取れない。広報紙の予算の記事は主な款と「その他」の額だけで、款別の前年度額が無い。",
+    url: "https://www.town.kadena.okinawa.jp/departments/kak10.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
+  },
+  {
+    // 本部町（473081）R8〜R2。「本部町の当初予算」（doc/2023110900198/）は議決予算の第1表（款・項・金額の1列）だけ。R4〜R2 は画像。
+    //   事項別明細書・予算の概要は現行サイトにも Wayback にも無い。議会広報「ハイサイ」にも款別の表は無い（音更町と同じ型）。
+    code: "473081", name: "本部町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "scanned-image"],
+    reason: "公開されている当初予算は第1表（款・項ごとの本年度の額）だけで、前年度の額が載った資料が無い。令和4年度以前の第1表は画像で、文字として読み取れない。",
+    url: "https://www.town.motobu.okinawa.jp/doc/2023110900198/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
+  },
+  {
+    // 高千穂町（454419）R8〜R4。財政課のページは財務書類・財政状況資料集・財政事情の公表など6ページで、予算のページが無い。
+    //   財政事情の公表（5月号）は款別の当初額を円グラフの数値でだけ載せ、前年度比較は会計別。広報4月号の予算特集は会計別・性質別・財源別。
+    //   R3・R2 は電子ブックの広報を確かめていないので記録に入れない。
+    code: "454419", name: "高千穂町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町の財政のページに予算書・予算の概要の掲載が無い。財政事情の公表は款別の当初額を円グラフで示すだけで前年度の款別の額が無く、広報紙の予算特集は会計別と性質別の内訳だけ。",
+    url: "https://www.town-takachiho.jp/top/soshiki/zaisei/3/zaisei/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
+  },
+  {
+    // 氷川町（434680）R8〜R2。財政のページ（list00207）は財政状況資料集と地方消費税の使途だけ。
+    //   広報ひかわ5月号「まちの予算」（R8〜R2）は円グラフ・万円・款をまとめた表示（商工費ほか・地方譲与税ほか・その他）で、前年度比較は総額だけ。
+    //   議会だよりの款別表は前年度列が無く、テキスト層も無い。
+    code: "434680", name: "氷川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町の財政のページに予算書・予算の概要の掲載が無い。広報紙の予算の記事は款をまとめた額と構成比だけで、前年度との比較は総額しか無い。",
+    url: "https://www.town.hikawa.kumamoto.jp/list00207.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
+  },
+  {
+    // 金武町（473146）R3。R8・R7・R6・R5・R4・R2 は予算書の総括で収録済み。R3（R3kincho_toushoyosan.pdf）は総括を含む p.9〜16 がスキャン画像で、
+    //   議会修正（町債・歳入合計）が赤字の手書きで書き込まれている。
+    code: "473146", name: "金武町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は総括のページが紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.town.kin.okinawa.jp/gyoseijoho/gyozaisei/1158.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
+  },
+  {
+    // 屋久島町（465054）R7。R8・R6〜R4 は事業計画書、R3・R2 は予算書で収録済み。
+    //   R7 の予算書（01_r07_ippann_tosho.pdf）は Type3 フォントで ToUnicode が無く数字も置換されている。事業計画書（00_r7_jigyokeiaku.pdf）の款別表 p.12〜19 は画像。
+    code: "465054", name: "屋久島町", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["broken-text-layer", "scanned-image", "parser-unsupported"],
+    reason: "この年度の予算書は文字の対応表が無く、数字も別の記号に置き換わっていて、現時点では復号できていない。事業計画書の款別の表は画像で、文字として読み取れない。",
+    url: "https://www.town.yakushima.kagoshima.jp/gyosei/zaiseijokyo/2/3/2021.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
+  },
+  {
+    // 大崎町（464686）R5〜R2。R8〜R6 は予算書の総括で収録済み。旧ページ（johokokai.html）の WARP・Wayback の写しにある当初予算は
+    //   各年度とも広報の概要（円グラフ・小さい款は「その他」）だけで、予算書へのリンクは無い。
+    code: "464686", name: "大崎町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書はウェブに掲載されていなかった。掲載されていた予算の概要は円グラフで、小さい款を「その他」にまとめ、款別の前年度額が無い。",
+    url: "https://www.town.kagoshima-osaki.lg.jp/so_zaisei/zaisei_yosan.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
+  },
+  {
+    // 恩納村（473111）R7。R8・R6〜R2 は予算書の総括で収録済み。R7（userfiles/files/zeimu/r7tousyoyosansyo.pdf・20.9MB）は
+    //   Microsoft Print To PDF 製で、文字が輪郭（パス）として描かれている（TJ は空白グリフだけ・pdftotext 0字）。Wayback の捕捉は無い。
+    code: "473111", name: "恩納村", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["broken-text-layer"],
+    reason: "この年度の予算書は文字が図形として描かれていて、文字として読み取れない。",
+    url: "https://www.vill.onna.okinawa.jp/politics/finance/1484740191/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
+  },
+  {
+    // 嘉島町（434426）R8・R7。R6・R5・R4・R2 は予算書の総括で収録済み。R8・R7 は総括のページだけ MS明朝が ToUnicode なしで埋め込まれている。
+    //   decodeGarble（共通の表）は未知の字が約90字で throw、矢吹の GID 表（decodeGlyphIds）は款名と数字を戻すが表題・ノンブルの4グリフが表に無い。
+    //   その4グリフの真の字を MS明朝の cmap で確定できなかった（0x5211 は MS明朝のグリフ数の外）。表を足せば収録できる見込み（パーサ側の事情）。
+    code: "434426", name: "嘉島町", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["parser-unsupported", "broken-text-layer"],
+    reason: "この年度の予算書は総括のページに文字の対応表が無い。款名と金額は手元の復号表で読めるが、表題の字の一部を復号できないため、こちらの抽出処理が対応していない。",
+    url: "https://www.town.kumamoto-kashima.lg.jp/q/aview/149/192.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
+  },
+  {
+    // 嘉島町（434426）R3。予算書（12055_filelib_….pdf・15MB）にテキスト層が無い（スキャン）。総括の画像で R4・R2 との連鎖は確認できた。
+    code: "434426", name: "嘉島町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は紙をスキャンした画像で、文字として読み取れない。",
+    url: "https://www.town.kumamoto-kashima.lg.jp/q/aview/149/192.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-181",
+  },
+  // ---- 第163巡ここまで ----
 ];
