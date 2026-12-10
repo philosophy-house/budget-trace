@@ -1,0 +1,12 @@
+{
+  "sourceId": "tsunagi-yosansho-r4",
+  "files": [
+    {
+      "filename": "tsunagi_yosansho_r4.pdf",
+      "sha256": "cfd176b5189e1dc4302ab600fc8c90c237a878e0236bb51d134eb484ea0ad1b0",
+      "bytes": 1096414,
+      "fetchedAt": "2026-12-10T15:14:06.914Z",
+      "fetchedFrom": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=3452&sub_id=1&flid=10007"
+    }
+  ]
+}
