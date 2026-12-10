@@ -415,4 +415,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "横浜町（青森県）", license: "Copyright (C) Yokohama Town, All Rights Reserved." },
   //   厚真町は著作権・利用条件・リンクの条項がサイトに無く（2026-03-12 改修の前後とも）、現行サイトのフッターだけ
   { who: "厚真町", license: "Copyright © Atsuma Town,All Rights Reserved." },
+  // 第188巡（2026-12-11・docs/data-sources.md §13-206）: 外ヶ浜町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （/policy.html は使い方と個人情報だけ。オープンデータ利用規約は CC ライセンスを付けたデータに限り、町の一覧は公衆無線LAN の1件）
+  { who: "外ヶ浜町", license: "Copyright(C) SOTOGAHAMA TOWN. All Rights Reserved." },
+  //   西和賀町も著作権・利用条件・リンクの条項がサイトに無く、フッターだけ（「町ホームページについて」は広告・アクセシビリティ・個人情報だけ）
+  { who: "西和賀町", license: "Copyright (c) 2020 Nishiwaga town. All Rights Reserved." },
 ];

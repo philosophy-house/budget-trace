@@ -6223,6 +6223,19 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `shimogo-yosansho-${fy}`, muniCode: "073628", muniName: "下郷町", prefName: "福島県", isPref: false,
     })),
     // ---- 第190巡ここまで ----
+    // 第188巡（§13-206）。一般会計当初予算。外ヶ浜町は当初予算の概要の「歳入歳出予算の前年度比較」。R8 は未掲載。
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `sotogahama-yosan-gaiyou-${fy}`, muniCode: "023078", muniName: "外ヶ浜町", prefName: "青森県", isPref: false,
+    })),
+    // 西和賀町は予算書の事項別明細書の総括。R5（化け字がマップ外）は unrecordable.ts
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nishiwaga-yosansho-${fy}`, muniCode: "033669", muniName: "西和賀町", prefName: "岩手県", isPref: false,
+    })),
+    // 住田町は予算書の総括。R7〜R4（歳入総括が画像）は unrecordable.ts
+    ...(["r8", "r3", "r2"] as const).map((fy) => ({
+      srcId: `sumita-yosansho-${fy}`, muniCode: "034410", muniName: "住田町", prefName: "岩手県", isPref: false,
+    })),
+    // ---- 第188巡ここまで ----
     // 第165巡（§13-183）。一般会計当初予算。皆野町 R6〜R2・山北町 R8〜R4 はスキャン画像で収録しない。
     ...(["r8", "r7"] as const).map((fy) => ({
       srcId: `minano-yosansho-${fy}`, muniCode: "113620", muniName: "皆野町", prefName: "埼玉県", isPref: false,
