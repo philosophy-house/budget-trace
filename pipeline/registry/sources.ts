@@ -70756,12 +70756,12 @@ export const SOURCES: SourceEntry[] = [
     ["R4", "https://www.town.ishikawa.fukushima.jp/admin/admin/PDF/r04tousyo_setsumei.pdf", "https://www.town.ishikawa.fukushima.jp/admin/admin/03/01/r4.html"],
     ["R3", "https://www.town.ishikawa.fukushima.jp/admin/admin/PDF/r03tousyo_setsumei.pdf", "https://www.town.ishikawa.fukushima.jp/admin/admin/03/01/r3.html"],
     ["R2", "https://www.town.ishikawa.fukushima.jp/admin/admin/PDF/r02tousyo_setsumei.pdf", "https://www.town.ishikawa.fukushima.jp/admin/admin/03/01/r2.html"],
-  ] as const).map(([fy, url, landing]) => ({
+  ] as const).map(([fy, url, _landing]) => ({
     id: `ishikawa-fukushima-yosan-setsumei-${fy.toLowerCase()}`,
     title: `${eraYear(fy)}年度 石川町歳入歳出予算説明資料（第１表 歳入歳出予算総括表）`,
     publisher: "石川町",
     url,
-    landingPage: landing,
+    landingPage: "https://www.town.ishikawa.fukushima.jp/", // リンク条項がトップページ以外への直接リンクを断る（年度ページは landing の列に残す）
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "石川町（一般会計・団体コード075019）",
@@ -70795,7 +70795,7 @@ export const SOURCES: SourceEntry[] = [
     title: `${eraYear(fy)}年度 涌谷町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
     publisher: "涌谷町",
     url: `https://www.town.wakuya.miyagi.jp/gyose/zaise/documents/${file}`,
-    landingPage: "https://www.town.wakuya.miyagi.jp/gyose/zaise/jokyo.html",
+    landingPage: "https://www.town.wakuya.miyagi.jp/", // フリーと明言されたのはトップページだけ（掲載ページは /gyose/zaise/jokyo.html）
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "涌谷町（一般会計・団体コード045012）",
@@ -70928,7 +70928,7 @@ export const SOURCES: SourceEntry[] = [
     title: `${eraYear(fy)}年度 藤崎町予算書（一般会計 歳入歳出予算事項別明細書 総括）`,
     publisher: "藤崎町",
     url: `https://www.town.fujisaki.lg.jp/index.cfm/9,20672,c,html/20672/${file}.pdf`,
-    landingPage: "https://www.town.fujisaki.lg.jp/index.cfm/9,20672,35,209,html",
+    landingPage: "https://www.town.fujisaki.lg.jp/", // 「トップページ以外のページにリンクをしないでください」（掲載ページは /index.cfm/9,20672,35,209,html）
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "藤崎町（一般会計・団体コード023612）",

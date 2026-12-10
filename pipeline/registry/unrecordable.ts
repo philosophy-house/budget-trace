@@ -5429,7 +5429,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   歳出側は kofu-yosansho が Σ差0 で素通りする（沖縄と同じ型）。予算書はウェブに見当たらない。
     code: "034827", name: "山田町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["format-mismatch"],
-    reason: "公表されている「一般会計当初予算のあらまし」は、歳入が自主財源・依存財源ごとに款をまとめた表で、歳出も議会費・消防費などを「その他」にまとめているため、款別になっていない。予算書はウェブに掲載されていない。",
+    reason: "公表されている「一般会計当初予算のあらまし」は、歳入が自主財源・依存財源ごとに款をまとめた表で、歳出も議会費・消防費などを「その他」にまとめているため、款別になっていない。予算書は町の財政・町政情報のページに見当たらない。",
     url: "https://www.town.yamada.iwate.jp/docs/9768.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-168",
   },
@@ -5480,7 +5480,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   財政説明書（3月末現在版）に款ごとの当初予算額（円）があるが、前年度の列が無い。
     code: "023612", name: "藤崎町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "この年度の予算書はウェブに掲載されていない（町は最新2年度だけを掲載している）。財政説明書には款ごとの当初予算額があるが、前年度との比較の列が無い。",
+    reason: "この年度の予算書はウェブに掲載されていない（町は最新2年度だけを掲載している）。財政説明書には款ごとの当初予算額があるが、1冊に前年度との比較の列が無く、前年度の版と組み合わせる読み方はまだ用意していない。",
     url: "https://www.town.fujisaki.lg.jp/index.cfm/9,20672,35,209,html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-168",
   },
