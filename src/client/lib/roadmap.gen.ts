@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1151,
+  "budgetCount": 1171,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7701,
-  "fileCount": 10418,
-  "archivedCount": 5288,
+  "sourceCount": 7806,
+  "fileCount": 10523,
+  "archivedCount": 5292,
   "licenseOpen": 162,
-  "licensePermission": 7442,
+  "licensePermission": 7547,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1319,6 +1319,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "五霞町",
+      "code": "085421",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "佐野市",
       "code": "092045",
       "years": 7,
@@ -1541,6 +1547,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "長瀞町",
+      "code": "113638",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "小鹿野町",
       "code": "113654",
       "years": 7,
@@ -1747,6 +1759,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "白子町",
       "code": "124249",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "大多喜町",
+      "code": "124419",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1963,6 +1981,18 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "田上町",
       "code": "153613",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "湯沢町",
+      "code": "154610",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "津南町",
+      "code": "154822",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2209,6 +2239,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "箕輪町",
       "code": "203831",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "飯島町",
+      "code": "203840",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4085,6 +4121,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "河内町",
+      "code": "084476",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "八千代町",
       "code": "085219",
       "years": 6,
@@ -4153,6 +4195,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "浦安市",
       "code": "122271",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "長柄町",
+      "code": "124265",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -4619,6 +4667,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "神石高原町",
+      "code": "345458",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "防府市",
       "code": "352063",
       "years": 6,
@@ -4961,6 +5015,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R7（5年度）"
     },
     {
+      "name": "塙町",
+      "code": "074837",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "小野町",
       "code": "075221",
       "years": 5,
@@ -5063,6 +5123,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（5年度）"
     },
     {
+      "name": "原村",
+      "code": "203637",
+      "years": 5,
+      "range": "R2〜R7（5年度）"
+    },
+    {
       "name": "垂井町",
       "code": "213616",
       "years": 5,
@@ -5073,6 +5139,12 @@ export const ROADMAP_PROGRESS = {
       "code": "213837",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "坂祝町",
+      "code": "215015",
+      "years": 5,
+      "range": "R2〜R6（5年度）"
     },
     {
       "name": "御嵩町",
@@ -5233,6 +5305,18 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "廿日市市",
       "code": "342131",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "琴平町",
+      "code": "374032",
+      "years": 5,
+      "range": "R2〜R8（5年度）"
+    },
+    {
+      "name": "伊方町",
+      "code": "384429",
       "years": 5,
       "range": "R4〜R8（5年度）"
     },
@@ -5579,10 +5663,28 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "宮田村",
+      "code": "203882",
+      "years": 4,
+      "range": "R2〜R8（4年度）"
+    },
+    {
+      "name": "豊丘村",
+      "code": "204161",
+      "years": 4,
+      "range": "R2〜R5（4年度）"
+    },
+    {
       "name": "藤枝市",
       "code": "222143",
       "years": 4,
       "range": "H30〜R8（4年度）"
+    },
+    {
+      "name": "河津町",
+      "code": "223026",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
     },
     {
       "name": "豊橋市",
@@ -5885,8 +5987,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "睦沢町",
+      "code": "124222",
+      "years": 3,
+      "range": "R4〜R8（3年度）"
+    },
+    {
       "name": "座間市",
       "code": "142166",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "真鶴町",
+      "code": "143839",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },
@@ -6291,6 +6405,12 @@ export const ROADMAP_PROGRESS = {
       "code": "203211",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "高山村",
+      "code": "205435",
+      "years": 2,
+      "range": "R6〜R7（2年度）"
     },
     {
       "name": "沼津市",
