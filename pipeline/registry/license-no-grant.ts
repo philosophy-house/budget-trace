@@ -391,6 +391,13 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "豊丘村", license: "Copyright @ Village of Toyooka　All Rights Reserved" },
   //   高山村（長野県）はサイトマップに著作権・リンク・サイトポリシーのページが無い
   { who: "高山村（長野県）", license: "Copyright © Takayama Village All rights Reserved." },
+  // 第184巡（2026-12-10・docs/data-sources.md §13-202）: 富加町・三朝町は著作権・利用条件・リンクのページがサイトに無くフッターだけ。
+  //   吉野町（奈良県）は「著作権について」が権利の所在だけを述べる（宇陀市・西海市と同文）
+  { who: "富加町", license: "Copyright © TOMIKA TOWN All rights Reserved." },
+  { who: "三朝町", license: "Copyright © 2016 三朝町役場. All Rights Reserved." },
+  //   高森町（熊本県）は 2025 年のドメイン変更後のサイトに著作権・利用条件・リンクの条項が無くフッターだけ
+  { who: "高森町（熊本県）", license: "Copyrights© Town Takamori All rights reserved." },
+  { who: "吉野町（奈良県）", license: "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。" },
   // 第186巡（2026-12-11・docs/data-sources.md §13-204）: 今金町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   //   （/gyousei/ 配下の一覧ページ269本を巡回して0件。オープンデータの CC BY 4.0 は道のポータルの3件だけ）
   { who: "今金町", license: "©2009-2014 今金町役場. All rights reserved." },
