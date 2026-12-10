@@ -303,6 +303,15 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "嘉島町", license: "Copyright © 2016 KASHIMA TOWN All rights reserved." },
   // 第156巡（2026-12-10・docs/data-sources.md §13-174）: 白鷹町は南陽市とほぼ同文（引用・転載は「ご相談ください」）で、許諾の述語が無く unverified に落ちる
   { who: "白鷹町", license: "白鷹町ホームページに掲載されている個々の情報（文章、写真、イラストなど）は、原則として白鷹町に帰属し、著作権の対象となっています。（一部の画像等の著作権は、原著作者が所有しています。）また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当町ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメール(kikaku@so.town.shirataka.yamagata.jp)などでご相談ください。（加工についてはお断りする場合があります。）" },
+  // 第164巡（2026-12-10・docs/data-sources.md §13-182）: 村田町は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  //   （オープンデータ規約の CC BY は「オープンデータライブラリ」掲載分に限ると規約自身が明記し、予算・財政は0件）
+  { who: "村田町", license: "© Murata Town. All Rights Reserved." },
+  // 第167巡（2026-12-10・docs/data-sources.md §13-185）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "神河町", license: "Copyright(C) Kamikawa Town. All Rights Reserved." },
+  { who: "香春町", license: "Copyright © Kawara Town. All Rights Reserved." },
+  { who: "黒潮町", license: "Copyright© Kuroshio-Town All Rights Reserved." },
+  // 鬼北町は帰属を述べるだけで許諾の述語が無い（富山市・豊田市と同型）
+  { who: "鬼北町", license: "「鬼北町ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として鬼北町に帰属します。また、一部の画像等の著作権は原著作者が所有しています。" },
   // 第172巡（2026-12-10・docs/data-sources.md §13-190）: 著作権・利用条件の条項がサイトに無く、フッターだけ
   //   （美浜町の「著作権について」の本文は免責の文だけ。大台町・田尻町はサイトマップに著作権・利用規約・リンクのページが無い）
   { who: "大台町", license: "Copyright (c) 2021 Odai Town. All Rights Reserved." },
@@ -321,6 +330,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
   //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
   { who: "芦別市", license: "Copyright © Ashibetsu City 2018 All Rights Reserved." },
+  // 第170巡（2026-12-10・docs/data-sources.md §13-188）: 著作権・利用条件・リンクのページがサイトに無く、フッターだけ
+  { who: "河内町（茨城）", license: "©KAWACHI TOWN." },
+  { who: "五霞町", license: "© GOKA TOWN." },
   // 第173巡（2026-12-10・docs/data-sources.md §13-191）: 添田町は「許可を得なければならない」型で、許諾の語彙（を得て…必要・を得ず…禁止）に当たらず unverified に落ちる
   { who: "添田町", license: "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。" },
   //   太良町はサイトポリシーが「このサイトポリシーにしたがってご利用いただくことを条件として」と言うだけで、複製・転載を認める述語も禁じる語も無い（リンクの規定だけ）
