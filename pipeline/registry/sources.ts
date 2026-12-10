@@ -74543,7 +74543,7 @@ export const SOURCES: SourceEntry[] = [
     ["R3", "5190", 1, 2, 455],
   ] as const).map(([fy, dl, rp, ep, rcrop]) => ({
     id: `noheji-yosan-gaiyo-${fy.toLowerCase()}`,
-    title: `${eraYear(fy)}年度 野辺地町一般会計当初予算（案）の概要（歳入・歳出）`,
+    title: `${eraYear(fy)}年度 野辺地町一般会計当初予算${fy === "R4" || fy === "R3" ? "" : "案"}の概要（歳入・歳出）`,
     publisher: "野辺地町",
     url: `https://www.town.noheji.aomori.jp/download_file/view/${dl}/648`,
     landingPage: "https://www.town.noheji.aomori.jp/life/chosei/zaisei/yosan",
