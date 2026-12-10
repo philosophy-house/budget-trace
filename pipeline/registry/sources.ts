@@ -70920,7 +70920,7 @@ export const SOURCES: SourceEntry[] = [
     ["R5", "R5yosan.pdf"], ["R3", "R03yosan.pdf"], ["R2", "R01yosan.pdf"],
   ] as const).map(([fy, file]) => ({
     id: `itakura-yosangaiyou-${fy.toLowerCase()}`,
-    title: `${eraYear(fy)}年度 板倉町当初予算の概要（一般会計歳入・歳出の状況）`,
+    title: `${eraYear(fy)}年度 板倉町当初予算${fy === "R3" ? "案" : ""}の概要（一般会計歳入・歳出の状況）`,
     publisher: "板倉町",
     url: `https://www.town.itakura.gunma.jp/cont/s005000/d005040/${file}`,
     landingPage: "https://www.town.itakura.gunma.jp/cont/s005000/d005010/20121210104235.html",
