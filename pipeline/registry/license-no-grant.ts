@@ -281,6 +281,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "小豆島町", license: "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。" },
   { who: "桂川町", license: "桂川町公式ホームページに掲載されている画像、文字などのコンテンツに関する著作権は、特にそのページに記載がないかぎり桂川町に帰属します。個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。" },
   { who: "川棚町", license: "© 2021 Kawatana Town." },
+  // 第161巡（2026-12-10・docs/data-sources.md §13-179）: 和気町は現行サイトに著作権・利用条件・リンクの条項が無くフッターだけ
+  //   （「サイトポリシー」は href の無いリンク。旧サイトのサイトポリシーは許可制だったが撤去済み）
+  { who: "和気町", license: "Copyright (c) 2024 Wake Town. All Rights Reserved." },
   // 第157巡（2026-12-10・docs/data-sources.md §13-175）: 著作権・利用条件の条項がサイトに無く、フッターだけ
   { who: "白子町", license: "Copyright (C) Shirako Town All Rights Reserved." },
   { who: "明和町（群馬県）", license: "Copyright (c) 2026 Meiwa Town. All Rights Reserved." },
