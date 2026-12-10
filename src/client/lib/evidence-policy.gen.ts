@@ -59677,6 +59677,216 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (c) 2024 Misato town. All Rights Reserved.",
     "target": "file"
   },
+  "/sources/takasu-zaisei-unei-r8/3442.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takasu.hokkaido.jp/page/1072.html",
+    "license": "鷹栖町のホームページ(https://town.takasu.hokkaido.jp/)に掲載されている文字、写真、イラストなどの個々の情報 に関する著作権は、原則として鷹栖町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。また、総体としての当町のサイトについて は、鷹栖町に編集 著作権があります。当町のサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、鷹栖町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/takasu-zaisei-unei-r7/1173.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takasu.hokkaido.jp/page/1072.html",
+    "license": "鷹栖町のホームページ(https://town.takasu.hokkaido.jp/)に掲載されている文字、写真、イラストなどの個々の情報 に関する著作権は、原則として鷹栖町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。また、総体としての当町のサイトについて は、鷹栖町に編集 著作権があります。当町のサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、鷹栖町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/takasu-zaisei-unei-r6/1171.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takasu.hokkaido.jp/page/1072.html",
+    "license": "鷹栖町のホームページ(https://town.takasu.hokkaido.jp/)に掲載されている文字、写真、イラストなどの個々の情報 に関する著作権は、原則として鷹栖町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。また、総体としての当町のサイトについて は、鷹栖町に編集 著作権があります。当町のサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、鷹栖町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/takasu-zaisei-unei-r5/1169.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takasu.hokkaido.jp/page/1072.html",
+    "license": "鷹栖町のホームページ(https://town.takasu.hokkaido.jp/)に掲載されている文字、写真、イラストなどの個々の情報 に関する著作権は、原則として鷹栖町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。また、総体としての当町のサイトについて は、鷹栖町に編集 著作権があります。当町のサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、鷹栖町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/takasu-zaisei-unei-r4/1167.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takasu.hokkaido.jp/page/1072.html",
+    "license": "鷹栖町のホームページ(https://town.takasu.hokkaido.jp/)に掲載されている文字、写真、イラストなどの個々の情報 に関する著作権は、原則として鷹栖町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。また、総体としての当町のサイトについて は、鷹栖町に編集 著作権があります。当町のサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、鷹栖町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/takasu-zaisei-unei-r3/1165.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takasu.hokkaido.jp/page/1072.html",
+    "license": "鷹栖町のホームページ(https://town.takasu.hokkaido.jp/)に掲載されている文字、写真、イラストなどの個々の情報 に関する著作権は、原則として鷹栖町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。また、総体としての当町のサイトについて は、鷹栖町に編集 著作権があります。当町のサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、鷹栖町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/takasu-zaisei-unei-r2/1163.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.takasu.hokkaido.jp/page/1072.html",
+    "license": "鷹栖町のホームページ(https://town.takasu.hokkaido.jp/)に掲載されている文字、写真、イラストなどの個々の情報 に関する著作権は、原則として鷹栖町に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。また、総体としての当町のサイトについて は、鷹栖町に編集 著作権があります。当町のサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、鷹栖町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/haboro-yosan-gaiyou-r8/R08yosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.haboro.lg.jp/gyousei/zaisei/files/R08yosangaiyou.pdf",
+    "license": "羽幌町ホームページで提供するすべての情報（文書・写真・イラストなど）についての権利は、原則として羽幌町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、羽幌町の許可を得ずに複製・転用することはできません。著作権法上の「私的使用」や「引用」の範囲を越え、本ページの情報の使用を希望する場合は、事前に地域振興課広報広聴係までお問い合わせください。なお、使用の希望に応じられない場合もありますので、あらかじめご了承ください。",
+    "target": "file"
+  },
+  "/sources/haboro-yosan-gaiyou-r7/R07_yosan_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.haboro.lg.jp/gyousei/zaisei/files/R07_yosan_gaiyou.pdf",
+    "license": "羽幌町ホームページで提供するすべての情報（文書・写真・イラストなど）についての権利は、原則として羽幌町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、羽幌町の許可を得ずに複製・転用することはできません。著作権法上の「私的使用」や「引用」の範囲を越え、本ページの情報の使用を希望する場合は、事前に地域振興課広報広聴係までお問い合わせください。なお、使用の希望に応じられない場合もありますので、あらかじめご了承ください。",
+    "target": "file"
+  },
+  "/sources/haboro-yosan-gaiyou-r6/r6-yosannnogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.haboro.lg.jp/gyousei/zaisei/files/r6-yosannnogaiyou.pdf",
+    "license": "羽幌町ホームページで提供するすべての情報（文書・写真・イラストなど）についての権利は、原則として羽幌町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、羽幌町の許可を得ずに複製・転用することはできません。著作権法上の「私的使用」や「引用」の範囲を越え、本ページの情報の使用を希望する場合は、事前に地域振興課広報広聴係までお問い合わせください。なお、使用の希望に応じられない場合もありますので、あらかじめご了承ください。",
+    "target": "file"
+  },
+  "/sources/haboro-yosan-gaiyou-r5/r5-yosannnogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.haboro.lg.jp/gyousei/zaisei/files/r5-yosannnogaiyou.pdf",
+    "license": "羽幌町ホームページで提供するすべての情報（文書・写真・イラストなど）についての権利は、原則として羽幌町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、羽幌町の許可を得ずに複製・転用することはできません。著作権法上の「私的使用」や「引用」の範囲を越え、本ページの情報の使用を希望する場合は、事前に地域振興課広報広聴係までお問い合わせください。なお、使用の希望に応じられない場合もありますので、あらかじめご了承ください。",
+    "target": "file"
+  },
+  "/sources/haboro-yosan-gaiyou-r4/R4yosannnogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.haboro.lg.jp/gyousei/zaisei/files/R4yosannnogaiyou.pdf",
+    "license": "羽幌町ホームページで提供するすべての情報（文書・写真・イラストなど）についての権利は、原則として羽幌町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、羽幌町の許可を得ずに複製・転用することはできません。著作権法上の「私的使用」や「引用」の範囲を越え、本ページの情報の使用を希望する場合は、事前に地域振興課広報広聴係までお問い合わせください。なお、使用の希望に応じられない場合もありますので、あらかじめご了承ください。",
+    "target": "file"
+  },
+  "/sources/haboro-yosan-gaiyou-r3/R3yosanngaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.haboro.lg.jp/gyousei/zaisei/files/R3yosanngaiyou.pdf",
+    "license": "羽幌町ホームページで提供するすべての情報（文書・写真・イラストなど）についての権利は、原則として羽幌町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、羽幌町の許可を得ずに複製・転用することはできません。著作権法上の「私的使用」や「引用」の範囲を越え、本ページの情報の使用を希望する場合は、事前に地域振興課広報広聴係までお問い合わせください。なお、使用の希望に応じられない場合もありますので、あらかじめご了承ください。",
+    "target": "file"
+  },
+  "/sources/haboro-yosan-gaiyou-r2/02-yosanngaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.haboro.lg.jp/gyousei/zaisei/files/02-yosanngaiyou.pdf",
+    "license": "羽幌町ホームページで提供するすべての情報（文書・写真・イラストなど）についての権利は、原則として羽幌町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、羽幌町の許可を得ずに複製・転用することはできません。著作権法上の「私的使用」や「引用」の範囲を越え、本ページの情報の使用を希望する場合は、事前に地域振興課広報広聴係までお問い合わせください。なお、使用の希望に応じられない場合もありますので、あらかじめご了承ください。",
+    "target": "file"
+  },
+  "/sources/shintotsukawa-yosansho-r8/08yosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shintotsukawa.lg.jp/hotnews/detail/00000599.html",
+    "license": "新十津川町公式ホームページに掲載されている個々の情報（文字、写真、イラストなど）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、新十津川町の許可なく複製、転用などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/shintotsukawa-yosansho-r7/07yosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shintotsukawa.lg.jp/hotnews/detail/00000599.html",
+    "license": "新十津川町公式ホームページに掲載されている個々の情報（文字、写真、イラストなど）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、新十津川町の許可なく複製、転用などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/shintotsukawa-yosansho-r6/06yosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shintotsukawa.lg.jp/hotnews/detail/00000599.html",
+    "license": "新十津川町公式ホームページに掲載されている個々の情報（文字、写真、イラストなど）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、新十津川町の許可なく複製、転用などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/shintotsukawa-yosansho-r5/05yosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shintotsukawa.lg.jp/hotnews/detail/00000599.html",
+    "license": "新十津川町公式ホームページに掲載されている個々の情報（文字、写真、イラストなど）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、新十津川町の許可なく複製、転用などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/yubari-yosan-gaiyou-r8/7929.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yubari.lg.jp/uploaded/attachment/7929.pdf",
+    "license": "Copyright © Yubari City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/yubari-yosan-gaiyou-r7/6856.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yubari.lg.jp/uploaded/attachment/6856.pdf",
+    "license": "Copyright © Yubari City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/yubari-yosan-gaiyou-r6/5486.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yubari.lg.jp/uploaded/attachment/5486.pdf",
+    "license": "Copyright © Yubari City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/yubari-yosan-gaiyou-r5/2400.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yubari.lg.jp/uploaded/attachment/2400.pdf",
+    "license": "Copyright © Yubari City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/yubari-yosan-gaiyou-r4/2402.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yubari.lg.jp/uploaded/attachment/2402.pdf",
+    "license": "Copyright © Yubari City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/yubari-yosan-gaiyou-r3/2404.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yubari.lg.jp/uploaded/attachment/2404.pdf",
+    "license": "Copyright © Yubari City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/yubari-yosan-gaiyou-r2/2406.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yubari.lg.jp/uploaded/attachment/2406.pdf",
+    "license": "Copyright © Yubari City. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/happo-yosan-setsumei-r8/R8tosyoyosansetumeisiryo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.happo.lg.jp/archive/p20260306083951",
+    "license": "八峰町公式ホームページに掲載されている文章、写真、画像、動画、その他全ての情報は著作権の対象となっています。また、八峰町公式ホームページ全体も編集著作物として著作権の対象となっており、共に著作権法により保護されています。これらの情報については、八峰町または第三者が著作権を有しており、「私的利用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/happo-yosan-setsumei-r7/R7tosyosetumeisiryo20250305.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.happo.lg.jp/archive/p20250303085539",
+    "license": "八峰町公式ホームページに掲載されている文章、写真、画像、動画、その他全ての情報は著作権の対象となっています。また、八峰町公式ホームページ全体も編集著作物として著作権の対象となっており、共に著作権法により保護されています。これらの情報については、八峰町または第三者が著作権を有しており、「私的利用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/teshikaga-yosan-setsumeisho-r8/R8yosansetumeisyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.teshikaga.hokkaido.jp/kurashi/machizukurijoho/zaisei/1492.html",
+    "license": "当サイト内において掲載されている情報（文章・写真・イラストなど）の著作権は弟子屈町にあります。これらは、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/teshikaga-yosan-setsumeisho-r7/R7yosansetsumeisho.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20250707/20250706152411/https://www.town.teshikaga.hokkaido.jp/kurashi/machizukurijoho/zaisei/1492.html",
+    "license": "当サイト内において掲載されている情報（文章・写真・イラストなど）の著作権は弟子屈町にあります。これらは、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/teshikaga-yosan-setsumeisho-r6/R06_yosansetumeisyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240706/20240706045740/https://www.town.teshikaga.hokkaido.jp/kurashi/machizukurijoho/zaisei/1492.html",
+    "license": "当サイト内において掲載されている情報（文章・写真・イラストなど）の著作権は弟子屈町にあります。これらは、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/teshikaga-yosan-setsumeisho-r5/R05_yosanseumeisyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230707/20230706090915/https://www.town.teshikaga.hokkaido.jp/kurashi/machizukurijoho/zaisei/1492.html",
+    "license": "当サイト内において掲載されている情報（文章・写真・イラストなど）の著作権は弟子屈町にあります。これらは、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/teshikaga-yosan-setsumeisho-r4/R4setumei.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20221006/20221005160414/https://www.town.teshikaga.hokkaido.jp/kurashi/machizukurijoho/zaisei/1492.html",
+    "license": "当サイト内において掲載されている情報（文章・写真・イラストなど）の著作権は弟子屈町にあります。これらは、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/teshikaga-yosan-setsumeisho-r3/R3_setumei.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20211009/20211008135436/https://www.town.teshikaga.hokkaido.jp/kurashi/machizukurijoho/zaisei/1492.html",
+    "license": "当サイト内において掲載されている情報（文章・写真・イラストなど）の著作権は弟子屈町にあります。これらは、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/teshikaga-yosan-setsumeisho-r2/R2_yosansetumeisyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20201010/20201008005724/https://www.town.teshikaga.hokkaido.jp/kurashi/machizukurijoho/zaisei/1492.html",
+    "license": "当サイト内において掲載されている情報（文章・写真・イラストなど）の著作権は弟子屈町にあります。これらは、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/honbetsu-yosansho-r8/1.令和8年度一般会計当初予算.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/1.%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97.pdf",
+    "license": "本サイトに掲載している文章、写真、イラスト、画像などの著作権は、本別町またはそれぞれの権利者に帰属します。著作権法で認められている場合を除き、これらを無断で複製、転載、改変することはできません。本サイトの内容を利用する場合は、著作権その他の権利を侵害することのないようご注意ください。",
+    "target": "file"
+  },
   "/sources/takamori-nagano-yosansho-r8/令和8年度　高森町一般会計予算書.pdf": {
     "mode": "origin",
     "href": "https://www.town.nagano-takamori.lg.jp/fs/7/4/3/4/7/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E3%80%80%E9%AB%98%E6%A3%AE%E7%94%BA%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
