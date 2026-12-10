@@ -734,6 +734,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "465348": "china",
   "454311": "misato-miyazaki", // ⚠ 三郷市 112372 が "misato"。秋田（misato-akita）・島根の美郷町、宮城・埼玉・熊本の美里町とは別団体
   // ---- 第194巡ここまで ----
+  // 第191巡（2026-12-11・§13-209）
+  "203866": "nakagawa-nagano", // ⚠ 福岡県那珂川市 402311 が "nakagawa-fukuoka"、栃木県那珂川町 094111 が "nakagawa-tochigi"
+  "123421": "kozaki", // 千葉県神崎町（佐賀県神埼市 412104 が "kanzaki"）
+  "203505": "nagawa",
+  "224294": "kawanehon",
+  "204510": "asahi-nagano", // ⚠ 千葉県旭市 122157 が "asahi"
+  "203033": "koumi",
+  // ---- 第191巡ここまで ----
   // 第184巡（2026-12-10・§13-202）
   "215023": "tomika",
   "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"
