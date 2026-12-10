@@ -1,0 +1,12 @@
+{
+  "sourceId": "matsukawa-nagano-yosan-gaiyou-r3",
+  "files": [
+    {
+      "filename": "gaiyou.pdf",
+      "sha256": "b15314a487272f255b3a09d9eabf96ce0d8d235fbce492490b67d128aa04f22e",
+      "bytes": 999599,
+      "fetchedAt": "2026-12-10T11:47:14.170Z",
+      "fetchedFrom": "https://www.town.matsukawa.lg.jp/material/files/group/3/gaiyou.pdf"
+    }
+  ]
+}
