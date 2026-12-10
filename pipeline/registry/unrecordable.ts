@@ -8816,4 +8816,96 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-202",
   },
   // ---- 第184巡ここまで ----
+  // ---- 第188巡（2026-12-11・docs/data-sources.md §13-206） ----
+  {
+    // 東通村（青森・024244）。計画・財政のページは計画・健全化判断比率・財政状況資料集・財務書類・基金などだけで、予算のページが無い（Wayback の財政課配下 225 URL にも無い）。
+    //   議会だより No.95 は予算総額だけで文字がアウトライン化。広報ひがしどおりに当初予算の記事は無い。統計資料の款別は決算（H27〜R6）。
+    code: "024244", name: "東通村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに当初予算の予算書・予算の概要が掲載されていない。議会だよりは予算総額だけで、統計資料にある款別の表は決算のもの。",
+    url: "http://www.vill.higashidoori.lg.jp/sub05/cat500005.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-206",
+  },
+  {
+    // 田子町（青森・024431）。財政状況のページは健全化判断比率・普通会計決算の概要・財務書類・財政状況資料集・地方消費税交付金だけで、予算のページが無い（Wayback 2019・2021・2023 の版にも無い）。
+    //   議会だより（第123号・第127号）の当初予算は万円の円グラフで一部の款を「その他」にまとめ、前年度は総額の比率だけ。広報たっこに町の当初予算の記事は無い。
+    code: "024431", name: "田子町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに当初予算の予算書・予算の概要が掲載されていない。議会だよりの当初予算の記事は金額を万円に丸めた円グラフで、一部の款をまとめ、款別の前年度の金額が無い。",
+    url: "https://www.town.takko.lg.jp/index.cfm/13,0,75,html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-206",
+  },
+  {
+    // 葛巻町（岩手・033022）。予算関係のページは「当初予算の概要」（広報の見開き）と「まちの行財政 予算説明書」だけで、予算書（事項別明細書）が無い。
+    //   どちらも万円単位で、歳出は議会費・諸支出金・予備費（年度により労働費も）を「その他の経費」にまとめ、歳入は自主財源・依存財源の区分（R2〜R8 で確認）。
+    code: "033022", name: "葛巻町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "町のウェブサイトの当初予算の資料は万円単位の要約で、歳出は議会費などを「その他の経費」にまとめ、歳入は財源の区分で並べているため款別になっていない。予算書は掲載されていない。",
+    url: "https://www.town.kuzumaki.lg.jp/docs/2015110500072/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-206",
+  },
+  {
+    // 九戸村（岩手・035068）。総務課の行財政情報のページは給与・財務書類・財政状況資料集・健全化判断比率などだけで、予算書・予算の概要が無い。
+    //   広報くのへ4月号の予算特集は円グラフで款別の前年度額が無く、議会だより（233号・237号）は歳出だけ前年度当初からの増減があり歳入は円グラフ。どちらも万円。R6・R2 は骨格予算。
+    code: "035068", name: "九戸村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに当初予算の予算書・予算の概要が掲載されていない。広報紙と議会だよりの当初予算の記事は金額を万円に丸めた円グラフなどで、歳入の款別の前年度の金額が無い。",
+    url: "https://www.vill.kunohe.iwate.jp/docs/19.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-206",
+  },
+  {
+    // 八郎潟町（秋田・053635）。町の財政のページは財務状況（健全化判断比率・財政状況資料集・財務書類）と地方消費税の使途だけで、予算書・予算説明書が無い。
+    //   広報八郎潟4月号の予算概要（R8〜R2・H31）は当年度だけで、歳入は財源の区分。議会だより167号は前年度の列があるが、歳出の一部の款を「その他」にまとめ、歳入は財源の区分。
+    code: "053635", name: "八郎潟町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに当初予算の予算書・予算説明書が掲載されていない。広報紙と議会だよりの当初予算の記事は、歳入を財源の区分で並べ、款別の前年度の金額がそろっていない。",
+    url: "https://www.town.hachirogata.akita.jp/chosei/1001540/1001541/index.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-206",
+  },
+  {
+    // 小坂町（秋田・053031）。財政のページは財政状況等一覧表・財政比較分析表・財務書類・財政状況資料集・健全化判断比率などだけで、予算のページが無い。
+    //   広報こさか4月号の予算特集は一般会計が当年度の円グラフ（万円）だけで、歳入は款をまとめた区分。議会だよりの予算記事は会計ごとの合計だけ。
+    code: "053031", name: "小坂町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに当初予算の予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は当年度の円グラフだけで款別の前年度の金額が無く、議会だよりは会計ごとの合計だけ。",
+    url: "https://www.town.kosaka.akita.jp/machinososhiki/somuka/kikakuzaiseihan/2_2/index.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-206",
+  },
+  {
+    // 外ヶ浜町（023078）R8。R7〜R2 は「当初予算の概要」で収録済み。R8 の概要は予算・決算のページに未掲載（2026-12-11 時点）。
+    //   広報そとがはま 2026年4月号の当初予算の特集は財源のグラフ（万円）と性質別だけで、款別の表が無い。
+    code: "023078", name: "外ヶ浜町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の当初予算の概要はまだ町のウェブサイトに掲載されていない。広報紙の当初予算の特集は財源のグラフと性質別だけで、款別の表が無い。",
+    url: "https://www.town.sotogahama.lg.jp/gyosei/gyouzaisei/yosan_kessan.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-206",
+  },
+  {
+    // 西和賀町（033669）R5。予算書が Aspose 製の化けた PDF で、decodeGarble の文字マップに無い字（㈡＝賀）があり読み取りが止まる。年度延伸のためのパーサ改修はしない方針。
+    code: "033669", name: "西和賀町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["broken-text-layer", "parser-unsupported"],
+    reason: "この年度の予算書は文字のデータが化けていて、いまの読み取り処理の対応表に無い字が含まれるため読めない。",
+    url: "https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kikakuzaisei/2/4/2/2/1_1/1_3/3376.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-206",
+  },
+  {
+    // 住田町（034410）R7〜R4。予算書の歳入総括が画像（R7・R6 は歳入合計の行、R5・R4 はページ全体）。
+    //   「予算の概要と主な事業」p.3 の歳入は、款名と金額の縦位置が 2.5pt ずれ、列の位置で読む処理（同じ行とみなす幅 1pt）では読めない。
+    code: "034410", name: "住田町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4"],
+    categories: ["scanned-image", "parser-unsupported"],
+    reason: "この年度の予算書は歳入の総括表の一部またはページ全体が画像で、文字のデータが無い。予算の概要の歳入の表は、いまの読み取り処理では正しく読めない。",
+    url: "https://www.town.sumita.iwate.jp/docs/2015021300020/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-206",
+  },
+  {
+    // 大衡村（宮城・044245）。2026-03-02 にサイトを全面更新。財政のページ（/6/6/）と財政経営課のページ（/9/3/）は財務書類・財政状況資料集・健全化判断比率などだけで、
+    //   予算書・当初予算の概要が無い（Wayback の旧サイト /04shokai/04zaimu/・/soshiki/5/ にも無い）。広報おおひら4月号の特集は款別の当年度を万円で図示し、
+    //   歳入の款を「地方譲与税など」「使用料や手数料など」にまとめ、款ごとの前年度額が無い（R3・R2 は画像）。議会だよりも同じ型。
+    code: "044245", name: "大衡村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・当初予算の概要が掲載されていない。広報紙の当初予算の記事は、款ごとの当年度額を万円に丸めて図で示し、歳入の一部の款をまとめていて、款ごとの前年度の額が無い。",
+    url: "https://www.village.ohira.miyagi.jp/6/6/index.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-206",
+  },
+  // ---- 第188巡ここまで ----
 ];
