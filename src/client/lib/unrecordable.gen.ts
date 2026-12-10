@@ -3108,7 +3108,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
   "434825": {
     "budget": [
       {
-        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度",
         "reason": "町のサイトに当初予算の予算書・予算の概要が無い。財政事情の公表は会計別の当初額か補正後の予算現額、広報の当初予算特集は万円単位の円グラフで款がまとめられている。",
         "checkedOn": "2026-12-10"
       }

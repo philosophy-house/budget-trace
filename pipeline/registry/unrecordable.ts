@@ -5434,7 +5434,8 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   },
   {
     // 芦北町（434825）。財政カテゴリ・企画財政課の記事一覧（全19ページ）に予算書・予算の概要が無い。
-    code: "434825", name: "芦北町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    //   2023年より前の旧サイトは確かめられていないので、R4〜R2 は載せない。
+    code: "434825", name: "芦北町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5"],
     categories: ["no-material"],
     reason: "町のサイトに当初予算の予算書・予算の概要が無い。財政事情の公表は会計別の当初額か補正後の予算現額、広報の当初予算特集は万円単位の円グラフで款がまとめられている。",
     url: "https://www.town.ashikita.lg.jp/chosei/zaisei",
