@@ -1,0 +1,12 @@
+{
+  "sourceId": "isen-koho-yosan-r5",
+  "files": [
+    {
+      "filename": "koho_isen_2023_06.pdf",
+      "sha256": "ea45346a206979295a0dae7003ff650d27d900593b83bc4c58e29639d0c27146",
+      "bytes": 2712603,
+      "fetchedAt": "2026-12-10T13:42:01.061Z",
+      "fetchedFrom": "https://www.town.isen.kagoshima.jp/documents/2838/koho_isen_2023_06.pdf"
+    }
+  ]
+}
