@@ -1,0 +1,380 @@
+{
+  "docType": "budget-book",
+  "sourceId": "tachiarai-yosansho-r5",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T10:18:15.667Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R5",
+  "account": "一般会計",
+  "revenueTotal": 8947295,
+  "expenditureTotal": 8947295,
+  "prevRevenueTotal": 8663472,
+  "prevExpenditureTotal": 8663472,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1546387,
+      "prevAmount": 1513410,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 68768,
+      "prevAmount": 88581,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 800,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 5000,
+      "prevAmount": 3500,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 6000,
+      "prevAmount": 2400,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 14000,
+      "prevAmount": 3600,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 290000,
+      "prevAmount": 290000,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 8000,
+      "prevAmount": 12000,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 20000,
+      "prevAmount": 14424,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 1970000,
+      "prevAmount": 1870000,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 2400,
+      "prevAmount": 2400,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 65081,
+      "prevAmount": 53829,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 122421,
+      "prevAmount": 122769,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 1160911,
+      "prevAmount": 1229654,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 773306,
+      "prevAmount": 763190,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 18322,
+      "prevAmount": 4605,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 501601,
+      "prevAmount": 511001,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 1047176,
+      "prevAmount": 524011,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 396401,
+      "prevAmount": 334822,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 185821,
+      "prevAmount": 157576,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 744900,
+      "prevAmount": 1160700,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 75353,
+      "prevAmount": 75336,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1320739,
+      "prevAmount": 1268114,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 2969739,
+      "prevAmount": 2998488,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 870650,
+      "prevAmount": 590717,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 835658,
+      "prevAmount": 847005,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 25360,
+      "prevAmount": 23280,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 819476,
+      "prevAmount": 792622,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 287087,
+      "prevAmount": 495291,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 1205647,
+      "prevAmount": 1056864,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 1083,
+      "prevAmount": 1083,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 526503,
+      "prevAmount": 504672,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "予備費",
+      "amount": 10000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "3_389_4_R5一般会計当初予算書（HP用）.pdf",
+        "page": 10
+      }
+    }
+  ]
+}
