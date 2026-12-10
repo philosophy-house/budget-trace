@@ -1,0 +1,12 @@
+{
+  "sourceId": "nagomi-yosansho-r8",
+  "files": [
+    {
+      "filename": "01-r8-ippan-yosan.pdf",
+      "sha256": "671e844be448b195b6bda74236d2c87ef8d135d1831bf4a2011a016f486092b7",
+      "bytes": 1250555,
+      "fetchedAt": "2026-12-10T12:50:34.076Z",
+      "fetchedFrom": "https://www.town.nagomi.lg.jp/nagomitown/001_soumu/zaisei/r8-yosan/yosansyo/01-r8-ippan-yosan.pdf"
+    }
+  ]
+}

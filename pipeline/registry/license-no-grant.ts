@@ -309,10 +309,30 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "小鹿野町", license: "Copyright(C) 2009-2026 OGANO Town All Rights Reserved." },
   //   塩谷町は「このサイトについて」の著作権が帰属だけで、利用を認める述語が無い
   { who: "塩谷町", license: "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。" },
+  // 第172巡（2026-12-10・docs/data-sources.md §13-190）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  //   （美浜町の「著作権について」の本文は免責の文だけ。大台町・田尻町はサイトマップに著作権・利用規約・リンクのページが無い）
+  { who: "大台町", license: "Copyright (c) 2021 Odai Town. All Rights Reserved." },
+  { who: "美浜町（福井県）", license: "Copyright(C) Mihama Town. All rights reserved." },
+  { who: "田尻町", license: "Copyright (c) 2022 Tajiri Town. All Rights Reserved." },
+  // 第168巡（2026-12-10・docs/data-sources.md §13-186）: 甲佐町は権利の所在だけで許諾の述語が無い（御嵩町と同じ文型）、
+  //   今帰仁村は「許可無く…出来ません」が語彙（なく・できません）に当たらず unverified に落ちる、
+  //   錦町（熊本県）・和水町・江北町・南阿蘇村は著作権・利用条件の条項がサイトに無くフッターだけ
+  { who: "甲佐町", license: "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。" },
+  { who: "今帰仁村", license: "今帰仁村公式ホームページに掲載されているすべての情報（文章・写真・イラスト等）については、著作権法で認められる場合を除き、今帰仁村の許可無く複製・転載・販売することは出来ません。" },
+  { who: "錦町（熊本県）", license: "Copyrights(c)2023 Nishiki Town All Rights Reserved" },
+  { who: "和水町", license: "Copyright (C) Town Nagomi All rights reserved" },
+  { who: "江北町", license: "Copyrights(c)2018 town kouhoku All Rights Reserved" },
+  { who: "南阿蘇村", license: "Copyright 2020 Minami Aso village. All rights reserved." },
   // 第154巡（2026-12-10・docs/data-sources.md §13-172）: 著作権・利用条件の条項がサイトに無く、フッターだけ（「このサイトについて」はリンクとアプリの2項目）
   { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
   //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
   { who: "芦別市", license: "Copyright © Ashibetsu City 2018 All Rights Reserved." },
+  // 第173巡（2026-12-10・docs/data-sources.md §13-191）: 添田町は「許可を得なければならない」型で、許諾の語彙（を得て…必要・を得ず…禁止）に当たらず unverified に落ちる
+  { who: "添田町", license: "このページの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として添田町に帰属し、文書・画像等の使用・転載については添田町の許可を得なければならないものとする。" },
+  //   太良町はサイトポリシーが「このサイトポリシーにしたがってご利用いただくことを条件として」と言うだけで、複製・転載を認める述語も禁じる語も無い（リンクの規定だけ）
+  { who: "太良町", license: "本サイト上の文書・写真・イラスト・動画等（以下コンテンツといいます）は、このサイトポリシーにしたがってご利用いただくことを条件として、太良町が提供するものです。" },
+  //   美里町（熊本県）は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  { who: "美里町（熊本県）", license: "Copyright (c) 2024 Misato town. All Rights Reserved." },
   // 第159巡（2026-12-10・docs/data-sources.md §13-177）: 朝日町（三重県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ。
   //   オープンデータ規約は「本規約は、掲載データにおいてのみ適用されます。」で、掲載データ6件に予算・財政は無い ⇒ 要許可へ倒す
   { who: "朝日町（三重県）", license: "Copyright © Asahi Town. All Rights Reserved." },
