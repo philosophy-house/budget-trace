@@ -54793,6 +54793,732 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当サイトに掲載している情報（文章、写真、イラスト、画像、プログラムなどを指します。）は、著作権の対象であり、法律によって保護されています。ただし、著作権法上の「権利の目的とならない著作物」は除きます。また、当サイト全体も、編集著作物として著作権の対象になっています。これらの情報は、「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、士別市の許可を得ずに無断で複製や転用はできません。",
     "target": "file"
   },
+  "/sources/misaki-yosan-r8/8tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misaki.osaka.jp/material/files/group/10/8tousyo.pdf",
+    "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/misaki-yosan-r7/7tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misaki.osaka.jp/material/files/group/10/7tousyo.pdf",
+    "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/misaki-yosan-r6/6tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misaki.osaka.jp/material/files/group/10/6tousyo.pdf",
+    "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/misaki-yosan-r5/5tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misaki.osaka.jp/material/files/group/10/5tousyo.pdf",
+    "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/misaki-yosan-r4/4tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misaki.osaka.jp/material/files/group/10/4tousyo.pdf",
+    "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/misaki-yosan-r3/3tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misaki.osaka.jp/material/files/group/9/3tousyo.pdf",
+    "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/misaki-yosan-r2/2tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misaki.osaka.jp/material/files/group/10/2tousyo.pdf",
+    "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/kushimoto-yosansho-r8/ippankaikei_r8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kushimoto.wakayama.jp/gyosei/chousei/zaisei/yosansyo.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、串本町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止いたします。",
+    "target": "page"
+  },
+  "/sources/kushimoto-yosansho-r7/ippankaikei_r7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kushimoto.wakayama.jp/gyosei/chousei/zaisei/yosansyo.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、串本町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止いたします。",
+    "target": "page"
+  },
+  "/sources/kushimoto-yosansho-r6/ippankaikei_r6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kushimoto.wakayama.jp/gyosei/chousei/zaisei/yosansyo.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、串本町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止いたします。",
+    "target": "page"
+  },
+  "/sources/kushimoto-yosansho-r5/ippankaikei_r5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kushimoto.wakayama.jp/gyosei/chousei/zaisei/yosansyo.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、串本町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止いたします。",
+    "target": "page"
+  },
+  "/sources/kushimoto-yosansho-r4/ippankaikei_r4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kushimoto.wakayama.jp/gyosei/chousei/zaisei/yosansyo.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、串本町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止いたします。",
+    "target": "page"
+  },
+  "/sources/kushimoto-yosansho-r3/ippankaikei_r3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kushimoto.wakayama.jp/gyosei/chousei/zaisei/yosansyo.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、串本町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止いたします。",
+    "target": "page"
+  },
+  "/sources/taki-yosansho-r8/R8ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taki.mie.jp/material/files/group/3/R8ippan.pdf",
+    "license": "「多気町ホームページ」に掲載されている情報（文章、写真、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、多気町の許可なく複製、転用等する事は法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/taki-yosansho-r7/R7ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taki.mie.jp/material/files/group/3/R7ippann.pdf",
+    "license": "「多気町ホームページ」に掲載されている情報（文章、写真、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、多気町の許可なく複製、転用等する事は法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/taki-yosansho-r6/R06ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taki.mie.jp/material/files/group/3/R06ippann.pdf",
+    "license": "「多気町ホームページ」に掲載されている情報（文章、写真、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、多気町の許可なく複製、転用等する事は法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/taki-yosansho-r5/R5ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taki.mie.jp/material/files/group/3/R5ippan.pdf",
+    "license": "「多気町ホームページ」に掲載されている情報（文章、写真、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、多気町の許可なく複製、転用等する事は法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/taki-yosansho-r4/ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taki.mie.jp/material/files/group/3/ippan.pdf",
+    "license": "「多気町ホームページ」に掲載されている情報（文章、写真、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、多気町の許可なく複製、転用等する事は法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/suooshima-yosan-gaiyou-r8/22604.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.suo-oshima.lg.jp/uploaded/attachment/22604.pdf",
+    "license": "Copyright(C) Suo-Oshima Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/suooshima-yosan-gaiyou-r7/21036.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.suo-oshima.lg.jp/uploaded/attachment/21036.pdf",
+    "license": "Copyright(C) Suo-Oshima Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/suooshima-yosan-gaiyou-r6/16941.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.suo-oshima.lg.jp/uploaded/attachment/16941.pdf",
+    "license": "Copyright(C) Suo-Oshima Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/suooshima-yosan-gaiyou-r5/16281.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.suo-oshima.lg.jp/uploaded/attachment/16281.pdf",
+    "license": "Copyright(C) Suo-Oshima Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/suooshima-yosan-gaiyou-r4/16275.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.suo-oshima.lg.jp/uploaded/attachment/16275.pdf",
+    "license": "Copyright(C) Suo-Oshima Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/suooshima-yosan-gaiyou-r3/16272.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.suo-oshima.lg.jp/uploaded/attachment/16272.pdf",
+    "license": "Copyright(C) Suo-Oshima Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nachikatsuura-yosan-r8/R08_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nachikatsuura.wakayama.jp/div/somu/pdf/zaisei/R08_yosan.pdf",
+    "license": "©Nachikatsuura Town",
+    "target": "file"
+  },
+  "/sources/nachikatsuura-yosan-r7/R07_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nachikatsuura.wakayama.jp/div/somu/pdf/zaisei/R07_yosan.pdf",
+    "license": "©Nachikatsuura Town",
+    "target": "file"
+  },
+  "/sources/nachikatsuura-yosan-r6/R06_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nachikatsuura.wakayama.jp/div/somu/pdf/zaisei/R06_yosan.pdf",
+    "license": "©Nachikatsuura Town",
+    "target": "file"
+  },
+  "/sources/nachikatsuura-yosan-r5/R05_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nachikatsuura.wakayama.jp/div/somu/pdf/zaisei/R05_yosan.pdf",
+    "license": "©Nachikatsuura Town",
+    "target": "file"
+  },
+  "/sources/kamigori-tousho-gaiyou-r8/R8_tousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gyozaisei/zaisei_yosan_kessan/2/6432.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-tousho-gaiyou-r7/R7_tousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gyozaisei/zaisei_yosan_kessan/2/6432.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-tousho-gaiyou-r6/R6tousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gyozaisei/zaisei_yosan_kessan/2/6432.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-tousho-gaiyou-r5/R5tousyoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gyozaisei/zaisei_yosan_kessan/2/6432.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-tousho-gaiyou-r3/R3tousyoyosangaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240605/20240605194503/https://www.town.kamigori.hyogo.jp/tyoseizyoho/gyozaisei/zaisei_yosan_kessan/2/6432.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-tousho-gaiyou-r2/0000000538_0000031723.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200606/20200606131149/http://www.town.kamigori.hyogo.jp/cms-sypher/www/info/detail.jsp?id=13354",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/hokuei-yosansho-r8/6505.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-hokuei.net/soshiki/3/4801.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/hokuei-yosansho-r7/1615.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-hokuei.net/soshiki/3/1176.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/hokuei-yosansho-r6/1643.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-hokuei.net/soshiki/3/1177.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/hokuei-yosansho-r5/★★2-1 一般当初（サイドブックス）.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260211003121/https://www.e-hokuei.net/11026.htm",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/hokuei-yosansho-r4/★一般　当初.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260211003148/https://www.e-hokuei.net/11027.htm",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shimanto-cho-yosan-r8/shimanto_cho_yosan_r8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=12238&fid=64657",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r7/shimanto_cho_yosan_r7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=11705&fid=60524",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r6/shimanto_cho_yosan_r6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=11323&fid=56730",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r5/shimanto_cho_yosan_r5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=10831&fid=51888",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r4/shimanto_cho_yosan_r4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=10822&fid=51654",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r3/shimanto_cho_yosan_r3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=10499&fid=48942",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimanto-cho-yosan-r2/shimanto_cho_yosan_r2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimanto.lg.jp/download/?t=LD&id=9755&fid=43774",
+    "license": "本サイト上に掲載されるあらゆる文章・図形・デザイン・商標・シンボルマーク等に関する著作権その他の権利は、四万十町または原著作者に帰属します。個人的な使用を目的として印字や保存等を行う場合、著作権法において認められている場合を除き、無断使用・転載・複製を禁じます。本サイトのコンテンツを引用する場合は、企画課広報担当までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kotoura-yosan-r8/R8_tousyoyosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r7/00_tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r6/R06_ippanntousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r5/yosannsyosyuuseigo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r4/R4tousyoyosan1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r3/01yosannshoshuuseigo3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-yosan-r2/R2toushoyosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/yurihama-yosansho-r8/15372.pdf": {
+    "mode": "origin",
+    "href": "https://www.yurihama.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、湯梨浜町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yurihama-yosansho-r7/14082.pdf": {
+    "mode": "origin",
+    "href": "https://www.yurihama.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、湯梨浜町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yurihama-yosansho-r6/12965.pdf": {
+    "mode": "origin",
+    "href": "https://www.yurihama.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、湯梨浜町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yurihama-yosansho-r5/11917.pdf": {
+    "mode": "origin",
+    "href": "https://www.yurihama.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、湯梨浜町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r8/content_20260312_130101.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r6/content_20240318_142815.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r5/content_20230328_135226.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r4/content_20230316_155122.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r3/content_20230316_153858.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/kumano-mie-yosansho-r2/content_20230316_152302.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kumano.lg.jp/",
+    "license": "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。",
+    "target": "page"
+  },
+  "/sources/uchiko-yosansho-r8/110229.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/attachment/110229.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r7/108940.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/attachment/108940.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r6/107426.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/attachment/107426.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r5/106310.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/attachment/106310.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r4/105020.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/attachment/105020.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r3/103943.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220307/20220306031828id_/https://www.town.uchiko.ehime.jp/uploaded/attachment/103943.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-yosansho-r2/102967.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220307/20220306031833id_/https://www.town.uchiko.ehime.jp/uploaded/attachment/102967.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/aki-yosansho-r8/aki_yosansho_r8.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.aki.kochi.jp/download/?t=LD&id=6836&fid=79092",
+    "license": "© Aki City",
+    "target": "file"
+  },
+  "/sources/aki-yosansho-r7/aki_yosansho_r7.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.aki.kochi.jp/download/?t=LD&id=6836&fid=72292",
+    "license": "© Aki City",
+    "target": "file"
+  },
+  "/sources/aki-yosansho-r6/aki_yosansho_r6.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.aki.kochi.jp/download/?t=LD&id=6836&fid=65341",
+    "license": "© Aki City",
+    "target": "file"
+  },
+  "/sources/tamaki-yosansho-r8/R8ippan_tousho.pdf": {
+    "mode": "origin",
+    "href": "https://kizuna.town.tamaki.mie.jp/chosei/gyokaku/zaisei/yosankessan/documents/R8ippan_tousho.pdf",
+    "license": "Copyright © Tamaki Town. All Rights Reserved.（玉城町ポータルサイト フッター）。著作権・利用条件に関する規約のページは町サイトに存在しない（2026-12-10 時点で確認）。",
+    "target": "file"
+  },
+  "/sources/tamaki-yosansho-r7/r7_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://kizuna.town.tamaki.mie.jp/chosei/gyokaku/zaisei/yosankessan/documents/r7_ippan.pdf",
+    "license": "Copyright © Tamaki Town. All Rights Reserved.（玉城町ポータルサイト フッター）。著作権・利用条件に関する規約のページは町サイトに存在しない（2026-12-10 時点で確認）。",
+    "target": "file"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r8/reiwa-8-nendo-ooyamatyou-tousyo-yosan-gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r7/gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r6/gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r5/gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r4/gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r3/yi-an-shuo-ming-zi-liao-yi-an-di-16hao-ling-he-3nian-du-da-shan-ting-yi-ban-hui-ji-yu-suan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220606/20220605000220/https://www.daisen.jp/1/10/34/48/2/z711/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-yosan-gaiyou-r2/atc_1582795935.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220606/20220605000220/https://www.daisen.jp/1/10/34/48/2/85/1/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/tsukumi-tosho-yosan-r8/17773.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tsukumi.oita.jp/soshiki/10/188.html",
+    "license": "「津久見市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として津久見市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/tsukumi-tosho-yosan-r7/16391.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tsukumi.oita.jp/soshiki/10/188.html",
+    "license": "「津久見市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として津久見市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/tsukumi-tosho-yosan-r6/15132.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tsukumi.oita.jp/soshiki/10/188.html",
+    "license": "「津久見市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として津久見市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/tsukumi-tosho-yosan-r5/13758.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tsukumi.oita.jp/soshiki/10/188.html",
+    "license": "「津久見市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として津久見市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/tsukumi-tosho-yosan-r4/12413.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tsukumi.oita.jp/soshiki/10/188.html",
+    "license": "「津久見市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として津久見市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/tsukumi-tosho-yosan-r3/11050.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tsukumi.oita.jp/soshiki/10/188.html",
+    "license": "「津久見市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として津久見市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/tsukumi-tosho-yosan-r2/8725.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tsukumi.oita.jp/soshiki/10/188.html",
+    "license": "「津久見市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として津久見市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kurate-yosan-gaiyou-r8/ippan-gaiyou-2026.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/tyousei/zaisei-yosann/yosann/yosannsyo/2026.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kurate-yosan-gaiyou-r7/ippan-gaiyou-2025.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/tyousei/zaisei-yosann/yosann/yosannsyo/2025.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kurate-yosan-gaiyou-r6/r06_ippan_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/tyousei/zaisei-yosann/yosann/yosannsyo/2024.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kurate-yosan-gaiyou-r5/r05_ippan_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/tyousei/zaisei-yosann/yosann/yosannsyo/2023.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kurate-yosan-gaiyou-r4/r4_ippan_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/tyousei/zaisei-yosann/yosann/yosannsyo/2022.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kurate-yosan-gaiyou-r3/r03_yosan_gaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/tyousei/zaisei-yosann/yosann/yosannsyo/2021.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kurate-yosan-gaiyou-r2/r02_yosan_gaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/tyousei/zaisei-yosann/yosann/yosannsyo/2020.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kawasaki-fukuoka-yosan-r8/令和8年度川崎町一般会計予算書（当初予算）.pdf": {
+    "mode": "origin",
+    "href": "https://www.town-kawasaki.com/wp-content/uploads/2026/03/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E5%B7%9D%E5%B4%8E%E7%94%BA%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8%EF%BC%88%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%EF%BC%89.pdf",
+    "license": "Copyright © 川崎町役場 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kawasaki-fukuoka-yosan-r7/R07当初予算書（一般会計）.pdf": {
+    "mode": "origin",
+    "href": "https://www.town-kawasaki.com/wp-content/uploads/2025/03/R07%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%9B%B8%EF%BC%88%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%EF%BC%89.pdf",
+    "license": "Copyright © 川崎町役場 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kawasaki-fukuoka-yosan-r6/01.R06当初予算書（一般会計）.pdf": {
+    "mode": "origin",
+    "href": "https://www.town-kawasaki.com/wp-content/uploads/2024/03/01.R06%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%9B%B8%EF%BC%88%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%EF%BC%89.pdf",
+    "license": "Copyright © 川崎町役場 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kawasaki-fukuoka-yosan-r5/01.R05当初予算書（一般会計）.pdf": {
+    "mode": "origin",
+    "href": "https://www.town-kawasaki.com/wp-content/uploads/2022/03/01.R05%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%9B%B8%EF%BC%88%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%EF%BC%89.pdf",
+    "license": "Copyright © 川崎町役場 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kushima-yosan-gaiyou-r8/令和８年度　当初　予算案の概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kushima.lg.jp/main/info/upload/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E3%80%80%E5%BD%93%E5%88%9D%E3%80%80%E4%BA%88%E7%AE%97%E6%A1%88%E3%81%AE%E6%A6%82%E8%A6%81.pdf",
+    "license": "Copyright (C) KUSHIMA City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kushima-yosan-gaiyou-r7/20b6efa9182389f4e80d93539838f641f17e6cad.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kushima.lg.jp/main/info/upload/20b6efa9182389f4e80d93539838f641f17e6cad.pdf",
+    "license": "Copyright (C) KUSHIMA City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kushima-yosan-gaiyou-r6/令和6年度　当初　予算の概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kushima.lg.jp/main/info/upload/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E5%BA%A6%E3%80%80%E5%BD%93%E5%88%9D%E3%80%80%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81.pdf",
+    "license": "Copyright (C) KUSHIMA City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kushima-yosan-gaiyou-r5/令和5年度当初予算の概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kushima.lg.jp/main/info/upload/%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81.pdf",
+    "license": "Copyright (C) KUSHIMA City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kushima-yosan-gaiyou-r4/01.令和４年度当初予算の概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kushima.lg.jp/main/info/upload/01.%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81.pdf",
+    "license": "Copyright (C) KUSHIMA City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kushima-yosan-gaiyou-r3/令和3年度当初予算の概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kushima.lg.jp/main/info/upload/%E4%BB%A4%E5%92%8C3%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81.pdf",
+    "license": "Copyright (C) KUSHIMA City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/chikujo-yosansho-r8/01_R8tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.chikujo.fukuoka.jp/s009/020/020/050/030/2026yosan.html",
+    "license": "本ウェブサイトに掲載されている個々の情報（文書、写真、イラスト等）に関する著作権は、特に表示のない場合、本町に帰属しており、これらのコンテンツは著作権法および国際条約により保護されております。 「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。 利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/chikujo-yosansho-r7/01_R7tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.chikujo.fukuoka.jp/s009/020/020/050/020/20250130164747.html",
+    "license": "本ウェブサイトに掲載されている個々の情報（文書、写真、イラスト等）に関する著作権は、特に表示のない場合、本町に帰属しており、これらのコンテンツは著作権法および国際条約により保護されております。 「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。 利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/chikujo-zaisei-hakusho-r6/zaiseihakusyo_20240331.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.chikujo.fukuoka.jp/s009/020/020/070/060/110/20240501162705.html",
+    "license": "本ウェブサイトに掲載されている個々の情報（文書、写真、イラスト等）に関する著作権は、特に表示のない場合、本町に帰属しており、これらのコンテンツは著作権法および国際条約により保護されております。 「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。 利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/chikujo-zaisei-hakusho-r5/zaiseihakusyo_20230331.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.chikujo.fukuoka.jp/s009/020/020/070/090/010/20230523154659.html",
+    "license": "本ウェブサイトに掲載されている個々の情報（文書、写真、イラスト等）に関する著作権は、特に表示のない場合、本町に帰属しており、これらのコンテンツは著作権法および国際条約により保護されております。 「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。 利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/chikujo-zaisei-hakusho-r4/zaiseihakusyo_202203.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.chikujo.fukuoka.jp/s009/020/020/070/070/010/20220608094146.html",
+    "license": "本ウェブサイトに掲載されている個々の情報（文書、写真、イラスト等）に関する著作権は、特に表示のない場合、本町に帰属しており、これらのコンテンツは著作権法および国際条約により保護されております。 「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。 利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/chikujo-zaisei-hakusho-r3/zaiseihakusyo_202103.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.chikujo.fukuoka.jp/s009/020/020/070/R3/010/R30331-zaisei.html",
+    "license": "本ウェブサイトに掲載されている個々の情報（文書、写真、イラスト等）に関する著作権は、特に表示のない場合、本町に帰属しており、これらのコンテンツは著作権法および国際条約により保護されております。 「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。 利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/chikujo-zaisei-hakusho-r2/zaiseihakusyo_202003.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.chikujo.fukuoka.jp/s009/020/020/070/R2/010/R20331-zaisei.html",
+    "license": "本ウェブサイトに掲載されている個々の情報（文書、写真、イラスト等）に関する著作権は、特に表示のない場合、本町に帰属しており、これらのコンテンツは著作権法および国際条約により保護されております。 「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。 利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/tachiarai-yosan-setsumei-r8/3_2078_3250_up_63mpb8pc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tachiarai.fukuoka.jp/kiji0032078/3_2078_3250_up_63mpb8pc.pdf",
+    "license": "「大刀洗町ホームページ」に掲載されている個々の情報（文章、写真、イラストなど）及び「大刀洗町ホームページ」全体については著作権の対象となっており，ともに著作権法により保護されています。 「私的使用のための複製」や「引用」など著作権法上認められた場合を除き，無断で転載・改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/tachiarai-yosan-setsumei-r6/3_505_2_R6大刀洗町予算説明資料.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tachiarai.fukuoka.jp/kiji003505/3_505_2_R6%E5%A4%A7%E5%88%80%E6%B4%97%E7%94%BA%E4%BA%88%E7%AE%97%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99.pdf",
+    "license": "「大刀洗町ホームページ」に掲載されている個々の情報（文章、写真、イラストなど）及び「大刀洗町ホームページ」全体については著作権の対象となっており，ともに著作権法により保護されています。 「私的使用のための複製」や「引用」など著作権法上認められた場合を除き，無断で転載・改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/tachiarai-yosansho-r7/3_1187_412_up_nnd3ttco.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tachiarai.fukuoka.jp/kiji0031187/3_1187_412_up_nnd3ttco.pdf",
+    "license": "「大刀洗町ホームページ」に掲載されている個々の情報（文章、写真、イラストなど）及び「大刀洗町ホームページ」全体については著作権の対象となっており，ともに著作権法により保護されています。 「私的使用のための複製」や「引用」など著作権法上認められた場合を除き，無断で転載・改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/tachiarai-yosansho-r5/3_389_4_R5一般会計当初予算書（HP用）.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tachiarai.fukuoka.jp/kiji003389/3_389_4_R5%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%9B%B8%EF%BC%88HP%E7%94%A8%EF%BC%89.pdf",
+    "license": "「大刀洗町ホームページ」に掲載されている個々の情報（文章、写真、イラストなど）及び「大刀洗町ホームページ」全体については著作権の対象となっており，ともに著作権法により保護されています。 「私的使用のための複製」や「引用」など著作権法上認められた場合を除き，無断で転載・改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/tachiarai-yosansho-r4/3_301_4_令和４年度大刀洗町一般会計予算書（HP掲載用）.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tachiarai.fukuoka.jp/kiji003301/3_301_4_%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E5%BA%A6%E5%A4%A7%E5%88%80%E6%B4%97%E7%94%BA%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8%EF%BC%88HP%E6%8E%B2%E8%BC%89%E7%94%A8%EF%BC%89.pdf",
+    "license": "「大刀洗町ホームページ」に掲載されている個々の情報（文章、写真、イラストなど）及び「大刀洗町ホームページ」全体については著作権の対象となっており，ともに著作権法により保護されています。 「私的使用のための複製」や「引用」など著作権法上認められた場合を除き，無断で転載・改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/tachiarai-yosansho-r3/3_247_3_R3一般会計当初予算書.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tachiarai.fukuoka.jp/kiji003247/3_247_3_R3%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
+    "license": "「大刀洗町ホームページ」に掲載されている個々の情報（文章、写真、イラストなど）及び「大刀洗町ホームページ」全体については著作権の対象となっており，ともに著作権法により保護されています。 「私的使用のための複製」や「引用」など著作権法上認められた場合を除き，無断で転載・改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/tachiarai-yosansho-r2/3_196_3_R2当初予算書(1).pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tachiarai.fukuoka.jp/kiji003196/3_196_3_R2%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%9B%B8%281%29.pdf",
+    "license": "「大刀洗町ホームページ」に掲載されている個々の情報（文章、写真、イラストなど）及び「大刀洗町ホームページ」全体については著作権の対象となっており，ともに著作権法により保護されています。 「私的使用のための複製」や「引用」など著作権法上認められた場合を除き，無断で転載・改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/yoshinogari-yosansho-r8/R080100.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshinogari.lg.jp/material/files/group/6/R080100.pdf",
+    "license": "当ホームページに掲載されている情報（文書、画像、その他のデータ）は原則として吉野ヶ里町に帰属し、国際条約・法律等によって保護されています。また、一部の画像などの著作権は原著作者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、吉野ヶ里町の許可なく当ホームページに掲載されている情報の無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
   "/sources/mikata-kami-yosangaiyou-r8/r8kami_yosangaiyou.pdf": {
     "mode": "origin",
     "href": "https://www.town.mikata-kami.lg.jp/material/files/group/3/r8kami_yosangaiyou.pdf",
@@ -55109,6 +55835,930 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "mode": "origin",
     "href": "https://www.town.tadaoka.osaka.jp/material/files/group/6/r5i.pdf",
     "license": "法律上の「私的利用」、その他法律によって認められる範囲を超えて、本ホームページに掲載されているコンテンツの全部または一部を許可なく使用（複製、引用、改変、掲示、送信、頒布、販売等を含む）することはできません。",
+    "target": "file"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r8/58a6ea0c98935ba02d30eb1a45584990.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r7/r7tousyo02.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r6/bf1e2acb10f5d1a43233c9dbacfa4f18.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r5/9d0ba02c538542edf70fdb1811caab3a.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r4/r04tousyo_setsumei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r3/r03tousyo_setsumei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-yosan-setsumei-r2/r02tousyo_setsumei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/wakuya-yosansho-r8/r8_00_ippanyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.wakuya.miyagi.jp/",
+    "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/wakuya-yosansho-r7/r7_00_ippanyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.wakuya.miyagi.jp/",
+    "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/wakuya-yosansho-r6/r6_00_ippanyosan_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.wakuya.miyagi.jp/",
+    "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/wakuya-yosansho-r5/r5_00_ippanyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.wakuya.miyagi.jp/",
+    "license": "「涌谷町ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「涌谷町ウェブサイト」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/aizubange-yosansho-r8/10932.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aizubange.fukushima.jp/uploaded/attachment/10932.pdf",
+    "license": "会津坂下町ホームページ上の写真、文章、写真、イラストは全て、会津坂下町に著作権があり、許可なく複製・公開すること禁じます。ただし、個人・組織内で閲覧する場合にはハードコピーが可能です。",
+    "target": "file"
+  },
+  "/sources/aizubange-yosansho-r7/17463_81137_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aizubange.fukushima.jp/uploaded/life/17463_81137_misc.pdf",
+    "license": "会津坂下町ホームページ上の写真、文章、写真、イラストは全て、会津坂下町に著作権があり、許可なく複製・公開すること禁じます。ただし、個人・組織内で閲覧する場合にはハードコピーが可能です。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r8/8d4dbfacfed5975728c8818ea9a8ad44.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/8d4dbfacfed5975728c8818ea9a8ad44.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r7/cd2ef86f0eceb5b09ac47563449490f4_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/cd2ef86f0eceb5b09ac47563449490f4_1.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r6/7fb26a0d790a537fe7d9fad9133a094e.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/7fb26a0d790a537fe7d9fad9133a094e.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r5/70a7a3b4b8a1e6cc0318c9c4f31ff2bb.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/70a7a3b4b8a1e6cc0318c9c4f31ff2bb.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r4/79bb8be6e78d435347a25ec0b1f0d1db.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/79bb8be6e78d435347a25ec0b1f0d1db.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r3/b29c805eb379d7578edb65b8ccd831aa_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/b29c805eb379d7578edb65b8ccd831aa_1.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/shichinohe-yosan-r2/0e361df325d8580026efee5326ed38d8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shichinohe.lg.jp/gyosei/0e361df325d8580026efee5326ed38d8.pdf",
+    "license": "当サイトに掲載されている文章・写真・イラスト・PDFなどの情報の著作権は七戸町にあります。著作権法上認められた場合を除き、無断で引用・転載は出来ません。",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r8/R8yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/R8yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r7/R7yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/R7yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r6/R6yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/R6yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r5/r5_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/r5_yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r4/r4_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/r4_yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r3/r3_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/r3_yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mori-hokkaido-yosan-r2/r2yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-mori.lg.jp/material/files/group/2/r2yosan.pdf",
+    "license": "Copyright (c) 2025 Mori town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/fujisaki-yosansho-r8/20260225-164949.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fujisaki.lg.jp/",
+    "license": "藤崎町ホームページに掲載されている記事・写真等の著作権は、基本的に藤崎町に帰属します。藤崎町ホームページに掲載されている記事・写真等を権利者の許可なく利用することを禁止いたします。記事・写真等の利用を希望される場合は、藤崎町役場経営戦略課企画調整係までお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/fujisaki-yosansho-r7/20250313-110619.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fujisaki.lg.jp/",
+    "license": "藤崎町ホームページに掲載されている記事・写真等の著作権は、基本的に藤崎町に帰属します。藤崎町ホームページに掲載されている記事・写真等を権利者の許可なく利用することを禁止いたします。記事・写真等の利用を希望される場合は、藤崎町役場経営戦略課企画調整係までお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/ichikawamisato-yosan-gaiyou-r8/R8_tousyo_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikawamisato.yamanashi.jp/40administration/10section/files/R8_tousyo_gaiyou.pdf",
+    "license": "Copyright © 2009　市川三郷町　All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichikawamisato-yosan-gaiyou-r7/R7_yosan_gaiyo-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikawamisato.yamanashi.jp/40administration/10section/files/R7_yosan_gaiyo-1.pdf",
+    "license": "Copyright © 2009　市川三郷町　All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichikawamisato-yosan-gaiyou-r6/r6_yosan_gaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikawamisato.yamanashi.jp/40administration/10section/files/r6_yosan_gaiyo.pdf",
+    "license": "Copyright © 2009　市川三郷町　All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichikawamisato-yosan-gaiyou-r5/r5-ippan-tosyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikawamisato.yamanashi.jp/40administration/10section/files/r5-ippan-tosyo.pdf",
+    "license": "Copyright © 2009　市川三郷町　All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichikawamisato-yosan-gaiyou-r4/R4_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikawamisato.yamanashi.jp/40administration/10section/files/R4_toushoyosan.pdf",
+    "license": "Copyright © 2009　市川三郷町　All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichikawamisato-yosan-gaiyou-r3/R3_tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikawamisato.yamanashi.jp/40administration/10section/files/R3_tousho.pdf",
+    "license": "Copyright © 2009　市川三郷町　All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ichikawamisato-yosan-gaiyou-r2/R2toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikawamisato.yamanashi.jp/40administration/10section/files/R2toushoyosan.pdf",
+    "license": "Copyright © 2009　市川三郷町　All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/daigo-yosansho-r8/1773376208_doc_15_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.daigo.ibaraki.jp/data/doc/1773376208_doc_15_0.pdf",
+    "license": "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として大子町に帰属しています。ただし、外部委託先の制作による一部の著作物など、大子町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "file"
+  },
+  "/sources/daigo-yosansho-r7/1741925062_doc_16_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.daigo.ibaraki.jp/data/doc/1741925062_doc_16_0.pdf",
+    "license": "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として大子町に帰属しています。ただし、外部委託先の制作による一部の著作物など、大子町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "file"
+  },
+  "/sources/daigo-yosansho-r6/1708324991_doc_15_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.daigo.ibaraki.jp/data/doc/1708324991_doc_15_0.pdf",
+    "license": "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として大子町に帰属しています。ただし、外部委託先の制作による一部の著作物など、大子町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "file"
+  },
+  "/sources/daigo-yosansho-r5/1678684924_doc_15_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.daigo.ibaraki.jp/data/doc/1678684924_doc_15_0.pdf",
+    "license": "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として大子町に帰属しています。ただし、外部委託先の制作による一部の著作物など、大子町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "file"
+  },
+  "/sources/daigo-yosansho-r3/1616060949_doc_15_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.daigo.ibaraki.jp/data/doc/1616060949_doc_15_0.pdf",
+    "license": "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として大子町に帰属しています。ただし、外部委託先の制作による一部の著作物など、大子町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "file"
+  },
+  "/sources/daigo-yosansho-r2/1616060849_doc_15_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.daigo.ibaraki.jp/data/doc/1616060849_doc_15_0.pdf",
+    "license": "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として大子町に帰属しています。ただし、外部委託先の制作による一部の著作物など、大子町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "file"
+  },
+  "/sources/anpachi-yosansho-r8/01r8ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000000/675/01r8ippan.pdf",
+    "license": "Copyright (C) Anpachi Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/anpachi-yosansho-r7/R7_ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000000/675/R7_ippann.pdf",
+    "license": "Copyright (C) Anpachi Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/anpachi-yosansho-r6/R6ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000000/675/R6ippann.pdf",
+    "license": "Copyright (C) Anpachi Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/anpachi-yosansho-r5/r5ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000000/675/r5ippan.pdf",
+    "license": "Copyright (C) Anpachi Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/anpachi-yosansho-r4/R4ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000000/675/R4ippan.pdf",
+    "license": "Copyright (C) Anpachi Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/yakumo-yosan-gaiyou-r8/22594.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakumo.lg.jp/soshiki/zaimu/content0142.html",
+    "license": "「八雲町ホームページ」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として八雲町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、八雲町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yakumo-yosan-gaiyou-r6/18031.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakumo.lg.jp/soshiki/zaimu/content0142.html",
+    "license": "「八雲町ホームページ」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として八雲町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、八雲町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yakumo-yosan-gaiyou-r5/15756.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakumo.lg.jp/soshiki/zaimu/content0142.html",
+    "license": "「八雲町ホームページ」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として八雲町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、八雲町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yakumo-yosan-gaiyou-r4/13236.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakumo.lg.jp/soshiki/zaimu/content0142.html",
+    "license": "「八雲町ホームページ」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として八雲町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、八雲町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yakumo-yosan-gaiyou-r3/10966.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakumo.lg.jp/soshiki/zaimu/content0142.html",
+    "license": "「八雲町ホームページ」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として八雲町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、八雲町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yakumo-yosan-gaiyou-r2/8515.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yakumo.lg.jp/soshiki/zaimu/content0142.html",
+    "license": "「八雲町ホームページ」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として八雲町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、八雲町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kanan-yosansho-r8/R8ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gyozaisei/1/8295.html",
+    "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kanan-yosansho-r7/R7ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gyozaisei/1/7625.html",
+    "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kanan-yosansho-r6/R6tousyoippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gyozaisei/1/6976.html",
+    "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kanan-yosansho-r5/R5tousyoippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gyozaisei/1/6282.html",
+    "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kanan-yosansho-r4/R4tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gyozaisei/1/4334.html",
+    "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kanan-yosansho-r3/R03yosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gyozaisei/1/4333.html",
+    "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kanan-yosansho-r2/R02yosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gyozaisei/1/4332.html",
+    "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/namie-yosan-shiryou-r8/24589.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/uploaded/attachment/24589.pdf",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/namie-yosan-shiryou-r7/22380.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/uploaded/attachment/22380.pdf",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/namie-yosan-shiryou-r6/20422.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/uploaded/attachment/20422.pdf",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/namie-yosan-shiryou-r5/18042.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/uploaded/attachment/18042.pdf",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/namie-yosan-shiryou-r4/15805.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/uploaded/attachment/15805.pdf",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/namie-yosan-shiryou-r3/15092.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/uploaded/attachment/15092.pdf",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/namie-yosan-shiryou-r2/15091.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/uploaded/attachment/15091.pdf",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/noto-town-yosansho-r8/R8yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.noto.lg.jp/material/files/group/11/R8yosansyo.pdf",
+    "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、能登町ホームページに掲載されている写真、イラスト、音声、動画、記事等は、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/noto-town-yosansho-r7/R7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.noto.lg.jp/material/files/group/1/R7.pdf",
+    "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、能登町ホームページに掲載されている写真、イラスト、音声、動画、記事等は、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/noto-town-yosansho-r5/0000022969.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.noto.lg.jp/material/files/group/11/0000022969.pdf",
+    "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、能登町ホームページに掲載されている写真、イラスト、音声、動画、記事等は、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/noto-town-yosansho-r4/0000021344.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220512/20220511093348id_/http://www.town.noto.lg.jp/open/info/0000021344.pdf",
+    "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、能登町ホームページに掲載されている写真、イラスト、音声、動画、記事等は、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/kawanishi-yamagata-yosansho-r8/r8tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawanishi.yamagata.jp/machinojoho/zaisei/r8tousyo.pdf",
+    "license": "Copyright (c) Town of Kawanishi All rights reserved",
+    "target": "file"
+  },
+  "/sources/kawanishi-yamagata-yosansho-r7/r7tousyo_i.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawanishi.yamagata.jp/machinojoho/zaisei/r7tousyo_i.pdf",
+    "license": "Copyright (c) Town of Kawanishi All rights reserved",
+    "target": "file"
+  },
+  "/sources/kawanishi-yamagata-yosansho-r6/r6tousyoyosann_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawanishi.yamagata.jp/machinojoho/zaisei/r6tousyoyosann_ippan.pdf",
+    "license": "Copyright (c) Town of Kawanishi All rights reserved",
+    "target": "file"
+  },
+  "/sources/kawanishi-yamagata-yosansho-r5/r5yosanippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawanishi.yamagata.jp/machinojoho/zaisei/r5yosanippan.pdf",
+    "license": "Copyright (c) Town of Kawanishi All rights reserved",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r8/R8ippantousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/R8ippantousyo.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r7/R7ippanntousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/R7ippanntousyo.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r6/R6ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/R6ippann.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r5/20230220.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/20230220.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r4/9024.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/9024.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-yosansho-r3/8279.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/10/8279.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r8/3_1869_2923_up_zhwxpclg.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_2923_up_zhwxpclg.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r7/3_1869_613_up_q24nie4h.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_613_up_q24nie4h.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r6/3_1869_1_R6gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_1_R6gaiyou.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r5/3_1869_2_r5tousyogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_2_r5tousyogaiyou.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r4/3_1869_3_up_0BVJXTNV.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_3_up_0BVJXTNV.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r3/3_1869_4_R3tousyoyosanngaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_4_R3tousyoyosanngaiyo.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/hasami-yosan-gaiyou-r2/3_1869_5_r2yosangaiyou02.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji0031869/3_1869_5_r2yosangaiyou02.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
+  },
+  "/sources/ooki-yosansho-r8/R8_tousyoyosannsyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_8/9584.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r7/r7_tousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_7/9055.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r6/r6tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_6/8370.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r5/r5tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_5/7877.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r4/r4tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_4/7440.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r3/3tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_2/6658.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ooki-yosansho-r2/2tousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ooki.lg.jp/soshiki/kikaku/zaisei/yosankessan/2_1/5000.html",
+    "license": "Copyright (c)2020 Oki Town.All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/saza-yosansho-r8/3_6161_shiryou1_dpinc4a6.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0036161/3_6161_shiryou1_dpinc4a6.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-yosansho-r6/3_5296_shiryou1_jhauatjk.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0035296/3_5296_shiryou1_jhauatjk.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-yosansho-r5/3_4486_shiryou1_e2v74iez.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0034486/3_4486_shiryou1_e2v74iez.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-yosansho-r4/3_3952_shiryou1_varuguv7.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0033952/3_3952_shiryou1_varuguv7.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-yosansho-r3/3_3473_shiryou1_4552xo7b.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0033473/3_3473_shiryou1_4552xo7b.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-yosansho-r2/3_3172_shiryou1_4m8lgdqw.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/kiji0033172/3_3172_shiryou1_4m8lgdqw.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kimotsuki-yosansho-r8/R8iltupan.pdf": {
+    "mode": "origin",
+    "href": "https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r7/R7_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20250907/20250906204336/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r6/R6_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240810/20240809105612/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r5/R5_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230907/20230906135228/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r4/R4_ippan1.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220908/20220907133810/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r3/r3_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210913/20210912212547/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kimotsuki-yosansho-r2/r2_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200915/20200915043254/https://kimotsuki-town.jp/soshiki/somuka/3/765.html",
+    "license": "当サイトに掲載されている記事、写真の個々の情報に関する著作権は、一部を除き肝付町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r8/2026030401.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/2675.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r7/R7gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20250420020108/https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/2675.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r6/01_R6gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240707/20240706220339/https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/2675.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r5/01_minamiaizu_gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230707/20230707032808/https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/2675.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r4/01R4gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220707193624/https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/1401.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r3/gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210711/20210711024717/https://www.town.minamiaizu.lg.jp/official/choseijoho/gyosei_zaisei/zaisei/1401.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-gaiyou-r2/20200313090855.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200413/20200412174537/http://www.minamiaizu.org/gyousei/cat11/000223.php",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/katsuura-chiba-yosansho-r8/4945_23959_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.katsuura.lg.jp/uploaded/life/4945_23959_misc.pdf",
+    "license": "本サイトで使用されている文書・写真・画像などの著作権は、一部の資料を除き、基本的に勝浦市に帰属します。無断使用・転載を禁止します。必ず勝浦市の許可を受けてください。",
+    "target": "file"
+  },
+  "/sources/katsuura-chiba-yosansho-r7/4945_14655_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.katsuura.lg.jp/uploaded/life/4945_14655_misc.pdf",
+    "license": "本サイトで使用されている文書・写真・画像などの著作権は、一部の資料を除き、基本的に勝浦市に帰属します。無断使用・転載を禁止します。必ず勝浦市の許可を受けてください。",
+    "target": "file"
+  },
+  "/sources/katsuura-chiba-yosansho-r6/4945_5986_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.katsuura.lg.jp/uploaded/life/4945_5986_misc.pdf",
+    "license": "本サイトで使用されている文書・写真・画像などの著作権は、一部の資料を除き、基本的に勝浦市に帰属します。無断使用・転載を禁止します。必ず勝浦市の許可を受けてください。",
+    "target": "file"
+  },
+  "/sources/katsuura-chiba-yosansho-r5/4945_5995_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.katsuura.lg.jp/uploaded/life/4945_5995_misc.pdf",
+    "license": "本サイトで使用されている文書・写真・画像などの著作権は、一部の資料を除き、基本的に勝浦市に帰属します。無断使用・転載を禁止します。必ず勝浦市の許可を受けてください。",
+    "target": "file"
+  },
+  "/sources/katsuura-chiba-yosansho-r4/4945_6001_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.katsuura.lg.jp/uploaded/life/4945_6001_misc.pdf",
+    "license": "本サイトで使用されている文書・写真・画像などの著作権は、一部の資料を除き、基本的に勝浦市に帰属します。無断使用・転載を禁止します。必ず勝浦市の許可を受けてください。",
+    "target": "file"
+  },
+  "/sources/katsuura-chiba-yosansho-r3/4945_6004_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.katsuura.lg.jp/uploaded/life/4945_6004_misc.pdf",
+    "license": "本サイトで使用されている文書・写真・画像などの著作権は、一部の資料を除き、基本的に勝浦市に帰属します。無断使用・転載を禁止します。必ず勝浦市の許可を受けてください。",
+    "target": "file"
+  },
+  "/sources/katsuura-chiba-yosansho-r2/4945_6007_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.katsuura.lg.jp/uploaded/life/4945_6007_misc.pdf",
+    "license": "本サイトで使用されている文書・写真・画像などの著作権は、一部の資料を除き、基本的に勝浦市に帰属します。無断使用・転載を禁止します。必ず勝浦市の許可を受けてください。",
+    "target": "file"
+  },
+  "/sources/hinode-tokyo-yosansho-r8/R8_yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000001/1754/R8_yosansyo.pdf",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/hinode-tokyo-yosansho-r7/R7_yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000001/1754/R7_yosansyo.pdf",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/hinode-tokyo-yosansho-r6/R6_yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000001/1754/R6_yosansyo.pdf",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/hinode-tokyo-yosansho-r5/R5_yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000001/1754/R5_yosansyo.pdf",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/hinode-tokyo-yosansho-r4/R4_yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000001/1754/R4_yosansyo.pdf",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/hinode-tokyo-yosansho-r3/R3_yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000001/1754/R3_yosansyo.pdf",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/hinode-tokyo-yosansho-r2/R2_yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000001/1754/R2_yosan.pdf",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/haga-yosansho-r8/r8yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-haga.lg.jp/chouseijouhou/zaiseijouhou/yosan/r08/r8tosho.html",
+    "license": "芳賀町ホームページに掲載されている情報（文字、写真、イラストなど）の著作権は、特にそのページに記載がない限り芳賀町に帰属します。また、これらの情報について、個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。詳しくは、芳賀町企画課広報広聴係へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/haga-yosansho-r7/99_r7tousyoyosannnikannsurusetumeisyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-haga.lg.jp/chouseijouhou/zaiseijouhou/yosan/yosan_r07/tousyo.html",
+    "license": "芳賀町ホームページに掲載されている情報（文字、写真、イラストなど）の著作権は、特にそのページに記載がない限り芳賀町に帰属します。また、これらの情報について、個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。詳しくは、芳賀町企画課広報広聴係へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/haga-yosansho-r6/hp_r6yosan_yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-haga.lg.jp/chouseijouhou/zaiseijouhou/yosan/r05/r6tousyoyosan.html",
+    "license": "芳賀町ホームページに掲載されている情報（文字、写真、イラストなど）の著作権は、特にそのページに記載がない限り芳賀町に帰属します。また、これらの情報について、個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。詳しくは、芳賀町企画課広報広聴係へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/haga-yosansho-r5/r05yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-haga.lg.jp/chouseijouhou/zaiseijouhou/yosan/r05/r05.html",
+    "license": "芳賀町ホームページに掲載されている情報（文字、写真、イラストなど）の著作権は、特にそのページに記載がない限り芳賀町に帰属します。また、これらの情報について、個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。詳しくは、芳賀町企画課広報広聴係へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/haga-yosansho-r4/r4tousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-haga.lg.jp/chouseijouhou/zaiseijouhou/yosan/yosan_r04/r4_yosan.html",
+    "license": "芳賀町ホームページに掲載されている情報（文字、写真、イラストなど）の著作権は、特にそのページに記載がない限り芳賀町に帰属します。また、これらの情報について、個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。詳しくは、芳賀町企画課広報広聴係へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/haga-yosansho-r3/r3yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-haga.lg.jp/chouseijouhou/zaiseijouhou/yosan/r3/r3_tousyo.html",
+    "license": "芳賀町ホームページに掲載されている情報（文字、写真、イラストなど）の著作権は、特にそのページに記載がない限り芳賀町に帰属します。また、これらの情報について、個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。詳しくは、芳賀町企画課広報広聴係へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/haga-yosansho-r2/r2yosannsyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-haga.lg.jp/chouseijouhou/zaiseijouhou/yosan/yosan_h31/r2_tousyo.html",
+    "license": "芳賀町ホームページに掲載されている情報（文字、写真、イラストなど）の著作権は、特にそのページに記載がない限り芳賀町に帰属します。また、これらの情報について、個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。詳しくは、芳賀町企画課広報広聴係へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/minamiminowa-yosan-r8/29201_80255_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiminowa.lg.jp/uploaded/life/29201_80255_misc.pdf",
+    "license": "Copyright © Minamiminowa Village, All rights reserved.",
+    "target": "file"
+  },
+  "/sources/minamiminowa-yosan-r3/29201_80208_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiminowa.lg.jp/uploaded/life/29201_80208_misc.pdf",
+    "license": "Copyright © Minamiminowa Village, All rights reserved.",
+    "target": "file"
+  },
+  "/sources/minamiminowa-yosan-r2/29201_80204_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiminowa.lg.jp/uploaded/life/29201_80204_misc.pdf",
+    "license": "Copyright © Minamiminowa Village, All rights reserved.",
+    "target": "file"
+  },
+  "/sources/oarai-yosan-gaiyou-r8/令和8年度当初予算概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oarai.lg.jp/wp/wp-content/uploads/2023/02/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%A6%82%E8%A6%81.pdf",
+    "license": "「大洗町公式ホームページ」に掲載されているすべてのページ（文章、写真、イラスト、画像等）は、大洗町またはコンテンツ提供者に帰属します。これらの情報は、「私的使用のための複製」や「引用」など著作権法で認められている場合を除き、無断で転用・引用することはできません。また、当ページ内の内容を改変することもできません。利用許諾についてはお問合せフォーム又は、下記の係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/oarai-yosan-gaiyou-r7/令和7年度当初予算概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oarai.lg.jp/wp/wp-content/uploads/2023/02/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%A6%82%E8%A6%81.pdf",
+    "license": "「大洗町公式ホームページ」に掲載されているすべてのページ（文章、写真、イラスト、画像等）は、大洗町またはコンテンツ提供者に帰属します。これらの情報は、「私的使用のための複製」や「引用」など著作権法で認められている場合を除き、無断で転用・引用することはできません。また、当ページ内の内容を改変することもできません。利用許諾についてはお問合せフォーム又は、下記の係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/oarai-yosan-gaiyou-r6/令和6年度当初予算概要（PDF）.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oarai.lg.jp/wp/wp-content/uploads/2023/02/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%A6%82%E8%A6%81%EF%BC%88PDF%EF%BC%89.pdf",
+    "license": "「大洗町公式ホームページ」に掲載されているすべてのページ（文章、写真、イラスト、画像等）は、大洗町またはコンテンツ提供者に帰属します。これらの情報は、「私的使用のための複製」や「引用」など著作権法で認められている場合を除き、無断で転用・引用することはできません。また、当ページ内の内容を改変することもできません。利用許諾についてはお問合せフォーム又は、下記の係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/oarai-yosan-gaiyou-r5/【大洗町】令和5年度当初予算案の概要.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oarai.lg.jp/wp/wp-content/uploads/2021/03/%E3%80%90%E5%A4%A7%E6%B4%97%E7%94%BA%E3%80%91%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%A1%88%E3%81%AE%E6%A6%82%E8%A6%81.pdf",
+    "license": "「大洗町公式ホームページ」に掲載されているすべてのページ（文章、写真、イラスト、画像等）は、大洗町またはコンテンツ提供者に帰属します。これらの情報は、「私的使用のための複製」や「引用」など著作権法で認められている場合を除き、無断で転用・引用することはできません。また、当ページ内の内容を改変することもできません。利用許諾についてはお問合せフォーム又は、下記の係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/oarai-yosan-gaiyou-r4/【大洗町】R4当初予算概要-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oarai.lg.jp/wp/wp-content/uploads/2021/03/%E3%80%90%E5%A4%A7%E6%B4%97%E7%94%BA%E3%80%91R4%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E6%A6%82%E8%A6%81-1.pdf",
+    "license": "「大洗町公式ホームページ」に掲載されているすべてのページ（文章、写真、イラスト、画像等）は、大洗町またはコンテンツ提供者に帰属します。これらの情報は、「私的使用のための複製」や「引用」など著作権法で認められている場合を除き、無断で転用・引用することはできません。また、当ページ内の内容を改変することもできません。利用許諾についてはお問合せフォーム又は、下記の係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tone-yosansho-r8/1772081414_doc_204_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tone.ibaraki.jp/chosei/zaiseijoukyou/yosan/yosansyo/page005420.html",
+    "license": "本サイト上の文書、画像、レイアウト、デザイン等に関する著作権は、すべて利根町に帰属しています。ただし、外部委託先の制作による一部の著作権など、利根町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越しいただいた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/tone-yosansho-r7/1741998932_doc_204_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tone.ibaraki.jp/chosei/zaiseijoukyou/yosan/yosansyo/page006481.html",
+    "license": "本サイト上の文書、画像、レイアウト、デザイン等に関する著作権は、すべて利根町に帰属しています。ただし、外部委託先の制作による一部の著作権など、利根町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越しいただいた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/tone-yosansho-r6/1709096928_doc_204_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tone.ibaraki.jp/chosei/zaiseijoukyou/yosan/yosansyo/page005938.html",
+    "license": "本サイト上の文書、画像、レイアウト、デザイン等に関する著作権は、すべて利根町に帰属しています。ただし、外部委託先の制作による一部の著作権など、利根町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越しいただいた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/minamichita-yosan-gaiyou-r8/yosannogaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808185652id_/https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/002/103/yosannogaiyou.pdf",
+    "license": "南知多町公式ホームページに掲載されています情報（文章、写真、イラストなど）の著作権は、原則として南知多町に帰属し、法律によって保護されています（一部の画像などの著作権は、原著作者が所有しています）。南知多町公式ホームページの全部もしくは一部の情報について、「私的使用」や「引用」などの著作権法上認められている場合を除き、南知多町の許可なく複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/minamichita-yosan-gaiyou-r7/r7yosannnogaiyou2.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808185740id_/https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/002/103/r7yosannnogaiyou2.pdf",
+    "license": "南知多町公式ホームページに掲載されています情報（文章、写真、イラストなど）の著作権は、原則として南知多町に帰属し、法律によって保護されています（一部の画像などの著作権は、原著作者が所有しています）。南知多町公式ホームページの全部もしくは一部の情報について、「私的使用」や「引用」などの著作権法上認められている場合を除き、南知多町の許可なく複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/minamichita-yosan-gaiyou-r6/r6yosanngaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808185820id_/https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/002/103/r6yosanngaiyou.pdf",
+    "license": "南知多町公式ホームページに掲載されています情報（文章、写真、イラストなど）の著作権は、原則として南知多町に帰属し、法律によって保護されています（一部の画像などの著作権は、原著作者が所有しています）。南知多町公式ホームページの全部もしくは一部の情報について、「私的使用」や「引用」などの著作権法上認められている場合を除き、南知多町の許可なく複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/minamichita-yosan-gaiyou-r5/r5gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808185906id_/https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/002/103/r5gaiyou.pdf",
+    "license": "南知多町公式ホームページに掲載されています情報（文章、写真、イラストなど）の著作権は、原則として南知多町に帰属し、法律によって保護されています（一部の画像などの著作権は、原著作者が所有しています）。南知多町公式ホームページの全部もしくは一部の情報について、「私的使用」や「引用」などの著作権法上認められている場合を除き、南知多町の許可なく複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/minamichita-yosan-gaiyou-r4/r4gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808185955id_/https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/002/103/r4gaiyou.pdf",
+    "license": "南知多町公式ホームページに掲載されています情報（文章、写真、イラストなど）の著作権は、原則として南知多町に帰属し、法律によって保護されています（一部の画像などの著作権は、原著作者が所有しています）。南知多町公式ホームページの全部もしくは一部の情報について、「私的使用」や「引用」などの著作権法上認められている場合を除き、南知多町の許可なく複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/minamichita-yosan-gaiyou-r3/3gaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808190041id_/https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/002/103/3gaiyou.pdf",
+    "license": "南知多町公式ホームページに掲載されています情報（文章、写真、イラストなど）の著作権は、原則として南知多町に帰属し、法律によって保護されています（一部の画像などの著作権は、原著作者が所有しています）。南知多町公式ホームページの全部もしくは一部の情報について、「私的使用」や「引用」などの著作権法上認められている場合を除き、南知多町の許可なく複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/minamichita-yosan-gaiyou-r2/2yosannogaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260208/20260208031059id_/https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/002/103/2yosannogaiyou.pdf",
+    "license": "南知多町公式ホームページに掲載されています情報（文章、写真、イラストなど）の著作権は、原則として南知多町に帰属し、法律によって保護されています（一部の画像などの著作権は、原著作者が所有しています）。南知多町公式ホームページの全部もしくは一部の情報について、「私的使用」や「引用」などの著作権法上認められている場合を除き、南知多町の許可なく複製・転用することはできません。",
     "target": "file"
   }
 };
