@@ -5463,4 +5463,51 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-169",
   },
   // ---- 第151巡ここまで ----
+  // ---- 第146巡（2026-12-10・docs/data-sources.md §13-164）----
+  {
+    // 久御山町（263222）R8〜R2。款別＋前年度の比較は「一般会計予算書及び予算説明書」の事項別明細書の総括にしか無く、
+    //   7年度とも複合機のスキャン画像（pdftotext は改ページ記号だけ）。文字のある「当初予算概要・主要事業」「財政概要」は款別の前年度比較を持たない。
+    code: "263222", name: "久御山町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "款別の前年度との比較が載っている予算書は、紙をスキャンした画像で文字が入っていない。文字のある予算の概要には款別の前年度比較が無い。",
+    url: "https://www.town.kumiyama.lg.jp/0000002190.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-164",
+  },
+  {
+    // 大淀町（294420）R8・R7・R5〜R2。款別＋前年度当初は毎年6月の「財政事情の公表」にだけある（予算概要は広報の円グラフで文字層が無い）。
+    //   歳出は kofu-yosansho の expenditureAmountColumns で読めるが、歳入は款名が2段で金額が上段と下段の中間の高さに印字され、
+    //   地方交付税の内訳2行が款と同じ列に並び、R8・R7 は単位が円（パーサに円の単位が無い）。パーサ改修が要る（§13-164）。
+    code: "294420", name: "大淀町", dataset: "budget", fiscalYears: ["R8", "R7", "R5", "R4", "R3", "R2"],
+    categories: ["parser-unsupported"],
+    reason: "款別の前年度比較は財政事情の公表にある。歳入の表は款の名前が2段に分かれ、金額の単位が円の年度もあり、こちらの抽出処理が対応していない。",
+    url: "https://www.town.oyodo.lg.jp/category/4-5-1-0-0-0-0-0-0-0.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-164",
+  },
+  {
+    // 大淀町（294420）R6。財政事情の公表（R6 版 06zaisei.pdf・WARP）の款別表 p.6・p.7 は、当初予算額2列が R5・R4 の数字のまま
+    //   （議会費 85,099,000・合計 9,280,000,000 円）。同じ PDF の p.5 と本文の総額 8,426,000,000 円とも、R7 版の前年度列とも合わない。表の中では Σ が合う。
+    code: "294420", name: "大淀町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["format-mismatch"],
+    reason: "この年度の財政事情の公表の款別表は、前年度の表の数字がそのまま載っていて、同じ資料の総額と合わない。",
+    url: "https://www.town.oyodo.lg.jp/category/4-5-1-0-0-0-0-0-0-0.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-164",
+  },
+  {
+    // 忠岡町（273414）R4・R3。R8〜R5 は予算書の総括で収録済み。現行サイトの予算書は R8〜R5 だけ。R4・R3 は Wayback に旧サイトの「当初予算の概要」
+    //   （?attachment_id=47515・40612）があり款別＋前年度もあるが、款別表が会計別・性質別の表と同じページの下にあり、kofu-yosansho は見出しより前の表を読む（Σ で止まる）。
+    code: "273414", name: "忠岡町", dataset: "budget", fiscalYears: ["R4", "R3"],
+    categories: ["parser-unsupported"],
+    reason: "この年度の款別の表は、町の旧サイトの予算の概要に別の表と同じページで載っていて、こちらの抽出処理が対応していない。",
+    url: "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/yosann/yosannsyo/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-164",
+  },
+  {
+    // 忠岡町（273414）R2。予算書は現行サイトに無く（推測したファイル名は 404）、旧サイトの財政課ページの捕捉に2020年のものが無い。WARP は館内限定。
+    //   R2 当初の款別は R3 概要の前年度列にだけ残る。
+    code: "273414", name: "忠岡町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算の資料は、町のウェブサイトにもインターネットアーカイブにも見当たらない。",
+    url: "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/yosann/yosannsyo/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-164",
+  },
 ];
