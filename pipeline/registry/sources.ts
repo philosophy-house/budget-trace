@@ -79713,6 +79713,113 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第183巡ここまで ----
+  // ==== 第191巡（2026-12-11・docs/data-sources.md §13-209）====
+  // 中川村（長野県上伊那郡・団体コード 203866 ＝ 総務省 R6.json から実引き）。「予算・決算の概要」（/soshiki/soumu/1895.html）の
+  //   「中川村一般会計予算」（R6〜R3 は「中川村一般会計特別会計予算書」）の「歳入歳出予算事項別明細書 １総括」。千円。歳入21款・歳出12款（原典に行が無い款は欠番）。
+  //   物理ページ: R8 p.10/11、R7 p.13/14、R6 p.15/16、R5 p.16/17、R4 p.14/15、R3 p.15/16。
+  //   ⚠ expenditureHeaderExtra は必須。無いと歳出の款1 が「一般財源国県支出金地方債その他議会費」になり、Σ差0 のまま通る。
+  //   ⚠ R6〜R3 は歳入の款1 が「歳入歳出予算事項別明細書総括村税」になる ⇒ revenueHeaderExtra（R8・R7 に付けても無害）。
+  //   前年度列は当初（R8→R3 の5組で全33款一致・偵察の実測）。骨格予算は R7・R3（予算の概要の本文）⇒ R8・R4 に prevNote、skeleton-budgets.ts にも書く。
+  //   R2 は予算書の掲載が無く、予算の概要は万円単位 ⇒ unrecordable.ts。
+  // ライセンス: 「リンク・著作権・免責事項」（/soshiki/chiiki/2217.html・確認日 2026-12-11）＝「無断で複製・転用することを禁止」で要許可。
+  //   リンクは「自由ですが、リンクはトップページ…への設定をお願いします」の依頼形（奥州・旭と同文）⇒ noDeepLink なし。
+  ...([
+    ["R8", 8061, 10, "歳 入", "歳 出", "前年度（令和7年度）の当初予算は、5月の村長の任期満了を控えて骨格予算として編成されています（村の「令和7年度 中川村予算の概要・資料」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。"],
+    ["R7", 7000, 13, "歳 入", "歳 出", null],
+    ["R6", 6972, 15, "（歳 入）", "（歳 出）", null],
+    ["R5", 5352, 16, "（歳 入）", "（歳 出）", null],
+    ["R4", 4723, 14, "（歳 入）", "（歳 出）", "前年度（令和3年度）の当初予算は、4月の村長選挙を控えて骨格予算として編成されています（村の「令和3年度 中川村予算の概要・資料」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。"],
+    ["R3", 3914, 15, "（歳 入）", "（歳 出）", null],
+  ] as const).map(([fy, att, rp, rh, eh, note]) => ({
+    id: `nakagawa-nagano-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 中川村一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "中川村",
+    url: `https://www.vill.nakagawa.nagano.jp/uploaded/attachment/${att}.pdf`,
+    landingPage: "https://www.vill.nakagawa.nagano.jp/soshiki/soumu/1895.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "中川村（一般会計・団体コード203866）",
+    license: "本サイトに掲載の文章、画像などの著作権は、中川村または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: rh, expenditureHeading: eh,
+      revenueHeaderExtra: "事項別明細書|総括",
+      expenditureHeaderExtra: "一般財源|国県支出金|特定財源|財源内訳",
+      ...(note ? { prevNote: note } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 神崎町（千葉県香取郡・団体コード 123421 ＝ 総務省 R6.json から実引き。兵庫県の旧神崎町・神河町ではない）。予算（/profile/johokokai/yosan/yosan.html）の
+  //   「一般会計・特別会計当初予算書」の「歳入歳出予算事項別明細書 １．総括」。千円。歳入22款（R2 は廃止款「自動車取得税交付金」を含めて23行）・歳出14款。
+  //   歳入は2ページにまたがる（款21・22 と歳入合計が次のページ）⇒ revenuePages。歳出は1ページ。物理ページは年度ごとに違う（印字ノンブルとずれる）。
+  //   ⚠ HeaderExtra は必須。無いと歳入の款1 が「歳入歳出予算事項別明細書総括町税」、歳出の款1 が「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る。
+  //   前年度列は当初（R8→R2 の6組で全款一致）。「骨格」「肉付」「組替」は予算書・概要の全年度で0件。
+  //   ⚠ 範囲外の H31 は総括の財産収入・諸収入が自身の明細・R2 の前年度列と 360 千円ずれる（原典の誤り。合計は一致）。H31 を足すときは注意。
+  // ライセンス: 「このサイトについて」（/sitepolicy.html・確認日 2026-12-11）の著作権の項＝「無断で転用することはできません」で要許可。
+  //   リンクは「原則として自由」「トップ以外の個別ページへリンクすることを禁止するものではありません」＝§11h 第6群（草津）⇒ noDeepLink なし。
+  ...([
+    ["R8", "tousho_R8_all", 14, 16],
+    ["R7", "R07tousyo_all", 15, 17],
+    ["R6", "tousyo_yosansyo_R06", 13, 15],
+    ["R5", "tousho_yosansho_R05", 15, 17],
+    ["R4", "tousho_yosansho_R04", 12, 14],
+    ["R3", "tousho_yosansho_R03", 12, 14],
+    ["R2", "tousho_yosansho_R02", 13, 15],
+  ] as const).map(([fy, file, rp, ep]) => ({
+    id: `kozaki-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 神崎町一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "神崎町",
+    url: `https://www.town.kozaki.chiba.jp/profile/johokokai/yosan/files/${file}.pdf`,
+    landingPage: "https://www.town.kozaki.chiba.jp/profile/johokokai/yosan/yosan.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "神崎町（一般会計・団体コード123421）",
+    license: "神崎町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、神崎町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: rp, to: rp + 1 }, expenditurePage: ep,
+      revenueHeading: "（歳 入）", expenditureHeading: "（歳 出）",
+      revenueHeaderExtra: "明細書|総括",
+      expenditureHeaderExtra: "一般財源|国県支出金|特定財源|財源内訳",
+    },
+  } satisfies SourceEntry)),
+  // 長和町（長野県小県郡・団体コード 203505 ＝ 総務省 R6.json から実引き）。予算について（/gyoseijoho/gyozaisei/zaisei_yosan_kessan/2/1241.html）の
+  //   「令和N年度当初予算概要」（R3・R2 は「当初予算の概要」）の「一般会計歳入 科目別集計表」「一般会計歳出 目的別集計表」。千円。
+  //   物理ページは R8〜R4 が p.7/p.8、R3・R2 が p.11/p.12。歳入21款（R2 は皆減の「△ 自動車取得税交付金」を含めて22行）・歳出13款。
+  //   ⚠ 表の右に「内容説明等」の欄があり、数字（「11,668【284】」など）が款の行に混ざる ⇒ 両側に CropX（値は偵察が -bbox で年度ごとに実測）。
+  //     歳出は表が狭い。歳入と同じ幅で切ると款名が「基幹系システム総務費」などに壊れたまま Σ差0 で通る（実測）。
+  //   前年度列は当初（R8→R3 の5組と R3←R2 で全款一致）。⚠ R2 の歳出の前年度列は5款が H31 当初予算の概要と違う（合計は一致・同じ資料の本文の前年度額は
+  //     H31 当初どおり）⇒ R2 に prevNote。「骨格」「肉付」は R2〜R8 の概要に0件。R2 の原典は款名を「寄付金」と書く（原典どおり）。
+  // ライセンス: 著作権・利用条件・リンクの条項がサイトに無く、全ページ共通のフッターだけ（確認日 2026-12-11）⇒ license-no-grant.ts で要許可。
+  //   リンクの条項も無い ⇒ noDeepLink なし。
+  ...([
+    ["R8", "16/R8gaiyou", "当初予算概要", 7, 362, 318],
+    ["R7", "16/R7yosan", "当初予算概要", 7, 362, 318],
+    ["R6", "3/R6yosan", "当初予算概要", 7, 363, 318],
+    ["R5", "3/R5", "当初予算概要", 7, 365, 318],
+    ["R4", "3/R4", "当初予算概要", 7, 410, 318],
+    ["R3", "3/R3_69552909", "当初予算の概要", 11, 600, 490],
+    ["R2", "3/R2_65083420", "当初予算の概要", 11, 416, 366],
+  ] as const).map(([fy, file, name, rp, rc, ec]) => ({
+    id: `nagawa-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 長和町${name}（一般会計歳入 科目別集計表・歳出 目的別集計表）`,
+    publisher: "長和町",
+    url: `https://www.town.nagawa.nagano.jp/material/files/group/${file}.pdf`,
+    landingPage: "https://www.town.nagawa.nagano.jp/gyoseijoho/gyozaisei/zaisei_yosan_kessan/2/1241.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "長和町（一般会計・団体コード203505）",
+    license: "Copyright (c) 2024 NAGAWA TOWN. All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "歳入区分", expenditureHeading: "区分",
+      revenueTotalLabel: "歳入合計", expenditureTotalLabel: "歳出合計",
+      revenueCropX: { from: 0, to: rc }, expenditureCropX: { from: 0, to: ec },
+      ...(fy === "R2" ? { prevNote: "この資料の歳出の前年度（令和元年度）の額は、総務費・民生費・教育費・公債費・予備費の5款で、平成31年度当初予算の概要に載っている当初予算額と一致しません（歳出合計は一致します）。原典に理由の記載は無く、数値は原典のままです。" } : {}),
+    },
+  } satisfies SourceEntry)),
+  // ---- 第191巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
