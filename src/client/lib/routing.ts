@@ -733,6 +733,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "363014": "katsuura-tokushima", // ⚠ 千葉県勝浦市 122181 が "katsuura"・那智勝浦町 304212 が "nachikatsuura"
   "394017": "nakatosa",
   // ---- 第193巡ここまで ----
+  // 第192巡（2026-12-11・§13-210）
+  "325058": "yoshika",
+  "204528": "chikuhoku",
+  "324485": "misato-shimane", // ⚠ 秋田県美郷町 054348 が "misato-akita"・三郷市 112372 が "misato"。宮崎県美郷町 454311 とも別団体
+  "323861": "iinan",
+  "273830": "chihayaakasaka",
+  "303836": "yura",
+  "294438": "shimoichi",
+  // ---- 第192巡ここまで ----
   // 第194巡（2026-12-11・§13-212）
   "465313": "amagi",
   "434841": "tsunagi",
