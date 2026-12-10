@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1090,
+  "budgetCount": 1099,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7386,
-  "fileCount": 10096,
-  "archivedCount": 5274,
+  "sourceCount": 7422,
+  "fileCount": 10134,
+  "archivedCount": 5277,
   "licenseOpen": 162,
-  "licensePermission": 7127,
+  "licensePermission": 7163,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2135,6 +2135,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "池田町",
+      "code": "204811",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "白馬村",
+      "code": "204854",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "坂城町",
       "code": "205214",
       "years": 7,
@@ -4181,6 +4193,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R7（6年度）"
     },
     {
+      "name": "八百津町",
+      "code": "215058",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "伊豆市",
       "code": "222224",
       "years": 6,
@@ -5333,6 +5351,18 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "輪之内町",
+      "code": "213829",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "川辺町",
+      "code": "215031",
+      "years": 4,
+      "range": "R2〜R8（4年度）"
+    },
+    {
       "name": "藤枝市",
       "code": "222143",
       "years": 4,
@@ -5651,6 +5681,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "紀宝町",
+      "code": "245623",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "枚方市",
       "code": "272108",
       "years": 3,
@@ -5963,8 +5999,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R7〜R8（2年度）"
     },
     {
+      "name": "高浜町",
+      "code": "184811",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
       "name": "軽井沢町",
       "code": "203211",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "木曽町",
+      "code": "204323",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },

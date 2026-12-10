@@ -6249,6 +6249,73 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-179",
   },
   // ---- 第161巡ここまで ----
+  // ==== 第166巡（2026-12-10・docs §13-184）====
+  {
+    // 南越前町（184047）。財政のページ（/tyousei/702/）は健全化判断比率・財務書類・財政状況資料集などで予算の項目が無い。
+    //   当初予算は「広報南えちぜん」4月号の見開き（R2〜R8）だけで、款別は円グラフのラベル（当年度）だけ。前年度の額は本文で一部の款の増減に触れるだけ。
+    //   R2 の記事は当初と第1次補正を合わせた額。
+    code: "184047", name: "南越前町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の当初予算の記事は円グラフで款別の当年度の額を示すだけで、款別の前年度額が無い（前年度との比較は本文で一部の款に触れるだけ）。",
+    url: "https://www.town.minamiechizen.lg.jp/kouhou/r7/p011385.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-184",
+  },
+  {
+    // 木曽町（204323）R6〜R2。R8・R7 は議案の予算書で収録済み。議会の「議案」ページは R6 年10月会議（102140）から始まり、WARP 2024-11 の写しでも同じ。
+    //   町政の「当初予算概要」（/chousei/chousei/100177/）は広報の抜粋で、円グラフ（万円）・款の一部をまとめた表示・前年度額なし。
+    code: "204323", name: "木曽町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算書（議案）の掲載が令和6年10月の議会からで、この年度の予算書がウェブに無い。町が公開している当初予算の概要は広報紙の抜粋で、円グラフの万円単位の額だけで款別の前年度額が無い。",
+    url: "https://www.town-kiso.com/gikai/kekka/100238/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-184",
+  },
+  {
+    // 松川村（204820）R7〜R2。R8 は予算書で収録済み。予算のページ（content=1259）は2026年2〜3月の新設で、WARP 2025-08〜2026-02 の「情報公開」一覧・
+    //   旧サイト（2024-08 の WARP）に予算のページが無い。Wayback の assets 一覧にも予算書は無い。
+    code: "204820", name: "松川村", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "村が当初予算書をウェブに載せたのは令和8年度が初めてで、この年度の予算書・予算の概要がウェブに無い（国立国会図書館と Internet Archive の過去の写しにも無い）。",
+    url: "https://www.vill.matsukawa.nagano.jp/administration/?content=1259",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-184",
+  },
+  {
+    // 川辺町（215031）R6〜R4。R8・R7・R3・R2 は予算書で収録済み。R6（2024/03/ippankaikei.pdf）・R5（2023/03/ippankaikei.pdf）・R4（2022/06/ippannkaikei.pdf）は
+    //   全ページが画像（pdffonts 0件）。広報かわべの当初予算特集は円グラフ・万円単位で「その他」に寄せており、款別の前年度額が無い。
+    code: "215031", name: "川辺町", dataset: "budget", fiscalYears: ["R6", "R5", "R4"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は紙をスキャンした画像で、文字が入っていない。広報紙の当初予算の記事は円グラフの万円単位の額だけで、款別の前年度額が無い。",
+    url: "https://www.kawabe-gifu.jp/?page_id=3823",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-184",
+  },
+  {
+    // 高浜町（福井県・184811）R6〜R2。R8・R7 は「歳入内訳」「歳出内訳」で収録済み。R6〜R2 の同じ資料（06sainyu.pdf ほか）は Microsoft Print To PDF で
+    //   作られた画像だけの PDF で、pdftotext の出力が 2〜3 バイト。
+    code: "184811", name: "高浜町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の当初予算の歳入内訳・歳出内訳は画像だけの PDF で、文字が入っていない。",
+    url: "https://www.town.takahama.fukui.jp/page/soumuka/yosankessan2.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-184",
+  },
+  {
+    // 紀宝町（245623）R5〜R2。R8〜R6 は予算書で収録済み。WARP の財政ページ（/government/finance/）2018-08〜2024-02 の写しに予算書のリンクが無く、
+    //   予算書ページの初出は 2024-05。財政のページにあるのは財政状況資料集だけ。
+    code: "245623", name: "紀宝町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町が予算書をウェブに載せ始めたのは令和6年度からで、この年度の予算書・予算の概要がウェブに無い（国立国会図書館の過去の写しにも無い）。",
+    url: "https://www.town.kiho.lg.jp/government/finance/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-184",
+  },
+  {
+    // 輪之内町（213829）R4〜R2。R8〜R5 は予算書で収録済み。R4yosansyo.pdf〜R2yosansyo.pdf は 404（R4yosan.pdf 等は地方消費税交付金の使途の1枚もの）。
+    //   予算書ページ（post0045689）は Wayback 2023-09-23 の版で R5 だけを掲げ、CDX（ドメイン全体）にも R4 以前の予算書は無い。WARP は館内限定公開。
+    //   広報わのうち4月号の円グラフは主な款だけで、全款の表ではない。
+    code: "213829", name: "輪之内町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町が予算書をウェブに載せ始めたのは令和5年度からで、この年度の予算書がウェブに無い（Internet Archive の過去の写しにも無い）。広報紙の当初予算の記事は主な款の円グラフだけで、全款の表が無い。",
+    url: "https://town.wanouchi.gifu.jp/portal/town/finance/post0045689/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-184",
+  },
+  // ---- 第166巡ここまで ----
   // ==== 第157巡（2026-12-10・docs §13-175）====
   {
     // 東吾妻町（104299）。財政情報のページ（/www/genre/1243571230174/）は健全化判断比率・財政状況資料集・財務書類など4件だけで、予算書・予算の概要が無い。
