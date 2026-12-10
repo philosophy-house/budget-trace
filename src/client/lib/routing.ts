@@ -735,6 +735,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "303836": "yura",
   "294438": "shimoichi",
   // ---- 第192巡ここまで ----
+  // 第184巡（2026-12-10・§13-202）
+  "215023": "tomika",
+  "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"
+  "204153": "takagi",
+  "045811": "onagawa",
+  "313645": "misasa",
+  "434281": "takamori-kumamoto", // ⚠ 長野県高森町 204030 が "takamori-nagano"
+  // ---- 第184巡ここまで ----
   // 第179巡（2026-12-10・§13-197）
   "014524": "takasu",
   "014842": "haboro",
