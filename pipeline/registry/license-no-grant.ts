@@ -240,6 +240,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "聖籠町", license: "Copyright © 2025 SEIRO TOWN. All Rights Reserved." },
   { who: "多古町", license: "Copyright © 2018 TAKO Town. All Rights Reserved." },
   { who: "板倉町（群馬県）", license: "Copyright © Itakura town All Rights Reserved." },
+  { who: "熊野市", license: "© 2023 Kumano City（熊野市公式ホームページ フッター）。著作権・利用条件に関する規約のページは市サイトに見当たらない（2026-12-10 時点で確認）。" },
+  { who: "安芸市", license: "© Aki City" },
+  { who: "玉城町", license: "Copyright © Tamaki Town. All Rights Reserved.（玉城町ポータルサイト フッター）。著作権・利用条件に関する規約のページは町サイトに存在しない（2026-12-10 時点で確認）。" },
   // 第145巡（2026-12-10・docs/data-sources.md §13-163）: 芳賀町は福智町・宮若市と同じ「許可なく…使用しないでください」型（語彙に当たらない）。
   //   南箕輪村は著作権・利用条件の条項がサイトに無くフッターだけ。
   { who: "芳賀町", license: "芳賀町ホームページに掲載されている情報（文字、写真、イラストなど）の著作権は、特にそのページに記載がない限り芳賀町に帰属します。また、これらの情報について、個人が自分だけで楽しむために使用する場合を除き、許可なく内容の引用、転載、複写、販売などの目的で使用しないでください。詳しくは、芳賀町企画課広報広聴係へお問い合わせください。" },
