@@ -5191,6 +5191,25 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mifune-yosansho-${fy}`, muniCode: "434418", muniName: "御船町", prefName: "熊本県", isPref: false,
     })),
     // ---- 第137巡ここまで ----
+    // 第149巡（§13-167）。一般会計当初予算。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ichikawamisato-yosan-gaiyou-${fy}`, muniCode: "193461", muniName: "市川三郷町", prefName: "山梨県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r3", "r2"] as const).map((fy) => ({
+      srcId: `daigo-yosansho-${fy}`, muniCode: "083640", muniName: "大子町", prefName: "茨城県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `anpachi-yosansho-${fy}`, muniCode: "213837", muniName: "安八町", prefName: "岐阜県", isPref: false,
+    })),
+    ...(["r8", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `yakumo-yosan-gaiyou-${fy}`, muniCode: "013463", muniName: "八雲町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kanan-yosansho-${fy}`, muniCode: "273821", muniName: "河南町", prefName: "大阪府", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `namie-yosan-shiryou-${fy}`, muniCode: "075477", muniName: "浪江町", prefName: "福島県", isPref: false,
+    })),
     // 第143巡（§13-161）。一般会計当初予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kawai-yosan-${fy}`, muniCode: "294276", muniName: "河合町", prefName: "奈良県", isPref: false,

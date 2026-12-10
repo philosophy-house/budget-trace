@@ -557,4 +557,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   // 第138巡（2026-12-09・docs/data-sources.md §13-156）
   { code: "343692", name: "北広島町", fy: "R7", evidence: "町の当初予算の概要（/uploaded/attachment/24774.pdf）物理 p.2「令和７年度当初予算（骨格）編成方針」", ref: "docs/data-sources.md §13-156" },
   { code: "343692", name: "北広島町", fy: "R3", evidence: "町の当初予算の概要（/uploaded/attachment/14170.pdf）「必要最小限度の経費を中心とした骨格予算を編成しました。」", ref: "docs/data-sources.md §13-156" },
+  // 第149巡（2026-12-10・docs/data-sources.md §13-167）
+  { code: "213837", name: "安八町", fy: "R5", evidence: "「安八町令和５年度予算（案）の概要」（/cmsfiles/contents/0000000/675/R5yosan01.pdf）p.1「首長改選の時期に当たり、骨格予算を前提とした編成に努めました。」（2026-12-10 に発行元から取得して pdftotext で照合）", ref: "docs/data-sources.md §13-167" },
 ];
