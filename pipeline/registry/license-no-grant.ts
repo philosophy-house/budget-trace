@@ -336,6 +336,8 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
   //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
   { who: "芦別市", license: "Copyright © Ashibetsu City 2018 All Rights Reserved." },
+  // 第171巡（2026-12-10・docs/data-sources.md §13-189）: 「著作権と免責事項について」は権利の帰属だけで許諾の述語が無い（「無断」「禁じ」も無い）
+  { who: "宮田村", license: "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。" },
   // 第170巡（2026-12-10・docs/data-sources.md §13-188）: 著作権・利用条件・リンクのページがサイトに無く、フッターだけ
   { who: "河内町（茨城）", license: "©KAWACHI TOWN." },
   { who: "五霞町", license: "© GOKA TOWN." },
