@@ -6918,7 +6918,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 弥彦村（153427）R7・R6・R5。予算書の第1表・事項別明細書は文字がアウトライン化された図形（テキスト層・画像・フォントとも0）。説明書に款別一覧表が無い。
     code: "153427", name: "弥彦村", dataset: "budget", fiscalYears: ["R7", "R6", "R5"],
     categories: ["broken-text-layer", "format-mismatch"],
-    reason: "この年度の予算書は、文字が図形として描かれていて読み取れない。予算の説明書には款別の一覧表が無く、万円に丸めた歳出の表だけがある。",
+    reason: "この年度の予算書は、文字が図形として描かれていて読み取れない。予算の説明書には、前年度と並べた款別の表が無い。",
     url: "https://www.vill.yahiko.niigata.jp/administration/?category=119",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
   },
@@ -6939,10 +6939,10 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
   },
   {
-    // 三川町（064262）R7。概況の令和7年版が出ていない（WARP: R6 版の掲載が 2026-04 まで、2026-07 から R8 版）。わかりやすい予算書・町政資料は円グラフと説明文だけ。
+    // 三川町（064262）R7。概況の令和7年版が見当たらない（WARP: R6 版の掲載が 2026-04 まで、2026-07 から R8 版）。わかりやすい予算書・町政資料は円グラフと説明文だけ。
     code: "064262", name: "三川町", dataset: "budget", fiscalYears: ["R7"],
     categories: ["no-material", "format-mismatch"],
-    reason: "この年度の版の町の概況は発行されていない。同じ年度のわかりやすい予算書と町政資料は円グラフと説明文だけで、前年度と並べた款別の表が無い。",
+    reason: "この年度の版の町の概況は、町のウェブサイトにも国立国会図書館の保存した写しにも見当たらない。同じ年度のわかりやすい予算書と町政資料は円グラフと説明文だけで、前年度と並べた款別の表が無い。",
     url: "https://www.town.mikawa.yamagata.jp/town/matisiryou/gaikyou.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
   },
@@ -6958,7 +6958,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 最上町（063622）R7〜R4。公開資料のページにも予算の概要のページにも掲載が無く、Wayback の 2023-02-11〜2026-01-18 の取得分でも一度も載っていない。
     code: "063622", name: "最上町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4"],
     categories: ["no-material"],
-    reason: "この年度の予算の概要は町のウェブサイトに一度も掲載されていない。",
+    reason: "この年度の予算の概要は、確認日の時点で町のウェブサイトに掲載が無く、2023年2月以降のインターネットアーカイブの取得分にも載っていない。",
     url: "https://town.mogami.lg.jp/admin/03koukai-shiryou/01soumu-data.php",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
   },
