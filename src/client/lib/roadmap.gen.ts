@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1005,
+  "budgetCount": 1012,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 6942,
-  "fileCount": 9652,
-  "archivedCount": 5233,
+  "sourceCount": 6981,
+  "fileCount": 9691,
+  "archivedCount": 5240,
   "licenseOpen": 151,
-  "licensePermission": 6694,
+  "licensePermission": 6733,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1283,6 +1283,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "芳賀町",
+      "code": "093459",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "高根沢町",
       "code": "093866",
       "years": 7,
@@ -1493,6 +1499,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "勝浦市",
+      "code": "122181",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "鴨川市",
       "code": "122238",
       "years": 7,
@@ -1687,6 +1699,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "あきる野市",
       "code": "132284",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "日の出町",
+      "code": "133051",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2305,6 +2323,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "蟹江町",
       "code": "234257",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "南知多町",
+      "code": "234451",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4457,6 +4481,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "大洗町",
+      "code": "083097",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "東海村",
       "code": "083411",
       "years": 5,
@@ -5177,6 +5207,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "利根町",
+      "code": "085642",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "富岡市",
       "code": "102105",
       "years": 3,
@@ -5205,6 +5241,12 @@ export const ROADMAP_PROGRESS = {
       "code": "152277",
       "years": 3,
       "range": "R4〜R8（3年度）"
+    },
+    {
+      "name": "南箕輪村",
+      "code": "203858",
+      "years": 3,
+      "range": "R2〜R8（3年度）"
     },
     {
       "name": "岐阜市",
