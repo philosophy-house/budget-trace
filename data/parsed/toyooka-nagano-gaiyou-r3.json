@@ -1,0 +1,380 @@
+{
+  "docType": "budget-book",
+  "sourceId": "toyooka-nagano-gaiyou-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-10T13:38:43.180Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 4653000,
+  "expenditureTotal": 4653000,
+  "prevRevenueTotal": 4564000,
+  "prevExpenditureTotal": 4564000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "村税",
+      "amount": 609831,
+      "prevAmount": 657686,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 17508,
+      "prevAmount": 18559,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 74736,
+      "prevAmount": 83514,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 401921,
+      "prevAmount": 403561,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 31673,
+      "prevAmount": 19310,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 56093,
+      "prevAmount": 40062,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 100101,
+      "prevAmount": 363119,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 400000,
+      "prevAmount": 374000,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 62991,
+      "prevAmount": 64991,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金・配当割交付金",
+      "amount": 2300,
+      "prevAmount": 2500,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1000,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 4000,
+      "prevAmount": 3700,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 130000,
+      "prevAmount": 125000,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "自動車税環境性能割交付金",
+      "amount": 3600,
+      "prevAmount": 5500,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 6500,
+      "prevAmount": 3500,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 800,
+      "prevAmount": 800,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 1750000,
+      "prevAmount": 1634000,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 396027,
+      "prevAmount": 336989,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "県支出金",
+      "amount": 224719,
+      "prevAmount": 228409,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "村債",
+      "amount": 379200,
+      "prevAmount": 197800,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 12
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 60867,
+      "prevAmount": 61197,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1132688,
+      "prevAmount": 1056047,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1120340,
+      "prevAmount": 1110732,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 462654,
+      "prevAmount": 446747,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 297,
+      "prevAmount": 277,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 274993,
+      "prevAmount": 314326,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 149679,
+      "prevAmount": 82273,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 428002,
+      "prevAmount": 505578,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 187707,
+      "prevAmount": 158523,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 376469,
+      "prevAmount": 408747,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 0,
+      "prevAmount": 0,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 458604,
+      "prevAmount": 418853,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 700,
+      "prevAmount": 700,
+      "locator": {
+        "file": "R3wakariyasuiyosansyo.pdf",
+        "page": 10
+      }
+    }
+  ]
+}
