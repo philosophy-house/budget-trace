@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1090,
+  "budgetCount": 1096,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-10",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 7386,
-  "fileCount": 10096,
-  "archivedCount": 5274,
+  "sourceCount": 7414,
+  "fileCount": 10124,
+  "archivedCount": 5276,
   "licenseOpen": 162,
-  "licensePermission": 7127,
+  "licensePermission": 7155,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1493,6 +1493,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "小鹿野町",
+      "code": "113654",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "神川町",
       "code": "113832",
       "years": 7,
@@ -1829,6 +1835,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "中井町",
+      "code": "143618",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "開成町",
       "code": "143669",
       "years": 7,
@@ -2041,6 +2053,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "市川三郷町",
       "code": "193461",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "身延町",
+      "code": "193658",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -5579,6 +5597,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "塩谷町",
+      "code": "093840",
+      "years": 3,
+      "range": "R3〜R8（3年度）"
+    },
+    {
       "name": "富岡市",
       "code": "102105",
       "years": 3,
@@ -5915,6 +5939,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（2年度）"
     },
     {
+      "name": "皆野町",
+      "code": "113620",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
       "name": "宮代町",
       "code": "114421",
       "years": 2,
@@ -5937,6 +5967,12 @@ export const ROADMAP_PROGRESS = {
       "code": "143634",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "山北町",
+      "code": "143642",
+      "years": 2,
+      "range": "R2〜R3（2年度）"
     },
     {
       "name": "新潟市",
