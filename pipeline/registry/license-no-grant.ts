@@ -276,4 +276,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "大木町（福岡県）", license: "Copyright (c)2020 Oki Town.All Rights Reserved." },
   { who: "川西町（山形県）", license: "Copyright (c) Town of Kawanishi All rights reserved" },
   { who: "南会津町", license: "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved." },
+  // 第160巡（2026-12-10・docs/data-sources.md §13-178）: 奥出雲町・坂町は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
+  { who: "奥出雲町", license: "©OKUIZUMO TOWN" },
+  { who: "坂町", license: "© Saka Town All Rights Reserved." },
+  // 太子町（大阪府）も著作権・利用条件・リンクの条項がサイトに無くフッターだけ（兵庫県太子町の原文とは別）
+  { who: "太子町（大阪府）", license: "Copyright (c) Taishi Town" },
 ];

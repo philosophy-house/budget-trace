@@ -603,4 +603,7 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "423912", name: "佐々町", fy: "R7", evidence: "「令和7年度 施政の概要と予算説明書」（/kiji0035710/3_5710_shiryou1_o2cz8uru.pdf）「令和7年度当初予算は骨格予算であり、義務的経費の経常的経費や継続事業、補助事業を主として編成しています」「令和７年度当初予算額は、骨格予算として編成しており7,463,000千円」（2026-12-10 に pdftotext で照合）", ref: "docs/data-sources.md §13-171" },
   { code: "423912", name: "佐々町", fy: "R3", evidence: "「令和3年度 施政の概要と予算説明書」（/kiji0033472/3_3472_shiryou1_45cb6hil.pdf）「令和３年度当初予算は骨格予算であり、義務的経費の経常的経費や継続事業、補助事業を主として編成しています」（2026-12-10 に pdftotext で照合）", ref: "docs/data-sources.md §13-171" },
   { code: "435147", name: "あさぎり町", fy: "R5", evidence: "「広報あさぎり」令和5年5月号 p.9「４月に町長選挙が行われることから、義務的経費や継続事業を中心とした「骨格予算」として編成しました」（2026-12-10 に pdftotext で照合）。あさぎり町は未収録（予算書がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-171" },
+  // 第160巡（2026-12-10・docs/data-sources.md §13-178）
+  { code: "273813", name: "太子町", fy: "R6", evidence: "大阪府「令和６年度当初予算 太子町」（/documents/15346/town_taishi.pdf・現在 404。WARP 20241023 の写しで照合）「令和６年度当初予算案の編成にあたっては、４月に町長選挙が執行されたことから、骨格予算として編成し、令和６年度６月補正予算にて改めて、今年度の主要施策事業についての予算編成を行った。」。広報たいし R6.5 号（/material/files/group/1/kouhour605.pdf）物理 p.2「令和６年度当初予算は、４月に町長選挙を控えていたため、義務的経費を中心に「骨格予算」として編成しました。」", ref: "docs/data-sources.md §13-178" },
+  { code: "273813", name: "太子町", fy: "R2", evidence: "令和２年第１回太子町議会定例会会議録（/material/files/group/6/R2dai1teireikaigiroku.pdf）物理 p.16 議案第10号の提案理由「令和２年度の予算は、任期満了に伴う町長選挙が４月に執行されることにより、所謂、骨格予算として編成を致しております。」（2026-12-10 に pdftotext で照合）", ref: "docs/data-sources.md §13-178" },
 ];

@@ -1,0 +1,12 @@
+{
+  "sourceId": "taishi-osaka-yosan-sokatsu-r2",
+  "files": [
+    {
+      "filename": "R2tousyo.pdf",
+      "sha256": "45f7763099e8ddcb766edb2c1f75ee6308dc9829f9078cbfb8793ffecfcdbb58",
+      "bytes": 7732829,
+      "fetchedAt": "2026-12-10T11:53:03.356Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20221110/20221110044355id_/https://www.town.taishi.osaka.jp/material/files/group/9/R2tousyo.pdf"
+    }
+  ]
+}
