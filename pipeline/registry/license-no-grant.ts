@@ -276,4 +276,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "大木町（福岡県）", license: "Copyright (c)2020 Oki Town.All Rights Reserved." },
   { who: "川西町（山形県）", license: "Copyright (c) Town of Kawanishi All rights reserved" },
   { who: "南会津町", license: "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved." },
+  // 第159巡（2026-12-10・docs/data-sources.md §13-177）: 朝日町（三重県）は著作権・利用条件・リンクの条項がサイトに無くフッターだけ。
+  //   オープンデータ規約は「本規約は、掲載データにおいてのみ適用されます。」で、掲載データ6件に予算・財政は無い ⇒ 要許可へ倒す
+  { who: "朝日町（三重県）", license: "Copyright © Asahi Town. All Rights Reserved." },
 ];
