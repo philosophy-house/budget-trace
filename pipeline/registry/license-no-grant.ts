@@ -395,4 +395,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   //   小海町はフッターにも著作権表示が無いので、状況を書いた文字列（registry の license と同じ）を載せる。
   { who: "長和町", license: "Copyright (c) 2024 NAGAWA TOWN. All Rights Reserved." },
   { who: "小海町", license: "小海町ウェブサイト掲載資料（同サイトに著作権・利用条件・リンクの規定ページが無く、全ページ共通のフッターにも著作権表示が無い。確認日 2026-12-11）" },
+  // 第184巡（2026-12-10・docs/data-sources.md §13-202）: 富加町・三朝町は著作権・利用条件・リンクのページがサイトに無くフッターだけ。
+  //   吉野町（奈良県）は「著作権について」が権利の所在だけを述べる（宇陀市・西海市と同文）
+  { who: "富加町", license: "Copyright © TOMIKA TOWN All rights Reserved." },
+  { who: "三朝町", license: "Copyright © 2016 三朝町役場. All Rights Reserved." },
+  //   高森町（熊本県）は 2025 年のドメイン変更後のサイトに著作権・利用条件・リンクの条項が無くフッターだけ
+  { who: "高森町（熊本県）", license: "Copyrights© Town Takamori All rights reserved." },
+  { who: "吉野町（奈良県）", license: "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、吉野町または著作権を有する第三者の財産であり、著作権によって保護されています。" },
 ];
