@@ -1023,6 +1023,15 @@ const MUNI_SLUGS: Record<string, string> = {
   "341002": "hiroshima",
   "281000": "kobe",
   "263036": "oyamazaki",
+  // 第158巡（2026-12-10）
+  "113484": "hatoyama",
+  "113832": "kamikawa-saitama", // ⚠ 北海道上川町と読みが同じ
+  "113816": "misato-saitama", // ⚠ 三郷市 112372 が "misato"
+  "113492": "tokigawa",
+  "143634": "matsuda",
+  "153613": "tagami",
+  "163431": "asahi-toyama", // ⚠ 旭市 122157 が "asahi"
+  "173860": "hodatsushimizu",
   // 第151巡（2026-12-10）
   "084425": "miho", "203629": "fujimi-nagano", "153079": "seiro", "094111": "nakagawa-tochigi",
   "123471": "tako", "205214": "sakaki", "105210": "itakura", "124036": "kujukuri",
