@@ -390,5 +390,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   //   豊丘村は予算ページのフッターの版（`@`・全角スペースは原文のまま）
   { who: "豊丘村", license: "Copyright @ Village of Toyooka　All Rights Reserved" },
   //   高山村（長野県）はサイトマップに著作権・リンク・サイトポリシーのページが無い
-  { who: "高山村（長野県）", license: "Copyright © Takayama Village All rights Reserved." },
+  { who: "高山村（長野県）", license: "Copyright © Takayama Village All rights Reserved." },  // 第187巡（2026-12-11・docs/data-sources.md §13-205）: 浦幌町は「このサイトの考え方」の著作権の段が許諾の述語を持たず、
+  //   「当該ページの問い合わせ先に利用可能かご確認ください」と確認を求める書き方（open・要許可どちらの語彙にも当たらない）
+  //   横浜町（青森県）は著作権・利用条件・リンクの条項がサイトに無く（サイトマップ全体で0件）、全ページ共通のフッターだけ
+  { who: "横浜町（青森県）", license: "Copyright (C) Yokohama Town, All Rights Reserved." },
+  { who: "浦幌町", license: "このホームページのコンテンツについては、町が著作権を有するもののほか、素材集等も活用しています。特に記載のない限り、複写・利用等を行う場合、当該ページの問い合わせ先に利用可能かご確認ください。" },
 ];

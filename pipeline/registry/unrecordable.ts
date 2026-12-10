@@ -7661,6 +7661,78 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-197",
   },
   // ---- 第179巡ここまで ----
+  // ==== 第187巡（2026-12-11・docs/data-sources.md §13-205）====
+  {
+    // 小清水町（015474）。財政のページ（/hotnews/category/125.html）は財政比較分析表・財務書類・「小清水町の家計簿」（決算）などで予算書・予算の概要が無い。
+    //   款別の比較は広報こしみず4月号の見開き「其の2 一般会計歳入・歳出の内訳と当初予算の比較」（千円）だけで、歳入は「地方譲与税ほか」
+    //   「諸収入」（財産収入・寄附金・繰越金・諸収入）に款をまとめた10区分。R8・R7・R6・R3 の号は文字がアウトライン化（フォント0・抽出1バイト）。
+    code: "015474", name: "小清水町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "broken-text-layer"],
+    reason: "予算書・予算の概要がウェブに無い。前年度当初と比べた款別の表は広報の見開きだけで、歳入は複数の款をまとめた10区分になっている。令和8・7・6・3年度の号は文字がアウトライン化されていて抽出できない。",
+    url: "https://www.town.koshimizu.hokkaido.jp/hotnews/category/125.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-205",
+  },
+  {
+    // 羅臼町（016942）。「羅臼町の財政状況」（/pages/view/115）の「羅臼の台所事情」予算（R8〜R2）は町政だより掲載の1枚もの。
+    //   一般会計の歳入・歳出は当年度の額（億・万円）だけで、前年度との比較は会計別の総額だけ。歳出は人件費を「職員費」として各款から分けた独自の区分。
+    //   予算書・議会の予算議案は財政ページ・議会ページ・サイトマップに無い。
+    code: "016942", name: "羅臼町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "町が公表する当初予算の資料は広報の1枚もので、款別の額は当年度だけで前年度当初の額が無い。歳出は人件費を「職員費」として各款から分けた独自の区分になっている。予算書はウェブに無い。",
+    url: "https://www.rausu-town.jp/pages/view/115",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-205",
+  },
+  {
+    // 上ノ国町（013625）。サイトマップに予算のページが無く、「上ノ国町の財政」（/hotnews/category/165.html）は決算系だけ。
+    //   広報かみのくに5月号の予算特集（R8 No.777・R7 No.765・R6・R5）は款別が円グラフの万円で前年度の額が無い。R4 は広報 2022年3〜7月号に予算特集が無い。
+    //   議会だより217号 p.14「令和７年度各会計予算額」は会計別の当初比較だけ。R3・R2 の広報は確かめていない。
+    code: "013625", name: "上ノ国町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "予算書・予算の概要がウェブに無い。款別の額は広報の円グラフだけで、万円に丸めた当年度の額しか無く前年度の額も無い。議会だよりの当初予算の比較は会計別で、款別が無い。",
+    url: "https://www.town.kaminokuni.lg.jp/kouhou/",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-205",
+  },
+  {
+    // えりも町（016098）。財政状況（/section/soumu/u9c3nn000000043t.html）の「えりも町の当初予算」（R8〜R2・R3 は骨格と6月補正後の2版）は
+    //   一般会計の歳入が款別の円グラフ（当年度だけ）、歳出が性質別の円グラフだけで、前年度の比較は会計別の総額だけ。本文に「議会費」「民生費」は0件。
+    //   議会だより第57号・広報えりも 2026年3〜5月号にも款別の歳出は無い。予算書はウェブに無い。
+    code: "016098", name: "えりも町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "当初予算の概要は、歳出が性質別（人件費・物件費など）の円グラフだけで款別の歳出が無く、歳入も当年度の額だけで前年度の額が無い。予算書はウェブに無い。",
+    url: "https://www.town.erimo.lg.jp/section/soumu/u9c3nn000000043t.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-205",
+  },
+  {
+    // 雄武町（015636）。「わかりやすい予算書・決算書」（/gyoseijoho/zaiseijoho/4164.html）の予算書（R8〜R3）は、歳入が町税・地方譲与税等・
+    //   地方交付税・国・道支出金・町債・その他の6区分、歳出は労働費・諸支出金・予備費を「その他」にまとめた11行で、億・万円に丸める。
+    //   R2 は単独の資料が無い。財政状況の公表は予算現額（補正後）で当初額も前年度額も無い。
+    code: "015636", name: "雄武町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "ウェブにある当初予算の資料は住民向けの「わかりやすい予算書」だけで、歳入を6区分にまとめ、歳出も3つの款を「その他」にまとめているため款別になっていない。予算書はウェブに無い。",
+    url: "https://www.town.oumu.hokkaido.jp/gyoseijoho/zaiseijoho/4164.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-205",
+  },
+  {
+    // 大間町（024236）。全公開情報の一覧（2017年分から）と企画経営課のお知らせに当初予算の資料が無い。財政状況の公表（前期・後期）は
+    //   款別の予算現計額（9/30・3/31 時点の補正後）と収入済額で、当初額も前年度の列も無い。議会だより5月号は当初予算を文章で書くだけ。
+    //   旧サイト /docs/ の Wayback の CDX にも予算書・予算の概要の URL は無い。
+    code: "024236", name: "大間町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "当初予算を款別に前年度と並べた資料をウェブに出していない。財政状況の公表は補正後の予算現計額で当初額も前年度の額も無く、議会だよりは文章だけ。",
+    url: "https://www.town.ooma.lg.jp/allpub_index.html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-205",
+  },
+  {
+    // 横浜町（青森県・024066）R2。予算書は R8〜R5 だけ掲載。R2 の財政説明書（/index.cfm/9,1157,c,html/1157/20200528-094159.pdf）p.3 の款別表は
+    //   予備費が 1,000（p.5 の財源内訳と R3 の前年度列は 500）で、歳出合計 3,855,500 が歳入合計 3,855,000 と合わない（原典の誤植）。
+    //   R2 の予算書は Wayback・WARP を確かめていない。
+    code: "024066", name: "横浜町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["format-mismatch"],
+    reason: "この年度の予算書はウェブに無く、財政説明書の款別の表は予備費の額と歳出合計が同じ資料の別の表・翌年度の前年度の額と合わない（歳入合計とも500千円ずれる）。",
+    url: "https://www.town.yokohama.lg.jp/index.cfm/9,1157,27,150,html",
+    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-205",
+  },
+  // ---- 第187巡ここまで ----
   // ---- 第181巡（§13-199）----
   {
     // 川北町（石川県）。予算書・予算説明書・予算概要はウェブに無い（財政ページ /gyosei1/soumu/entry-172.html とサイトマップで確認）。
