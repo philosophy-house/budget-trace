@@ -1,0 +1,12 @@
+{
+  "sourceId": "tarumizu-yosansho-r3",
+  "files": [
+    {
+      "filename": "r3yosan.pdf",
+      "sha256": "a350c1c2bfaa96d3b8b4b5f19424be4820d386eede55d1335566dbce477eb081",
+      "bytes": 1560230,
+      "fetchedAt": "2026-12-10T11:42:38.765Z",
+      "fetchedFrom": "https://www.city.tarumizu.lg.jp/zaimu/shise/yosan/yosan/documents/r3yosan.pdf"
+    }
+  ]
+}
