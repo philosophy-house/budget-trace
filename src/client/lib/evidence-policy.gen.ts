@@ -54780,5 +54780,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.namie.fukushima.jp/uploaded/attachment/15091.pdf",
     "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
     "target": "file"
+  },
+  "/sources/noto-town-yosansho-r8/R8yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.noto.lg.jp/material/files/group/11/R8yosansyo.pdf",
+    "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、能登町ホームページに掲載されている写真、イラスト、音声、動画、記事等は、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/noto-town-yosansho-r7/R7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.noto.lg.jp/material/files/group/1/R7.pdf",
+    "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、能登町ホームページに掲載されている写真、イラスト、音声、動画、記事等は、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/noto-town-yosansho-r5/0000022969.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.noto.lg.jp/material/files/group/11/0000022969.pdf",
+    "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、能登町ホームページに掲載されている写真、イラスト、音声、動画、記事等は、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/noto-town-yosansho-r4/0000021344.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220512/20220511093348id_/http://www.town.noto.lg.jp/open/info/0000021344.pdf",
+    "license": "私的使用のための複製や引用など著作権法上認められた場合を除き、能登町ホームページに掲載されている写真、イラスト、音声、動画、記事等は、無断で複製・転用することはできません。",
+    "target": "file"
   }
 };
