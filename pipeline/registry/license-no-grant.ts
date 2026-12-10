@@ -303,9 +303,21 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "嘉島町", license: "Copyright © 2016 KASHIMA TOWN All rights reserved." },
   // 第156巡（2026-12-10・docs/data-sources.md §13-174）: 白鷹町は南陽市とほぼ同文（引用・転載は「ご相談ください」）で、許諾の述語が無く unverified に落ちる
   { who: "白鷹町", license: "白鷹町ホームページに掲載されている個々の情報（文章、写真、イラストなど）は、原則として白鷹町に帰属し、著作権の対象となっています。（一部の画像等の著作権は、原著作者が所有しています。）また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当町ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメール(kikaku@so.town.shirataka.yamagata.jp)などでご相談ください。（加工についてはお断りする場合があります。）" },
+<<<<<<< HEAD
   // 第164巡（2026-12-10・docs/data-sources.md §13-182）: 村田町は著作権・利用条件・リンクの条項がサイトに無くフッターだけ
   //   （オープンデータ規約の CC BY は「オープンデータライブラリ」掲載分に限ると規約自身が明記し、予算・財政は0件）
   { who: "村田町", license: "© Murata Town. All Rights Reserved." },
+=======
+  // 第168巡（2026-12-10・docs/data-sources.md §13-186）: 甲佐町は権利の所在だけで許諾の述語が無い（御嵩町と同じ文型）、
+  //   今帰仁村は「許可無く…出来ません」が語彙（なく・できません）に当たらず unverified に落ちる、
+  //   錦町（熊本県）・和水町・江北町・南阿蘇村は著作権・利用条件の条項がサイトに無くフッターだけ
+  { who: "甲佐町", license: "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。" },
+  { who: "今帰仁村", license: "今帰仁村公式ホームページに掲載されているすべての情報（文章・写真・イラスト等）については、著作権法で認められる場合を除き、今帰仁村の許可無く複製・転載・販売することは出来ません。" },
+  { who: "錦町（熊本県）", license: "Copyrights(c)2023 Nishiki Town All Rights Reserved" },
+  { who: "和水町", license: "Copyright (C) Town Nagomi All rights reserved" },
+  { who: "江北町", license: "Copyrights(c)2018 town kouhoku All Rights Reserved" },
+  { who: "南阿蘇村", license: "Copyright 2020 Minami Aso village. All rights reserved." },
+>>>>>>> origin/main
   // 第154巡（2026-12-10・docs/data-sources.md §13-172）: 著作権・利用条件の条項がサイトに無く、フッターだけ（「このサイトについて」はリンクとアプリの2項目）
   { who: "野辺地町", license: "copyright (c) Noheji Town All Right Reserved." },
   //   芦別市はフッターの「リンク」「著作権・免責事項」が HTML のコメントアウトで消されていて、ページも無い
