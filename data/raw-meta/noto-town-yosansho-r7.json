@@ -1,0 +1,12 @@
+{
+  "sourceId": "noto-town-yosansho-r7",
+  "files": [
+    {
+      "filename": "R7.pdf",
+      "sha256": "b4399c262c8202165f54e9f0f88acf821076c4723536dd831019f455fbd90c89",
+      "bytes": 3211391,
+      "fetchedAt": "2026-12-10T10:24:00.575Z",
+      "fetchedFrom": "https://www.town.noto.lg.jp/material/files/group/1/R7.pdf"
+    }
+  ]
+}
