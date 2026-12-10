@@ -235,4 +235,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "御船町", license: "Copyrights(c)2017 MifuneTown All Rights Reserved" },
   // 御嵩町（2026-12-03・docs/data-sources.md §13-154）: 権利の所在だけで許諾の述語が無い（日野町・陸前高田と同じ型）
   { who: "御嵩町", license: "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。" },
+  // 第153巡（2026-12-10・docs/data-sources.md §13-171）: 著作権・利用条件の条項がサイトに無く、フッターだけ
+  //   （波佐見町は「ホームページについて」「プライバシーポリシー」のリンク先が 404）
+  { who: "波佐見町", license: "©2025 Hasami Town" },
+  { who: "佐々町", license: "Copyright(C)2018 town saza. All rights reserved." },
+  { who: "大木町（福岡県）", license: "Copyright (c)2020 Oki Town.All Rights Reserved." },
+  { who: "川西町（山形県）", license: "Copyright (c) Town of Kawanishi All rights reserved" },
+  { who: "南会津町", license: "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved." },
 ];
