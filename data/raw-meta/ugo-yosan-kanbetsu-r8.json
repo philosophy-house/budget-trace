@@ -1,0 +1,19 @@
+{
+  "sourceId": "ugo-yosan-kanbetsu-r8",
+  "files": [
+    {
+      "filename": "R8第5表歳入.pdf",
+      "sha256": "81e469502ec6f49547ab2bd7a11e50c35440cfee9510a685925b91b339bd745b",
+      "bytes": 83093,
+      "fetchedAt": "2026-12-10T11:46:11.706Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/R%EF%BC%98%E4%BA%88%E7%AE%97/R8%E7%AC%AC5%E8%A1%A8%E6%AD%B3%E5%85%A5.pdf"
+    },
+    {
+      "filename": "R8第5表目的別.pdf",
+      "sha256": "a1968b01bb014aaca456274f6f0b1cfdff63b3bc6e1c7a350d8722ccf04ce88c",
+      "bytes": 62114,
+      "fetchedAt": "2026-12-10T11:46:12.054Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/zaimu/File/R%EF%BC%98%E4%BA%88%E7%AE%97/R8%E7%AC%AC5%E8%A1%A8%E7%9B%AE%E7%9A%84%E5%88%A5.pdf"
+    }
+  ]
+}
