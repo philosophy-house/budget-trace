@@ -54846,5 +54846,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20250512/20250512072157id_/https://www.city.toba.mie.jp/material/files/group/4/r2setumeisyuyoujigyo.pdf",
     "license": "鳥羽市ホームページの全部もしくは一部について、「私的使用」「引用」など著作権法上認められている行為として適切な方法で利用する場合を除き、鳥羽市に無断で複製・転用することはできません。",
     "target": "file"
+  },
+  "/sources/tadaoka-yosansho-r8/r8i.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tadaoka.osaka.jp/material/files/group/6/r8i.pdf",
+    "license": "法律上の「私的利用」、その他法律によって認められる範囲を超えて、本ホームページに掲載されているコンテンツの全部または一部を許可なく使用（複製、引用、改変、掲示、送信、頒布、販売等を含む）することはできません。",
+    "target": "file"
+  },
+  "/sources/tadaoka-yosansho-r7/r7i.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tadaoka.osaka.jp/material/files/group/6/r7i.pdf",
+    "license": "法律上の「私的利用」、その他法律によって認められる範囲を超えて、本ホームページに掲載されているコンテンツの全部または一部を許可なく使用（複製、引用、改変、掲示、送信、頒布、販売等を含む）することはできません。",
+    "target": "file"
+  },
+  "/sources/tadaoka-yosansho-r6/R6ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tadaoka.osaka.jp/material/files/group/6/R6ippan.pdf",
+    "license": "法律上の「私的利用」、その他法律によって認められる範囲を超えて、本ホームページに掲載されているコンテンツの全部または一部を許可なく使用（複製、引用、改変、掲示、送信、頒布、販売等を含む）することはできません。",
+    "target": "file"
+  },
+  "/sources/tadaoka-yosansho-r5/r5i.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tadaoka.osaka.jp/material/files/group/6/r5i.pdf",
+    "license": "法律上の「私的利用」、その他法律によって認められる範囲を超えて、本ホームページに掲載されているコンテンツの全部または一部を許可なく使用（複製、引用、改変、掲示、送信、頒布、販売等を含む）することはできません。",
+    "target": "file"
   }
 };
