@@ -502,6 +502,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "124265": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "予算書がスキャン画像で、テキストが入っていない。",
+        "checkedOn": "2026-12-10"
+      }
+    ]
+  },
   "131016": {
     "budget": [
       {

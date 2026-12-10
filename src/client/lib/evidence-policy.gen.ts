@@ -59425,6 +59425,42 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright © Takayama Village All rights Reserved.",
     "target": "file"
   },
+  "/sources/nagara-yosansho-r8/6689.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nagara-yosansho-r7/5679.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nagara-yosansho-r6/4857.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nagara-yosansho-r5/4248.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240720224631/https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nagara-yosansho-r4/3649.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20221201053217/https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nagara-yosansho-r3/2793.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20221201053217/https://www.town.nagara.chiba.jp/soshiki/2/51.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、長柄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
   "/sources/takamori-nagano-yosansho-r8/令和8年度　高森町一般会計予算書.pdf": {
     "mode": "origin",
     "href": "https://www.town.nagano-takamori.lg.jp/fs/7/4/3/4/7/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E3%80%80%E9%AB%98%E6%A3%AE%E7%94%BA%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",

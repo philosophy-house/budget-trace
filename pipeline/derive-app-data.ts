@@ -5234,6 +5234,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r7", "r6"] as const).map((fy) => ({
       srcId: `takayama-nagano-yosan-gaiyou-${fy}`, muniCode: "205435", muniName: "高山村", prefName: "長野県", isPref: false,
     })),
+    // 長柄町は予算書の総括（R5〜R3 は Wayback の写し。R2 はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `nagara-yosansho-${fy}`, muniCode: "124265", muniName: "長柄町", prefName: "千葉県", isPref: false,
+    })),
     // ---- 第181巡ここまで ----
     // 第154巡（§13-172）。斜里町は R8・R7 が予算説明書、R6〜R2 が予算の概要。階上町は R8 の予算に関する説明書だけ（R7〜R2 は unrecordable.ts）。
     ...(["r8", "r7"] as const).map((fy) => ({

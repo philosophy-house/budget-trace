@@ -668,6 +668,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "143839": "manazuru",
   "204161": "toyooka-nagano", // ⚠ 兵庫県豊岡市 282090 が "toyooka"
   "205435": "takayama-nagano", // ⚠ 岐阜県高山市 212032 が "takayama"。群馬県高山村 104281 は未収録
+  "124265": "nagara",
   // ---- 第181巡ここまで ----
   // 第144巡（2026-12-10・§13-162）
   "012203": "shibetsu", // 北海道士別市。⚠ 標津町 016926 を足すときは "shibetsu-cho"
