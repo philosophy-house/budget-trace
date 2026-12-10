@@ -350,6 +350,8 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "一戸町", license: "Copyright (c) 2020 Ichinohe town. All Rights Reserved." },
   // 第180巡（2026-12-10・docs/data-sources.md §13-198）: 真室川町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   { who: "真室川町", license: "Copyright (c) 2024 Mamurogawa town. All Rights Reserved." },
+  // 第179巡（2026-12-10・docs/data-sources.md §13-197）: 夕張市は著作権・利用規約のページがサイトに無く、フッターだけ
+  { who: "夕張市", license: "Copyright © Yubari City. All rights reserved." },
   // 第181巡（2026-12-10・docs/data-sources.md §13-199）: 3団体とも著作権・利用条件の条項がサイトに無く、フッターだけ
   { who: "長瀞町", license: "Copyright(C) 2026 Nagatoro Town. All rights reserved." },
   //   真鶴町のオープンデータ図書館の CC BY 4.0 は「本サイトのデータ」に限る規約で、予算書 PDF は載っていない
