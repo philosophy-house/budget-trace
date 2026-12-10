@@ -1,0 +1,12 @@
+{
+  "sourceId": "chosei-yosansho-r2",
+  "files": [
+    {
+      "filename": "R2ippan.pdf",
+      "sha256": "4f8c6089a951f3b294205a058b45de95c06610a83922906e4621f3b3c225998e",
+      "bytes": 1185384,
+      "fetchedAt": "2026-12-10T11:46:17.557Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20200507/20200506183811id_/http://www.vill.chosei.chiba.jp/cmsfiles/contents/0000000/395/R2ippan.pdf"
+    }
+  ]
+}

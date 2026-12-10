@@ -57319,6 +57319,228 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "「吉備中央町ウェブサイト」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として吉備中央町に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、吉備中央町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "page"
   },
+  "/sources/tohnosho-yosansho-r8/R8yosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tohnosho.chiba.jp/material/files/group/4/R8yosansho.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tohnosho-yosansho-r7/R7yosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tohnosho.chiba.jp/material/files/group/4/R7yosansho.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tohnosho-yosansho-r6/R6yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tohnosho.chiba.jp/material/files/group/4/R6yosansyo.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tohnosho-yosansho-r5/r5yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tohnosho.chiba.jp/material/files/group/4/r5yosansyo.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tohnosho-yosansho-r4/r4tohnoshoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tohnosho.chiba.jp/material/files/group/4/r4tohnoshoyosan.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tohnosho-yosansho-r3/reiwa3yosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tohnosho.chiba.jp/material/files/group/4/reiwa3yosann.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tohnosho-yosansho-r2/reiwa2yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tohnosho.chiba.jp/material/files/group/4/reiwa2yosan.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kanra-ippan-yosansho-r3/3ipanyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kanra.lg.jp/kikaku/zaisei/finance/20210316115416.html",
+    "license": "本町ホームページの掲載コンテンツ（文書・画像等、及びその内容）に関する諸権利は、原則として甘楽町に帰属します。一部の画像等の著作権は、原著作者が所有しています。私的使用のための複製や引用など著作権法上認められた場合を除き、本町ホームページの掲載コンテンツについて無断で複製・転用することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kanra-ippan-yosansho-r2/ipan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kanra.lg.jp/kikaku/zaisei/finance/20200318173945.html",
+    "license": "本町ホームページの掲載コンテンツ（文書・画像等、及びその内容）に関する諸権利は、原則として甘楽町に帰属します。一部の画像等の著作権は、原著作者が所有しています。私的使用のための複製や引用など著作権法上認められた場合を除き、本町ホームページの掲載コンテンツについて無断で複製・転用することを禁止します。",
+    "target": "page"
+  },
+  "/sources/ichikai-yosan-gaiyou-r8/R8tousyo_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikai.tochigi.jp/div/kikaku/pdf/zaisei/R8tousyo_gaiyou.pdf",
+    "license": "市貝町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、市貝町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ichikai-yosan-gaiyou-r7/R7tousyo_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikai.tochigi.jp/div/kikaku/pdf/zaisei/R7tousyo_gaiyou.pdf",
+    "license": "市貝町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、市貝町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ichikai-yosan-gaiyou-r6/R6tousyo_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikai.tochigi.jp/div/kikaku/pdf/zaisei/R6tousyo_gaiyou.pdf",
+    "license": "市貝町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、市貝町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ichikai-yosan-gaiyou-r5/R5tousyo_gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikai.tochigi.jp/div/kikaku/pdf/zaisei/R5tousyo_gaiyou.pdf",
+    "license": "市貝町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、市貝町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ichikai-yosan-gaiyou-r4/R4gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikai.tochigi.jp/div/kikaku/pdf/R4gaiyou.pdf",
+    "license": "市貝町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、市貝町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ichikai-yosan-gaiyou-r3/R3gaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikai.tochigi.jp/div/kikaku/pdf/R3gaiyou.pdf",
+    "license": "市貝町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、市貝町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ichikai-yosan-gaiyou-r2/R2yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichikai.tochigi.jp/div/kikaku/pdf/R2yosan.pdf",
+    "license": "市貝町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、市貝町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/shirako-yosansho-r8/r8ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shirako.lg.jp/cmsfiles/contents/0000000/788/r8ippan.pdf",
+    "license": "Copyright (C) Shirako Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/shirako-yosansho-r7/r7ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shirako.lg.jp/cmsfiles/contents/0000000/788/r7ippan.pdf",
+    "license": "Copyright (C) Shirako Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/shirako-yosansho-r6/r6sankou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shirako.lg.jp/cmsfiles/contents/0000000/788/r6sankou.pdf",
+    "license": "Copyright (C) Shirako Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/shirako-yosansho-r5/5yosanippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shirako.lg.jp/cmsfiles/contents/0000000/788/5yosanippan.pdf",
+    "license": "Copyright (C) Shirako Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/shirako-yosansho-r4/4yosanippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shirako.lg.jp/cmsfiles/contents/0000000/788/4yosanippan.pdf",
+    "license": "Copyright (C) Shirako Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/shirako-yosansho-r3/3yosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210507/20210509103920id_/https://www.town.shirako.lg.jp/cmsfiles/contents/0000000/788/3yosan.pdf",
+    "license": "Copyright (C) Shirako Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/shirako-yosansho-r2/2yosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200504/20200506213109id_/https://www.town.shirako.lg.jp/cmsfiles/contents/0000000/788/2yosan.pdf",
+    "license": "Copyright (C) Shirako Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/meiwa-gunma-yosangaiyou-r8/R8yosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.meiwa.gunma.jp/material/files/group/1/R8yosangaiyou.pdf",
+    "license": "Copyright (c) 2026 Meiwa Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/meiwa-gunma-yosangaiyou-r7/r7naizisiryou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20250410/20250409133636id_/https://www.town.meiwa.gunma.jp/material/files/group/3/r7naizisiryou.pdf",
+    "license": "Copyright (c) 2026 Meiwa Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/hakone-yosangaiyou-r5/20230215-110427.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hakone.kanagawa.jp/www/contents/1100000001055/simple/20230215-110427.pdf",
+    "license": "箱根町ホームページに掲載している内容（文章・写真・図等）の著作権は、原則として箱根町に帰属します。また、一部の画像・情報等の著作権は、箱根町以外の原著作者が所有しています。 箱根町ホームページの内容について、私的利用のための複製や引用など著作権法上認められた場合をのぞき、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課に、事前に相談ください。",
+    "target": "file"
+  },
+  "/sources/hakone-yosangaiyou-r4/20220315-155659.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hakone.kanagawa.jp/www/contents/1100000001055/simple/20220315-155659.pdf",
+    "license": "箱根町ホームページに掲載している内容（文章・写真・図等）の著作権は、原則として箱根町に帰属します。また、一部の画像・情報等の著作権は、箱根町以外の原著作者が所有しています。 箱根町ホームページの内容について、私的利用のための複製や引用など著作権法上認められた場合をのぞき、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課に、事前に相談ください。",
+    "target": "file"
+  },
+  "/sources/hakone-yosangaiyou-r3/20210316-163025.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hakone.kanagawa.jp/www/contents/1100000001055/simple/20210316-163025.pdf",
+    "license": "箱根町ホームページに掲載している内容（文章・写真・図等）の著作権は、原則として箱根町に帰属します。また、一部の画像・情報等の著作権は、箱根町以外の原著作者が所有しています。 箱根町ホームページの内容について、私的利用のための複製や引用など著作権法上認められた場合をのぞき、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課に、事前に相談ください。",
+    "target": "file"
+  },
+  "/sources/hakone-yosangaiyou-r2/20200323-165711.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hakone.kanagawa.jp/www/contents/1100000001055/simple/20200323-165711.pdf",
+    "license": "箱根町ホームページに掲載している内容（文章・写真・図等）の著作権は、原則として箱根町に帰属します。また、一部の画像・情報等の著作権は、箱根町以外の原著作者が所有しています。 箱根町ホームページの内容について、私的利用のための複製や引用など著作権法上認められた場合をのぞき、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課に、事前に相談ください。",
+    "target": "file"
+  },
+  "/sources/ichinomiya-chiba-yosansho-r8/0219R8yosannsho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ichinomiya.chiba.jp/assets/files/yakubaanai3/zaisei/0219R8yosannsho.pdf",
+    "license": "「一宮町役場」ホームページ掲載情報のすべては、日本国の著作権法および国際条約による著作権保護の対象となっています。当サイトの内容について、私的使用又は引用等著作権法上認められた行為を除き、無断で転載等を行うことはできません。また、引用を行う場合は、必ず一宮町役場からの情報であることを明示してください。無断で、当サイトの内容の全部または一部を改変するることはできないものといたします。",
+    "target": "file"
+  },
+  "/sources/chosei-yosansho-r8/R8.ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chosei.chiba.jp/cmsfiles/contents/0000002/2684/R8.ippan.pdf",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/chosei-yosansho-r7/R7ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chosei.chiba.jp/cmsfiles/contents/0000002/2444/R7ippan.pdf",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/chosei-yosansho-r6/R6ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chosei.chiba.jp/cmsfiles/contents/0000002/2247/R6ippan.pdf",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/chosei-yosansho-r5/R5ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chosei.chiba.jp/cmsfiles/contents/0000001/1997/R5ippan.pdf",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/chosei-yosansho-r4/R4ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chosei.chiba.jp/cmsfiles/contents/0000000/395/R4ippan.pdf",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/chosei-yosansho-r3/R3ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210510/20210509155211id_/http://www.vill.chosei.chiba.jp/cmsfiles/contents/0000000/395/R3ippan.pdf",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/chosei-yosansho-r2/R2ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200507/20200506183811id_/http://www.vill.chosei.chiba.jp/cmsfiles/contents/0000000/395/R2ippan.pdf",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "file"
+  },
   "/sources/kamikawa-saitama-tousyo-gaiyou-r8/r8tousyogaiyou.pdf": {
     "mode": "origin",
     "href": "https://www.town.kamikawa.saitama.jp/material/files/group/3/r8tousyogaiyou.pdf",
