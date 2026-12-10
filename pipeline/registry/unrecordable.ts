@@ -5513,4 +5513,66 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.tadaoka.osaka.jp/soshiki/keiei_senryaku/1/yosann/yosannsyo/index.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-164",
   },
+  // ---- 第150巡（2026-12-10・docs/data-sources.md §13-168）----
+  {
+    // 山田町（岩手・034827）。当初予算の資料は「一般会計当初予算のあらまし」だけ。歳入は自主財源／依存財源の区分で款をまとめ、歳出（目的別）は議会費・消防費などを「その他」にまとめる。
+    //   歳出側は kofu-yosansho が Σ差0 で素通りする（沖縄と同じ型）。予算書はウェブに見当たらない。
+    code: "034827", name: "山田町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "公表されている「一般会計当初予算のあらまし」は、歳入が自主財源・依存財源ごとに款をまとめた表で、歳出も議会費・消防費などを「その他」にまとめているため、款別になっていない。予算書は町の財政・町政情報のページに見当たらない。",
+    url: "https://www.town.yamada.iwate.jp/docs/9768.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-168",
+  },
+  {
+    // 別海町（016918）。財政状況の公表「当初予算の概要」だけ。金額は「291億8,000万円」の億・万円の表記で、歳入は依存財源・自主財源の順に小計つきで並ぶ。予算書・説明書はウェブに見当たらない。
+    code: "016918", name: "別海町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "公表されている「当初予算の概要」は金額が億・万円の表記に丸められていて、千円単位の款別の表が無い。予算書はウェブに掲載されていない。",
+    url: "https://betsukai.jp/gyosei/seisaku/zaisei/jokyo/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-168",
+  },
+  {
+    // 三種町（053481）R7〜R2。予算書のページは 2026-02-04 に作られ「令和8年以降」だけ。Wayback の財政ページ一覧・添付ファイルにも無い。広報・議会だよりは会計別の総額だけ。
+    //   R8 は町のペーパーレス会議システムの公開ビューアの中にだけあり、中身を確かめていない ⇒ 載せない（人の判断待ち・§13-168）。
+    code: "053481", name: "三種町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町のウェブサイトに予算書が掲載されているのは令和8年度からで、それより前の予算書・款別の予算資料は見当たらない（広報・議会だよりは会計別の総額だけ）。",
+    url: "https://www.town.mitane.akita.jp/gyoseijoho/zaisei/4003.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-168",
+  },
+  {
+    // 尾花沢市（062120）R8〜R3。「当初予算の概要」の歳出は性質別だけ（目的別の款別表が無い）。予算書（R8〜R6）は表の文字が図形になっていてテキスト層が無い（ノンブルだけ）。R5 以前は予算書の掲載なし。
+    //   ⚠ 概要の歳出を budget-book として読むと、R6 は性質別12区分が Σ差0 で素通りする。R2 は未確認なので載せない。
+    code: "062120", name: "尾花沢市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3"],
+    categories: ["format-mismatch", "broken-text-layer"],
+    reason: "「当初予算の概要」の歳出は人件費・扶助費などの性質別だけで、款別（目的別）の表が無い。予算書は総括表の文字が図形になっていてテキストとして読めず、令和5年度以前は掲載されていない。",
+    url: "https://www.city.obanazawa.yamagata.jp/shisei/zaisei/yosan/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-168",
+  },
+  {
+    // 涌谷町（045012）R4・R3。R8〜R5 は予算書の総括で収録済み。R4・R3 の予算書は同じ掲載ページにあるがスキャン画像（テキスト層なし）。R2 は掲載が無いが魚拓は未確認なので載せない。
+    code: "045012", name: "涌谷町", dataset: "budget", fiscalYears: ["R4", "R3"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は紙をスキャンした画像で、テキストとして読めない。",
+    url: "https://www.town.wakuya.miyagi.jp/gyose/zaise/jokyo.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-168",
+  },
+  {
+    // 会津坂下町（074217）R6〜R2。R8・R7 は予算書の総括で収録済み。WARP の財政一覧（2020-04〜2024-04）に予算書のページが無く、掲載は R7（2025-04 の保存）から。広報5月号は億円表記の款別と構成比だけ。
+    code: "074217", name: "会津坂下町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書はウェブに掲載されていない（町が予算書を載せ始めたのは令和7年度から）。広報の予算記事は億円単位の概数だけ。",
+    url: "https://www.town.aizubange.fukushima.jp/life/6/32/86/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-168",
+  },
+  {
+    // 藤崎町（023612）R6〜R2。R8・R7 は予算書の総括で収録済み。町は最新2年度の予算書だけを載せ、古い年度は消す（WARP の 2024-07・2025-01 の捕捉に予算書は無い）。
+    //   財政説明書（3月末現在版）に款ごとの当初予算額（円）があるが、前年度の列が無い。
+    code: "023612", name: "藤崎町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書はウェブに掲載されていない（町は最新2年度だけを掲載している）。財政説明書には款ごとの当初予算額があるが、1冊に前年度との比較の列が無く、前年度の版と組み合わせる読み方はまだ用意していない。",
+    url: "https://www.town.fujisaki.lg.jp/index.cfm/9,20672,35,209,html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-168",
+  },
+  // ---- 第150巡ここまで ----
 ];
