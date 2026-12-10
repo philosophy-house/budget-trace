@@ -1,0 +1,12 @@
+{
+  "sourceId": "minamichita-yosan-gaiyou-r3",
+  "files": [
+    {
+      "filename": "3gaiyou.pdf",
+      "sha256": "8ad8b3658a6907fe36c9124619caf72318660b3ce6cc88cd641cf8c4fbf3d675",
+      "bytes": 9391471,
+      "fetchedAt": "2026-12-10T10:28:12.428Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260808190041id_/https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/002/103/3gaiyou.pdf"
+    }
+  ]
+}
