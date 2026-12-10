@@ -5423,6 +5423,88 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-03", ref: "docs/data-sources.md §13-155",
   },
   // ---- 第137巡ここまで ----
+  // ---- 第152巡（2026-12-10・docs/data-sources.md §13-170） ----
+  {
+    // 若狭町（185019）。R6・R7 の広報の抜粋は文字が輪郭化されていてテキスト層も無い。
+    code: "185019", name: "若狭町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "町が公開している当初予算の資料は広報わかさの予算特集（2ページ）だけで、歳出の款別の表は万円単位の金額と伸び率のみ（前年度額の列が無い）、歳入は円グラフで款別の表が無い。予算書・予算説明書は予算・決算・議会のページのいずれにも掲載が無い。",
+    url: "https://www.town.fukui-wakasa.lg.jp/gyoseijoho/gyozaisei/1483.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
+  },
+  {
+    // 紀北町（245437）。サイトは WordPress で、REST API の全文検索と添付ファイル全件の題名で予算書が0件。2025年初めより前の旧サイトは未確認。
+    code: "245437", name: "紀北町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町のウェブサイトに予算書・予算の概要が無い。当初予算の数字が載るのは広報きほく5月号の円グラフ（歳出は目的別の当年度額だけ、歳入は7区分）と会計別の総額の表で、款ごとの前年度額が無い。",
+    url: "https://www.town.mie-kihoku.lg.jp/category/chosei-joho/zaisei/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
+  },
+  {
+    // 田布施町（353434）R8〜R6。歳出の款別の値そのものは偵察のスクリプトで Σ差0・年度間で一致を確認済み（パーサでは読めない）。
+    code: "353434", name: "田布施町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["format-mismatch", "parser-unsupported"],
+    reason: "「当初予算の概要」の歳入の表は「財産収入・寄附金」の2款を1行に合算している。歳出（目的別）の表は同じページの財源別の歳入の表の真下にあり、合計の行も同じ字面・同じ金額のため、こちらの抽出処理が先の表を読んでしまう。",
+    url: "https://www.town.tabuse.lg.jp/life/5/20/82/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
+  },
+  {
+    // 田布施町（353434）R5〜R2。旧サイトの年度ページは WARP だけ。
+    code: "353434", name: "田布施町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "この年度の「当初予算の概要」（国立国会図書館の保存にだけ残る）は、歳出が性質別の表だけで、目的別（款別）の表が無い。",
+    url: "https://www.town.tabuse.lg.jp/life/5/20/82/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
+  },
+  {
+    // 多気町（244414）R3・R2。R8〜R4 は同じ予算書で収録済み。見開き2面付けの版面。
+    code: "244414", name: "多気町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["broken-text-layer"],
+    reason: "予算書の PDF は文字の対応表（ToUnicode）が欠けていて数字が別の文字に化けており、共通の復号表に無い字があるため読めない。",
+    url: "https://www.town.taki.mie.jp/life/soshiki/zaimuseisaku/gyozaisei/3/3/index.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
+  },
+  {
+    // 串本町（304280）R2。R8〜R3 は予算書で収録済み。
+    code: "304280", name: "串本町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算書は町の予算書のページに掲載されていない（同じ命名のファイルの中身は財務書類の貸借対照表）。",
+    url: "https://www.town.kushimoto.wakayama.jp/gyosei/chousei/zaisei/yosansyo.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
+  },
+  {
+    // 周防大島町（353051）R2。R8〜R3 は「当初予算の概要」で収録済み。
+    code: "353051", name: "周防大島町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算の資料はウェブで公開されていない（国立国会図書館が保存した旧サイトの予算のページは令和3年度から）。",
+    url: "https://www.town.suo-oshima.lg.jp/soshiki/6/6103.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
+  },
+  {
+    // 那智勝浦町（304212）R4〜R2。予算のページの WARP 初回保存（2023-03-07）が「令和５年度当初予算書については…令和５年３月中旬以降に公開」。
+    code: "304212", name: "那智勝浦町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町の当初予算書のページは令和5年度から開設されており、それより前の予算書は町のウェブサイトに掲載されていない。広報の予算特集には款別の表が無い。",
+    url: "https://www.town.nachikatsuura.wakayama.jp/info/1350",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
+  },
+  {
+    // 上郡町（284815）R4。R5 の前年度列は修正後の額。
+    code: "284815", name: "上郡町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["format-mismatch"],
+    reason: "掲載されている「当初予算（案）の概要」は議会で修正される前の原案（総額80億3,600万円）で、修正後（80億1,600万円・農林水産業費と町債をそれぞれ2,000万円削減）の款別の表は掲載されていない。",
+    url: "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gyozaisei/zaisei_yosan_kessan/2/6432.html",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
+  },
+  {
+    // 北栄町（313726）R3・R2。R8〜R4 は予算書で収録済み（R5・R4 は Wayback の写し）。
+    code: "313726", name: "北栄町", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算書はウェブに掲載されていない（旧サイトの年度ページは編成方針と「今年のしごと」だけで、後者の歳入は8区分にまとめた表）。",
+    url: "https://www.e-hokuei.net/life/6/28/117/",
+    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-170",
+  },
+  // ---- 第152巡ここまで ----
   // ---- 第147巡（2026-12-10・docs/data-sources.md §13-165）----
   {
     // 湯梨浜町（313700）R4〜R2。R8〜R5 は予算書の総括で収録済み。

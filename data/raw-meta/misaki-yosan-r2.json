@@ -1,0 +1,12 @@
+{
+  "sourceId": "misaki-yosan-r2",
+  "files": [
+    {
+      "filename": "2tousyo.pdf",
+      "sha256": "156599c7af332cf1b4f3743b9863669115da2ad46d1f1200cfb023b4ed318b7d",
+      "bytes": 562699,
+      "fetchedAt": "2026-12-10T10:25:35.146Z",
+      "fetchedFrom": "https://www.town.misaki.osaka.jp/material/files/group/10/2tousyo.pdf"
+    }
+  ]
+}
