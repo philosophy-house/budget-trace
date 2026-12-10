@@ -1,0 +1,12 @@
+{
+  "sourceId": "onna-yosansho-r5",
+  "files": [
+    {
+      "filename": "yosan_1.pdf",
+      "sha256": "0d91265759bffad019a8929587d2f20b7a5926474167cf0b36e1f9bc2b9d87eb",
+      "bytes": 2202663,
+      "fetchedAt": "2026-12-10T11:43:53.887Z",
+      "fetchedFrom": "https://www.vill.onna.okinawa.jp/userfiles/files/yosan_1.pdf"
+    }
+  ]
+}
