@@ -79732,7 +79732,7 @@ export const SOURCES: SourceEntry[] = [
     ["R3", 3914, 15, "（歳 入）", "（歳 出）", null],
   ] as const).map(([fy, att, rp, rh, eh, note]) => ({
     id: `nakagawa-nagano-yosansho-${fy.toLowerCase()}`,
-    title: `${eraYear(fy)}年度 中川村一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    title: `${eraYear(fy)}年度 中川村${fy === "R8" || fy === "R7" ? "一般会計予算" : "一般会計特別会計予算書"}（歳入歳出予算事項別明細書 総括）`,
     publisher: "中川村",
     url: `https://www.vill.nakagawa.nagano.jp/uploaded/attachment/${att}.pdf`,
     landingPage: "https://www.vill.nakagawa.nagano.jp/soshiki/soumu/1895.html",
@@ -79816,7 +79816,7 @@ export const SOURCES: SourceEntry[] = [
       revenueHeading: "歳入区分", expenditureHeading: "区分",
       revenueTotalLabel: "歳入合計", expenditureTotalLabel: "歳出合計",
       revenueCropX: { from: 0, to: rc }, expenditureCropX: { from: 0, to: ec },
-      ...(fy === "R2" ? { prevNote: "この資料の歳出の前年度（令和元年度）の額は、総務費・民生費・教育費・公債費・予備費の5款で、平成31年度当初予算の概要に載っている当初予算額と一致しません（歳出合計は一致します）。原典に理由の記載は無く、数値は原典のままです。" } : {}),
+      ...(fy === "R2" ? { prevNote: "この資料の歳出の表の前年度（令和元年度）の額は、総務費・民生費・教育費・公債費・予備費の5款で、同じ資料の本文に書かれた前年度の額（平成31年度当初予算の概要の額と同じ）と一致しません（歳出合計は一致します）。原典に理由の記載は無く、数値は表のままです。" } : {}),
     },
   } satisfies SourceEntry)),
   // 川根本町（静岡県榛原郡・団体コード 224294 ＝ 総務省 R6.json から実引き）。町政情報＞町の財政＞「年度別予算書一覧」（/chosei/tyousei_1/16191.html）の年度ページ
@@ -79857,7 +79857,7 @@ export const SOURCES: SourceEntry[] = [
     ["R7", "15130", "R7yosannsetumeisiryou.pdf", "R7ippannkaikeiyosannsetumei.pdf", 11, 2],
   ] as const).map(([fy, page, rev, exp, rp, ep]) => ({
     id: `kawanehon-yosansho-${fy.toLowerCase()}`,
-    title: `${eraYear(fy)}年度 川根本町当初予算説明資料（一般会計款別歳入内訳）・一般会計当初予算説明書（事項別明細書 総括 歳出）`,
+    title: `${eraYear(fy)}年度 川根本町当初予算説明資料・一般会計当初予算説明書`,
     publisher: "川根本町",
     url: null,
     urls: [

@@ -3,7 +3,7 @@
   "sourceId": "nagawa-yosan-gaiyou-r2",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-10T15:13:24.466Z",
+  "parsedAt": "2026-12-10T15:26:29.208Z",
   "unit": "thousandYen",
   "fiscalYear": "R2",
   "account": "一般会計",
@@ -12,7 +12,7 @@
   "prevRevenueTotal": 6020000,
   "prevExpenditureTotal": 6020000,
   "prevBasis": "当初",
-  "prevNote": "この資料の歳出の前年度（令和元年度）の額は、総務費・民生費・教育費・公債費・予備費の5款で、平成31年度当初予算の概要に載っている当初予算額と一致しません（歳出合計は一致します）。原典に理由の記載は無く、数値は原典のままです。",
+  "prevNote": "この資料の歳出の表の前年度（令和元年度）の額は、総務費・民生費・教育費・公債費・予備費の5款で、同じ資料の本文に書かれた前年度の額（平成31年度当初予算の概要の額と同じ）と一致しません（歳出合計は一致します）。原典に理由の記載は無く、数値は表のままです。",
   "facts": [
     {
       "side": "revenue",
