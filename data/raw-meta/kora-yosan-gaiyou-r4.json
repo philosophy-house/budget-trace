@@ -1,0 +1,19 @@
+{
+  "sourceId": "kora-yosan-gaiyou-r4",
+  "files": [
+    {
+      "filename": "R04yosangaiyo.pdf",
+      "sha256": "c5828e993b1b5cd11606d51293442b13e7751db8a8a0e447c933aa511b20b38b",
+      "bytes": 742387,
+      "fetchedAt": "2026-12-10T13:38:04.808Z",
+      "fetchedFrom": "https://www.kouratown.jp/material/files/group/54/R04yosangaiyo.pdf"
+    },
+    {
+      "filename": "R04syuuseigiketu.pdf",
+      "sha256": "f071126adfda18b92b39a28d14da706d99bb6c3c468dd6686e45cf9fd5ad555a",
+      "bytes": 263676,
+      "fetchedAt": "2026-12-10T13:38:05.204Z",
+      "fetchedFrom": "https://www.kouratown.jp/material/files/group/54/R04syuuseigiketu.pdf"
+    }
+  ]
+}
