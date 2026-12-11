@@ -166,3 +166,29 @@ resource "google_storage_bucket_iam_member" "vercel_read" {
   role   = "roles/storage.objectViewer"
   member = "principalSet://iam.googleapis.com/${google_iam_workload_identity_pool.vercel.name}/attribute.project_id/${var.vercel_project_id}"
 }
+
+# ---- raw-writer の鍵（手元のパイプライン用） -----------------------------------------
+#
+# 組織の方針はサービスアカウントの鍵の作成を禁じている（iam.disableServiceAccountKeyCreation）。
+# 収録の巡を人が居ない間も回すために、**このプロジェクトだけ**外す（2026-12-11・ユーザー判断）。
+# 本人のログインは数日ごとに再認証が要り、切れると fetch が止まるため。
+# 作る鍵は raw-writer の1つだけ（読む・新しく置くだけ。上書きも削除もできない）。鍵そのものは Terraform で作らない
+# （状態ファイルに秘密を入れないため。作り方は README.md）
+
+resource "google_project_service" "orgpolicy" {
+  service            = "orgpolicy.googleapis.com"
+  disable_on_destroy = false
+}
+
+resource "google_org_policy_policy" "allow_sa_key_creation" {
+  name   = "projects/${var.project_id}/policies/iam.disableServiceAccountKeyCreation"
+  parent = "projects/${var.project_id}"
+
+  spec {
+    rules {
+      enforce = "FALSE"
+    }
+  }
+
+  depends_on = [google_project_service.orgpolicy]
+}
