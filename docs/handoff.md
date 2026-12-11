@@ -3994,24 +3994,26 @@ GTM は「既定＝granted」として**一度発火してしまう**。HTML 内
 
 ## 4. 横断的な暗黙知（ハマりどころ）
 
-- **raw（一次資料の原本）は git に無い。置き場は Vercel Blob の公開ストア `budget-trace-raw`（2026-12-11）**。
+- **raw（一次資料の原本）は git に無い。置き場は GCS のバケット `phh-budget-trace-raw`（2026-12-11）**。
   経緯: raw は 7月末 1.4GB、10月末 13.8GB、12月11日 22.4GB（11,047 ファイル）と増え、(1) Vercel の clone が時間切れ
   （11-03）、(2) 並列の巡のワークツリーでディスクが尽きる（11-12・`worktree:slim` で回避）、(3) 12-10 に新しい
   セッションのワークツリーが作れなくなる（disk-full で11本が起動に失敗）、と3回詰まった。raw の 97%（21.75GB）は
-  要許可で配らない写し＝parse し直すときにしか読まない。GCP とも比べたが、保管料は同額（1GB あたり月 0.023ドル）で、
-  Vercel が Pro プランなので管理が1か所で済む Blob にした。
+  要許可で配らない写し＝parse し直すときにしか読まない。
   - 仕組みは CLAUDE.md の「raw の置き場」。コードは `pipeline/lib/raw-store.ts`（置き場所・送信・取得）、
-    `lib/store.ts` の `resolveRawFile`（無ければ取る）、`sync-public-sources.ts`（本番だけストアから取る）
+    `lib/store.ts` の `resolveRawFile`（無ければ取る）、`sync-public-sources.ts`（本番だけバケットから取る）。
+    GCP 側の設定は `infra/terraform/`（手順は同じ場所の README）
+  - ⚠ **最初は Vercel Blob の公開ストアに置いて、半日で GCS へ移した**。保管料は同額（1GB あたり月 0.023ドル）で、
+    Vercel が Pro プランなので管理が1か所で済む、という判断だった。全件を送ったあとの照合で**公開 URL を43秒に
+    11,047 回叩いたところ、Vercel の攻撃対策（`x-vercel-mitigated: challenge`）がストアごと 403 にした**。別の IP からも、
+    トークンを付けても読めず、こちらで解除する手段が無い。第三者が同じことをしても本番デプロイと parse が止まる。
+    **大量の機械読みをする置き場に、解除できない自動遮断のある場所を選ばない**
   - **git の履歴からも `data/raw` を外した**（同日・`git filter-repo`）。それ以前のコミットの SHA はすべて変わっている。
     古い SHA を引いた docs の記述・PR のリンクは、GitHub 上の PR ページからは辿れるが、手元の履歴には無い
-  - **トークン**は本体のチェックアウトの `.env.local`（`bunx vercel env pull` で入る）と、要るなら Actions のシークレット。
-    いまの Actions（CI・本番デプロイ・再パース）は読むだけなのでトークンを使っていない
-  - **HTML の資料はストアから `content-disposition: attachment` で返る**（ブラウザで開かずダウンロードになる）。
-    画面の出典リンクをストアへ直接向ける案（デプロイに 0.7GB を含めなくて済む）は、これと要許可の扱いが宿題
-  - **Vercel の git 連携のビルドへ戻す余地がある**（clone が重い原因は無くなった）。戻すなら配る raw をビルド中に
-    ストアから取る形になる。まだ戻していない
-  - 削除の保護はストアに無い（上書きは拒否できるが、トークンを持てば消せる）。`pipeline:raw-check --all --sha256 --sample N`
-    で中身まで抜き取って照合できる
+  - **書くのはサービスアカウント `raw-writer`**（roles/storage.objectCreator＝新しく置くだけ）。いまの Actions（CI・本番デプロイ・
+    再パース）は読むだけなので鍵を持たせていない
+  - **画面の出典リンクをバケットへ直接向ける案**（デプロイに 0.7GB を含めなくて済む）と、**Vercel の git 連携のビルドへ戻す案**
+    （clone が重い原因は無くなった）は宿題。どちらも「配る raw をどこから取るか」を決めれば進められる
+  - バケットはバージョニングと削除後30日の復元つき。`pipeline:raw-check --all --sha256 --sample N` で中身まで抜き取って照合できる
 
 - **依存は Next 16 + React 19（2026-07-14 更新）／`bun audit` 0 件を維持する**。更新前は Next 14 系で
   **17件（high 7）** の既知脆弱性があった（Server Components の DoS・WebSocket SSRF 等。next ≥15.5.16 で修正）。

@@ -1,8 +1,8 @@
 # PR の検査。**Vercel の Preview ビルドを止めた代わりの門番**（vercel.json を参照）。
 #
-# raw（一次資料の原本）は git に無い（2026-12-11〜・原本の置き場は Vercel Blob のストア）。型検査・derive・build は
+# raw（一次資料の原本）は git に無い（2026-12-11〜・原本の置き場は GCS のバケット）。型検査・derive・build は
 # raw を読まない（derive が読むのは normalized / parsed / raw-meta / archives.json）。CI のビルドは配信コピー
-# （public/sources）を作らない — 本番デプロイ（deploy.yml）だけがストアから取る。
+# （public/sources）を作らない — 本番デプロイ（deploy.yml）だけがバケットから取る。
 # sparse-checkout は、要らない project/ などを取り出さないために残している。
 name: CI
 
@@ -41,7 +41,7 @@ jobs:
       # raw は git に載らないので、**raw-meta だけコミットされて原本がどこにも無い**を止めるのはここだけ。
       # 比べる相手は、PR なら base、main への push ならその push の前のコミット。変わった raw-meta だけを
       # 公開 URL の HEAD で見る（鍵は要らない）。全件の照合は手元で `pipeline:raw-check --all`（一覧 API・要トークン）
-      - name: 原本がストアにあるか
+      - name: 原本がバケットにあるか
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && github.base_ref || github.event.before }}
         run: |

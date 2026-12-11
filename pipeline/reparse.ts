@@ -1,4 +1,4 @@
-// まとめて parse し直す（パーサを直したあとの全件など）。raw は1資料ずつストアから取り、終わるたびに消す。
+// まとめて parse し直す（パーサを直したあとの全件など）。raw は1資料ずつバケットから取り、終わるたびに消す。
 //   bun run pipeline:reparse --parser <名前> [--shard i/n]
 //   bun run pipeline:reparse <sourceId...>
 // 1資料ごとに parse → validate を別プロセスで回す（1つ落ちても続け、最後にまとめて報告する）。

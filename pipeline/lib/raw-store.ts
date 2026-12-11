@@ -1,100 +1,141 @@
-// 一次資料の原本（raw）の置き場 — Vercel Blob の公開ストア `budget-trace-raw`（東京・2026-12-11〜）。
+// 一次資料の原本（raw）の置き場 — Google Cloud Storage のバケット `phh-budget-trace-raw`（東京・2026-12-11〜）。
+// 設定は infra/terraform/（プロジェクト phh-budget-trace）。
 //
 // raw は 22GB を超え、git に載せ続けると clone・作業ツリー・本番デプロイのどれもが重くなった。
-// git に残すのは来歴（data/raw-meta・sha256 とバイト数）だけで、実体はストアの `raw/<sourceId>/<ファイル名>` に置く。
-// - **読むのに鍵は要らない**（公開ストア）。parse・CI のゲート・本番デプロイは URL から取り、sha256 を raw-meta と照合する
-// - **書くには BLOB_READ_WRITE_TOKEN が要る**（本体の .env と Actions のシークレット）。上書きは拒否のまま使う
-// - **削除の処理はパイプラインに書かない**。原本は消さない
+// git に残すのは来歴（data/raw-meta・sha256 とバイト数）だけで、実体はバケットの `raw/<sourceId>/<ファイル名>` に置く。
+// - **読むのに鍵は要らない**（オブジェクトは公開。一覧は公開していない）。parse・CI のゲート・本番デプロイは
+//   URL から取り、sha256 を raw-meta と照合する
+// - **書くのはサービスアカウント `raw-writer`**。権限は「新しく置く」だけで、**上書きも削除もできない**
+//   （roles/storage.objectCreator）。鍵は `~/.config/phh-budget-trace/raw-writer.json`（リポジトリには置かない）
+// - 発行元が資料を差し替えて中身が変わったときは、パイプラインからは上書きできない。人が判断して置き換える
+//   （バケットはバージョニングつきなので、前の版は残る）
 // - 要許可の資料もここに置くが、**画面からはリンクしない**（リンクの振替は evidence-policy.gen.ts が決める）
-import { createHash } from "node:crypto";
+//
+// ⚠ 最初は Vercel Blob の公開ストアに置いた（同日）。全件の照合で公開 URL を43秒に 11,047 回叩いたところ、
+//   Vercel の攻撃対策（x-vercel-mitigated: challenge）がストアごと 403 にして、別の IP からも読めなくなった。
+//   こちらで解除できず、本番デプロイも parse も止まるので、GCS へ移した。
+import { createHash, createSign } from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync, renameSync, rmSync, rmdirSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { copy, list, put } from "@vercel/blob";
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, rmdirSync } from "node:fs";
+import { homedir } from "node:os";
+import { dirname, extname, join } from "node:path";
 
-export const RAW_STORE_ID = "store_oLREhiLc4VhTMlRQ";
-export const RAW_STORE_BASE = "https://olrehilc4vhtmlrq.public.blob.vercel-storage.com";
+export const RAW_BUCKET = "phh-budget-trace-raw";
+export const RAW_STORE_BASE = `https://storage.googleapis.com/${RAW_BUCKET}`;
+const WRITER_KEY_FILE = process.env.RAW_STORE_KEY_FILE ?? join(homedir(), ".config", "phh-budget-trace", "raw-writer.json");
 
-/** ストアの中での置き場所（先頭に / を付けない） */
+/** バケットの中での置き場所（先頭に / を付けない） */
 export const rawBlobPath = (sourceId: string, filename: string) => `raw/${sourceId}/${filename}`;
 /** 公開 URL（ファイル名は区切りごとに URL エンコードする） */
 export const rawBlobUrl = (sourceId: string, filename: string) =>
   `${RAW_STORE_BASE}/${rawBlobPath(sourceId, filename).split("/").map(encodeURIComponent).join("/")}`;
 
+const sha256 = (buf: Uint8Array) => createHash("sha256").update(buf).digest("hex");
+const b64url = (input: Buffer | string) => Buffer.from(input).toString("base64url");
+
 /**
- * 書き込み用のトークン。bun はカレントの `.env` / `.env.local` を読むので、まず環境変数を見る。ワークツリーには
- * 無いことが多いので、次に**本体のチェックアウトの `.env.local` → `.env`**（git の共通ディレクトリの親）を読む。
+ * 書き込み用のアクセストークン（1時間有効）。順に:
+ * 1. 環境変数 `RAW_STORE_ACCESS_TOKEN`
+ * 2. サービスアカウント raw-writer の鍵（`~/.config/phh-budget-trace/raw-writer.json`。`RAW_STORE_KEY_FILE` で変えられる）
+ * 3. gcloud の構成 `budget-trace` のログイン（鍵を置いていない端末用。本人の権限で動くので、ふだんは 2 を使う）
  * ⚠ **値はどこにも出さない**（ログ・例外のメッセージのどれにも）。
  */
-let cachedToken: string | null = null;
-export function rawStoreToken(): string {
-  if (cachedToken) return cachedToken;
-  let token = process.env.BLOB_READ_WRITE_TOKEN;
-  if (!token) {
-    try {
-      const common = execFileSync("git", ["rev-parse", "--path-format=absolute", "--git-common-dir"], {
-        encoding: "utf8",
-        stdio: ["ignore", "pipe", "ignore"],
-      }).trim();
-      for (const name of [".env.local", ".env"]) {
-        const file = join(common, "..", name);
-        if (!existsSync(file)) continue;
-        const m = readFileSync(file, "utf8").match(/^BLOB_READ_WRITE_TOKEN=["']?([^"'\r\n]+)["']?\s*$/m);
-        if (m) { token = m[1]; break; }
-      }
-    } catch {
-      // git の外で動いている。下で throw する
-    }
+let cachedToken: { value: string; expiresAt: number } | null = null;
+async function writerToken(): Promise<string> {
+  if (cachedToken && cachedToken.expiresAt > Date.now() + 60_000) return cachedToken.value;
+  if (process.env.RAW_STORE_ACCESS_TOKEN) return process.env.RAW_STORE_ACCESS_TOKEN;
+  if (existsSync(WRITER_KEY_FILE)) {
+    const key = JSON.parse(readFileSync(WRITER_KEY_FILE, "utf8")) as { client_email: string; private_key: string };
+    const now = Math.floor(Date.now() / 1000);
+    const unsigned =
+      b64url(JSON.stringify({ alg: "RS256", typ: "JWT" })) +
+      "." +
+      b64url(JSON.stringify({
+        iss: key.client_email,
+        scope: "https://www.googleapis.com/auth/devstorage.read_write",
+        aud: "https://oauth2.googleapis.com/token",
+        iat: now,
+        exp: now + 3600,
+      }));
+    const assertion = unsigned + "." + createSign("RSA-SHA256").update(unsigned).sign(key.private_key).toString("base64url");
+    const res = await fetch("https://oauth2.googleapis.com/token", {
+      method: "POST",
+      headers: { "content-type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({ grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer", assertion }),
+    });
+    if (!res.ok) throw new Error(`raw-writer の鍵でトークンを取れない（HTTP ${res.status}）。鍵が無効になっていないか確かめてください`);
+    const json = (await res.json()) as { access_token: string; expires_in: number };
+    cachedToken = { value: json.access_token, expiresAt: Date.now() + json.expires_in * 1000 };
+    return cachedToken.value;
   }
-  if (!token) {
+  try {
+    const value = execFileSync("gcloud", ["auth", "print-access-token", "--configuration=budget-trace"], {
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trim();
+    cachedToken = { value, expiresAt: Date.now() + 30 * 60_000 };
+    return value;
+  } catch {
     throw new Error(
-      "BLOB_READ_WRITE_TOKEN がありません。raw をストアへ送るには、本体のチェックアウトの .env.local（または .env）に置いてください",
+      `raw をバケットへ送る権限がありません。${WRITER_KEY_FILE} に raw-writer の鍵を置くか（infra/terraform/README.md）、` +
+        "`gcloud auth login --configuration=budget-trace` でログインしてください",
     );
   }
-  return (cachedToken = token);
 }
 
-const sha256 = (buf: Uint8Array) => createHash("sha256").update(buf).digest("hex");
-
-/** ストアにある raw の一覧（置き場所 → バイト数）。1,000件ずつ取る */
-export async function listRawStore(prefix = "raw/"): Promise<Map<string, number>> {
-  const out = new Map<string, number>();
-  let cursor: string | undefined;
-  do {
-    const page = await list({ prefix, cursor, limit: 1000, token: rawStoreToken() });
-    for (const b of page.blobs) out.set(b.pathname, b.size);
-    cursor = page.hasMore ? page.cursor : undefined;
-  } while (cursor);
-  return out;
-}
+const CONTENT_TYPES: Record<string, string> = {
+  ".pdf": "application/pdf",
+  ".html": "text/html",
+  ".htm": "text/html",
+  ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  ".xls": "application/vnd.ms-excel",
+  ".csv": "text/csv",
+};
 
 /**
- * 1ファイルをストアへ送る。**同じ場所に別の中身を黙って上書きしない**:
- * - 同じ場所に無ければ、そのまま送る
- * - すでにあれば、中身（sha256）が同じなら何もしない
- * - 中身が違えば（＝発行元が資料を差し替えた）、**前の版を `raw-superseded/<sourceId>/<前の sha256 の先頭12桁>/` へ写してから**上書きする
+ * 1ファイルをバケットへ送る。**すでにあるものは上書きしない**（`ifGenerationMatch=0`＝無いときだけ置く）:
+ * - 無ければ送る → "sent"
+ * - あって中身（sha256）が同じなら何もしない → "same"
+ * - あって中身が違えば（＝発行元が資料を差し替えた）throw する。raw-writer には上書きの権限が無い。
+ *   人が中身を確かめて `gcloud storage cp` で置き換える（バージョニングで前の版は残る）
  */
-export async function uploadRawFile(sourceId: string, filename: string, localPath: string): Promise<"sent" | "same" | "replaced"> {
-  const token = rawStoreToken();
+export async function uploadRawFile(sourceId: string, filename: string, localPath: string): Promise<"sent" | "same"> {
   const body = readFileSync(localPath);
-  const key = rawBlobPath(sourceId, filename);
-  const opts = { access: "public" as const, addRandomSuffix: false, multipart: body.byteLength > 8 * 1024 * 1024, token };
-  const existing = await fetch(rawBlobUrl(sourceId, filename), { cache: "no-store" });
-  if (existing.status === 404) {
-    await put(key, body, { ...opts, allowOverwrite: false });
-    return "sent";
+  const name = rawBlobPath(sourceId, filename);
+  const url =
+    `https://storage.googleapis.com/upload/storage/v1/b/${RAW_BUCKET}/o?uploadType=media&ifGenerationMatch=0&name=` +
+    encodeURIComponent(name);
+  let lastError = "";
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: {
+        authorization: `Bearer ${await writerToken()}`,
+        "content-type": CONTENT_TYPES[extname(filename).toLowerCase()] ?? "application/octet-stream",
+      },
+      body,
+    });
+    if (res.ok) return "sent";
+    if (res.status === 412) {
+      const existing = await fetch(rawBlobUrl(sourceId, filename), { cache: "no-store" });
+      if (!existing.ok) throw new Error(`バケットを読めない: ${name} — HTTP ${existing.status}`);
+      if (sha256(new Uint8Array(await existing.arrayBuffer())) === sha256(body)) return "same";
+      throw new Error(
+        `バケットの ${name} は中身が違います（発行元が資料を差し替えた可能性）。パイプラインからは上書きできません。\n` +
+          `  前の版と見比べたうえで、人が置き換えてください: gcloud storage cp '${localPath}' 'gs://${RAW_BUCKET}/${name}' --configuration=budget-trace\n` +
+          "  （バケットはバージョニングつきなので、前の版は残ります）",
+      );
+    }
+    lastError = `HTTP ${res.status} ${(await res.text()).slice(0, 200)}`;
+    if (res.status < 500 && res.status !== 429 && res.status !== 408) break;
+    await new Promise((r) => setTimeout(r, 2000 * 2 ** attempt));
   }
-  if (!existing.ok) throw new Error(`ストアを読めない: ${key} — HTTP ${existing.status}`);
-  const prev = sha256(new Uint8Array(await existing.arrayBuffer()));
-  if (prev === sha256(body)) return "same";
-  await copy(key, `raw-superseded/${sourceId}/${prev.slice(0, 12)}/${filename}`, { access: "public", addRandomSuffix: false, allowOverwrite: true, token });
-  await put(key, body, { ...opts, allowOverwrite: true });
-  return "replaced";
+  throw new Error(`raw をバケットへ送れない: ${name} — ${lastError}`);
 }
 
 // ---- 同期の取得（パーサ用） ------------------------------------------------------
 
-/** この実行でストアから取ったファイル。終了時に消す（手元のディスクに溜めない）。`KEEP_RAW=1` で残す */
+/** この実行でバケットから取ったファイル。終了時に消す（手元のディスクに溜めない）。`KEEP_RAW=1` で残す */
 const fetchedThisRun = new Set<string>();
 let cleanupRegistered = false;
 function releaseFetchedRaw(): void {
@@ -110,7 +151,7 @@ function releaseFetchedRaw(): void {
 }
 
 /**
- * 1ファイルをストアから取って localPath に置く（同期）。**sha256 が raw-meta と合わなければ throw して置かない**。
+ * 1ファイルをバケットから取って localPath に置く（同期）。**sha256 が raw-meta と合わなければ throw して置かない**。
  * 取ったファイルはプロセスの終了時に消す — 全件を parse し直しても、手元に要るのは最大1資料分で済む。
  */
 export function fetchRawFileSync(sourceId: string, filename: string, expectedSha256: string, localPath: string): void {
@@ -129,15 +170,15 @@ export function fetchRawFileSync(sourceId: string, filename: string, expectedSha
       // ほかのファイルがある
     }
     throw new Error(
-      `raw をストアから取れない: ${sourceId}/${filename}（${url}）。` +
-        `fetch / ingest したばかりなら、ストアへの送信が済んでいるか確かめてください — ${String(e).slice(0, 300)}`,
+      `raw をバケットから取れない: ${sourceId}/${filename}（${url}）。` +
+        `fetch / ingest したばかりなら、バケットへの送信が済んでいるか確かめてください — ${String(e).slice(0, 300)}`,
     );
   }
   const got = sha256(readFileSync(tmp));
   if (got !== expectedSha256) {
     rmSync(tmp, { force: true });
     throw new Error(
-      `ストアの ${sourceId}/${filename} の sha256 が raw-meta と合いません。来歴が壊れています。\n  メタ: ${expectedSha256}\n  実体: ${got}`,
+      `バケットの ${sourceId}/${filename} の sha256 が raw-meta と合いません。来歴が壊れています。\n  メタ: ${expectedSha256}\n  実体: ${got}`,
     );
   }
   renameSync(tmp, localPath);

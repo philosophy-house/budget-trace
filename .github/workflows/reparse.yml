@@ -1,6 +1,6 @@
 # 再パース（手動起動）。パーサを直したあとの全件 parse を、手元のディスクを使わずに回す。
 #
-# raw は Vercel Blob のストアにあり（pipeline/lib/raw-store.ts）、parse は1資料ずつ取って終わるたびに消す。
+# raw は GCS のバケットにあり（pipeline/lib/raw-store.ts）、parse は1資料ずつ取って終わるたびに消す。
 # 結果（data/parsed の差分）は `reparse/<実行番号>` ブランチに push するので、手元で fetch して差分を見て、
 # derive とレビューを通してから PR にする。**このワークフローは main に何も入れない**。
 # 1ジョブは6時間まで。資料の多いパーサは shards を増やして並列にする（結果は最後に1つのブランチへまとめる）。

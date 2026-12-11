@@ -1,7 +1,7 @@
 // data/ 階層の入出力ヘルパ。
 // - data/raw/<sourceId>/         バイナリ本体。**git には載せない**（2026-12-11〜）。原本の置き場は
-//                                Vercel Blob のストア（lib/raw-store.ts）で、ここは手元の一時置き場。
-//                                parse は無ければストアから取り、終わったら消す
+//                                GCS のバケット（lib/raw-store.ts）で、ここは手元の一時置き場。
+//                                parse は無ければバケットから取り、終わったら消す
 // - data/raw-meta/<sourceId>.json 取得来歴（コミット対象。ハッシュで raw を固定）
 // - data/parsed/<sourceId>.json   抽出結果（コミット対象）
 // - data/parsed/<sourceId>.validation.json 検証結果
@@ -93,7 +93,7 @@ export function resolveRawFile(sourceId: string, filename: string): string {
   }
   const path = join(rawDir(sourceId), filename);
   if (!existsSync(path)) {
-    // 手元に無ければストアから取る（sha256 は fetchRawFileSync が raw-meta と照合する）。
+    // 手元に無ければバケットから取る（sha256 は fetchRawFileSync が raw-meta と照合する）。
     // パーサは同期で書いてあるので、ここも同期（curl）で取る
     if (sourceId.startsWith("fixture-")) {
       throw new Error(`${path} がありません。フィクスチャは pipeline:fixture で再生成してください。`);

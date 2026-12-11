@@ -73,12 +73,12 @@ async function fetchOne(id: string, url: string): Promise<void> {
   writeFileSync(tmp, buf);
   const { meta } = registerRawFile(id, tmp, url);
   const f = meta.files.find((x) => x.filename === filename)!;
-  // 原本の置き場はストア（git には raw-meta だけが載る）。送れなければ throw して止める — 送らずに進むと
+  // 原本の置き場は GCS のバケット（git には raw-meta だけが載る）。送れなければ throw して止める — 送らずに進むと
   // 「raw-meta だけコミットされて原本がどこにも無い」になる（CI の raw-store-check が落とす）
   const sent = await uploadRawFile(id, filename, join(rawDir(id), filename));
   console.log(
     `✓ ${id}/${filename} (${f.bytes.toLocaleString()} bytes, sha256=${f.sha256.slice(0, 12)}…)` +
-      (sent === "same" ? "・ストアに同じものがある" : sent === "replaced" ? "・⚠ ストアの前の版を raw-superseded へ写して差し替えた" : "・ストアへ送った"),
+      (sent === "same" ? "・バケットに同じものがある" : "・バケットへ送った"),
   );
 }
 

@@ -1,6 +1,6 @@
 // 一次資料（PDF・HTML・Excel）のうち配るものを public/sources/<sourceId>/ へ置く（dev / build の前段）。
 // アプリのエビデンスリンクは自サーバーのこのコピーを開く（ドロワーでその場レビュー）。
-// - 原本はストア（Vercel Blob）にあり、来歴は raw-meta の sha256 で固定している。public 側は
+// - 原本はGCS のバケットにあり、来歴は raw-meta の sha256 で固定している。public 側は
 //   生成物として gitignore する
 // - PDF・HTML・Excel を同期する（PDF はドロワーで描画、HTML はサンドボックス iframe、
 //   Excel はコピーのダウンロード）
@@ -15,8 +15,8 @@
 //   ここで licenseClass を引き直したりパスを組み直したりすると、その保証が消える。
 //
 // **エビデンス3層コピーは壊れない** — public/sources は複製ではなく derive された配信物で、
-// 記録としての原本は①のストアの raw。発行元が資料を消してリンクを自分のコピーへ戻すときは、
-// 区分を変えて derive → sync すれば復活する（raw はストアにあるので1コマンド）。
+// 記録としての原本は①のバケットの raw。発行元が資料を消してリンクを自分のコピーへ戻すときは、
+// 区分を変えて derive → sync すれば復活する（raw はバケットにあるので1コマンド）。
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import { RESTRICTED_EVIDENCE } from "../src/client/lib/evidence-policy.gen";
@@ -24,9 +24,9 @@ import { isServedRaw } from "./lib/served-raw";
 import { fetchRawFileSync } from "./lib/raw-store";
 
 // **配るファイルの一覧は raw-meta から作る**（2026-12-11〜）。raw の実体は git に無く、原本の置き場は
-// Vercel Blob のストア（lib/raw-store.ts）。手元の data/raw にあればそれを写し、無ければ:
-// - `SOURCES_FROM_STORE=1`（本番デプロイ）: ストアから取る（sha256 を raw-meta と照合）
-// - それ以外（dev・CI のビルド）: 置かない。dev は next.config.mjs が /sources/ をストアへ振り向けるので開ける
+// GCS のバケット（lib/raw-store.ts）。手元の data/raw にあればそれを写し、無ければ:
+// - `SOURCES_FROM_STORE=1`（本番デプロイ）: バケットから取る（sha256 を raw-meta と照合）
+// - それ以外（dev・CI のビルド）: 置かない。dev は next.config.mjs が /sources/ をバケットへ振り向けるので開ける
 const RAW_DIR = join(process.cwd(), "data", "raw");
 const META_DIR = join(process.cwd(), "data", "raw-meta");
 const OUT_DIR = join(process.cwd(), "public", "sources");
@@ -75,8 +75,8 @@ for (const metaFile of readdirSync(META_DIR)) {
 const mb = (b: number) => `${(b / 1048576).toFixed(0)}MB`;
 console.log(
   `✓ 一次資料を public/sources へ同期（${count} ファイル）` +
-    (fetched ? `・うち ${fetched} はストアから取得` : "") +
-    (missing ? `・手元に無く置かなかった ${missing}（dev はストアへ振り向ける）` : "") +
+    (fetched ? `・うち ${fetched} はバケットから取得` : "") +
+    (missing ? `・手元に無く置かなかった ${missing}（dev はバケットへ振り向ける）` : "") +
     `／要許可のため未配信 ${skipped} ファイル・${mb(skippedBytes)}（リンクは発行元へ）`,
 );
 

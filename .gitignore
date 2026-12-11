@@ -24,3 +24,8 @@ npm-debug.log*
 /data/.archive-jobs.json.*.tmp
 /data/.archive-state/
 /data/archives.json.*.tmp
+
+# Terraform の作業ファイル（プロバイダの固定 .terraform.lock.hcl はコミットする）
+.terraform/
+*.tfstate
+*.tfstate.*

@@ -2,8 +2,8 @@
 #
 # ⚠ なぜ Vercel に clone させなかったか（2026-11-03）: data/raw が 13.97 GiB に増え、Vercel の git 連携の clone が
 #   ビルドの上限時間（約45分）を超えて本番が出なくなった。
-#   **2026-12-11 に raw を git から外した**（原本の置き場は Vercel Blob のストア・pipeline/lib/raw-store.ts）。
-#   ここでは、配る raw（要許可でないもの・約 0.7GB）だけを**ストアから取って**ビルドし、ビルド済みの出力を
+#   **2026-12-11 に raw を git から外した**（原本の置き場は GCS のバケット・pipeline/lib/raw-store.ts）。
+#   ここでは、配る raw（要許可でないもの・約 0.7GB）だけを**バケットから取って**ビルドし、ビルド済みの出力を
 #   Vercel へ出す（vercel build → vercel deploy --prebuilt）。取るのは sync-public-sources.ts で、sha256 を
 #   raw-meta と照合する。配る raw の判定は pipeline/lib/served-raw.ts。
 #   raw が無くなったので Vercel の git 連携へ戻す余地はあるが、まだ戻していない（docs/handoff.md）。
@@ -46,7 +46,7 @@ jobs:
       - run: bunx vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-      # SOURCES_FROM_STORE=1 で、ビルド前段の sync が配る raw をストアから取る（1つでも取れなければ落ちる）
+      # SOURCES_FROM_STORE=1 で、ビルド前段の sync が配る raw をバケットから取る（1つでも取れなければ落ちる）
       - run: bunx vercel build --prod --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
