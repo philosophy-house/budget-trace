@@ -21,8 +21,8 @@
     "pipeline:archive": "bun pipeline/archive.ts",
     "pipeline:archive-attempts": "bun pipeline/archive-attempts.ts",
     "pipeline:inflight": "bun pipeline/inflight.ts",
-    "worktree:slim": "bun pipeline/worktree-raw.ts slim",
-    "worktree:raw": "bun pipeline/worktree-raw.ts"
+    "pipeline:raw-check": "bun pipeline/raw-store-check.ts",
+    "pipeline:reparse": "bun pipeline/reparse.ts"
   },
   "dependencies": {
     "next": "^16.4.6",

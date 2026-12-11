@@ -59,8 +59,8 @@ bun run pipeline:archive [id...] --submit-only  # 認証つき SPN2 に登録要
 bun run pipeline:archive --resolve-only         # 控えたジョブの結果をまとめて確かめて台帳に書く（巡では最後の derive の直前）
 bun run pipeline:archive-attempts [--since YYYY-MM-DD]  # SPN の試行の結末を日・時間ごとに集計（全ワークツリー共通の記録）
 bun run pipeline:inflight [語...]               # 別セッションの仕掛かり（PR・ブランチ・他ワークツリー）と照合。当たれば exit 1
-bun run worktree:slim                           # このワークツリーで data/raw（14GB）を取り出さない。巡の最初に回す
-bun run worktree:raw <id...> | --parser <p> | --all  # raw を取り出す（parse し直す資料だけ・パーサ単位・全部）
+bun run pipeline:reparse <id...> | --parser <p>  # まとめて parse → validate し直す（raw は1資料ずつバケットから取って消す。時刻だけの差分は戻す）
+bun run pipeline:raw-check [--all] [--sha256 --sample N]  # raw-meta のファイルが原本のバケットにあるか（CI のゲート）
 ```
 
 - テストランナーは未導入。サーバー層を導入するときに Vitest + Testcontainers を [docs/architecture.md](docs/architecture.md) の方針で入れる。
@@ -109,7 +109,23 @@ bun run worktree:raw <id...> | --parser <p> | --all  # raw を取り出す（par
 
 # データパイプライン
 
-一次資料は `pipeline/`（バッチ）で **sources（台帳）→ raw（不変・原本コミット・ハッシュ来歴）→ parsed（locator 付き抽出）→ normalized（団体コード・標準科目で比較可能化）→ gen（アプリ用断面）** の層で扱う（メダリオンの Bronze/Silver/Gold に相当）。**各資料の取得手順・構造のクセは [docs/data-sources.md](docs/data-sources.md)** に記録してあり、資料を追加・更新したら必ず追記する。多自治体への展開方針（3層戦略）は [docs/data-strategy.md](docs/data-strategy.md)。規約は [docs/architecture.md](docs/architecture.md) §10。特に: 検証ゲート（`needs_review` を normalize に通さない）、フィクスチャ隔離（`data/normalized/_fixtures/` をアプリから import しない）、未知の科目を黙って「その他」に寄せない。
+一次資料は `pipeline/`（バッチ）で **sources（台帳）→ raw（不変・原本は GCS のバケット・git にはハッシュ来歴だけ）→ parsed（locator 付き抽出）→ normalized（団体コード・標準科目で比較可能化）→ gen（アプリ用断面）** の層で扱う（メダリオンの Bronze/Silver/Gold に相当）。**各資料の取得手順・構造のクセは [docs/data-sources.md](docs/data-sources.md)** に記録してあり、資料を追加・更新したら必ず追記する。多自治体への展開方針（3層戦略）は [docs/data-strategy.md](docs/data-strategy.md)。規約は [docs/architecture.md](docs/architecture.md) §10。特に: 検証ゲート（`needs_review` を normalize に通さない）、フィクスチャ隔離（`data/normalized/_fixtures/` をアプリから import しない）、未知の科目を黙って「その他」に寄せない。
+
+**raw の置き場は GCS のバケット `phh-budget-trace-raw`**（東京・2026-12-11〜。GCP プロジェクト `phh-budget-trace`・設定は
+`infra/terraform/`・コードは `pipeline/lib/raw-store.ts`）。raw は 22GB を超え、git に載せ続けると clone・作業ツリー・
+本番デプロイのどれもが重くなったので、**git には来歴（`data/raw-meta`）だけを残した**（履歴からも外してある）。
+置き場所は `raw/<sourceId>/<ファイル名>`。
+- **読むのに鍵は要らない**（オブジェクトは公開・一覧は非公開）。parse・CI・本番デプロイは URL から取り、sha256 を raw-meta と照合する
+- **fetch / ingest は取得したその場でバケットへ送る**。書くのはサービスアカウント `raw-writer` で、鍵は
+  `~/.config/phh-budget-trace/raw-writer.json`（リポジトリに置かない・中身を読まない・表示しない）。**権限は「新しく置く」だけで、
+  上書きも削除もできない**。送れなければ throw して止まる
+- **発行元が差し替えた資料を取り直すと「中身が違う」で止まる**。置き換えは人の判断（バージョニングつきなので前の版は残る）
+- **parse は手元に無い raw をバケットから取り、プロセスの終了時に消す**（`KEEP_RAW=1` で残す）。`data/raw` は gitignore の一時置き場
+- **CI の `pipeline:raw-check` が「raw-meta だけコミットされて原本がどこにも無い」を止める**（変わった raw-meta だけを見る。全件は手元で `--all`）
+- **要許可の資料もバケットにあるが、画面からはリンクしない**（リンクの振替はこれまでどおり `evidence-policy.gen.ts`）。
+  本番の `/sources/` に入るのは配ってよい資料だけ。dev だけ `next.config.mjs` が `/sources/` をバケットへ振り向ける
+- パーサを直したあとの全件 parse は **Actions の「再パース」（`reparse.yml`・手動起動）**で回せる。結果は `reparse/<番号>` ブランチに出る
+- **gcloud で触るときは構成 `budget-trace` を明示する**（`--configuration=budget-trace`。ほかの案件の構成を有効にしたまま打たない）
 
 **検証は2段ある**（どちらも「静かに壊れる」を防ぐためのもので、守備範囲が違う）:
 - **`pipeline:validate`** — **parsed の自己整合**（Σ＝内訳の和・算術）。`error` があれば normalize/derive へ進まない
@@ -151,7 +167,7 @@ bun run worktree:raw <id...> | --parser <p> | --all  # raw を取り出す（par
 
 # UI デザイン
 
-**このプロジェクトの既存デザインを尊重する**（専用のデザインシステム文書は置かない。実装が仕様）。UI を追加・変更するときは既存画面の視覚言語に合わせること: IBM Plex Sans JP + IBM Plex Mono、白カード + `#DFE7EC` ボーダー、アクセント `#1798D0`、チャートは `PALETTE`（Okabe-Ito ベースの色覚多様性対応・`src/client/lib/data.ts`）以外の系列色を新設しない。**系列の色は必ず `D.seriesColor(i)` で引く**（`PALETTE[i % length]` を直接書かない）— PALETTE は12色しかなく、款が13以上ある団体（東京都の歳出は18款。**95エンティティ中73が該当**）で**同じチャート内に同色のスライスができる**。`seriesColor` は色相を増やさず**周ごとに明度を振って**これを避ける。**数値は必ず IBM Plex Mono**、金額整形は `fmtOku` / `fmtPerCap` を再利用する。出典チップ（エビデンス）を伴わない数値表示を新設しない。**エビデンス3層コピーの原則**（[docs/data-strategy.md](docs/data-strategy.md) に正式ルール）: 一次資料は ①git raw ②Wayback ③自サーバー配信（`public/sources/`）の3つの写しを持ち、**画面のリンクは原則③をドロワーで開く**（PDF=PdfViewer、HTML=サンドボックス iframe、Excel=ダウンロードカード）。発行元・Wayback への直リンクを主リンクにしない — 両者はドロワー内の補助リンク。新しい資料を収録したら fetch → `pipeline:archive`（即時）→ sync（自動）の順で3層を揃える。**例外は「要許可」（`licenseClass === "permission-required"`）の資料**（2026-07-16）: 写しは残したまま**リンクだけ発行元へディープリンク**する（発行元から消えていて魚拓にしかない資料は魚拓へ）。宛先は取得元（raw-meta の `fetchedFrom`）から derive が決めて `evidence-policy.gen.ts` に書き出し、クライアントは `D.evidenceHref` / `D.evidenceAction` と `openViewer` の1か所で振り替える。**エビデンスを開く新しい導線を足すときは必ず `openViewer` を通す**（直接 `/sources/...` を href に置かない）。**歳入・歳出が別ファイルの資料がある**（東京都・練馬・日立 H26〜H24 など78年度分。#257）— `MuniBudget.sourceLocalUrl` は歳入側で、歳出側は `expenditureEvidence`（単一ファイルは null）。側が決まる場面（款別ドリル）では側のファイルを引くこと。derive は側のファイルを **parsed の locator から**決める（registry の `revenueFile` 等はパーサ固有の語彙なので、それで数えると別パーサの資料が漏れる）。アニメーションは `prefers-reduced-motion` に対応させる。
+**このプロジェクトの既存デザインを尊重する**（専用のデザインシステム文書は置かない。実装が仕様）。UI を追加・変更するときは既存画面の視覚言語に合わせること: IBM Plex Sans JP + IBM Plex Mono、白カード + `#DFE7EC` ボーダー、アクセント `#1798D0`、チャートは `PALETTE`（Okabe-Ito ベースの色覚多様性対応・`src/client/lib/data.ts`）以外の系列色を新設しない。**系列の色は必ず `D.seriesColor(i)` で引く**（`PALETTE[i % length]` を直接書かない）— PALETTE は12色しかなく、款が13以上ある団体（東京都の歳出は18款。**95エンティティ中73が該当**）で**同じチャート内に同色のスライスができる**。`seriesColor` は色相を増やさず**周ごとに明度を振って**これを避ける。**数値は必ず IBM Plex Mono**、金額整形は `fmtOku` / `fmtPerCap` を再利用する。出典チップ（エビデンス）を伴わない数値表示を新設しない。**エビデンス3層コピーの原則**（[docs/data-strategy.md](docs/data-strategy.md) に正式ルール）: 一次資料は ①原本のバケット（GCS。旧・git raw）②Wayback ③自サーバー配信（`public/sources/`）の3つの写しを持ち、**画面のリンクは原則③をドロワーで開く**（PDF=PdfViewer、HTML=サンドボックス iframe、Excel=ダウンロードカード）。発行元・Wayback への直リンクを主リンクにしない — 両者はドロワー内の補助リンク。新しい資料を収録したら fetch → `pipeline:archive`（即時）→ sync（自動）の順で3層を揃える。**例外は「要許可」（`licenseClass === "permission-required"`）の資料**（2026-07-16）: 写しは残したまま**リンクだけ発行元へディープリンク**する（発行元から消えていて魚拓にしかない資料は魚拓へ）。宛先は取得元（raw-meta の `fetchedFrom`）から derive が決めて `evidence-policy.gen.ts` に書き出し、クライアントは `D.evidenceHref` / `D.evidenceAction` と `openViewer` の1か所で振り替える。**エビデンスを開く新しい導線を足すときは必ず `openViewer` を通す**（直接 `/sources/...` を href に置かない）。**歳入・歳出が別ファイルの資料がある**（東京都・練馬・日立 H26〜H24 など78年度分。#257）— `MuniBudget.sourceLocalUrl` は歳入側で、歳出側は `expenditureEvidence`（単一ファイルは null）。側が決まる場面（款別ドリル）では側のファイルを引くこと。derive は側のファイルを **parsed の locator から**決める（registry の `revenueFile` 等はパーサ固有の語彙なので、それで数えると別パーサの資料が漏れる）。アニメーションは `prefers-reduced-motion` に対応させる。
 
 ## Enter キーは IME 変換確定を無視する
 
@@ -169,7 +185,7 @@ onKeyDown={(e) => {
 
 # デプロイ
 
-**Vercel（構築済み）**。チーム `philosophyhouse` のプロジェクト `budget-trace`。`main` への push で本番へ自動デプロイされる。**本番のビルドは GitHub Actions（`.github/workflows/deploy.yml`）が行い、ビルド済みを Vercel へ出す**（2026-11-03〜）— data/raw が 14GB 近くになり、Vercel の git 連携の clone（作業ツリー全体を取り出す）がビルドの上限時間を超えて本番が出なくなったため。Actions は blob を後から取る clone で、public/sources へ配る raw（`pipeline/lib/served-raw.ts` の判定・約 640MB）だけを取り出す。**Vercel の git 連携の自動ビルドは main も含めて止めてある**（`vercel.json` の `git.deploymentEnabled`）。Actions はシークレット `VERCEL_TOKEN` を使う。**PR では Preview デプロイを作らない**（2026-08-10〜）— ビルドは実測6分で、そのほぼ全部が `munibudgets.gen.ts`（8.9MB）のバンドル時間。Hobby プランは同時ビルド1本なので、push のたびに本番デプロイがこれに待たされていた。**PR の門番は代わりに GitHub Actions（`.github/workflows/ci.yml`）が担う**（型検査・derive の出口ゲート・gen の最新性・本番と同じビルド）。ブランチで Preview を見たいときは `bunx vercel` で手動デプロイする。本番 URL: **https://budget-trace.phh.jp**（独自ドメイン・2026-07-30〜。`budget-trace-tawny.vercel.app` も生きているが canonical はこちらへ向けている）。ビルド設定はデフォルトの Next.js プリセット + bun（`bun.lock` 自動検出）。環境変数は現状不要。CLI 操作は `bunx vercel`（`.vercel/` と `.env*` は gitignore）。Actions の「本番デプロイ」が落ちたときは、まず Actions のログを見て、直したら workflow_dispatch で流し直す。それでも出せないときに手で本番を出す手順は [docs/handoff.md](docs/handoff.md) §6「本番を手で出すとき」。
+**Vercel（構築済み）**。チーム `philosophyhouse` のプロジェクト `budget-trace`。`main` への push で本番へ自動デプロイされる。**本番のビルドは GitHub Actions（`.github/workflows/deploy.yml`）が行い、ビルド済みを Vercel へ出す**（2026-11-03〜）— data/raw が 14GB 近くになり、Vercel の git 連携の clone（作業ツリー全体を取り出す）がビルドの上限時間を超えて本番が出なくなったため。**raw は 2026-12-11 に git から外した**（下の「raw の置き場」）。Actions は public/sources へ配る raw（`pipeline/lib/served-raw.ts` の判定・約 0.7GB）だけを**バケットから取って**ビルドする（`SOURCES_FROM_STORE=1`）。**Vercel の git 連携の自動ビルドは main も含めて止めてある**（`vercel.json` の `git.deploymentEnabled`）。Actions はシークレット `VERCEL_TOKEN` を使う。**PR では Preview デプロイを作らない**（2026-08-10〜）— ビルドは実測6分で、そのほぼ全部が `munibudgets.gen.ts`（8.9MB）のバンドル時間。Hobby プランは同時ビルド1本なので、push のたびに本番デプロイがこれに待たされていた。**PR の門番は代わりに GitHub Actions（`.github/workflows/ci.yml`）が担う**（型検査・derive の出口ゲート・gen の最新性・本番と同じビルド）。ブランチで Preview を見たいときは `bunx vercel` で手動デプロイする。本番 URL: **https://budget-trace.phh.jp**（独自ドメイン・2026-07-30〜。`budget-trace-tawny.vercel.app` も生きているが canonical はこちらへ向けている）。ビルド設定はデフォルトの Next.js プリセット + bun（`bun.lock` 自動検出）。環境変数は現状不要。CLI 操作は `bunx vercel`（`.vercel/` と `.env*` は gitignore）。Actions の「本番デプロイ」が落ちたときは、まず Actions のログを見て、直したら workflow_dispatch で流し直す。それでも出せないときに手で本番を出す手順は [docs/handoff.md](docs/handoff.md) §6「本番を手で出すとき」。
 
 ## 公開用の設定（ドメイン・OGP・計測）
 

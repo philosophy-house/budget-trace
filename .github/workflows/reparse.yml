@@ -1,0 +1,105 @@
+# 再パース（手動起動）。パーサを直したあとの全件 parse を、手元のディスクを使わずに回す。
+#
+# raw は GCS のバケットにあり（pipeline/lib/raw-store.ts）、parse は1資料ずつ取って終わるたびに消す。
+# 結果（data/parsed の差分）は `reparse/<実行番号>` ブランチに push するので、手元で fetch して差分を見て、
+# derive とレビューを通してから PR にする。**このワークフローは main に何も入れない**。
+# 1ジョブは6時間まで。資料の多いパーサは shards を増やして並列にする（結果は最後に1つのブランチへまとめる）。
+name: 再パース
+
+on:
+  workflow_dispatch:
+    inputs:
+      parser:
+        description: "パーサ名（pipeline/parsers の登録名）。ids を使うなら空に"
+        required: false
+      ids:
+        description: "sourceId を空白区切りで（parser を使うなら空に）"
+        required: false
+      shards:
+        description: "並列の本数（1〜20）"
+        required: false
+        default: "4"
+      ref:
+        description: "パーサの直しが載っているブランチ"
+        required: false
+        default: "main"
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.s.outputs.shards }}
+    steps:
+      - id: s
+        env:
+          N: ${{ inputs.shards }}
+        run: |
+          case "$N" in ''|*[!0-9]*) N=4 ;; esac
+          [ "$N" -lt 1 ] && N=1; [ "$N" -gt 20 ] && N=20
+          echo "shards=$(seq 0 $((N-1)) | jq -cs '{i: ., n: ['"$N"']}')" >> "$GITHUB_OUTPUT"
+
+  parse:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        i: ${{ fromJSON(needs.plan.outputs.shards).i }}
+        n: ${{ fromJSON(needs.plan.outputs.shards).n }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: oven-sh/setup-bun@v2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: bun install --frozen-lockfile
+      - name: parse → validate
+        env:
+          PARSER: ${{ inputs.parser }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          if [ -n "$PARSER" ]; then
+            bun run pipeline:reparse --parser "$PARSER" --shard "${{ matrix.i }}/${{ matrix.n }}" | tee "$RUNNER_TEMP/log.txt" || true
+          else
+            # shellcheck disable=SC2086
+            bun run pipeline:reparse $IDS --shard "${{ matrix.i }}/${{ matrix.n }}" | tee "$RUNNER_TEMP/log.txt" || true
+          fi
+          git diff --binary -- data/parsed > "$RUNNER_TEMP/parsed.patch"
+          git ls-files --others --exclude-standard -- data/parsed > "$RUNNER_TEMP/new.txt"
+          tar -czf "$RUNNER_TEMP/new.tgz" -T "$RUNNER_TEMP/new.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.i }}
+          path: |
+            ${{ runner.temp }}/parsed.patch
+            ${{ runner.temp }}/new.tgz
+            ${{ runner.temp }}/log.txt
+
+  collect:
+    needs: parse
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: ${{ runner.temp }}/shards
+      - name: 差分を1つのブランチにまとめて push
+        run: |
+          for d in "$RUNNER_TEMP"/shards/shard-*; do
+            [ -s "$d/parsed.patch" ] && git apply --binary "$d/parsed.patch"
+            tar -xzf "$d/new.tgz"
+            echo "::group::$(basename "$d")"; tail -40 "$d/log.txt"; echo "::endgroup::"
+          done
+          git add data/parsed
+          if git diff --cached --quiet; then echo "差分なし"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "再パース: ${{ inputs.parser }}${{ inputs.ids }}（実行 ${{ github.run_number }}）"
+          git push origin "HEAD:refs/heads/reparse/${{ github.run_number }}"
+          echo "→ ブランチ reparse/${{ github.run_number }}（$(git show --stat --oneline HEAD | tail -1)）" >> "$GITHUB_STEP_SUMMARY"

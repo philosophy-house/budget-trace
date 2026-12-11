@@ -1,16 +1,17 @@
 // data/ 階層の入出力ヘルパ。
-// - data/raw/<sourceId>/         バイナリ本体（原本アーカイブとしてコミット。
-//                                フィクスチャの raw だけ gitignore・再生成可能）
+// - data/raw/<sourceId>/         バイナリ本体。**git には載せない**（2026-12-11〜）。原本の置き場は
+//                                GCS のバケット（lib/raw-store.ts）で、ここは手元の一時置き場。
+//                                parse は無ければバケットから取り、終わったら消す
 // - data/raw-meta/<sourceId>.json 取得来歴（コミット対象。ハッシュで raw を固定）
 // - data/parsed/<sourceId>.json   抽出結果（コミット対象）
 // - data/parsed/<sourceId>.validation.json 検証結果
 // - data/normalized/<dataset>/<fy>.json     比較可能データ（コミット対象）
 // - data/normalized/_fixtures/…             フィクスチャ由来の隔離出力
 import { createHash } from "node:crypto";
-import { execFileSync } from "node:child_process";
 import { mkdirSync, readFileSync, writeFileSync, existsSync, copyFileSync } from "node:fs";
 import { dirname, join, basename } from "node:path";
 import { rawMetaSchema, type RawMeta } from "../types";
+import { fetchRawFileSync } from "./raw-store";
 
 export const DATA_DIR = join(process.cwd(), "data");
 export const rawDir = (sourceId: string) => join(DATA_DIR, "raw", sourceId);
@@ -20,32 +21,6 @@ export const validationPath = (sourceId: string) =>
   join(DATA_DIR, "parsed", `${sourceId}.validation.json`);
 export const normalizedPath = (dataset: string, fiscalYear: string, fixture: boolean) =>
   join(DATA_DIR, "normalized", ...(fixture ? ["_fixtures"] : []), dataset, `${fiscalYear}.json`);
-
-// data/raw を取り出していないワークツリー（`bun run worktree:slim`・sparse-checkout）かどうか。
-// raw は1本 14GB あり、並列の巡のワークツリーごとに取り出すとディスクが尽きる（2026-11-12）。
-let sparse: boolean | null = null;
-const git = (args: string[]) =>
-  execFileSync("git", args, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
-export function isSparseWorktree(): boolean {
-  if (sparse === null) {
-    try {
-      sparse = git(["config", "--get", "core.sparseCheckout"]) === "true";
-    } catch {
-      sparse = false;
-    }
-  }
-  return sparse;
-}
-/**
- * その資料の raw を sparse-checkout の対象に入れる。**raw を書く前に呼ぶ** — 対象の外に書いたファイルは
- * `git add` が黙って拒む（`--sparse` が要る）ので、raw-meta だけがコミットされて原本が落ちる。
- */
-export function includeRawInSparseCheckout(sourceId: string): void {
-  if (!isSparseWorktree()) return;
-  const pattern = `/data/raw/${sourceId}/`;
-  if (git(["sparse-checkout", "list"]).split("\n").includes(pattern)) return;
-  git(["sparse-checkout", "add", pattern]);
-}
 
 export function sha256Of(filePath: string): string {
   return createHash("sha256").update(readFileSync(filePath)).digest("hex");
@@ -77,7 +52,6 @@ export function registerRawFile(
   transform?: string[],
 ): { meta: RawMeta; changed: boolean } {
   const dir = rawDir(sourceId);
-  includeRawInSparseCheckout(sourceId);
   mkdirSync(dir, { recursive: true });
   const filename = basename(srcFilePath);
   const dest = join(dir, filename);
@@ -119,12 +93,12 @@ export function resolveRawFile(sourceId: string, filename: string): string {
   }
   const path = join(rawDir(sourceId), filename);
   if (!existsSync(path)) {
-    throw new Error(
-      `${path} がありません。` +
-        (isSparseWorktree()
-          ? `このワークツリーは data/raw を取り出していません。bun run worktree:raw ${sourceId} で取り出してください。`
-          : `fetch/ingest で再取得してください（フィクスチャは pipeline:fixture で再生成）。`),
-    );
+    // 手元に無ければバケットから取る（sha256 は fetchRawFileSync が raw-meta と照合する）。
+    // パーサは同期で書いてあるので、ここも同期（curl）で取る
+    if (sourceId.startsWith("fixture-")) {
+      throw new Error(`${path} がありません。フィクスチャは pipeline:fixture で再生成してください。`);
+    }
+    fetchRawFileSync(sourceId, filename, entry.sha256, path);
   }
   const actual = sha256Of(path);
   if (actual !== entry.sha256) {
