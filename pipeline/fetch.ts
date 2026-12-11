@@ -8,7 +8,8 @@ import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { SOURCES, findSource } from "./registry/sources";
-import { registerRawFile, readRawMeta } from "./lib/store";
+import { rawDir, registerRawFile, readRawMeta } from "./lib/store";
+import { uploadRawFile } from "./lib/raw-store";
 
 // 政府系サイトは既定 UA のプログラム的アクセスを弾くことがあるため、ブラウザ相当の UA を名乗る
 const FETCH_HEADERS = {
@@ -72,7 +73,13 @@ async function fetchOne(id: string, url: string): Promise<void> {
   writeFileSync(tmp, buf);
   const { meta } = registerRawFile(id, tmp, url);
   const f = meta.files.find((x) => x.filename === filename)!;
-  console.log(`✓ ${id}/${filename} (${f.bytes.toLocaleString()} bytes, sha256=${f.sha256.slice(0, 12)}…)`);
+  // 原本の置き場はストア（git には raw-meta だけが載る）。送れなければ throw して止める — 送らずに進むと
+  // 「raw-meta だけコミットされて原本がどこにも無い」になる（CI の raw-store-check が落とす）
+  const sent = await uploadRawFile(id, filename, join(rawDir(id), filename));
+  console.log(
+    `✓ ${id}/${filename} (${f.bytes.toLocaleString()} bytes, sha256=${f.sha256.slice(0, 12)}…)` +
+      (sent === "same" ? "・ストアに同じものがある" : sent === "replaced" ? "・⚠ ストアの前の版を raw-superseded へ写して差し替えた" : "・ストアへ送った"),
+  );
 }
 
 async function fetchSource(id: string): Promise<void> {

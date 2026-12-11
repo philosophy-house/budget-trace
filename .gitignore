@@ -7,9 +7,10 @@ next-env.d.ts
 .DS_Store
 npm-debug.log*
 
-# raw の実データは原本アーカイブとしてコミットする（発行元がファイルを差し替え・
-# 削除してもエビデンスを検証できるように）。フィクスチャの raw だけは生成物なので追跡しない
-/data/raw/fixture-*/
+# raw（一次資料の原本）は git に載せない（2026-12-11〜）。原本の置き場は Vercel Blob のストア
+# （pipeline/lib/raw-store.ts）で、git には来歴（data/raw-meta・sha256）だけを残す。
+# data/raw は fetch / parse が使う手元の一時置き場
+/data/raw/
 .vercel
 .env*
 

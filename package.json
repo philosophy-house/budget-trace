@@ -21,8 +21,8 @@
     "pipeline:archive": "bun pipeline/archive.ts",
     "pipeline:archive-attempts": "bun pipeline/archive-attempts.ts",
     "pipeline:inflight": "bun pipeline/inflight.ts",
-    "worktree:slim": "bun pipeline/worktree-raw.ts slim",
-    "worktree:raw": "bun pipeline/worktree-raw.ts"
+    "pipeline:raw-check": "bun pipeline/raw-store-check.ts",
+    "pipeline:reparse": "bun pipeline/reparse.ts"
   },
   "dependencies": {
     "next": "^16.4.6",
@@ -36,6 +36,7 @@
     "@types/node": "20.14.10",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
+    "@vercel/blob": "^2.9.0",
     "typescript": "5.5.3",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
@@ -44,6 +45,8 @@
     "//source-map-js": "next › postcss › source-map-js。1.2.2 未満に GHSA-68fv-2mgg-jv7q。postcss の要求は ^1.2.1 なので範囲内",
     "source-map-js": "^1.2.2",
     "//baseline-browser-mapping": "next › baseline-browser-mapping。2.11.0 未満に GHSA-w5vr-8v7q-w6rv。next を上げて lock が自然に 2.11 以上になったら外してよい",
-    "baseline-browser-mapping": "^2.11.0"
+    "baseline-browser-mapping": "^2.11.0",
+    "//zod": "@vercel/blob › @vercel/oidc › @vercel/cli-config › zod。4.6.6 未満に GHSA-mrhx-c7xc-m3w5。自分の依存（^4.6.7）と同じ版にそろえる。@vercel/blob を上げて lock が自然に 4.6.6 以上になったら外してよい",
+    "zod": "^4.6.7"
   }
 }

@@ -1,11 +1,9 @@
 # PR の検査。**Vercel の Preview ビルドを止めた代わりの門番**（vercel.json を参照）。
 #
-# ⚠ **data/raw をチェックアウトしない**（sparse-checkout / cone mode）。追跡下は全体で 1.6GB
-#   あるが、その 1.4GB は raw の一次資料 PDF で、**型検査にも derive にも build にも要らない**
-#   （derive が読むのは normalized / parsed / raw-meta / archives.json、
-#   `sync-public-sources.ts` は `existsSync(RAW_DIR)` で不在を許す）。除くと 200MB になる。
-#   cone mode は「列挙したディレクトリは丸ごと・その親ディレクトリは直下のファイルだけ」を含むので、
-#   `data/normalized` を挙げれば `data/archives.json` も付いてくる（実測で確認済み）。
+# raw（一次資料の原本）は git に無い（2026-12-11〜・原本の置き場は Vercel Blob のストア）。型検査・derive・build は
+# raw を読まない（derive が読むのは normalized / parsed / raw-meta / archives.json）。CI のビルドは配信コピー
+# （public/sources）を作らない — 本番デプロイ（deploy.yml）だけがストアから取る。
+# sparse-checkout は、要らない project/ などを取り出さないために残している。
 name: CI
 
 on:
@@ -39,6 +37,17 @@ jobs:
 
       - name: 型検査
         run: bun run typecheck
+
+      # raw は git に載らないので、**raw-meta だけコミットされて原本がどこにも無い**を止めるのはここだけ。
+      # PR は main から変わった raw-meta だけ、main への push は全件を HEAD で見る（公開ストアなので鍵は要らない）
+      - name: 原本がストアにあるか
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git fetch --no-tags --depth=1 origin "${{ github.base_ref }}"
+            RAW_CHECK_BASE=FETCH_HEAD bun run pipeline:raw-check
+          else
+            bun run pipeline:raw-check --all
+          fi
 
       # derive は出口で gen 同士の整合を検査する（/coverage の件数＝配信シャードの件数・
       # 事業報告の収録漏れ・URL スラグ・年度間クロスチェーン・表示専用フィールドの汚染・系列色）。

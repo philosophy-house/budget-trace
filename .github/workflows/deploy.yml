@@ -1,12 +1,12 @@
 # 本番デプロイ（main への push）。**Vercel の git 連携の自動ビルドの代わり**（vercel.json で main も止めてある）。
 #
-# ⚠ なぜ Vercel に clone させないか（2026-11-03）: Vercel の git 連携は作業ツリー全体を clone する（浅い clone でも
-#   取り出すのは全ファイル）。data/raw が 13.97 GiB に増え、#442（clone 11分）の後の本番デプロイは clone が
-#   ビルドの上限時間（約45分）を超えて全部 ERROR（BUILD_EXCEEDED_MAXIMUM_TIME）になった。ビルドが使う raw は
-#   public/sources へ配る 346 ファイル・約 640 MB だけ（残りは要許可の資料で、画面のリンクが発行元へ振り替わる）。
-#   ここでは blob を後から取る clone（filter: blob:none）で、配る raw だけを sparse-checkout で取り出してビルドし、
-#   ビルド済みの出力を Vercel へ出す（vercel build → vercel deploy --prebuilt）。
-#   配る raw の判定は pipeline/lib/served-raw.ts（sync-public-sources と同じ関数）。
+# ⚠ なぜ Vercel に clone させなかったか（2026-11-03）: data/raw が 13.97 GiB に増え、Vercel の git 連携の clone が
+#   ビルドの上限時間（約45分）を超えて本番が出なくなった。
+#   **2026-12-11 に raw を git から外した**（原本の置き場は Vercel Blob のストア・pipeline/lib/raw-store.ts）。
+#   ここでは、配る raw（要許可でないもの・約 0.7GB）だけを**ストアから取って**ビルドし、ビルド済みの出力を
+#   Vercel へ出す（vercel build → vercel deploy --prebuilt）。取るのは sync-public-sources.ts で、sha256 を
+#   raw-meta と照合する。配る raw の判定は pipeline/lib/served-raw.ts。
+#   raw が無くなったので Vercel の git 連携へ戻す余地はあるが、まだ戻していない（docs/handoff.md）。
 #
 # 要るシークレット: VERCEL_TOKEN（Vercel のアカウント設定で作るトークン。リポジトリの Settings → Secrets → Actions）
 name: 本番デプロイ
@@ -31,7 +31,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          filter: blob:none
           sparse-checkout: |
             .github
             src
@@ -44,24 +43,14 @@ jobs:
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
 
-      # 配る raw だけを足す（cone mode はディレクトリ単位なので non-cone に切り替え、ファイルを1つずつ挙げる）。
-      # 一覧は git ls-tree から作るので blob は要らない。パターンの特殊文字（* ? [ ] ! # \）は逃がす
-      - name: 配る raw を取り出す
-        run: |
-          {
-            printf '%s\n' '/*' '!/*/' '/.github/' '/src/' '/pipeline/' '/public/' '/docs/' '/data/normalized/' '/data/parsed/' '/data/raw-meta/'
-            bun pipeline/served-raw-paths.ts | sed -e 's/[][*?!#\\]/\\&/g' -e 's#^#/#'
-          } > "$RUNNER_TEMP/sparse"
-          git sparse-checkout set --no-cone --stdin < "$RUNNER_TEMP/sparse"
-          echo "raw: $(find data/raw -type f | wc -l) ファイル・$(du -sh data/raw | cut -f1)"
-          test "$(find data/raw -type f | wc -l)" -eq "$(bun pipeline/served-raw-paths.ts | wc -l)"
-
       - run: bunx vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      # SOURCES_FROM_STORE=1 で、ビルド前段の sync が配る raw をストアから取る（1つでも取れなければ落ちる）
       - run: bunx vercel build --prod --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          SOURCES_FROM_STORE: "1"
       - run: bunx vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}

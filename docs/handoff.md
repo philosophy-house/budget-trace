@@ -3994,21 +3994,24 @@ GTM は「既定＝granted」として**一度発火してしまう**。HTML 内
 
 ## 4. 横断的な暗黙知（ハマりどころ）
 
-- **ワークツリーでは data/raw を取り出さない（`bun run worktree:slim`・2026-11-12）**。data/raw は 14GB あり、
-  並列の巡が7本動いたときにワークツリーだけで約 100GB を使ってディスクが尽きた（第104巡の fetch が ENOSPC で止まり、
-  第108・第109巡はワークツリーを作れなかった）。git の sparse-checkout で `data/raw` を外すと、ワークツリーは
-  約 1.4GB になる。設定はワークツリーごとなので、本体のチェックアウトには及ばない。
-  - derive・型検査・ビルドは raw を読まない（CI も raw なしで回している）。raw を外した状態で derive が通り、
-    生成物に差分が出ないことを実測した
-  - **fetch / ingest は、raw を書く前にその資料を取り出しの対象に入れる**（`lib/store.ts` の
-    `includeRawInSparseCheckout`）。対象の外に書いたファイルは `git add` が拒むので（`--sparse` が要る）、
-    これが無いと raw-meta だけがコミットされて原本が落ちる。CI は raw を見ないので、気づくのは本番デプロイになる
-  - 既存の資料を parse し直すときは `bun run worktree:raw <id...>`（パーサ単位は `--parser <名前>`、全部は `--all`）。
-    取り出していない資料を parse すると、このコマンドを案内するエラーで止まる
-  - dev サーバーの配信用コピー（`sync-public-sources`）は、取り出していない資料を警告して飛ばす。
-    その資料のエビデンスを画面で開くと 404 になるので、見るものは先に取り出す
-  - ⚠ アプリが新しいワークツリーを作る瞬間は全体を取り出すので、作成時には 14GB の空きが要る。
-    作成直後に `worktree:slim` を回せば戻る
+- **raw（一次資料の原本）は git に無い。置き場は Vercel Blob の公開ストア `budget-trace-raw`（2026-12-11）**。
+  経緯: raw は 7月末 1.4GB、10月末 13.8GB、12月11日 22.4GB（11,047 ファイル）と増え、(1) Vercel の clone が時間切れ
+  （11-03）、(2) 並列の巡のワークツリーでディスクが尽きる（11-12・`worktree:slim` で回避）、(3) 12-10 に新しい
+  セッションのワークツリーが作れなくなる（disk-full で11本が起動に失敗）、と3回詰まった。raw の 97%（21.75GB）は
+  要許可で配らない写し＝parse し直すときにしか読まない。GCP とも比べたが、保管料は同額（1GB あたり月 0.023ドル）で、
+  Vercel が Pro プランなので管理が1か所で済む Blob にした。
+  - 仕組みは CLAUDE.md の「raw の置き場」。コードは `pipeline/lib/raw-store.ts`（置き場所・送信・取得）、
+    `lib/store.ts` の `resolveRawFile`（無ければ取る）、`sync-public-sources.ts`（本番だけストアから取る）
+  - **git の履歴からも `data/raw` を外した**（同日・`git filter-repo`）。それ以前のコミットの SHA はすべて変わっている。
+    古い SHA を引いた docs の記述・PR のリンクは、GitHub 上の PR ページからは辿れるが、手元の履歴には無い
+  - **トークン**は本体のチェックアウトの `.env.local`（`bunx vercel env pull` で入る）と、要るなら Actions のシークレット。
+    いまの Actions（CI・本番デプロイ・再パース）は読むだけなのでトークンを使っていない
+  - **HTML の資料はストアから `content-disposition: attachment` で返る**（ブラウザで開かずダウンロードになる）。
+    画面の出典リンクをストアへ直接向ける案（デプロイに 0.7GB を含めなくて済む）は、これと要許可の扱いが宿題
+  - **Vercel の git 連携のビルドへ戻す余地がある**（clone が重い原因は無くなった）。戻すなら配る raw をビルド中に
+    ストアから取る形になる。まだ戻していない
+  - 削除の保護はストアに無い（上書きは拒否できるが、トークンを持てば消せる）。`pipeline:raw-check --all --sha256 --sample N`
+    で中身まで抜き取って照合できる
 
 - **依存は Next 16 + React 19（2026-07-14 更新）／`bun audit` 0 件を維持する**。更新前は Next 14 系で
   **17件（high 7）** の既知脆弱性があった（Server Components の DoS・WebSocket SSRF 等。next ≥15.5.16 で修正）。
