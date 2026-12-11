@@ -22,8 +22,9 @@ let metaFiles: string[];
 if (all) {
   metaFiles = readdirSync(META_DIR).filter((f) => f.endsWith(".json"));
 } else {
+  // 2点の比較にする（CI は浅い clone で merge base が無い。PR の checkout は main とのマージ結果なので、main との差が PR の差）
   const base = process.env.RAW_CHECK_BASE ?? "origin/main";
-  const out = execFileSync("git", ["-c", "core.quotePath=false", "diff", "--name-only", "--diff-filter=AM", `${base}...HEAD`, "--", "data/raw-meta"], { encoding: "utf8" });
+  const out = execFileSync("git", ["-c", "core.quotePath=false", "diff", "--name-only", "--diff-filter=AM", base, "HEAD", "--", "data/raw-meta"], { encoding: "utf8" });
   metaFiles = out.split("\n").filter((p) => p.endsWith(".json")).map((p) => p.replace(/^data\/raw-meta\//, "")).filter((f) => existsSync(join(META_DIR, f)));
 }
 
