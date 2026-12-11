@@ -7,7 +7,8 @@ GCP プロジェクト `phh-budget-trace` に、raw を置く GCS のバケッ�
 | --- | --- |
 | バケット `phh-budget-trace-raw` | 東京・Standard。オブジェクトは公開（一覧は非公開）。バージョニングと、削除後30日の復元つき |
 | サービスアカウント `raw-writer` | バケットに新しく置くだけ（`roles/storage.objectCreator`）。上書きも削除もできない |
-| API の有効化 | `storage.googleapis.com`・`iam.googleapis.com` |
+| 組織ポリシーの上書き | `iam.allowedPolicyMemberDomains` を**このプロジェクトに限って**外す（バケットを公開読み取りにするため。適用には組織ポリシー管理者の権限が要る） |
+| API の有効化 | `storage.googleapis.com`・`iam.googleapis.com`・`orgpolicy.googleapis.com` |
 
 ## gcloud の構成
 
@@ -20,9 +21,13 @@ gcloud config set account <プロジェクトのオーナーのアカウント> 
 gcloud auth login --configuration=budget-trace
 ```
 
-## 最初の1回（状態を置くバケット）
+## 最初の1回（API の有効化と、状態を置くバケット）
 
-Terraform の状態は、同じプロジェクトの非公開バケットに置く。これだけは Terraform の外で作る。
+Terraform 自身が使う API と、状態を置く非公開バケットだけは Terraform の外で用意する。
+
+```bash
+gcloud services enable cloudresourcemanager.googleapis.com orgpolicy.googleapis.com serviceusage.googleapis.com --configuration=budget-trace
+```
 
 ```bash
 gcloud storage buckets create gs://phh-budget-trace-tfstate --configuration=budget-trace \

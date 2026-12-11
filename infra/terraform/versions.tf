@@ -18,4 +18,8 @@ terraform {
 provider "google" {
   project = var.project_id
   region  = var.region
+
+  # 組織ポリシーの API は、呼び出し元のプロジェクトを明示しないと課金先を決められない
+  user_project_override = true
+  billing_project       = var.project_id
 }

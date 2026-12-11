@@ -43,12 +43,35 @@ resource "google_storage_bucket" "raw" {
   }
 }
 
+resource "google_project_service" "orgpolicy" {
+  service            = "orgpolicy.googleapis.com"
+  disable_on_destroy = false
+}
+
+# 組織（phh.jp）は、権限を渡せる相手を自組織のアカウントに限っている（iam.allowedPolicyMemberDomains）。
+# そのままでは allUsers を付けられないので、**このプロジェクトに限って**制限を外す（2026-12-11・ユーザー判断）。
+# このプロジェクトにあるのは raw のバケットだけで、守る情報は無い。組織のほかのプロジェクトには及ばない
+resource "google_org_policy_policy" "allow_public_members" {
+  name   = "projects/${var.project_id}/policies/iam.allowedPolicyMemberDomains"
+  parent = "projects/${var.project_id}"
+
+  spec {
+    rules {
+      allow_all = "TRUE"
+    }
+  }
+
+  depends_on = [google_project_service.orgpolicy]
+}
+
 # オブジェクトの読み取りを公開する。legacyObjectReader は「取得」だけで「一覧」を含まない
 # （要許可の資料もここにあるので、何があるかの一覧は配らない。URL を知っていれば読める）
 resource "google_storage_bucket_iam_member" "public_read" {
   bucket = google_storage_bucket.raw.name
   role   = "roles/storage.legacyObjectReader"
   member = "allUsers"
+
+  depends_on = [google_org_policy_policy.allow_public_members]
 }
 
 # パイプライン（fetch / ingest）がバケットへ送るときの身元
