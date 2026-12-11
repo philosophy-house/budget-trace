@@ -9,6 +9,7 @@ GCP プロジェクト `phh-budget-trace` に、raw を置く GCS のバケッ�
 | サービスアカウント `raw-writer` | 手元のパイプライン用。読む・新しく置くだけ（`objectViewer` と `objectCreator`）。上書きも削除もできない |
 | サービスアカウント `raw-reader` | GitHub Actions 用。読むだけ |
 | Workload Identity 連携 `github` | このリポジトリのワークフローだけが、鍵なしで `raw-reader` になれる |
+| Workload Identity 連携 `vercel` | Vercel のプロジェクト budget-trace の関数だけが、鍵なしでバケットを読める（画面の出典 `/sources/…` を返すため） |
 | API の有効化 | `storage.googleapis.com`・`iam.googleapis.com`・`iamcredentials.googleapis.com`・`sts.googleapis.com` |
 
 ## gcloud の構成
@@ -74,3 +75,9 @@ chmod 600 ~/.config/phh-budget-trace/raw-writer.json
 
 ワークフロー（`.github/workflows/`）は `google-github-actions/auth` で `raw-reader` になる。鍵もシークレットも要らない。
 書く値は `terraform output` の `github_workload_identity_provider` と `raw_reader_email`。ジョブに `permissions: id-token: write` が要る。
+
+## Vercel の関数からの読み取り
+
+`src/server/raw-bucket.ts` が、Vercel がリクエストごとに渡す OIDC トークンを STS で引き換える。鍵も環境変数も要らない。
+Vercel 側はプロジェクトの OIDC 連携が有効（発行者はチーム `https://oidc.vercel.com/philosophyhouse`）であること。
+STS に渡す audience は `terraform output` の `vercel_workload_identity_audience`。

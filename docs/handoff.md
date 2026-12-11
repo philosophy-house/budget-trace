@@ -4012,9 +4012,14 @@ GTM は「既定＝granted」として**一度発火してしまう**。HTML 内
   - **バケットは非公開**（同日・ユーザー判断）。いったん公開読み取りにし（組織の共有制限 `iam.allowedPolicyMemberDomains` を
     このプロジェクトだけ外した）、同日に戻した。手元は `raw-writer`（読む・新しく置くだけ）、Actions（CI・本番デプロイ・再パース）は
     鍵を持たず Workload Identity 連携で `raw-reader`（読むだけ）になる。fork からの PR は認証を取れない
-  - **Vercel の git 連携のビルドへ戻す案**（clone が重い原因は無くなった）は宿題。戻すなら Vercel のビルドにバケットを読む認証を
-    持たせる必要がある（Vercel の OIDC と Workload Identity 連携）。画面の出典リンクをバケットへ直接向ける案は、非公開にしたので無くなった
-  - 本番デプロイは1回 約19分（配る 362 ファイルを1つずつ取るのに約3分半）。並列に取れば縮む
+  - **出典の配信コピーをビルドに含めるのをやめた**（同日）。`/sources/<sourceId>/<ファイル名>` は関数
+    （`src/app/sources/[...path]/route.ts`）がその場でバケットから読んで返す。それまではデプロイのたびに配る 362 ファイル・
+    約 0.7GB をバケットから取っていて、本番デプロイが1回 約19分かかっていた。関数は鍵を持たず、Vercel の OIDC トークン
+    （発行者 `https://oidc.vercel.com/philosophyhouse`）を Workload Identity 連携（プール `vercel`）で引き換える。
+    **返してよいファイルは許可リスト `src/server/served-sources.gen.ts`**（derive が raw-meta とリンク方針から作る。載っていなければ 404）。
+    同じオリジンで返すのは、HTML ビューアが iframe の中身を読むため（バケットへリダイレクトしない）。
+    ⚠ **public/sources に古い配信コピーが残っていると Next はそちらを先に返す**ので、dev / build の前段で消している
+  - **Vercel の git 連携のビルドへ戻す案**（clone が重い原因は無くなり、ビルドはバケットに触らなくなった）は宿題
   - バケットはバージョニングと削除後30日の復元つき。`pipeline:raw-check --all --sha256 --sample N` で中身まで抜き取って照合できる
 
 - **依存は Next 16 + React 19（2026-07-14 更新）／`bun audit` 0 件を維持する**。更新前は Next 14 系で
@@ -4681,7 +4686,8 @@ data/raw が 13.97 GiB になり、Vercel の git 連携の clone（浅い clone
 Actions は `filter: blob:none` の clone で、public/sources へ配る raw（346 ファイル・約 640 MB。判定は `pipeline/lib/served-raw.ts`＝`sync-public-sources` と同じ関数）だけを
 sparse-checkout で取り出し、`vercel build --prod` → `vercel deploy --prebuilt --prod` で出す。Vercel の git 連携の自動ビルドは `vercel.json` で main も止めた。
 シークレット `VERCEL_TOKEN`（リポジトリの Settings → Secrets and variables → Actions）が要る。⇒ 本番が更新されないときは、まず Actions の「本番デプロイ」の実行を見る。
-**下の API の手順は Vercel に clone させるので、raw が大きい今は使えない**（使うなら手元で `bunx vercel build --prod` → `bunx vercel deploy --prebuilt --prod`）。以下は経緯として残す。
+（2026-12-11 に raw を git から外し、配信コピーもビルドに含めなくしたので、いまの Actions はバケットにも raw にも触らない。）
+**下の API の手順は Vercel に clone させるので、raw が大きかった当時は使えなかった**（使うなら手元で `bunx vercel build --prod` → `bunx vercel deploy --prebuilt --prod`）。以下は経緯として残す。
 
 ⚠ **リポジトリの移転後、しばらく自動デプロイが止まっていた**（少なくとも 2026-10-08〜10 の本番デプロイは手で出した＝source: `cli`）— リポジトリを `philosophy-house/budget-trace` へ移転したのに、
 Vercel のプロジェクトの GitHub 連携先（`/v9/projects/budget-trace` の `link`）が**移転前の `chan-shiro/budget-trace` のまま**

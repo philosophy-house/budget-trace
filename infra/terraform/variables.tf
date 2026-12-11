@@ -21,3 +21,21 @@ variable "github_repository" {
   type        = string
   default     = "philosophy-house/budget-trace"
 }
+
+variable "vercel_team_slug" {
+  description = "Vercel のチームのスラグ（OIDC の発行者と audience に入る）"
+  type        = string
+  default     = "philosophyhouse"
+}
+
+variable "vercel_team_id" {
+  description = "Vercel のチーム ID（OIDC トークンの owner_id）"
+  type        = string
+  default     = "team_O7x8Sewr49UwDa5EXlxlyv9E"
+}
+
+variable "vercel_project_id" {
+  description = "Vercel のプロジェクト ID（OIDC トークンの project_id）"
+  type        = string
+  default     = "prj_uqFGnSl1z5GCiGI1kgsL18xZyo43"
+}
