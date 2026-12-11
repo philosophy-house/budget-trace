@@ -3,13 +3,13 @@
 //
 // raw は 22GB を超え、git に載せ続けると clone・作業ツリー・本番デプロイのどれもが重くなった。
 // git に残すのは来歴（data/raw-meta・sha256 とバイト数）だけで、実体はバケットの `raw/<sourceId>/<ファイル名>` に置く。
-// - **読むのに鍵は要らない**（オブジェクトは公開。一覧は公開していない）。parse・CI のゲート・本番デプロイは
-//   URL から取り、sha256 を raw-meta と照合する
-// - **書くのはサービスアカウント `raw-writer`**。権限は「新しく置く」だけで、**上書きも削除もできない**
-//   （roles/storage.objectCreator）。鍵は `~/.config/phh-budget-trace/raw-writer.json`（リポジトリには置かない）
+// - **バケットは非公開**。読むにも書くにも認証が要る（`rawStoreToken`）
+//   - 手元: サービスアカウント `raw-writer` の鍵（`~/.config/phh-budget-trace/raw-writer.json`。リポジトリには置かない）。
+//     権限は「読む」と「新しく置く」だけで、**上書きも削除もできない**。鍵が無ければ gcloud の構成 `budget-trace` のログイン
+//   - GitHub Actions: 鍵を持たず、Workload Identity 連携で `raw-reader`（読むだけ）になる（各ワークフローの auth の手順）
 // - 発行元が資料を差し替えて中身が変わったときは、パイプラインからは上書きできない。人が判断して置き換える
 //   （バケットはバージョニングつきなので、前の版は残る）
-// - 要許可の資料もここに置くが、**画面からはリンクしない**（リンクの振替は evidence-policy.gen.ts が決める）
+// - 要許可の資料もここに置く。**画面からはリンクしない**（リンクの振替は evidence-policy.gen.ts が決める）
 //
 // ⚠ 最初は Vercel Blob の公開ストアに置いた（同日）。全件の照合で公開 URL を43秒に 11,047 回叩いたところ、
 //   Vercel の攻撃対策（x-vercel-mitigated: challenge）がストアごと 403 にして、別の IP からも読めなくなった。
@@ -29,7 +29,7 @@ const WRITER_KEY_FILE = process.env.RAW_STORE_KEY_FILE ?? join(homedir(), ".conf
 //   混じっている（いちはら議会だよりNo232WEB.pdf）。macOS のファイルシステムは両者を同じ名前として扱うが、
 //   バケットは別の名前として扱うので、そろえないと「置いたのに無い」になる
 export const rawBlobPath = (sourceId: string, filename: string) => `raw/${sourceId}/${filename}`.normalize("NFC");
-/** 公開 URL（ファイル名は区切りごとに URL エンコードする） */
+/** オブジェクトの URL（認証が要る。ファイル名は区切りごとに URL エンコードする） */
 export const rawBlobUrl = (sourceId: string, filename: string) =>
   `${RAW_STORE_BASE}/${rawBlobPath(sourceId, filename).split("/").map(encodeURIComponent).join("/")}`;
 
@@ -37,14 +37,15 @@ const sha256 = (buf: Uint8Array) => createHash("sha256").update(buf).digest("hex
 const b64url = (input: Buffer | string) => Buffer.from(input).toString("base64url");
 
 /**
- * 書き込み用のアクセストークン（1時間有効）。順に:
+ * バケットを読み書きするアクセストークン。順に:
  * 1. 環境変数 `RAW_STORE_ACCESS_TOKEN`
  * 2. サービスアカウント raw-writer の鍵（`~/.config/phh-budget-trace/raw-writer.json`。`RAW_STORE_KEY_FILE` で変えられる）
- * 3. gcloud の構成 `budget-trace` のログイン（鍵を置いていない端末用。本人の権限で動くので、ふだんは 2 を使う）
- * ⚠ **値はどこにも出さない**（ログ・例外のメッセージのどれにも）。
+ * 3. gcloud のログイン — 構成 `budget-trace` があればそれ（手元）、無ければ既定（GitHub Actions。auth の手順が設定する）
+ * パーサが同期で書いてあるので、ここも同期で取る（curl / gcloud を呼ぶ）。
+ * ⚠ **値はどこにも出さない**（ログ・例外のメッセージ・コマンドの引数のどれにも）。
  */
 let cachedToken: { value: string; expiresAt: number } | null = null;
-async function writerToken(): Promise<string> {
+export function rawStoreToken(): string {
   if (cachedToken && cachedToken.expiresAt > Date.now() + 60_000) return cachedToken.value;
   if (process.env.RAW_STORE_ACCESS_TOKEN) return process.env.RAW_STORE_ACCESS_TOKEN;
   if (existsSync(WRITER_KEY_FILE)) {
@@ -61,26 +62,37 @@ async function writerToken(): Promise<string> {
         exp: now + 3600,
       }));
     const assertion = unsigned + "." + createSign("RSA-SHA256").update(unsigned).sign(key.private_key).toString("base64url");
-    const res = await fetch("https://oauth2.googleapis.com/token", {
-      method: "POST",
-      headers: { "content-type": "application/x-www-form-urlencoded" },
-      body: new URLSearchParams({ grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer", assertion }),
-    });
-    if (!res.ok) throw new Error(`raw-writer の鍵でトークンを取れない（HTTP ${res.status}）。鍵が無効になっていないか確かめてください`);
-    const json = (await res.json()) as { access_token: string; expires_in: number };
+    let out: string;
+    try {
+      // 署名は引数に載せず、標準入力で渡す（プロセスの一覧に出さない）
+      out = execFileSync("curl", ["-sS", "--fail", "--max-time", "30", "--data", "@-", "https://oauth2.googleapis.com/token"], {
+        input: new URLSearchParams({ grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer", assertion }).toString(),
+        encoding: "utf8",
+        stdio: ["pipe", "pipe", "ignore"],
+      });
+    } catch {
+      throw new Error("raw-writer の鍵でトークンを取れない。鍵が無効になっていないか確かめてください（infra/terraform/README.md）");
+    }
+    const json = JSON.parse(out) as { access_token: string; expires_in: number };
     cachedToken = { value: json.access_token, expiresAt: Date.now() + json.expires_in * 1000 };
     return cachedToken.value;
   }
+  const gcloud = (args: string[]) =>
+    execFileSync("gcloud", args, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
   try {
-    const value = execFileSync("gcloud", ["auth", "print-access-token", "--configuration=budget-trace"], {
-      encoding: "utf8",
-      stdio: ["ignore", "pipe", "ignore"],
-    }).trim();
-    cachedToken = { value, expiresAt: Date.now() + 30 * 60_000 };
+    let hasConfig = false;
+    try {
+      hasConfig = gcloud(["config", "configurations", "list", "--format=value(name)"]).split("\n").includes("budget-trace");
+    } catch {
+      // 構成の一覧を取れない環境。既定で試す
+    }
+    const value = gcloud(["auth", "print-access-token", ...(hasConfig ? ["--configuration=budget-trace"] : [])]);
+    if (!value) throw new Error("empty");
+    cachedToken = { value, expiresAt: Date.now() + 20 * 60_000 };
     return value;
   } catch {
     throw new Error(
-      `raw をバケットへ送る権限がありません。${WRITER_KEY_FILE} に raw-writer の鍵を置くか（infra/terraform/README.md）、` +
+      `raw のバケットを読み書きする認証がありません。${WRITER_KEY_FILE} に raw-writer の鍵を置くか（infra/terraform/README.md）、` +
         "`gcloud auth login --configuration=budget-trace` でログインしてください",
     );
   }
@@ -113,14 +125,14 @@ export async function uploadRawFile(sourceId: string, filename: string, localPat
     const res = await fetch(url, {
       method: "POST",
       headers: {
-        authorization: `Bearer ${await writerToken()}`,
+        authorization: `Bearer ${rawStoreToken()}`,
         "content-type": CONTENT_TYPES[extname(filename).toLowerCase()] ?? "application/octet-stream",
       },
       body,
     });
     if (res.ok) return "sent";
     if (res.status === 412) {
-      const existing = await fetch(rawBlobUrl(sourceId, filename), { cache: "no-store" });
+      const existing = await fetch(rawBlobUrl(sourceId, filename), { cache: "no-store", headers: { authorization: `Bearer ${rawStoreToken()}` } });
       if (!existing.ok) throw new Error(`バケットを読めない: ${name} — HTTP ${existing.status}`);
       if (sha256(new Uint8Array(await existing.arrayBuffer())) === sha256(body)) return "same";
       throw new Error(
@@ -162,8 +174,10 @@ export function fetchRawFileSync(sourceId: string, filename: string, expectedSha
   mkdirSync(dirname(localPath), { recursive: true });
   const tmp = `${localPath}.${process.pid}.part`;
   try {
-    execFileSync("curl", ["-sS", "--fail", "--location", "--retry", "4", "--retry-all-errors", "--max-time", "600", "-o", tmp, url], {
-      stdio: ["ignore", "ignore", "pipe"],
+    // トークンは引数に載せず、標準入力の設定（-K -）で渡す（プロセスの一覧に出さない）
+    execFileSync("curl", ["-sS", "--fail", "--location", "--retry", "4", "--retry-all-errors", "--max-time", "600", "-K", "-", "-o", tmp, url], {
+      input: `header = "Authorization: Bearer ${rawStoreToken()}"\n`,
+      stdio: ["pipe", "ignore", "pipe"],
     });
   } catch (e) {
     rmSync(tmp, { force: true });

@@ -20,6 +20,9 @@ jobs:
   check:
     name: 型検査と derive
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,7 +43,14 @@ jobs:
 
       # raw は git に載らないので、**raw-meta だけコミットされて原本がどこにも無い**を止めるのはここだけ。
       # 比べる相手は、PR なら base、main への push ならその push の前のコミット。変わった raw-meta だけを
-      # 公開 URL の HEAD で見る（鍵は要らない）。全件の照合は手元で `pipeline:raw-check --all`（一覧 API・要トークン）
+      # HEAD で見る。全件の照合は手元で `pipeline:raw-check --all`
+      # fork からの PR は OIDC トークンを取れないので、認証の手順を飛ばす（raw-meta を足さない PR ならゲートは認証なしで通る）
+      # raw のバケットは非公開。鍵は持たず、Workload Identity 連携で読み取り用のサービスアカウントになる（infra/terraform）
+      - uses: google-github-actions/auth@v3
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        with:
+          workload_identity_provider: projects/134036215784/locations/global/workloadIdentityPools/github/providers/github-actions
+          service_account: raw-reader@phh-budget-trace.iam.gserviceaccount.com
       - name: 原本がバケットにあるか
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && github.base_ref || github.event.before }}

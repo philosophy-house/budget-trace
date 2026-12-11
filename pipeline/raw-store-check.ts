@@ -4,12 +4,12 @@
 //   bun run pipeline:raw-check --all --sha256 [--sample N]  # 中身まで取って sha256 を照合（重い。N 件だけ抜き取る）
 //
 // raw は git に載せない（2026-12-11〜）ので、**「raw-meta だけコミットされて原本がどこにも無い」**を止めるのは
-// このゲートだけ。オブジェクトは公開なので鍵は要らない（HEAD で見る）。同時に叩くのは少数にとどめる。
+// このゲートだけ。バケットは非公開なので認証が要る（lib/raw-store.ts の rawStoreToken。CI は Workload Identity 連携）。
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { rawBlobUrl } from "./lib/raw-store";
+import { rawBlobUrl, rawStoreToken } from "./lib/raw-store";
 
 const args = process.argv.slice(2);
 const all = args.includes("--all");
@@ -40,14 +40,20 @@ if (sample > 0 && jobs.length > sample) {
   jobs = jobs.sort((a, b) => a.sha256.localeCompare(b.sha256)).filter((_, i) => i % Math.floor(jobs.length / sample) === 0).slice(0, sample);
 }
 
+if (jobs.length === 0) {
+  // 変わった raw-meta が無ければ、認証も要らない（fork からの PR は認証を取れないが、raw を足さない限りここで終わる）
+  console.log("✓ 確かめる raw-meta が無い（main から変わっていない）");
+  process.exit(0);
+}
 const problems: string[] = [];
 async function check(j: (typeof jobs)[number]): Promise<void> {
   const url = rawBlobUrl(j.sourceId, j.filename);
   for (let attempt = 0; ; attempt++) {
     try {
-      const res = await fetch(url, { method: withSha ? "GET" : "HEAD", cache: "no-store" });
+      const auth = { authorization: `Bearer ${rawStoreToken()}` };
+      const res = await fetch(url, { method: withSha ? "GET" : "HEAD", cache: "no-store", headers: auth });
       if (res.status === 404) { problems.push(`バケットに無い: ${j.sourceId}/${j.filename}`); return; }
-      if (res.status === 403) { problems.push(`読めない（公開されていない）: ${j.sourceId}/${j.filename}`); return; }
+      if (res.status === 401 || res.status === 403) { problems.push(`読めない（認証か権限）: ${j.sourceId}/${j.filename} — HTTP ${res.status}`); return; }
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       if (withSha) {
         const buf = new Uint8Array(await res.arrayBuffer());
@@ -56,7 +62,7 @@ async function check(j: (typeof jobs)[number]): Promise<void> {
       } else {
         // content-length が付かない応答なら、中身を取って数える
         const header = res.headers.get("content-length");
-        const len = header !== null ? Number(header) : (await (await fetch(url, { cache: "no-store" })).arrayBuffer()).byteLength;
+        const len = header !== null ? Number(header) : (await (await fetch(url, { cache: "no-store", headers: auth })).arrayBuffer()).byteLength;
         if (len !== j.bytes) problems.push(`バイト数が合わない: ${j.sourceId}/${j.filename}（バケット ${len} ≠ raw-meta ${j.bytes}）`);
       }
       return;
