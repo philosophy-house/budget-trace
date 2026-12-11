@@ -4012,6 +4012,9 @@ GTM は「既定＝granted」として**一度発火してしまう**。HTML 内
   - **バケットは非公開**（同日・ユーザー判断）。いったん公開読み取りにし（組織の共有制限 `iam.allowedPolicyMemberDomains` を
     このプロジェクトだけ外した）、同日に戻した。手元は `raw-writer`（読む・新しく置くだけ）、Actions（CI・本番デプロイ・再パース）は
     鍵を持たず Workload Identity 連携で `raw-reader`（読むだけ）になる。fork からの PR は認証を取れない
+  - **`raw-writer` の鍵を1つ作った**（同日・ユーザー判断）。組織の方針は鍵の作成を禁じているので、このプロジェクトだけ外した
+    （Terraform）。置き場所は `~/.config/phh-budget-trace/raw-writer.json`（期限なし）。確かめた権限は、読む・一覧・新しく置くの3つで、
+    削除と上書きは無い。鍵を無効にするときは `gcloud iam service-accounts keys delete`（構成 `budget-trace`）
   - **出典の配信コピーをビルドに含めるのをやめた**（同日）。`/sources/<sourceId>/<ファイル名>` は関数
     （`src/app/sources/[...path]/route.ts`）がその場でバケットから読んで返す。それまではデプロイのたびに配る 362 ファイル・
     約 0.7GB をバケットから取っていて、本番デプロイが1回 約19分かかっていた。関数は鍵を持たず、Vercel の OIDC トークン

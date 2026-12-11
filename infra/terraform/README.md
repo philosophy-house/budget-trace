@@ -9,6 +9,7 @@ GCP プロジェクト `phh-budget-trace` に、raw を置く GCS のバケッ�
 | サービスアカウント `raw-writer` | 手元のパイプライン用。読む・新しく置くだけ（`objectViewer` と `objectCreator`）。上書きも削除もできない |
 | サービスアカウント `raw-reader` | GitHub Actions 用。読むだけ |
 | Workload Identity 連携 `github` | このリポジトリのワークフローだけが、鍵なしで `raw-reader` になれる |
+| 組織ポリシーの上書き | サービスアカウントの鍵の作成の禁止（`iam.disableServiceAccountKeyCreation`）を、このプロジェクトだけ外す。`raw-writer` の鍵を1つ作るため |
 | Workload Identity 連携 `vercel` | Vercel のプロジェクト budget-trace の関数だけが、鍵なしでバケットを読める（画面の出典 `/sources/…` を返すため） |
 | API の有効化 | `storage.googleapis.com`・`iam.googleapis.com`・`iamcredentials.googleapis.com`・`sts.googleapis.com` |
 
@@ -28,7 +29,7 @@ gcloud auth login --configuration=budget-trace
 Terraform 自身が使う API と、状態を置く非公開バケットだけは Terraform の外で用意する。
 
 ```bash
-gcloud services enable cloudresourcemanager.googleapis.com serviceusage.googleapis.com --configuration=budget-trace
+gcloud services enable cloudresourcemanager.googleapis.com orgpolicy.googleapis.com serviceusage.googleapis.com --configuration=budget-trace
 ```
 
 ```bash
