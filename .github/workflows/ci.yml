@@ -39,15 +39,14 @@ jobs:
         run: bun run typecheck
 
       # raw は git に載らないので、**raw-meta だけコミットされて原本がどこにも無い**を止めるのはここだけ。
-      # PR は main から変わった raw-meta だけ、main への push は全件を HEAD で見る（公開ストアなので鍵は要らない）
+      # 比べる相手は、PR なら base、main への push ならその push の前のコミット。変わった raw-meta だけを
+      # 公開 URL の HEAD で見る（鍵は要らない）。全件の照合は手元で `pipeline:raw-check --all`（一覧 API・要トークン）
       - name: 原本がストアにあるか
+        env:
+          BASE_REF: ${{ github.event_name == 'pull_request' && github.base_ref || github.event.before }}
         run: |
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            git fetch --no-tags --depth=1 origin "${{ github.base_ref }}"
-            RAW_CHECK_BASE=FETCH_HEAD bun run pipeline:raw-check
-          else
-            bun run pipeline:raw-check --all
-          fi
+          git fetch --no-tags --depth=1 origin "$BASE_REF"
+          RAW_CHECK_BASE=FETCH_HEAD bun run pipeline:raw-check
 
       # derive は出口で gen 同士の整合を検査する（/coverage の件数＝配信シャードの件数・
       # 事業報告の収録漏れ・URL スラグ・年度間クロスチェーン・表示専用フィールドの汚染・系列色）。

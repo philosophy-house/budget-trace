@@ -118,7 +118,7 @@ git に載せ続けると clone・作業ツリー・本番デプロイのどれ�
 - **fetch / ingest は取得したその場でストアへ送る**。書き込みのトークン（`BLOB_READ_WRITE_TOKEN`）は本体のチェックアウトの
   `.env.local`（ワークツリーからも読む）。送れなければ throw して止まる
 - **parse は手元に無い raw をストアから取り、プロセスの終了時に消す**（`KEEP_RAW=1` で残す）。`data/raw` は gitignore の一時置き場
-- **CI の `pipeline:raw-check` が「raw-meta だけコミットされて原本がどこにも無い」を止める**（PR は変わった分・main は全件）
+- **CI の `pipeline:raw-check` が「raw-meta だけコミットされて原本がどこにも無い」を止める**（変わった raw-meta だけを見る。全件は手元で `--all`）
 - **削除の処理はパイプラインに書かない**。発行元が差し替えた資料を取り直したときは、前の版を `raw-superseded/` へ写してから上書きする
 - **要許可の資料もストアにあるが、画面からはリンクしない**（リンクの振替はこれまでどおり `evidence-policy.gen.ts`）。
   本番の `/sources/` に入るのは配ってよい資料だけ。dev だけ `next.config.mjs` が `/sources/` をストアへ振り向ける
