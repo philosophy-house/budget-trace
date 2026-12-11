@@ -49,6 +49,7 @@ jobs:
       - run: bunx vercel build --prod --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-      - run: bunx vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"
+      # --archive=tgz: ビルド済みの出力は 2.8万ファイルあり、1件ずつ送ると上限（15,000）で弾かれる。まとめて送る
+      - run: bunx vercel deploy --prebuilt --archive=tgz --prod --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
