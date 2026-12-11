@@ -115,15 +115,17 @@ bun run pipeline:raw-check [--all] [--sha256 --sample N]  # raw-meta のファ�
 `infra/terraform/`・コードは `pipeline/lib/raw-store.ts`）。raw は 22GB を超え、git に載せ続けると clone・作業ツリー・
 本番デプロイのどれもが重くなったので、**git には来歴（`data/raw-meta`）だけを残した**（履歴からも外してある）。
 置き場所は `raw/<sourceId>/<ファイル名>`。
-- **読むのに鍵は要らない**（オブジェクトは公開・一覧は非公開）。parse・CI・本番デプロイは URL から取り、sha256 を raw-meta と照合する
-- **fetch / ingest は取得したその場でバケットへ送る**。書くのはサービスアカウント `raw-writer` で、鍵は
-  `~/.config/phh-budget-trace/raw-writer.json`（リポジトリに置かない・中身を読まない・表示しない）。**権限は「新しく置く」だけで、
-  上書きも削除もできない**。送れなければ throw して止まる
+- **バケットは非公開**（2026-12-11・ユーザー判断。いったん公開読み取りにして同日に戻した）。読むにも書くにも認証が要る
+  - **手元**: サービスアカウント `raw-writer` の鍵 `~/.config/phh-budget-trace/raw-writer.json`（リポジトリに置かない・中身を読まない・
+    表示しない）。**権限は「読む」と「新しく置く」だけで、上書きも削除もできない**。鍵が無い端末は gcloud の構成 `budget-trace` の
+    ログインで動く（数日ごとに再ログインが要る。「認証がありません」で止まったら `gcloud auth login --configuration=budget-trace` をユーザーに依頼する）
+  - **GitHub Actions**: 鍵を持たず、Workload Identity 連携で `raw-reader`（読むだけ）になる。fork からの PR は認証を取れない
+- **fetch / ingest は取得したその場でバケットへ送る**。送れなければ throw して止まる
 - **発行元が差し替えた資料を取り直すと「中身が違う」で止まる**。置き換えは人の判断（バージョニングつきなので前の版は残る）
 - **parse は手元に無い raw をバケットから取り、プロセスの終了時に消す**（`KEEP_RAW=1` で残す）。`data/raw` は gitignore の一時置き場
 - **CI の `pipeline:raw-check` が「raw-meta だけコミットされて原本がどこにも無い」を止める**（変わった raw-meta だけを見る。全件は手元で `--all`）
-- **要許可の資料もバケットにあるが、画面からはリンクしない**（リンクの振替はこれまでどおり `evidence-policy.gen.ts`）。
-  本番の `/sources/` に入るのは配ってよい資料だけ。dev だけ `next.config.mjs` が `/sources/` をバケットへ振り向ける
+- **本番の `/sources/` に入るのは配ってよい資料だけ**（要許可の資料のリンクの振替はこれまでどおり `evidence-policy.gen.ts`）。
+  dev は配信コピーを作らない。画面で出典を開いて確かめたいときは `SOURCES_FROM_STORE=1 bun run dev`（配る約 0.7GB を取る）
 - パーサを直したあとの全件 parse は **Actions の「再パース」（`reparse.yml`・手動起動）**で回せる。結果は `reparse/<番号>` ブランチに出る
 - **gcloud で触るときは構成 `budget-trace` を明示する**（`--configuration=budget-trace`。ほかの案件の構成を有効にしたまま打たない）
 

@@ -26,7 +26,7 @@ import { fetchRawFileSync } from "./lib/raw-store";
 // **配るファイルの一覧は raw-meta から作る**（2026-12-11〜）。raw の実体は git に無く、原本の置き場は
 // GCS のバケット（lib/raw-store.ts）。手元の data/raw にあればそれを写し、無ければ:
 // - `SOURCES_FROM_STORE=1`（本番デプロイ）: バケットから取る（sha256 を raw-meta と照合）
-// - それ以外（dev・CI のビルド）: 置かない。dev は next.config.mjs が /sources/ をバケットへ振り向けるので開ける
+// - それ以外（dev・CI のビルド）: 置かない。dev で出典を開きたいときは `SOURCES_FROM_STORE=1 bun run dev`（配る約 0.7GB を取る）
 const RAW_DIR = join(process.cwd(), "data", "raw");
 const META_DIR = join(process.cwd(), "data", "raw-meta");
 const OUT_DIR = join(process.cwd(), "public", "sources");
@@ -76,7 +76,7 @@ const mb = (b: number) => `${(b / 1048576).toFixed(0)}MB`;
 console.log(
   `✓ 一次資料を public/sources へ同期（${count} ファイル）` +
     (fetched ? `・うち ${fetched} はバケットから取得` : "") +
-    (missing ? `・手元に無く置かなかった ${missing}（dev はバケットへ振り向ける）` : "") +
+    (missing ? `・手元に無く置かなかった ${missing}（dev で開くなら SOURCES_FROM_STORE=1）` : "") +
     `／要許可のため未配信 ${skipped} ファイル・${mb(skippedBytes)}（リンクは発行元へ）`,
 );
 

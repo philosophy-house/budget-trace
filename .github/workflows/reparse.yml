@@ -26,6 +26,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 jobs:
   plan:
@@ -54,6 +55,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ inputs.ref }}
+      # raw のバケットは非公開。鍵は持たず、Workload Identity 連携で読み取り用のサービスアカウントになる（infra/terraform）
+      - uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: projects/134036215784/locations/global/workloadIdentityPools/github/providers/github-actions
+          service_account: raw-reader@phh-budget-trace.iam.gserviceaccount.com
       - uses: oven-sh/setup-bun@v2
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - run: bun install --frozen-lockfile

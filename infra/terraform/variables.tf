@@ -15,3 +15,9 @@ variable "raw_bucket_name" {
   type        = string
   default     = "phh-budget-trace-raw"
 }
+
+variable "github_repository" {
+  description = "raw を読んでよい GitHub のリポジトリ（owner/name）"
+  type        = string
+  default     = "philosophy-house/budget-trace"
+}

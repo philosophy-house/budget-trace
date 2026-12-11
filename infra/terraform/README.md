@@ -5,10 +5,11 @@ GCP プロジェクト `phh-budget-trace` に、raw を置く GCS のバケッ�
 
 | 作るもの | 内容 |
 | --- | --- |
-| バケット `phh-budget-trace-raw` | 東京・Standard。オブジェクトは公開（一覧は非公開）。バージョニングと、削除後30日の復元つき |
-| サービスアカウント `raw-writer` | バケットに新しく置くだけ（`roles/storage.objectCreator`）。上書きも削除もできない |
-| 組織ポリシーの上書き | `iam.allowedPolicyMemberDomains` を**このプロジェクトに限って**外す（バケットを公開読み取りにするため。適用には組織ポリシー管理者の権限が要る） |
-| API の有効化 | `storage.googleapis.com`・`iam.googleapis.com`・`orgpolicy.googleapis.com` |
+| バケット `phh-budget-trace-raw` | 東京・Standard。**非公開**（公開できない設定）。バージョニングと、削除後30日の復元つき |
+| サービスアカウント `raw-writer` | 手元のパイプライン用。読む・新しく置くだけ（`objectViewer` と `objectCreator`）。上書きも削除もできない |
+| サービスアカウント `raw-reader` | GitHub Actions 用。読むだけ |
+| Workload Identity 連携 `github` | このリポジトリのワークフローだけが、鍵なしで `raw-reader` になれる |
+| API の有効化 | `storage.googleapis.com`・`iam.googleapis.com`・`iamcredentials.googleapis.com`・`sts.googleapis.com` |
 
 ## gcloud の構成
 
@@ -26,7 +27,7 @@ gcloud auth login --configuration=budget-trace
 Terraform 自身が使う API と、状態を置く非公開バケットだけは Terraform の外で用意する。
 
 ```bash
-gcloud services enable cloudresourcemanager.googleapis.com orgpolicy.googleapis.com serviceusage.googleapis.com --configuration=budget-trace
+gcloud services enable cloudresourcemanager.googleapis.com serviceusage.googleapis.com --configuration=budget-trace
 ```
 
 ```bash
@@ -58,9 +59,9 @@ gcloud iam service-accounts keys create ~/.config/phh-budget-trace/raw-writer.js
 chmod 600 ~/.config/phh-budget-trace/raw-writer.json
 ```
 
-- この鍵でできるのは「バケットに新しいオブジェクトを置く」ことだけ。読むのに鍵は要らない
+- この鍵でできるのは「バケットを読む」「新しいオブジェクトを置く」だけ
 - 鍵が要らなくなった端末の分は `gcloud iam service-accounts keys list` / `delete` で消す
-- 鍵を置いていない端末では、`pipeline/lib/raw-store.ts` が gcloud の構成 `budget-trace` のログインで送る（本人の権限になる）
+- 鍵を置いていない端末では、`pipeline/lib/raw-store.ts` が gcloud の構成 `budget-trace` のログインで読み書きする（本人の権限になり、数日ごとに再ログインが要る）
 
 ## 人が手で触るとき
 
@@ -68,3 +69,8 @@ chmod 600 ~/.config/phh-budget-trace/raw-writer.json
   `gcloud storage cp <ファイル> gs://phh-budget-trace-raw/raw/<sourceId>/<ファイル名> --configuration=budget-trace`。
   前の版はバージョニングで残る（`gcloud storage ls -a` で見える）
 - 全件の照合: `bun run pipeline:raw-check --all`（中身まで見るなら `--sha256 --sample 200`）
+
+## GitHub Actions からの読み取り
+
+ワークフロー（`.github/workflows/`）は `google-github-actions/auth` で `raw-reader` になる。鍵もシークレットも要らない。
+書く値は `terraform output` の `github_workload_identity_provider` と `raw_reader_email`。ジョブに `permissions: id-token: write` が要る。

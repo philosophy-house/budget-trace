@@ -3,12 +3,17 @@ output "raw_bucket" {
   value       = google_storage_bucket.raw.name
 }
 
-output "raw_base_url" {
-  description = "公開 URL の先頭（この後ろに raw/<sourceId>/<ファイル名>）"
-  value       = "https://storage.googleapis.com/${google_storage_bucket.raw.name}"
-}
-
 output "raw_writer_email" {
   description = "書き込み用のサービスアカウント"
   value       = google_service_account.raw_writer.email
+}
+
+output "raw_reader_email" {
+  description = "GitHub Actions が成り代わる読み取り用のサービスアカウント（ワークフローの service_account）"
+  value       = google_service_account.raw_reader.email
+}
+
+output "github_workload_identity_provider" {
+  description = "ワークフローの workload_identity_provider に書く値"
+  value       = google_iam_workload_identity_pool_provider.github.name
 }
