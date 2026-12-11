@@ -4705,5 +4705,5 @@ bunx vercel api "/v13/deployments?slug=philosophyhouse" -X POST --input /tmp/dep
   これを失敗と取り違えて POST をやり直し、**同じ sha の本番デプロイが2本**できた（後の1本は
   `bunx vercel api "/v12/deployments/<id>/cancel?slug=philosophyhouse" -X PATCH` で取り消した）。
   ⇒ **jq に通すなら `sed -n '/^{/,$p' |` を前に挟む。POST をやり直す前に、必ず一覧で同じ sha のデプロイが無いことを確かめる**
-- ⚠ Hobby プランは同時ビルド1本。別のセッションのデプロイがビルド中なら、自分の分は待たされる（取り消さない）。
+- ⚠ （いまは Pro プラン・2026-12-11 に確認。以下は Hobby だったときの記録）Hobby プランは同時ビルド1本。別のセッションのデプロイがビルド中なら、自分の分は待たされる（取り消さない）。
   後から出した方（＝新しい sha）が READY になったら、本番のドメインがそちらを向いていることを確かめる
