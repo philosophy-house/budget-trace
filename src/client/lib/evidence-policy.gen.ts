@@ -60278,8 +60278,8 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "target": "file"
   },
   "/sources/sakahogi-zaisei-jokyo-r2/11_r2_z01.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.sakahogi.gifu.jp/administration/pdf/11_r2_z01.pdf",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20250315145156/https://www.town.sakahogi.gifu.jp/administration/pdf/11_r2_z01.pdf",
     "license": "岐阜県坂祝町ホームページ（以下当サイト）に掲載されている文章、画像等は、坂祝町または資料提供者に著作権があります。 これらの著作物は、著作権法上認められた場合を除き、無断で転用・引用することはできません。",
     "target": "file"
   },
