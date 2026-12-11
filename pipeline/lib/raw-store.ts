@@ -25,7 +25,10 @@ export const RAW_STORE_BASE = `https://storage.googleapis.com/${RAW_BUCKET}`;
 const WRITER_KEY_FILE = process.env.RAW_STORE_KEY_FILE ?? join(homedir(), ".config", "phh-budget-trace", "raw-writer.json");
 
 /** バケットの中での置き場所（先頭に / を付けない） */
-export const rawBlobPath = (sourceId: string, filename: string) => `raw/${sourceId}/${filename}`;
+// ⚠ **名前は NFC にそろえる**。macOS で ingest した raw-meta には、濁点が分かれた形（NFD）のファイル名が
+//   混じっている（いちはら議会だよりNo232WEB.pdf）。macOS のファイルシステムは両者を同じ名前として扱うが、
+//   バケットは別の名前として扱うので、そろえないと「置いたのに無い」になる
+export const rawBlobPath = (sourceId: string, filename: string) => `raw/${sourceId}/${filename}`.normalize("NFC");
 /** 公開 URL（ファイル名は区切りごとに URL エンコードする） */
 export const rawBlobUrl = (sourceId: string, filename: string) =>
   `${RAW_STORE_BASE}/${rawBlobPath(sourceId, filename).split("/").map(encodeURIComponent).join("/")}`;
