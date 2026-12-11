@@ -151,7 +151,7 @@
    | --- | --- | --- |
    | ① 原本のバケット | GCS のバケット `phh-budget-trace-raw` の `raw/<sourceId>/`（2026-12-11〜。それまでは git の `data/raw/`）。sha256 は git の `data/raw-meta/` で固定 | 私たちの原本アーカイブ。パースの入力 |
    | ② Wayback | `bun run pipeline:archive` → `data/archives.json` 台帳 | **第三者が検証できる**中立な写し。`id_` URL で raw と sha256 突合（`sha256Match`） |
-   | ③ 自サーバー配信 | `pipeline/sync-public-sources.ts` → `public/sources/`（dev/build 前段で自動・**gitignore**） | 画面のエビデンス表示（ドロワー）。**PDF・HTML・Excel の全形式**。⚠ **要許可の資料は配信しない**（下記の例外・2026-07-17） |
+   | ③ 自サーバー配信 | `/sources/<sourceId>/<ファイル名>` を関数がその場で①のバケットから返す（`src/app/sources/[...path]/route.ts`・許可リストは `src/server/served-sources.gen.ts`・2026-12-11〜。それまでは `public/sources/` へのコピー） | 画面のエビデンス表示（ドロワー）。**PDF・HTML・Excel の全形式**。⚠ **要許可の資料は配信しない**（下記の例外・2026-07-17） |
 
    **リンクのルール**:
    - 画面のエビデンスリンクは**原則③（自サーバーの原本コピー）をドロワーで開く**。

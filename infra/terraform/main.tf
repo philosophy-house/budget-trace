@@ -129,3 +129,40 @@ resource "google_service_account_iam_member" "github_as_raw_reader" {
 
   depends_on = [google_project_service.iamcredentials]
 }
+
+# ---- Vercel（本番の関数。鍵を持たせない） --------------------------------------------
+#
+# 画面の出典（/sources/…）は、Vercel の関数が**その場でバケットから読んで返す**（src/app/sources/[...path]/route.ts）。
+# Vercel が関数に渡す OIDC トークンを Google のトークンに引き換える。サービスアカウントは挟まず、
+# **このプロジェクトの関数だけ**にバケットの読み取りを直接与える。配ってよい資料かどうかは関数の側で決める
+
+resource "google_iam_workload_identity_pool" "vercel" {
+  workload_identity_pool_id = "vercel"
+  display_name              = "Vercel"
+
+  depends_on = [google_project_service.iam, google_project_service.sts]
+}
+
+resource "google_iam_workload_identity_pool_provider" "vercel" {
+  workload_identity_pool_id          = google_iam_workload_identity_pool.vercel.workload_identity_pool_id
+  workload_identity_pool_provider_id = "vercel"
+  display_name                       = "Vercel"
+
+  attribute_mapping = {
+    "google.subject"       = "assertion.sub"
+    "attribute.project_id" = "assertion.project_id"
+  }
+  # ほかのチーム・ほかのプロジェクトのトークンは受け付けない（名前ではなく、変わらない ID で見る）
+  attribute_condition = "assertion.owner_id == \"${var.vercel_team_id}\" && assertion.project_id == \"${var.vercel_project_id}\""
+
+  oidc {
+    issuer_uri        = "https://oidc.vercel.com/${var.vercel_team_slug}"
+    allowed_audiences = ["https://vercel.com/${var.vercel_team_slug}"]
+  }
+}
+
+resource "google_storage_bucket_iam_member" "vercel_read" {
+  bucket = google_storage_bucket.raw.name
+  role   = "roles/storage.objectViewer"
+  member = "principalSet://iam.googleapis.com/${google_iam_workload_identity_pool.vercel.name}/attribute.project_id/${var.vercel_project_id}"
+}

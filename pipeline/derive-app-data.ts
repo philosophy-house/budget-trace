@@ -1920,6 +1920,41 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = ${JSO
   console.log(
     `✓ 要許可資料のリンク方針を導出 → src/client/lib/evidence-policy.gen.ts（${sourceCount}資料・${Object.keys(links).length}ファイル・うち魚拓へ${archiveOnly}）`,
   );
+
+  // 配ってよい資料の許可リスト → src/server/served-sources.gen.ts
+  //
+  // `/sources/<sourceId>/<ファイル名>` は、関数がその場で原本のバケットから読んで返す
+  // （src/app/sources/[...path]/route.ts）。バケットには要許可の資料もあるので、**返してよいものを
+  // ここで列挙する**（載っていなければ 404）。判定は sync 時代と同じ: 配信の対象の種類で、フィクスチャでなく、
+  // **いま作った `links`（要許可）に載っていないもの**。キーは NFC（バケットの置き場所と同じ）
+  const served: Record<string, number> = {};
+  for (const metaFile of readdirSync(join(process.cwd(), "data", "raw-meta")).sort()) {
+    if (!metaFile.endsWith(".json")) continue;
+    const meta = JSON.parse(readFileSync(join(process.cwd(), "data", "raw-meta", metaFile), "utf8")) as {
+      sourceId: string;
+      files: { filename: string; bytes: number }[];
+    };
+    if (meta.sourceId.startsWith("fixture-")) continue;
+    for (const f of meta.files) {
+      if (!/\.(pdf|html?|xlsx?|csv)$/i.test(f.filename)) continue;
+      if (links[`/sources/${meta.sourceId}/${f.filename}`]) continue;
+      served[`${meta.sourceId}/${f.filename}`.normalize("NFC")] = f.bytes;
+    }
+  }
+  writeFileSync(
+    join(process.cwd(), "src/server/served-sources.gen.ts"),
+    `// このファイルは自動生成です。手で編集しないこと。
+// 再生成: bun run pipeline:derive
+// 画面から開いてよい一次資料（/sources/<キー>）の許可リスト。値はバイト数。
+// 要許可の資料（evidence-policy.gen.ts）は載らない。載っていないパスは 404 になる。
+
+export const SERVED_SOURCES: Record<string, number> = ${JSON.stringify(served, null, 2)};
+`,
+    "utf8",
+  );
+  console.log(
+    `✓ 配ってよい資料の許可リストを導出 → src/server/served-sources.gen.ts（${Object.keys(served).length}ファイル）`,
+  );
 }
 
 // ============================================================================

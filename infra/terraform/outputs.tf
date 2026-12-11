@@ -17,3 +17,8 @@ output "github_workload_identity_provider" {
   description = "ワークフローの workload_identity_provider に書く値"
   value       = google_iam_workload_identity_pool_provider.github.name
 }
+
+output "vercel_workload_identity_audience" {
+  description = "Vercel の関数が STS に渡す audience（src/server/raw-bucket.ts）"
+  value       = "//iam.googleapis.com/${google_iam_workload_identity_pool_provider.vercel.name}"
+}

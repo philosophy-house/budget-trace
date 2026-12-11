@@ -2,10 +2,10 @@
 #
 # ⚠ なぜ Vercel に clone させなかったか（2026-11-03）: data/raw が 13.97 GiB に増え、Vercel の git 連携の clone が
 #   ビルドの上限時間（約45分）を超えて本番が出なくなった。
-#   **2026-12-11 に raw を git から外した**（原本の置き場は GCS のバケット・pipeline/lib/raw-store.ts）。
-#   ここでは、配る raw（要許可でないもの・約 0.7GB）だけを**バケットから取って**ビルドし、ビルド済みの出力を
-#   Vercel へ出す（vercel build → vercel deploy --prebuilt）。取るのは sync-public-sources.ts で、sha256 を
-#   raw-meta と照合する。配る raw の判定は pipeline/lib/served-raw.ts。
+#   **2026-12-11 に raw を git から外し**（原本の置き場は GCS のバケット）、**配信コピーもビルドに含めなくした** —
+#   `/sources/…` は関数がその場でバケットから読んで返す（src/app/sources/[...path]/route.ts）。
+#   なので、ここはバケットに触らない。ビルドして、ビルド済みの出力を Vercel へ出すだけ
+#   （vercel build → vercel deploy --prebuilt）。
 #   raw が無くなったので Vercel の git 連携へ戻す余地はあるが、まだ戻していない（docs/handoff.md）。
 #
 # 要るシークレット: VERCEL_TOKEN（Vercel のアカウント設定で作るトークン。リポジトリの Settings → Secrets → Actions）
@@ -25,9 +25,6 @@ jobs:
   deploy:
     name: 本番デプロイ
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      id-token: write
     env:
       VERCEL_ORG_ID: team_O7x8Sewr49UwDa5EXlxlyv9E
       VERCEL_PROJECT_ID: prj_uqFGnSl1z5GCiGI1kgsL18xZyo43
@@ -43,22 +40,15 @@ jobs:
             data/normalized
             data/parsed
             data/raw-meta
-      # raw のバケットは非公開。鍵は持たず、Workload Identity 連携で読み取り用のサービスアカウントになる（infra/terraform）
-      - uses: google-github-actions/auth@v3
-        with:
-          workload_identity_provider: projects/134036215784/locations/global/workloadIdentityPools/github/providers/github-actions
-          service_account: raw-reader@phh-budget-trace.iam.gserviceaccount.com
       - uses: oven-sh/setup-bun@v2
       - run: bun install --frozen-lockfile
 
       - run: bunx vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-      # SOURCES_FROM_STORE=1 で、ビルド前段の sync が配る raw をバケットから取る（1つでも取れなければ落ちる）
       - run: bunx vercel build --prod --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-          SOURCES_FROM_STORE: "1"
       - run: bunx vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
