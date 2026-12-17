@@ -441,4 +441,6 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "今金町", license: "©2009-2014 今金町役場. All rights reserved." },
   //   平取町も同じ（サイトマップ・全ツリーの JSON・リンク集・アクセシビリティ・個人情報のページを確認。オープンデータの CC BY 4.0 は4件だけ）
   { who: "平取町", license: "Copyright (c) 2024 Biratori Town. All Rights Reserved." },
+  // 第196巡（2026-12-17・docs/data-sources.md §13-214）: 片品村は著作権・利用条件・リンクの条項がサイトに無く（サイトマップに0件）、全ページ共通のフッターだけ
+  { who: "片品村", license: "Copyright © 片品村役場. All rights Reserved." },
 ];
