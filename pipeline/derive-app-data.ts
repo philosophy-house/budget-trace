@@ -5438,6 +5438,24 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `nakatosa-yosan-gaiyou-${fy}`, muniCode: "394017", muniName: "中土佐町", prefName: "高知県", isPref: false,
     })),
     // ---- 第193巡ここまで ----
+    // 第195巡（§13-213）。一般会計当初予算。
+    // 美深町は R8〜R3 の「一般会計歳入歳出予算」（R2 はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `bifuka-yosan-${fy}`, muniCode: "014699", muniName: "美深町", prefName: "北海道", isPref: false,
+    })),
+    // 知内町は R8〜R2 の「一般会計当初予算比較資料」。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shiriuchi-tousho-yosan-hikaku-${fy}`, muniCode: "013331", muniName: "知内町", prefName: "北海道", isPref: false,
+    })),
+    // 木古内町は R8・R7・R6・R4・R3・R2 の予算書の総括（R8 は否決後に出し直した版。R5 はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kikonai-yosansho-${fy}`, muniCode: "013340", muniName: "木古内町", prefName: "北海道", isPref: false,
+    })),
+    // 増毛町は R8〜R3 の予算書の総括（R6・R5 は WARP、R4・R3 は Wayback。R2 は予算書の掲載なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `mashike-yosansho-${fy}`, muniCode: "014818", muniName: "増毛町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第195巡ここまで ----
     // 第198巡（§13-216）。一般会計当初予算。
     // 九度山町は予算書の総括（R8・R7。R6 以前はウェブに無い ⇒ unrecordable.ts）。
     ...(["r8", "r7"] as const).map((fy) => ({
