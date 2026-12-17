@@ -5690,6 +5690,16 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     // 相良村は R2 だけ（議会だより43号の訂正版。R3〜R8 は億・万・千円の表記でパーサが読めない ⇒ unrecordable.ts）。
     { srcId: "sagara-gikaidayori-yosan-r2", muniCode: "435104", muniName: "相良村", prefName: "熊本県", isPref: false },
     // ---- 第199巡ここまで ----
+    // 第206巡（§13-224）。一般会計当初予算。
+    // 留寿都村は当初予算計上額（R8〜R2。R3・R7 は骨格予算で R4・R8 に prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `rusutsu-tousyo-yosan-${fy}`, muniCode: "013978", muniName: "留寿都村", prefName: "北海道", isPref: false,
+    })),
+    // 幌延町は予算説明資料の歳入・歳出款別予算額の内訳（R8〜R2）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `horonobe-yosan-setsumei-${fy}`, muniCode: "015202", muniName: "幌延町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第206巡ここまで ----
     // 第207巡（§13-225）。一般会計当初予算。喜茂別町は R8〜R2 の予算書の総括（R4 は議会修正後の予算書）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kimobetsu-yosansho-${fy}`, muniCode: "013986", muniName: "喜茂別町", prefName: "北海道", isPref: false,
