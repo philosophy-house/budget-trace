@@ -764,4 +764,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "144029", name: "清川村", fy: "R1", evidence: "村「令和２年度当初予算（案）の概要」（記者発表資料）物理 p.23（歳入）・p.25（歳出）（印字は 21・23）の前年度の列見出し「令和元年度」の下の2列「当初予算額（骨格予算）」「６月補正後 予算額（肉付け後）」（レイアウトのため語順は pdftotext の出力と前後する）（2026-12-17 に pdftotext で照合）", ref: "docs/data-sources.md §13-220" },
   // 第204巡（2026-12-17・docs/data-sources.md §13-222）
   { code: "435139", name: "球磨村", fy: "R6", evidence: "広報くまむら 2024年6月号（WARP 20240608 の /gyousei/wp-content/uploads/2024/05/a1dfb7d4a80207ca51788dbd618c2cf6-1.pdf）物理 p.7「令和６年度の当初予算は、村長選挙の年であり骨格予算であったため、５月の議会臨時会で補正し肉付けを行いました。」（2026-12-17 に pdftotext で照合）。R6 は未収録（予算書がウェブに無い・unrecordable.ts）。R7 の前年度列はこの骨格の当初額（prevNote）", ref: "docs/data-sources.md §13-222" },
+  // 第198巡（2026-12-17・docs/data-sources.md §13-216）
+  { code: "313840", name: "日吉津村", fy: "R5", evidence: "鳥取県「令和５年度当初予算（一般会計）の概況」（/secure/1323764/r05-1.pdf）p.1「なお、令和５年度当初予算は、１８団体が通常予算、１団体（日吉津村）が骨格予算である。」（2026-12-17 に pdftotext で照合）。村の状況調には骨格の語が無い。R6 の前年度列はこの骨格の当初額（prevNote）", ref: "docs/data-sources.md §13-216" },
 ];

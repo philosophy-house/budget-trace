@@ -1,0 +1,19 @@
+{
+  "sourceId": "nichinan-tottori-yosansho-r8",
+  "files": [
+    {
+      "filename": "202603R8yosannsho.pdf",
+      "sha256": "1be72a27a3f80450ff71009a360b28495eb72a2c505cf3cbf30bac11ff980533",
+      "bytes": 2044840,
+      "fetchedAt": "2026-12-17T11:41:18.199Z",
+      "fetchedFrom": "https://www.town.nichinan.lg.jp/material/files/group/12/202603R8yosannsho.pdf"
+    },
+    {
+      "filename": "202603ketugou.pdf",
+      "sha256": "ae2b0eb7cc26c1857cde39247bccbf7ff0794fe5d8a8dacbda72541bf322ea75",
+      "bytes": 452392,
+      "fetchedAt": "2026-12-17T11:41:19.293Z",
+      "fetchedFrom": "https://www.town.nichinan.lg.jp/material/files/group/12/202603ketugou.pdf"
+    }
+  ]
+}
