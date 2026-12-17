@@ -1,0 +1,380 @@
+{
+  "docType": "budget-book",
+  "sourceId": "minamioguni-yosansho-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T14:35:32.401Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 6269272,
+  "expenditureTotal": 6269272,
+  "prevRevenueTotal": 5706999,
+  "prevExpenditureTotal": 5706999,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 469056,
+      "prevAmount": 444084,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 86540,
+      "prevAmount": 90768,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 138,
+      "prevAmount": 70,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 1000,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 7000,
+      "prevAmount": 7000,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 109000,
+      "prevAmount": 97000,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 5652,
+      "prevAmount": 5652,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 5500,
+      "prevAmount": 500,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 1886595,
+      "prevAmount": 1808000,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 169476,
+      "prevAmount": 175530,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 66968,
+      "prevAmount": 67319,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 302374,
+      "prevAmount": 325951,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 322888,
+      "prevAmount": 282612,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 54975,
+      "prevAmount": 67659,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 1006001,
+      "prevAmount": 1005001,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 1135864,
+      "prevAmount": 828563,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 200000,
+      "prevAmount": 200000,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 45243,
+      "prevAmount": 35288,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 395000,
+      "prevAmount": 265000,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 13
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 62007,
+      "prevAmount": 58515,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 2253043,
+      "prevAmount": 2194942,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 855705,
+      "prevAmount": 853490,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 771258,
+      "prevAmount": 729405,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 540229,
+      "prevAmount": 442984,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 79966,
+      "prevAmount": 46409,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 681869,
+      "prevAmount": 410112,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 171707,
+      "prevAmount": 177529,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 494652,
+      "prevAmount": 438684,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 7979,
+      "prevAmount": 10302,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 335857,
+      "prevAmount": 329627,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 15000,
+      "prevAmount": 15000,
+      "locator": {
+        "file": "令和８年度　一般会計（当初）.pdf",
+        "page": 15
+      }
+    }
+  ]
+}
