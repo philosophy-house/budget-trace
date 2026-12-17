@@ -847,6 +847,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "434230": "minamioguni", // ⚠ 小国町（熊本）434248 は "oguni-kumamoto"
   "435104": "sagara",
   // ---- 第199巡ここまで ----
+  // 第201巡（2026-12-17・§13-219）
+  "053686": "ogata",
+  "014826": "obira",
+  "013048": "shinshinotsu",
+  "014656": "kembuchi",
+  "014877": "teshio",
+  // ---- 第201巡ここまで ----
   // 第209巡（2026-12-17・§13-227）
   "206024": "sakae-nagano", // ⚠ 千葉県栄町 123293 が "sakae-chiba"
   "134210": "ogasawara",

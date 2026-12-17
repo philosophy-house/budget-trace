@@ -10078,6 +10078,82 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
   },
   // ---- 第199巡ここまで ----
+  // ---- 第201巡（§13-219）----
+  {
+    // 藤里町（053465）。財政のページ（企画財政係）は決算カード・財務書類・健全化判断比率などだけで、予算書・予算の概要が一度も載っていない
+    //   （Wayback の各年のスナップショットと /up/files/ の 4,463 件でも予算資料は0件）。広報は 2017 年までしか載っていない。
+    code: "053465", name: "藤里町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町のウェブサイトに予算書・予算の概要など款別の予算資料が掲載されていない（財政のページは決算カード・財務書類・健全化判断比率などだけ）。",
+    url: "https://www.town.fujisato.akita.jp/town/soshiki/c52/c72/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-219",
+  },
+  {
+    // 寿都町（013927）。予算書・予算の概要が無く、款別の表は広報すっつ4月号 p.8 だけ。歳入は自主財源・依存財源それぞれに「その他」の行、
+    //   歳出は「労働費・その他」で款が合算されている。しかもテキスト層は ToUnicode の無いフォントで漢字が化け、数字も1ずつずれる。
+    code: "013927", name: "寿都町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch", "broken-text-layer"],
+    reason: "町のウェブサイトに予算書が掲載されていない。広報の予算の表は、歳入・歳出とも一部の款を「その他」にまとめており、テキスト層も文字化けしている。",
+    url: "http://www.town.suttu.lg.jp/town/detail.php?id=25",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-219",
+  },
+  {
+    // 猿払村（015113）。当初予算の資料は「予算の概要（我が村の予算）」（R8〜R2）だけで、款別は当年度だけの円グラフ画像（万円・歳入は「その他」、
+    //   R8 の歳出は「諸支出金・予備費」にまとめる）、前年度との比較は会計別の総額だけ。予算書はサイトマップを全部たどっても無い。
+    code: "015113", name: "猿払村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書が掲載されていない。「予算の概要」は款別が当年度だけの円グラフで、前年度との比較は会計別の総額だけ。",
+    url: "https://www.vill.sarufutsu.hokkaido.jp/hotnews/category/130.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-219",
+  },
+  {
+    // 古平町（014061）。予算・財政・決算のページ自体が無い（サイトマップ・/town/detail.php?id=1〜450 の総当たりで0件）。
+    //   予算の数字は広報ふるびらだけで、会計別の総額（前年度比較つき）と歳入の財源別・歳出の性質別の構成比（%）だけ。款別の金額表は無い。
+    code: "014061", name: "古平町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報の予算の記事は会計別の総額と構成比（%）だけで、款別の金額が無い。",
+    url: "https://www.town.furubira.lg.jp/town/detail.php?id=63",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-219",
+  },
+  {
+    // 小平町（014826）R8・R7・R6・R4・R3・R2。予算書・予算の概要のページが無く、予算は広報おびら4月号と議会だより5月号だけ。
+    //   款別に前年度額がそろうのは議会だより第96号（R5）だけで収録済み。ほかの年度は円グラフで「議会費ほか」「その他」に合算・款別の前年度額なし。
+    code: "014826", name: "小平町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書が掲載されていない。広報・議会だよりの予算の記事は円グラフで、一部の款をまとめており、款別の前年度の額が無い。",
+    url: "https://www.town.obira.hokkaido.jp/gikai/0.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-219",
+  },
+  {
+    // 大潟村（053686）R2。R8〜R3 は財政報告書（下半期版）で収録済み。R2 当初を載せるはずの R1 下半期版は、現行サイトにも WARP の旧
+    //   「行政情報の公表」一覧（2021-04・2023-01）にも無い。広報おおがた 2020年4月号 p.10 は円グラフ（%）と会計別総額だけ。
+    code: "053686", name: "大潟村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "令和2年度の当初予算を載せた財政報告書（令和元年度下半期版）が掲載されていない。広報の予算の記事は円グラフで、款別の前年度の額が無い。",
+    url: "https://www.vill.ogata.akita.jp/archive/contents-106",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-219",
+  },
+  {
+    // 新篠津村（013048）R8・R7・R6。R5〜R2 は広報4月号「予算概要」の表で収録済み。R6 号以降は表が無くなり円グラフ（万円）だけで、
+    //   「その他」「諸支出金・予備費」に合算・款別の前年度額なし（前年比は主な増減理由の数件だけ）。予算書はウェブに無い。
+    code: "013048", name: "新篠津村", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書が掲載されていない。令和6年度以降の広報の予算の記事は円グラフで、一部の款をまとめており、款別の前年度の額が無い。",
+    url: "https://www.vill.shinshinotsu.hokkaido.jp/kouhou/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-219",
+  },
+  {
+    // 天塩町（014877）R6・R3・R2。R8・R7・R5 は「予算説明資料」で収録済み。資料のページは最新年度だけを置き、R6 の説明資料
+    //   （/wp-content/uploads/2024/08/085b7b04cebf2d59df42a35ada4e52c7.pdf）は現行サイトで 404・Wayback の写しも無い（WARP は館内限定）。
+    //   予算説明資料は R5 から。R3・R2 は広報5月号の円グラフ（万円）と総額だけで、財政事情の6月号も掲載が無い。
+    //   R4 は「財政事情 令和4年6月」（款別の表がある様式）が Wayback から取れず未確認なので、ここには載せない（docs §13-219）。
+    code: "014877", name: "天塩町", dataset: "budget", fiscalYears: ["R6", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "令和6年度の予算説明資料はウェブから消えていて写しも無い。令和3年度以前は予算説明資料が無く、広報の予算の記事は円グラフで、款別の前年度の額が無い。",
+    url: "https://www.teshiotown.hokkaido.jp/?page_id=317",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-219",
+  },
+  // ---- 第201巡ここまで ----
   // ==== 第206巡（2026-12-17・docs/data-sources.md §13-224）====
   {
     // 奥尻町（013676）。「財政・予算・決算」カテゴリ（/hotnews/category/161.html）は財政状況資料集・財務書類など7件で予算は0件。議会のページも議案・予算書なし。
