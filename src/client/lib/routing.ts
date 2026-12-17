@@ -838,6 +838,10 @@ const MUNI_SLUGS: Record<string, string> = {
   "074845": "samegawa",
   "144029": "kiyokawa",
   // ---- 第202巡ここまで ----
+  // 第199巡（2026-12-17・§13-217）
+  "434230": "minamioguni", // ⚠ 小国町（熊本）434248 は "oguni-kumamoto"
+  "435104": "sagara",
+  // ---- 第199巡ここまで ----
   // 第184巡（2026-12-10・§13-202）
   "215023": "tomika",
   "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"

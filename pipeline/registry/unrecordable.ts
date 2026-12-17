@@ -9880,4 +9880,87 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
   },
   // ---- 第202巡ここまで ----
+  // ---- 第199巡（2026-12-17・docs/data-sources.md §13-217）----
+  {
+    // 国頭村（473014）。財政（/zaisei/）・行政情報（/gyousei/）のページと WordPress のメディア検索に予算書・予算の概要が無い。広報くにがみの円グラフ（R3・R2）は当年度だけ、財政事情書（R1〜R5）は補正後の予算現額と執行率、議会だよりは総額と主な事業だけ。
+    code: "473014", name: "国頭村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の円グラフは当年度の額だけで、財政事情書は補正後の予算現額で、どちらも款別の前年度当初の額が無い。",
+    url: "http://www.vill.kunigami.okinawa.jp/gyousei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
+  },
+  {
+    // 伊江村（473154）。財政状況のページ（WARP の 2015〜2026 の写しも）に予算が無い。村広報「イーハッチャー」の施政方針と議会広報「いえそん」6月号の予算は「会計別予算額調書」（会計ごとの総額）だけ。
+    code: "473154", name: "伊江村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙と議会広報の予算の記事は会計ごとの総額だけで、款ごとの額が無い。",
+    url: "https://www.iejima.org/category/bunya/gyosei/gyousei/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
+  },
+  {
+    // 竹富町（473812）。財政課のページとサイトマップ・Wayback の URL 一覧に予算の資料が無い。広報たけとみちょう（R4・R5 の4月号）は歳入を「地方譲与税等」「その他」にまとめた円グラフで前年度は総額だけ、議会だより（R8 は第54号）は会計ごとの総額だけ。
+    code: "473812", name: "竹富町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の予算の記事は款をまとめた円グラフで前年度は総額だけ、議会だよりは会計ごとの総額だけ。",
+    url: "https://www.town.taketomi.lg.jp/soshiki/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
+  },
+  {
+    // 相良村（435104）R3〜R8。款別の前年度比較は議会だよりさがら（47・51・55・59・63・67号）の3月定例会の記事だけで、金額が「3億8,851万8千円」のような億・万・千円の表記。既存パーサはこの表記を読めない（R8 で try-parse が落ちることを確認）。R2 は訂正版の千円表で収録した。
+    code: "435104", name: "相良村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3"],
+    categories: ["parser-unsupported"],
+    reason: "原典は健全だが、議会だよりの款別の表が億・万・千円の表記で、こちらのパーサがこの金額の書き方を読めない。",
+    url: "https://www.vill.sagara.lg.jp/q/aview/57/470.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
+  },
+  {
+    // 南小国町（434230）R7〜R2。予算書（/gyousei/zaisei/yosan-sho/）の各年度の「一般会計（当初）」PDF は全ページがスキャン画像でフォントが0件。R8 は文字があり収録した。
+    code: "434230", name: "南小国町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "予算書が紙をスキャンした画像の PDF で、文字のデータが無い。",
+    url: "https://www.town.minamioguni.lg.jp/gyousei/zaisei/yosan-sho/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
+  },
+  {
+    // 日之影町（454427）。財政のページ（/categories/chousei/zaisei/）に予算が無く、Wayback の URL 一覧にも予算の資料が無い。広報ひのかげ4月号は画像だけの性質別の円グラフ、議会だよりはスキャンで総額だけ、会議録の提案理由は款ごとの当年度額と前年度比の％だけ。
+    code: "454427", name: "日之影町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙は性質別の円グラフ、議会だよりは総額だけで、款別の前年度の額が無い。",
+    url: "https://www.town.hinokage.lg.jp/categories/chousei/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
+  },
+  {
+    // 五ケ瀬町（454435）。予算の資料は「予算の概要」ページ（/kakuka/soumu/zaimu/1808.html）の概要版1枚だけで、政策テーマ4区分の億円の金額と総額だけ（款別も前年度比較も無い）。ページは年度ごとに差し替え式で R7 以前は残っていない。予算書・議案は議会・財政のページに無い。
+    code: "454435", name: "五ケ瀬町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "予算書がウェブに無い。予算の概要は政策テーマ別の金額だけで、款別の額も前年度との比較も無い。",
+    url: "https://www.town.gokase.miyazaki.jp/kakuka/soumu/zaimu/1808.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
+  },
+  {
+    // 和束町（263656）。予算書・予算の概要がサイトに無い。款別の金額は相楽東部広域連合の広報紙「れんけい」5月号の和束町の当初予算報告（R2〜R8）の円グラフで当年度だけ。前年度と比べた「会計別予算の総括」は一般会計の総額1行だけ。
+    code: "263656", name: "和束町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "町は予算書・予算の概要をウェブに掲載していない。款別の金額は広報紙の円グラフの当年度だけで、前年度と比べた表は一般会計の総額だけ。",
+    url: "https://www.town.wazuka.lg.jp/kakukanogoannai/somuka/koho_kocho/backnumber/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
+  },
+  {
+    // 高山村（群馬 104281。長野県高山村 205435 とは別団体）。「当初予算の概要」（/01soumu/zaisei/yosan/r8yosan.pdf ほか R8〜R2）の歳出は14款・前年度当初つきだが、歳入は自主財源・依存財源の下に「諸収入等」「交付金等」と款をまとめた12区分。予算書はウェブに無い。
+    code: "104281", name: "高山村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "予算書がウェブに無い。予算の概要の歳入の表は、複数の款を1行にまとめた区分で、款別になっていない。",
+    url: "https://www.vill.takayama.gunma.jp/01soumu/zaisei/top.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
+  },
+  {
+    // 湯前町（435066）。予算のカテゴリ（list00402）は現行サイトでも Wayback の写し（2020-08〜2025-08）でも記事0件。
+    //   財政事情の公表の5月号（Wayback に R4・R6・R7）は、歳入は当初3年分の款別の比較表があるが、歳出は当年度の款・項の額だけで前年度の列が無い（前年比較は性質別だけ）。
+    code: "435066", name: "湯前町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。財政事情の公表の当初予算の状況は、歳出の款別の表が当年度の額だけで、前年度の額が無い。",
+    url: "https://www.town.yunomae.lg.jp/list00402.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
+  },
+  // ---- 第199巡ここまで ----
 ];

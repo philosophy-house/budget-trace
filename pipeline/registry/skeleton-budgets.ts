@@ -793,4 +793,9 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "435139", name: "球磨村", fy: "R6", evidence: "広報くまむら 2024年6月号（WARP 20240608 の /gyousei/wp-content/uploads/2024/05/a1dfb7d4a80207ca51788dbd618c2cf6-1.pdf）物理 p.7「令和６年度の当初予算は、村長選挙の年であり骨格予算であったため、５月の議会臨時会で補正し肉付けを行いました。」（2026-12-17 に pdftotext で照合）。R6 は未収録（予算書がウェブに無い・unrecordable.ts）。R7 の前年度列はこの骨格の当初額（prevNote）", ref: "docs/data-sources.md §13-222" },
   // 第198巡（2026-12-17・docs/data-sources.md §13-216）
   { code: "313840", name: "日吉津村", fy: "R5", evidence: "鳥取県「令和５年度当初予算（一般会計）の概況」（/secure/1323764/r05-1.pdf）p.1「なお、令和５年度当初予算は、１８団体が通常予算、１団体（日吉津村）が骨格予算である。」（2026-12-17 に pdftotext で照合）。村の状況調には骨格の語が無い。R6 の前年度列はこの骨格の当初額（prevNote）", ref: "docs/data-sources.md §13-216" },
+  // 第199巡（2026-12-17・docs/data-sources.md §13-217）
+  { code: "435104", name: "相良村", fy: "R2", evidence: "議会だよりさがら43号（2020-05-14）の3月定例会の記事「令和２年度相良村一般会計予算（骨格）」「議案第26号 令和２年度相良村一般会計予算（骨格）」（2026-12-17 に pdftotext で照合）。R2 は当年度として収録（prevNote に骨格と書いた）。R3 は未収録（億万千円の表記・unrecordable.ts）", ref: "docs/data-sources.md §13-217" },
+  { code: "435104", name: "相良村", fy: "R6", evidence: "議会だよりさがら59号（2024-05-09）「令和６年度相良村一般会計予算（骨格）」「議案第８号 令和６年度相良村一般会計予算（骨格）」、同じ号に「令和６年度相良村一般会計補正予算（肉付）」（2026-12-17 に pdftotext で照合）。R6・R7 は未収録（億万千円の表記・unrecordable.ts）", ref: "docs/data-sources.md §13-217" },
+  { code: "473014", name: "国頭村", fy: "R2", evidence: "広報くにがみ 165号（2020年7月号・/kunigami-village/wp-content/uploads/2020/07/kouhou202007.pdf）の施政方針「一般会計の予算規模は骨格予算に本年度の施策と新型コロナウイルスに対応する経済対策等を盛り込み５，７０９，９９５千円の予算となっております。」（2026-12-17 に pdftotext で照合）。国頭村は未収録（予算書・概要がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-217" },
+  { code: "435066", name: "湯前町", fy: "R5", evidence: "町「財政事情の公表」令和6年5月号（kiji0033344・Wayback 20240501120342 の写し）p.1「～令和6年度一般会計予算状況 昨年度の当初予算と比べて、617,604千円（15.5％）増えています。※昨年度は骨格予算」（2026-12-17 に pdftotext で照合）。湯前町は未収録（歳出の前年度の額が無い・unrecordable.ts）", ref: "docs/data-sources.md §13-217" },
 ];

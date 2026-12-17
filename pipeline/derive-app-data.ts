@@ -5684,6 +5684,12 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kiyokawa-tousho-yosan-gaiyo-${fy}`, muniCode: "144029", muniName: "清川村", prefName: "神奈川県", isPref: false,
     })),
     // ---- 第202巡ここまで ----
+    // 第199巡（§13-217）。一般会計当初予算。南小国町は予算書の総括、相良村は議会だよりの款別表。
+    // 南小国町は R8 だけ（R7〜R2 はスキャン ⇒ unrecordable.ts）。
+    { srcId: "minamioguni-yosansho-r8", muniCode: "434230", muniName: "南小国町", prefName: "熊本県", isPref: false },
+    // 相良村は R2 だけ（議会だより43号の訂正版。R3〜R8 は億・万・千円の表記でパーサが読めない ⇒ unrecordable.ts）。
+    { srcId: "sagara-gikaidayori-yosan-r2", muniCode: "435104", muniName: "相良村", prefName: "熊本県", isPref: false },
+    // ---- 第199巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

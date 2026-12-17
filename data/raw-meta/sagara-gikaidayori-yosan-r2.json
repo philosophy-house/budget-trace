@@ -1,0 +1,15 @@
+{
+  "sourceId": "sagara-gikaidayori-yosan-r2",
+  "files": [
+    {
+      "filename": "dl_q_1968_filelib_81ba116d07b17045521287a8a0229441.pdf",
+      "sha256": "5cf88733c12253841d9d4c715307af428043062ac677a423730328cb839efddc",
+      "bytes": 43795,
+      "fetchedAt": "2026-12-17T14:37:28.583Z",
+      "fetchedFrom": "https://www.vill.sagara.lg.jp/dl?q=1968_filelib_81ba116d07b17045521287a8a0229441.pdf",
+      "transform": [
+        "ext:.pdf"
+      ]
+    }
+  ]
+}
