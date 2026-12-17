@@ -65370,5 +65370,47 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://web.archive.org/web/20220704000000/https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
     "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
     "target": "page"
+  },
+  "/sources/kimobetsu-yosansho-r8/content_20260410_102502.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimobetsu.hokkaido.jp/detail.php?content=606",
+    "license": "このホームページに掲載されている文章、写真、イラストレーション等に関する著作権は喜茂別町が保有しています。ただし一部の写真の著作権などについては原著作者が所有している場合があります。私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ずまちづくり振興課まちづくり振興係にお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/kimobetsu-yosansho-r7/content_20250708_083421.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimobetsu.hokkaido.jp/town/detail.php?content=546",
+    "license": "このホームページに掲載されている文章、写真、イラストレーション等に関する著作権は喜茂別町が保有しています。ただし一部の写真の著作権などについては原著作者が所有している場合があります。私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ずまちづくり振興課まちづくり振興係にお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/kimobetsu-yosansho-r6/content_20240329_174035.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimobetsu.hokkaido.jp/detail.php?content=459",
+    "license": "このホームページに掲載されている文章、写真、イラストレーション等に関する著作権は喜茂別町が保有しています。ただし一部の写真の著作権などについては原著作者が所有している場合があります。私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ずまちづくり振興課まちづくり振興係にお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/kimobetsu-yosansho-r5/content_20230407_102915.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimobetsu.hokkaido.jp/detail.php?content=375",
+    "license": "このホームページに掲載されている文章、写真、イラストレーション等に関する著作権は喜茂別町が保有しています。ただし一部の写真の著作権などについては原著作者が所有している場合があります。私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ずまちづくり振興課まちづくり振興係にお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/kimobetsu-yosansho-r4/content_20220518_134842.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimobetsu.hokkaido.jp/town/detail.php?content=268",
+    "license": "このホームページに掲載されている文章、写真、イラストレーション等に関する著作権は喜茂別町が保有しています。ただし一部の写真の著作権などについては原著作者が所有している場合があります。私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ずまちづくり振興課まちづくり振興係にお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/kimobetsu-yosansho-r3/content_20220518_135608.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimobetsu.hokkaido.jp/town/detail.php?content=269",
+    "license": "このホームページに掲載されている文章、写真、イラストレーション等に関する著作権は喜茂別町が保有しています。ただし一部の写真の著作権などについては原著作者が所有している場合があります。私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ずまちづくり振興課まちづくり振興係にお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/kimobetsu-yosansho-r2/content_20220518_135946.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kimobetsu.hokkaido.jp/town/detail.php?content=270",
+    "license": "このホームページに掲載されている文章、写真、イラストレーション等に関する著作権は喜茂別町が保有しています。ただし一部の写真の著作権などについては原著作者が所有している場合があります。私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ずまちづくり振興課まちづくり振興係にお問い合わせください。",
+    "target": "page"
   }
 };

@@ -5684,6 +5684,11 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kiyokawa-tousho-yosan-gaiyo-${fy}`, muniCode: "144029", muniName: "清川村", prefName: "神奈川県", isPref: false,
     })),
     // ---- 第202巡ここまで ----
+    // 第207巡（§13-225）。一般会計当初予算。喜茂別町は R8〜R2 の予算書の総括（R4 は議会修正後の予算書）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kimobetsu-yosansho-${fy}`, muniCode: "013986", muniName: "喜茂別町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第207巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

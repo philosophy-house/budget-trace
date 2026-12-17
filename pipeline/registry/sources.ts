@@ -83605,6 +83605,45 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第202巡ここまで ----
+  // ==== 第207巡（2026-12-17・docs/data-sources.md §13-225）====
+  // 喜茂別町（北海道虻田郡・団体コード013986 ＝ 総務省 R6.json から実引き）。「予算・決算」（/town/detail.php?content=267）の年度ページにある
+  //   一般会計予算書（議案第1号）の「歳入歳出予算事項別明細書 １ 総括」。千円。歳入22款（R2 は廃止款「自動車取得税交付金」の行つき）・歳出14款（款13 職員給与費）。
+  //   ⚠ 歳出は財源内訳の表頭「一般財源」「国道支出金 地方債 その他」が款1 に付き「一般財源国道支出金地方債その他議会費」になる（Σ差0）⇒ expenditureHeaderExtra。
+  //   前年度列は当初（R8→R2 の6組で全款一致）。物理ページは印字から1〜2ずれる年度がある（下の表は物理）。
+  //   R4 は議会で修正可決（議会だより No.182「修正案（原案からプロジェクトマネージャー報酬分 650万円減額）が提出され、可決」「総額 28億2838万5千円」）。
+  //   掲載の予算書は修正後の総額 2,828,385 千円 ⇒ kofu-yosansho のまま R4・R5 に注記。
+  //   R6 は議会だより No.190 の総括質疑で議員が「骨格予算の令和６年度当初予算」と述べているが、町の広報・予算書に骨格の記載が無い ⇒ 台帳に書かない（docs §13-225・人の判断待ち）。
+  //   一覧のリンクの一部に「&preview=true」が付き robots.txt の Disallow に当たる ⇒ パラメタを外した URL を landingPage にした。PDF の置き場は Disallow なし。
+  //   ライセンス: プライバシーポリシーの「著作権について」（/detail.php?content=224）＝「複製・転用する際は、必ず…お問い合わせください」で要許可。
+  //   リンク: リンク集（/detail.php?content=227）「このページにリンクしたい方は、「お問い合わせ」までご連絡ください。」⇒ 事前連絡型で noDeepLink。
+  ...([
+    ["R8", "detail.php?content=606", "content_20260410_102502.pdf", 10],
+    ["R7", "town/detail.php?content=546", "content_20250708_083421.pdf", 11],
+    ["R6", "detail.php?content=459", "content_20240329_174035.pdf", 12],
+    ["R5", "detail.php?content=375", "content_20230407_102915.pdf", 12],
+    ["R4", "town/detail.php?content=268", "content_20220518_134842.pdf", 11],
+    ["R3", "town/detail.php?content=269", "content_20220518_135608.pdf", 11],
+    ["R2", "town/detail.php?content=270", "content_20220518_135946.pdf", 12],
+  ] as const).map(([fy, landing, file, rp]) => ({
+    id: `kimobetsu-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 喜茂別町一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "喜茂別町",
+    url: `https://www.town.kimobetsu.hokkaido.jp/common/img/content/${file}`,
+    landingPage: `https://www.town.kimobetsu.hokkaido.jp/${landing}`,
+    noDeepLink: true,
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "喜茂別町（一般会計・団体コード013986）",
+    license: "このホームページに掲載されている文章、写真、イラストレーション等に関する著作権は喜茂別町が保有しています。ただし一部の写真の著作権などについては原著作者が所有している場合があります。私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ずまちづくり振興課まちづくり振興係にお問い合わせください。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      expenditureHeaderExtra: "一般財源|国道支出金",
+      ...(fy === "R4" ? { prevNote: "本年度（令和4年度）の一般会計当初予算は、町議会で修正のうえ可決されています（議会だより No.182 に「修正案（原案からプロジェクトマネージャー報酬分650万円減額）が提出され、可決」とあります）。ここでの額は修正後の予算書の額です（総額28億2,838万5千円）。" } : {}),
+      ...(fy === "R5" ? { prevNote: "前年度（令和4年度）の一般会計当初予算は、町議会で修正のうえ可決されています（議会だより No.182 に「修正案（原案からプロジェクトマネージャー報酬分650万円減額）が提出され、可決」とあります）。ここでの前年度額は修正後の額です。" } : {}),
+    },
+  } satisfies SourceEntry)),
+  // ---- 第207巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
