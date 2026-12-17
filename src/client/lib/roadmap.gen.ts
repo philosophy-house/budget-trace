@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1276,
+  "budgetCount": 1279,
   "councilCount": 474,
-  "latestFetchedAt": "2026-12-10",
+  "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8324,
-  "fileCount": 11047,
+  "sourceCount": 8336,
+  "fileCount": 11059,
   "archivedCount": 6506,
   "licenseOpen": 164,
-  "licensePermission": 8063,
+  "licensePermission": 8075,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4115,6 +4115,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "大宜味村",
+      "code": "473022",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "中城村",
       "code": "473286",
       "years": 7,
@@ -6623,6 +6629,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R6（3年度）"
     },
     {
+      "name": "阿武町",
+      "code": "355020",
+      "years": 3,
+      "range": "R2〜R4（3年度）"
+    },
+    {
       "name": "阿南市",
       "code": "362042",
       "years": 3,
@@ -7083,6 +7095,12 @@ export const ROADMAP_PROGRESS = {
       "code": "433489",
       "years": 2,
       "range": "R5〜R6（2年度）"
+    },
+    {
+      "name": "球磨村",
+      "code": "435139",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
     },
     {
       "name": "国富町",

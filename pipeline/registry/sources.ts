@@ -80841,6 +80841,107 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第194巡ここまで ----
+  // ==== 第204巡（2026-12-17・docs/data-sources.md §13-222）====
+  // 阿武町（山口県阿武郡・団体コード355020 ＝ 総務省 R6.json から実引き）。財政について（/guide/zaiseinituite/）の
+  //   「令和N年度 当初予算の概要」の「一般会計 歳入予算」と「一般会計 歳出予算（目的別）」（千円・款番号なし）。
+  //   物理ページ（歳入／歳出）: R4 7／9・R3 5／7・R2 6／8。列は［当年度・構成比・前年度・構成比・増減額・増減率］。
+  //   ⚠ 歳出の目的別表は、性質別表（同じ「合　　計」で同額）の真下にある。単ページ指定だと性質別を読んで Σ差0 のまま通る
+  //     ⇒ ページ範囲＋samePage:"byHeading" で見出しから読む。R3 は歳入表の上に本文（町債残高）があり、範囲指定だけだと款に混ざる（byHeading で読み飛ばす）。
+  //   歳入は R4・R3 が21款、R2 が22款（末尾に自動車取得税交付金 0／5,000）。歳出は R4・R2 が14款、R3 は13款（諸支出金の行が無い。原典どおり）。
+  //   前年度列は当初（R4←R3・R3←R2 で全款一致、R2←H31 も一致）。概要・広報あぶ4月号に「骨格」0件、3月定例会は「原案どおり可決」。
+  //   R8〜R5 は同じ概要の款別表が画像（テキスト層はページ番号だけ）⇒ unrecordable.ts。予算書はウェブに無い。
+  //   ライセンス: 著作権・利用条件・リンク・免責のページが無く、フッター「Copyright (C)2017 Town Abu. All Rights Reserved.」だけ ⇒ license-no-grant.ts。
+  //   山口県オープンデータの阿武町20件に予算・決算は無い。リンクの条項が無い ⇒ noDeepLink なし。
+  ...([
+    ["R4", "2021/07/556760679bd52aadb2e2711b826dc584", 7, 9, "一般会計 歳出予算（目的別）"],
+    ["R3", "2018/10/2e4f81903cc5a24234b28ff9adc3ad7d", 5, 7, "歳出予算（目的別）"],
+    ["R2", "2018/10/b6b1b06239a0a63710ebaed859855e13", 6, 8, "一般会計 歳出予算（目的別）"],
+  ] as const).map(([fy, path, from, to, expHeading]) => ({
+    id: `abu-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 阿武町当初予算の概要（一般会計 歳入予算・歳出予算（目的別））`,
+    publisher: "阿武町",
+    url: `https://www.town.abu.lg.jp/wp/wp-content/uploads/${path}.pdf`,
+    landingPage: "https://www.town.abu.lg.jp/guide/zaiseinituite/",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "阿武町（一般会計・団体コード355020）",
+    license: "Copyright (C)2017 Town Abu. All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from, to }, expenditurePages: { from, to },
+      samePage: "byHeading" as const,
+      revenueHeading: "一般会計 歳入予算", expenditureHeading: expHeading,
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      kanNoless: true,
+    },
+  } satisfies SourceEntry)),
+  // 大宜味村（沖縄県国頭郡・団体コード473022 ＝ 総務省 R6.json から実引き）。行財政＞「当初予算の公表について」（/gyosei_joho/gyozaisei/1476.html）に
+  //   R8〜R2 の一般会計予算（議案）が並ぶ。「歳入歳出予算事項別明細書 １ 総括」。千円。歳入21款（R6・R5・R2 は自動車取得税交付金の行が増えて22行）・歳出14款。
+  //   物理ページ: R8 は歳入 p.8・歳出 p.9。R7〜R2 は歳入が2ページにまたがる（款21 村債と合計が次のページ）。
+  //   ⚠ revenueHeaderExtra が無いと R7〜R2 の歳入の款1 が「総括村税」、expenditureHeaderExtra が無いと全年度の歳出の款1 が
+  //     「一般財源国県支出金地方債その他議会費」になる。どちらも Σ差0 で通る。
+  //   前年度列は当初（R7←R6・R6←R5・R4←R3・R3←R2 で全款一致）。R8 は歳出4款・歳入2款で前年度の額が組み替わっているが総額は一致
+  //     （広報「大宜味」2026年5月号 p.3 の所管替え）。⚠ R5 の前年度列は R4 当初予算書と財産収入・諸支出金が各7千円違う ⇒ R5 に事実だけの prevNote。
+  //   3月定例会の「会議の結果」で R8〜R2 とも原案可決。予算書に「骨格」「暫定」の語は無い。
+  //   ライセンス: 著作権・リンク・サイトポリシーのページが無く、フッター「Copyright (c) 2023 Ogimi village.All Rights Reserved.」だけ ⇒ license-no-grant.ts。
+  //   オープンデータのページは無い。リンクの条項が無い ⇒ noDeepLink なし。
+  ...([
+    ["R8", "R8ippannkaikeitousyoyosann.pdf", 8, 8, 9, "前年度（令和7年度）の額は、予算書が令和7年度の当初額を款の間で組み替えた額を載せているため、総務費・民生費・商工費・教育費と、分担金及び負担金・使用料及び手数料の6款は、令和7年度当初予算書の款別の額と異なります（歳入・歳出の総額は同じです）。"],
+    ["R7", "R7ippannkaikeitousyoyosann.pdf", 10, 11, 12, null],
+    ["R6", "R6ippannkaikeitousyoyosann.pdf", 11, 12, 13, null],
+    ["R5", "R5ippankaikeitousyoyosann.pdf", 10, 11, 12, "発行元の予算書の前年度（令和4年度）の額は、令和4年度当初予算書の額と財産収入・諸支出金でそれぞれ7千円違います。このため前年度の歳入合計・歳出合計（5,090,959千円）は、令和4年度当初予算書の合計（5,090,966千円）と一致しません。数値は原典のままです。"],
+    ["R4", "R4ippankaikeitousyoyosann.pdf", 11, 12, 13, null],
+    ["R3", "R3ippannkaikeitousyoyosann.pdf", 12, 13, 14, null],
+    ["R2", "R2ippannkaikeitousyoyosann.pdf", 10, 11, 12, null],
+  ] as const).map(([fy, f, rf, rt, ep, note]) => ({
+    id: `ogimi-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 大宜味村一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "大宜味村",
+    url: `https://www.vill.ogimi.okinawa.jp/material/files/group/8/${f}`,
+    landingPage: "https://www.vill.ogimi.okinawa.jp/gyosei_joho/gyozaisei/1476.html",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "大宜味村（一般会計・団体コード473022）",
+    license: "Copyright (c) 2023 Ogimi village.All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      ...(rf === rt ? { revenuePage: rf } : { revenuePages: { from: rf, to: rt } }),
+      expenditurePage: ep,
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueHeaderExtra: "総括$",
+      expenditureHeaderExtra: "^一般財源$|^国県支出金",
+      ...(note ? { prevNote: note } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 球磨村（熊本県球磨郡・団体コード435139 ＝ 総務省 R6.json から実引き）。村の情報＞予算・決算（/list00235.html）の
+  //   「令和N年度予算書」ページにある一般会計予算（議案）の「歳入歳出予算事項別明細書 １ 総括」。千円。歳入21款・歳出13款（労働費の行が無い）。
+  //   物理ページは R8 が p.14／15（印字 12／13）、R7 が p.15／16（印字 13／14）。⚠ 同じ PDF の p.3〜7「第１表 歳入歳出予算」は前年度列が無いので使わない。
+  //   ⚠ HeaderExtra が無いと款1 が「歳入歳出予算事項別明細書総括村税」「一般財源国県支出金地方債その他議会費」になり、Σ差0 のまま通る（和水と同じ opts）。
+  //   前年度列は当初（R8 の前年度列＝R7 の当年度列で全款一致）。補正第1号の「補正前の額」が当初総額と一致 ⇒ 議会修正なし。
+  //   ⚠ R6 は骨格予算（広報くまむら 2024年6月号 p.7。WARP）⇒ R7 の前年度列 4,199,000 はその骨格の当初額 ⇒ R7 に prevNote・skeleton-budgets.ts に R6。
+  //   R6〜R2 は予算書がウェブに無い（現行 list00235 は R8・R7 だけ。旧サイトの財政カテゴリにも無い）⇒ unrecordable.ts。
+  //   ライセンス: 現行サイトに著作権・リンクの条項が無く、フッター「©2025 Kuma Village」だけ ⇒ license-no-grant.ts。
+  //   （旧サイトの「著作権・リンク等」は新サイトの資料に及ばない。オープンデータの規約は「本ページで公開しているオープンデータ」に限る。）リンクの条項が無い ⇒ noDeepLink なし。
+  ...([
+    ["R8", "kiji0032013/3_2013_up_1nk2w60q.pdf", "kiji0032013", 14, null],
+    ["R7", "kiji0031998/3_1998_up_cdl675wy.pdf", "kiji0031998", 15, "前年度額は令和6年度の当初予算の額です。令和6年度の当初予算は、村長選挙の年のため骨格予算として編成され、5月の議会臨時会で補正して肉付けされました（広報くまむら 2024年6月号）。"],
+  ] as const).map(([fy, f, kiji, p, note]) => ({
+    id: `kumamura-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 球磨村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "球磨村",
+    url: `https://www.kumamura.com/${f}`,
+    landingPage: `https://www.kumamura.com/${kiji}/index.html`,
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "球磨村（一般会計・団体コード435139）",
+    license: "©2025 Kuma Village",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: p, expenditurePage: p + 1,
+      revenueHeading: "（歳 入）", expenditureHeading: "（歳 出）",
+      revenueHeaderExtra: "明細書|総括",
+      expenditureHeaderExtra: "一般財源|国県支出金|特定財源|財源内訳",
+      ...(note ? { prevNote: note } : {}),
+    },
+  } satisfies SourceEntry)),
+  // ---- 第204巡ここまで ----
   // ---- 第189巡（2026-12-11・docs/data-sources.md §13-207） ----
   // 朝日町（山形県西村山郡・団体コード 063231 ＝ 総務省 R6.json から実引き。富山県朝日町 163431・三重県朝日町 243434 とは別団体 ⇒ id は asahi-yamagata-）。
   //   財政状況「各年度の予算概要」（6380.html）の報道用資料「令和N年度朝日町当初予算」。R3〜R8 は p.3【一般会計歳入】・p.4【一般会計歳出・目的別】（千円・合計行「合 計」）。
