@@ -556,7 +556,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "322024": "hamada",
   "082368": "omitama",
   "102121": "midori",
-  "452041": "nichinan", // ⚠ 鳥取県日南町 314013 とは別団体
+  "452041": "nichinan", // ⚠ 鳥取県日南町 314013 とは別団体（"nichinan-tottori"）
   "152242": "sado",
   "012025": "hakodate",
   "122394": "oamishirasato",
@@ -763,6 +763,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "013340": "kikonai",
   "014818": "mashike",
   // ---- 第195巡ここまで ----
+  // 第198巡（2026-12-17・§13-216）
+  "303437": "kudoyama",
+  "393070": "geisei",
+  "384844": "matsuno",
+  "313840": "hiezu",
+  "314013": "nichinan-tottori", // ⚠ 宮崎県日南市 452041 が "nichinan"
+  // ---- 第198巡ここまで ----
   // 第192巡（2026-12-11・§13-210）
   "325058": "yoshika",
   "204528": "chikuhoku",

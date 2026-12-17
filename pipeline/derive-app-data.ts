@@ -5456,6 +5456,29 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `mashike-yosansho-${fy}`, muniCode: "014818", muniName: "増毛町", prefName: "北海道", isPref: false,
     })),
     // ---- 第195巡ここまで ----
+    // 第198巡（§13-216）。一般会計当初予算。
+    // 九度山町は予算書の総括（R8・R7。R6 以前はウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `kudoyama-yosansho-${fy}`, muniCode: "303437", muniName: "九度山町", prefName: "和歌山県", isPref: false,
+    })),
+    // 芸西村は予算書の総括（R8〜R6。R5 以前はウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `geisei-yosansho-${fy}`, muniCode: "393070", muniName: "芸西村", prefName: "高知県", isPref: false,
+    })),
+    // 松野町は予算書の総括（R8〜R4・R2。R3 は全角の構成比でパーサが読めない ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `matsuno-yosansho-${fy}`, muniCode: "384844", muniName: "松野町", prefName: "愛媛県", isPref: false,
+    })),
+    // 日吉津村は一般会計歳入歳出予算状況調（R7・R5〜R3）と R6 の予算書の総括（R6 の状況調は発行元のリンクが R4 のファイル）。R8・R2 は無い ⇒ unrecordable.ts。
+    ...(["r7", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `hiezu-yosan-jokyo-${fy}`, muniCode: "313840", muniName: "日吉津村", prefName: "鳥取県", isPref: false,
+    })),
+    { srcId: "hiezu-yosan-soukatsu-r6", muniCode: "313840", muniName: "日吉津村", prefName: "鳥取県", isPref: false },
+    // 日南町（鳥取）は議会に出された当初予算書の総括（R8〜R2。R8 は議会修正を当てた成立額）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nichinan-tottori-yosansho-${fy}`, muniCode: "314013", muniName: "日南町", prefName: "鳥取県", isPref: false,
+    })),
+    // ---- 第198巡ここまで ----
     // 第192巡（§13-210）。一般会計当初予算。
     // 吉賀町 R5 は予算書の総括がアウトライン化（unrecordable.ts）。
     ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({

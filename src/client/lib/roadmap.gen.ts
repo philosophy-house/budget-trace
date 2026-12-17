@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1286,
+  "budgetCount": 1291,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8381,
-  "fileCount": 11104,
+  "sourceCount": 8404,
+  "fileCount": 11129,
   "archivedCount": 6513,
   "licenseOpen": 164,
-  "licensePermission": 8120,
+  "licensePermission": 8143,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -3293,6 +3293,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "日南町",
+      "code": "314013",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "浜田市",
       "code": "322024",
       "years": 7,
@@ -5075,6 +5081,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "松野町",
+      "code": "384844",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "愛南町",
       "code": "385069",
       "years": 6,
@@ -5709,6 +5721,12 @@ export const ROADMAP_PROGRESS = {
       "code": "313726",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "日吉津村",
+      "code": "313840",
+      "years": 5,
+      "range": "R3〜R7（5年度）"
     },
     {
       "name": "飯南町",
@@ -6713,6 +6731,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "芸西村",
+      "code": "393070",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "黒潮町",
       "code": "394289",
       "years": 3,
@@ -7087,6 +7111,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "岩出市",
       "code": "302091",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "九度山町",
+      "code": "303437",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
