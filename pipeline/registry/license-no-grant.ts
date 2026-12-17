@@ -452,6 +452,8 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "南木曽町", license: "Copyright © Nagiso Town, All Rights Reserved." },
   //   舟橋村も同じ（サイトマップ・フッターに著作権・リンク・利用規約のページなし。オープンデータの規約は4件だけに及ぶ）
   { who: "舟橋村", license: "Copyright © Funahashi-mura All rights reserved." },
+  // 第196巡（2026-12-17・docs/data-sources.md §13-214）: 片品村は著作権・利用条件・リンクの条項がサイトに無く（サイトマップに0件）、全ページ共通のフッターだけ
+  { who: "片品村", license: "Copyright © 片品村役場. All rights Reserved." },
   // 第202巡（2026-12-17・docs/data-sources.md §13-220）: 田野畑村は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   //   （ご利用案内・プライバシーポリシー・リンク集・サイトマップを確認。オープンデータのページは無い）
   { who: "田野畑村", license: "Copyright © 2015 Tanohata Village." },

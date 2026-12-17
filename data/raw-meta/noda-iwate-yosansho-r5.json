@@ -1,0 +1,12 @@
+{
+  "sourceId": "noda-iwate-yosansho-r5",
+  "files": [
+    {
+      "filename": "R5ippan.pdf",
+      "sha256": "be4360b585f6895946f267c2f56cb3c298108f290cabdb2622ca7eba1244e376",
+      "bytes": 2071937,
+      "fetchedAt": "2026-12-17T11:40:26.560Z",
+      "fetchedFrom": "https://www.vill.noda.iwate.jp/material/files/group/4/R5ippan.pdf"
+    }
+  ]
+}
