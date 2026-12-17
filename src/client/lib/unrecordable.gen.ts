@@ -144,6 +144,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "104442": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書がウェブに無い。広報紙の当初予算の円グラフは一部の款を「その他」にまとめており、款ごとの前年度の額が無い。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
   "104485": {
     "budget": [
       {
@@ -1460,6 +1469,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "194298": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "当初予算の資料は広報紙の特集の抜き刷りで、文字のデータが入っていない。款別の表も当年度の額だけで、款ごとの前年度の額が無い。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
   "202037": {
     "budget": [
       {
@@ -1545,6 +1563,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度",
         "reason": "令和8年度の予算概要が掲載されていない。広報紙の予算の記事はグラフだけで、款別の前年度の額が無い。",
         "checkedOn": "2026-12-11"
+      }
+    ]
+  },
+  "203050": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書・予算の概要・広報紙の予算の記事が、村のウェブサイトに掲載されていない。",
+        "checkedOn": "2026-12-17"
       }
     ]
   },
@@ -6637,6 +6664,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "063657": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は款別が構成比の円グラフだけで、款別の金額も前年度の額も無い。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
   "063819": {
     "budget": [
       {
@@ -7256,6 +7292,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "074071": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度",
+        "reason": "予算書・予算の概要がウェブに無い。広報の当初予算の記事は款をまとめた円グラフで、款別の前年度の額が無い。広報の「財政公表」の表にも前年度の列が無い。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
   "074080": {
     "budget": [
       {
@@ -7281,6 +7326,24 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "この年度の予算書はウェブに掲載されていない（町が予算書を載せ始めたのは令和7年度から）。広報の予算記事は億円単位の概数だけ。",
         "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "074225": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書・予算の概要がウェブに無い。広報紙の当初予算の円グラフは万円単位で、歳入の一部の款をまとめており、款ごとの前年度の額が無い。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
+  "074233": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "予算書・予算の概要がウェブに無い。広報紙・議会だよりの当初予算は万円単位の円グラフで、款別の前年度の額が無い。",
+        "checkedOn": "2026-12-17"
       }
     ]
   },
@@ -7364,6 +7427,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和3年度・令和2年度",
         "reason": "予算書・予算説明書が掲載されていない。当初予算の概要の款別の表は10年分を横に並べた推移表で、今の読み取りの仕組みが対応していない。",
         "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "074845": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "原典は健全だが、新設の款の前年度の欄が空欄で、款番号の無いこの様式では空欄を0と読ませる指定が効かず、前年度の額を誤って読む。",
+        "checkedOn": "2026-12-17"
       }
     ]
   },
@@ -8127,6 +8199,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "104299": [
     "budget"
   ],
+  "104442": [
+    "budget"
+  ],
   "104647": [
     "budget"
   ],
@@ -8212,6 +8287,12 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "194255": [
+    "budget"
+  ],
+  "194298": [
+    "budget"
+  ],
+  "203050": [
     "budget"
   ],
   "203092": [
@@ -8682,6 +8763,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "063631": [
     "budget"
   ],
+  "063657": [
+    "budget"
+  ],
   "064017": [
     "budget"
   ],
@@ -8761,6 +8845,15 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "074055": [
+    "budget"
+  ],
+  "074071": [
+    "budget"
+  ],
+  "074225": [
+    "budget"
+  ],
+  "074233": [
     "budget"
   ],
   "074641": [
