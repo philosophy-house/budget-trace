@@ -84423,6 +84423,161 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第209巡ここまで ----
+  // ==== 第210巡（2026-12-17・docs/data-sources.md §13-228）====
+  // 伊根町（京都府与謝郡・団体コード264636 ＝ 総務省 R6.json から実引き）。一般会計当初予算書の「歳入歳出予算事項別明細書 1 総括」（千円）。
+  //   歳入は見開き（款名＋本年度のページ / 前年度・比較・構成比のページ）、歳出は1ページ ⇒ 長柄と同じ revenueSpread。歳出に財源内訳の列は無い。
+  //   物理ページは R8 16〜17/18・R7 14〜15/16・R6 12〜13/14。歳出は労働費・災害復旧費・諸支出金の行が無い（款番号 5・11・13 が欠番＝原典どおり）。
+  //   前年度列は当初（R8←R7・R7←R6 で全款一致。R6 の前年度 3,476,000 は WARP の R5 予算書の本年度と一致）。施政方針 R8〜R6 に「骨格」「修正」0件。
+  //   R8 だけファイル名の綴りが `tousho`（R7・R6 は `tousyo`）。
+  //   R5・R4 は発行元から消えて WARP にだけあり、ToUnicode 欠落で decodeGarble が要るが、revenueSpread と併用すると見開きの分岐が復号せず throw ⇒ パーサ待ち（unrecordable.ts）。
+  //   R3 は予算書の総括が画像、R2 は旧サイトに予算書の掲載なし ⇒ unrecordable.ts。
+  //   リンクは「リンクフリーですが、原則としてトップページに…」＋事後の連絡依頼（矢板・清瀬型）⇒ noDeepLink なし。
+  ...([
+    ["R8", "2026ippanntousho.pdf", 16],
+    ["R7", "2025ippanntousyo.pdf", 14],
+    ["R6", "2024ippanntousyo.pdf", 12],
+  ] as const).map(([fy, file, np]) => ({
+    id: `ine-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 伊根町一般会計当初予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "伊根町",
+    url: `https://www.town.ine.kyoto.jp/material/files/group/2/${file}`,
+    landingPage: "https://www.town.ine.kyoto.jp/chosei/gyozaisei/1/635.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "伊根町（一般会計・団体コード264636）",
+    license: "伊根町ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として伊根町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。 当ホームページにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、当ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。 著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡下さいますよう、よろしくお願いします。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenueSpread: { namePage: np, amountPage: np + 1 },
+      expenditurePage: np + 2,
+      revenueHeading: "総括",
+      expenditureHeading: "歳出",
+    },
+  } satisfies SourceEntry)),
+  // 江府町（鳥取県日野郡・団体コード314030 ＝ 総務省 R6.json から実引き。⚠ 甲府市 192015 とは別団体で、スラグ "kofu"・id 接頭辞 "kofu-yosansho" は甲府市 ⇒ kofu-tottori）。
+  //   財政＞予算（https://www.town-kofu.jp/2/1/2/13/3/）の年度ページの「一般会計 当初予算」＝議案の一般会計予算書の「歳入歳出予算事項別明細書 １．総括」（千円）。
+  //   歳入21款（R3 は番号の無い廃止款「交通安全対策特別交付金 0/500」を含む22行）・歳出13款（款番号は5刻み・予備費は「90」・災害復旧費の行が無い＝原典どおり）。
+  //   ⚠ R7〜R4 は現行の年度ページで一般会計の欄が空、直リンクも 404 ⇒ WARP の写しから取る。R7 の年度ページ（c427）は現行のサイトマップにも無い。
+  //   ⚠ 歳出の表頭に財源内訳の列見出しがあり、R2 は expenditureHeaderExtra が無いと Σ差0 のまま款1 が「一般財源国県支出金地方債その他議会費」になる（全年度に付ける）。
+  //   前年度列は当初（R8←R7 … R3←R2 の6組で全款一致。R8 の合計は鳥取県「市町村当初予算の概況」R8 の江府町と一致）。7冊とも「骨格」「肉付」0件。
+  //   リンクは「トップページへのリンクは原則フリー…その他のページへリンクを希望される場合には、お問い合わせフォームから…」⇒ noDeepLink（日南町（鳥取）と同型）。
+  ...([
+    ["R8", "https://www.town-kofu.jp/user/filer_public/4b/ac/4bacaf14-0ec5-47fe-88cf-3a72f45ef5a4/ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+      "https://www.town-kofu.jp/2/1/2/13/3/v151/", 9],
+    ["R7", "https://warp.ndl.go.jp/20250607/20250606113325/https://www.town-kofu.jp/user/filer_public/0a/9d/0a9dc773-29cc-4f6e-963e-2cc68ba37f4f/ling-he-7nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-yu-suan.pdf",
+      "https://warp.ndl.go.jp/20250607/20250606113325/https://www.town-kofu.jp/2/1/2/13/3/c427/", 8],
+    ["R6", "https://warp.ndl.go.jp/20240607/20240606060714/https://www.town-kofu.jp/user/filer_public/62/42/624260c6-b7cf-427a-83a0-0e6396afd8de/ling-he-6nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-yu-suan.pdf",
+      "https://warp.ndl.go.jp/20240607/20240606060714/https://www.town-kofu.jp/2/1/2/13/3/c515/", 9],
+    ["R5", "https://warp.ndl.go.jp/20230308/20230307101555/https://www.town-kofu.jp/user/filer_public/ed/07/ed07561b-95cb-4cfb-b7e7-f80e2f050e9f/01dang-chu-yu-suan-shu.pdf",
+      "https://warp.ndl.go.jp/20230308/20230307101555/https://www.town-kofu.jp/2/1/2/13/3/q562/", 10],
+    ["R4", "https://warp.ndl.go.jp/20220607/20220606090003/https://www.town-kofu.jp/user/filer_public/b8/29/b829ddcb-0a1d-4bd3-9784-07c0250a56fd/wan-quan-ti-dang-chu-yu-suan.pdf",
+      "https://warp.ndl.go.jp/20220607/20220606090003/https://www.town-kofu.jp/2/1/2/13/3/g111/", 10],
+    ["R3", "https://www.town-kofu.jp/user/filer_public/71/1a/711acbe1-8882-4e72-8a75-ee4f10401fc0/301yi-ban-hui-ji-dang-chu.pdf",
+      "https://www.town-kofu.jp/2/1/2/13/3/u103/", 9],
+    ["R2", "https://www.town-kofu.jp/user/filer_public/c7/af/c7afcb75-3648-42d8-9b05-ec666f10be42/r2dang-chu-yu-suan-shu-01_yi-ban-hui-ji-0227zui-zhong-ban.pdf",
+      "https://www.town-kofu.jp/2/1/2/13/3/r124/", 7],
+  ] as const).map(([fy, url, landingPage, p]) => ({
+    id: `kofu-tottori-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 江府町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "江府町",
+    url, landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "江府町（一般会計・団体コード314030）",
+    license: "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: p,
+      expenditurePage: p + 1,
+      revenueHeading: "（歳入）",
+      expenditureHeading: "（歳出）",
+      expenditureHeaderExtra: "^一般財源$|^国県支出金",
+    },
+  } satisfies SourceEntry)),
+  // 南山城村（京都府相楽郡・団体コード263672 ＝ 総務省 R6.json から実引き）。財政・予算＞予算（/category/24-4-1-0-0-0-0-0-0-0.html）の
+  //   年度ページ「令和N年度 南山城村一般会計 予算の公表について」にある一般会計予算書の「歳入歳出予算事項別明細書 １ 総括」（千円）。
+  //   歳入23款・歳出12款（款12 は欠番で 13 予備費＝原典どおり）。R2 の款19 は「寄付金」（R3 以降は「寄附金」。原典どおり）。
+  //   物理ページ: R8・R7・R6・R3 は p.9/10、R5・R4・R2 は第2表（債務負担行為）が無く p.8/9。
+  //   歳出の総括に財源内訳の列見出しがあるが、HeaderExtra なしで款名は全件クリーン（款1 は「議会費」のまま。7年度で実測）。
+  //   前年度列は当初（R8←…←R2 の6組で全款一致。R2 の前年度合計 2,336,961 は H31 予算書第1条の総額と一致）。
+  //   ⚠ 骨格予算: H31・R5（各年度の予算編成方針「６月に首長選挙が予定されているため、義務的・経常的な施策を中心として予算を計上する「骨格型予算」とする。」）
+  //     ⇒ R5 に本年度の注記、R6・R2 に前年度の注記、skeleton-budgets.ts に H31・R5。
+  //   R4 は年度ページ（0000002512.html）も PDF も現行サイトで 404 ⇒ Wayback（2023-02-09）の写しから取り、landingPage も Wayback の年度ページ（2022-12-01）にする
+  //     （現行のカテゴリ一覧に R4 は無い。レビュー指摘）。R5・R8 の年度ページはカテゴリ一覧に出ない（直接開けば生きている）。
+  //   リンクは「リンクは自由です。リンクを張る場合は、原則としてトップページに設定してください。」（東御・東大阪・伊那型）⇒ noDeepLink。
+  //   オープンデータ（BODIK・CC BY 4.0）は AED・無線LAN・マップ用の3件だけで予算に及ばない。
+  ...([
+    ["R8", "https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000003/3074/8toushoyosan.pdf", "https://www.vill.minamiyamashiro.lg.jp/0000003074.html", 9],
+    ["R7", "https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000002/2927/7toushoyosan.pdf", "https://www.vill.minamiyamashiro.lg.jp/0000002927.html", 9],
+    ["R6", "https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000002/2801/6toushoyosan.pdf", "https://www.vill.minamiyamashiro.lg.jp/0000002801.html", 9],
+    ["R5", "https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000002/2719/5toushoyosan.pdf", "https://www.vill.minamiyamashiro.lg.jp/0000002719.html", 8],
+    ["R4", "https://web.archive.org/web/20230209120931id_/https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000002/2512/4toushoyosan.pdf",
+      "https://web.archive.org/web/20221201104146/https://www.vill.minamiyamashiro.lg.jp/0000002512.html", 8],
+    ["R3", "https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000002/2131/3toushoyosan.pdf", "https://www.vill.minamiyamashiro.lg.jp/0000002131.html", 9],
+    ["R2", "https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000001/1978/2toushoyosan.pdf", "https://www.vill.minamiyamashiro.lg.jp/0000001978.html", 8],
+  ] as const).map(([fy, url, landingPage, rp]) => ({
+    id: `minamiyamashiro-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 南山城村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "南山城村",
+    url, landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "南山城村（一般会計・団体コード263672）",
+    license: "南山城村ホームページに掲載している記事や写真、イラストなどの著作権は、南山城村およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp,
+      expenditurePage: rp + 1,
+      revenueHeading: "総括",
+      expenditureHeading: "歳出",
+      ...(fy === "R5"
+        ? { prevNote: "本年度（令和5年度）の当初予算は骨格予算です（村の令和5年度予算編成方針は、6月に首長選挙が予定されているため、義務的・経常的な施策を中心として予算を計上する「骨格型予算」とするとしています）。前年当初比は、この骨格予算と前年度の当初予算との比較です。" }
+        : fy === "R6"
+          ? { prevNote: "前年度（令和5年度）の当初予算は骨格予算でした（村の令和5年度予算編成方針による）。前年度の額はその骨格予算の当初の額で、その後の補正による肉付け後の額ではありません。" }
+          : fy === "R2"
+            ? { prevNote: "前年度（平成31年度）の当初予算は骨格予算でした（村の平成31年度予算編成方針による）。前年度の額はその骨格予算の当初の額で、その後の補正による肉付け後の額ではありません。" }
+            : {}),
+    },
+  } satisfies SourceEntry)),
+  // 田野町（高知県安芸郡・団体コード393037 ＝ 総務省 R6.json から実引き）。旧サイト（WordPress・tanocho.jp/cms/）の
+  //   「令和N年度予算について」に置かれていた一般会計予算書の「1.総括 歳入歳出予算事項別明細書（当初予算）」（千円）。
+  //   2025-03-10 のサイト改装で消え、元 URL は 404 ⇒ WARP（2023-03-08）の写しから取る。R8〜R5 の予算書はどのサイトにも掲載が無い ⇒ unrecordable.ts。
+  //   物理ページは R4・R2 が 13〜14/15、R3 が 12〜13/14（R2 の p.12 は空ページ）。歳入21款（R2 は番号の無い廃止款「自動車取得税交付金 0 / 1,293」を含む22行）・歳出12款。
+  //   ⚠ HeaderExtra を外すと、歳入の款1 が「総括歳入歳出予算事項別明細書（当初予算）町税」、歳出の款1 が「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る。
+  //   合計の金額はラベルの次の行 ⇒ totalAmountNextLine（無いと throw）。
+  //   前年度列は当初（R4←R3・R3←R2 で全款一致。総額は議会だより 181・186・190号の見出しの額と一致）。3冊とも「骨格」「肉付」0件。
+  //   県「令和３年度 高知県市町村普通会計当初予算の概要」に「R1・2・3年度は骨格予算・暫定予算団体はなし」。R7 は骨格（skeleton-budgets.ts・未収録）。
+  // ライセンス: 旧サイトに著作権・利用条件のページが無くフッターだけ。現行サイトの「田野町オープンデータ利用規約」は本文で https://tanocho.jp 以下を範囲に
+  //   CC を掲げるが、紹介ページはオープンデータに絞った言い方で一覧に町のデータは0件、しかもこの予算書は規約より前の旧サイトの資料で、いまは公開されていない。
+  //   及ぶかが割れる（いの町 §13-148 と同型）⇒ 旧フッターを license-no-grant.ts に載せて要許可へ倒す。リンクの条項は新旧とも無い ⇒ noDeepLink なし。
+  ...([
+    ["R4", "20230308/20230307213210", "2022/06/ippan.pdf", "20230308/20230307210243", "kurashi-11357", 13],
+    ["R3", "20230308/20230307213250", "2021/04/R3.tousyo_ippan.pdf", "20230308/20230307210253", "kurashi-9597", 12],
+    ["R2", "20230308/20230307220808", "2020/03/888f4f140d14d3fdc19edde1034a3539.pdf", "20230308/20230307212611", "kurashi-7528", 13],
+  ] as const).map(([fy, ts, file, lts, page, p]) => ({
+    id: `tano-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 田野町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "田野町",
+    url: `https://warp.ndl.go.jp/${ts}/https://tanocho.jp/cms/wp-content/uploads/${file}`,
+    landingPage: `https://warp.ndl.go.jp/${lts}/https://tanocho.jp/kurashi/${page}`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "田野町（一般会計・団体コード393037）",
+    license: "Copyright(C) Tanocho All rights reserved",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: p, to: p + 1 },
+      expenditurePage: p + 2,
+      revenueHeading: "（歳入）",
+      expenditureHeading: "（歳出）",
+      totalAmountNextLine: true,
+      revenueHeaderExtra: "総括|事項別明細書",
+      expenditureHeaderExtra: "一般財源|国県支出金",
+    },
+  } satisfies SourceEntry)),
+  // ---- 第210巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

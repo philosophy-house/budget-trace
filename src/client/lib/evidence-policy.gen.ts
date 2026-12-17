@@ -65982,5 +65982,125 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20210413-yosan.pdf",
     "license": "Copyright © 2023（神津島村公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは村サイトに見当たらない（2026-12-17 時点で確認）。",
     "target": "file"
+  },
+  "/sources/ine-yosansho-r8/2026ippanntousho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ine.kyoto.jp/material/files/group/2/2026ippanntousho.pdf",
+    "license": "伊根町ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として伊根町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。 当ホームページにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、当ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。 著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡下さいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/ine-yosansho-r7/2025ippanntousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ine.kyoto.jp/material/files/group/2/2025ippanntousyo.pdf",
+    "license": "伊根町ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として伊根町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。 当ホームページにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、当ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。 著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡下さいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/ine-yosansho-r6/2024ippanntousyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ine.kyoto.jp/material/files/group/2/2024ippanntousyo.pdf",
+    "license": "伊根町ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として伊根町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。 当ホームページにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、当ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。 著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡下さいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/kofu-tottori-yosansho-r8/ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town-kofu.jp/2/1/2/13/3/v151/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/kofu-tottori-yosansho-r7/ling-he-7nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-yu-suan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20250607/20250606113325/https://www.town-kofu.jp/2/1/2/13/3/c427/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/kofu-tottori-yosansho-r6/ling-he-6nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-yu-suan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240607/20240606060714/https://www.town-kofu.jp/2/1/2/13/3/c515/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/kofu-tottori-yosansho-r5/01dang-chu-yu-suan-shu.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230308/20230307101555/https://www.town-kofu.jp/2/1/2/13/3/q562/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/kofu-tottori-yosansho-r4/wan-quan-ti-dang-chu-yu-suan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220607/20220606090003/https://www.town-kofu.jp/2/1/2/13/3/g111/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/kofu-tottori-yosansho-r3/301yi-ban-hui-ji-dang-chu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town-kofu.jp/2/1/2/13/3/u103/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/kofu-tottori-yosansho-r2/r2dang-chu-yu-suan-shu-01_yi-ban-hui-ji-0227zui-zhong-ban.pdf": {
+    "mode": "origin",
+    "href": "https://www.town-kofu.jp/2/1/2/13/3/r124/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/minamiyamashiro-yosansho-r8/8toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiyamashiro.lg.jp/0000003074.html",
+    "license": "南山城村ホームページに掲載している記事や写真、イラストなどの著作権は、南山城村およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
+    "target": "page"
+  },
+  "/sources/minamiyamashiro-yosansho-r7/7toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiyamashiro.lg.jp/0000002927.html",
+    "license": "南山城村ホームページに掲載している記事や写真、イラストなどの著作権は、南山城村およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
+    "target": "page"
+  },
+  "/sources/minamiyamashiro-yosansho-r6/6toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiyamashiro.lg.jp/0000002801.html",
+    "license": "南山城村ホームページに掲載している記事や写真、イラストなどの著作権は、南山城村およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
+    "target": "page"
+  },
+  "/sources/minamiyamashiro-yosansho-r5/5toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiyamashiro.lg.jp/0000002719.html",
+    "license": "南山城村ホームページに掲載している記事や写真、イラストなどの著作権は、南山城村およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
+    "target": "page"
+  },
+  "/sources/minamiyamashiro-yosansho-r4/4toushoyosan.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20221201104146/https://www.vill.minamiyamashiro.lg.jp/0000002512.html",
+    "license": "南山城村ホームページに掲載している記事や写真、イラストなどの著作権は、南山城村およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
+    "target": "page"
+  },
+  "/sources/minamiyamashiro-yosansho-r3/3toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiyamashiro.lg.jp/0000002131.html",
+    "license": "南山城村ホームページに掲載している記事や写真、イラストなどの著作権は、南山城村およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
+    "target": "page"
+  },
+  "/sources/minamiyamashiro-yosansho-r2/2toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiyamashiro.lg.jp/0000001978.html",
+    "license": "南山城村ホームページに掲載している記事や写真、イラストなどの著作権は、南山城村およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
+    "target": "page"
+  },
+  "/sources/tano-yosansho-r4/ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230308/20230307213210/https://tanocho.jp/cms/wp-content/uploads/2022/06/ippan.pdf",
+    "license": "Copyright(C) Tanocho All rights reserved",
+    "target": "file"
+  },
+  "/sources/tano-yosansho-r3/R3.tousyo_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230308/20230307213250/https://tanocho.jp/cms/wp-content/uploads/2021/04/R3.tousyo_ippan.pdf",
+    "license": "Copyright(C) Tanocho All rights reserved",
+    "target": "file"
+  },
+  "/sources/tano-yosansho-r2/888f4f140d14d3fdc19edde1034a3539.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230308/20230307220808/https://tanocho.jp/cms/wp-content/uploads/2020/03/888f4f140d14d3fdc19edde1034a3539.pdf",
+    "license": "Copyright(C) Tanocho All rights reserved",
+    "target": "file"
   }
 };
