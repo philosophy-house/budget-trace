@@ -9264,6 +9264,121 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
   },
   // ---- 第204巡ここまで ----
+  // ---- 第211巡（§13-229）----
+  {
+    // 小値賀町 R4〜R2。「小値賀町の予算書」の年度一覧は R5〜R8 の4件だけ。Wayback・WARP はこの環境から応答が無く未確認。
+    code: "423831", name: "小値賀町", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書は町のウェブサイトに掲載されていない（「小値賀町の予算書」は令和5年度から）。",
+    url: "https://www.town.ojika.lg.jp/gyosei_joho/7/1/461.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 与那国町 R8〜R4。予算書のページの R4〜R7 は議案・第1表・地方債（・債務負担行為）だけで事項別明細書が無い。R8（/docs/2026040200031/）は Microsoft Print To PDF の画像でテキスト0字。
+    code: "473821", name: "与那国町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["format-mismatch", "scanned-image"],
+    reason: "当初予算書は議案と第1表（款・項の当年度の額）だけで、前年度の額の列が無い。令和8年度の予算書は画像で、機械可読な文字が入っていない。",
+    url: "https://www.town.yonaguni.okinawa.jp/docs/2021042800012/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 与那国町 R2。予算書のページ（2021-04 作成）は R3 から。Wayback 2020-10-08 の財政カテゴリにも予算書は無い。
+    code: "473821", name: "与那国町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書は町のウェブサイトに掲載されていない（予算書のページは令和3年度から）。",
+    url: "https://www.town.yonaguni.okinawa.jp/docs/2021042800012/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 宇検村 R8・R7。予算のページ（更新日 2024-07-18）は R6 まで。広報うけん 2026年5月号・2025年5月号は万円の円グラフ（歳入は「その他」にまとめ）、議会だより No.180・176 は歳出の当年度額だけ。
+    code: "465241", name: "宇検村", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算は村のウェブサイトに掲載されていない。広報紙・議会だよりには款別の前年度の額が無い。",
+    url: "https://www.uken.net/zaisei/muranogaiyo/yosan/yosan-kessan/yosan.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 宇検村 R6（r6yosan.pdf）。⚠ 原典の誤植。歳出の表の前年度の歳出合計が 3,252,758（R4 当初の総額）で、款の和・歳入の表の前年度合計・性質別の表・R5 の当年度は 3,342,487。
+    //   合計を別の値に差し替える前例が無い（浦添 R2 と同じ）ので人の判断に回した。差し替えれば全款 Σ差0・款名クリーン。
+    code: "465241", name: "宇検村", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["format-mismatch"],
+    reason: "歳出の表の前年度の歳出合計が、款ごとの額の合計・歳入の表の前年度の合計・前年度の当初予算の総額（3,342,487千円）より89,729千円少ない3,252,758千円と印字されている（前々年度の総額と同じ数字）。合計を正しい額に置き換えてよいかを確かめてから収録する。",
+    url: "https://www.uken.net/zaisei/muranogaiyo/yosan/yosan-kessan/yosan.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 宇検村 R2（r2yosan.pdf）。款6 の行が全列空欄で、kofu-yosansho は款名「法人事業税交付金地方消費税交付金」のまま Σ差0 で通す。歳入合計の印字 3,078,613 は歳出合計 3,078,614 と1千円合わない。
+    code: "465241", name: "宇検村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "款別の表で款「法人事業税交付金」の行の金額が空欄になっており、次の款と名前がつながって読まれる。合計の検算は通ってしまうため収録していない。",
+    url: "https://www.uken.net/zaisei/muranogaiyo/yosan/yosan-kessan/yosan.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 姫島村。予算・財政事情のページが無く、財政は決算系だけ。広報ひめしまのウェブ掲載は 2026年4月号から。4月号 p.8「令和８年度 一般会計当初予算」は歳入7科目＋その他・歳出9款＋その他で金額と構成比だけ。
+    code: "443221", name: "姫島村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の表は款を「その他」にまとめ、前年度の額の列が無い。",
+    url: "https://www.himeshima.jp/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 東峰村。「ことしの予算」は R8・R6・R5 を確認（R7・R4 以前は見つからない）。歳出は「農林水産商工費」「総務費（予備費含む）」など。財政事情の公表の上半期執行状況は補正後の予算額で当初ではない。
+    code: "404489", name: "東峰村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報用の冊子「ことしの予算」は万円単位で、歳入を6つの区分にまとめ、歳出も款を合算した区分になっている。",
+    url: "https://vill.toho-info.com/40000/40800/cat2/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 椎葉村 R3・R2。財政状況のページの「当初予算の概要」は1ページ目だけの掲載で、列は金額・構成比・増減率。歳入と歳出が左右に並ぶ。
+    code: "454303", name: "椎葉村", dataset: "budget", fiscalYears: ["R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "当初予算の概要の款別の表に前年度の額の列が無い（増減率だけ）。",
+    url: "https://www.vill.shiiba.miyazaki.jp/affair/statistics/index.php",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 椎葉村 R8〜R4。財政状況のページの当初予算関係は「社会保障施策に要する経費」だけ。議会だより第122号 p.4 は一般会計と特別会計の総額だけで、ほかの号の多くはテキスト層が無い。
+    code: "454303", name: "椎葉村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算の概要・予算書は村のウェブサイトに掲載されていない。議会だよりの当初予算の記事は会計ごとの総額だけ。",
+    url: "https://www.vill.shiiba.miyazaki.jp/affair/statistics/index.php",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 水上村 R8・R7・R6・R2（広報5月号を確かめた年度）。財政状況のページは決算と財務書類だけ。広報みずかみ5月号の3月定例会の棒グラフ（R8・R7・R6・R2 を確認）は億円の小数2桁で、災害復旧費・諸支出金・労働費などを1本に寄せる。「村の家計簿」は予算現額。発行元サイトは確認日に 502 で、WARP の写しで確認。
+    code: "435074", name: "水上村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算のグラフは億円単位に丸めて款をまとめ、款ごとの前年度の額が無い。",
+    url: "https://www.vill.mizukami.lg.jp/kiji003324/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 水上村 R5〜R3。財政状況のページ（WARP の写し）に予算の資料が無い。この年度の広報5月号は見ていないので、様式の判定は書かない。
+    code: "435074", name: "水上村", dataset: "budget", fiscalYears: ["R5", "R4", "R3"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。",
+    url: "https://www.vill.mizukami.lg.jp/kiji003324/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 東村（沖縄）R8〜R4。行財政のページに予算の項目が無い。広報ひがし 144・138・132・128・124号の「東村予算の概要（当初）」。R3・R2 の号はスキャンで記事の有無が確かめられないので載せない。
+    code: "473031", name: "東村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は款別の当年度の円グラフと総額の前年度比だけで、歳入は款別でない。",
+    url: "https://www.vill.higashi.okinawa.jp/gyoseijoho/gyozaisei/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  {
+    // 安田町。広報やすだ5月号（R2〜R8）の「一般会計の目的別予算額」は当年度の額と構成比だけ。財政事情の公表（hdnKey=1827）は12月末・6月現在の予算額で当初ではない。
+    code: "393045", name: "安田町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の特集は歳出の款別の当年度の額だけで、款ごとの前年度の額が無く、歳入は款別でない。",
+    url: "https://www.town.yasuda.kochi.jp/life/dtl.php?hdnKey=1426",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
+  },
+  // ---- 第211巡ここまで ----
   // ---- 第189巡（2026-12-11・docs/data-sources.md §13-207） ----
   {
     // 舟形町（山形・063631）。財政のページは健全化判断比率・財政状況説明書・財政状況資料集・財務4表・地方消費税交付金の充当事業だけで、予算のページが無い。
