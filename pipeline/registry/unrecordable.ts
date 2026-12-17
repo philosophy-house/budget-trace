@@ -9350,7 +9350,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 水上村。財政状況のページは決算と財務書類だけ。広報みずかみ5月号の3月定例会の棒グラフ（R8・R7・R6・R2 を確認）は億円の小数2桁で、災害復旧費・諸支出金・労働費などを1本に寄せる。「村の家計簿」は予算現額。発行元サイトは確認日に 502 で、WARP の写しで確認。
     code: "435074", name: "水上村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算のグラフは億円単位に丸めて款をまとめ、款ごとの前年度の額が無い。",
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない（令和8・7・6・2年度の広報紙で確かめた当初予算のグラフは、億円単位に丸めて款をまとめ、款ごとの前年度の額が無い）。",
     url: "https://www.vill.mizukami.lg.jp/kiji003324/index.html",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
   },

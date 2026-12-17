@@ -81530,6 +81530,7 @@ export const SOURCES: SourceEntry[] = [
   //   物理ページ: R8 は p.15／16（印字 11／12）、R7〜R5 は p.13／14。同じ年度ページに補正予算の PDF も並ぶので当初のファイルを使う。
   //   ⚠ HeaderExtra が無いと款1 が「歳入歳出予算事項別明細書総括町税」「一般財源国県支出金地方債その他議会費」になり、Σ差0 のまま通る。
   //   前年度列は当初（R8←R7・R7←R6・R6←R5 で全款一致）。予算書に「骨格」の語は無く、提出者は4年度とも同じ町長。
+  //   R5 は町長選の年だが、補正第1号（r05_ippankaikei_01.pdf）は 84,189千円の追加（当初の約2%）で肉付けの規模ではなく、総額も前後の年度と同じ水準。
   //   R4〜R2 はサイトに無い ⇒ unrecordable.ts。
   //   ライセンス: 著作権・リンク・利用条件のページが無く、フッター「Copyright (C)2025 ojika town. All Rights Reserved.」だけ ⇒ license-no-grant.ts。
   //   リンクの条項が無い ⇒ noDeepLink なし。
@@ -81561,7 +81562,8 @@ export const SOURCES: SourceEntry[] = [
   //   物理ページ: 歳入 p.9〜10、歳出 p.10〜11（印字ノンブル＋2。歳出の合計行だけが p.11）。
   //   ⚠ revenueHeaderExtra が無いと款1 が「歳入歳出予算事項別明細書（総括）総括町税」になり Σ差0 のまま通る。
   //     expenditureHeaderExtra が無いと p.10 冒頭の歳入21・22款と歳入合計を巻き込む。
-  //   前年度列は当初（前年度合計 4,044,700 ＝「令和２年度施政方針」の一般会計予算 4,044,700,000円。R2 の予算書はウェブに無く、款ごとの照合はできない）。
+  //   前年度列（見出しは「前年度予算額」）は当初と判断した: 前年度合計 4,044,700 ＝「令和２年度施政方針」の一般会計予算案の額 4,044,700,000円
+  //   （原案どおり可決したかは未確認）。R2 の予算書はウェブに無く、款ごとの照合はできない。町長選は 2021年8月で R2・R3 は骨格でない。
   //   R3 施政方針は通常の編成として書かれ、骨格の語は無い。
   //   R4〜R7 の予算書は議案と第1表（款項の当年度額だけ）で前年度列が無い。R8 はスキャン画像。R2 以前はウェブに無い ⇒ unrecordable.ts。
   //   ライセンス: 著作権・利用条件・リンクのページが無く（プライバシーポリシーは「準備中」）、フッター「Copyright © 2018 town yonaguni All Rights Reserved.」だけ
@@ -81598,10 +81600,10 @@ export const SOURCES: SourceEntry[] = [
   //   前年度列の照合は R5←R4 で全34款一致、R4←R3 は自動車取得税交付金の款名替えだけ（R6←R5 も全款一致）。
   //   ライセンス: 「ホームページについて」（/kouhoutoukei/about.html）の著作権の条項。リンクは「基本的に自由」＋事後連絡 ⇒ noDeepLink なし。
   ...([
-    ["R5", "r5yosan", null],
-    ["R4", "r4yosan", null],
-    ["R3", "r3yosan", null],
-  ] as const).map(([fy, stem, note]) => ({
+    ["R5", "r5yosan"],
+    ["R4", "r4yosan"],
+    ["R3", "r3yosan"],
+  ] as const).map(([fy, stem]) => ({
     id: `uken-yosan-${fy.toLowerCase()}`,
     title: `${eraYear(fy)}年度 宇検村一般会計当初予算`,
     publisher: "宇検村",
@@ -81615,7 +81617,6 @@ export const SOURCES: SourceEntry[] = [
       revenuePage: 1, expenditurePage: 2,
       revenueHeading: "当初予算額", expenditureHeading: "当初予算額",
       kanIndentMax: 2,
-      ...(note ? { prevNote: note } : {}),
     },
   } satisfies SourceEntry)),
   // ---- 第211巡ここまで ----
