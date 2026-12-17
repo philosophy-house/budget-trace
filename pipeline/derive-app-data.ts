@@ -5538,6 +5538,20 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kawamoto-shimane-yosan-setsumei-${fy}`, muniCode: "324418", muniName: "川本町", prefName: "島根県", isPref: false,
     })),
     // ---- 第203巡ここまで ----
+    // 第202巡（§13-220）。一般会計当初予算。田野畑村は予算書の総括、鮫川村は「当初予算の状況」の一般会計の内訳、清川村は「当初予算（案）の概要」。
+    // 田野畑村は R8〜R2。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tanohata-yosansho-${fy}`, muniCode: "034843", muniName: "田野畑村", prefName: "岩手県", isPref: false,
+    })),
+    // 鮫川村は R8〜R3（R2 は新設款の前年度欄が空欄で、款番号の無い様式では prevBlankAsZero が効かない ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `samegawa-tousho-yosan-jokyo-${fy}`, muniCode: "074845", muniName: "鮫川村", prefName: "福島県", isPref: false,
+    })),
+    // 清川村は R8〜R2（R4〜R2 は Wayback の写し。R2 は前年度の R1 が骨格予算で prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kiyokawa-tousho-yosan-gaiyo-${fy}`, muniCode: "144029", muniName: "清川村", prefName: "神奈川県", isPref: false,
+    })),
+    // ---- 第202巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

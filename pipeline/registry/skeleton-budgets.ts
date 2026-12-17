@@ -760,4 +760,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "294497", name: "十津川村", fy: "R3", evidence: "村報とつかわ 2021年4月号（第715号・/sonpo/backnumber/pdf/r3/4.pdf）「令和３年度当初予算は、４月に村長選挙が行われることから、経常的・継続的経費や村民の安心・安全に直結する事業の経費を中心とした「骨格予算」として編成しました。」（2026-12-17 に pdftotext で照合）。十津川村は未収録（款別の前年度額がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-221" },
   { code: "204862", name: "小谷村", fy: "R5", evidence: "村の「令和5年度小谷村政施政方針」（/material/files/group/4/r5.pdf）「令和５年度の一般会計予算につきまして、当初予算を「骨格予算」として、人件費等の義務的経費や維持補修等の経常的経費のほか、継続費は年度分の計上により、総額40億9,000万円とし」・長野県「市町村の令和5年度普通会計当初予算の概要」（r5tousyo.pdf）の「骨格又は暫定」欄の小谷村の○（偵察が確認）。施政方針は 2026-12-17 に pdftotext で照合。小谷村は未収録（款別の前年度額がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-221" },
   { code: "235628", name: "東栄町", fy: "H31", evidence: "町の「令和2年度当初予算の概要」（/secure/1794/R2yosanngaiyou.pdf・WARP 20200816 の写し）「（２）投資的経費は、前年度が骨格予算で編成したことにより対前年比122.0％（259,926千円）増」（2026-12-17 に pdftotext で照合）。東栄町は未収録（概要が決算統計の区分・unrecordable.ts）", ref: "docs/data-sources.md §13-221" },
+  // 第202巡（2026-12-17・docs/data-sources.md §13-220）。清川村の R1 は未収録（R2 から収録）
+  { code: "144029", name: "清川村", fy: "R1", evidence: "村「令和２年度当初予算（案）の概要」（記者発表資料）物理 p.23（歳入）・p.25（歳出）（印字は 21・23）の前年度の列見出し「令和元年度」の下の2列「当初予算額（骨格予算）」「６月補正後 予算額（肉付け後）」（レイアウトのため語順は pdftotext の出力と前後する）（2026-12-17 に pdftotext で照合）", ref: "docs/data-sources.md §13-220" },
 ];

@@ -64218,5 +64218,125 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.hichiso.jp/wp-content/uploads/koho/2020-04%E5%BA%83%E5%A0%B1%E3%81%B2%E3%81%A1%E3%81%9D%E3%81%86NO565.pdf",
     "license": "七宗町の公式Webサイトに掲載されている写真、画像、文章などの著作権は原則として七宗町に帰属します。著作権法上認められた場合を除き、これらの著作物を無断で複製、転用、再利用することはできません。",
     "target": "file"
+  },
+  "/sources/tanohata-yosansho-r8/R8_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R08/R8_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r7/R7_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R07/R7_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r6/R6_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R06/R6_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r5/R5_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R05/R5_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r4/R4_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R04/R4_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r3/R3_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R03/R3_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r2/R2_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R02/R2_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r8/1772695678_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r7/1759126937_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r6/1731286704_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r5/1702514114_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r4/1650592115_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r3/1617338849_doc_58_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r8/R8tousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r7/R7yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r6/tousyo6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r5/R5kisyahappyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r4/r4yosan.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220704000000/https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r3/R3Yosan.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220704000000/https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r2/R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220704000000/https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
   }
 };

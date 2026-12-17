@@ -9337,4 +9337,76 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-221",
   },
   // ---- 第203巡ここまで ----
+  // ---- 第202巡（2026-12-17・docs/data-sources.md §13-220）----
+  {
+    // 磐梯町（074071）。財政のページは財務書類・財政状況等一覧表・社会保障充当・公共施設計画の4件だけで、旧サイト（WARP 2023-07-07）にも予算書は無い。
+    //   磐梯弘報4月号の予算特集（R8〜R6 を確認）は款をまとめた円グラフ。「財政公表」の表は前年度の列が無く、kofu-yosansho を当てると「９月末現在」の列を
+    //   前年度として読み Σ差0 で通る（郡上と同じ型）。R5 以前の広報は年度ごとには開いていない。
+    code: "074071", name: "磐梯町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報の当初予算の記事は款をまとめた円グラフで、款別の前年度の額が無い。広報の「財政公表」の表にも前年度の列が無い。",
+    url: "https://www.town.bandai.fukushima.jp/site/machizukuri/list68-254.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
+  },
+  {
+    // 湯川村（074225）。財政情報は決算関係だけ。広報ゆがわ5月号の円グラフ（R8〜R2・H31 を確認）は万円丸め・歳入を「…等」にまとめ・款別の前年度なし。
+    code: "074225", name: "湯川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の円グラフは万円単位で、歳入の一部の款をまとめており、款ごとの前年度の額が無い。",
+    url: "https://www.vill.yugawa.fukushima.jp/site/gyousei-top/zaisei.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
+  },
+  {
+    // 柳津町（074233）。財政のページは財政状況資料集と健全化判断比率だけ。全カテゴリの記事278件の題名に当初予算の記事は0件。
+    //   款別は広報やないづ・議会だより（186号）の円グラフだけで、万円単位・前年度の比較は会計単位だけ。
+    code: "074233", name: "柳津町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙・議会だよりの当初予算は万円単位の円グラフで、款別の前年度の額が無い。",
+    url: "https://www.town.yanaizu.fukushima.jp/docs/2015021600090/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
+  },
+  {
+    // 大蔵村（063657）。広報おおくら4月号の見開き「施政方針と当初予算」（R8〜R2 で同じ様式を確認）は、款別が構成比（％）の円グラフで、金額は総額と会計ごとの総額だけ。
+    code: "063657", name: "大蔵村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は款別が構成比の円グラフだけで、款別の金額も前年度の額も無い。",
+    url: "https://www.vill.ohkura.yamagata.jp/gyoseijoho/okuramuranogaiyo/tokei_opendata/1025.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
+  },
+  {
+    // 川場村（104442）。公開データは財政状況資料集・財務書類・統計だけ。広報かわば4月号の円グラフは歳出の4款を「その他」にまとめ、款別の前年度なし。
+    //   R8・R7・R5・R2 の4月号を開いて確認し、R6・R4・R3 は一覧で4月号があることだけを確認した（予算書が無いことはどの年度も同じ）。
+    code: "104442", name: "川場村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書がウェブに無い。広報紙の当初予算の円グラフは一部の款を「その他」にまとめており、款ごとの前年度の額が無い。",
+    url: "https://www.vill.kawaba.gunma.jp/kurashi/sonsei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
+  },
+  {
+    // 鳴沢村（194298）。予算関係のページの R8〜R2 の7本は広報の当初予算特集の抜き刷りで、文字が輪郭化（pdffonts 0件）。款別の表は当年度の額だけ。
+    code: "194298", name: "鳴沢村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["broken-text-layer", "format-mismatch"],
+    reason: "当初予算の資料は広報紙の特集の抜き刷りで、文字のデータが入っていない。款別の表も当年度の額だけで、款ごとの前年度の額が無い。",
+    url: "https://www.vill.narusawa.yamanashi.jp/gyosei/muragyosei/zaiseijokyo/1022.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
+  },
+  {
+    // 南牧村（長野・203050。群馬の南牧村 103837 とは別団体）。財政係のページは財務書類・財政状況資料集・臨時交付金の効果検証だけ。
+    //   議会だよりは画像だけのフリップブックで PDF の配布も無効。
+    code: "203050", name: "南牧村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算書・予算の概要・広報紙の予算の記事が、村のウェブサイトに掲載されていない。",
+    url: "https://www.minamimakimura.jp/main/gov/soumu/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
+  },
+  {
+    // 鮫川村（074845）R2。R2 で新設の款「環境性能割交付金」の前年度欄が空欄で、パーサが増減の列 2,000 を前年度として読む（前年度の歳入 Σ +2,000 で warning 止まり）。
+    //   prevBlankAsZero は款番号で指定する方式で、款番号の無いこの様式では効かない。
+    code: "074845", name: "鮫川村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "原典は健全だが、新設の款の前年度の欄が空欄で、款番号の無いこの様式では空欄を0と読ませる指定が効かず、前年度の額を誤って読む。",
+    url: "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
+  },
+  // ---- 第202巡ここまで ----
 ];

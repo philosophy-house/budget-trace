@@ -789,6 +789,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "314021": "hino-tottori", // ⚠ 東京都日野市 132128 が "hino"・滋賀県日野町 253839 が "hino-shiga"
   "324418": "kawamoto-shimane",
   // ---- 第203巡ここまで ----
+  // 第202巡（2026-12-17・§13-220）
+  "034843": "tanohata",
+  "074845": "samegawa",
+  "144029": "kiyokawa",
+  // ---- 第202巡ここまで ----
   // 第184巡（2026-12-10・§13-202）
   "215023": "tomika",
   "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"
