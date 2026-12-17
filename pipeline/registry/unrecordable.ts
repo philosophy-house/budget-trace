@@ -9925,7 +9925,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 仁木町（014079）。財政課のページに予算の記事が無い。広報仁木4月号は款をまとめた円グラフで前年度は総額だけ（R8 は確認、R7・R6 は画像。R5〜R2 の4月号は中身を開いていない）。
     code: "014079", name: "仁木町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報の当初予算の記事は一部の款を「その他」などにまとめた円グラフで、款別の前年度の額が無い。",
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報の当初予算の記事は、令和8年度の号で確かめた範囲では一部の款を「その他」などにまとめた円グラフで、款別の前年度の額が無い。",
     url: "https://www.town.niki.hokkaido.jp/section/zaiseika/index.html",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
   },
