@@ -441,4 +441,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "今金町", license: "©2009-2014 今金町役場. All rights reserved." },
   //   平取町も同じ（サイトマップ・全ツリーの JSON・リンク集・アクセシビリティ・個人情報のページを確認。オープンデータの CC BY 4.0 は4件だけ）
   { who: "平取町", license: "Copyright (c) 2024 Biratori Town. All Rights Reserved." },
+  // 第185巡（2026-12-17・docs/data-sources.md §13-203）: 大樹町は著作権・利用規約・免責のページがサイトに無く、フッターだけ
+  //   （町政情報・広報広聴の「ホームページ」配下・/sitepolicy.html 等6通りを確認。オープンデータのページも無い）
+  { who: "大樹町", license: "Copyright (c) 2025 Taiki Town. All Rights Reserved." },
 ];
