@@ -5696,6 +5696,16 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kiyokawa-tousho-yosan-gaiyo-${fy}`, muniCode: "144029", muniName: "清川村", prefName: "神奈川県", isPref: false,
     })),
     // ---- 第202巡ここまで ----
+    // 第200巡（§13-218）。一般会計当初予算。更別村は財政事情説明書（5月）の当初予算の内訳、月形町は予算書の総括の抜粋。
+    // 更別村は R8〜R2（R6・R2 は前年度が骨格予算で prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `sarabetsu-zaisei-jijou-${fy}`, muniCode: "016390", muniName: "更別村", prefName: "北海道", isPref: false,
+    })),
+    // 月形町は R8〜R6（R5〜R2 はスキャン画像 ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `tsukigata-yosansho-${fy}`, muniCode: "014303", muniName: "月形町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第200巡ここまで ----
     // 第199巡（§13-217）。一般会計当初予算。南小国町は予算書の総括、相良村は議会だよりの款別表。
     // 南小国町は R8 だけ（R7〜R2 はスキャン ⇒ unrecordable.ts）。
     { srcId: "minamioguni-yosansho-r8", muniCode: "434230", muniName: "南小国町", prefName: "熊本県", isPref: false },

@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "sarabetsu-zaisei-jijou-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T14:32:54.941Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 7111472,
+  "expenditureTotal": 7111472,
+  "prevRevenueTotal": 5678756,
+  "prevExpenditureTotal": 5678756,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "村税",
+      "amount": 656317,
+      "prevAmount": 626109,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 131443,
+      "prevAmount": 130214,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 205,
+      "prevAmount": 277,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 1401,
+      "prevAmount": 1221,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1504,
+      "prevAmount": 1316,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 6401,
+      "prevAmount": 6950,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 72914,
+      "prevAmount": 70546,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 11121,
+      "prevAmount": 10614,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 3272,
+      "prevAmount": 4564,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 2200000,
+      "prevAmount": 2200000,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 562,
+      "prevAmount": 645,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 30404,
+      "prevAmount": 46955,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 128035,
+      "prevAmount": 131265,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 536723,
+      "prevAmount": 511743,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "道支出金",
+      "amount": 275806,
+      "prevAmount": 289784,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 37649,
+      "prevAmount": 15765,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 500100,
+      "prevAmount": 465000,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 1234883,
+      "prevAmount": 315461,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 50000,
+      "prevAmount": 50000,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 100032,
+      "prevAmount": 102700,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "村債",
+      "amount": 1132700,
+      "prevAmount": 697627,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 5
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 54879,
+      "prevAmount": 51071,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 1802530,
+      "prevAmount": 1782368,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 1135828,
+      "prevAmount": 793871,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 482372,
+      "prevAmount": 424493,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "労働費",
+      "amount": 7238,
+      "prevAmount": 7140,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林水産業費",
+      "amount": 351358,
+      "prevAmount": 410582,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 163434,
+      "prevAmount": 134721,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 690219,
+      "prevAmount": 641441,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 211061,
+      "prevAmount": 223512,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 1594748,
+      "prevAmount": 608915,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "災害復旧費",
+      "amount": 3300,
+      "prevAmount": 3300,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 608174,
+      "prevAmount": 591837,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "諸支出金",
+      "amount": 2331,
+      "prevAmount": 1505,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 4000,
+      "prevAmount": 4000,
+      "locator": {
+        "file": "zaisei7.5.pdf",
+        "page": 7
+      }
+    }
+  ]
+}

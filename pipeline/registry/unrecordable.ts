@@ -9995,6 +9995,83 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
   },
   // ---- 第202巡ここまで ----
+  // ---- 第200巡（§13-218）----
+  {
+    // 上川町（014575）。予算説明書（「ことしの上川町の予算」・H22〜R8）だけで、款別は本年度額の円グラフ（民生・衛生費、その他などにまとめた区分）。予算書・議案はウェブに無い。
+    code: "014575", name: "上川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書が掲載されていない。予算説明書の款別は本年度額だけの円グラフで、一部の款をまとめた区分になっており、款別の前年度の額が無い。",
+    url: "https://www.town.hokkaido-kamikawa.lg.jp/section/kikakusoumu/chs81200000006jx.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
+  {
+    // 沼田町（北海道・014389）。総務財政課のページに予算の項目が無い。広報ぬまた7月号「町の財政状況公表」は款別の当初予算額（万円）と補正額で、前年度の列が無い。広報4月号は主要事業だけ。
+    code: "014389", name: "沼田町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報の財政状況の公表は款別の当初予算額（万円）と補正額だけで、款別の前年度の額が無い。",
+    url: "https://www.town.numata.hokkaido.jp/section/soumu/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
+  {
+    // 乙部町（013641）。財政課のページは財政状況資料集と社会保障財源化分の充当表だけ。広報おとべ5月号「予算概要」は歳出10款・歳入8区分に「その他」を加えた表で、前年度は差額（前年度対比）だけ。
+    code: "013641", name: "乙部町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報の予算概要は一部の款を「その他」にまとめた表で、前年度は額ではなく差額だけ。",
+    url: "https://www.town.otobe.lg.jp/section/zaisei/e0taal0000000c5z.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
+  {
+    // 豊頃町（016454）。予算・決算のページは財政状況資料集など。広報とよころ4月号「予算の概要」（H31〜R8）は円グラフで、歳入は款をまとめた区分、歳出の前年度比較は増減額だけ。
+    code: "016454", name: "豊頃町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書が掲載されていない。広報の予算の概要は円グラフで、歳入は一部の款をまとめた区分で前年度の額が無く、歳出は前年度との増減額だけ。",
+    url: "https://www.toyokoro.jp/life/6/27/97/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
+  {
+    // 和寒町（014648）。財政公表のページは社会保障財源の充当計画・予算執行状況（9月30日現在）・財務書類だけ。広報4月号は性質別の円グラフで前年比は総額だけ。
+    code: "014648", name: "和寒町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報の予算の記事は性質別の円グラフで、款別の予算額と前年度の額が無い。",
+    url: "https://www.town.wassamu.hokkaido.jp/affairs/finance/published-financial/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
+  {
+    // 仁木町（014079）。財政課のページに予算の記事が無い。広報仁木4月号は款をまとめた円グラフで前年度は総額だけ（R8 は確認、R7・R6 は画像。R5〜R2 の4月号は中身を開いていない）。
+    //   R5〜R2 は広報の号を開いていないので載せない（理由を特定できていない年度）。
+    code: "014079", name: "仁木町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報の当初予算の記事は一部の款を「その他」などにまとめた円グラフで、款別の前年度の額が無い。",
+    url: "https://www.town.niki.hokkaido.jp/section/zaiseika/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
+  {
+    // 月形町（014303）R5〜R2。R8〜R6 は同じ「予算の概要」の抜粋で収録済み。R5〜R2 の抜粋は文字層の無いスキャン画像（旧サイト /secure/<id>/R?yosan.pdf と同一ファイル）。
+    code: "014303", name: "月形町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "予算書の抜粋がスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.town.tsukigata.hokkaido.jp/page/3872.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
+  {
+    // 京極町（013994）。財政状況のページ（/page/4284.html）は財政状況資料集・財務書類・「令和7年度作成 財政状況」（総額の推移・会計別総括・R7 の円グラフ）だけ。
+    //   広報きょうごく・議会だよりは会計別の総額だけ。2026-02 のリニューアル前の旧サイト（Wayback）の財政のページにも予算の資料は無い。WARP は館内限定公開。
+    code: "013994", name: "京極町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。財政状況の資料・広報・議会だよりは会計別の総額と円グラフだけで、款別の前年度の額が無い。",
+    url: "https://www.town-kyogoku.jp/page/4284.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
+  {
+    // 下川町（014681）R6〜R2。R8・R7 は「一般会計歳入歳出事項別明細書」が公開されているが、歳出の2桁の款番号が -layout で割れてパーサ待ち（issue #591）。
+    //   「予算状況」のページは 2025-03（R7）が最初で、財政のインデックスの Wayback（2022-05・2024-06）にも無い。予算説明書「知ってなっとく」は款別の予算額だけで前年度の額が無い。
+    code: "014681", name: "下川町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書（事項別明細書）は町のウェブサイトに掲載されていない。予算説明書は款別の予算額だけで、款別の前年度の額が無い。",
+    url: "https://www.town.shimokawa.hokkaido.jp/gyousei/zaisei/test01/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
+  // ---- 第200巡ここまで ----
   // ---- 第199巡（2026-12-17・docs/data-sources.md §13-217）----
   {
     // 国頭村（473014）。財政（/zaisei/）・行政情報（/gyousei/）のページと WordPress のメディア検索に予算書・予算の概要が無い。広報くにがみの円グラフ（R3・R2）は当年度だけ、財政事情書（R1〜R5）は補正後の予算現額と執行率、議会だよりは総額と主な事業だけ。
