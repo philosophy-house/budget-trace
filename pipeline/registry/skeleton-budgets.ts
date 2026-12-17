@@ -811,4 +811,9 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "014371", name: "北竜町", fy: "R6", evidence: "広報ほくりゅう 2024年4月号（/wp-content/uploads/2026/06/hokuryu2024-4.pdf）物理 p.4「令和６年度の当初予算は、町長の任期満了に伴う改選期にあたるため、継続事業や経常的経費を中心とした『骨格予算』として編成しております。」（2026-12-17 に pdftotext で照合）。同年5月号に「令和６年度予算（肉付け予算）が成立」", ref: "docs/data-sources.md §13-225" },
   // 第208巡（2026-12-17・docs/data-sources.md §13-226）
   { code: "054640", name: "東成瀬村", fy: "R8", evidence: "東成瀬村議会だより No.225（令和８年４月20日発行・/wp-content/uploads/2023/10/gikaidayori225.pdf）物理 p.2「村長選を控え、前年比▲12.4％のコンパクト「骨格予算」。」（2026-12-17 に pdftotext で照合）。R8 は未収録（予算書・概要がウェブに無い・unrecordable.ts）。R9 を足すときは前年度列が当初か肉付け後かを確かめる", ref: "docs/data-sources.md §13-226" },
+  // 第209巡（2026-12-17・docs/data-sources.md §13-227）。三宅村・小川村（長野）・生坂村は未収録（款別の資料がウェブに無い・unrecordable.ts）
+  { code: "133817", name: "三宅村", fy: "R6", evidence: "村の「令和6年度三宅村当初予算の概要」（/gyousei/zaisei/files/R6.pdf）p.1「なお、当初予算は令和６年２月に村長選挙が予定されていたことから、政策的議論の余地のないA経費のみの骨格予算とし、政策的経費は補正１号で肉付け予算として別途編成しました。」（2026-12-17 に偵察が発行元から取得して pdftotext で照合）。三宅村は未収録", ref: "docs/data-sources.md §13-227" },
+  { code: "205885", name: "小川村", fy: "R8", evidence: "広報おがわ 2026.4（No.398）p.4「令和８年度の一般会計当初予算は、首長選挙を控え、義務的経費や継続事業などを中心とした骨格予算としています。」（2026-12-17 に偵察が発行元から取得して pdftotext で照合）。小川村（長野）は未収録", ref: "docs/data-sources.md §13-227" },
+  { code: "205885", name: "小川村", fy: "R4", evidence: "広報おがわ 2022.4（No.350）p.4「骨格予算ではありますが」・長野県 r4tousyo.pdf の小川村の行に「骨格又は暫定」の ◯（2026-12-17 に偵察が取得して pdftotext で照合）。小川村（長野）は未収録", ref: "docs/data-sources.md §13-227" },
+  { code: "204480", name: "生坂村", fy: "R5", evidence: "長野県「県内市町村の令和５年度普通会計当初予算の概要について」（/shichoson/kensei/shichoson/zaise/gaiyo/documents/r5tousyo.pdf）の生坂村の行「生 坂 村 ◯ 2,068 2,247 △ 8.0」と注「「骨格又は暫定」欄中、○は令和５年度当初予算において、骨格予算を編成した団体です。」（2026-12-17 に偵察が県から取得して pdftotext で照合）。生坂村は未収録", ref: "docs/data-sources.md §13-227" },
 ];

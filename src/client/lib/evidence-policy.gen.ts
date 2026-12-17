@@ -65628,5 +65628,77 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.vill.hinohara.tokyo.jp/0000000960.html",
     "license": "檜原村ホームページに掲載されている個々の情報（文字、写真、イラストなど）については、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
+  },
+  "/sources/sakae-nagano-yosansho-r8/R08_______.pdf": {
+    "mode": "origin",
+    "href": "http://www.vill.sakae.nagano.jp/fs/4/3/9/1/0/_/R08_______.pdf",
+    "license": "栄村公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、栄村及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、栄村に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、以下の申請書に必要事項を記載のうえ総務課までご提出ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    "target": "file"
+  },
+  "/sources/sakae-nagano-yosansho-r7/__7_____.pdf": {
+    "mode": "origin",
+    "href": "http://www.vill.sakae.nagano.jp/fs/4/2/7/0/0/_/__7_____.pdf",
+    "license": "栄村公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、栄村及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、栄村に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、以下の申請書に必要事項を記載のうえ総務課までご提出ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    "target": "file"
+  },
+  "/sources/ogasawara-yosansho-r8/0597926b10baaafaf83cc86e26df4b5b.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/2026/04/0597926b10baaafaf83cc86e26df4b5b.pdf",
+    "license": "小笠原村公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、小笠原村公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ogasawara-yosansho-r7/ead542e4be76d07fe70b81f7e6752622.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/2025/03/ead542e4be76d07fe70b81f7e6752622.pdf",
+    "license": "小笠原村公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、小笠原村公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ogasawara-yosansho-r6/2b5f107a1810a7e66edddf3a73f9ea60.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/2020/01/2b5f107a1810a7e66edddf3a73f9ea60.pdf",
+    "license": "小笠原村公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、小笠原村公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ogasawara-yosansho-r5/146e355a3d4e9883d113c2a6a88621a3.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/2020/01/146e355a3d4e9883d113c2a6a88621a3.pdf",
+    "license": "小笠原村公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、小笠原村公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ogasawara-yosansho-r4/53532df726809f715df46c0ea98474cf.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/2020/01/53532df726809f715df46c0ea98474cf.pdf",
+    "license": "小笠原村公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、小笠原村公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ogasawara-yosansho-r3/25848e8c20774f2c7574861d68d0d05f.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/2020/01/25848e8c20774f2c7574861d68d0d05f.pdf",
+    "license": "小笠原村公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、小笠原村公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ogasawara-yosansho-r2/52ee7a02648c0cf5e23537dc075afb07.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/2020/01/52ee7a02648c0cf5e23537dc075afb07.pdf",
+    "license": "小笠原村公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、小笠原村公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/kisomura-yosansho-r8/R8.gian_23.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/gian-9.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、木祖村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kouzushima-yosansho-r4/20220401-yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20220401-yosansyo.pdf",
+    "license": "Copyright © 2023（神津島村公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは村サイトに見当たらない（2026-12-17 時点で確認）。",
+    "target": "file"
+  },
+  "/sources/kouzushima-yosansho-r3/20210413-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20210413-yosan.pdf",
+    "license": "Copyright © 2023（神津島村公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは村サイトに見当たらない（2026-12-17 時点で確認）。",
+    "target": "file"
   }
 };
