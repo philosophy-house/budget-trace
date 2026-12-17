@@ -62197,6 +62197,186 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (c) 2024 Biratori Town. All Rights Reserved.",
     "target": "file"
   },
+  "/sources/niikappu-yosan-kanbetsu-r8/sainyuusaisyutukannbetuuchwae2026.pdf": {
+    "mode": "origin",
+    "href": "https://www.niikappu.jp/gyose/zaise/documents/sainyuusaisyutukannbetuuchwae2026.pdf",
+    "license": "新冠町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象と なっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/niikappu-yosan-kanbetsu-r7/kanbetu7.pdf": {
+    "mode": "origin",
+    "href": "https://www.niikappu.jp/gyose/zaise/documents/kanbetu7.pdf",
+    "license": "新冠町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象と なっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/niikappu-yosan-kanbetsu-r6/R6ippannkaikeikannbetu.pdf": {
+    "mode": "origin",
+    "href": "https://www.niikappu.jp/gyose/zaise/documents/R6ippannkaikeikannbetu.pdf",
+    "license": "新冠町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象と なっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/niikappu-yosan-kanbetsu-r5/kannbetu5.pdf": {
+    "mode": "origin",
+    "href": "https://www.niikappu.jp/gyose/zaise/documents/kannbetu5.pdf",
+    "license": "新冠町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象と なっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/niikappu-yosan-kanbetsu-r4/kannbetu4.pdf": {
+    "mode": "origin",
+    "href": "https://www.niikappu.jp/gyose/zaise/documents/kannbetu4.pdf",
+    "license": "新冠町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象と なっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/niikappu-yosan-kanbetsu-r3/kannbetu3.pdf": {
+    "mode": "origin",
+    "href": "https://www.niikappu.jp/gyose/zaise/documents/kannbetu3.pdf",
+    "license": "新冠町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象と なっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/taiki-yosan-taiko-r8/R8taiko.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taiki.hokkaido.jp/choseijoho/gyozaisei/2/1165.html",
+    "license": "Copyright (c) 2025 Taiki Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/taiki-yosan-taiko-r7/R7taikou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taiki.hokkaido.jp/choseijoho/gyozaisei/2/1165.html",
+    "license": "Copyright (c) 2025 Taiki Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/taiki-yosan-taiko-r6/R6taikou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taiki.hokkaido.jp/choseijoho/gyozaisei/2/1165.html",
+    "license": "Copyright (c) 2025 Taiki Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/taiki-yosan-taiko-r5/R5taikou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/web/20250407191503/https://www.town.taiki.hokkaido.jp/choseijoho/gyozaisei/2/1165.html",
+    "license": "Copyright (c) 2025 Taiki Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/taiki-yosan-taiko-r4/R4taikou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/web/20250110093427/https://www.town.taiki.hokkaido.jp/soshiki/soumu/zaisei/yosan.html",
+    "license": "Copyright (c) 2025 Taiki Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/taiki-yosan-taiko-r3/R3tousyo.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/web/20240410012906/https://www.town.taiki.hokkaido.jp/soshiki/soumu/zaisei/yosan.html",
+    "license": "Copyright (c) 2025 Taiki Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/shikaoi-yosansho-r8/R8yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shikaoi.lg.jp/file/contents/3547/33075/R8yosan.pdf",
+    "license": "「鹿追町ホームページ」に掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、「鹿追町ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ホームページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/shikaoi-yosansho-r7/R7yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shikaoi.lg.jp/file/contents/3311/30411/R7yosan.pdf",
+    "license": "「鹿追町ホームページ」に掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、「鹿追町ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ホームページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/shikaoi-yosansho-r6/R6kakukaikeiyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shikaoi.lg.jp/file/contents/3033/27396/R6kakukaikeiyosan.pdf",
+    "license": "「鹿追町ホームページ」に掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、「鹿追町ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ホームページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/shikaoi-yosansho-r4/2022.3yosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shikaoi.lg.jp/file/contents/2484/21311/2022.3yosansyo.pdf",
+    "license": "「鹿追町ホームページ」に掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、「鹿追町ホームページ」全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ホームページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/ikeda-hokkaido-yosan-setsumei-r8/20260224144932.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-ikeda.lg.jp/files/00014300/00014398/20260224144932.pdf",
+    "license": "池田町公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、池田町の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/ikeda-hokkaido-yosan-setsumei-r7/20250304143513.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-ikeda.lg.jp/files/00011800/00011873/20250304143513.pdf",
+    "license": "池田町公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、池田町の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/ikeda-hokkaido-yosan-setsumei-r6/20240227154720.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-ikeda.lg.jp/files/00010800/00010851/20240227154720.pdf",
+    "license": "池田町公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、池田町の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/ikeda-hokkaido-yosan-setsumei-r4/令和4年度池田町予算説明資料.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-ikeda.lg.jp/files/00009000/00009005/%E4%BB%A4%E5%92%8C4%E5%B9%B4%E5%BA%A6%E6%B1%A0%E7%94%B0%E7%94%BA%E4%BA%88%E7%AE%97%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99.pdf",
+    "license": "池田町公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、池田町の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/ikeda-hokkaido-yosan-setsumei-r3/20210226084537.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-ikeda.lg.jp/files/00007900/00007945/20210226084537.pdf",
+    "license": "池田町公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、池田町の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/ikeda-hokkaido-yosan-setsumei-r2/令和2年度池田町予算説明資料.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-ikeda.lg.jp/files/00006800/00006863/%E4%BB%A4%E5%92%8C2%E5%B9%B4%E5%BA%A6%E6%B1%A0%E7%94%B0%E7%94%BA%E4%BA%88%E7%AE%97%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99.pdf",
+    "license": "池田町公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、池田町の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/ikeda-hokkaido-yosansho-r5/R5一般会計予算.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hokkaido-ikeda.lg.jp/files/00010200/00010236/R5%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97.pdf",
+    "license": "池田町公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、池田町の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r8/2026-04_web.pdf": {
+    "mode": "origin",
+    "href": "https://www.townhamanaka.jp/kouhou/2026/2026-0402-1552-55.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r7/_2025-04_web.pdf": {
+    "mode": "origin",
+    "href": "https://www.townhamanaka.jp/kouhou/2025/2025-0401-1613-55.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r6/_2024-04_web.pdf": {
+    "mode": "origin",
+    "href": "https://www.townhamanaka.jp/kouhou/2024/2024-0410-1405-55.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r5/_2023-04_web.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20231129221922/https://www.townhamanaka.jp/kouhou/2023/2023-0327-1827-55.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r4/2022-04_web.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20231205052355/https://www.townhamanaka.jp/kouhou/2022/2022-0328-0857-34.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r3/2021-04_web.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20221127015509/https://www.townhamanaka.jp/kouhou/kouhou2021/2021-0323-kouhou4gatsugou.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r2/2020-04_web.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20221127010554/https://www.townhamanaka.jp/kouhou/kouhou2020/2020-0323-kouhou2020-04.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
   "/sources/mamurogawa-yosan-gaiyo-r8/R8yosangaiyo.pdf": {
     "mode": "origin",
     "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/R8yosangaiyo.pdf",
