@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1323,
+  "budgetCount": 1326,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8563,
-  "fileCount": 11296,
+  "sourceCount": 8571,
+  "fileCount": 11304,
   "archivedCount": 6524,
   "licenseOpen": 164,
-  "licensePermission": 8302,
+  "licensePermission": 8310,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -6491,6 +6491,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（4年度）"
     },
     {
+      "name": "小値賀町",
+      "code": "423831",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
       "name": "嘉島町",
       "code": "434426",
       "years": 4,
@@ -6933,6 +6939,12 @@ export const ROADMAP_PROGRESS = {
       "code": "464686",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "宇検村",
+      "code": "465241",
+      "years": 3,
+      "range": "R3〜R5（3年度）"
     },
     {
       "name": "石垣市",

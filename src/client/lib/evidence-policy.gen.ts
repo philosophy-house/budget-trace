@@ -63613,6 +63613,54 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "©2025 Kuma Village",
     "target": "file"
   },
+  "/sources/ojika-yosansho-r8/R8_ippannkaikei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ojika.lg.jp/material/files/group/2/R8_ippannkaikei.pdf",
+    "license": "Copyright (C)2025 ojika town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ojika-yosansho-r7/r07_ippankaikei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ojika.lg.jp/material/files/group/2/r07_ippankaikei.pdf",
+    "license": "Copyright (C)2025 ojika town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ojika-yosansho-r6/r06_ippankaikei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ojika.lg.jp/material/files/group/2/r06_ippankaikei.pdf",
+    "license": "Copyright (C)2025 ojika town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ojika-yosansho-r5/r05_ippankaikei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ojika.lg.jp/material/files/group/2/r05_ippankaikei.pdf",
+    "license": "Copyright (C)2025 ojika town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/yonaguni-yosansho-r3/01_ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yonaguni.okinawa.jp/docs/2021042800012/file_contents/01_ippann.pdf",
+    "license": "Copyright © 2018 town yonaguni All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/uken-yosan-r5/r5yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.uken.net/zaisei/muranogaiyo/yosan/yosan-kessan/documents/r5yosan.pdf",
+    "license": "宇検村公式ホームページに掲載された写真等についての著作権は宇検村及び写真等の提供者にあります。本サイトに掲載された内容については、法律で認められた範囲を除いて宇検村及び写真等の提供者に無断で利用することはできません。",
+    "target": "file"
+  },
+  "/sources/uken-yosan-r4/r4yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.uken.net/zaisei/muranogaiyo/yosan/yosan-kessan/documents/r4yosan.pdf",
+    "license": "宇検村公式ホームページに掲載された写真等についての著作権は宇検村及び写真等の提供者にあります。本サイトに掲載された内容については、法律で認められた範囲を除いて宇検村及び写真等の提供者に無断で利用することはできません。",
+    "target": "file"
+  },
+  "/sources/uken-yosan-r3/r3yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.uken.net/zaisei/muranogaiyo/yosan/yosan-kessan/documents/r3yosan.pdf",
+    "license": "宇検村公式ホームページに掲載された写真等についての著作権は宇検村及び写真等の提供者にあります。本サイトに掲載された内容については、法律で認められた範囲を除いて宇検村及び写真等の提供者に無断で利用することはできません。",
+    "target": "file"
+  },
   "/sources/asahi-yamagata-yosan-gaiyou-r8/R8yosangaiyou2.pdf": {
     "mode": "origin",
     "href": "https://www.town.asahi.yamagata.jp/material/files/group/2/R8yosangaiyou2.pdf",
