@@ -9880,4 +9880,100 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
   },
   // ---- 第202巡ここまで ----
+  // ---- 第210巡（§13-228）----
+  {
+    // 伊根町（264636）R5・R4。R8〜R6 は予算書の総括で収録済み。R5・R4 の予算書は発行元から消えて WARP（2023-05）にだけあり、
+    //   ToUnicode が欠けて文字化けしている。decodeGarble で総括の3ページは正しく復号できるが、revenueSpread（見開き）と併用すると
+    //   見開きの分岐が各ページを読み直すときに復号を掛けず「見開きの行数が合いません（款名 0 行 / 金額 0 行）」で throw する。
+    code: "264636", name: "伊根町", dataset: "budget", fiscalYears: ["R5", "R4"],
+    categories: ["parser-unsupported"],
+    reason: "原典は文字の対応表が欠けた PDF で、見開きの表を読む処理と文字化けを戻す処理を一緒に使えず、いまの読み取り処理では款の行を取り出せない。",
+    url: "https://warp.ndl.go.jp/20230512/20230511131531/https://www.town.ine.kyoto.jp/chosei/gyozaisei/1/635.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
+  },
+  {
+    // 伊根町（264636）R3。予算書（WARP の 2021ippanntousyo.pdf・182 頁）の総括（p.14 以降）は画像でテキスト層が無い。
+    //   同じ年度の概要 PDF には款別の表があるが、歳入合計の前年度が誤植（3,088,000。款の和は 3,032,000）で、折り返した款名・交付税の内訳行の扱いも要る。
+    code: "264636", name: "伊根町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["scanned-image"],
+    reason: "この年度の当初予算書は、款別の総括の表が画像で、機械で読める文字が入っていない。",
+    url: "https://warp.ndl.go.jp/20230512/20230511131531/https://www.town.ine.kyoto.jp/chosei/gyozaisei/1/635.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
+  },
+  {
+    // 伊根町（264636）R2。旧サイトの財政状況のページ（chosei/zaisei/1446164106583.html）は WARP の 2020-05・2021-05・2022-05・2022-11 のどの版にも
+    //   当初予算書が無い（R2 は予算編成方針だけ）。2022-12 のサイト改装後の「予算」のページは R3 から。
+    code: "264636", name: "伊根町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算書が町のウェブサイトに掲載されていない（過去の写しにも無い）。",
+    url: "https://www.town.ine.kyoto.jp/chosei/gyozaisei/1/635.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
+  },
+  {
+    // 池田町（福井県・183822）。財政のページ（/gyousei/gyousei/1924/）は決算概要・財政状況公表・当初予算概要・経営比較分析表だけ。
+    //   当初予算概要（p002251・R1〜R8）は広報いけだ4月号の見開きで、会計別の総額（万円）と前年度比（％）だけ（R4・R8 は画像）。予算書は無い。
+    code: "183822", name: "池田町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書が町のウェブサイトに無い。当初予算の概要は会計ごとの総額（万円）と前年度比の％だけで、款別の表が無い。",
+    url: "https://www.town.ikeda.fukui.jp/gyousei/gyousei/1924/p002251.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
+  },
+  {
+    // 西ノ島町（325261）。財政のページ（/profile/79）は財政状況資料集と交付金の事業評価だけ。広報にしのしま4月号「令和N年度予算」（R8〜R2）は
+    //   歳入・歳出とも性質別の円グラフ（万円）で、前年度は会計ごとの総額だけ（R8・R7・R6・R2 を実見）。
+    code: "325261", name: "西ノ島町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が町のウェブサイトに無い。広報紙の予算の記事は性質別の円グラフ（万円）で、款別の表が無い。",
+    url: "https://www.town.nishinoshima.shimane.jp/profile/79",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
+  },
+  {
+    // 海士町（325252）。現行サイトの財政は財政状況資料集・地方創生推進交付金・地方創生関連交付金の3ページだけ（添付ファイル置き場 2,956件にも予算なし）。
+    //   旧サイト「財政・給与」（WARP 2012・2016・2020・2025）にも予算のリンクが無い。広報海士5月号「町の予算」（R8 で実見）は画像で、歳出は性質別だけ、
+    //   歳入は一部の款を「その他」にまとめ、前年度は増減率だけ。
+    code: "325252", name: "海士町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が町のウェブサイトに無い。広報紙の当初予算の記事は画像で、歳出は性質別だけ、歳入は一部の款を「その他」にまとめており、款ごとの前年度の額も無い。",
+    url: "https://www.town.ama.shimane.jp/chousei/zaisei/zaiseishiryousyuu",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
+  },
+  {
+    // 古座川町（304247）。財政・予算のページ（homepage/sub006.html）の「当初予算案 概要」は1枚で会計別の総額と前年度比だけ（ファイル名固定で毎年上書き）。
+    //   広報こざがわ4月号・議会だより（3月定例会号）の当初予算の円グラフは性質別・万円・当年度だけで、スキャン画像。
+    code: "304247", name: "古座川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch", "scanned-image"],
+    reason: "予算書・款別の予算資料が町のウェブサイトに無い。当初予算の概要は会計ごとの総額と前年度比だけで、広報紙・議会だよりの円グラフは性質別（人件費・物件費など）の当年度の金額（万円）を紙からスキャンした画像。",
+    url: "https://www.town.kozagawa.lg.jp/homepage/sub006.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
+  },
+  {
+    // 上関町（353418）。予算書・予算の概要がサイトに無い（WordPress の固定ページ28件・投稿382件を全件確認）。財政情報の開示は決算だけ。
+    //   広報かみのせき4月号 p.3「■一般会計予算」（R2〜R8）は款別で千円・Σ差0 だが、列は予算額・構成比・増減率（％）だけで前年度の額が無い（渋谷 R4 以前と同じ型）。
+    code: "353418", name: "上関町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が町のウェブサイトに無い。広報紙の一般会計予算の表は款ごとの当年度の額・構成比・増減率だけで、前年度の額の列が無い。",
+    url: "https://www.town.kaminoseki.lg.jp/広報かみのせき.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
+  },
+  {
+    // 佐那河内村（363219）。財政のページ（/category/gyosei/zaisei/）は財政状況資料集・財務書類・社会保障財源化分の経費だけ。議会サイトにも予算議案の添付なし。
+    //   広報さなごうち4月号（R8 p.22〜23 ほか）の歳出は円グラフで、範囲は普通会計（一般会計＋宅地造成事業特別会計）・万円・前年度は総額だけ。
+    //   6月号・12月号の財政事情の款別表は予算現額（繰越を含む）・万円。
+    code: "363219", name: "佐那河内村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の当初予算の記事は一般会計と特別会計を合わせた普通会計の円グラフ（万円）で、款ごとの前年度の額も無い。",
+    url: "https://www.vill.sanagochi.lg.jp/category/gyosei/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
+  },
+  {
+    // 田野町（393037）R8〜R5。R4〜R2 は旧サイトの予算書の総括（WARP）で収録済み。2025-03 の改装後の現行サイトは分類「予算」「財政」「決算」が
+    //   「現在、掲載情報はありません。」で、旧サイトの総務課一覧（WARP 2021-06〜2025-03 の6時点）にも R5 以降の予算のページが無い。
+    //   広報たの（R8 438号 p.6〜7・R7 426号 p.12〜13・R6 414号 p.10〜11・R5 402号 p.4〜5）の円グラフはテキスト層が無く、万円・当年度だけで、款をまとめている。
+    code: "393037", name: "田野町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書・予算の概要が町のウェブサイトに無い。広報紙の当初予算の円グラフは当年度の金額（万円）だけで、一部の款をまとめている。",
+    url: "https://tanocho.jp/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
+  },
+  // ---- 第210巡ここまで ----
 ];

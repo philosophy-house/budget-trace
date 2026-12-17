@@ -1,0 +1,12 @@
+{
+  "sourceId": "tano-yosansho-r4",
+  "files": [
+    {
+      "filename": "ippan.pdf",
+      "sha256": "c3f605dd5141d59c20ea4d415f9c5781d7038612b3c10cb4172763f06c39f517",
+      "bytes": 1734072,
+      "fetchedAt": "2026-12-17T14:37:55.258Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20230308/20230307213210/https://tanocho.jp/cms/wp-content/uploads/2022/06/ippan.pdf"
+    }
+  ]
+}

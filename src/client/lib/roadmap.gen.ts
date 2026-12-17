@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1316,
+  "budgetCount": 1320,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8528,
-  "fileCount": 11261,
-  "archivedCount": 6524,
+  "sourceCount": 8548,
+  "fileCount": 11281,
+  "archivedCount": 6532,
   "licenseOpen": 164,
-  "licensePermission": 8267,
+  "licensePermission": 8287,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2981,6 +2981,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "南山城村",
+      "code": "263672",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "京丹波町",
       "code": "264075",
       "years": 7,
@@ -3349,6 +3355,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "日南町",
       "code": "314013",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "江府町",
+      "code": "314030",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -6725,6 +6737,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "伊根町",
+      "code": "264636",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "枚方市",
       "code": "272108",
       "years": 3,
@@ -6843,6 +6861,12 @@ export const ROADMAP_PROGRESS = {
       "code": "392103",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "田野町",
+      "code": "393037",
+      "years": 3,
+      "range": "R2〜R4（3年度）"
     },
     {
       "name": "芸西村",

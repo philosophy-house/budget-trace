@@ -1,0 +1,12 @@
+{
+  "sourceId": "kofu-tottori-yosansho-r5",
+  "files": [
+    {
+      "filename": "01dang-chu-yu-suan-shu.pdf",
+      "sha256": "acbd9aaab9e6cd8ab0e53cc0175e2b890e5dc79fd1c4f615bb66626fc664f836",
+      "bytes": 684730,
+      "fetchedAt": "2026-12-17T14:35:09.724Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20230308/20230307101555/https://www.town-kofu.jp/user/filer_public/ed/07/ed07561b-95cb-4cfb-b7e7-f80e2f050e9f/01dang-chu-yu-suan-shu.pdf"
+    }
+  ]
+}

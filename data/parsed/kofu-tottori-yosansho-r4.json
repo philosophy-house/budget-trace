@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "kofu-tottori-yosansho-r4",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T14:36:04.828Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R4",
+  "account": "一般会計",
+  "revenueTotal": 4020000,
+  "expenditureTotal": 4020000,
+  "prevRevenueTotal": 3683000,
+  "prevExpenditureTotal": 3683000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "町税",
+      "amount": 706629,
+      "prevAmount": 697246,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方譲与税",
+      "amount": 40280,
+      "prevAmount": 38245,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "利子割交付金",
+      "amount": 220,
+      "prevAmount": 261,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "配当割交付金",
+      "amount": 1425,
+      "prevAmount": 949,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 25,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1386,
+      "prevAmount": 942,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 30,
+      "kanName": "地方消費税交付金",
+      "amount": 60880,
+      "prevAmount": 65174,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 35,
+      "kanName": "自動車取得税交付金",
+      "amount": 2559,
+      "prevAmount": 2194,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 40,
+      "kanName": "国有提供施設等所在町助成交付金",
+      "amount": 730,
+      "prevAmount": 730,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 42,
+      "kanName": "法人事業税交付金",
+      "amount": 5224,
+      "prevAmount": 5442,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 45,
+      "kanName": "地方特例交付金",
+      "amount": 301,
+      "prevAmount": 301,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 50,
+      "kanName": "地方交付税",
+      "amount": 1545000,
+      "prevAmount": 1322904,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 60,
+      "kanName": "分担金及び負担金",
+      "amount": 8221,
+      "prevAmount": 45083,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 65,
+      "kanName": "使用料及び手数料",
+      "amount": 19561,
+      "prevAmount": 19689,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 70,
+      "kanName": "国庫支出金",
+      "amount": 288871,
+      "prevAmount": 241075,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 75,
+      "kanName": "県支出金",
+      "amount": 438420,
+      "prevAmount": 399744,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 80,
+      "kanName": "財産収入",
+      "amount": 16479,
+      "prevAmount": 12563,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 85,
+      "kanName": "寄附金",
+      "amount": 300000,
+      "prevAmount": 100000,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 90,
+      "kanName": "繰入金",
+      "amount": 213874,
+      "prevAmount": 261463,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 95,
+      "kanName": "繰越金",
+      "amount": 30000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 100,
+      "kanName": "諸収入",
+      "amount": 52540,
+      "prevAmount": 55895,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 105,
+      "kanName": "町債",
+      "amount": 287400,
+      "prevAmount": 383100,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "議会費",
+      "amount": 58261,
+      "prevAmount": 63456,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "総務費",
+      "amount": 978944,
+      "prevAmount": 675853,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 15,
+      "kanName": "民生費",
+      "amount": 770405,
+      "prevAmount": 838642,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 20,
+      "kanName": "衛生費",
+      "amount": 296823,
+      "prevAmount": 320938,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 25,
+      "kanName": "労働費",
+      "amount": 10,
+      "prevAmount": 10,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 30,
+      "kanName": "農林水産業費",
+      "amount": 500275,
+      "prevAmount": 465931,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 35,
+      "kanName": "商工費",
+      "amount": 64353,
+      "prevAmount": 58949,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 40,
+      "kanName": "土木費",
+      "amount": 438382,
+      "prevAmount": 316266,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 45,
+      "kanName": "消防費",
+      "amount": 121394,
+      "prevAmount": 81044,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 50,
+      "kanName": "教育費",
+      "amount": 344436,
+      "prevAmount": 355357,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 60,
+      "kanName": "公債費",
+      "amount": 411911,
+      "prevAmount": 396380,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 65,
+      "kanName": "諸支出金",
+      "amount": 25349,
+      "prevAmount": 100310,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 90,
+      "kanName": "予備費",
+      "amount": 9457,
+      "prevAmount": 9864,
+      "locator": {
+        "file": "wan-quan-ti-dang-chu-yu-suan.pdf",
+        "page": 11
+      }
+    }
+  ]
+}

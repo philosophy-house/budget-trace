@@ -468,4 +468,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "芸西村", license: "Copyright (C) Geisei Village All Rights Reserved." },
   //   日南町（鳥取）は「著作権について」が米子市と同じ文面の型で、使用は担当課への連絡を求めるだけで許諾の述語が無い（open・要許可どちらの語彙にも当たらない）
   { who: "日南町", license: "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。" },
+  // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
+  //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
+  { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
 ];

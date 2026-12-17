@@ -5684,6 +5684,24 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kiyokawa-tousho-yosan-gaiyo-${fy}`, muniCode: "144029", muniName: "清川村", prefName: "神奈川県", isPref: false,
     })),
     // ---- 第202巡ここまで ----
+    // 第210巡（§13-228）。一般会計当初予算書の総括。
+    // 伊根町は R8〜R6（R5・R4 は WARP の写しが文字化けで revenueSpread と復号の併用がパーサ待ち、R3 は総括が画像、R2 は掲載なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `ine-yosansho-${fy}`, muniCode: "264636", muniName: "伊根町", prefName: "京都府", isPref: false,
+    })),
+    // 江府町は R8〜R2（R7〜R4 は WARP の写し）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kofu-tottori-yosansho-${fy}`, muniCode: "314030", muniName: "江府町", prefName: "鳥取県", isPref: false,
+    })),
+    // 南山城村は R8〜R2（R4 は Wayback の写し。R5 は骨格予算）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `minamiyamashiro-yosansho-${fy}`, muniCode: "263672", muniName: "南山城村", prefName: "京都府", isPref: false,
+    })),
+    // 田野町は R4〜R2（旧サイトの予算書・WARP の写し。R8〜R5 は掲載なし ⇒ unrecordable.ts）。
+    ...(["r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tano-yosansho-${fy}`, muniCode: "393037", muniName: "田野町", prefName: "高知県", isPref: false,
+    })),
+    // ---- 第210巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
