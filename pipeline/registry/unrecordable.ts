@@ -9901,7 +9901,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 竹富町（473812）。財政課のページとサイトマップ・Wayback の URL 一覧に予算の資料が無い。広報たけとみちょう（R4・R5 の4月号）は歳入を「地方譲与税等」「その他」にまとめた円グラフで前年度は総額だけ、議会だより（R8 は第54号）は会計ごとの総額だけ。
     code: "473812", name: "竹富町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の予算の記事は款をまとめた円グラフで前年度は総額だけ、議会だよりは会計ごとの総額だけ。",
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。中身を確かめた広報紙の予算の記事（令和4年度・令和5年度）は款をまとめた円グラフで前年度は総額だけ、議会だより（令和8年度）は会計ごとの総額だけ。",
     url: "https://www.town.taketomi.lg.jp/soshiki/zaisei/",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
   },
@@ -9925,7 +9925,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 日之影町（454427）。財政のページ（/categories/chousei/zaisei/）に予算が無く、Wayback の URL 一覧にも予算の資料が無い。広報ひのかげ4月号は画像だけの性質別の円グラフ、議会だよりはスキャンで総額だけ、会議録の提案理由は款ごとの当年度額と前年度比の％だけ。
     code: "454427", name: "日之影町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙は性質別の円グラフ、議会だよりは総額だけで、款別の前年度の額が無い。",
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。中身を確かめた広報紙（令和8年度）は性質別の円グラフ、議会だより（令和8年度）は総額だけで、款別の前年度の額が無い。",
     url: "https://www.town.hinokage.lg.jp/categories/chousei/zaisei/",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
   },
@@ -9933,7 +9933,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 五ケ瀬町（454435）。予算の資料は「予算の概要」ページ（/kakuka/soumu/zaimu/1808.html）の概要版1枚だけで、政策テーマ4区分の億円の金額と総額だけ（款別も前年度比較も無い）。ページは年度ごとに差し替え式で R7 以前は残っていない。予算書・議案は議会・財政のページに無い。
     code: "454435", name: "五ケ瀬町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["format-mismatch", "no-material"],
-    reason: "予算書がウェブに無い。予算の概要は令和8年度の1年分だけがあり、政策テーマ別の金額だけで、款別の額も前年度との比較も無い。令和7年度以前の概要はウェブに残っていない。",
+    reason: "予算書がウェブに無い。予算の概要は令和8年度の1年分だけがあり、政策テーマ別の金額だけで、款別の額も前年度との比較も無い。令和7年度以前の概要は、公開で見られる写しが見つからなかった。",
     url: "https://www.town.gokase.miyazaki.jp/kakuka/soumu/zaimu/1808.html",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
   },
@@ -9958,7 +9958,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   財政事情の公表の5月号（Wayback に R4・R6・R7）は、歳入は当初3年分の款別の比較表があるが、歳出は当年度の款・項の額だけで前年度の列が無い（前年比較は性質別だけ）。
     code: "435066", name: "湯前町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。財政事情の公表の当初予算の状況は、歳出の款別の表が当年度の額だけで、前年度の額が無い。",
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。中身を確かめた財政事情の公表の当初予算の状況（令和4年度・令和6年度・令和7年度）は、歳出の款別の表が当年度の額だけで、前年度の額が無い。",
     url: "https://www.town.yunomae.lg.jp/list00402.html",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
   },
