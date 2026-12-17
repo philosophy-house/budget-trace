@@ -8867,6 +8867,80 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
   },
   // ---- 第194巡ここまで ----
+  // ---- 第204巡（§13-222）----
+  {
+    // 阿武町（355020）R8〜R5。「当初予算の概要」の款別表（歳入・歳出（目的別））が画像で貼り込まれ、表のページの文字はページ番号だけ。予算書はウェブに無く、広報あぶ4月号は構成比の円グラフだけ。
+    code: "355020", name: "阿武町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5"],
+    categories: ["scanned-image"],
+    reason: "当初予算の概要の款別の表が画像で、機械可読な文字が入っていない。予算書はウェブに掲載されていない。",
+    url: "https://www.town.abu.lg.jp/guide/zaiseinituite/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
+  },
+  {
+    // 直島町（373648）。予算書・予算の概要がウェブに無い（現行サイトのサイトマップ・WARP の旧サイトの「財政」）。財政事情書は［当初予算額・予算現額・収入済額］で前年度の列が無く（予算現額を前年度と読むと Σ差0 で通るので使わない）、R7・R8 の版は未掲載。広報の歳出は性質別、議会だよりの款別は構成比だけ。
+    code: "373648", name: "直島町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。款別の当初予算額が載る財政事情書には前年度の額の列が無く、広報紙・議会だよりにも款別の前年度の額が無い。",
+    url: "https://www.town.naoshima.lg.jp/torikumi/torikumi/zaiseijijyou.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
+  },
+  {
+    // 本山町（393410）。財政のページは健全化判断比率・財政状況資料集・財務書類・発注見通しだけ。広報もとやま第276号 p.2「※各会計予算書については、役場にて閲覧できます。」。広報の予算特集は歳入が独自の区分、歳出は性質別、款別は1人あたりの円だけで、前年度の列が無い。
+    code: "393410", name: "本山町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない（予算書は役場で閲覧）。広報紙の予算特集は款別の金額と前年度の額の列が無い。",
+    url: "https://www.town.motoyama.kochi.jp/gyoseijoho/gyozaisei/zaisei_yosan_kessan/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
+  },
+  {
+    // 梼原町（394050）。予算・財政のページは財政状況資料集だけで、旧ドメインの Wayback にも予算の資料が無い。広報ゆすはら4月号 p.2 の円グラフ（千円・全款）は当年度だけで前年度の列が無く、R5〜R2 の号はテキスト層が無い。
+    code: "394050", name: "梼原町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の円グラフは当年度の額だけで、前年度の額が無い。",
+    url: "https://www.town.yusuhara.lg.jp/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
+  },
+  {
+    // 大豊町（393444）。現行サイトの記事 hdnKey 1〜1500 に予算の記事が0件。議会だより「秀峰」の当初予算の表は会計別の総額だけで、2023年以降の号はテキスト層が無い。
+    code: "393444", name: "大豊町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。議会だよりの予算記事は会計ごとの総額だけで、款ごとの額が無い。",
+    url: "https://www.town.otoyo.kochi.jp/koho/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
+  },
+  {
+    // 奈半利町（393029）。町政情報・財政のページ（hdnKey=1088）と詳細ページ 761件に予算の資料が無い。広報「なはり」の議会だよりの当初予算記事は、歳出の一部の款を「その他」にまとめ、款別の前年度の額が無く、歳入は構成比だけ。
+    code: "393029", name: "奈半利町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。議会だよりの当初予算の記事は一部の款を「その他」にまとめており、款別の前年度の額も無い。",
+    url: "https://www.town.nahari.kochi.jp/life/dtl.php?hdnKey=1088",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
+  },
+  {
+    // 赤村（406091）。財政のページ（/government/finance.html）は決算の財務書類と財政状況資料集だけ。Wayback（4,166件）にも予算の資料は無い。広報あか4月号の予算特集は画像だけのページめくり版で、款別の前年度の額が無い。議会だよりは総額と前年度比だけ。
+    code: "406091", name: "赤村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の予算特集は画像だけで款別の前年度の額が無く、議会だよりは総額だけ。",
+    url: "https://www.akamura.net/government/finance.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
+  },
+  {
+    // 山江村（435121）。予算・決算のカテゴリ（list00224）は記事0件（Wayback 2024-06 でも0件）。広報やまえ5月号の予算特集は当年度だけの万円の円グラフで、歳入は8群にまとめ、前年度は会計別の総額だけ。R2・R3 の歳出款の千円表も当年度だけで「災害復旧費・予備費」を1行にまとめている。
+    code: "435121", name: "山江村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の予算特集は当年度だけの万円単位の円グラフで、款別の前年度の額が無い。",
+    url: "https://www.vill.yamae.lg.jp/list00224.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
+  },
+  {
+    // 球磨村（435139）R6〜R2。予算・決算のページ（list00235）の予算書は R8・R7 だけで、旧サイトの財政カテゴリ（Wayback 2025-02）にも予算書が無い。
+    code: "435139", name: "球磨村", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書は村のウェブサイトに掲載されていない。",
+    url: "https://www.kumamura.com/list00235.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
+  },
+  // ---- 第204巡ここまで ----
   // ---- 第189巡（2026-12-11・docs/data-sources.md §13-207） ----
   {
     // 舟形町（山形・063631）。財政のページは健全化判断比率・財政状況説明書・財政状況資料集・財務4表・地方消費税交付金の充当事業だけで、予算のページが無い。

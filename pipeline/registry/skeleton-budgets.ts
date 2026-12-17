@@ -762,4 +762,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "235628", name: "東栄町", fy: "H31", evidence: "町の「令和2年度当初予算の概要」（/secure/1794/R2yosanngaiyou.pdf・WARP 20200816 の写し）「（２）投資的経費は、前年度が骨格予算で編成したことにより対前年比122.0％（259,926千円）増」（2026-12-17 に pdftotext で照合）。東栄町は未収録（概要が決算統計の区分・unrecordable.ts）", ref: "docs/data-sources.md §13-221" },
   // 第202巡（2026-12-17・docs/data-sources.md §13-220）。清川村の R1 は未収録（R2 から収録）
   { code: "144029", name: "清川村", fy: "R1", evidence: "村「令和２年度当初予算（案）の概要」（記者発表資料）物理 p.23（歳入）・p.25（歳出）（印字は 21・23）の前年度の列見出し「令和元年度」の下の2列「当初予算額（骨格予算）」「６月補正後 予算額（肉付け後）」（レイアウトのため語順は pdftotext の出力と前後する）（2026-12-17 に pdftotext で照合）", ref: "docs/data-sources.md §13-220" },
+  // 第204巡（2026-12-17・docs/data-sources.md §13-222）
+  { code: "435139", name: "球磨村", fy: "R6", evidence: "広報くまむら 2024年6月号（WARP 20240608 の /gyousei/wp-content/uploads/2024/05/a1dfb7d4a80207ca51788dbd618c2cf6-1.pdf）物理 p.7「令和６年度の当初予算は、村長選挙の年であり骨格予算であったため、５月の議会臨時会で補正し肉付けを行いました。」（2026-12-17 に pdftotext で照合）。R6 は未収録（予算書がウェブに無い・unrecordable.ts）。R7 の前年度列はこの骨格の当初額（prevNote）", ref: "docs/data-sources.md §13-222" },
 ];
