@@ -3,7 +3,7 @@
   "sourceId": "oketo-yosan-ippan-r7",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-17T14:32:24.415Z",
+  "parsedAt": "2026-12-17T14:42:22.388Z",
   "unit": "thousandYen",
   "fiscalYear": "R7",
   "account": "一般会計",
@@ -12,7 +12,7 @@
   "prevRevenueTotal": 4511000,
   "prevExpenditureTotal": 4511000,
   "prevBasis": "当初",
-  "prevNote": "前年度（令和6年度）の当初予算は、町長の改選期のため骨格予算として編成されています（町の「令和6年度予算」のページ）。前年度額はその骨格予算の当初額で、その後の補正を含みません。",
+  "prevNote": "前年度（令和6年度）の当初予算は、改選期のため骨格予算として編成されています（町の「令和6年度予算」のページ）。前年度額はその骨格予算の当初額で、その後の補正を含みません。",
   "facts": [
     {
       "side": "revenue",
