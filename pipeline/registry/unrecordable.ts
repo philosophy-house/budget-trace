@@ -9317,5 +9317,24 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.shimane-kawamoto.lg.jp/gyosei/town_administration/public_documents/soumuzaiseikasiryou/matino_yosan/",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-221",
   },
+  {
+    // 小谷村（204862）。財政状況のページ（/gyoseijoho/gyozaisei/2/1359.html）は財務四表・財政状況資料集・固定資産台帳・地方消費税交付金の充当表だけで、予算書・予算概要が無い（サイトマップの全ページのタイトルで確認）。
+    //   議会だより4月号（118〜142号）の款別は円グラフ（万円）か、R7 の歳出だけの表（増減は％だけ・歳入と合計行が無い）で、款別の前年度の額が無い。
+    code: "204862", name: "小谷村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。議会だよりの当初予算の記事は円グラフや歳出だけの表で、款ごとの前年度の額が無い。",
+    url: "https://www.vill.otari.nagano.jp/gyoseijoho/gyozaisei/2/1359.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-221",
+  },
+  {
+    // 東栄町（235628）。款別＋前年度の表は「当初予算の概要」の歳入内訳・目的別歳出だけで、どの年度も「（注）上記の内訳は、決算統計に基づく区分であり、予算書の数値とは異なるところがあります。」。
+    //   R6・R7 は総務費と農林水産業費が予算書の款の額と 724 千円ずつ逆向きにずれ、Σ は差0 のまま通る（八頭町と同じ型）。予算書・予算説明書は全年度スキャン画像。R5・R4 は概要もスキャン。
+    //   ⚠ 発行元のサイト（Imperva Incapsula）は自動取得を拒む（偵察は Wayback・WARP の写しで確認。回避はしていない）。
+    code: "235628", name: "東栄町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "scanned-image"],
+    reason: "町が公表する当初予算の概要の款別の表は、資料自身の注記で「決算統計に基づく区分であり、予算書の数値とは異なるところがあります」とされ、実際に一部の款の額が予算書と異なる。予算書はスキャン画像で文字のデータが無い。",
+    url: "https://www.town.toei.aichi.jp/1524.htm",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-221",
+  },
   // ---- 第203巡ここまで ----
 ];
