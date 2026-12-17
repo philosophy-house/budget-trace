@@ -64086,5 +64086,119 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20201204/20201204003828/https://www.town.nakatosa.lg.jp/download/?t=LD&id=1311&fid=8886",
     "license": "当ウェブサイトに掲載されている記事、画像等、全ての情報の権利は中土佐町が所有しております。記事、画像等、全ての情報の無断転載等を禁じます。",
     "target": "file"
+  },
+  "/sources/bifuka-yosan-r8/nuv41p000000kds0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.bifuka.hokkaido.jp/cms/section/soumu/nuv41p000000kdma.html",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として美深町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "page"
+  },
+  "/sources/bifuka-yosan-r7/nuv41p000000g9jy.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.bifuka.hokkaido.jp/cms/section/soumu/nuv41p000000g9e8.html",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として美深町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "page"
+  },
+  "/sources/bifuka-yosan-r6/nuv41p000000d7g1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.bifuka.hokkaido.jp/cms/section/soumu/nuv41p000000d7ab.html",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として美深町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "page"
+  },
+  "/sources/bifuka-yosan-r5/nuv41p0000008zj2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.bifuka.hokkaido.jp/cms/section/soumu/nuv41p0000008zel.html",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として美深町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "page"
+  },
+  "/sources/bifuka-yosan-r4/nuv41p0000004mxo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.bifuka.hokkaido.jp/cms/section/soumu/nuv41p0000004mth.html",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として美深町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "page"
+  },
+  "/sources/bifuka-yosan-r3/nuv41p0000001m95.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.bifuka.hokkaido.jp/cms/section/soumu/nuv41p0000001lim.html",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として美深町に帰属します。（一部の画像等の著作権は、原著作者が所有しています）。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "page"
+  },
+  "/sources/shiriuchi-tousho-yosan-hikaku-r8/R8当初予算比較.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiriuchi.hokkaido.jp/chosei/zaisei/zaiseijokyo/reiwa2nen.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、知内町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/shiriuchi-tousho-yosan-hikaku-r7/R7当初予算比較.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiriuchi.hokkaido.jp/chosei/zaisei/zaiseijokyo/reiwa2nen.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、知内町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/shiriuchi-tousho-yosan-hikaku-r6/20240409115301.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiriuchi.hokkaido.jp/chosei/zaisei/zaiseijokyo/reiwa2nen.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、知内町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/shiriuchi-tousho-yosan-hikaku-r5/20230412164931.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiriuchi.hokkaido.jp/chosei/zaisei/zaiseijokyo/reiwa2nen.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、知内町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/shiriuchi-tousho-yosan-hikaku-r4/20220425143811.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiriuchi.hokkaido.jp/chosei/zaisei/zaiseijokyo/reiwa2nen.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、知内町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/shiriuchi-tousho-yosan-hikaku-r3/20210416145126.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiriuchi.hokkaido.jp/chosei/zaisei/zaiseijokyo/reiwa2nen.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、知内町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/shiriuchi-tousho-yosan-hikaku-r2/20200330165835.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20201006/20201006160536/https://www.town.shiriuchi.hokkaido.jp/chosei/zaisei/zaiseijokyo/reiwa2nen.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、知内町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kikonai-yosansho-r8/議案第１号.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/R8/2rinji.html",
+    "license": "木古内町公式ホームページに掲載されている写真やイラストをはじめとする情報は、著作権の対象となります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/kikonai-yosansho-r7/議案第1号.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/R7/1teirei.html",
+    "license": "木古内町公式ホームページに掲載されている写真やイラストをはじめとする情報は、著作権の対象となります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/kikonai-yosansho-r6/議案1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/R6/1teirei.html",
+    "license": "木古内町公式ホームページに掲載されている写真やイラストをはじめとする情報は、著作権の対象となります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/kikonai-yosansho-r4/05議案1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/R4/dai1teirei.html",
+    "license": "木古内町公式ホームページに掲載されている写真やイラストをはじめとする情報は、著作権の対象となります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/kikonai-yosansho-r3/r3.1gian1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/r3/1teirei.html",
+    "license": "木古内町公式ホームページに掲載されている写真やイラストをはじめとする情報は、著作権の対象となります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/kikonai-yosansho-r2/r2.1gian1yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/R2/teirei2-1.html",
+    "license": "木古内町公式ホームページに掲載されている写真やイラストをはじめとする情報は、著作権の対象となります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することは法律で禁止されています。",
+    "target": "page"
   }
 };

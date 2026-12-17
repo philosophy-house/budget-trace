@@ -757,6 +757,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "363014": "katsuura-tokushima", // ⚠ 千葉県勝浦市 122181 が "katsuura"・那智勝浦町 304212 が "nachikatsuura"
   "394017": "nakatosa",
   // ---- 第193巡ここまで ----
+  // 第195巡（2026-12-17・§13-213）
+  "014699": "bifuka",
+  "013331": "shiriuchi",
+  "013340": "kikonai",
+  // ---- 第195巡ここまで ----
   // 第192巡（2026-12-11・§13-210）
   "325058": "yoshika",
   "204528": "chikuhoku",

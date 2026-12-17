@@ -1,0 +1,12 @@
+{
+  "sourceId": "kikonai-yosansho-r6",
+  "files": [
+    {
+      "filename": "議案1.pdf",
+      "sha256": "8461b3799a0a1059ce68acc703aac81bdf92e593ebe76a6f2bc782f2b46700f3",
+      "bytes": 375674,
+      "fetchedAt": "2026-12-17T11:37:01.949Z",
+      "fetchedFrom": "https://www.town.kikonai.hokkaido.jp/files/00005100/00005135/%E8%AD%B0%E6%A1%881.pdf"
+    }
+  ]
+}

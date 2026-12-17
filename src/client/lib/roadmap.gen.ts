@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1276,
+  "budgetCount": 1279,
   "councilCount": 474,
-  "latestFetchedAt": "2026-12-10",
+  "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8324,
-  "fileCount": 11047,
+  "sourceCount": 8343,
+  "fileCount": 11066,
   "archivedCount": 6506,
   "licenseOpen": 164,
-  "licensePermission": 8063,
+  "licensePermission": 8082,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -859,6 +859,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "当別町",
       "code": "013030",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "知内町",
+      "code": "013331",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4163,6 +4169,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "木古内町",
+      "code": "013340",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "八雲町",
       "code": "013463",
       "years": 6,
@@ -4177,6 +4189,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "美瑛町",
       "code": "014591",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "美深町",
+      "code": "014699",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },

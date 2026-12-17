@@ -8686,6 +8686,69 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-211",
   },
   // ---- 第193巡ここまで ----
+  // ---- 第195巡（§13-213）----
+  {
+    // 中札内村（016381）。予算のページ（/sonsei/gyousei/zaisei/yosan/）は冊子「予算の概要」（R8〜R2・H31）だけで、歳入は款をまとめた9区分の円グラフ、
+    //   歳出は款別だが万円の円グラフで前年度の額が無く「前年度比＋2.0％」の増減率だけ。R7 はスキャン画像。予算書は3月定例会の議案に「別冊のとおり調製」とあるだけで掲載が無い。
+    code: "016381", name: "中札内村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書が掲載されていない。冊子「予算の概要」は円グラフで、歳入は一部の款をまとめた区分、款別の前年度の額が無く増減率だけ。",
+    url: "https://www.vill.nakasatsunai.hokkaido.jp/sonsei/gyousei/zaisei/yosan/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-213",
+  },
+  {
+    // 様似町（016080）。行財政資料（/sesaku/index1.html）に予算が無い。款別を前年度と並べた資料は「令和6年度まちづくり予算」（お知らせの記事だけ）の1本で、
+    //   その歳出表は目的別×性質別のマトリクスで款ごとの前年度の額が無い。R7・R8・R2〜R5 は町のサイトにも Wayback にも無い（残るのは H24・H20 の予算概要）。
+    code: "016080", name: "様似町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書が掲載されていない。款別の予算資料は令和6年度の1年度分だけで、その歳出の表に款別の前年度の額が無い。",
+    url: "http://www.samani.jp/sesaku/index1.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-213",
+  },
+  {
+    // 美深町（014699）R2。R8〜R3 は「一般会計歳入歳出予算」で収録済み。R2 の同じ資料（と総括表）は複合機のスキャン画像（フォント0）。
+    code: "014699", name: "美深町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算資料はスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.town.bifuka.hokkaido.jp/cms/section/soumu/qlmcaj0000006e96.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-213",
+  },
+  {
+    // 木古内町（013340）R5。R8・R7・R6・R4・R3・R2 は予算書の総括で収録済み。R5 の予算書（/files/00004800/00004803/一般.pdf）は全13ページがスキャン画像（フォント0）。
+    code: "013340", name: "木古内町", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書はスキャン画像で、文字のデータが入っていない。",
+    url: "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/R5/dai1teirei.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-213",
+  },
+  {
+    // 豊富町（015164）。財政のページ（/section/a7cug60000001gaz.html）に当初予算の款別資料が無い。広報とよとみ5月号 p.3 の当初予算は円グラフで、
+    //   歳入・歳出とも一部の款を「その他」「労働費その他」にまとめ、前年度の額は会計別の総額だけ。町勢要覧（資料編）の当初予算の表は当年度だけ（R6 版なし）。
+    code: "015164", name: "豊富町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算は一部の款を「その他」にまとめた円グラフで、款別の前年度の額が無い。",
+    url: "https://www.town.toyotomi.hokkaido.jp/section/soumuka/lepd6s0000006kk4.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-213",
+  },
+  {
+    // 鹿部町（013439）。行財政（/choseijoho/gyozaisei/index.html）に予算のページが無い。広報しかべ4月号の当初予算は円グラフ（万円・小さい款は「その他」）で前年度の列が無い。
+    //   R8・R7 はテキスト層の文字コードが壊れ、R2 は画像だけ。議会だよりは会計別の総額だけ。
+    code: "013439", name: "鹿部町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算は一部の款を「その他」にまとめた万円単位の円グラフで、前年度の額が無い。",
+    url: "https://www.town.shikabe.lg.jp/choseijoho/gyozaisei/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-213",
+  },
+  {
+    // 興部町（015610）。財政のページ（/cms/section/zeimu/nbm3tm00000003s6.html）に予算書・予算の概要が無い。広報おこっぺ4月号「予算決定」の表は
+    //   「予算科目・予算額・増減率」で前年度の額の列が無く、歳入は利子割交付金〜地方特例交付金を「その他の交付金」にまとめた14行。
+    code: "015610", name: "興部町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の表は前年度の額の列が無く、歳入の一部の款を「その他の交付金」にまとめている。",
+    url: "https://www.town.okoppe.lg.jp/cms/section/zeimu/nbm3tm00000003s6.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-213",
+  },
+  // ---- 第195巡ここまで ----
   // ---- 第192巡（2026-12-11・docs/data-sources.md §13-210） ----
   {
     // 明日香村（294021）。款別の歳入歳出と前年度当初の比較は年度ページ（/gyosei_ippan_zaisei_ichiran_NNyosan.html）本文の HTML の表だけで、
