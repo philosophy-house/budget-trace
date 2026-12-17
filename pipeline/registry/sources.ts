@@ -81524,6 +81524,101 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第204巡ここまで ----
+  // ==== 第211巡（2026-12-17・docs/data-sources.md §13-229）====
+  // 小値賀町（長崎県北松浦郡・団体コード423831 ＝ 総務省 R6.json から実引き）。「小値賀町の予算書」（/gyosei_joho/7/1/461.html）から
+  //   年度ページ（soshiki/soumu/1/6/1/N.html）へ進み、「一般会計（当初）」PDF の「歳入歳出予算事項別明細書 １ 総括」。千円。歳入21款・歳出13款。
+  //   物理ページ: R8 は p.15／16（印字 11／12）、R7〜R5 は p.13／14。同じ年度ページに補正予算の PDF も並ぶので当初のファイルを使う。
+  //   ⚠ HeaderExtra が無いと款1 が「歳入歳出予算事項別明細書総括町税」「一般財源国県支出金地方債その他議会費」になり、Σ差0 のまま通る。
+  //   前年度列は当初（R8←R7・R7←R6・R6←R5 で全款一致）。予算書に「骨格」の語は無く、提出者は4年度とも同じ町長。
+  //   R4〜R2 はサイトに無い ⇒ unrecordable.ts。
+  //   ライセンス: 著作権・リンク・利用条件のページが無く、フッター「Copyright (C)2025 ojika town. All Rights Reserved.」だけ ⇒ license-no-grant.ts。
+  //   リンクの条項が無い ⇒ noDeepLink なし。
+  ...([
+    ["R8", "R8_ippannkaikei", "1393", 15],
+    ["R7", "r07_ippankaikei", "929", 13],
+    ["R6", "r06_ippankaikei", "154", 13],
+    ["R5", "r05_ippankaikei", "153", 13],
+  ] as const).map(([fy, file, page, rp]) => ({
+    id: `ojika-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 小値賀町一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "小値賀町",
+    url: `https://www.town.ojika.lg.jp/material/files/group/2/${file}.pdf`,
+    landingPage: `https://www.town.ojika.lg.jp/soshiki/soumu/1/6/1/${page}.html`,
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "小値賀町（一般会計・団体コード423831）",
+    license: "Copyright (C)2025 ojika town. All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "総括", expenditureHeading: "歳出",
+      revenueHeaderExtra: "明細書|総括",
+      expenditureHeaderExtra: "一般財源|特定財源|国県支出金",
+    },
+  } satisfies SourceEntry)),
+  // 与那国町（沖縄県八重山郡・団体コード473821 ＝ 総務省 R6.json から実引き）。財政＞「予算書」（/docs/2021042800012/）の
+  //   R3 一般会計当初予算書（01_ippann.pdf・11ページ）の「歳入歳出予算事項別明細書（総括）」。千円。歳入22款・歳出12款
+  //   （自動車取得税交付金・交通安全対策特別交付金・労働費は当年度0の行がある。原典どおり）。
+  //   物理ページ: 歳入 p.9〜10、歳出 p.10〜11（印字ノンブル＋2。歳出の合計行だけが p.11）。
+  //   ⚠ revenueHeaderExtra が無いと款1 が「歳入歳出予算事項別明細書（総括）総括町税」になり Σ差0 のまま通る。
+  //     expenditureHeaderExtra が無いと p.10 冒頭の歳入21・22款と歳入合計を巻き込む。
+  //   前年度列は当初（前年度合計 4,044,700 ＝「令和２年度施政方針」の一般会計予算 4,044,700,000円。R2 の予算書はウェブに無く、款ごとの照合はできない）。
+  //   R3 施政方針は通常の編成として書かれ、骨格の語は無い。
+  //   R4〜R7 の予算書は議案と第1表（款項の当年度額だけ）で前年度列が無い。R8 はスキャン画像。R2 以前はウェブに無い ⇒ unrecordable.ts。
+  //   ライセンス: 著作権・利用条件・リンクのページが無く（プライバシーポリシーは「準備中」）、フッター「Copyright © 2018 town yonaguni All Rights Reserved.」だけ
+  //   ⇒ license-no-grant.ts。リンクの条項が無い ⇒ noDeepLink なし。
+  {
+    id: "yonaguni-yosansho-r3",
+    title: "令和3年度 与那国町一般会計予算書（歳入歳出予算事項別明細書 総括）",
+    publisher: "与那国町",
+    url: "https://www.town.yonaguni.okinawa.jp/docs/2021042800012/file_contents/01_ippann.pdf",
+    landingPage: "https://www.town.yonaguni.okinawa.jp/docs/2021042800012/",
+    kind: "pdf", fiscalYear: "R3",
+    scope: "与那国町（一般会計・団体コード473821）",
+    license: "Copyright © 2018 town yonaguni All Rights Reserved.",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePages: { from: 9, to: 10 },
+      expenditurePages: { from: 10, to: 11 },
+      revenueHeading: "( 歳 入 )", expenditureHeading: "( 歳 出 )",
+      revenueHeaderExtra: "事項別明細書|^1\\.総括$",
+      expenditureHeaderExtra: "^21\\.諸収入|^22\\.地方債|歳入合計|一般財源|国県支出金|特定財源|財源内訳",
+    },
+  } satisfies SourceEntry,
+  // 宇検村（鹿児島県大島郡・団体コード465241 ＝ 総務省 R6.json から実引き）。予算・財政＞予算・決算＞予算
+  //   （/zaisei/muranogaiyo/yosan/yosan-kessan/yosan.html）の「令和N年度一般会計当初予算」（4ページ）。千円。
+  //   物理 p.1 が歳入（款と項が混在する表）、p.2 が歳出（目的別）。p.3 は性質別、p.4 は社会保障財源の充当表。
+  //   款は字下げ0〜1・項は4以上 ⇒ kanIndentMax: 2（無いと項まで款として拾い、Σ が約1.6〜1.8倍で止まる）。
+  //   前年度列は当初（列見出し「当初予算額」）。
+  //   ⚠⚠ R6（r6yosan.pdf）は入れない（unrecordable.ts・人の判断待ち）: 歳出の表の前年度の歳出合計が「3,252,758」と印字されている（R4 当初の総額）。
+  //     款の和・歳入の表の前年度合計・性質別の表の前年度合計・R5 の当年度はすべて 3,342,487。そのまま入れると validate の warning が
+  //     「廃止された款」の定型文でデータの注意に出て原因を取り違える。amountTypos で合計を差し替える前例は桁区切りの誤植だけ（浦添 R2 と同じ判断）。
+  //     R6 の歳入の前年度の列見出しも「令和４年度」と誤って印字されている（値は R5 当初と一致）。
+  //   R2 は款6「法人事業税交付金」の行が金額空欄で、次の款と名前が連結したまま Σ差0 で通る ⇒ 入れない（unrecordable.ts）。
+  //   R8・R7 はページに無い（広報・議会だよりに款別の前年度額なし）⇒ unrecordable.ts。予算書に「骨格」の語は無い。
+  //   前年度列の照合は R5←R4 で全34款一致、R4←R3 は自動車取得税交付金の款名替えだけ（R6←R5 も全款一致）。
+  //   ライセンス: 「ホームページについて」（/kouhoutoukei/about.html）の著作権の条項。リンクは「基本的に自由」＋事後連絡 ⇒ noDeepLink なし。
+  ...([
+    ["R5", "r5yosan", null],
+    ["R4", "r4yosan", null],
+    ["R3", "r3yosan", null],
+  ] as const).map(([fy, stem, note]) => ({
+    id: `uken-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 宇検村一般会計当初予算`,
+    publisher: "宇検村",
+    url: `https://www.uken.net/zaisei/muranogaiyo/yosan/yosan-kessan/documents/${stem}.pdf`,
+    landingPage: "https://www.uken.net/zaisei/muranogaiyo/yosan/yosan-kessan/yosan.html",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "宇検村（一般会計・団体コード465241）",
+    license: "宇検村公式ホームページに掲載された写真等についての著作権は宇検村及び写真等の提供者にあります。本サイトに掲載された内容については、法律で認められた範囲を除いて宇検村及び写真等の提供者に無断で利用することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 1, expenditurePage: 2,
+      revenueHeading: "当初予算額", expenditureHeading: "当初予算額",
+      kanIndentMax: 2,
+      ...(note ? { prevNote: note } : {}),
+    },
+  } satisfies SourceEntry)),
+  // ---- 第211巡ここまで ----
   // ---- 第189巡（2026-12-11・docs/data-sources.md §13-207） ----
   // 朝日町（山形県西村山郡・団体コード 063231 ＝ 総務省 R6.json から実引き。富山県朝日町 163431・三重県朝日町 243434 とは別団体 ⇒ id は asahi-yamagata-）。
   //   財政状況「各年度の予算概要」（6380.html）の報道用資料「令和N年度朝日町当初予算」。R3〜R8 は p.3【一般会計歳入】・p.4【一般会計歳出・目的別】（千円・合計行「合 計」）。

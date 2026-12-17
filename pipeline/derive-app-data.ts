@@ -5603,6 +5603,18 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kumamura-yosansho-${fy}`, muniCode: "435139", muniName: "球磨村", prefName: "熊本県", isPref: false,
     })),
     // ---- 第204巡ここまで ----
+    // 第211巡（§13-229）。一般会計当初予算（予算書の総括）。
+    // 小値賀町は R8〜R5（R4〜R2 は予算書がウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `ojika-yosansho-${fy}`, muniCode: "423831", muniName: "小値賀町", prefName: "長崎県", isPref: false,
+    })),
+    // 与那国町は R3 だけ（R4〜R7 の予算書は前年度列が無く、R8 はスキャン ⇒ unrecordable.ts）。
+    { srcId: "yonaguni-yosansho-r3", muniCode: "473821", muniName: "与那国町", prefName: "沖縄県", isPref: false },
+    // 宇検村は R5〜R3（R6 は前年度の歳出合計の誤印字で人の判断待ち。R8・R7・R2 も ⇒ unrecordable.ts）。
+    ...(["r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `uken-yosan-${fy}`, muniCode: "465241", muniName: "宇検村", prefName: "鹿児島県", isPref: false,
+    })),
+    // ---- 第211巡ここまで ----
     // 第191巡（§13-209）。一般会計当初予算。
     // 中川村は R8〜R3 の予算書の総括（R2 は予算書なし・概要が万円 ⇒ unrecordable.ts）。R7・R3 は骨格予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
