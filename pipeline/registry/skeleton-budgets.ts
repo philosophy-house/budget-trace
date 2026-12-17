@@ -756,6 +756,10 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "015466", name: "清里町", fy: "H31", evidence: "町の「平成31年度 予算の概要」（/assets/images/content/content_20240322_230002.pdf）p.3「当初予算は骨格予算編成でありますが、」（2026-12-17 に偵察が取得した写しを pdftotext で照合）。R2 の前年度列はこの骨格の当初額（R2 を収録するときは prevNote）", ref: "docs/data-sources.md §13-213" },
   // 第193巡（2026-12-11・docs/data-sources.md §13-211）
   { code: "394114", name: "津野町", fy: "R7", evidence: "高知県総務部市町村振興課「令和７年度 高知県市町村普通会計当初予算の概要」（令和７年９月８日・/doc/zaisei/file_contents/file_20268123135418_1.pdf）目次の注「※ 四万十市、田野町、津野町は骨格予算（地方公共団体の長や議員の選挙時期等の関係から…）」・つのちょう議会だより 第81号 p.3「※当初予算（骨格予算）と補正予算（肉付予算）を合算しています。」（2026-12-11 に pdftotext で照合）。津野町は未収録（款別の予算表がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-211" },
+  // 第196巡（2026-12-17・docs/data-sources.md §13-214）
+  { code: "015121", name: "浜頓別町", fy: "R4", evidence: "町の報道資料「令和4年度 浜頓別町当初予算（案）の概要」（/common/img/content/content_20220225_134112.pdf）p.1「令和４年度の浜頓別町の当初予算額は、令和４年４月に町長選挙を控えているため、骨格型の予算としている。」（2026-12-17 に pdftotext で照合）。R5 の前年度列はこの骨格の当初額（prevNote）", ref: "docs/data-sources.md §13-214" },
+  { code: "015121", name: "浜頓別町", fy: "R8", evidence: "広報はまとんべつ 2026年4月号（/data/koho/202604.pdf）物理 p.8「令和８年度の浜頓別町当初予算額は、令和８年４月に町長選挙を控えているため、骨格型の予算としています。」（2026-12-17 に pdftotext で照合）。浜頓別町の R8 は未収録（概要が無い・unrecordable.ts）。R9 を足すときは前年度列が当初か肉付け後かを確かめる", ref: "docs/data-sources.md §13-214" },
+  { code: "015717", name: "豊浦町", fy: "R4", evidence: "豊浦町議会だより（2022年5月・/hotnews/files/00005000/00005029/20220509112219.pdf）見出し「町長選挙のため骨格予算で編成」・本文「令和４年１月に町長選挙が行われたことから、令和４年度当初予算は、政策的な経費を除く骨格予算として編成しています。政策的な経費は、５月の定例会で肉付け（補正予算）を行う予定です。」（2026-12-17 に pdftotext で照合）。豊浦町の R4 は未収録（概要の当年度が肉付け後・unrecordable.ts）。R5 の前年度列は肉付け後（prevBasis 補正後・prevNote）", ref: "docs/data-sources.md §13-214" },
   // 第202巡（2026-12-17・docs/data-sources.md §13-220）。清川村の R1 は未収録（R2 から収録）
   { code: "144029", name: "清川村", fy: "R1", evidence: "村「令和２年度当初予算（案）の概要」（記者発表資料）物理 p.23（歳入）・p.25（歳出）（印字は 21・23）の前年度の列見出し「令和元年度」の下の2列「当初予算額（骨格予算）」「６月補正後 予算額（肉付け後）」（レイアウトのため語順は pdftotext の出力と前後する）（2026-12-17 に pdftotext で照合）", ref: "docs/data-sources.md §13-220" },
   // 第204巡（2026-12-17・docs/data-sources.md §13-222）

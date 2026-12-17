@@ -1,0 +1,12 @@
+{
+  "sourceId": "sakegawa-kouhou-yosan-r6",
+  "files": [
+    {
+      "filename": "sakegawa608.pdf",
+      "sha256": "145b116849169929235d70af6d25bd76d8e4ff84a59b03123dce9b1731f21864",
+      "bytes": 3019051,
+      "fetchedAt": "2026-12-17T11:42:11.503Z",
+      "fetchedFrom": "https://www.netj.jp/db/sakegawa/202404_No608/data/1387/src/sakegawa608.pdf"
+    }
+  ]
+}

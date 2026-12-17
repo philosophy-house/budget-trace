@@ -9034,6 +9034,88 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-212",
   },
   // ---- 第194巡ここまで ----
+  // ---- 第196巡（§13-214）----
+  {
+    // 豊浦町（015717）R6。R8・R7・R5・R3 は予算の概要で収録済み。R6 の当初予算案は3月の議会で否決され、3月26日に修正予算案（2事業は2か月分）が可決された。
+    //   R6 の「予算の概要」の当年度の列は「６年度 5月補正反映後」で、当初予算の款別の額が載った資料がウェブに無い。
+    code: "015717", name: "豊浦町", dataset: "budget", fiscalYears: ["R6"],
+    categories: ["format-mismatch"],
+    reason: "この年度の予算の概要は、当年度の額が5月の補正予算を反映した後の額で、当初予算の款別の額が載っていない。",
+    url: "https://www.town.toyoura.hokkaido.jp/hotnews/detail/00006041.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
+  },
+  {
+    // 豊浦町（015717）R4。骨格予算の年度（skeleton-budgets.ts）。予算の概要の当年度の列は表頭が「当初予算」のままだが、p.3 に「令和4年度一般会計予算総額（5月補正予算を含む）」とあり、5月の肉付け補正を含む額。
+    code: "015717", name: "豊浦町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["format-mismatch"],
+    reason: "この年度は骨格予算で、予算の概要の当年度の額は5月の補正予算（肉付け）を含んだ額になっており、当初予算の款別の額が載っていない。",
+    url: "https://www.town.toyoura.hokkaido.jp/hotnews/detail/00005843.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
+  },
+  {
+    // 豊浦町（015717）R2。予算の概要は百万円単位で、歳出の款の和が合計より 1（百万円）多い（丸め）。検証ゲートが error で止める。
+    code: "015717", name: "豊浦町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["format-mismatch"],
+    reason: "この年度の予算の概要は百万円単位に丸めた表で、歳出の款の額の合計が総額と一致しない。",
+    url: "https://www.town.toyoura.hokkaido.jp/hotnews/detail/00005199.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
+  },
+  {
+    // 比布町（014559）R5・R4・R2。R8〜R6 は広報ぴっぷ4月号で収録済み。予算書はウェブに無い。
+    //   R5・R4・R2 の広報は同じ表を載せているが、テキスト層の数字が ASCII の1字ずれ・漢字が固定の化け字（decodeGarble は「文字マップ外の化け字」で止まる）。
+    code: "014559", name: "比布町", dataset: "budget", fiscalYears: ["R5", "R4", "R2"],
+    categories: ["broken-text-layer"],
+    reason: "予算書はウェブに無く、款別の表が載った広報紙は、この年度の PDF の文字のデータが化けていて、款名と金額を読み取れない。",
+    url: "https://www.town.pippu.hokkaido.jp/cms/life/p1rhin0000002iwo.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
+  },
+  {
+    // 比布町（014559）R3。広報の款別の表は画像上にあるが、テキスト層に数字が無い。
+    code: "014559", name: "比布町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["broken-text-layer"],
+    reason: "予算書はウェブに無く、款別の表が載った広報紙は、この年度の PDF に表の数字の文字のデータが入っていない。",
+    url: "https://www.town.pippu.hokkaido.jp/cms/life/p1rhin0000002iwo.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
+  },
+  {
+    // 浜頓別町（015121）R8。R7〜R2 は報道資料「当初予算（案）の概要」で収録済み。「予算」のページは R7〜H29 で、R8 の概要は掲載されていない（2026-12-17 時点）。
+    //   広報はまとんべつ 2026年4月号は構成比（％）の帯グラフと文章だけ。R8 は骨格予算（skeleton-budgets.ts）。
+    code: "015121", name: "浜頓別町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算の概要は町のウェブサイトに掲載されていない。広報紙の記事は構成比のグラフと文章だけで、款別の額が無い。",
+    url: "http://www.town.hamatonbetsu.hokkaido.jp/town/detail.php?content=242",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
+  },
+  {
+    // 戸沢村（063673）R6〜R2。R8・R7 は当初予算概要書で収録済み。財政のページの当初予算書は R8・R7 の2年度だけで、
+    //   旧サイト（Wayback 2021〜2026）・WARP（2023-04・2025-10 の版）にも予算の掲載は無い。広報とざわは円グラフ（万円・款をまとめたもの）。
+    code: "063673", name: "戸沢村", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の概要は、確認できた範囲（現在と以前の村のウェブサイト、国立国会図書館の保存記録）では見つからない。",
+    url: "https://www.vill.tozawa.yamagata.jp/gyoseijoho/gyozaisei_tokei/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
+  },
+  {
+    // 只見町（073679）R2。R8〜R3 は広報ただみ4月号で収録済み。R2 の広報（A4 横1ページ）は版面が崩れて款名が化け（「分担金及び負担金法人事業税交付金」）、歳出は11款しか取れない。
+    //   R2 の「当初予算の概要」（/File/2020/03/17/只見町当初予算の概要R2.pdf）は合計行「会計計」が表の先頭にある様式で、kofu-yosansho が読めない（issue #539 と同型）。
+    code: "073679", name: "只見町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported", "broken-text-layer"],
+    reason: "この年度の当初予算の概要は合計の行が表の先頭にある様式で、抽出処理が対応していない。広報紙の表は PDF の文字の並びが崩れていて、款名を正しく読み取れない。",
+    url: "https://www.town.tadami.lg.jp/referenceroom/2019/10/003050.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
+  },
+  {
+    // 鮭川村（063665）R2。R8〜R3 は広報さけがわ4月号で収録済み。予算書・予算の概要はサイトに無い。
+    //   R2（2020年4月号 No.560）の歳入の表は款6 が「地方消費税交付金 1,800／0 皆増」、款7 が「自動車取得税交付金 53,000／52,000」と印字され、
+    //   末尾に別の行「自動車取得税交付金 0／2,400 皆減」もある。R3 の前年度列（法人事業税交付金 1,800・地方消費税交付金 53,000）と H31 の当年度から見ると、
+    //   款6・款7 に前年度（H31）の表の款名が残ったまま印字された誤植（款8 は正しく「環境性能割交付金 2,600」。法人事業税交付金の名前が表に無く、自動車取得税交付金が2行に出る）。金額と Σ は正しい。翌月号に訂正なし。
+    code: "063665", name: "鮭川村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["format-mismatch"],
+    reason: "予算書はウェブに無く、款別の表が載った広報紙は、この年度の歳入の表で2つの款に前年度の表の款名が残ったまま印字され、法人事業税交付金の名前が無い（前後の年度の表から誤植とみられる）。正しい款名で載せてよいかを確かめてから収録する。",
+    url: "https://www.vill.sakegawa.yamagata.jp/press/2020/752",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
+  },
+  // ---- 第196巡ここまで ----
   // ---- 第204巡（§13-222）----
   {
     // 阿武町（355020）R8〜R5。「当初予算の概要」の款別表（歳入・歳出（目的別））が画像で貼り込まれ、表のページの文字はページ番号だけ。予算書はウェブに無く、広報あぶ4月号は構成比の円グラフだけ。

@@ -1,0 +1,12 @@
+{
+  "sourceId": "sakegawa-kouhou-yosan-r7",
+  "files": [
+    {
+      "filename": "sakegawa620.pdf",
+      "sha256": "3e6d8124999308a0aae652f0ff676607a83aec0c6f768cc604ca3c5f464a50ad",
+      "bytes": 3190456,
+      "fetchedAt": "2026-12-17T11:42:10.388Z",
+      "fetchedFrom": "https://db01.netj.jp/sakegawa/202504_No620/data/1654/src/sakegawa620.pdf"
+    }
+  ]
+}
