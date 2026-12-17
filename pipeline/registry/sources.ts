@@ -83605,6 +83605,37 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第202巡ここまで ----
+  // ---- 第209巡（§13-227）----
+  // 栄村（長野県下水内郡・団体コード 206024 ＝ 総務省 R6.json から実引き。千葉の栄町 123293＝sakae-chiba とは別団体）。
+  //   総務課「栄村の予算について」（/docs/2945.html）の「当初予算書」（一般会計＋特別会計の1冊）の「歳入歳出予算事項別明細書 １ 総括」。千円。
+  //   ⚠ サイトは http のみ（https は接続できない）。⚠ 歳出の財源内訳の列見出しが款1 に付き「国県支出金地方債その他議会費」のまま Σ差0 で通る ⇒ expenditureHeaderExtra（南木曽と同じ型）。
+  //   ⚠ R7 は ToUnicode 欠落（p.1 以外が化ける）⇒ decodeGarble で復号。R7 は表紙が無く R8 より1ページ前。
+  //   歳出の款13 は欠番（原典どおり・予備費が款14）。R8 の歳入は交通安全対策特別交付金の行が無い（R7 は 0／前年 100）。
+  //   前年度列は当初（R8 の前年度＝R7 の当年度が全款一致。R7 の前年度は広報さかえ 令和6年4月1日号「令和６年度 当初予算の概要」と一致）。
+  //   R6 以前はウェブに無い（このページは 2025-05 が初出・財政事情の公表はスキャン画像）⇒ unrecordable.ts。
+  //   ライセンスは信濃町と同じ雛形で unverified に落ちる ⇒ license-no-grant.ts。リンク条項のトップページ記載は免責の書き方 ⇒ noDeepLink なし。
+  ...([
+    ["R8", "/fs/4/3/9/1/0/_/R08_______.pdf", 9, 10, false],
+    ["R7", "/fs/4/2/7/0/0/_/__7_____.pdf", 8, 9, true],
+  ] as const).map(([fy, path, rp, ep, garble]) => ({
+    id: `sakae-nagano-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 栄村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "栄村",
+    url: `http://www.vill.sakae.nagano.jp${path}`,
+    landingPage: "http://www.vill.sakae.nagano.jp/docs/2945.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "栄村（一般会計・団体コード206024）",
+    license: "栄村公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、栄村及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、栄村に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、以下の申請書に必要事項を記載のうえ総務課までご提出ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: ep,
+      revenueHeading: "歳 入", expenditureHeading: "歳 出",
+      expenditureHeaderExtra: "一般財源|国県支出金|特定財源|財源内訳",
+      ...(garble ? { decodeGarble: true } : {}),
+    },
+  } satisfies SourceEntry)),
+  // ---- 第209巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

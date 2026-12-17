@@ -5684,6 +5684,12 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kiyokawa-tousho-yosan-gaiyo-${fy}`, muniCode: "144029", muniName: "清川村", prefName: "神奈川県", isPref: false,
     })),
     // ---- 第202巡ここまで ----
+    // 第209巡（§13-227）。一般会計当初予算。
+    // 栄村（長野）は R8・R7 の予算書の総括（R6 以前はウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `sakae-nagano-yosansho-${fy}`, muniCode: "206024", muniName: "栄村", prefName: "長野県", isPref: false,
+    })),
+    // ---- 第209巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
