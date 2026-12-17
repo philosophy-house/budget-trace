@@ -63361,6 +63361,78 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "本サイトに掲載されている文章、写真、イラスト、ソフトウェア、その他のすべての情報、及びその内容に関する著作権は、原則として鮭川村に帰属します。個人的な利用など著作権法によって認められる場合を除き、著作権者の事前の許可なく、これらの情報を利用（複製、改変、配布、公衆送信等を含む）することはできません。",
     "target": "file"
   },
+  "/sources/abu-yosan-gaiyou-r4/556760679bd52aadb2e2711b826dc584.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.abu.lg.jp/wp/wp-content/uploads/2021/07/556760679bd52aadb2e2711b826dc584.pdf",
+    "license": "Copyright (C)2017 Town Abu. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/abu-yosan-gaiyou-r3/2e4f81903cc5a24234b28ff9adc3ad7d.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.abu.lg.jp/wp/wp-content/uploads/2018/10/2e4f81903cc5a24234b28ff9adc3ad7d.pdf",
+    "license": "Copyright (C)2017 Town Abu. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/abu-yosan-gaiyou-r2/b6b1b06239a0a63710ebaed859855e13.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.abu.lg.jp/wp/wp-content/uploads/2018/10/b6b1b06239a0a63710ebaed859855e13.pdf",
+    "license": "Copyright (C)2017 Town Abu. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogimi-yosansho-r8/R8ippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogimi.okinawa.jp/material/files/group/8/R8ippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2023 Ogimi village.All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogimi-yosansho-r7/R7ippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogimi.okinawa.jp/material/files/group/8/R7ippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2023 Ogimi village.All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogimi-yosansho-r6/R6ippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogimi.okinawa.jp/material/files/group/8/R6ippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2023 Ogimi village.All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogimi-yosansho-r5/R5ippankaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogimi.okinawa.jp/material/files/group/8/R5ippankaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2023 Ogimi village.All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogimi-yosansho-r4/R4ippankaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogimi.okinawa.jp/material/files/group/8/R4ippankaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2023 Ogimi village.All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogimi-yosansho-r3/R3ippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogimi.okinawa.jp/material/files/group/8/R3ippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2023 Ogimi village.All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogimi-yosansho-r2/R2ippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogimi.okinawa.jp/material/files/group/8/R2ippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2023 Ogimi village.All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kumamura-yosansho-r8/3_2013_up_1nk2w60q.pdf": {
+    "mode": "origin",
+    "href": "https://www.kumamura.com/kiji0032013/3_2013_up_1nk2w60q.pdf",
+    "license": "©2025 Kuma Village",
+    "target": "file"
+  },
+  "/sources/kumamura-yosansho-r7/3_1998_up_cdl675wy.pdf": {
+    "mode": "origin",
+    "href": "https://www.kumamura.com/kiji0031998/3_1998_up_cdl675wy.pdf",
+    "license": "©2025 Kuma Village",
+    "target": "file"
+  },
   "/sources/asahi-yamagata-yosan-gaiyou-r8/R8yosangaiyou2.pdf": {
     "mode": "origin",
     "href": "https://www.town.asahi.yamagata.jp/material/files/group/2/R8yosangaiyou2.pdf",
@@ -64416,5 +64488,125 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20201204/20201204003828/https://www.town.nakatosa.lg.jp/download/?t=LD&id=1311&fid=8886",
     "license": "当ウェブサイトに掲載されている記事、画像等、全ての情報の権利は中土佐町が所有しております。記事、画像等、全ての情報の無断転載等を禁じます。",
     "target": "file"
+  },
+  "/sources/tanohata-yosansho-r8/R8_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R08/R8_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r7/R7_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R07/R7_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r6/R6_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R06/R6_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r5/R5_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R05/R5_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r4/R4_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R04/R4_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r3/R3_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R03/R3_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/tanohata-yosansho-r2/R2_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tanohata.iwate.jp/yosan/R02/R2_ippan.pdf",
+    "license": "Copyright © 2015 Tanohata Village.",
+    "target": "file"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r8/1772695678_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r7/1759126937_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r6/1731286704_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r5/1702514114_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r4/1650592115_doc_44_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-tousho-yosan-jokyo-r3/1617338849_doc_58_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/zaisei/zaisankanri/page000572.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r8/R8tousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r7/R7yosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r6/tousyo6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r5/R5kisyahappyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r4/r4yosan.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220704000000/https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r3/R3Yosan.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220704000000/https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
+  },
+  "/sources/kiyokawa-tousho-yosan-gaiyo-r2/R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220704000000/https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
+    "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
+    "target": "page"
   }
 };
