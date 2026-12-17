@@ -556,7 +556,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "322024": "hamada",
   "082368": "omitama",
   "102121": "midori",
-  "452041": "nichinan", // ⚠ 鳥取県日南町 314013 とは別団体
+  "452041": "nichinan", // ⚠ 鳥取県日南町 314013 とは別団体（"nichinan-tottori"）
   "152242": "sado",
   "012025": "hakodate",
   "122394": "oamishirasato",
@@ -764,6 +764,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "363014": "katsuura-tokushima", // ⚠ 千葉県勝浦市 122181 が "katsuura"・那智勝浦町 304212 が "nachikatsuura"
   "394017": "nakatosa",
   // ---- 第193巡ここまで ----
+  // 第198巡（2026-12-17・§13-216）
+  "303437": "kudoyama",
+  "393070": "geisei",
+  "384844": "matsuno",
+  "313840": "hiezu",
+  "314013": "nichinan-tottori", // ⚠ 宮崎県日南市 452041 が "nichinan"
+  // ---- 第198巡ここまで ----
   // 第192巡（2026-12-11・§13-210）
   "325058": "yoshika",
   "204528": "chikuhoku",
@@ -781,6 +788,23 @@ const MUNI_SLUGS: Record<string, string> = {
   "465348": "china",
   "454311": "misato-miyazaki", // ⚠ 三郷市 112372 が "misato"。秋田（misato-akita）・島根の美郷町、宮城・埼玉・熊本の美里町とは別団体
   // ---- 第194巡ここまで ----
+  // 第196巡（2026-12-17・§13-214）
+  "104434": "katashina",
+  "013633": "assabu",
+  "035033": "noda-iwate", // ⚠ 野田市 122084 が "noda"
+  "013323": "fukushima-hokkaido", // ⚠ 福島市 072010 が "fukushima"
+  "015121": "hamatonbetsu",
+  "014559": "pippu",
+  "015717": "toyoura",
+  "063673": "tozawa",
+  "073679": "tadami",
+  "063665": "sakegawa",
+  // ---- 第196巡ここまで ----
+  // 第204巡（2026-12-17・§13-222）
+  "355020": "abu",
+  "473022": "ogimi",
+  "435139": "kuma", // 球磨村。球磨郡の他町村（錦町・多良木町など）とは別団体
+  // ---- 第204巡ここまで ----
   // 第191巡（2026-12-11・§13-209）
   "203866": "nakagawa-nagano", // ⚠ 福岡県那珂川市 402311 が "nakagawa-fukuoka"、栃木県那珂川町 094111 が "nakagawa-tochigi"
   "123421": "kozaki", // 千葉県神崎町（佐賀県神埼市 412104 が "kanzaki"）
@@ -789,6 +813,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "204510": "asahi-nagano", // ⚠ 千葉県旭市 122157 が "asahi"
   "203033": "koumi",
   // ---- 第191巡ここまで ----
+  // 第202巡（2026-12-17・§13-220）
+  "034843": "tanohata",
+  "074845": "samegawa",
+  "144029": "kiyokawa",
+  // ---- 第202巡ここまで ----
   // 第184巡（2026-12-10・§13-202）
   "215023": "tomika",
   "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"

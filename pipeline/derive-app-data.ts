@@ -5459,6 +5459,29 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `nakatosa-yosan-gaiyou-${fy}`, muniCode: "394017", muniName: "中土佐町", prefName: "高知県", isPref: false,
     })),
     // ---- 第193巡ここまで ----
+    // 第198巡（§13-216）。一般会計当初予算。
+    // 九度山町は予算書の総括（R8・R7。R6 以前はウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `kudoyama-yosansho-${fy}`, muniCode: "303437", muniName: "九度山町", prefName: "和歌山県", isPref: false,
+    })),
+    // 芸西村は予算書の総括（R8〜R6。R5 以前はウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `geisei-yosansho-${fy}`, muniCode: "393070", muniName: "芸西村", prefName: "高知県", isPref: false,
+    })),
+    // 松野町は予算書の総括（R8〜R4・R2。R3 は全角の構成比でパーサが読めない ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `matsuno-yosansho-${fy}`, muniCode: "384844", muniName: "松野町", prefName: "愛媛県", isPref: false,
+    })),
+    // 日吉津村は一般会計歳入歳出予算状況調（R7・R5〜R3）と R6 の予算書の総括（R6 の状況調は発行元のリンクが R4 のファイル）。R8・R2 は無い ⇒ unrecordable.ts。
+    ...(["r7", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `hiezu-yosan-jokyo-${fy}`, muniCode: "313840", muniName: "日吉津村", prefName: "鳥取県", isPref: false,
+    })),
+    { srcId: "hiezu-yosan-soukatsu-r6", muniCode: "313840", muniName: "日吉津村", prefName: "鳥取県", isPref: false },
+    // 日南町（鳥取）は議会に出された当初予算書の総括（R8〜R2。R8 は議会修正を当てた成立額）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nichinan-tottori-yosansho-${fy}`, muniCode: "314013", muniName: "日南町", prefName: "鳥取県", isPref: false,
+    })),
+    // ---- 第198巡ここまで ----
     // 第192巡（§13-210）。一般会計当初予算。
     // 吉賀町 R5 は予算書の総括がアウトライン化（unrecordable.ts）。
     ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
@@ -5510,6 +5533,58 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `misato-miyazaki-yosansho-${fy}`, muniCode: "454311", muniName: "美郷町", prefName: "宮崎県", isPref: false,
     })),
     // ---- 第194巡ここまで ----
+    // 第196巡（§13-214）。一般会計当初予算。厚沢部・野田・福島町は予算書の総括、片品・浜頓別・豊浦・戸沢は予算の概要、比布・只見・鮭川は広報の款別表。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `katashina-yosan-gaiyou-${fy}`, muniCode: "104434", muniName: "片品村", prefName: "群馬県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `assabu-yosansho-${fy}`, muniCode: "013633", muniName: "厚沢部町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `noda-iwate-yosansho-${fy}`, muniCode: "035033", muniName: "野田村", prefName: "岩手県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `fukushima-hokkaido-yosansho-${fy}`, muniCode: "013323", muniName: "福島町", prefName: "北海道", isPref: false,
+    })),
+    // 浜頓別町は R7〜R2（R8 の概要はサイトに無い ⇒ unrecordable.ts）。
+    ...(["r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hamatonbetsu-yosan-gaiyou-${fy}`, muniCode: "015121", muniName: "浜頓別町", prefName: "北海道", isPref: false,
+    })),
+    // 比布町は R8〜R6（R5〜R2 は広報の文字が化ける ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `pippu-kouhou-yosan-${fy}`, muniCode: "014559", muniName: "比布町", prefName: "北海道", isPref: false,
+    })),
+    // 豊浦町は R8・R7・R5・R3（R6 は5月補正後・R4 は骨格の肉付け後・R2 は丸めで Σ 不一致 ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r5", "r3"] as const).map((fy) => ({
+      srcId: `toyoura-yosan-gaiyou-${fy}`, muniCode: "015717", muniName: "豊浦町", prefName: "北海道", isPref: false,
+    })),
+    // 戸沢村は R8・R7（R6 以前は掲載なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `tozawa-yosan-gaiyou-${fy}`, muniCode: "063673", muniName: "戸沢村", prefName: "山形県", isPref: false,
+    })),
+    // 只見町は R8〜R3（R2 は unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `tadami-kouhou-yosan-${fy}`, muniCode: "073679", muniName: "只見町", prefName: "福島県", isPref: false,
+    })),
+    // 鮭川村は R8〜R3（R2 は広報の款名の誤植 ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `sakegawa-kouhou-yosan-${fy}`, muniCode: "063665", muniName: "鮭川村", prefName: "山形県", isPref: false,
+    })),
+    // ---- 第196巡ここまで ----
+    // 第204巡（§13-222）。一般会計当初予算。阿武町は当初予算の概要、ほかは予算書の総括。
+    // 阿武町は R4〜R2（R8〜R5 は款別表が画像 ⇒ unrecordable.ts）。
+    ...(["r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `abu-yosan-gaiyou-${fy}`, muniCode: "355020", muniName: "阿武町", prefName: "山口県", isPref: false,
+    })),
+    // 大宜味村は R8〜R2（R8・R5 は前年度列の事実だけの prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ogimi-yosansho-${fy}`, muniCode: "473022", muniName: "大宜味村", prefName: "沖縄県", isPref: false,
+    })),
+    // 球磨村は R8・R7（R7 の前年度列は R6 の骨格予算。R6〜R2 は予算書がウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `kumamura-yosansho-${fy}`, muniCode: "435139", muniName: "球磨村", prefName: "熊本県", isPref: false,
+    })),
+    // ---- 第204巡ここまで ----
     // 第191巡（§13-209）。一般会計当初予算。
     // 中川村は R8〜R3 の予算書の総括（R2 は予算書なし・概要が万円 ⇒ unrecordable.ts）。R7・R3 は骨格予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
@@ -5536,6 +5611,20 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `koumi-yosan-gaiyou-${fy}`, muniCode: "203033", muniName: "小海町", prefName: "長野県", isPref: false,
     })),
     // ---- 第191巡ここまで ----
+    // 第202巡（§13-220）。一般会計当初予算。田野畑村は予算書の総括、鮫川村は「当初予算の状況」の一般会計の内訳、清川村は「当初予算（案）の概要」。
+    // 田野畑村は R8〜R2。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tanohata-yosansho-${fy}`, muniCode: "034843", muniName: "田野畑村", prefName: "岩手県", isPref: false,
+    })),
+    // 鮫川村は R8〜R3（R2 は新設款の前年度欄が空欄で、款番号の無い様式では prevBlankAsZero が効かない ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `samegawa-tousho-yosan-jokyo-${fy}`, muniCode: "074845", muniName: "鮫川村", prefName: "福島県", isPref: false,
+    })),
+    // 清川村は R8〜R2（R4〜R2 は Wayback の写し。R2 は前年度の R1 が骨格予算で prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kiyokawa-tousho-yosan-gaiyo-${fy}`, muniCode: "144029", muniName: "清川村", prefName: "神奈川県", isPref: false,
+    })),
+    // ---- 第202巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

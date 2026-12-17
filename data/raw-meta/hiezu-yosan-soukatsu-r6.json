@@ -1,0 +1,19 @@
+{
+  "sourceId": "hiezu-yosan-soukatsu-r6",
+  "files": [
+    {
+      "filename": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+      "sha256": "9cdd70efd679c1f9fd36282ab178414e4c6d4a67aa6e4606bd2bb49372404006",
+      "bytes": 8612,
+      "fetchedAt": "2026-12-17T11:40:35.253Z",
+      "fetchedFrom": "https://www.hiezu.jp/wp-content/uploads/2025/04/r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf"
+    },
+    {
+      "filename": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+      "sha256": "102bc5cefc8aa956f1b922a2b23c0e296f91cb2179336e0f75fcd378cfceda59",
+      "bytes": 8131,
+      "fetchedAt": "2026-12-17T11:40:35.753Z",
+      "fetchedFrom": "https://www.hiezu.jp/wp-content/uploads/2025/04/r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf"
+    }
+  ]
+}
