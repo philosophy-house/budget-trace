@@ -411,6 +411,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "津奈木町", license: "CopyRights 2015 town tsunagi Allrights Reserved." },
   { who: "与論町", license: "Copyright (C)2023 Yoron Town." },
   { who: "玉東町", license: "Copyrights(c)2021 Gyokuto Town All Rights Reserved" },
+  // 第204巡（2026-12-17・docs/data-sources.md §13-222）。3町村ともサイトに著作権・利用条件・リンクの条項が無く、フッターの表記だけ
+  //   （球磨村の旧サイトの「著作権・リンク等」は新サイトの資料に及ばない。オープンデータの規約はどれも予算に及ばない）
+  { who: "阿武町", license: "Copyright (C)2017 Town Abu. All Rights Reserved." },
+  { who: "大宜味村", license: "Copyright (c) 2023 Ogimi village.All Rights Reserved." },
+  { who: "球磨村", license: "©2025 Kuma Village" },
   // 第190巡（2026-12-11・docs/data-sources.md §13-208）: 長野原町は著作権・利用条件のページがサイトに無く、フッターの帰属表示だけ
   { who: "長野原町", license: "© NAGANOHARA TOWN" },
   // 第191巡（2026-12-11・docs/data-sources.md §13-209）: 長和町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ。
@@ -441,6 +446,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "今金町", license: "©2009-2014 今金町役場. All rights reserved." },
   //   平取町も同じ（サイトマップ・全ツリーの JSON・リンク集・アクセシビリティ・個人情報のページを確認。オープンデータの CC BY 4.0 は4件だけ）
   { who: "平取町", license: "Copyright (c) 2024 Biratori Town. All Rights Reserved." },
+  // 第202巡（2026-12-17・docs/data-sources.md §13-220）: 田野畑村は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
+  //   （ご利用案内・プライバシーポリシー・リンク集・サイトマップを確認。オープンデータのページは無い）
+  { who: "田野畑村", license: "Copyright © 2015 Tanohata Village." },
   // 第198巡（2026-12-17・docs/data-sources.md §13-216）: 芸西村は著作権・利用規約・リンクのページがサイトに無く（sitepolicy・policy・privacy は 404・
   //   サイト内検索で「著作権」0件）、全ページ共通のフッターだけ。オープンデータ利用規約は「pages/m001417.php 以下」（404）に限り、公開データに予算は無い
   { who: "芸西村", license: "Copyright (C) Geisei Village All Rights Reserved." },
