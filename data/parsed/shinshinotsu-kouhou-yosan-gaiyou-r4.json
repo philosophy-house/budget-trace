@@ -3,7 +3,7 @@
   "sourceId": "shinshinotsu-kouhou-yosan-gaiyou-r4",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-17T14:41:46.232Z",
+  "parsedAt": "2026-12-17T15:10:08.832Z",
   "unit": "thousandYen",
   "fiscalYear": "R4",
   "account": "一般会計",
@@ -12,7 +12,7 @@
   "prevRevenueTotal": 3375000,
   "prevExpenditureTotal": 3375000,
   "prevBasis": "当初",
-  "prevNote": "前年度（令和3年度）の当初予算は、村長の改選期にあたり骨格予算として編成されています（広報 新しのつ 令和3年4月号 村政執行方針）。前年度額はその骨格予算の当初額で、その後の補正を含みません。",
+  "prevNote": "前年度（令和3年度）の当初予算は、改選期にあたり骨格予算として編成されています（広報 新しのつ 令和3年4月号 村政執行方針）。前年度額はその骨格予算の当初額で、その後の補正を含みません。",
   "facts": [
     {
       "side": "revenue",
