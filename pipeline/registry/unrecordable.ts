@@ -9880,4 +9880,79 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
   },
   // ---- 第202巡ここまで ----
+  // ---- 第208巡（2026-12-17・docs/data-sources.md §13-226）----
+  {
+    // 北塩原村（074021）R5〜R2。当初予算のページ（4179.html）は R8〜R6 だけで、Wayback の旧サイト（/bunya/zaisei/）にも予算書は無い。
+    code: "074021", name: "北塩原村", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算書・予算の概要が、村のウェブサイト（旧サイトの写しを含む）に掲載されていない。",
+    url: "https://www.vill.kitashiobara.fukushima.jp/soshiki/somukikaku/4179.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-226",
+  },
+  {
+    // 普代村（034851）。款別の資料は R5 の当初予算（案）概要説明資料だけ。財政情報の H30・H31 予算書のリンクは 404。
+    code: "034851", name: "普代村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "予算書・予算の概要が、村のウェブサイトに掲載されていない（款別の資料があるのは令和5年度だけ）。",
+    url: "https://www.vill.fudai.iwate.jp/docs/143.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-226",
+  },
+  {
+    // 東秩父村（113697）R5〜R2。当初予算のページの予算書（4610・4184・3722・3350.pdf）はスキャン画像（pdffonts 0件）。
+    code: "113697", name: "東秩父村", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "予算書は紙をスキャンした画像で、文字のデータが入っていない。",
+    url: "https://www.vill.higashichichibu.saitama.jp/soshiki/00/yosann.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-226",
+  },
+  {
+    // 風間浦村（024252）。サイトマップ938件・添付 PDF 1,802件に予算書・概要は無い。広報4月号の円グラフは数値が画像で、歳入に「その他」。R8 の4月号は未掲載。
+    code: "024252", name: "風間浦村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は款をまとめた円グラフで、款別の前年度の額が無い。",
+    url: "https://www.kazamaura.jp/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-226",
+  },
+  {
+    // 東成瀬村（054640）。サイトの「予算」カテゴリは空。広報4月号・議会だよりの円グラフは「その他」に複数の款をまとめ、款ごとには前年度の増減率だけ。R7・R6 の4月号はテキスト層なし。
+    code: "054640", name: "東成瀬村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は款をまとめた円グラフで、款別の前年度の額が無い。",
+    url: "https://vill.higashinaruse.lg.jp/villager/village_government/kouhoushi/post-1407/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-226",
+  },
+  {
+    // 金山町（福島・074454。山形の金山町 063614 とは別団体）。財政公表のページは決算系だけ。広報かねやま4月号（R3〜R8）は万円の円グラフで歳出に「その他」。
+    code: "074454", name: "金山町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は款をまとめた円グラフで、款別の前年度の額が無い。",
+    url: "https://www.town.kaneyama.fukushima.jp/soshiki/19/zaisei-kohyo.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-226",
+  },
+  {
+    // 川内村（075442）。予算・決算のページは平成30年度で止まっている。広報かわうち5月号の款別の表は一般会計の前年度の列が無く、歳入は「地方譲与税ほか」。R3・R2 の5月号は画像。
+    code: "075442", name: "川内村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の款別の表は一般会計の前年度の額が無く、歳入の款がまとめられている。",
+    url: "https://www.kawauchimura.jp/gyosei/keikaku-yosan/yosan-kessan/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-226",
+  },
+  {
+    // 神流町（103675）。広報かんな4月号（R8・R7）の当初予算は円グラフのスキャン画像で、歳入・歳出に「その他」。R6 以前の広報はサイトに無い。
+    code: "103675", name: "神流町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch", "scanned-image"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は款をまとめた円グラフの画像で、款別の前年度の額が無い。",
+    url: "https://www.town.kanna.gunma.jp/gyouseijouhou/kouhou_koutyou/1279.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-226",
+  },
+  {
+    // 上小阿仁村（053279）。財政情報（/menu/35）は決算・財政分析だけで予算は0件。広報かみこあに4月号の円グラフは「民生費・衛生費・消防費」などを1区分にまとめ、
+    //   款別の前年度の額が無い。R6 以前の広報はテキスト層なし。
+    code: "053279", name: "上小阿仁村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は款をまとめた円グラフで、款別の前年度の額が無い。",
+    url: "https://www.vill.kamikoani.akita.jp/menu/35",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-226",
+  },
+  // ---- 第208巡ここまで ----
 ];
