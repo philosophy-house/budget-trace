@@ -9937,5 +9937,23 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.tsukigata.hokkaido.jp/page/3872.html",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
   },
+  {
+    // 京極町（013994）。財政状況のページ（/page/4284.html）は財政状況資料集・財務書類・「令和7年度作成 財政状況」（総額の推移・会計別総括・R7 の円グラフ）だけ。
+    //   広報きょうごく・議会だよりは会計別の総額だけ。2026-02 のリニューアル前の旧サイト（Wayback）の財政のページにも予算の資料は無い。WARP は館内限定公開。
+    code: "013994", name: "京極町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。財政状況の資料・広報・議会だよりは会計別の総額と円グラフだけで、款別の前年度の額が無い。",
+    url: "https://www.town-kyogoku.jp/page/4284.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
+  {
+    // 下川町（014681）R6〜R2。R8・R7 は「一般会計歳入歳出事項別明細書」が公開されているが、歳出の2桁の款番号が -layout で割れてパーサ待ち（issue #591）。
+    //   「予算状況」のページは 2025-03（R7）が最初で、財政のインデックスの Wayback（2022-05・2024-06）にも無い。予算説明書「知ってなっとく」は款別の予算額だけで前年度の額が無い。
+    code: "014681", name: "下川町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書（事項別明細書）は町のウェブサイトに掲載されていない。予算説明書は款別の予算額だけで、款別の前年度の額が無い。",
+    url: "https://www.town.shimokawa.hokkaido.jp/gyousei/zaisei/test01/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
+  },
   // ---- 第200巡ここまで ----
 ];
