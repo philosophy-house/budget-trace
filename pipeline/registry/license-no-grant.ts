@@ -449,6 +449,12 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "今金町", license: "©2009-2014 今金町役場. All rights reserved." },
   //   平取町も同じ（サイトマップ・全ツリーの JSON・リンク集・アクセシビリティ・個人情報のページを確認。オープンデータの CC BY 4.0 は4件だけ）
   { who: "平取町", license: "Copyright (c) 2024 Biratori Town. All Rights Reserved." },
+  // 第197巡（2026-12-17・docs/data-sources.md §13-215）: 出雲崎町・南木曽町は著作権・利用条件・リンクの条項がサイトに無く、全ページのフッターだけ。
+  //   出雲崎町のオープンデータ（CC BY 4.0）は7件の CSV（AED・医療機関など）に限られ予算は含まない
+  { who: "出雲崎町", license: "Copyright © IZUMOZAKI. All Rights Reserved." },
+  { who: "南木曽町", license: "Copyright © Nagiso Town, All Rights Reserved." },
+  //   舟橋村も同じ（サイトマップ・フッターに著作権・リンク・利用規約のページなし。オープンデータの規約は4件だけに及ぶ）
+  { who: "舟橋村", license: "Copyright © Funahashi-mura All rights reserved." },
   // 第185巡（2026-12-17・docs/data-sources.md §13-203）: 大樹町は著作権・利用規約・免責のページがサイトに無く、フッターだけ
   //   （町政情報・広報広聴の「ホームページ」配下・/sitepolicy.html 等6通りを確認。オープンデータのページも無い）
   { who: "大樹町", license: "Copyright (c) 2025 Taiki Town. All Rights Reserved." },

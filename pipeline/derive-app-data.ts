@@ -5629,6 +5629,24 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `koumi-yosan-gaiyou-${fy}`, muniCode: "203033", muniName: "小海町", prefName: "長野県", isPref: false,
     })),
     // ---- 第191巡ここまで ----
+    // 第197巡（§13-215）。一般会計当初予算。
+    // 西桂町は R8〜R2 の「当初予算歳入状況・歳出（目的別）状況」（歳入・歳出が別ファイル）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nishikatsura-tosho-yosan-${fy}`, muniCode: "194239", muniName: "西桂町", prefName: "山梨県", isPref: false,
+    })),
+    // 出雲崎町は R7・R6 の予算書の総括（R8 は予算書未掲載・R5 以前はウェブに無い ⇒ unrecordable.ts）。
+    ...(["r7", "r6"] as const).map((fy) => ({
+      srcId: `izumozaki-yosansho-${fy}`, muniCode: "154059", muniName: "出雲崎町", prefName: "新潟県", isPref: false,
+    })),
+    // 南木曽町は R8 の予算書の総括だけ（R7〜R2 は広報の円グラフ ⇒ unrecordable.ts）。
+    { srcId: "nagiso-yosansho-r8", muniCode: "204234", muniName: "南木曽町", prefName: "長野県", isPref: false },
+    // 大桑村は R8〜R2 の「財政状況の公表（6月）」p.2 の当初予算の概要（R5〜R2 は WARP の旧サイトの写し）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `okuwa-zaisei-kohyo-${fy}`, muniCode: "204307", muniName: "大桑村", prefName: "長野県", isPref: false,
+    })),
+    // 舟橋村は R8 の予算書の総括だけ（R7 以前はウェブ未掲載 ⇒ unrecordable.ts）。
+    { srcId: "funahashi-yosansho-r8", muniCode: "163210", muniName: "舟橋村", prefName: "富山県", isPref: false },
+    // ---- 第197巡ここまで ----
     // 第203巡（§13-221）。一般会計当初予算。
     // 七宗町は R8・R7 が予算書の総括表、R6〜R2 が広報ひちそう4月号の予算概要（予算書はウェブに無い）。
     ...(["r8", "r7"] as const).map((fy) => ({

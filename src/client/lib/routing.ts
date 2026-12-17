@@ -819,6 +819,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "204510": "asahi-nagano", // ⚠ 千葉県旭市 122157 が "asahi"
   "203033": "koumi",
   // ---- 第191巡ここまで ----
+  // 第197巡（2026-12-17・§13-215）
+  "194239": "nishikatsura",
+  "154059": "izumozaki",
+  "204234": "nagiso",
+  "204307": "okuwa",
+  "163210": "funahashi",
+  // ---- 第197巡ここまで ----
   // 第203巡（2026-12-17・§13-221）
   "215040": "hichiso",
   "293229": "yamazoe",

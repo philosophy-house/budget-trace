@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "okuwa-zaisei-kohyo-r4",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T11:38:47.401Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R4",
+  "account": "一般会計",
+  "revenueTotal": 3885000,
+  "expenditureTotal": 3885000,
+  "prevRevenueTotal": 4965000,
+  "prevExpenditureTotal": 4965000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "村税",
+      "amount": 586174,
+      "prevAmount": 567975,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 38874,
+      "prevAmount": 35172,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 210,
+      "prevAmount": 293,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 1743,
+      "prevAmount": 1428,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式譲渡所得割交付金",
+      "amount": 1936,
+      "prevAmount": 829,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付税",
+      "amount": 2860,
+      "prevAmount": 1472,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 94232,
+      "prevAmount": 88618,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 2612,
+      "prevAmount": 4765,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 1497,
+      "prevAmount": 15397,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 1734163,
+      "prevAmount": 1483131,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 500,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 20606,
+      "prevAmount": 22723,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 39154,
+      "prevAmount": 45689,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 267454,
+      "prevAmount": 292507,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 162151,
+      "prevAmount": 147410,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 13602,
+      "prevAmount": 30057,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 110,
+      "prevAmount": 100,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 455984,
+      "prevAmount": 645501,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 20000,
+      "prevAmount": 20000,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 158238,
+      "prevAmount": 68432,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "村債",
+      "amount": 282900,
+      "prevAmount": 1493500,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 45315,
+      "prevAmount": 45590,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 699899,
+      "prevAmount": 2373265,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 708221,
+      "prevAmount": 689191,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 235181,
+      "prevAmount": 255024,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 725,
+      "prevAmount": 726,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 227179,
+      "prevAmount": 298355,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 188911,
+      "prevAmount": 110180,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 382754,
+      "prevAmount": 356847,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 30644,
+      "prevAmount": 20917,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 367757,
+      "prevAmount": 301835,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 971312,
+      "prevAmount": 506058,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "災害復旧費",
+      "amount": 18810,
+      "prevAmount": 0,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 8292,
+      "prevAmount": 7012,
+      "locator": {
+        "file": "R4_zaisei_kouhyou.pdf",
+        "page": 2
+      }
+    }
+  ]
+}

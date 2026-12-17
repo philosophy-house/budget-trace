@@ -1,0 +1,19 @@
+{
+  "sourceId": "nishikatsura-tosho-yosan-r6",
+  "files": [
+    {
+      "filename": "R6sainyu2-01.pdf",
+      "sha256": "dedb761bbac09fc05821a9d025b4e787a175368d51a2e86140e262739ecdf46b",
+      "bytes": 76763,
+      "fetchedAt": "2026-12-17T11:35:55.396Z",
+      "fetchedFrom": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/R6sainyu2-01.pdf"
+    },
+    {
+      "filename": "R6saisyutu-01.pdf",
+      "sha256": "bf9de5d5f041843e05c4fc20d595577b9203839423d895f1163979b8e073983c",
+      "bytes": 57706,
+      "fetchedAt": "2026-12-17T11:35:56.037Z",
+      "fetchedFrom": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/R6saisyutu-01.pdf"
+    }
+  ]
+}

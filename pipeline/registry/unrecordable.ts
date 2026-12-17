@@ -9493,6 +9493,80 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-209",
   },
   // ---- 第191巡ここまで ----
+  // ---- 第197巡（§13-215）----
+  {
+    // 出雲崎町（154059）R8。予算のページ（最終更新 2025-03-19）に R8 の予算書が無い。広報いずもざき 2026年4月号の予算の記事は円グラフで、款別の前年度額が無く一部の款を「その他」にまとめている。
+    code: "154059", name: "出雲崎町", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "令和8年度の予算書が掲載されていない（2026-12-17 時点）。広報紙の当初予算の記事は円グラフで、款ごとの前年度の額が無い。",
+    url: "https://www.town.izumozaki.niigata.jp/chosei/gyosei/izumozaki-yosann.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-215",
+  },
+  {
+    // 出雲崎町（154059）R5〜R2。予算のページは R7・R6 だけで、Wayback の _files の一覧にも令和の予算書は無い。WARP は館内限定公開。
+    code: "154059", name: "出雲崎町", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の概要が町のウェブサイトに無い（国立国会図書館の保存は館内限定公開）。",
+    url: "https://www.town.izumozaki.niigata.jp/chosei/gyosei/izumozaki-yosann.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-215",
+  },
+  {
+    // 南木曽町（204234）R7〜R2。予算のページは「当初予算の概要」（広報なぎそ の転載）だけで、円グラフ・款別の前年度額なし。R8・R7 は画像だけ、R6 は OCR が化け、R5〜R2 は旧サイト（WARP）の同じ様式。
+    code: "204234", name: "南木曽町", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書が掲載されていない。当初予算の概要（広報紙の転載）は円グラフで、款ごとの前年度の額が無い。",
+    url: "https://www.town.nagiso.nagano.jp/0000000115.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-215",
+  },
+  {
+    // 阿南町（長野・204048）。予算書・予算の概要がサイトに無い。広報あなん4月号は款別の予算額（万円）と増減率だけで前年度額の列が無く、歳入の一部を「その他（地方譲与税等）」にまとめる。
+    code: "204048", name: "阿南町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は款ごとの額を万円に丸めて増減率だけを示し、前年度の額が無く、歳入の一部の款をまとめている。",
+    url: "http://www.town.anan.nagano.jp/category/living-adm/town-information/koho-anan/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-215",
+  },
+  {
+    // 上松町（204226）。財政のページに予算の項目が無い（Wayback の全 URL にも予算書・概要なし）。広報あげまつは画像だけの PDF で円グラフ・「その他」統合、議会だよりは歳出の款別を万円で載せるだけで歳入と前年度が無い。
+    code: "204226", name: "上松町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は画像の円グラフで、議会だよりは歳出だけを万円で示し、どちらも款ごとの前年度の額が無い。",
+    url: "https://www.town.agematsu.nagano.jp/aboutus/gyosei/zaisei/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-215",
+  },
+  {
+    // 川上村（長野・203041）。予算書・予算の概要がサイトに無い。季刊かわかみ（R8・R7）と広報かわかみ（R6）の予算の記事は款別の当年度を万円で示す円グラフで、前年度との比較は会計ごとの合計だけ。
+    code: "203041", name: "川上村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は款ごとの額を万円に丸めた円グラフで、前年度と比べているのは会計ごとの合計だけ。",
+    url: "https://www.vill.kawakami.nagano.jp/www/contents/1001000000013/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-215",
+  },
+  {
+    // 下條村（204111）。村の財政状況のページは財政諸表・財務諸表だけ。広報志もじょう4月号（R8〜R2）は円グラフ（万円）で、前年度は総額と1人当たりだけ。
+    code: "204111", name: "下條村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は款ごとの額を万円に丸めた円グラフで、款ごとの前年度の額が無い。",
+    url: "https://www.vill-shimojo.jp/gyousei/gyousei-info/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-215",
+  },
+  {
+    // 野沢温泉村（205630）。財政・財務のページは財務書類・バランスシート・財政状況資料集（県へのリンク）だけで、予算書・予算の概要は現行サイトにも旧サイト（Wayback 2019〜2021）にも無い。広報はマチイロでだけ配信。
+    code: "205630", name: "野沢温泉村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "村のウェブサイト（現行・旧サイトとも）に予算書・予算の概要が掲載されていない。",
+    url: "https://www.vill.nozawaonsen.nagano.jp/www/genre/1000000000014/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-215",
+  },
+  {
+    // 舟橋村（163210）R7〜R2。財政のページの「予算」の欄は R8 で初めて現れた（WARP の財政ページ 2022-08・2023-08・2024-08・2025-08・2026-02 の写しに予算の欄が無い）。
+    code: "163210", name: "舟橋村", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の概要が村のウェブサイトに掲載されていない（予算書の掲載は令和8年度から）。",
+    url: "https://www.vill.funahashi.toyama.jp/gyosei_new/zaisei.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-215",
+  },
+  // ---- 第197巡ここまで ----
   // ---- 第184巡（§13-202）----
   {
     // 木曽岬町（243035）。町サイトに予算書・予算説明書・当初予算の概要のページが無い（財政の所管ページ /soshiki/8-13-0-0-0_3.html・サイトマップ・Wayback の全 URL 17,993件を確認）。

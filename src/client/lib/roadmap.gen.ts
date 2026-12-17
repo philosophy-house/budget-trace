@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1311,
+  "budgetCount": 1316,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8510,
-  "fileCount": 11236,
-  "archivedCount": 6520,
+  "sourceCount": 8528,
+  "fileCount": 11261,
+  "archivedCount": 6524,
   "licenseOpen": 164,
-  "licensePermission": 8249,
+  "licensePermission": 8267,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2321,6 +2321,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "西桂町",
+      "code": "194239",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "上田市",
       "code": "202037",
       "years": 7,
@@ -2425,6 +2431,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "松川町",
       "code": "204021",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "大桑村",
+      "code": "204307",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -7101,6 +7113,12 @@ export const ROADMAP_PROGRESS = {
       "code": "151009",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "出雲崎町",
+      "code": "154059",
+      "years": 2,
+      "range": "R6〜R7（2年度）"
     },
     {
       "name": "金沢市",
