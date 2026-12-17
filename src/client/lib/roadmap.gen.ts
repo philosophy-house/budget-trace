@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1328,
+  "budgetCount": 1332,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8585,
-  "fileCount": 11318,
+  "sourceCount": 8597,
+  "fileCount": 11330,
   "archivedCount": 6524,
   "licenseOpen": 164,
-  "licensePermission": 8324,
+  "licensePermission": 8336,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2053,6 +2053,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "八丈町",
       "code": "134015",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "小笠原村",
+      "code": "134210",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -7151,6 +7157,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（2年度）"
     },
     {
+      "name": "神津島村",
+      "code": "133647",
+      "years": 2,
+      "range": "R3〜R4（2年度）"
+    },
+    {
       "name": "鎌倉市",
       "code": "142042",
       "years": 2,
@@ -7221,6 +7233,12 @@ export const ROADMAP_PROGRESS = {
       "code": "205435",
       "years": 2,
       "range": "R6〜R7（2年度）"
+    },
+    {
+      "name": "栄村",
+      "code": "206024",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
     },
     {
       "name": "白川町",

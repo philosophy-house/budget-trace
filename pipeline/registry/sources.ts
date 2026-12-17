@@ -84017,6 +84017,123 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第208巡ここまで ----
+  // ---- 第209巡（§13-227）----
+  // 栄村（長野県下水内郡・団体コード 206024 ＝ 総務省 R6.json から実引き。千葉の栄町 123293＝sakae-chiba とは別団体）。
+  //   総務課「栄村の予算について」（/docs/2945.html）の「当初予算書」（一般会計＋特別会計の1冊）の「歳入歳出予算事項別明細書 １ 総括」。千円。
+  //   ⚠ サイトは http のみ（https は接続できない）。⚠ 歳出の財源内訳の列見出しが款1 に付き「国県支出金地方債その他議会費」のまま Σ差0 で通る ⇒ expenditureHeaderExtra（南木曽と同じ型）。
+  //   ⚠ R7 は ToUnicode 欠落（p.1 以外が化ける）⇒ decodeGarble で復号。R7 は表紙が無く R8 より1ページ前。
+  //   歳出の款13 は欠番（原典どおり・予備費が款14）。R8 の歳入は交通安全対策特別交付金の行が無い（R7 は 0／前年 100）。
+  //   前年度列は当初（R8 の前年度＝R7 の当年度が全款一致。R7 の前年度は広報さかえ 令和6年4月1日号「令和６年度 当初予算の概要」と一致）。
+  //   R6 以前はウェブに無い（このページは 2025-05 が初出・財政事情の公表はスキャン画像）⇒ unrecordable.ts。
+  //   ライセンスは信濃町と同じ雛形で unverified に落ちる ⇒ license-no-grant.ts。リンク条項のトップページ記載は免責の書き方 ⇒ noDeepLink なし。
+  ...([
+    ["R8", "/fs/4/3/9/1/0/_/R08_______.pdf", 9, 10, false],
+    ["R7", "/fs/4/2/7/0/0/_/__7_____.pdf", 8, 9, true],
+  ] as const).map(([fy, path, rp, ep, garble]) => ({
+    id: `sakae-nagano-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 栄村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "栄村",
+    url: `http://www.vill.sakae.nagano.jp${path}`,
+    landingPage: "http://www.vill.sakae.nagano.jp/docs/2945.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "栄村（一般会計・団体コード206024）",
+    license: "栄村公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、栄村及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、栄村に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、以下の申請書に必要事項を記載のうえ総務課までご提出ください。許諾を受けた場合にあっては、その帰属等を明記してください。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: ep,
+      revenueHeading: "歳 入", expenditureHeading: "歳 出",
+      expenditureHeaderExtra: "一般財源|国県支出金|特定財源|財源内訳",
+      ...(garble ? { decodeGarble: true } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 小笠原村（東京都・団体コード 134210 ＝ 総務省 R6.json から実引き）。予算（/zaisei/zaisei_yosan/）の
+  //   「一般会計当初予算議案・説明書」の「歳入歳出予算総括表」（1ページ1側）。単位は千円。印字のノンブルは無い。
+  //   歳入22款・歳出12〜13款（R4・R2 は災害復旧費を計上、R5・R3 は番号なしの廃止款で当年度 0）。款番号の欠番は原典どおり。
+  //   ⚠ 歳入款11「国有提供施設等所在市町村助成交付金」が2行に折り返し、間に空行が1本入る。
+  //   kanNameContinues＋AcrossBlank を付けないと「…助成交」で切れ、Σ は差0 のままゲートを素通りする。
+  //   ページは年度で動く（R6・R3 は 12、R5 は 10）。前年度列は当初（R8〜R2 の6ペアで全款一致）。骨格予算は無し。
+  //   H31 以前は年度一覧の見出しだけでリンク先が「#」⇒ unrecordable.ts。
+  //   リンク条項は「原則自由」＋リンク元 URL の連絡依頼・フレーム禁止で、トップページ指定は無い ⇒ noDeepLink なし。
+  ...([
+    ["R8", "2026/04/0597926b10baaafaf83cc86e26df4b5b.pdf", 13],
+    ["R7", "2025/03/ead542e4be76d07fe70b81f7e6752622.pdf", 13],
+    ["R6", "2020/01/2b5f107a1810a7e66edddf3a73f9ea60.pdf", 12],
+    ["R5", "2020/01/146e355a3d4e9883d113c2a6a88621a3.pdf", 10],
+    ["R4", "2020/01/53532df726809f715df46c0ea98474cf.pdf", 13],
+    ["R3", "2020/01/25848e8c20774f2c7574861d68d0d05f.pdf", 12],
+    ["R2", "2020/01/52ee7a02648c0cf5e23537dc075afb07.pdf", 13],
+  ] as const).map(([fy, path, p]) => ({
+    id: `ogasawara-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 小笠原村一般会計当初予算議案・説明書（歳入歳出予算総括表）`,
+    publisher: "小笠原村",
+    url: `https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/${path}`,
+    landingPage: "https://www.vill.ogasawara.tokyo.jp/zaisei/zaisei_yosan/",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "小笠原村（一般会計・団体コード134210）",
+    license: "小笠原村公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、小笠原村公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: p, expenditurePage: p + 1,
+      revenueHeading: "（１）歳入", expenditureHeading: "（２）歳出",
+      kanNameContinues: { revenue: [11] },
+      kanNameContinuesAcrossBlank: true,
+    },
+  } satisfies SourceEntry)),
+  // 木祖村（長野県木曽郡・団体コード 204251 ＝ 総務省 R6.json から実引き。木曽町 204323＝kiso とは別団体）。
+  //   議会「過去の議案（令和8年3月）」（/gyoseijoho/gikai/gian-9.html）の議案第23号「令和８年度 木祖村一般会計予算」（120ページ）の
+  //   「歳入歳出予算事項別明細書 １ 総括」。千円。物理 p.12 歳入・p.13 歳出（印字 9・10）。款番号の欠番（歳入7・12・歳出5・11）は原典どおり。
+  //   ⚠ expenditureHeaderExtra は必須。無いと歳出の款1 が「一般財源国県支出金地方債その他議会費」になり Σ差0 のまま通る（南木曽町と同じ型）。
+  //   前年度列は R7 当初（議会報 №191 の R7 当初 32億5,884万円 ＝ 前年度合計 3,258,842 千円。広報きそ 395号 p.8 とも一致）。
+  //   ⚠ 議案ページは会議ごとに gian-N.html を作り直し、古いページは消える（gian-1〜8 は 404）。R7〜R2 の予算書はウェブに無い ⇒ unrecordable.ts。
+  //   リンク条項「リンク先については、木祖村公式ホームページトップページ…にお願いします」＋URL の通知依頼 ⇒ noDeepLink（戸沢村と同じ型）。
+  {
+    id: "kisomura-yosansho-r8",
+    title: "令和8年度 木祖村一般会計予算（歳入歳出予算事項別明細書 総括）",
+    publisher: "木祖村",
+    url: "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/documents/gian/R8.gian_23.pdf",
+    landingPage: "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/gian-9.html",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "木祖村（一般会計・団体コード204251）",
+    license: "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、木祖村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 12, expenditurePage: 13,
+      revenueHeading: "歳 入", expenditureHeading: "歳 出",
+      expenditureHeaderExtra: "一般財源|国県支出金|特定財源|財源内訳",
+    },
+  },
+  // 神津島村（東京都・団体コード 133647 ＝ 総務省 R6.json から実引き）。一般会計予算書の「歳入歳出予算事項別明細書 １ 総括」（千円）。
+  //   企画財政課のお知らせ「令和N年度一般会計予算の公表について」に置かれているのは R4・R3 だけ。
+  //   R8〜R5 は予算書を公開しておらず、議会だよりの「各会計別の予算」（会計ごとの合計）しか無い ⇒ unrecordable.ts。R2 以前は旧サイトにも予算記事が無い。
+  //   物理ページは R4・R3 とも 7/8（印字は ─6─/─7─）。前年度列は当初（R3 本年度＝R4 前年度で全30款一致）。
+  //   ⚠ HeaderExtra を外すと、Σ差0 のまま款1 が「歳入歳出予算事項別明細書総括村税」／「一般財源…議会費」に壊れる。
+  //   ライセンスはフッターの「Copyright © 2023」だけで規約のページが無い（熊野市と同じ書き方）⇒ license-no-grant.ts。リンク条項も無い ⇒ noDeepLink なし。
+  ...([
+    ["R4", "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20220401-yosansyo.pdf", "https://www.vill.kouzushima.tokyo.jp/2022-0401-3/"],
+    ["R3", "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20210413-yosan.pdf", "https://www.vill.kouzushima.tokyo.jp/2021-0413-2/"],
+  ] as const).map(([fy, url, landingPage]) => ({
+    id: `kouzushima-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 神津島村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "神津島村",
+    url,
+    landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "神津島村（一般会計・団体コード133647）",
+    license: "Copyright © 2023（神津島村公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは村サイトに見当たらない（2026-12-17 時点で確認）。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 7, expenditurePage: 8,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      revenueHeaderExtra: "事項別明細書|^[1１]総括$",
+      expenditureHeaderExtra: "一般財源|国庫支出金",
+    },
+  } satisfies SourceEntry)),
+  // ---- 第209巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
