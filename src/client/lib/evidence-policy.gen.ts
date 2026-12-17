@@ -64086,5 +64086,155 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20201204/20201204003828/https://www.town.nakatosa.lg.jp/download/?t=LD&id=1311&fid=8886",
     "license": "当ウェブサイトに掲載されている記事、画像等、全ての情報の権利は中土佐町が所有しております。記事、画像等、全ての情報の無断転載等を禁じます。",
     "target": "file"
+  },
+  "/sources/kudoyama-yosansho-r8/06_r8hp_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kudoyama.lg.jp/soumu/joho/yosan.html",
+    "license": "このサイトの著作権は、九度山町役場にあります。掲載されている文章、画像、ロゴマークなどのすべての著作権は九度山町役場に帰属します。これら著作権が発生するものに関して、ご利用者が営利を目的とせずに個人で利用される場合を除き、九度山町役場に無断で使用することは一切できません。万が一、発覚した場合、しかるべき処置を行います。なお、営利を含め、当サイトに掲載されている内容を転載などの目的で使用される際は、九度山町役場までご一報ください。",
+    "target": "page"
+  },
+  "/sources/kudoyama-yosansho-r7/r7hp_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kudoyama.lg.jp/soumu/joho/yosan.html",
+    "license": "このサイトの著作権は、九度山町役場にあります。掲載されている文章、画像、ロゴマークなどのすべての著作権は九度山町役場に帰属します。これら著作権が発生するものに関して、ご利用者が営利を目的とせずに個人で利用される場合を除き、九度山町役場に無断で使用することは一切できません。万が一、発覚した場合、しかるべき処置を行います。なお、営利を含め、当サイトに掲載されている内容を転載などの目的で使用される際は、九度山町役場までご一報ください。",
+    "target": "page"
+  },
+  "/sources/geisei-yosansho-r8/pbf20260313093030.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.geisei.kochi.jp/pbfile/m001950/pbf20260313093030.pdf",
+    "license": "Copyright (C) Geisei Village All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/geisei-yosansho-r7/pbf20250314164717.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.geisei.kochi.jp/pbfile/m001751/pbf20250314164717.pdf",
+    "license": "Copyright (C) Geisei Village All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/geisei-yosansho-r6/pbf20240318130241.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.geisei.kochi.jp/pbfile/m001560/pbf20240318130241.pdf",
+    "license": "Copyright (C) Geisei Village All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/matsuno-yosansho-r8/7015.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7015.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/matsuno-yosansho-r7/6374.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.matsuno.ehime.jp/uploaded/attachment/6374.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/matsuno-yosansho-r6/5590.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.matsuno.ehime.jp/uploaded/attachment/5590.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/matsuno-yosansho-r5/4909.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.matsuno.ehime.jp/uploaded/attachment/4909.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/matsuno-yosansho-r4/4140.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.matsuno.ehime.jp/uploaded/attachment/4140.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/matsuno-yosansho-r2/2875.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.matsuno.ehime.jp/uploaded/attachment/2875.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/hiezu-yosan-jokyo-r7/1sui-ru-sui-chu-zhuang-kuang-_yi-ban-hui-ji-_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.hiezu.jp/wp-content/uploads/2026/03/1sui-ru-sui-chu-zhuang-kuang-_yi-ban-hui-ji-_1.pdf",
+    "license": "「日吉津村役場サイト」内の文章・写真・イラスト・動画などは、日吉津村役場及びその関係機関ならびに第三者が有する著作権、特許権、商標権その他の権利により保護されております。当サイトにあるこれらのコンテンツの無断転用・無断転載をお断りいたします。",
+    "target": "file"
+  },
+  "/sources/hiezu-yosan-jokyo-r5/1sui-ru-sui-chu-zhuang-kuang-_yi-ban-hui-ji.pdf": {
+    "mode": "origin",
+    "href": "https://www.hiezu.jp/wp-content/uploads/2023/04/1sui-ru-sui-chu-zhuang-kuang-_yi-ban-hui-ji.pdf",
+    "license": "「日吉津村役場サイト」内の文章・写真・イラスト・動画などは、日吉津村役場及びその関係機関ならびに第三者が有する著作権、特許権、商標権その他の権利により保護されております。当サイトにあるこれらのコンテンツの無断転用・無断転載をお断りいたします。",
+    "target": "file"
+  },
+  "/sources/hiezu-yosan-jokyo-r4/1sui-ru-sui-chu-zhuang-kuang-_yi-ban-hui-ji-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.hiezu.jp/wp-content/uploads/2022/03/1sui-ru-sui-chu-zhuang-kuang-_yi-ban-hui-ji-1.pdf",
+    "license": "「日吉津村役場サイト」内の文章・写真・イラスト・動画などは、日吉津村役場及びその関係機関ならびに第三者が有する著作権、特許権、商標権その他の権利により保護されております。当サイトにあるこれらのコンテンツの無断転用・無断転載をお断りいたします。",
+    "target": "file"
+  },
+  "/sources/hiezu-yosan-jokyo-r3/1sui-ru-sui-chu-zhuang-kuang-_yi-ban-hui-ji.pdf": {
+    "mode": "origin",
+    "href": "https://www.hiezu.jp/wp-content/uploads/2021/04/1sui-ru-sui-chu-zhuang-kuang-_yi-ban-hui-ji.pdf",
+    "license": "「日吉津村役場サイト」内の文章・写真・イラスト・動画などは、日吉津村役場及びその関係機関ならびに第三者が有する著作権、特許権、商標権その他の権利により保護されております。当サイトにあるこれらのコンテンツの無断転用・無断転載をお断りいたします。",
+    "target": "file"
+  },
+  "/sources/hiezu-yosan-soukatsu-r6/r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf": {
+    "mode": "origin",
+    "href": "https://www.hiezu.jp/wp-content/uploads/2025/04/r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+    "license": "「日吉津村役場サイト」内の文章・写真・イラスト・動画などは、日吉津村役場及びその関係機関ならびに第三者が有する著作権、特許権、商標権その他の権利により保護されております。当サイトにあるこれらのコンテンツの無断転用・無断転載をお断りいたします。",
+    "target": "file"
+  },
+  "/sources/hiezu-yosan-soukatsu-r6/r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf": {
+    "mode": "origin",
+    "href": "https://www.hiezu.jp/wp-content/uploads/2025/04/r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+    "license": "「日吉津村役場サイト」内の文章・写真・イラスト・動画などは、日吉津村役場及びその関係機関ならびに第三者が有する著作権、特許権、商標権その他の権利により保護されております。当サイトにあるこれらのコンテンツの無断転用・無断転載をお断りいたします。",
+    "target": "file"
+  },
+  "/sources/nichinan-tottori-yosansho-r8/202603R8yosannsho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nichinan.lg.jp/soshikikarasagasu/gikaijimukyoku/gikai/4/r8/22340.html",
+    "license": "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/nichinan-tottori-yosansho-r8/202603ketugou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nichinan.lg.jp/soshikikarasagasu/gikaijimukyoku/gikai/4/r8/22340.html",
+    "license": "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/nichinan-tottori-yosansho-r7/R702toushoyosansho.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nichinan.lg.jp/soshikikarasagasu/gikaijimukyoku/gikai/4/r7/21158.html",
+    "license": "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/nichinan-tottori-yosansho-r6/r60309.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nichinan.lg.jp/soshikikarasagasu/gikaijimukyoku/gikai/4/r6/18689.html",
+    "license": "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/nichinan-tottori-yosansho-r5/r50309.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nichinan.lg.jp/soshikikarasagasu/gikaijimukyoku/gikai/4/r5/11393.html",
+    "license": "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/nichinan-tottori-yosansho-r4/r40320.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nichinan.lg.jp/soshikikarasagasu/gikaijimukyoku/gikai/4/r4/5242.html",
+    "license": "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/nichinan-tottori-yosansho-r3/r30217.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nichinan.lg.jp/soshikikarasagasu/gikaijimukyoku/gikai/4/r3/2818.html",
+    "license": "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/nichinan-tottori-yosansho-r2/atc_1585068037.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nichinan.lg.jp/soshikikarasagasu/gikaijimukyoku/gikai/4/r2/475.html",
+    "license": "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。",
+    "target": "page"
   }
 };
