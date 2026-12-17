@@ -79916,7 +79916,7 @@ export const SOURCES: SourceEntry[] = [
       expenditureCropX: { from: 65, to: 842 },
       amountIntIndex: { expenditure: 0 },
       prevIntIndex: { expenditure: 3 },
-      ...(fy === "R6" ? { prevNote: "前年度（令和5年度）の当初予算は、町長の改選期のため骨格予算として編成されています（町の「令和5年度予算大綱」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。" } : {}),
+      ...(fy === "R6" ? { prevNote: "前年度（令和5年度）の当初予算は、改選期のため骨格予算として編成されています（町の「令和5年度予算大綱」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。" } : {}),
     },
   } satisfies SourceEntry)),
   // 鹿追町（北海道河東郡・団体コード016349 ＝ 総務省 R6.json から実引き）。町議会「議事日程・議案」（/gikai/nittei/RN/）の第1回定例会の
@@ -79949,7 +79949,7 @@ export const SOURCES: SourceEntry[] = [
       revenueHeading: "総括", expenditureHeading: "（歳出）",
       expenditureHeaderExtra: "一般財源|国道支出金",
       visibleTextOnly: true,
-      ...(fy === "R6" ? { prevNote: "前年度（令和5年度）の当初予算は、町長の改選期のため骨格予算として編成されています（町の広報「広報しかおい」2023年5月号）。前年度額はその骨格予算の当初額で、その後の補正を含みません（同 2024年5月号の予算の記事は、前年度の肉付け後の額と比べています）。" } : {}),
+      ...(fy === "R6" ? { prevNote: "前年度（令和5年度）の当初予算は、町長の改選期のため骨格予算として編成されています（町の広報「広報しかおい」2023年5月号）。前年度額はその骨格予算の当初額で、その後の補正を含みません。" } : {}),
     },
   } satisfies SourceEntry)),
   // 池田町（北海道中川郡・十勝。団体コード016446 ＝ 総務省 R6.json から実引き。福井・長野・岐阜・徳島の池田町、大阪府池田市とは別）。
@@ -80015,16 +80015,17 @@ export const SOURCES: SourceEntry[] = [
   //   歳出の款11「給与費」（職員給与の一括計上）、R5・R4 の「分担金および負担金」「使用料および手数料」は原典の表記どおり。R2 の末尾に廃款「自動車取得税交付金」（0／23,100）。
   //   前年度列は当初（R8↔R7〜R3↔R2 の6組で全款一致・R2 の前年度合計 8,558,038 は H31 の広報4月号の当年度と一致）。「骨格」は7年度とも0件。議決は R8〜R5 原案可決。
   //   R5〜R2 は現行サイトから消えている（302 → 404）。WARP は館内限定公開なので Wayback の写し（R2 は 2020-11-24 の写しが 1MB で切れているので 2022-03-02 の写し）。
+  //   R5〜R2 の landingPage はその年の広報の一覧（Wayback の写し）。現行の一覧（/kouhou/）は 2024〜2026 しか載せていない。
   // ライセンス: サイトポリシー（/website/2017-0402-2251-12.html）「…許可なく複製・転用などを行うことを禁止します。」⇒ 語彙で要許可。オープンデータのページは無い。
   // リンク: 「…リンクはトップページ(…)へのリンクとし、サイト内の個別ページへのリンクは行わないでください。」⇒ §11h の第2群で noDeepLink。
   ...([
     ["R8", "https://www.townhamanaka.jp/kouhou/2026/files/04/2026-04_web.pdf", 19, "https://www.townhamanaka.jp/kouhou/2026/2026-0402-1552-55.html"],
     ["R7", "https://www.townhamanaka.jp/kouhou/2025/files/04/_2025-04_web.pdf", 19, "https://www.townhamanaka.jp/kouhou/2025/2025-0401-1613-55.html"],
     ["R6", "https://www.townhamanaka.jp/kouhou/2024/files/04/_2024-04_web.pdf", 19, "https://www.townhamanaka.jp/kouhou/2024/2024-0410-1405-55.html"],
-    ["R5", "https://web.archive.org/web/20230327172447id_/https://www.townhamanaka.jp/kouhou/2023/files/01/_2023-04_web.pdf", 19, "https://www.townhamanaka.jp/kouhou/"],
-    ["R4", "https://web.archive.org/web/20220328235519id_/https://www.townhamanaka.jp/kouhou/2022/files/01/2022-04_web.pdf", 19, "https://www.townhamanaka.jp/kouhou/"],
-    ["R3", "https://web.archive.org/web/20220302075539id_/https://www.townhamanaka.jp/kouhou/kouhou2021/files/01/2021-04_web.pdf", 20, "https://www.townhamanaka.jp/kouhou/"],
-    ["R2", "https://web.archive.org/web/20220302075832id_/https://www.townhamanaka.jp/kouhou/kouhou2020/files/01/2020-04_web.pdf", 20, "https://www.townhamanaka.jp/kouhou/"],
+    ["R5", "https://web.archive.org/web/20230327172447id_/https://www.townhamanaka.jp/kouhou/2023/files/01/_2023-04_web.pdf", 19, "https://web.archive.org/web/20230921080120/https://www.townhamanaka.jp/kouhou/2023/index.html"],
+    ["R4", "https://web.archive.org/web/20220328235519id_/https://www.townhamanaka.jp/kouhou/2022/files/01/2022-04_web.pdf", 19, "https://web.archive.org/web/20221007183529/https://www.townhamanaka.jp/kouhou/2022/index.html"],
+    ["R3", "https://web.archive.org/web/20220302075539id_/https://www.townhamanaka.jp/kouhou/kouhou2021/files/01/2021-04_web.pdf", 20, "https://web.archive.org/web/20221007191743/https://www.townhamanaka.jp/kouhou/kouhou2021/index.html"],
+    ["R2", "https://web.archive.org/web/20220302075832id_/https://www.townhamanaka.jp/kouhou/kouhou2020/files/01/2020-04_web.pdf", 20, "https://web.archive.org/web/20201026164351/https://www.townhamanaka.jp/kouhou/kouhou2020/index.html"],
   ] as const).map(([fy, url, page, landingPage]) => ({
     id: `hamanaka-kouhou-tousho-yosan-${fy.toLowerCase()}`,
     title: `${eraYear(fy)}年度 浜中町 当初予算（広報はまなか4月号 歳入・歳出内訳比較）`,
