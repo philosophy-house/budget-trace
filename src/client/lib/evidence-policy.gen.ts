@@ -62335,6 +62335,48 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "池田町公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、池田町の許可なく複製、転用等をすることは法律で禁止されています。",
     "target": "file"
   },
+  "/sources/hamanaka-kouhou-tousho-yosan-r8/2026-04_web.pdf": {
+    "mode": "origin",
+    "href": "https://www.townhamanaka.jp/kouhou/2026/2026-0402-1552-55.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r7/_2025-04_web.pdf": {
+    "mode": "origin",
+    "href": "https://www.townhamanaka.jp/kouhou/2025/2025-0401-1613-55.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r6/_2024-04_web.pdf": {
+    "mode": "origin",
+    "href": "https://www.townhamanaka.jp/kouhou/2024/2024-0410-1405-55.html",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r5/_2023-04_web.pdf": {
+    "mode": "origin",
+    "href": "https://www.townhamanaka.jp/kouhou/",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r4/2022-04_web.pdf": {
+    "mode": "origin",
+    "href": "https://www.townhamanaka.jp/kouhou/",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r3/2021-04_web.pdf": {
+    "mode": "origin",
+    "href": "https://www.townhamanaka.jp/kouhou/",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
+  "/sources/hamanaka-kouhou-tousho-yosan-r2/2020-04_web.pdf": {
+    "mode": "origin",
+    "href": "https://www.townhamanaka.jp/kouhou/",
+    "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    "target": "page"
+  },
   "/sources/mamurogawa-yosan-gaiyo-r8/R8yosangaiyo.pdf": {
     "mode": "origin",
     "href": "https://www.town.mamurogawa.yamagata.jp/material/files/group/2/R8yosangaiyo.pdf",

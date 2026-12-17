@@ -80008,6 +80008,43 @@ export const SOURCES: SourceEntry[] = [
       expenditureHeaderExtra: "一般財源|国道支出金",
     },
   },
+  // 浜中町（北海道厚岸郡・団体コード016632 ＝ 総務省 R6.json から実引き）。予算書・予算の概要はウェブに無い（財政係・「浜中町の財政」・サイトマップに予算のページ0件）。
+  //   広報はまなか4月号の「令和N年度当初予算」（歳入内訳比較・歳出内訳比較・千円・前年度列つき）を使う。物理 p.19（R3・R2 は p.20）＝印字と同じ。
+  //   左右2表の横並び ⇒ CropX 0〜297 / 297〜595。款番号なし ⇒ kanNoless＋kanNoNumbers（無いと「国有提供施設等所在／300 300 0／市町村助成交付金」の 300 を款番号と読む）。
+  //   歳出の帯の表題「93億4,077万5千円」⇒ expenditureHeaderExtra「億」。R3・R2 は空欄が「－」「-」⇒ dashAsZero。R6〜R4 は「歳入内訳比較」の語が無いので見出しは「単位：千円」。
+  //   歳出の款11「給与費」（職員給与の一括計上）、R5・R4 の「分担金および負担金」「使用料および手数料」は原典の表記どおり。R2 の末尾に廃款「自動車取得税交付金」（0／23,100）。
+  //   前年度列は当初（R8↔R7〜R3↔R2 の6組で全款一致・R2 の前年度合計 8,558,038 は H31 の広報4月号の当年度と一致）。「骨格」は7年度とも0件。議決は R8〜R5 原案可決。
+  //   R5〜R2 は現行サイトから消えている（302 → 404）。WARP は館内限定公開なので Wayback の写し（R2 は 2020-11-24 の写しが 1MB で切れているので 2022-03-02 の写し）。
+  // ライセンス: サイトポリシー（/website/2017-0402-2251-12.html）「…許可なく複製・転用などを行うことを禁止します。」⇒ 語彙で要許可。オープンデータのページは無い。
+  // リンク: 「…リンクはトップページ(…)へのリンクとし、サイト内の個別ページへのリンクは行わないでください。」⇒ §11h の第2群で noDeepLink。
+  ...([
+    ["R8", "https://www.townhamanaka.jp/kouhou/2026/files/04/2026-04_web.pdf", 19, "https://www.townhamanaka.jp/kouhou/2026/2026-0402-1552-55.html"],
+    ["R7", "https://www.townhamanaka.jp/kouhou/2025/files/04/_2025-04_web.pdf", 19, "https://www.townhamanaka.jp/kouhou/2025/2025-0401-1613-55.html"],
+    ["R6", "https://www.townhamanaka.jp/kouhou/2024/files/04/_2024-04_web.pdf", 19, "https://www.townhamanaka.jp/kouhou/2024/2024-0410-1405-55.html"],
+    ["R5", "https://web.archive.org/web/20230327172447id_/https://www.townhamanaka.jp/kouhou/2023/files/01/_2023-04_web.pdf", 19, "https://www.townhamanaka.jp/kouhou/"],
+    ["R4", "https://web.archive.org/web/20220328235519id_/https://www.townhamanaka.jp/kouhou/2022/files/01/2022-04_web.pdf", 19, "https://www.townhamanaka.jp/kouhou/"],
+    ["R3", "https://web.archive.org/web/20220302075539id_/https://www.townhamanaka.jp/kouhou/kouhou2021/files/01/2021-04_web.pdf", 20, "https://www.townhamanaka.jp/kouhou/"],
+    ["R2", "https://web.archive.org/web/20220302075832id_/https://www.townhamanaka.jp/kouhou/kouhou2020/files/01/2020-04_web.pdf", 20, "https://www.townhamanaka.jp/kouhou/"],
+  ] as const).map(([fy, url, page, landingPage]) => ({
+    id: `hamanaka-kouhou-tousho-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 浜中町 当初予算（広報はまなか4月号 歳入・歳出内訳比較）`,
+    publisher: "浜中町",
+    url,
+    landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "浜中町（一般会計・団体コード016632）",
+    license: "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: page, expenditurePage: page,
+      revenueCropX: { from: 0, to: 297 }, expenditureCropX: { from: 297, to: 595 },
+      revenueHeading: "単位：千円", expenditureHeading: "単位：千円",
+      expenditureHeaderExtra: "億",
+      kanNoless: true, kanNoNumbers: true, dashAsZero: true,
+    },
+  } satisfies SourceEntry)),
   // ---- 第185巡ここまで ----
   // ---- 第180巡（2026-12-10・docs/data-sources.md §13-198） ----
   // 真室川町（山形県最上郡・団体コード 063649 ＝ 総務省 R6.json から実引き）。「当初予算概要説明書」p.7「歳入 款別」・p.9「歳出 款別」（千円）。

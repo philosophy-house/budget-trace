@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1280,
+  "budgetCount": 1281,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8347,
-  "fileCount": 11070,
-  "archivedCount": 6509,
+  "sourceCount": 8354,
+  "fileCount": 11077,
+  "archivedCount": 6513,
   "licenseOpen": 164,
-  "licensePermission": 8086,
+  "licensePermission": 8093,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -943,6 +943,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "浦幌町",
       "code": "016497",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "浜中町",
+      "code": "016632",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },

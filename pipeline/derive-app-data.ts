@@ -5274,6 +5274,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r4"] as const).map((fy) => ({
       srcId: `shikaoi-yosansho-${fy}`, muniCode: "016349", muniName: "鹿追町", prefName: "北海道", isPref: false,
     })),
+    // 浜中町は広報はまなか4月号の当初予算の内訳比較（R5〜R2 は Wayback の写し）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hamanaka-kouhou-tousho-yosan-${fy}`, muniCode: "016632", muniName: "浜中町", prefName: "北海道", isPref: false,
+    })),
     // ---- 第185巡ここまで ----
     // 第175巡（§13-193）。長南町は予算大綱（予算概要）の一般会計予算【歳入】【歳出】（予算書は全年度スキャン）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

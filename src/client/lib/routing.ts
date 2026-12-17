@@ -713,6 +713,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "016411": "taiki", // 北海道大樹町。⚠ 三重県大紀町 244716 を足すときは "taiki-mie"
   "016349": "shikaoi",
   "016446": "ikeda-hokkaido", // ⚠ 大阪府池田市 272043 が "ikeda"、長野県池田町 204811 が "ikeda-nagano"
+  "016632": "hamanaka",
   // ---- 第185巡ここまで ----
   // 第173巡（2026-12-10・§13-191）
   "406023": "soeda",
