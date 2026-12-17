@@ -798,4 +798,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "435104", name: "相良村", fy: "R6", evidence: "議会だよりさがら59号（2024-05-09）「令和６年度相良村一般会計予算（骨格）」「議案第８号 令和６年度相良村一般会計予算（骨格）」、同じ号に「令和６年度相良村一般会計補正予算（肉付）」（2026-12-17 に pdftotext で照合）。R6・R7 は未収録（億万千円の表記・unrecordable.ts）", ref: "docs/data-sources.md §13-217" },
   { code: "473014", name: "国頭村", fy: "R2", evidence: "広報くにがみ 165号（2020年7月号・/kunigami-village/wp-content/uploads/2020/07/kouhou202007.pdf）の施政方針「一般会計の予算規模は骨格予算に本年度の施策と新型コロナウイルスに対応する経済対策等を盛り込み５，７０９，９９５千円の予算となっております。」（2026-12-17 に pdftotext で照合）。国頭村は未収録（予算書・概要がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-217" },
   { code: "435066", name: "湯前町", fy: "R5", evidence: "町「財政事情の公表」令和6年5月号（kiji0033344・Wayback 20240501120342 の写し）p.1「～令和6年度一般会計予算状況 昨年度の当初予算と比べて、617,604千円（15.5％）増えています。※昨年度は骨格予算」（2026-12-17 に pdftotext で照合）。湯前町は未収録（歳出の前年度の額が無い・unrecordable.ts）", ref: "docs/data-sources.md §13-217" },
+  // 第208巡（2026-12-17・docs/data-sources.md §13-226）
+  { code: "054640", name: "東成瀬村", fy: "R8", evidence: "東成瀬村議会だより No.225（令和８年４月20日発行・/wp-content/uploads/2023/10/gikaidayori225.pdf）物理 p.2「村長選を控え、前年比▲12.4％のコンパクト「骨格予算」。」（2026-12-17 に pdftotext で照合）。R8 は未収録（予算書・概要がウェブに無い・unrecordable.ts）。R9 を足すときは前年度列が当初か肉付け後かを確かめる", ref: "docs/data-sources.md §13-226" },
 ];
