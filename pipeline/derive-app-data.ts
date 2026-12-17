@@ -5689,6 +5689,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7"] as const).map((fy) => ({
       srcId: `sakae-nagano-yosansho-${fy}`, muniCode: "206024", muniName: "栄村", prefName: "長野県", isPref: false,
     })),
+    // 小笠原村は R8〜R2 の予算議案・説明書の総括表（H31 以前はファイルが無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ogasawara-yosansho-${fy}`, muniCode: "134210", muniName: "小笠原村", prefName: "東京都", isPref: false,
+    })),
     // ---- 第209巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。

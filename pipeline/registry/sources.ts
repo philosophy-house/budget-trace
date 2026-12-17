@@ -83635,6 +83635,40 @@ export const SOURCES: SourceEntry[] = [
       ...(garble ? { decodeGarble: true } : {}),
     },
   } satisfies SourceEntry)),
+  // 小笠原村（東京都・団体コード 134210 ＝ 総務省 R6.json から実引き）。予算（/zaisei/zaisei_yosan/）の
+  //   「一般会計当初予算議案・説明書」の「歳入歳出予算総括表」（1ページ1側）。単位は千円。印字のノンブルは無い。
+  //   歳入22款・歳出12〜13款（R4・R2 は災害復旧費を計上、R5・R3 は番号なしの廃止款で当年度 0）。款番号の欠番は原典どおり。
+  //   ⚠ 歳入款11「国有提供施設等所在市町村助成交付金」が2行に折り返し、間に空行が1本入る。
+  //   kanNameContinues＋AcrossBlank を付けないと「…助成交」で切れ、Σ は差0 のままゲートを素通りする。
+  //   ページは年度で動く（R6・R3 は 12、R5 は 10）。前年度列は当初（R8〜R2 の6ペアで全款一致）。骨格予算は無し。
+  //   H31 以前は年度一覧の見出しだけでリンク先が「#」⇒ unrecordable.ts。
+  //   リンク条項は「原則自由」＋リンク元 URL の連絡依頼・フレーム禁止で、トップページ指定は無い ⇒ noDeepLink なし。
+  ...([
+    ["R8", "2026/04/0597926b10baaafaf83cc86e26df4b5b.pdf", 13],
+    ["R7", "2025/03/ead542e4be76d07fe70b81f7e6752622.pdf", 13],
+    ["R6", "2020/01/2b5f107a1810a7e66edddf3a73f9ea60.pdf", 12],
+    ["R5", "2020/01/146e355a3d4e9883d113c2a6a88621a3.pdf", 10],
+    ["R4", "2020/01/53532df726809f715df46c0ea98474cf.pdf", 13],
+    ["R3", "2020/01/25848e8c20774f2c7574861d68d0d05f.pdf", 12],
+    ["R2", "2020/01/52ee7a02648c0cf5e23537dc075afb07.pdf", 13],
+  ] as const).map(([fy, path, p]) => ({
+    id: `ogasawara-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 小笠原村一般会計当初予算議案・説明書（歳入歳出予算総括表）`,
+    publisher: "小笠原村",
+    url: `https://www.vill.ogasawara.tokyo.jp/wp-content/uploads/sites/2/${path}`,
+    landingPage: "https://www.vill.ogasawara.tokyo.jp/zaisei/zaisei_yosan/",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "小笠原村（一般会計・団体コード134210）",
+    license: "小笠原村公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、小笠原村公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: p, expenditurePage: p + 1,
+      revenueHeading: "（１）歳入", expenditureHeading: "（２）歳出",
+      kanNameContinues: { revenue: [11] },
+      kanNameContinuesAcrossBlank: true,
+    },
+  } satisfies SourceEntry)),
   // ---- 第209巡ここまで ----
 ];
 
