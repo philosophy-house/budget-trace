@@ -8933,10 +8933,10 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
   },
   {
-    // 球磨村（435139）R6〜R2。予算・決算のページ（list00235）の予算書は R8・R7 だけで、旧サイトの財政カテゴリ（Wayback 2025-02）にも予算書が無い。広報の予算特集は構成比だけで款別の前年度の額が無い。
+    // 球磨村（435139）R6〜R2。予算・決算のページ（list00235）の予算書は R8・R7 だけで、旧サイトの財政カテゴリ（Wayback 2025-02）にも予算書が無い。
     code: "435139", name: "球磨村", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material"],
-    reason: "この年度の予算書は村のウェブサイトに掲載されていない。広報紙の予算特集には款別の前年度の額が無い。",
+    reason: "この年度の予算書は村のウェブサイトに掲載されていない。",
     url: "https://www.kumamura.com/list00235.html",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-222",
   },
