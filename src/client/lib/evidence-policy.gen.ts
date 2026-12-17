@@ -65419,6 +65419,90 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
     "target": "page"
   },
+  "/sources/rusutsu-tousyo-yosan-r8/01r8tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html",
+    "license": "留寿都村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、留寿都村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/rusutsu-tousyo-yosan-r7/r7tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html",
+    "license": "留寿都村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、留寿都村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/rusutsu-tousyo-yosan-r6/r6tousyoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html",
+    "license": "留寿都村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、留寿都村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/rusutsu-tousyo-yosan-r5/r5tousyoyosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/web/20240705174500/https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html",
+    "license": "留寿都村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、留寿都村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/rusutsu-tousyo-yosan-r4/r4tousyoyosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/web/20230406194335/https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html",
+    "license": "留寿都村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、留寿都村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/rusutsu-tousyo-yosan-r3/r3tousyoyosan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/web/20230406194335/https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html",
+    "license": "留寿都村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、留寿都村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/rusutsu-tousyo-yosan-r2/jfyr_02_toushoyosann.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/web/20220706051243/https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html",
+    "license": "留寿都村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、留寿都村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/horonobe-yosan-setsumei-r8/le009f000001xeoo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.horonobe.lg.jp/www4/section/soumu/le009f00000001fv-att/le009f000001xeoo.pdf",
+    "license": "当サイト上のコンテンツ（写真、ロゴ、文章など）に関する著作権は、原則として幌延町が有しております(一部記載のあるものやフリー素材については、除きます)。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、幌延町の許可を得ずにコンテンツを無断で複製・転用することは、著作権法に基づき固く禁じます。",
+    "target": "file"
+  },
+  "/sources/horonobe-yosan-setsumei-r7/le009f000001vjsg.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.horonobe.lg.jp/www4/section/soumu/le009f00000001fv-att/le009f000001vjsg.pdf",
+    "license": "当サイト上のコンテンツ（写真、ロゴ、文章など）に関する著作権は、原則として幌延町が有しております(一部記載のあるものやフリー素材については、除きます)。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、幌延町の許可を得ずにコンテンツを無断で複製・転用することは、著作権法に基づき固く禁じます。",
+    "target": "file"
+  },
+  "/sources/horonobe-yosan-setsumei-r6/le009f000001t5x9.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.horonobe.lg.jp/www4/section/soumu/le009f00000001fv-att/le009f000001t5x9.pdf",
+    "license": "当サイト上のコンテンツ（写真、ロゴ、文章など）に関する著作権は、原則として幌延町が有しております(一部記載のあるものやフリー素材については、除きます)。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、幌延町の許可を得ずにコンテンツを無断で複製・転用することは、著作権法に基づき固く禁じます。",
+    "target": "file"
+  },
+  "/sources/horonobe-yosan-setsumei-r5/le009f000001pzto.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.horonobe.lg.jp/www4/section/soumu/le009f00000001fv-att/le009f000001pzto.pdf",
+    "license": "当サイト上のコンテンツ（写真、ロゴ、文章など）に関する著作権は、原則として幌延町が有しております(一部記載のあるものやフリー素材については、除きます)。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、幌延町の許可を得ずにコンテンツを無断で複製・転用することは、著作権法に基づき固く禁じます。",
+    "target": "file"
+  },
+  "/sources/horonobe-yosan-setsumei-r4/le009f000001msnf.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.horonobe.lg.jp/www4/section/soumu/le009f00000001fv-att/le009f000001msnf.pdf",
+    "license": "当サイト上のコンテンツ（写真、ロゴ、文章など）に関する著作権は、原則として幌延町が有しております(一部記載のあるものやフリー素材については、除きます)。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、幌延町の許可を得ずにコンテンツを無断で複製・転用することは、著作権法に基づき固く禁じます。",
+    "target": "file"
+  },
+  "/sources/horonobe-yosan-setsumei-r3/le009f000001kyoc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.horonobe.lg.jp/www4/section/soumu/le009f00000001fv-att/le009f000001kyoc.pdf",
+    "license": "当サイト上のコンテンツ（写真、ロゴ、文章など）に関する著作権は、原則として幌延町が有しております(一部記載のあるものやフリー素材については、除きます)。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、幌延町の許可を得ずにコンテンツを無断で複製・転用することは、著作権法に基づき固く禁じます。",
+    "target": "file"
+  },
+  "/sources/horonobe-yosan-setsumei-r2/le009f000001iape.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.horonobe.lg.jp/www4/section/soumu/le009f00000001fv-att/le009f000001iape.pdf",
+    "license": "当サイト上のコンテンツ（写真、ロゴ、文章など）に関する著作権は、原則として幌延町が有しております(一部記載のあるものやフリー素材については、除きます)。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、幌延町の許可を得ずにコンテンツを無断で複製・転用することは、著作権法に基づき固く禁じます。",
+    "target": "file"
+  },
   "/sources/kimobetsu-yosansho-r8/content_20260410_102502.pdf": {
     "mode": "origin",
     "href": "https://www.town.kimobetsu.hokkaido.jp/detail.php?content=606",

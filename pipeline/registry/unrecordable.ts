@@ -9995,6 +9995,72 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
   },
   // ---- 第202巡ここまで ----
+  // ==== 第206巡（2026-12-17・docs/data-sources.md §13-224）====
+  {
+    // 奥尻町（013676）。「財政・予算・決算」カテゴリ（/hotnews/category/161.html）は財政状況資料集・財務書類など7件で予算は0件。議会のページも議案・予算書なし。
+    //   広報おくしり4月号の「財政」2ページ（R8〜R2 の7年度とも同型を確認）は円グラフ・棒グラフで、金額は万円と千円の混在、前年度の額も増減率も無い。
+    code: "013676", name: "奥尻町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は円グラフで、万円単位で、前年度の額が無い。",
+    url: "https://www.town.okushiri.lg.jp/hotnews/category/161.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-224",
+  },
+  {
+    // 雨竜町（014362）。「財政情報」（/town/30/138/）は財政状況資料集など5件で予算なし。議会の定例会ページは議案の題名と議決結果だけ。旧サイト（Wayback）にも予算のページなし。
+    //   広報うりゅう4月号は円グラフ（万円・構成比・「その他」あり・前年度なし）、議会広報5月号は万円の表（款をまとめた行あり・前年度なし）。R8〜R6 を開いて確認（R5 の広報4月号には予算の記事が無く、R5〜R2 の議会広報・R4〜R2 の広報は開いていないので R5 以前は台帳に載せていない）。
+    code: "014362", name: "雨竜町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙・議会広報の当初予算は万円単位で一部の款をまとめており、前年度の額が無い。",
+    url: "https://www.town.uryu.hokkaido.jp/town/30/138/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-224",
+  },
+  {
+    // 礼文町（015172）。「まちの財政」（/hotnews/category/238.html）は財務書類・財政状況資料集など11件で予算なし。議会の審議結果のページも予算書なし。
+    //   広報れぶん4月号 p.2「令和N年度当初予算」（R8〜R2 で同型）は円グラフで、歳入は当年度の額だけ、歳出は性質別、前年度は会計ごとの合計の増減率だけ。
+    code: "015172", name: "礼文町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は円グラフで、歳出は性質別、前年度は会計ごとの増減率だけ。",
+    url: "https://www.town.rebun.hokkaido.jp/hotnews/category/238.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-224",
+  },
+  {
+    // 利尻富士町（015199）。財政のページ（/rishirifuji/1144.htm）に当初予算書・予算の概要なし。広報「りしり富士」の「予算概要」は歳出だけ款別の千円表（前年度の列は R8〜R4）で、
+    //   歳入は7区分の円グラフ。議会だよりの歳入内訳は万円で、前年度は増減額・率だけ、款をまとめた行あり。kofu-yosansho は歳入の見出しが必須で歳出だけの資料は通らない。
+    code: "015199", name: "利尻富士町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書がウェブに無い。広報紙の予算概要は歳出だけが款別の表で、歳入は円グラフ。議会だよりの歳入は万円単位で、一部の款をまとめている。",
+    url: "https://www.town.rishirifuji.hokkaido.jp/rishirifuji/1144.htm",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-224",
+  },
+  {
+    // 陸別町（016489）。財政のページ（/chosei/zaisei/）と WARP の写し（2015・2020）のメニューに予算の項目なし。広報りくべつ4月号は総額の文章だけ、議会だよりは会計別の総額（万円）と前年度比（％）、
+    //   財政事情の公表は予算現額と執行額で款をまとめ前年度なし。広報・議会だよりの PDF は全号 ToUnicode の無いフォントで文字を読み出せない。
+    code: "016489", name: "陸別町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch", "broken-text-layer"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙・議会だよりは総額か会計ごとの額（万円）だけで、款別の前年度の額が無く、文字のデータも読み出せない。",
+    url: "https://www.rikubetsu.jp/chosei/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-224",
+  },
+  {
+    // 真狩村（013960）。財政状況の公表（/gyosei/zaisei/）は財務書類・財政状況資料集・健全化判断比率だけで予算なし。WARP の同ページ（2018-04〜2024-01 の7版）にも、予算は
+    //   「平成28年度予算説明資料」（2021-07 の版で削除・範囲外の年度）しか無い。議会だより5月号の予算特別委員会の表は会計別の総額だけ。
+    //   広報まっかり5月号・11・12月号の「予算執行状況」は款別だが予算現額（補正後・繰越明許費を含む）と収入済額で、当初額・前年度額が無い。
+    code: "013960", name: "真狩村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。議会だよりの予算の表は会計ごとの総額だけで、広報紙の予算執行状況は款別だが補正後の予算現額で、当初額と前年度の額が無い。",
+    url: "https://www.vill.makkari.lg.jp/gyosei/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-224",
+  },
+  {
+    // 秩父別町（014346）。財政情報のページ（content=87）は財政状況資料集・健全化判断比率・消費税の使途・財務書類・公営企業の抜本改革だけ。議会のページも議決結果・会議録・執行方針だけ。
+    //   広報ちっぷべつ4月号の「当初予算の概要」（R8〜R2 で同型）は円グラフで、款の額は億円の小数1桁、款ごとの前年度の額が無い。歳出に「職員費」「予備費等」、歳入に「その他」のまとめ方の区分。
+    code: "014346", name: "秩父別町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は円グラフで、款の額は億円単位、款ごとの前年度の額が無く、一部の款をまとめている。",
+    url: "https://www.town.chippubetsu.hokkaido.jp/category/detail.html?category=town&content=87",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-224",
+  },
+  // ---- 第206巡ここまで ----
   // ---- 第207巡（§13-225）----
   {
     // 浦臼町（014311）。行財政のページ（/kurashi/tyousei/gyozaisei/）に予算の資料が無い。予算書と「各会計予算案説明資料」は議会に配付されるだけで

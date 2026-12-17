@@ -83701,6 +83701,84 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第202巡ここまで ----
+  // ==== 第206巡（2026-12-17・docs/data-sources.md §13-224）====
+  // 留寿都村（北海道虻田郡・団体コード013978 ＝ 総務省 R6.json から実引き）。財政「村の予算をお知らせします」（/hotnews/detail/00000193.html）の
+  //   「当初予算計上額」（1枚・千円・DocuWorks 作成でテキスト層あり）。■令和N年度一般会計予算（歳入）／（歳出）が同じページに縦に並び、その下に特別会計・公営企業会計の表が続く。
+  //   款番号なし ⇒ kanNoless。見出しは年度入りの全文で samePage:"byHeading"（「一般会計予算（歳入）」だけだと行頭一致で0件になり throw）。
+  //   歳入22款（R2 だけ 自動車取得税交付金 0／4,000 を含む23款）・歳出12款（災害復旧費・諸支出金の款は無い）。
+  //   前年度列は当初（R8↔R7〜R3↔R2 の6組で全款一致。R2 の前年度列は H31 計上額（WARP・スキャン）の当年度と全款一致）。
+  //   ⚠ PDF 本体に村名が無い（総額を村の「当初予算の概要」と照合: R8 38億2,125万円・R6 30億1,087万円・R5 30億5,266万円・R4 29億2,773万円）。
+  //   ⚠ R3・R7 は骨格予算（概要 p.1「これらの年度の当初予算は、首長改選期にあたり骨格予算編成としたものであります。」）⇒ skeleton-budgets.ts、
+  //     R4・R8 に prevNote。概要の本文と推移グラフは肉付け後（6月補正後）の額で比べているので、計上額の前年度列（骨格の当初額）と混同しない。
+  //   R5〜R2 は現行ページからリンクが消えたが、ファイルは現行サーバに残っている。landingPage は WARP の掲載ページの写し。
+  //   R2 の初版 20200313085734.pdf は現行サーバで 404（WARP にだけある）。現行の jfyr_02_toushoyosann.pdf は 2020-07-22 の作り直しで pdftotext の出力は同一。
+  // ライセンス: 「リンク・著作権について」（/hotnews/detail/00000003.html・確認日 2026-12-17）「…留寿都村の許可なく複製、転用等をすることは法律で禁止されています。」⇒ 要許可。
+  //   オープンデータ（/hotnews/detail/00002924.html・CC BY 4.0）は14件（医療機関・AED・観光施設など）で予算・財政は0件 ⇒ 及ばない。
+  //   リンク:「トップページ（…）へのリンクは、原則として自由です。」＋事後連絡の依頼。トップページ以外については何も書いていない
+  //   ⇒ 美深町（第195巡）と同じ「トップページへのリンクは原則自由」型。先例が割れるので閉じる側に倒した（人の判断待ち）。
+  ...([
+    ["R8", "01r8tousyoyosan.pdf", "https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html"],
+    ["R7", "r7tousyoyosan.pdf", "https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html"],
+    ["R6", "r6tousyoyosan.pdf", "https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html"],
+    ["R5", "r5tousyoyosan.pdf", "https://warp.ndl.go.jp/web/20240705174500/https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html"],
+    ["R4", "r4tousyoyosan.pdf", "https://warp.ndl.go.jp/web/20230406194335/https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html"],
+    ["R3", "r3tousyoyosan.pdf", "https://warp.ndl.go.jp/web/20230406194335/https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html"],
+    ["R2", "jfyr_02_toushoyosann.pdf", "https://warp.ndl.go.jp/web/20220706051243/https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html"],
+  ] as const).map(([fy, file, landingPage]) => {
+    const n = "０１２３４５６７８９"[Number(fy.slice(1))];
+    return {
+      id: `rusutsu-tousyo-yosan-${fy.toLowerCase()}`,
+      title: `${eraYear(fy)}年度 留寿都村当初予算計上額（一般会計予算（歳入）・（歳出））`,
+      publisher: "留寿都村",
+      url: `https://www.vill.rusutsu.lg.jp/hotnews/files/00000100/00000193/${file}`,
+      landingPage,
+      noDeepLink: true,
+      kind: "pdf" as const,
+      fiscalYear: fy,
+      scope: "留寿都村（一般会計・団体コード013978）",
+      license: "留寿都村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、留寿都村の許可なく複製、転用等をすることは法律で禁止されています。",
+      parser: "kofu-yosansho" as const,
+      parserOptions: {
+        revenuePage: 1, expenditurePage: 1, samePage: "byHeading" as const,
+        revenueHeading: `■令和${n}年度一般会計予算（歳入）`,
+        expenditureHeading: `■令和${n}年度一般会計予算（歳出）`,
+        kanNoless: true,
+        ...(fy === "R8" ? { prevNote: "前年度（令和7年度）の当初予算は、村長の改選期のため骨格予算として編成されています（村の「当初予算の概要」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。" } : {}),
+        ...(fy === "R4" ? { prevNote: "前年度（令和3年度）の当初予算は、村長の改選期のため骨格予算として編成されています（村の「当初予算の概要」）。前年度額はその骨格予算の当初額で、その後の補正を含みません。" } : {}),
+      },
+    } satisfies SourceEntry;
+  }),
+  // 幌延町（北海道天塩郡・団体コード015202 ＝ 総務省 R6.json から実引き）。総務企画課「予算の状況」（/www4/section/soumu/le009f00000001fv.html・R8〜H30 を掲載）の
+  //   「令和N年度 幌延町各会計予算説明資料」。p.11（印字9）「（１－１）歳入款別予算額の内訳」・p.16（印字14）「（１－１）歳出款別予算額の内訳」。千円。7年度とも同じ物理ページ。
+  //   同じページの下段に「（１－２）…」（前年度＝最終予算額）があるが、パーサは最初の「合計」で止まるので読まない（見出しを変えると補正後の列を拾う恐れ）。
+  //   歳入21款（R2 は廃止款「自動車取得税交付金 －／10,000」を含む）・歳出12款（労働費・諸支出金の行は無い）。前年度列は当初（R8→H31 の7組で全款一致）。
+  //   ⚠ R5・R4・R3 は「２. 歳入について」が見出しに密着し、revenueHeaderExtra を外すと款1 が「歳入について町税」のまま Σ差0 で通る。
+  //   「骨格」「肉付」は予算説明資料・編成方針・わが町の家計（R8〜R2）で0件（町長選の R4・R8 も通常の予算）。
+  //   前段に Imperva の CDN があるが、素の curl で PDF が 200 で返る（robots.txt は 404）。
+  // ライセンス:「幌延町サイトについて」（/www4/info/index.html・確認日 2026-12-17）の著作権＝「無断で複製・転用…固く禁じます」⇒ 要許可。オープンデータのページは無い。
+  //   リンク:「原則自由です。…リンク先は、原則トップページ［…］へお願いいたします。トップページ以外へのリンクの場合、ページの移動や消去によりリンクに不都合が生じる
+  //   場合がありますので、予めご了承ください。」＝トップページ以外へのリンクも前提にした依頼形（新冠町と同じ）⇒ noDeepLink は立てない。
+  ...([
+    ["R8", "xeoo"], ["R7", "vjsg"], ["R6", "t5x9"], ["R5", "pzto"],
+    ["R4", "msnf"], ["R3", "kyoc"], ["R2", "iape"],
+  ] as const).map(([fy, key]) => ({
+    id: `horonobe-yosan-setsumei-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 幌延町各会計予算説明資料（歳入・歳出款別予算額の内訳）`,
+    publisher: "幌延町",
+    url: `https://www.town.horonobe.lg.jp/www4/section/soumu/le009f00000001fv-att/le009f000001${key}.pdf`,
+    landingPage: "https://www.town.horonobe.lg.jp/www4/section/soumu/le009f00000001fv.html",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "幌延町（一般会計・団体コード015202）",
+    license: "当サイト上のコンテンツ（写真、ロゴ、文章など）に関する著作権は、原則として幌延町が有しております(一部記載のあるものやフリー素材については、除きます)。「私的使用のための複製」や「引用」など著作権法上認められた場合を除いて、幌延町の許可を得ずにコンテンツを無断で複製・転用することは、著作権法に基づき固く禁じます。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 11, expenditurePage: 16,
+      revenueHeading: "（１－１）歳入款別予算額の内訳", expenditureHeading: "（１－１）歳出款別予算額の内訳",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      revenueHeaderExtra: "歳入について",
+    },
+  } satisfies SourceEntry)),
+  // ---- 第206巡ここまで ----
   // ==== 第207巡（2026-12-17・docs/data-sources.md §13-225）====
   // 喜茂別町（北海道虻田郡・団体コード013986 ＝ 総務省 R6.json から実引き）。「予算・決算」（/town/detail.php?content=267）の年度ページにある
   //   一般会計予算書（議案第1号）の「歳入歳出予算事項別明細書 １ 総括」。千円。歳入22款（R2 は廃止款「自動車取得税交付金」の行つき）・歳出14款（款13 職員給与費）。
