@@ -9891,18 +9891,9 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-224",
   },
   {
-    // 滝上町（015601）。財政のページ・サイトマップ・議会（会議日程・結果）に予算書・予算の概要なし。議会だより（R8〜R2）の予算号は文字が画像で、款は「主な一般会計予算」の7款を億・万円で載せるだけ、前年度の比較は会計別の総額だけ。
-    //   広報たきのうえ4月号の「予算総額」「予算概要」（R8〜R2）は robots.txt が /files/kouhou/pdf/ を Disallow しているため取得していない（中身は未確認・取得は人の判断待ち。§13-224）。
-    code: "015601", name: "滝上町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["no-material", "format-mismatch", "scanned-image"],
-    reason: "予算書・予算の概要がウェブに無い。議会だよりの予算の記事は文字が画像で、款は一部だけを万円単位で載せ、前年度の比較は会計の総額だけ。",
-    url: "https://www.town.takinoue.hokkaido.jp/shokai/takinouechonitsuite/zaisei.html",
-    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-224",
-  },
-  {
     // 雨竜町（014362）。「財政情報」（/town/30/138/）は財政状況資料集など5件で予算なし。議会の定例会ページは議案の題名と議決結果だけ。旧サイト（Wayback）にも予算のページなし。
-    //   広報うりゅう4月号は円グラフ（万円・構成比・「その他」あり・前年度なし）、議会広報5月号は万円の表（款をまとめた行あり・前年度なし）。R8〜R6 を開いて確認。
-    code: "014362", name: "雨竜町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    //   広報うりゅう4月号は円グラフ（万円・構成比・「その他」あり・前年度なし）、議会広報5月号は万円の表（款をまとめた行あり・前年度なし）。R8〜R6 を開いて確認（R5〜R2 の広報・議会広報は開いていないので台帳に載せていない）。
+    code: "014362", name: "雨竜町", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
     categories: ["no-material", "format-mismatch"],
     reason: "予算書・予算の概要がウェブに無い。広報紙・議会広報の当初予算は万円単位で一部の款をまとめており、前年度の額が無い。",
     url: "https://www.town.uryu.hokkaido.jp/town/30/138/",

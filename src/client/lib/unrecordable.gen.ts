@@ -8143,7 +8143,7 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
   "014362": {
     "budget": [
       {
-        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "fyLabel": "令和8年度・令和7年度・令和6年度",
         "reason": "予算書・予算の概要がウェブに無い。広報紙・議会広報の当初予算は万円単位で一部の款をまとめており、前年度の額が無い。",
         "checkedOn": "2026-12-17"
       }
@@ -8346,15 +8346,6 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度・令和7年度・令和6年度",
         "reason": "当初予算の款別の資料がウェブに掲載されていない。広報と議会だよりの予算の記事は、会計別の総額と主な事業だけ。",
         "checkedOn": "2026-12-10"
-      }
-    ]
-  },
-  "015601": {
-    "budget": [
-      {
-        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
-        "reason": "予算書・予算の概要がウェブに無い。議会だよりの予算の記事は文字が画像で、款は一部だけを万円単位で載せ、前年度の比較は会計の総額だけ。",
-        "checkedOn": "2026-12-17"
       }
     ]
   },
@@ -9563,9 +9554,6 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "015598": [
-    "budget"
-  ],
-  "015601": [
     "budget"
   ],
   "015610": [
