@@ -1,0 +1,403 @@
+{
+  "docType": "budget-book",
+  "sourceId": "kiyokawa-tousho-yosan-gaiyo-r2",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T11:31:02.243Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R2",
+  "account": "一般会計",
+  "revenueTotal": 2357517,
+  "expenditureTotal": 2357517,
+  "prevRevenueTotal": 2194383,
+  "prevExpenditureTotal": 2194383,
+  "prevBasis": "当初",
+  "prevNote": "前年度（令和元年度）の当初予算は骨格予算でした。前年度の額はその当初予算の額で、6月補正で加えた政策的な経費（肉付け）を含みません。",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "村税",
+      "amount": 1324610,
+      "prevAmount": 1343214,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 17398,
+      "prevAmount": 8764,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 207,
+      "prevAmount": 474,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 1773,
+      "prevAmount": 2499,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 2054,
+      "prevAmount": 2054,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 281,
+      "prevAmount": 0,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 63602,
+      "prevAmount": 61842,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 13438,
+      "prevAmount": 11525,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 5385,
+      "prevAmount": 0,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 2800,
+      "prevAmount": 2841,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 113000,
+      "prevAmount": 95000,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 485,
+      "prevAmount": 456,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 3105,
+      "prevAmount": 3694,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 71567,
+      "prevAmount": 71161,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 115768,
+      "prevAmount": 101821,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 179989,
+      "prevAmount": 175982,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 21923,
+      "prevAmount": 89129,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 45002,
+      "prevAmount": 30002,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 198077,
+      "prevAmount": 7780,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 41000,
+      "prevAmount": 41000,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 40853,
+      "prevAmount": 41764,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "村債",
+      "amount": 95200,
+      "prevAmount": 99600,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "自動車取得税交付金",
+      "amount": 0,
+      "prevAmount": 3781,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 23
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 75982,
+      "prevAmount": 82514,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 520482,
+      "prevAmount": 539865,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 440321,
+      "prevAmount": 431459,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 205173,
+      "prevAmount": 194997,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 163842,
+      "prevAmount": 144389,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 121760,
+      "prevAmount": 105646,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 270506,
+      "prevAmount": 219472,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 187009,
+      "prevAmount": 165767,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 320676,
+      "prevAmount": 267569,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 40,
+      "prevAmount": 29,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 36726,
+      "prevAmount": 32676,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "予備費",
+      "amount": 15000,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "R02_tousyoyosanntoomonajigyou(kisyahappyou).pdf",
+        "page": 25
+      }
+    }
+  ]
+}
