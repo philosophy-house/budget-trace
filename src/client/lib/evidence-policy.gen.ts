@@ -65479,6 +65479,18 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (C)  Town of Tsukigata. All Rights Reserved.",
     "target": "file"
   },
+  "/sources/minamioguni-yosansho-r8/令和８年度　一般会計（当初）.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamioguni.lg.jp/gyousei/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E3%80%80%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%EF%BC%88%E5%BD%93%E5%88%9D%EF%BC%89.pdf",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り南小国町に帰属します。南小国町からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/sagara-gikaidayori-yosan-r2/dl_q_1968_filelib_81ba116d07b17045521287a8a0229441.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.sagara.lg.jp/q/aview/57/470.html",
+    "license": "「相良村ホームページ」に掲載されている個々の情報(文章、写真、イラストなど)及び「相良村ホームページ」全体については著作権法により保護されています。　「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転載・改変などをすることはできません。",
+    "target": "page"
+  },
   "/sources/ogata-zaisei-houkoku-r8/R7下半期財政報告書（公表用）.pdf": {
     "mode": "origin",
     "href": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000000516_00/R7%E4%B8%8B%E5%8D%8A%E6%9C%9F%E8%B2%A1%E6%94%BF%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%85%AC%E8%A1%A8%E7%94%A8%EF%BC%89.pdf",
