@@ -60254,26 +60254,26 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "target": "file"
   },
   "/sources/sakahogi-zaisei-jokyo-r6/yk01.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.sakahogi.gifu.jp/administration/pdf/kakeibo/r6/yk01.pdf",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20261210225901/https://www.town.sakahogi.gifu.jp/administration/pdf/kakeibo/r6/yk01.pdf",
     "license": "岐阜県坂祝町ホームページ（以下当サイト）に掲載されている文章、画像等は、坂祝町または資料提供者に著作権があります。 これらの著作物は、著作権法上認められた場合を除き、無断で転用・引用することはできません。",
     "target": "file"
   },
   "/sources/sakahogi-zaisei-jokyo-r5/yk01.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.sakahogi.gifu.jp/administration/pdf/kakeibo/r5/yk01.pdf",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20261210230028/https://www.town.sakahogi.gifu.jp/administration/pdf/kakeibo/r5/yk01.pdf",
     "license": "岐阜県坂祝町ホームページ（以下当サイト）に掲載されている文章、画像等は、坂祝町または資料提供者に著作権があります。 これらの著作物は、著作権法上認められた場合を除き、無断で転用・引用することはできません。",
     "target": "file"
   },
   "/sources/sakahogi-zaisei-jokyo-r4/yk01.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.sakahogi.gifu.jp/administration/pdf/kakeibo/r4/yk01.pdf",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20261210230041/https://www.town.sakahogi.gifu.jp/administration/pdf/kakeibo/r4/yk01.pdf",
     "license": "岐阜県坂祝町ホームページ（以下当サイト）に掲載されている文章、画像等は、坂祝町または資料提供者に著作権があります。 これらの著作物は、著作権法上認められた場合を除き、無断で転用・引用することはできません。",
     "target": "file"
   },
   "/sources/sakahogi-zaisei-jokyo-r3/yk01.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.sakahogi.gifu.jp/administration/pdf/kakeibo/r3/yk01.pdf",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20261210230102/https://www.town.sakahogi.gifu.jp/administration/pdf/kakeibo/r3/yk01.pdf",
     "license": "岐阜県坂祝町ホームページ（以下当サイト）に掲載されている文章、画像等は、坂祝町または資料提供者に著作権があります。 これらの著作物は、著作権法上認められた場合を除き、無断で転用・引用することはできません。",
     "target": "file"
   },

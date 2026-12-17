@@ -20,7 +20,7 @@ export const ROADMAP_PROGRESS = {
   "prefCount": 47,
   "sourceCount": 8528,
   "fileCount": 11261,
-  "archivedCount": 6524,
+  "archivedCount": 7108,
   "licenseOpen": 164,
   "licensePermission": 8267,
   "licenseUnverified": 97,
