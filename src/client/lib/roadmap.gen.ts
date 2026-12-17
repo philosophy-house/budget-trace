@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1280,
+  "budgetCount": 1286,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8349,
-  "fileCount": 11072,
-  "archivedCount": 6510,
+  "sourceCount": 8381,
+  "fileCount": 11104,
+  "archivedCount": 6513,
   "licenseOpen": 164,
-  "licensePermission": 8088,
+  "licensePermission": 8120,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1055,6 +1055,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "田野畑村",
+      "code": "034843",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "一戸町",
       "code": "035246",
       "years": 7,
@@ -2035,6 +2041,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "愛川町",
       "code": "144011",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "清川村",
+      "code": "144029",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4121,6 +4133,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "大宜味村",
+      "code": "473022",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "中城村",
       "code": "473286",
       "years": 7,
@@ -4339,6 +4357,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "桑折町",
       "code": "073016",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "鮫川村",
+      "code": "074845",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -6647,6 +6671,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R6（3年度）"
     },
     {
+      "name": "阿武町",
+      "code": "355020",
+      "years": 3,
+      "range": "R2〜R4（3年度）"
+    },
+    {
       "name": "阿南市",
       "code": "362042",
       "years": 3,
@@ -7107,6 +7137,12 @@ export const ROADMAP_PROGRESS = {
       "code": "433489",
       "years": 2,
       "range": "R5〜R6（2年度）"
+    },
+    {
+      "name": "球磨村",
+      "code": "435139",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
     },
     {
       "name": "国富町",
