@@ -3,7 +3,7 @@
   "sourceId": "shikaoi-yosansho-r6",
   "parser": "kofu-yosansho",
   "parserVersion": "0.2.0",
-  "parsedAt": "2026-12-17T11:40:15.309Z",
+  "parsedAt": "2026-12-17T12:13:09.204Z",
   "unit": "thousandYen",
   "fiscalYear": "R6",
   "account": "一般会計",
@@ -12,7 +12,7 @@
   "prevRevenueTotal": 6882000,
   "prevExpenditureTotal": 6882000,
   "prevBasis": "当初",
-  "prevNote": "前年度（令和5年度）の当初予算は、町長の改選期のため骨格予算として編成されています（町の広報「広報しかおい」2023年5月号）。前年度額はその骨格予算の当初額で、その後の補正を含みません（同 2024年5月号の予算の記事は、前年度の肉付け後の額と比べています）。",
+  "prevNote": "前年度（令和5年度）の当初予算は、町長の改選期のため骨格予算として編成されています（町の広報「広報しかおい」2023年5月号）。前年度額はその骨格予算の当初額で、その後の補正を含みません。",
   "facts": [
     {
       "side": "revenue",

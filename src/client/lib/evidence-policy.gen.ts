@@ -62355,25 +62355,25 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/hamanaka-kouhou-tousho-yosan-r5/_2023-04_web.pdf": {
     "mode": "archive",
-    "href": "https://web.archive.org/web/20230921080120/https://www.townhamanaka.jp/kouhou/2023/index.html",
+    "href": "https://web.archive.org/web/20231129221922/https://www.townhamanaka.jp/kouhou/2023/2023-0327-1827-55.html",
     "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
     "target": "page"
   },
   "/sources/hamanaka-kouhou-tousho-yosan-r4/2022-04_web.pdf": {
     "mode": "archive",
-    "href": "https://web.archive.org/web/20221007183529/https://www.townhamanaka.jp/kouhou/2022/index.html",
+    "href": "https://web.archive.org/web/20231205052355/https://www.townhamanaka.jp/kouhou/2022/2022-0328-0857-34.html",
     "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
     "target": "page"
   },
   "/sources/hamanaka-kouhou-tousho-yosan-r3/2021-04_web.pdf": {
     "mode": "archive",
-    "href": "https://web.archive.org/web/20221007191743/https://www.townhamanaka.jp/kouhou/kouhou2021/index.html",
+    "href": "https://web.archive.org/web/20221127015509/https://www.townhamanaka.jp/kouhou/kouhou2021/2021-0323-kouhou4gatsugou.html",
     "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
     "target": "page"
   },
   "/sources/hamanaka-kouhou-tousho-yosan-r2/2020-04_web.pdf": {
     "mode": "archive",
-    "href": "https://web.archive.org/web/20201026164351/https://www.townhamanaka.jp/kouhou/kouhou2020/index.html",
+    "href": "https://web.archive.org/web/20221127010554/https://www.townhamanaka.jp/kouhou/kouhou2020/2020-0323-kouhou2020-04.html",
     "license": "このサイトに掲載されている個々の情報(テキスト、画像、PDF、そのほかのデータ)に関する諸権利は、他の著作権に関するものを除き浜中町に帰属します。また、一部の画像等についての著作権は原作者が所有しています。これらの情報について、著作権法上で認められた場合を除き、許可なく複製・転用などを行うことを禁止します。",
     "target": "page"
   },
