@@ -5706,6 +5706,12 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kuromatsunai-yosan-gaiyou-${fy}`, muniCode: "013935", muniName: "黒松内町", prefName: "北海道", isPref: false,
     })),
     // ---- 第205巡ここまで ----
+    // 第199巡（§13-217）。一般会計当初予算。南小国町は予算書の総括、相良村は議会だよりの款別表。
+    // 南小国町は R8 だけ（R7〜R2 はスキャン ⇒ unrecordable.ts）。
+    { srcId: "minamioguni-yosansho-r8", muniCode: "434230", muniName: "南小国町", prefName: "熊本県", isPref: false },
+    // 相良村は R2 だけ（議会だより43号の訂正版。R3〜R8 は億・万・千円の表記でパーサが読めない ⇒ unrecordable.ts）。
+    { srcId: "sagara-gikaidayori-yosan-r2", muniCode: "435104", muniName: "相良村", prefName: "熊本県", isPref: false },
+    // ---- 第199巡ここまで ----
     // 第201巡（§13-219）。一般会計当初予算。
     // 大潟村は R8〜R3 の財政報告書（下半期版）第1部「翌年度当初予算の概要」（R2 は原典なし ⇒ unrecordable.ts）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
