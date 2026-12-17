@@ -5684,6 +5684,27 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kiyokawa-tousho-yosan-gaiyo-${fy}`, muniCode: "144029", muniName: "清川村", prefName: "神奈川県", isPref: false,
     })),
     // ---- 第202巡ここまで ----
+    // 第207巡（§13-225）。一般会計当初予算。喜茂別町は R8〜R2 の予算書の総括（R4 は議会修正後の予算書）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kimobetsu-yosansho-${fy}`, muniCode: "013986", muniName: "喜茂別町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第207巡ここまで ----
+    // 第208巡（§13-226）。一般会計当初予算。北塩原村・東秩父村・檜原村は予算書の総括、普代村は「当初予算（案）概要説明資料【資料編】」。
+    // 北塩原村は R8〜R6（R5 以前はウェブに無い）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `kitashiobara-yosansho-${fy}`, muniCode: "074021", muniName: "北塩原村", prefName: "福島県", isPref: false,
+    })),
+    // 普代村は R5 だけ（他の年度の款別の資料はウェブに無い）。
+    { srcId: "fudai-yosan-gaiyo-r5", muniCode: "034851", muniName: "普代村", prefName: "岩手県", isPref: false },
+    // 東秩父村は R8〜R6（R5〜R2 はスキャン画像 ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `higashichichibu-yosansho-${fy}`, muniCode: "113697", muniName: "東秩父村", prefName: "埼玉県", isPref: false,
+    })),
+    // 檜原村は R8〜R2。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hinohara-yosansho-${fy}`, muniCode: "133078", muniName: "檜原村", prefName: "東京都", isPref: false,
+    })),
+    // ---- 第208巡ここまで ----
     // 第210巡（§13-228）。一般会計当初予算書の総括。
     // 伊根町は R8〜R6（R5・R4 は WARP の写しが文字化けで revenueSpread と復号の併用がパーサ待ち、R3 は総括が画像、R2 は掲載なし ⇒ unrecordable.ts）。
     ...(["r8", "r7", "r6"] as const).map((fy) => ({
