@@ -476,6 +476,15 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "芸西村", license: "Copyright (C) Geisei Village All Rights Reserved." },
   //   日南町（鳥取）は「著作権について」が米子市と同じ文面の型で、使用は担当課への連絡を求めるだけで許諾の述語が無い（open・要許可どちらの語彙にも当たらない）
   { who: "日南町", license: "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。" },
+  // 第201巡（2026-12-17・docs/data-sources.md §13-219）: 大潟村は著作権・利用条件の条項がサイトに無く、フッターだけ（サイトポリシーはリンクと個人情報だけ。
+  //   オープンデータのページも無い）。表記は HTML 上でも「c」で © ではない
+  { who: "大潟村", license: "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved." },
+  //   小平町も同じ（「リンク基準について」は町から外へ張る基準・免責事項に利用条件なし。オープンデータは道のポータルの7種だけで予算は無い）
+  { who: "小平町", license: "Copyright © Obira Town All Rights Reserved." },
+  //   新篠津村はフッターの「リンク・著作権について」のリンク先が 404（2026-12-17）で、条項が読めない。オープンデータは HARP の16件で予算は無い
+  { who: "新篠津村", license: "Copyright © Shinshinotsu Village All rights reserved." },
+  //   剣淵町は著作権・リンク・免責・サイトポリシーのページが無い（サイトマップ・サイト内検索で0件。/link/ は相互リンク集）
+  { who: "剣淵町", license: "copyright (C) kembuchi All Rights Reserved." },
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
   //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
   { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
