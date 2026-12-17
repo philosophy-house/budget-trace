@@ -83605,6 +83605,162 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第202巡ここまで ----
+  // ==== 第201巡（2026-12-17・docs/data-sources.md §13-219）====
+  // 大潟村（秋田県南秋田郡・団体コード 053686 ＝ 総務省 R6.json から実引き）。予算書・予算説明書はウェブに無い。
+  //   年2回の「大潟村財政報告書」の**下半期版**の第1部が「翌年度当初予算の概要」で、表2「歳入予算の前年度比較」・
+  //   表5（R8 は表4-1）「歳出予算の目的別比較」に款別の当年度・前年度当初・比較増減（千円）がある（例: R7下半期版に R8 当初）。
+  //   合計行は「歳 入 合 計」「歳 出 合 計」（字間スペース・既定ラベルで通る）。列見出しの「款 名」が款1に、R7 では表の上の
+  //   本文段落と「１ 歳 入」が款1に連結されるので headerExtra（`^款名$|[、。]|歳入$`）で落とす（外すと Σ差0 のまま款名が壊れる）。
+  //   年度間クロスチェック（当年度資料の前年度列＝前年度資料の当年度列）は R8〜R4 で全款一致＝前年度列は当初。骨格の記述は全年度なし。
+  //   R2 は原典なし（R1下半期版が掲載されていない ⇒ unrecordable.ts）。
+  //   ライセンスはフッターだけ（著作権・利用条件の条項なし ⇒ license-no-grant.ts）。リンクは「原則として自由にリンクして
+  //   いただけます。…ただし、リンクをする場合はトップページにお願いいたします。」＝自由＋依頼形（清瀬・福山型）⇒ `noDeepLink` なし。
+  ...([
+    ["R8", "R7%E4%B8%8B%E5%8D%8A%E6%9C%9F%E8%B2%A1%E6%94%BF%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%85%AC%E8%A1%A8%E7%94%A8%EF%BC%89.pdf", "令和7年度下半期", 8, 11],
+    ["R7", "R6%E4%B8%8B%E5%8D%8A%E6%9C%9F%E8%B2%A1%E6%94%BF%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%85%AC%E8%A1%A8%E7%94%A8%EF%BC%89.pdf", "令和6年度下半期", 8, 12],
+    ["R6", "%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E4%B8%8B%E5%8D%8A%E6%9C%9F%E8%B2%A1%E6%94%BF%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf", "令和5年度下半期", 9, 13],
+    ["R5", "%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E5%BA%A6%E4%B8%8B%E5%8D%8A%E6%9C%9F%E8%B2%A1%E6%94%BF%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf", "令和4年度下半期", 10, 14],
+    ["R4", "006_zaiseihoukoku_r4_0428.pdf", "令和3年度下半期", 6, 10],
+    ["R3", "022_zaiseihoukoku_r3_0430.pdf", "令和2年度下半期", 6, 10],
+  ] as const).map(([fy, file, half, rp, ep]) => ({
+    id: `ogata-zaisei-houkoku-${fy.toLowerCase()}`,
+    title: `大潟村財政報告書（${half}）第1部 ${eraYear(fy)}年度当初予算の概要（歳入予算の前年度比較・歳出予算の目的別比較）`,
+    publisher: "大潟村",
+    url: `https://www.vill.ogata.akita.jp/uploads/public/archive_0000000516_00/${file}`,
+    landingPage: "https://www.vill.ogata.akita.jp/archive/contents-106",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "大潟村（一般会計・団体コード053686）",
+    license: "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: ep,
+      revenueHeading: "歳入予算の前年度比較", expenditureHeading: "歳出予算の目的別比較",
+      revenueHeaderExtra: "^款名$|[、。]|歳入$", expenditureHeaderExtra: "^款名$|[、。]",
+    },
+  } satisfies SourceEntry)),
+  // 小平町（北海道留萌郡・団体コード 014826 ＝ 総務省 R6.json から実引き）。予算書・予算の概要のページは無く、予算が載るのは
+  //   広報おびら4月号と「おびら議会だより」5月号だけ。款別に前年度額がそろう表は**議会だより 第96号（令和5年5月1日）p.3
+  //   「令和５年度当初予算額の比較（対前年度）」だけ**（1ページに歳入・歳出が並ぶ samePage・千円）。ほかの年度は円グラフで
+  //   「議会費ほか」「その他」に合算・款別の前年度額なし ⇒ unrecordable.ts。前年度合計 3,797,444 は広報 R4 の当初総額と一致（当初）。
+  //   -layout では金額が行をまたいで割れるので visibleTextOnly、全角「．」の構成比を前年度と取り違えるので amountIntIndex/prevIntIndex、
+  //   列見出し「歳入」「額率」が款1に付くので headerExtra（外すと Σ差0 のまま「歳入額率町税」）。
+  //   ライセンスはフッターだけ（⇒ license-no-grant.ts）。「リンク基準について」は町から外へ張る基準で、外からのリンク条項は無い ⇒ `noDeepLink` なし。
+  {
+    id: "obira-gikaidayori-yosan-r5",
+    title: "おびら議会だより 第96号（令和5年5月1日）令和５年度当初予算額の比較（対前年度）",
+    publisher: "小平町議会",
+    url: "https://www.town.obira.hokkaido.jp/gikai/pdf/554_88113438.pdf",
+    landingPage: "https://www.town.obira.hokkaido.jp/gikai/3.html",
+    kind: "pdf", fiscalYear: "R5",
+    scope: "小平町（一般会計・団体コード014826）",
+    license: "Copyright © Obira Town All Rights Reserved.",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 1, expenditurePage: 1, samePage: true,
+      revenueHeading: "令和５年度当初予算額の比較", expenditureHeading: "令和５年度当初予算額の比較",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      visibleTextOnly: true, amountIntIndex: 0, prevIntIndex: 3,
+      revenueHeaderExtra: "^歳入$|^額率$", expenditureHeaderExtra: "^歳出$|^額率$",
+    },
+  },
+  // 新篠津村（北海道石狩郡・団体コード 013048 ＝ 総務省 R6.json から実引き）。予算書・予算の概要はウェブに無く、款別の金額と前年度額が並ぶのは
+  //   広報「広報 新しのつ」（R2・R3 は「ふれあいの里 新しのつ」）4月号の「予算概要」だけ（1ページに各会計予算規模・一般会計【歳入】（左右2段）・
+  //   【歳出】①目的別／②性質別の3表・千円）。R6 号以降は円グラフ（万円）だけになり款別の前年度額が無い ⇒ unrecordable.ts。
+  //   歳入は左右2段なので revenueCropX を2帯、歳出は左帯（目的別）だけ。見出しは位置を決めないので、帯に混ざる各会計の行と反対側の款名を
+  //   headerExtra で落とす（福崎と同じ手口。外すと款名が「一般会計【歳入】村税」に壊れ Σ が約2倍で落ちる）。R2・R3 は版面が左へずれる（帯 40〜297/298〜560）。
+  //   ⚠ 歳出に消防費の款が無い（11款）。R6 号「当初予算の主な事業」は「消防負担金」を総務費の欄に載せており、消防を総務費で組む村の款立て。
+  //   歳入にも法人事業税交付金の款が無いが、歳入総額・各会計予算規模の一般会計と Σ が一致する（予算書が無く内訳は確かめられない）。
+  //   年度間クロスチェック（R2→R5）は全款一致＝前年度列は当初。**R3 は骨格予算**（広報 R3 4月号 村政執行方針）⇒ R4 に prevNote・skeleton-budgets.ts。
+  //   ライセンスはフッターだけ（「リンク・著作権について」のリンク先が 404・⇒ license-no-grant.ts）。リンク条項が読めない ⇒ `noDeepLink` なし。
+  ...([
+    ["R5", "1206_16707310", "3", 9, [60, 310, 312, 565]],
+    ["R4", "1168_44509124", "4", 8, [60, 310, 312, 565]],
+    ["R3", "1124_46673932", "5", 7, [40, 297, 298, 560]],
+    ["R2", "1100_25145856", "6", 7, [40, 297, 298, 560]],
+  ] as const).map(([fy, file, list, pg, [l0, l1, r0, r1]]) => ({
+    id: `shinshinotsu-kouhou-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${fy === "R2" || fy === "R3" ? "ふれあいの里 新しのつ" : "広報 新しのつ"} ${eraYear(fy)}年4月号 予算概要（一般会計【歳入】【歳出】）`,
+    publisher: "新篠津村",
+    url: `https://www.vill.shinshinotsu.hokkaido.jp/kouhou/pdf/${file}.pdf`,
+    landingPage: `https://www.vill.shinshinotsu.hokkaido.jp/kouhou/${list}.html`,
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "新篠津村（一般会計・団体コード013048）",
+    license: "Copyright © Shinshinotsu Village All rights reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: pg, expenditurePage: pg, kanNoless: true,
+      revenueCropX: [{ from: l0, to: l1 }, { from: r0, to: r1 }], expenditureCropX: { from: l0, to: l1 },
+      revenueHeading: "【歳入】", expenditureHeading: "【歳出】",
+      revenueTotalLabel: "歳入総額", expenditureTotalLabel: "歳出総額",
+      revenueHeaderExtra: "会計|保険|医療|集落排水|小計|合計|^(議会|総務|民生|衛生|農林水産業|商工|土木|教育|公債)費|^諸支出金|^予備費|歳出|新しのつ|^[特別会計]$",
+      expenditureHeaderExtra: "会計|保険|医療|集落排水|小計|合計|税|交付金|新しのつ|^[特別会計]$",
+      ...(fy === "R4" ? { prevNote: "前年度（令和3年度）の当初予算は、村長の改選期にあたり骨格予算として編成されています（広報 新しのつ 令和3年4月号 村政執行方針）。前年度額はその骨格予算の当初額で、その後の補正を含みません。" } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 剣淵町（北海道上川郡・団体コード 014656 ＝ 総務省 R6.json から実引き）。予算書はウェブに無く、広報「絵本の里けんぶち」4月号の分冊
+  //   「（令和N年度剣淵町各会計予算額／）一般会計予算額」（2ページ・千円）。⚠ 財政ページの「令和N年度予算」（R8yosan.pdf 等）は
+  //   地方消費税交付金（社会保障財源化分）の充当表1枚で款別表ではない。見出し「■一般会計歳入」「■一般会計歳出」、歳出は p.2 へ続く。
+  //   右側の「主な事業内容」列を CropX 280pt で切る（⚠ 288pt だと R5・R4 の p.2 で説明文の頭が款名に漏れ、Σ差0 のまま「金公債費」になる）。
+  //   samePage＋合計ラベル「合計」で歳入合計・歳出合計に区画を割る（p.2 の後ろは特別会計・公営企業会計の表）。kanNoNumbers は交通安全対策
+  //   特別交付金の当年度 600 を款番号と読まないため、dashAsZero は R2 前年度・R3 当年度の「―」（自動車取得税交付金など）のため。
+  //   歳出は13款で「給与費」が独立した款（登別と同じ北海道型）。年度間クロスチェック（R2→R8）は全款一致＝前年度列は当初。骨格の記述なし。
+  //   ライセンスはフッターだけ（著作権・リンクのページなし ⇒ license-no-grant.ts）⇒ `noDeepLink` なし。
+  ...([
+    ["R8", "c854b0710c84c474c1e88ad1cc489ce0"],
+    ["R7", "d2a87495f397c94cb2f5339b64271a2c"],
+    ["R6", "fa990e67bc7e5ab8410be95d6ca15b08"],
+    ["R5", "05_R5nenndoyosanngaiyou_p20-p21"],
+    ["R4", "05.yosangaiyou-2"],
+    ["R3", "05.yosangaiyou-1"],
+    ["R2", "05.yosangaiyou"],
+  ] as const).map(([fy, file]) => ({
+    id: `kembuchi-kouhou-yosan-${fy.toLowerCase()}`,
+    title: `広報 絵本の里けんぶち ${eraYear(fy)}年4月号 ${eraYear(fy)}年度一般会計予算額`,
+    publisher: "剣淵町",
+    url: `https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/${file}.pdf`,
+    landingPage: "https://www.town.kembuchi.hokkaido.jp/about-kembuchi/kouhou/",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "剣淵町（一般会計・団体コード014656）",
+    license: "copyright (C) kembuchi All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: 1, to: 2 }, expenditurePages: { from: 1, to: 2 }, samePage: true,
+      revenueHeading: "■一般会計歳入", expenditureHeading: "■一般会計歳出",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      kanNoless: true, kanNoNumbers: true, dashAsZero: true,
+      revenueCropX: { from: 0, to: 280 }, expenditureCropX: { from: 0, to: 280 },
+    },
+  } satisfies SourceEntry)),
+  // 天塩町（北海道天塩郡・団体コード 014877 ＝ 総務省 R6.json から実引き）。「財政状況について」（?page_id=317）の「予算説明資料」
+  //   （「北海道天塩町一般会計・特別会計予算 説明資料」・R5 から）。p.3「一般会計予算歳入参考表」・p.4「一般会計予算歳出参考表」（千円）。
+  //   ページには最新年度しか置かれない: R7 はリンクが外れたがファイルは残る（200）、R5 は Wayback の写しだけ、R6 は Wayback にも無い ⇒ unrecordable.ts。
+  //   右の「主な増減額」欄が款名に混ざり Σ差0 のまま壊れる（「道営草地畜産基盤整備事業分担金及び負担金」）ので CropX（歳入 420・歳出は版面が狭く 390。
+  //   歳出を 420 で切ると「長期償還公債費」）。年度間クロスチェック R8←R7 は全款一致、R7 の前年度合計 5,132,000 は広報 2024年5月号の R6 当初と一致＝当初。
+  //   **R5 は骨格予算**（R5 各会計予算案の説明・skeleton-budgets.ts）。R6 が未収録なので prevNote は無い。
+  //   ライセンス（?page_id=35）は語彙（許可なく…禁止）で要許可。リンク（?page_id=33）は「本サイトへのリンクは原則自由です。ただし、本サイトへ
+  //   リンクする場合はトップページへお願いします。」＋連絡の依頼＝自由＋依頼形（清瀬・福山型・「必ず」が無い）⇒ `noDeepLink` なし。
+  ...([
+    ["R8", "https://www.teshiotown.hokkaido.jp/wp-content/uploads/2026/08/667c1a47e497be1767385cef6f7e0765.pdf"],
+    ["R7", "https://www.teshiotown.hokkaido.jp/wp-content/uploads/2025/09/d4671f1c0bf67ed25c7ed769b27236d9.pdf"],
+    ["R5", "https://web.archive.org/web/20240305041824id_/https://www.teshiotown.hokkaido.jp/wp-content/uploads/2023/08/60025682812cabd0e9d4da8b6182eb39.pdf"],
+  ] as const).map(([fy, url]) => ({
+    id: `teshio-yosan-setsumei-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 北海道天塩町一般会計・特別会計予算 説明資料（一般会計予算歳入参考表・歳出参考表）`,
+    publisher: "天塩町",
+    url,
+    landingPage: "https://www.teshiotown.hokkaido.jp/?page_id=317",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "天塩町（一般会計・団体コード014877）",
+    license: "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、天塩町の許可なく複製、転載等することを禁止します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 4,
+      revenueHeading: "一般会計予算歳入参考表", expenditureHeading: "一般会計予算歳出参考表",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      revenueCropX: { from: 0, to: 420 }, expenditureCropX: { from: 0, to: 390 },
+    },
+  } satisfies SourceEntry)),
+  // ---- 第201巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

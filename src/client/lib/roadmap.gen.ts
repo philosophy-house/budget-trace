@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1316,
+  "budgetCount": 1321,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8528,
-  "fileCount": 11261,
-  "archivedCount": 6524,
+  "sourceCount": 8549,
+  "fileCount": 11282,
+  "archivedCount": 6525,
   "licenseOpen": 164,
-  "licensePermission": 8267,
+  "licensePermission": 8288,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -913,6 +913,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "鷹栖町",
       "code": "014524",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "剣淵町",
+      "code": "014656",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4409,6 +4415,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "大潟村",
+      "code": "053686",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "米沢市",
       "code": "062022",
       "years": 6,
@@ -6047,6 +6059,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R7（4年度）"
     },
     {
+      "name": "新篠津村",
+      "code": "013048",
+      "years": 4,
+      "range": "R2〜R5（4年度）"
+    },
+    {
       "name": "豊浦町",
       "code": "015717",
       "years": 4,
@@ -6519,6 +6537,12 @@ export const ROADMAP_PROGRESS = {
       "code": "014559",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "天塩町",
+      "code": "014877",
+      "years": 3,
+      "range": "R5〜R8（3年度）"
     },
     {
       "name": "美幌町",

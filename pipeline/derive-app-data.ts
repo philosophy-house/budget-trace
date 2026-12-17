@@ -5684,6 +5684,26 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kiyokawa-tousho-yosan-gaiyo-${fy}`, muniCode: "144029", muniName: "清川村", prefName: "神奈川県", isPref: false,
     })),
     // ---- 第202巡ここまで ----
+    // 第201巡（§13-219）。一般会計当初予算。
+    // 大潟村は R8〜R3 の財政報告書（下半期版）第1部「翌年度当初予算の概要」（R2 は原典なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `ogata-zaisei-houkoku-${fy}`, muniCode: "053686", muniName: "大潟村", prefName: "秋田県", isPref: false,
+    })),
+    // 小平町は R5 の議会だより第96号の比較表だけ（ほかの年度は円グラフ ⇒ unrecordable.ts）。
+    { srcId: "obira-gikaidayori-yosan-r5", muniCode: "014826", muniName: "小平町", prefName: "北海道", isPref: false },
+    // 新篠津村は R5〜R2 の広報4月号「予算概要」（R8〜R6 は円グラフ ⇒ unrecordable.ts。R4 は前年度の R3 が骨格で prevNote）。
+    ...(["r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shinshinotsu-kouhou-yosan-gaiyou-${fy}`, muniCode: "013048", muniName: "新篠津村", prefName: "北海道", isPref: false,
+    })),
+    // 剣淵町は R8〜R2 の広報4月号の分冊「一般会計予算額」。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kembuchi-kouhou-yosan-${fy}`, muniCode: "014656", muniName: "剣淵町", prefName: "北海道", isPref: false,
+    })),
+    // 天塩町は R8・R7・R5 の予算説明資料（R5 は Wayback の写し。R6 は原本なし・R4〜R2 は款別資料なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r5"] as const).map((fy) => ({
+      srcId: `teshio-yosan-setsumei-${fy}`, muniCode: "014877", muniName: "天塩町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第201巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

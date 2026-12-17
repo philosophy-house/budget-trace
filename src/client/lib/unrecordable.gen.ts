@@ -7059,6 +7059,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "053465": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "町のウェブサイトに予算書・予算の概要など款別の予算資料が掲載されていない（財政のページは決算カード・財務書類・健全化判断比率などだけ）。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
   "053481": {
     "budget": [
       {
@@ -7101,6 +7110,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "町のウェブサイトに令和の年度の予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は当年度だけの円グラフで、歳入は複数の款をまとめた区分になっており、款別の前年度の金額も無い。",
         "checkedOn": "2026-12-11"
+      }
+    ]
+  },
+  "053686": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "令和2年度の当初予算を載せた財政報告書（令和元年度下半期版）が掲載されていない。広報の予算の記事は円グラフで、款別の前年度の額が無い。",
+        "checkedOn": "2026-12-17"
       }
     ]
   },
@@ -7945,6 +7963,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "013048": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度",
+        "reason": "村のウェブサイトに予算書が掲載されていない。令和6年度以降の広報の予算の記事は円グラフで、一部の款をまとめており、款別の前年度の額が無い。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
   "013315": {
     "budget": [
       {
@@ -8040,6 +8067,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "013927": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "町のウェブサイトに予算書が掲載されていない。広報の予算の表は、歳入・歳出とも一部の款を「その他」にまとめており、テキスト層も文字化けしている。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
   "013943": {
     "budget": [
       {
@@ -8064,6 +8100,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "町のウェブサイトに予算書・款別の当初予算の資料が掲載されていない（広報の予算特集は億円の円グラフ、町政執行方針は会計別の総額と主な事業だけ）。",
         "checkedOn": "2026-12-10"
+      }
+    ]
+  },
+  "014061": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "町のウェブサイトに予算書・予算の概要が掲載されていない。広報の予算の記事は会計別の総額と構成比（%）だけで、款別の金額が無い。",
+        "checkedOn": "2026-12-17"
       }
     ]
   },
@@ -8200,6 +8245,33 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       {
         "fyLabel": "令和2年度",
         "reason": "この年度の予算書はウェブに掲載されていない。予算説明概要書の款別は千万円単位のグラフだけ。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
+  "014826": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和4年度・令和3年度・令和2年度",
+        "reason": "町のウェブサイトに予算書が掲載されていない。広報・議会だよりの予算の記事は円グラフで、一部の款をまとめており、款別の前年度の額が無い。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
+  "014877": {
+    "budget": [
+      {
+        "fyLabel": "令和6年度・令和3年度・令和2年度",
+        "reason": "令和6年度の予算説明資料はウェブから消えていて写しも無い。令和3年度以前は予算説明資料が無く、広報の予算の記事は円グラフで、款別の前年度の額が無い。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
+  "015113": {
+    "budget": [
+      {
+        "fyLabel": "令和8年度・令和7年度・令和6年度・令和5年度・令和4年度・令和3年度・令和2年度",
+        "reason": "村のウェブサイトに予算書が掲載されていない。「予算の概要」は款別が当年度だけの円グラフで、前年度との比較は会計別の総額だけ。",
         "checkedOn": "2026-12-17"
       }
     ]
@@ -9274,6 +9346,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "053031": [
     "budget"
   ],
+  "053465": [
+    "budget"
+  ],
   "053481": [
     "budget"
   ],
@@ -9424,6 +9499,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
   "013714": [
     "budget"
   ],
+  "013927": [
+    "budget"
+  ],
   "013943": [
     "budget"
   ],
@@ -9431,6 +9509,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "014028": [
+    "budget"
+  ],
+  "014061": [
     "budget"
   ],
   "014249": [
@@ -9455,6 +9536,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "014613": [
+    "budget"
+  ],
+  "015113": [
     "budget"
   ],
   "015148": [
