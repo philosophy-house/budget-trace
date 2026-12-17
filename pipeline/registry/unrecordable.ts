@@ -8748,6 +8748,25 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.town.okoppe.lg.jp/cms/section/zeimu/nbm3tm00000003s6.html",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-213",
   },
+  {
+    // 清里町（015466）R4。ほかの年度（R8・R7・R6・R5・R3・R2）は「予算の概要」の款別の表で収録できる見込みだが、robots.txt が PDF の置き場所を
+    //   Disallow しているので取得の判断待ち（docs §13-213）。R4 の「令和4年度予算概要」（content_20241211_111155.pdf）は3ページ（表紙・編成方針・白紙）しかなく、
+    //   目次が指す款別の表（P.8・P.9）が無い。旧サイト（Wayback 2022-05）の一覧にも R4 の概要は無く、広報きよさと 2022年4・5月号は会計別の総額だけ。
+    code: "015466", name: "清里町", dataset: "budget", fiscalYears: ["R4"],
+    categories: ["no-material"],
+    reason: "この年度の予算の概要は、款別の表のページが欠けていて、款別の金額が載っていない。",
+    url: "https://www.town.kiyosato.hokkaido.jp/administration/?content=744",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-213",
+  },
+  {
+    // 増毛町（014818）R2。R8〜R3 は予算書の総括で収録済み。予算書を載せる「増毛町の予算について」のページは R3 のときに作られた（ページ id 1615966382＝2021-03）。
+    //   WARP の企画財政課のページ（2020-07・2021-01）には「予算説明概要書」のリンクだけで、その款別は千万円単位のグラフ。
+    code: "014818", name: "増毛町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書はウェブに掲載されていない。予算説明概要書の款別は千万円単位のグラフだけ。",
+    url: "https://www.town.mashike.hokkaido.jp/division/kikakuka/1615966382.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-213",
+  },
   // ---- 第195巡ここまで ----
   // ---- 第192巡（2026-12-11・docs/data-sources.md §13-210） ----
   {

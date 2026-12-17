@@ -64200,5 +64200,41 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/R2/teirei2-1.html",
     "license": "木古内町公式ホームページに掲載されている写真やイラストをはじめとする情報は、著作権の対象となります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で複製・転用することは法律で禁止されています。",
     "target": "page"
+  },
+  "/sources/mashike-yosansho-r8/1773617972.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mashike.hokkaido.jp/documents/m_files/1773617972.pdf",
+    "license": "Copyright© MASHIKE TOWN. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/mashike-yosansho-r7/1741935377.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mashike.hokkaido.jp/documents/m_files/1741935377.pdf",
+    "license": "Copyright© MASHIKE TOWN. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/mashike-yosansho-r6/1710482640.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240410/20240409180033/https://www.town.mashike.hokkaido.jp/documents/m_files/1710482640.pdf",
+    "license": "Copyright© MASHIKE TOWN. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/mashike-yosansho-r5/1679557295.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230407/20230407045600/https://www.town.mashike.hokkaido.jp/documents/m_files/1679557295.pdf",
+    "license": "Copyright© MASHIKE TOWN. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/mashike-yosansho-r4/1647913833.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220709045918id_/https://www.town.mashike.hokkaido.jp/documents/m_files/1647913833.pdf",
+    "license": "Copyright© MASHIKE TOWN. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/mashike-yosansho-r3/1615965683.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20220308133745id_/https://www.town.mashike.hokkaido.jp/documents/m_files/1615965683.pdf",
+    "license": "Copyright© MASHIKE TOWN. All rights reserved.",
+    "target": "file"
   }
 };

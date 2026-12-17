@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1279,
+  "budgetCount": 1280,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8343,
-  "fileCount": 11066,
-  "archivedCount": 6506,
+  "sourceCount": 8349,
+  "fileCount": 11072,
+  "archivedCount": 6510,
   "licenseOpen": 164,
-  "licensePermission": 8082,
+  "licensePermission": 8088,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -4195,6 +4195,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "美深町",
       "code": "014699",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "増毛町",
+      "code": "014818",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },

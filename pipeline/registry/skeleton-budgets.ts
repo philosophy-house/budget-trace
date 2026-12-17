@@ -750,6 +750,9 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "434281", name: "高森町", fy: "H31", evidence: "町「令和2年度高森町一般会計当初予算概要書」p.3 の見出し「Ｈ３１年度当初予算（骨格予算） ４５億１，５００万円」（2026-12-10 に pdftotext で照合）。高森町（熊本）の H31 は未収録", ref: "docs/data-sources.md §13-202" },
   // 第195巡（2026-12-17・docs/data-sources.md §13-213）。中札内村は未収録（予算書がウェブに無い・unrecordable.ts）
   { code: "016381", name: "中札内村", fy: "R3", evidence: "村の「令和３年度 予算の概要」（/output/contents/file/release/747/5768/yosangaiyo2021.pdf）p.3「令和３年度予算は６月に村長改選期を迎えることから骨格予算編成となっていますが、」・「令和４年度 予算の概要」p.3「村長改選期のため、当初予算を骨格予算編成としていました。村長就任後の補正予算（肉付け予算）」（2026-12-17 に pdftotext で照合）。R7 の概要 p.3 は「一般的な『骨格予算の編成』という慣行に囚われず」で骨格ではない", ref: "docs/data-sources.md §13-213" },
+  //   清里町は未収録（資料はあるが robots.txt が PDF の置き場所を Disallow ＝取得の判断待ち・docs §13-213）
+  { code: "015466", name: "清里町", fy: "R5", evidence: "町の「令和５年度 予算の概要」（/assets/images/content/content_20241211_111300.pdf）p.2「令和５年度当初予算は、４月に統一地方選挙が実施されることから、義務的な経費を中心とした「骨格予算」として編成しました。」（2026-12-17 に偵察が取得した写しを pdftotext で照合）。R6 の前年度列はこの骨格の当初額（R6 を収録するときは prevNote）", ref: "docs/data-sources.md §13-213" },
+  { code: "015466", name: "清里町", fy: "H31", evidence: "町の「平成31年度 予算の概要」（/assets/images/content/content_20240322_230002.pdf）p.3「当初予算は骨格予算編成でありますが、」（2026-12-17 に偵察が取得した写しを pdftotext で照合）。R2 の前年度列はこの骨格の当初額（R2 を収録するときは prevNote）", ref: "docs/data-sources.md §13-213" },
   // 第193巡（2026-12-11・docs/data-sources.md §13-211）
   { code: "394114", name: "津野町", fy: "R7", evidence: "高知県総務部市町村振興課「令和７年度 高知県市町村普通会計当初予算の概要」（令和７年９月８日・/doc/zaisei/file_contents/file_20268123135418_1.pdf）目次の注「※ 四万十市、田野町、津野町は骨格予算（地方公共団体の長や議員の選挙時期等の関係から…）」・つのちょう議会だより 第81号 p.3「※当初予算（骨格予算）と補正予算（肉付予算）を合算しています。」（2026-12-11 に pdftotext で照合）。津野町は未収録（款別の予算表がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-211" },
 ];

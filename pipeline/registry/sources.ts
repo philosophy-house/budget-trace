@@ -82132,6 +82132,40 @@ export const SOURCES: SourceEntry[] = [
       ...(fy === "R2" ? { revenueHeaderExtra: "総括" } : {}),
     },
   } satisfies SourceEntry)),
+  // 増毛町（北海道増毛郡・団体コード014818 ＝ 総務省 R6.json から実引き）。企画財政課財政係「増毛町の予算について」（/division/kikakuka/1615966382.html）は
+  //   最新年度だけを上書きする方式（現行は R8 だけ。R7 のファイルは発行元にまだ残る）。R6・R5 は WARP、R4・R3 は Wayback の写し（発行元は 404）。
+  //   一般会計予算書の「歳入歳出予算事項別明細書 １．総括」。千円。歳入22款（ゴルフ場利用税交付金あり）・歳出14款（款13 職員給与費が独立の款）。
+  //   物理ページ（歳入/歳出）: R8 10/11・R7・R6・R3 11/12・R5・R4 9/10（印字ノンブルとのずれは年度で +2〜0）。
+  //   ⚠ revenueHeaderExtra を外すと歳入の款1 が「歳入歳出予算事項別明細書町税」のまま Σ差0 で通る。
+  //   前年度列は当初（R8→R3 の5組で全款36行が一致。R3 の前年度合計 5,076,000 は R2 予算説明概要書の「一般会計総額 50億7,600万円」と一致）。
+  //   予算書・予算説明概要書に「骨格」「肉付」は0件。議会だよりで R3〜R8 とも「原案のとおり可決」。
+  //   ⚠ R5 は町長選（2023年2月・無投票）の年で当初額が前年より大きく減っているが、原典に骨格の語が無いので台帳に書かない。
+  //   R2 は予算書の掲載ページが作られる前（ページ id は 2021-03）で、WARP の企画財政課のページにも予算説明概要書（千万円の棒グラフ）しか無い ⇒ unrecordable.ts。
+  //   ライセンス: 著作権・リンク・サイトポリシーのページがサイトに無く、フッターだけ ⇒ license-no-grant.ts。オープンデータのページは
+  //   「本町ホームページに掲載している情報はオープンデータではありません」と明記（ポータルは避難所1件）。リンクの条項も無い ⇒ noDeepLink なし。
+  ...([
+    ["R8", "https://www.town.mashike.hokkaido.jp/documents/m_files/1773617972.pdf", "https://www.town.mashike.hokkaido.jp/division/kikakuka/1615966382.html", 10],
+    ["R7", "https://www.town.mashike.hokkaido.jp/documents/m_files/1741935377.pdf", "https://web.archive.org/web/20250714153941/https://www.town.mashike.hokkaido.jp/division/kikakuka/1615966382.html", 11],
+    ["R6", "https://warp.ndl.go.jp/20240410/20240409180033/https://www.town.mashike.hokkaido.jp/documents/m_files/1710482640.pdf", "https://web.archive.org/web/20240518195828/https://www.town.mashike.hokkaido.jp/division/kikakuka/1615966382.html", 11],
+    ["R5", "https://warp.ndl.go.jp/20230407/20230407045600/https://www.town.mashike.hokkaido.jp/documents/m_files/1679557295.pdf", "https://warp.ndl.go.jp/20230706/20230705225845/https://www.town.mashike.hokkaido.jp/division/kikakuka/1615966382.html", 9],
+    ["R4", "https://web.archive.org/web/20220709045918id_/https://www.town.mashike.hokkaido.jp/documents/m_files/1647913833.pdf", "https://web.archive.org/web/20220819173613/https://www.town.mashike.hokkaido.jp/division/kikakuka/1615966382.html", 9],
+    ["R3", "https://web.archive.org/web/20220308133745id_/https://www.town.mashike.hokkaido.jp/documents/m_files/1615965683.pdf", "https://web.archive.org/web/20220302075900/https://www.town.mashike.hokkaido.jp/division/kikakuka/1615966382.html", 11],
+  ] as const).map(([fy, url, landing, rp]) => ({
+    id: `mashike-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 増毛町一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "増毛町",
+    url,
+    landingPage: landing,
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "増毛町（一般会計・団体コード014818）",
+    license: "Copyright© MASHIKE TOWN. All rights reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: rp + 1,
+      revenueHeading: "総括", expenditureHeading: "歳出",
+      revenueHeaderExtra: "^歳入歳出予算事項別明細書$",
+    },
+  } satisfies SourceEntry)),
   // ---- 第195巡ここまで ----
 ];
 

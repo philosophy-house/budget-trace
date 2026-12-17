@@ -5451,6 +5451,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `kikonai-yosansho-${fy}`, muniCode: "013340", muniName: "木古内町", prefName: "北海道", isPref: false,
     })),
+    // 増毛町は R8〜R3 の予算書の総括（R6・R5 は WARP、R4・R3 は Wayback。R2 は予算書の掲載なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `mashike-yosansho-${fy}`, muniCode: "014818", muniName: "増毛町", prefName: "北海道", isPref: false,
+    })),
     // ---- 第195巡ここまで ----
     // 第192巡（§13-210）。一般会計当初予算。
     // 吉賀町 R5 は予算書の総括がアウトライン化（unrecordable.ts）。

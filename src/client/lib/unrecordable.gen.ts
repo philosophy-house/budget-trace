@@ -7753,6 +7753,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
       }
     ]
   },
+  "014818": {
+    "budget": [
+      {
+        "fyLabel": "令和2年度",
+        "reason": "この年度の予算書はウェブに掲載されていない。予算説明概要書の款別は千万円単位のグラフだけ。",
+        "checkedOn": "2026-12-17"
+      }
+    ]
+  },
   "015148": {
     "budget": [
       {
@@ -7787,6 +7796,15 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
         "fyLabel": "令和2年度",
         "reason": "予算説明資料の款別の表は健全だが、一部の款の名前と金額が別の行に分かれて印字されていて、こちらの抽出処理がこの並びに対応していない。",
         "checkedOn": "2026-12-03"
+      }
+    ]
+  },
+  "015466": {
+    "budget": [
+      {
+        "fyLabel": "令和4年度",
+        "reason": "この年度の予算の概要は、款別の表のページが欠けていて、款別の金額が載っていない。",
+        "checkedOn": "2026-12-17"
       }
     ]
   },
@@ -8824,6 +8842,9 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = {
     "budget"
   ],
   "015164": [
+    "budget"
+  ],
+  "015466": [
     "budget"
   ],
   "015474": [

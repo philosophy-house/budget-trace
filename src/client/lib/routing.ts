@@ -761,6 +761,7 @@ const MUNI_SLUGS: Record<string, string> = {
   "014699": "bifuka",
   "013331": "shiriuchi",
   "013340": "kikonai",
+  "014818": "mashike",
   // ---- 第195巡ここまで ----
   // 第192巡（2026-12-11・§13-210）
   "325058": "yoshika",
