@@ -813,6 +813,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "204307": "okuwa",
   "163210": "funahashi",
   // ---- 第197巡ここまで ----
+  // 第203巡（2026-12-17・§13-221）
+  "215040": "hichiso",
+  "293229": "yamazoe",
+  "303445": "koya",
+  "314021": "hino-tottori", // ⚠ 東京都日野市 132128 が "hino"・滋賀県日野町 253839 が "hino-shiga"
+  "324418": "kawamoto-shimane",
+  // ---- 第203巡ここまで ----
   // 第202巡（2026-12-17・§13-220）
   "034843": "tanohata",
   "074845": "samegawa",
