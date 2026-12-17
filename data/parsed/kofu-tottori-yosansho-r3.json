@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "kofu-tottori-yosansho-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T14:36:05.528Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 3683000,
+  "expenditureTotal": 3683000,
+  "prevRevenueTotal": 4315000,
+  "prevExpenditureTotal": 4315000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "町税",
+      "amount": 697246,
+      "prevAmount": 677119,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方譲与税",
+      "amount": 38245,
+      "prevAmount": 38910,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "利子割交付金",
+      "amount": 261,
+      "prevAmount": 238,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "配当割交付金",
+      "amount": 949,
+      "prevAmount": 1090,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 25,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 942,
+      "prevAmount": 1092,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 30,
+      "kanName": "地方消費税交付金",
+      "amount": 65174,
+      "prevAmount": 62160,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 35,
+      "kanName": "自動車取得税交付金",
+      "amount": 2194,
+      "prevAmount": 3071,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 40,
+      "kanName": "国有提供施設等所在町助成交付金",
+      "amount": 730,
+      "prevAmount": 730,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 42,
+      "kanName": "法人事業税交付金",
+      "amount": 5442,
+      "prevAmount": 0,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 45,
+      "kanName": "地方特例交付金",
+      "amount": 301,
+      "prevAmount": 301,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 50,
+      "kanName": "地方交付税",
+      "amount": 1322904,
+      "prevAmount": 1255000,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 60,
+      "kanName": "分担金及び負担金",
+      "amount": 45083,
+      "prevAmount": 13338,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 65,
+      "kanName": "使用料及び手数料",
+      "amount": 19689,
+      "prevAmount": 20684,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 70,
+      "kanName": "国庫支出金",
+      "amount": 241075,
+      "prevAmount": 241126,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 75,
+      "kanName": "県支出金",
+      "amount": 399744,
+      "prevAmount": 412351,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 80,
+      "kanName": "財産収入",
+      "amount": 12563,
+      "prevAmount": 17214,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 85,
+      "kanName": "寄附金",
+      "amount": 100000,
+      "prevAmount": 35000,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 90,
+      "kanName": "繰入金",
+      "amount": 261463,
+      "prevAmount": 435429,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 95,
+      "kanName": "繰越金",
+      "amount": 30000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 100,
+      "kanName": "諸収入",
+      "amount": 55895,
+      "prevAmount": 48847,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 105,
+      "kanName": "町債",
+      "amount": 383100,
+      "prevAmount": 1020800,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 0,
+      "prevAmount": 500,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "議会費",
+      "amount": 63456,
+      "prevAmount": 64777,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "総務費",
+      "amount": 675853,
+      "prevAmount": 1400218,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 15,
+      "kanName": "民生費",
+      "amount": 838642,
+      "prevAmount": 699594,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 20,
+      "kanName": "衛生費",
+      "amount": 320938,
+      "prevAmount": 277301,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 25,
+      "kanName": "労働費",
+      "amount": 10,
+      "prevAmount": 10,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 30,
+      "kanName": "農林水産業費",
+      "amount": 465931,
+      "prevAmount": 461682,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 35,
+      "kanName": "商工費",
+      "amount": 58949,
+      "prevAmount": 83754,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 40,
+      "kanName": "土木費",
+      "amount": 316266,
+      "prevAmount": 423307,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 45,
+      "kanName": "消防費",
+      "amount": 81044,
+      "prevAmount": 224599,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 50,
+      "kanName": "教育費",
+      "amount": 355357,
+      "prevAmount": 270780,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 60,
+      "kanName": "公債費",
+      "amount": 396380,
+      "prevAmount": 383563,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 65,
+      "kanName": "諸支出金",
+      "amount": 100310,
+      "prevAmount": 15415,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 90,
+      "kanName": "予備費",
+      "amount": 9864,
+      "prevAmount": 10000,
+      "locator": {
+        "file": "301yi-ban-hui-ji-dang-chu.pdf",
+        "page": 10
+      }
+    }
+  ]
+}

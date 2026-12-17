@@ -371,6 +371,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "八丈町", license: "Copyright © Hachijo Town. All rights reserved." },
   //   信濃町は「私的に利用する場合を除き、一般に著作権者の許諾が必要」で、許諾の語彙（を得て…必要）にも「無断」にも当たらず unverified に落ちる
   { who: "信濃町", license: "信濃町公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、信濃町及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、信濃町に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、総務課までご連絡ください。許諾を受けた場合にあっては、その帰属等を明記してください。" },
+  //   栄村（第209巡・§13-227）は信濃町と同じ雛形（「私的に利用する場合を除き、一般に著作権者の許諾が必要」）で unverified に落ちる
+  { who: "栄村", license: "栄村公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、栄村及びコンテンツ提供者に帰属します。また、このサイトについて総体としては、栄村に編集著作権があります。これらを引用する場合は、私的に利用する場合を除き、一般に著作権者の許諾が必要となります。使用をご希望の方は、以下の申請書に必要事項を記載のうえ総務課までご提出ください。許諾を受けた場合にあっては、その帰属等を明記してください。" },
+  //   神津島村（第209巡・§13-227）はフッターの「Copyright © 2023」だけで規約のページが無い（熊野市と同じ書き方）
+  { who: "神津島村", license: "Copyright © 2023（神津島村公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは村サイトに見当たらない（2026-12-17 時点で確認）。" },
   // 第180巡（2026-12-10・docs/data-sources.md §13-198）: 真室川町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
   { who: "真室川町", license: "Copyright (c) 2024 Mamurogawa town. All Rights Reserved." },
   // 第182巡（2026-12-10・docs/data-sources.md §13-200）: 著作権・利用条件・リンクの条項がサイトに無く、フッターだけ
@@ -419,6 +423,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "阿武町", license: "Copyright (C)2017 Town Abu. All Rights Reserved." },
   { who: "大宜味村", license: "Copyright (c) 2023 Ogimi village.All Rights Reserved." },
   { who: "球磨村", license: "©2025 Kuma Village" },
+  // 第211巡（2026-12-17・docs/data-sources.md §13-229）。小値賀町はサイトに著作権・利用条件・リンクの条項が無く、全ページ共通のフッターだけ
+  { who: "小値賀町", license: "Copyright (C)2025 ojika town. All Rights Reserved." },
+  //   与那国町も著作権・利用条件・リンクの条項が無く（プライバシーポリシーは「準備中」）、フッターだけ
+  { who: "与那国町", license: "Copyright © 2018 town yonaguni All Rights Reserved." },
   // 第190巡（2026-12-11・docs/data-sources.md §13-208）: 長野原町は著作権・利用条件のページがサイトに無く、フッターの帰属表示だけ
   { who: "長野原町", license: "© NAGANOHARA TOWN" },
   // 第191巡（2026-12-11・docs/data-sources.md §13-209）: 長和町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ。
@@ -468,4 +476,25 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "芸西村", license: "Copyright (C) Geisei Village All Rights Reserved." },
   //   日南町（鳥取）は「著作権について」が米子市と同じ文面の型で、使用は担当課への連絡を求めるだけで許諾の述語が無い（open・要許可どちらの語彙にも当たらない）
   { who: "日南町", license: "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。" },
+  // 第205巡（2026-12-17・docs/data-sources.md §13-223）: 黒松内町は著作権・利用条件・リンクの条項がサイトに無く、全ページ共通のフッターだけ
+  //   （町サイト・町の情報ブログのトップ・基本情報・記事で「著作」「免責」「ポリシー」「無断」0件。オープンデータの CC BY 4.0 は道のポータルの3件だけ）
+  { who: "黒松内町", license: "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved." },
+  // 第200巡（2026-12-17・docs/data-sources.md §13-218）: 月形町は 2025-03 のリニューアル後のサイトに著作権・利用条件・リンクの条項が無く、
+  //   全ページ共通のフッターだけ（サイトマップ・/page/1005.html「サイトポリシー」はアクセシビリティだけ。オープンデータのページも無い）。
+  //   旧サイトの「免責事項・著作権」は WARP（2024-07）にだけ残る（「無断で転載、複製、改変などをすることはできません」）
+  { who: "月形町", license: "Copyright (C)  Town of Tsukigata. All Rights Reserved." },
+  // 第199巡（2026-12-17・docs/data-sources.md §13-217）: 南小国町は免責事項（/policy/menseki.html）が西原村（熊本）と同じ文面（団体名だけ違う）で、同じ理由で語彙に当たらず unverified に落ちる
+  { who: "南小国町", license: "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り南小国町に帰属します。南小国町からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。" },
+  // 第201巡（2026-12-17・docs/data-sources.md §13-219）: 大潟村は著作権・利用条件の条項がサイトに無く、フッターだけ（サイトポリシーはリンクと個人情報だけ。
+  //   オープンデータのページも無い）。表記は HTML 上でも「c」で © ではない
+  { who: "大潟村", license: "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved." },
+  //   小平町も同じ（「リンク基準について」は町から外へ張る基準・免責事項に利用条件なし。オープンデータは道のポータルの7種だけで予算は無い）
+  { who: "小平町", license: "Copyright © Obira Town All Rights Reserved." },
+  //   新篠津村はフッターの「リンク・著作権について」のリンク先が 404（2026-12-17）で、条項が読めない。オープンデータは HARP の16件で予算は無い
+  { who: "新篠津村", license: "Copyright © Shinshinotsu Village All rights reserved." },
+  //   剣淵町は著作権・リンク・免責・サイトポリシーのページが無い（サイトマップ・サイト内検索で0件。/link/ は相互リンク集）
+  { who: "剣淵町", license: "copyright (C) kembuchi All Rights Reserved." },
+  // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
+  //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
+  { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
 ];
