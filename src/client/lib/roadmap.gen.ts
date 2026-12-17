@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1319,
+  "budgetCount": 1323,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8536,
-  "fileCount": 11269,
+  "sourceCount": 8550,
+  "fileCount": 11283,
   "archivedCount": 6524,
   "licenseOpen": 164,
-  "licensePermission": 8275,
+  "licensePermission": 8289,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2005,6 +2005,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "日の出町",
       "code": "133051",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "檜原村",
+      "code": "133078",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -6605,6 +6611,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "北塩原村",
+      "code": "074021",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
       "name": "会津美里町",
       "code": "074471",
       "years": 3,
@@ -6631,6 +6643,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "草加市",
       "code": "112216",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "東秩父村",
+      "code": "113697",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },
