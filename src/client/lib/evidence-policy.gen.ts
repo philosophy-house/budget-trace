@@ -65479,6 +65479,132 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (C)  Town of Tsukigata. All Rights Reserved.",
     "target": "file"
   },
+  "/sources/ogata-zaisei-houkoku-r8/R7下半期財政報告書（公表用）.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000000516_00/R7%E4%B8%8B%E5%8D%8A%E6%9C%9F%E8%B2%A1%E6%94%BF%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%85%AC%E8%A1%A8%E7%94%A8%EF%BC%89.pdf",
+    "license": "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogata-zaisei-houkoku-r7/R6下半期財政報告書（公表用）.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000000516_00/R6%E4%B8%8B%E5%8D%8A%E6%9C%9F%E8%B2%A1%E6%94%BF%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%88%E5%85%AC%E8%A1%A8%E7%94%A8%EF%BC%89.pdf",
+    "license": "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogata-zaisei-houkoku-r6/令和5年度下半期財政報告書.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000000516_00/%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E4%B8%8B%E5%8D%8A%E6%9C%9F%E8%B2%A1%E6%94%BF%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "license": "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogata-zaisei-houkoku-r5/令和４年度下半期財政報告書.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000000516_00/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E5%BA%A6%E4%B8%8B%E5%8D%8A%E6%9C%9F%E8%B2%A1%E6%94%BF%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "license": "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogata-zaisei-houkoku-r4/006_zaiseihoukoku_r4_0428.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000000516_00/006_zaiseihoukoku_r4_0428.pdf",
+    "license": "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ogata-zaisei-houkoku-r3/022_zaiseihoukoku_r3_0430.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000000516_00/022_zaiseihoukoku_r3_0430.pdf",
+    "license": "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/obira-gikaidayori-yosan-r5/554_88113438.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.obira.hokkaido.jp/gikai/pdf/554_88113438.pdf",
+    "license": "Copyright © Obira Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/shinshinotsu-kouhou-yosan-gaiyou-r5/1206_16707310.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.shinshinotsu.hokkaido.jp/kouhou/pdf/1206_16707310.pdf",
+    "license": "Copyright © Shinshinotsu Village All rights reserved.",
+    "target": "file"
+  },
+  "/sources/shinshinotsu-kouhou-yosan-gaiyou-r4/1168_44509124.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.shinshinotsu.hokkaido.jp/kouhou/pdf/1168_44509124.pdf",
+    "license": "Copyright © Shinshinotsu Village All rights reserved.",
+    "target": "file"
+  },
+  "/sources/shinshinotsu-kouhou-yosan-gaiyou-r3/1124_46673932.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.shinshinotsu.hokkaido.jp/kouhou/pdf/1124_46673932.pdf",
+    "license": "Copyright © Shinshinotsu Village All rights reserved.",
+    "target": "file"
+  },
+  "/sources/shinshinotsu-kouhou-yosan-gaiyou-r2/1100_25145856.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.shinshinotsu.hokkaido.jp/kouhou/pdf/1100_25145856.pdf",
+    "license": "Copyright © Shinshinotsu Village All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kembuchi-kouhou-yosan-r8/c854b0710c84c474c1e88ad1cc489ce0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/c854b0710c84c474c1e88ad1cc489ce0.pdf",
+    "license": "copyright (C) kembuchi All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kembuchi-kouhou-yosan-r7/d2a87495f397c94cb2f5339b64271a2c.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/d2a87495f397c94cb2f5339b64271a2c.pdf",
+    "license": "copyright (C) kembuchi All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kembuchi-kouhou-yosan-r6/fa990e67bc7e5ab8410be95d6ca15b08.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/fa990e67bc7e5ab8410be95d6ca15b08.pdf",
+    "license": "copyright (C) kembuchi All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kembuchi-kouhou-yosan-r5/05_R5nenndoyosanngaiyou_p20-p21.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/05_R5nenndoyosanngaiyou_p20-p21.pdf",
+    "license": "copyright (C) kembuchi All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kembuchi-kouhou-yosan-r4/05.yosangaiyou-2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/05.yosangaiyou-2.pdf",
+    "license": "copyright (C) kembuchi All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kembuchi-kouhou-yosan-r3/05.yosangaiyou-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/05.yosangaiyou-1.pdf",
+    "license": "copyright (C) kembuchi All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kembuchi-kouhou-yosan-r2/05.yosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/05.yosangaiyou.pdf",
+    "license": "copyright (C) kembuchi All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/teshio-yosan-setsumei-r8/667c1a47e497be1767385cef6f7e0765.pdf": {
+    "mode": "origin",
+    "href": "https://www.teshiotown.hokkaido.jp/wp-content/uploads/2026/08/667c1a47e497be1767385cef6f7e0765.pdf",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、天塩町の許可なく複製、転載等することを禁止します。",
+    "target": "file"
+  },
+  "/sources/teshio-yosan-setsumei-r7/d4671f1c0bf67ed25c7ed769b27236d9.pdf": {
+    "mode": "origin",
+    "href": "https://www.teshiotown.hokkaido.jp/wp-content/uploads/2025/09/d4671f1c0bf67ed25c7ed769b27236d9.pdf",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、天塩町の許可なく複製、転載等することを禁止します。",
+    "target": "file"
+  },
+  "/sources/teshio-yosan-setsumei-r5/60025682812cabd0e9d4da8b6182eb39.pdf": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240305041824id_/https://www.teshiotown.hokkaido.jp/wp-content/uploads/2023/08/60025682812cabd0e9d4da8b6182eb39.pdf",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、天塩町の許可なく複製、転載等することを禁止します。",
+    "target": "file"
+  },
   "/sources/rusutsu-tousyo-yosan-r8/01r8tousyoyosan.pdf": {
     "mode": "origin",
     "href": "https://www.vill.rusutsu.lg.jp/hotnews/detail/00000193.html",

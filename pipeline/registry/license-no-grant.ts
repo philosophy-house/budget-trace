@@ -480,4 +480,13 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   //   全ページ共通のフッターだけ（サイトマップ・/page/1005.html「サイトポリシー」はアクセシビリティだけ。オープンデータのページも無い）。
   //   旧サイトの「免責事項・著作権」は WARP（2024-07）にだけ残る（「無断で転載、複製、改変などをすることはできません」）
   { who: "月形町", license: "Copyright (C)  Town of Tsukigata. All Rights Reserved." },
+  // 第201巡（2026-12-17・docs/data-sources.md §13-219）: 大潟村は著作権・利用条件の条項がサイトに無く、フッターだけ（サイトポリシーはリンクと個人情報だけ。
+  //   オープンデータのページも無い）。表記は HTML 上でも「c」で © ではない
+  { who: "大潟村", license: "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved." },
+  //   小平町も同じ（「リンク基準について」は町から外へ張る基準・免責事項に利用条件なし。オープンデータは道のポータルの7種だけで予算は無い）
+  { who: "小平町", license: "Copyright © Obira Town All Rights Reserved." },
+  //   新篠津村はフッターの「リンク・著作権について」のリンク先が 404（2026-12-17）で、条項が読めない。オープンデータは HARP の16件で予算は無い
+  { who: "新篠津村", license: "Copyright © Shinshinotsu Village All rights reserved." },
+  //   剣淵町は著作権・リンク・免責・サイトポリシーのページが無い（サイトマップ・サイト内検索で0件。/link/ は相互リンク集）
+  { who: "剣淵町", license: "copyright (C) kembuchi All Rights Reserved." },
 ];

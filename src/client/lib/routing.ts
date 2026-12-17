@@ -847,6 +847,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "016390": "sarabetsu",
   "014303": "tsukigata",
   // ---- 第200巡ここまで ----
+  // 第201巡（2026-12-17・§13-219）
+  "053686": "ogata",
+  "014826": "obira",
+  "013048": "shinshinotsu",
+  "014656": "kembuchi",
+  "014877": "teshio",
+  // ---- 第201巡ここまで ----
   // 第209巡（2026-12-17・§13-227）
   "206024": "sakae-nagano", // ⚠ 千葉県栄町 123293 が "sakae-chiba"
   "134210": "ogasawara",
