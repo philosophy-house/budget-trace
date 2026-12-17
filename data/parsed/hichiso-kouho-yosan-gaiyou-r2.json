@@ -1,0 +1,413 @@
+{
+  "docType": "budget-book",
+  "sourceId": "hichiso-kouho-yosan-gaiyou-r2",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T11:31:55.994Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R2",
+  "account": "一般会計",
+  "revenueTotal": 3266000,
+  "expenditureTotal": 3266000,
+  "prevRevenueTotal": 3456000,
+  "prevExpenditureTotal": 3456000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 650679,
+      "prevAmount": 715264,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 592847,
+      "prevAmount": 600419,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 100157,
+      "prevAmount": 200159,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 56482,
+      "prevAmount": 57150,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 49843,
+      "prevAmount": 148515,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 21097,
+      "prevAmount": 20191,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 10100,
+      "prevAmount": 10033,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 9087,
+      "prevAmount": 11237,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 1274265,
+      "prevAmount": 1244321,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 183112,
+      "prevAmount": 170238,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "県支出金",
+      "amount": 168718,
+      "prevAmount": 160299,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 64303,
+      "prevAmount": 65909,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 42096,
+      "prevAmount": 26429,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 32500,
+      "prevAmount": 10500,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 5997,
+      "prevAmount": 6100,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 1664,
+      "prevAmount": 1989,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 955,
+      "prevAmount": 741,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 827,
+      "prevAmount": 2810,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 739,
+      "prevAmount": 0,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 530,
+      "prevAmount": 1005,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "自動車取得税交付金",
+      "amount": 1,
+      "prevAmount": 2690,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 745347,
+      "prevAmount": 1066452,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 672542,
+      "prevAmount": 671292,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 391828,
+      "prevAmount": 292358,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 320986,
+      "prevAmount": 323065,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 299638,
+      "prevAmount": 294154,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 267904,
+      "prevAmount": 249436,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 244334,
+      "prevAmount": 232527,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林水産業費",
+      "amount": 227321,
+      "prevAmount": 214310,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 49207,
+      "prevAmount": 48410,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 35432,
+      "prevAmount": 53733,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 9622,
+      "prevAmount": 9247,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "労働費",
+      "amount": 1000,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "災害復旧費",
+      "amount": 838,
+      "prevAmount": 15,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "諸支出金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "2020-04広報ひちそうNO565.pdf",
+        "page": 4
+      }
+    }
+  ]
+}

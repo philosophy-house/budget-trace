@@ -1,0 +1,413 @@
+{
+  "docType": "budget-book",
+  "sourceId": "hichiso-kouho-yosan-gaiyou-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T11:31:51.500Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 3095000,
+  "expenditureTotal": 3095000,
+  "prevRevenueTotal": 3266000,
+  "prevExpenditureTotal": 3266000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰入金",
+      "amount": 453712,
+      "prevAmount": 650679,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町税",
+      "amount": 585135,
+      "prevAmount": 592847,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "寄附金",
+      "amount": 100157,
+      "prevAmount": 100157,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "諸収入",
+      "amount": 55836,
+      "prevAmount": 56482,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "繰越金",
+      "amount": 67052,
+      "prevAmount": 49843,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "使用料及び手数料",
+      "amount": 19408,
+      "prevAmount": 21097,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "財産収入",
+      "amount": 10139,
+      "prevAmount": 10100,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "分担金及び負担金",
+      "amount": 7818,
+      "prevAmount": 9087,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方交付税",
+      "amount": 1285437,
+      "prevAmount": 1274265,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "国庫支出金",
+      "amount": 175856,
+      "prevAmount": 183112,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "県支出金",
+      "amount": 176271,
+      "prevAmount": 168718,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方消費税交付金",
+      "amount": 66332,
+      "prevAmount": 64303,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方譲与税",
+      "amount": 36481,
+      "prevAmount": 42096,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "町債",
+      "amount": 44100,
+      "prevAmount": 32500,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "環境性能割交付金",
+      "amount": 2323,
+      "prevAmount": 5997,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "配当割交付金",
+      "amount": 1664,
+      "prevAmount": 1664,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 1552,
+      "prevAmount": 955,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "地方特例交付金",
+      "amount": 3856,
+      "prevAmount": 827,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "法人事業税交付金",
+      "amount": 1340,
+      "prevAmount": 739,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "利子割交付金",
+      "amount": 530,
+      "prevAmount": 530,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "自動車取得税交付金",
+      "amount": 0,
+      "prevAmount": 1,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "総務費",
+      "amount": 718887,
+      "prevAmount": 745347,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "民生費",
+      "amount": 663960,
+      "prevAmount": 672542,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "教育費",
+      "amount": 324426,
+      "prevAmount": 391828,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "消防費",
+      "amount": 268478,
+      "prevAmount": 320986,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "公債費",
+      "amount": 272669,
+      "prevAmount": 299638,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "衛生費",
+      "amount": 310472,
+      "prevAmount": 267904,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "土木費",
+      "amount": 197692,
+      "prevAmount": 244334,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "農林水産業費",
+      "amount": 238832,
+      "prevAmount": 227321,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "議会費",
+      "amount": 49553,
+      "prevAmount": 49207,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "商工費",
+      "amount": 37646,
+      "prevAmount": 35432,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "予備費",
+      "amount": 11368,
+      "prevAmount": 9622,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "労働費",
+      "amount": 1000,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "災害復旧費",
+      "amount": 16,
+      "prevAmount": 838,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": null,
+      "kanName": "諸支出金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "2021-04広報ひちそうNO577(前編).pdf",
+        "page": 3
+      }
+    }
+  ]
+}

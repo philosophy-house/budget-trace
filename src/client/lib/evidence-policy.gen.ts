@@ -64489,6 +64489,138 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当ウェブサイトに掲載されている記事、画像等、全ての情報の権利は中土佐町が所有しております。記事、画像等、全ての情報の無断転載等を禁じます。",
     "target": "file"
   },
+  "/sources/kawamoto-shimane-yosan-setsumei-r8/20260514175720932eb88ac27.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimane-kawamoto.lg.jp/files/original/20260514175720932eb88ac27.pdf",
+    "license": "「川本町ホームページ」に掲載されている文章や写真、イラスト、画像などの著作権は、「川本町」又は「コンテンツ提供者」にあります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kawamoto-shimane-yosan-setsumei-r7/20250331164505870d99f0428.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimane-kawamoto.lg.jp/files/original/20250331164505870d99f0428.pdf",
+    "license": "「川本町ホームページ」に掲載されている文章や写真、イラスト、画像などの著作権は、「川本町」又は「コンテンツ提供者」にあります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kawamoto-shimane-yosan-setsumei-r6/20240604111738459a2e67524.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimane-kawamoto.lg.jp/files/original/20240604111738459a2e67524.pdf",
+    "license": "「川本町ホームページ」に掲載されている文章や写真、イラスト、画像などの著作権は、「川本町」又は「コンテンツ提供者」にあります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kawamoto-shimane-yosan-setsumei-r5/20230519153641205e8ff42c5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimane-kawamoto.lg.jp/files/original/20230519153641205e8ff42c5.pdf",
+    "license": "「川本町ホームページ」に掲載されている文章や写真、イラスト、画像などの著作権は、「川本町」又は「コンテンツ提供者」にあります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kawamoto-shimane-yosan-setsumei-r4/202301241028101922e8c06f3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimane-kawamoto.lg.jp/files/original/202301241028101922e8c06f3.pdf",
+    "license": "「川本町ホームページ」に掲載されている文章や写真、イラスト、画像などの著作権は、「川本町」又は「コンテンツ提供者」にあります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kawamoto-shimane-yosan-setsumei-r3/202207211640394507aa0d936.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimane-kawamoto.lg.jp/files/original/202207211640394507aa0d936.pdf",
+    "license": "「川本町ホームページ」に掲載されている文章や写真、イラスト、画像などの著作権は、「川本町」又は「コンテンツ提供者」にあります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/koya-yosan-gaiyou-r8/f325e21109a29fffac25dba31af9a3f1-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.koya.wakayama.jp/town/yosan/reiwa8nen/37807.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、高野町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/koya-yosan-gaiyou-r7/080e15cda1f75800406c04acfbee0b00.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.koya.wakayama.jp/town/yosan/reiwa7nen/37637.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、高野町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yamazoe-yosansho-r8/6.歳入総括表.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamazoe.nara.jp/life/gyousei/info/zaisei",
+    "license": "山添村ホームページ（以下、当ホームページ）に掲載している内容（文章・写真など）の著作権は、特にそのページの記載がないかぎり山添村に帰属しています。これらの情報を営利目的で使用することは出来ません。また、「私的私用のための複製」や「引用」などの著作権法上で認められている場合を除き、山添村の許可なく当ホームページに記載している内容を使用、複製、転載、販売、改変、印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yamazoe-yosansho-r8/7.歳出総括表.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamazoe.nara.jp/life/gyousei/info/zaisei",
+    "license": "山添村ホームページ（以下、当ホームページ）に掲載している内容（文章・写真など）の著作権は、特にそのページの記載がないかぎり山添村に帰属しています。これらの情報を営利目的で使用することは出来ません。また、「私的私用のための複製」や「引用」などの著作権法上で認められている場合を除き、山添村の許可なく当ホームページに記載している内容を使用、複製、転載、販売、改変、印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/hino-tottori-yosansho-r8/gian11.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hino.tottori.jp/secure/43667/gian11.pdf",
+    "license": "コンテンツにおいて他の個人等が著作権を有する画像等は、それぞれの個人等に帰属します。その他、このサイトに掲載してあるコンテンツ(文章、画像で構成された閲覧可能な情報)の著作権は、日野町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/hino-tottori-yosansho-r7/gian21.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hino.tottori.jp/secure/42899/gian21.pdf",
+    "license": "コンテンツにおいて他の個人等が著作権を有する画像等は、それぞれの個人等に帰属します。その他、このサイトに掲載してあるコンテンツ(文章、画像で構成された閲覧可能な情報)の著作権は、日野町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/hino-tottori-yosansho-r6/gian21.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hino.tottori.jp/secure/42021/gian21.pdf",
+    "license": "コンテンツにおいて他の個人等が著作権を有する画像等は、それぞれの個人等に帰属します。その他、このサイトに掲載してあるコンテンツ(文章、画像で構成された閲覧可能な情報)の著作権は、日野町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/hino-tottori-yosansho-r4/gian17.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hino.tottori.jp/secure/40525/gian17.pdf",
+    "license": "コンテンツにおいて他の個人等が著作権を有する画像等は、それぞれの個人等に帰属します。その他、このサイトに掲載してあるコンテンツ(文章、画像で構成された閲覧可能な情報)の著作権は、日野町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/hino-tottori-yosansho-r3/r3-3gian29ippankaikei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hino.tottori.jp/secure/39725/r3-3gian29ippankaikei.pdf",
+    "license": "コンテンツにおいて他の個人等が著作権を有する画像等は、それぞれの個人等に帰属します。その他、このサイトに掲載してあるコンテンツ(文章、画像で構成された閲覧可能な情報)の著作権は、日野町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/hichiso-yosansho-r8/令和8年度　一般会計.pdf": {
+    "mode": "origin",
+    "href": "https://www.hichiso.jp/wp-content/uploads/zaisei/yosan/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E3%80%80%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88.pdf",
+    "license": "七宗町の公式Webサイトに掲載されている写真、画像、文章などの著作権は原則として七宗町に帰属します。著作権法上認められた場合を除き、これらの著作物を無断で複製、転用、再利用することはできません。",
+    "target": "file"
+  },
+  "/sources/hichiso-yosansho-r7/令和7年度　一般会計予算書.pdf": {
+    "mode": "origin",
+    "href": "https://www.hichiso.jp/wp-content/uploads/zaisei/yosan/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E3%80%80%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
+    "license": "七宗町の公式Webサイトに掲載されている写真、画像、文章などの著作権は原則として七宗町に帰属します。著作権法上認められた場合を除き、これらの著作物を無断で複製、転用、再利用することはできません。",
+    "target": "file"
+  },
+  "/sources/hichiso-kouho-yosan-gaiyou-r6/2024-04広報ひちそうNO613.pdf": {
+    "mode": "origin",
+    "href": "https://www.hichiso.jp/wp-content/uploads/koho/2024-04%E5%BA%83%E5%A0%B1%E3%81%B2%E3%81%A1%E3%81%9D%E3%81%86NO613.pdf",
+    "license": "七宗町の公式Webサイトに掲載されている写真、画像、文章などの著作権は原則として七宗町に帰属します。著作権法上認められた場合を除き、これらの著作物を無断で複製、転用、再利用することはできません。",
+    "target": "file"
+  },
+  "/sources/hichiso-kouho-yosan-gaiyou-r5/2023-04広報ひちそうNO601.pdf": {
+    "mode": "origin",
+    "href": "https://www.hichiso.jp/wp-content/uploads/koho/2023-04%E5%BA%83%E5%A0%B1%E3%81%B2%E3%81%A1%E3%81%9D%E3%81%86NO601.pdf",
+    "license": "七宗町の公式Webサイトに掲載されている写真、画像、文章などの著作権は原則として七宗町に帰属します。著作権法上認められた場合を除き、これらの著作物を無断で複製、転用、再利用することはできません。",
+    "target": "file"
+  },
+  "/sources/hichiso-kouho-yosan-gaiyou-r4/2022-04広報ひちそうNO589.pdf": {
+    "mode": "origin",
+    "href": "https://www.hichiso.jp/wp-content/uploads/koho/2022-04%E5%BA%83%E5%A0%B1%E3%81%B2%E3%81%A1%E3%81%9D%E3%81%86NO589.pdf",
+    "license": "七宗町の公式Webサイトに掲載されている写真、画像、文章などの著作権は原則として七宗町に帰属します。著作権法上認められた場合を除き、これらの著作物を無断で複製、転用、再利用することはできません。",
+    "target": "file"
+  },
+  "/sources/hichiso-kouho-yosan-gaiyou-r3/2021-04広報ひちそうNO577(前編).pdf": {
+    "mode": "origin",
+    "href": "https://www.hichiso.jp/wp-content/uploads/koho/2021-04%E5%BA%83%E5%A0%B1%E3%81%B2%E3%81%A1%E3%81%9D%E3%81%86NO577%28%E5%89%8D%E7%B7%A8%29.pdf",
+    "license": "七宗町の公式Webサイトに掲載されている写真、画像、文章などの著作権は原則として七宗町に帰属します。著作権法上認められた場合を除き、これらの著作物を無断で複製、転用、再利用することはできません。",
+    "target": "file"
+  },
+  "/sources/hichiso-kouho-yosan-gaiyou-r2/2020-04広報ひちそうNO565.pdf": {
+    "mode": "origin",
+    "href": "https://www.hichiso.jp/wp-content/uploads/koho/2020-04%E5%BA%83%E5%A0%B1%E3%81%B2%E3%81%A1%E3%81%9D%E3%81%86NO565.pdf",
+    "license": "七宗町の公式Webサイトに掲載されている写真、画像、文章などの著作権は原則として七宗町に帰属します。著作権法上認められた場合を除き、これらの著作物を無断で複製、転用、再利用することはできません。",
+    "target": "file"
+  },
   "/sources/kudoyama-yosansho-r8/06_r8hp_ippan.pdf": {
     "mode": "origin",
     "href": "https://www.town.kudoyama.lg.jp/soumu/joho/yosan.html",
