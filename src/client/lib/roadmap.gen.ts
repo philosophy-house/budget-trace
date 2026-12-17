@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1316,
+  "budgetCount": 1318,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8528,
-  "fileCount": 11261,
+  "sourceCount": 8542,
+  "fileCount": 11275,
   "archivedCount": 6524,
   "licenseOpen": 164,
-  "licensePermission": 8267,
+  "licensePermission": 8281,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -887,6 +887,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "黒松内町",
+      "code": "013935",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "倶知安町",
       "code": "014001",
       "years": 7,
@@ -931,6 +937,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "斜里町",
       "code": "015458",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "置戸町",
+      "code": "015504",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },

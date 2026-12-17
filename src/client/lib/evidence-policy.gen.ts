@@ -65370,5 +65370,89 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://web.archive.org/web/20220704000000/https://www.town.kiyokawa.kanagawa.jp/soshiki/seisakusuishin/1652.html",
     "license": "当サイトで使用している写真、画像その他の内容の著作権は、一部を除き清川村役場に帰属し、無断転載はお断りします。",
     "target": "page"
+  },
+  "/sources/oketo-yosan-ippan-r8/ippannkaikei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oketo.hokkaido.jp/file/contents/2443/19644/ippannkaikei.pdf",
+    "license": "「置戸町ホームページ」に掲載されている文章、画像、イラストなどの著作権は、「置戸町」または「コンテンツ提供者」にあります。著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ホームページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/oketo-yosan-ippan-r7/ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oketo.hokkaido.jp/file/contents/2318/18686/ippann.pdf",
+    "license": "「置戸町ホームページ」に掲載されている文章、画像、イラストなどの著作権は、「置戸町」または「コンテンツ提供者」にあります。著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ホームページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/oketo-yosan-ippan-r6/R6ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oketo.hokkaido.jp/file/contents/2180/17502/R6ippan.pdf",
+    "license": "「置戸町ホームページ」に掲載されている文章、画像、イラストなどの著作権は、「置戸町」または「コンテンツ提供者」にあります。著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ホームページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/oketo-yosan-ippan-r5/R5ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oketo.hokkaido.jp/file/contents/1942/15662/R5ippan.pdf",
+    "license": "「置戸町ホームページ」に掲載されている文章、画像、イラストなどの著作権は、「置戸町」または「コンテンツ提供者」にあります。著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ホームページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/oketo-yosan-ippan-r4/R4ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oketo.hokkaido.jp/file/contents/1925/15330/R4ippan.pdf",
+    "license": "「置戸町ホームページ」に掲載されている文章、画像、イラストなどの著作権は、「置戸町」または「コンテンツ提供者」にあります。著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ホームページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/oketo-yosan-ippan-r3/R3ippann.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oketo.hokkaido.jp/file/contents/1593/12417/R3ippann.pdf",
+    "license": "「置戸町ホームページ」に掲載されている文章、画像、イラストなどの著作権は、「置戸町」または「コンテンツ提供者」にあります。著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ホームページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/oketo-yosan-ippan-r2/ippannkaikei02.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oketo.hokkaido.jp/file/contents/1136/8247/ippannkaikei02.pdf",
+    "license": "「置戸町ホームページ」に掲載されている文章、画像、イラストなどの著作権は、「置戸町」または「コンテンツ提供者」にあります。著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ホームページに記載されている所属へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kuromatsunai-yosan-gaiyou-r8/R8E4BA88E7AE97E8A68FE6A8A1_71343_marked.pdf": {
+    "mode": "origin",
+    "href": "https://kuromatsunai.sakura.ne.jp/sblo_files/kuromatsunai-news/image/R8E4BA88E7AE97E8A68FE6A8A1_71343_marked.pdf",
+    "license": "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kuromatsunai-yosan-gaiyou-r7/R7E4BA88E7AE97E8A68FE6A8A1.pdf": {
+    "mode": "origin",
+    "href": "https://kuromatsunai.sakura.ne.jp/sblo_files/kuromatsunai-news/image/R7E4BA88E7AE97E8A68FE6A8A1.pdf",
+    "license": "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kuromatsunai-yosan-gaiyou-r6/R6E4BA88E7AE97E8A68FE6A8A1.pdf": {
+    "mode": "origin",
+    "href": "https://kuromatsunai.sakura.ne.jp/sblo_files/kuromatsunai-news/image/R6E4BA88E7AE97E8A68FE6A8A1.pdf",
+    "license": "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kuromatsunai-yosan-gaiyou-r5/R5E4BA88E7AE97E8A68FE6A8A1.pdf": {
+    "mode": "origin",
+    "href": "https://kuromatsunai.sakura.ne.jp/sblo_files/kuromatsunai-news/image/R5E4BA88E7AE97E8A68FE6A8A1.pdf",
+    "license": "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kuromatsunai-yosan-gaiyou-r4/R4E4BA88E7AE97E8A68FE6A8A1.pdf": {
+    "mode": "origin",
+    "href": "https://kuromatsunai.sakura.ne.jp/sblo_files/kuromatsunai-news/image/R4E4BA88E7AE97E8A68FE6A8A1.pdf",
+    "license": "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kuromatsunai-yosan-gaiyou-r3/R3yosan.pdf": {
+    "mode": "origin",
+    "href": "https://kuromatsunai.sakura.ne.jp/sblo_files/kuromatsunai-news/image/R3yosan.pdf",
+    "license": "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kuromatsunai-yosan-gaiyou-r2/R2yosan.pdf": {
+    "mode": "origin",
+    "href": "https://kuromatsunai.sakura.ne.jp/sblo_files/kuromatsunai-news/image/R2yosan.pdf",
+    "license": "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved.",
+    "target": "file"
   }
 };

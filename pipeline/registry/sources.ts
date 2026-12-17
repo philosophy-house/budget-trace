@@ -83605,6 +83605,81 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第202巡ここまで ----
+  // ==== 第205巡（2026-12-17・docs/data-sources.md §13-223）====
+  // 置戸町（北海道常呂郡・団体コード015504 ＝ 総務省 R6.json から実引き）。財政状況の年度ページ（/chosei/zaisei/RN/）にある
+  //   「一般会計」の PDF（2ページ・千円）。物理 p.1「［歳入］」・p.2「［歳出］」。合計ラベルは「歳入合計」「歳出合計」。歳入21款（R2 は廃止款を含め22）・歳出15款（款13 給与費が独立）。
+  //   PDF 本体に町名は無い（年度ページの title と、広報おけと 2026年4月号 p.9 の一般会計の総額で突合）。
+  //   歳出の款6 の下に「農業費」「林業費」の行（字下げ・款番号なし）がある。既定では落ちる。R2 は kanNoless を付けるので kanIndentMax:2 で落とす。
+  //   R3: 歳出の款14「諸支出金 501 … 2 … 皆増」は前年度2千円を印字しつつ「皆増」と書く ⇒ 既定では前年度が 0 になり前年度 Σ が −2 ずれる ⇒ 列を指定する。
+  //   R2: 歳入の末尾の廃止款「〇 自動車取得税交付金」は当年度が空欄で前年度 10,000 だけ（整数が1個）⇒ kanNoless で拾う（無いと前年度 Σ が −10,000）。
+  //   前年度列は当初（R8↔R7〜R3↔R2・R2↔H31 の7組で全款一致・偵察の実測）。審議結果で R8〜R2 とも「原案可決」。
+  //   ⚠ R6・R2 は骨格予算（R6＝年度ページ本文「令和6年度は改選期でありますので、…骨格予算となっています。」／
+  //     R2＝令和2年度町政執行方針 p.3「町長改選期であるため、当初予算では…骨格予算としております。」）⇒ skeleton-budgets.ts、R7・R3 に prevNote。
+  // ライセンス: 「免責事項・著作権等」（/mensekijiko/・確認日 2026-12-17）＝「無断で転用・引用」⇒ 要許可。オープンデータ（CC BY）は避難所等3件だけで予算に及ばない。
+  //   リンク「置戸町ホームページのリンク先はトップページへお願いします。リンクに関して制限や契約、連絡の必要はありません。」＝依頼形（新冠・鹿追と同じ扱い）⇒ noDeepLink は立てない。
+  ...([
+    ["R8", "2443/19644/ippannkaikei.pdf"],
+    ["R7", "2318/18686/ippann.pdf"],
+    ["R6", "2180/17502/R6ippan.pdf"],
+    ["R5", "1942/15662/R5ippan.pdf"],
+    ["R4", "1925/15330/R4ippan.pdf"],
+    ["R3", "1593/12417/R3ippann.pdf"],
+    ["R2", "1136/8247/ippannkaikei02.pdf"],
+  ] as const).map(([fy, path]) => ({
+    id: `oketo-yosan-ippan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 置戸町一般会計予算（款別）`,
+    publisher: "置戸町",
+    url: `https://www.town.oketo.hokkaido.jp/file/contents/${path}`,
+    landingPage: `https://www.town.oketo.hokkaido.jp/chosei/zaisei/${fy}/`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "置戸町（一般会計・団体コード015504）",
+    license: "「置戸町ホームページ」に掲載されている文章、画像、イラストなどの著作権は、「置戸町」または「コンテンツ提供者」にあります。著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については、各ホームページに記載されている所属へお問い合わせください。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 1, expenditurePage: 2,
+      revenueHeading: "［歳入］", expenditureHeading: "［歳出］",
+      ...(fy === "R3" ? { amountIntIndex: { expenditure: 0 }, prevIntIndex: { expenditure: 1 } } : {}),
+      ...(fy === "R2" ? { kanNoless: true, kanIndentMax: 2 } : {}),
+      ...(fy === "R7" ? { prevNote: "前年度（令和6年度）の当初予算は、町長の改選期のため骨格予算として編成されています（町の「令和6年度予算」のページ）。前年度額はその骨格予算の当初額で、その後の補正を含みません。" }
+        : fy === "R3" ? { prevNote: "前年度（令和2年度）の当初予算は、町長の改選期のため骨格予算として編成されています（令和2年度町政執行方針）。前年度額はその骨格予算の当初額で、その後の補正を含みません。" }
+        : {}),
+    },
+  } satisfies SourceEntry)),
+  // 黒松内町（北海道寿都郡・団体コード013935 ＝ 総務省 R6.json から実引き）。町サイト（www.kuromatsunai.com・https は TLS エラー）の「町の基本情報」から、
+  //   町の情報ブログ（Seesaa・kuromatsunai-news.sblo.jp）の記事「予算・決算の概要」へ。PDF の置き場は kuromatsunai.sakura.ne.jp。
+  //   「令和N年度黒松内町予算の概要」（Excel から書き出した3ページ）の p.2「２ 歳入」・p.3「３ 歳出」（千円・列は当年度当初予算額／前年度当初予算額／増減額／増減率／構成比）。
+  //   款番号なし（kanNoless）。合計ラベルは「合 計」。歳入21款（R2 は「自動車取得税交付金 0／5,000」の行があって22行）・歳出13款。
+  //   前年度列は当初（R8→R1 の7区間で全款一致・偵察の実測）。「骨格」「補正」「修正」の語は0件。町長選は1月（2021・2025）。R8・R7 は議会で「原案可決」。
+  //   ⚠ R8 のファイル名に「_71343_marked」が付く（旧版は見つかっていない）。
+  // ライセンス: 著作権・利用条件・リンクの条項がサイトに無く、全ページ共通のフッターだけ ⇒ license-no-grant.ts。
+  //   オープンデータ（CC BY）は北海道オープンデータポータルの3件だけで予算に及ばない。リンク条項なし ⇒ noDeepLink なし。
+  ...([
+    ["R8", "R8E4BA88E7AE97E8A68FE6A8A1_71343_marked.pdf"],
+    ["R7", "R7E4BA88E7AE97E8A68FE6A8A1.pdf"],
+    ["R6", "R6E4BA88E7AE97E8A68FE6A8A1.pdf"],
+    ["R5", "R5E4BA88E7AE97E8A68FE6A8A1.pdf"],
+    ["R4", "R4E4BA88E7AE97E8A68FE6A8A1.pdf"],
+    ["R3", "R3yosan.pdf"],
+    ["R2", "R2yosan.pdf"],
+  ] as const).map(([fy, file]) => ({
+    id: `kuromatsunai-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 黒松内町予算の概要（一般会計 歳入・歳出）`,
+    publisher: "黒松内町",
+    url: `https://kuromatsunai.sakura.ne.jp/sblo_files/kuromatsunai-news/image/${file}`,
+    landingPage: "http://kuromatsunai-news.sblo.jp/article/190177113.html",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "黒松内町（一般会計・団体コード013935）",
+    license: "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 2, expenditurePage: 3,
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      kanNoless: true,
+    },
+  } satisfies SourceEntry)),
+  // ---- 第205巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

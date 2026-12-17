@@ -468,4 +468,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "芸西村", license: "Copyright (C) Geisei Village All Rights Reserved." },
   //   日南町（鳥取）は「著作権について」が米子市と同じ文面の型で、使用は担当課への連絡を求めるだけで許諾の述語が無い（open・要許可どちらの語彙にも当たらない）
   { who: "日南町", license: "このサイトに掲載されている文書・画像などの各ファイル、およびその内容に関する諸権利は、原則として日南町に帰属します。これらの文書などについての使用をご希望の場合は、地域づくり推進課までご連絡ください。" },
+  // 第205巡（2026-12-17・docs/data-sources.md §13-223）: 黒松内町は著作権・利用条件・リンクの条項がサイトに無く、全ページ共通のフッターだけ
+  //   （町サイト・町の情報ブログのトップ・基本情報・記事で「著作」「免責」「ポリシー」「無断」0件。オープンデータの CC BY 4.0 は道のポータルの3件だけ）
+  { who: "黒松内町", license: "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved." },
 ];

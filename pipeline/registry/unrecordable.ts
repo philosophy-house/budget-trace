@@ -9880,4 +9880,77 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-220",
   },
   // ---- 第202巡ここまで ----
+  // ==== 第205巡（2026-12-17・docs/data-sources.md §13-223）====
+  {
+    // 歌志内市（012271）。財政のページは財政比較分析表・財政公表・健全化判断比率などだけで、予算書・予算の概要のページが無い。
+    //   広報うたしない4月号の特集は歳出の「職員費」を各款から抜き出した独自の区分で、小さい款を「その他」にまとめ、前年度は「前年度と比べ○万円減少」の文章だけ。
+    //   財政公表の款別の表は9月末の補正後の予算額で、前年度の列が無い。
+    code: "012271", name: "歌志内市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の特集は職員費を別に立てた独自の区分で、一部の款を「その他」にまとめており、款ごとの前年度の額が無い。",
+    url: "https://www.city.utashinai.hokkaido.jp/hotnews/category/150.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-223",
+  },
+  {
+    // 壮瞥町（015750）。「予算の概要」（広報そうべつ4月号の抜き刷り）は会計別の総額表と円グラフだけ（歳入は款をまとめた区分・億円、歳出は性質別）。
+    //   全款の当初額と前年度との増減は、R8 第1回定例会の会議録の提案説明の地の文にしか無い（都農町と同型）。R4 の概要はスキャン。
+    code: "015750", name: "壮瞥町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書がウェブに無い。予算の概要は会計別の総額と円グラフだけで、歳入は款をまとめた区分、歳出は性質別で、款ごとの前年度の額が無い。",
+    url: "https://www.town.sobetsu.lg.jp/chosei/gyosei/zaiseiunei.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-223",
+  },
+  {
+    // 愛別町（014567）。予算のページの「各会計予算総括表」（1ページ）は前年度との比較が会計ごとの合計だけ。款別は当年度のドーナツグラフだけで、R8 はそのグラフも無い。
+    code: "014567", name: "愛別町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書がウェブに無い。予算の総括表は会計ごとの合計だけを前年度と比べており、款別は当年度のグラフだけで、款ごとの前年度の額が無い。",
+    url: "https://www.town.aibetsu.hokkaido.jp/08/03/611",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-223",
+  },
+  {
+    // 鶴居村（016675）。村の財政のページに予算の項目が無い（旧サイトの WARP にも H30 のスキャン1件だけ）。
+    //   広報つるい5月号の予算特集は万円単位で、歳入は財源の区分、歳出は性質別。款別は構成比（％）だけ。議会だよりの款別の棒グラフにも前年度が無い。
+    code: "016675", name: "鶴居村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙・議会だよりの当初予算の記事は万円単位で、款別は構成比か当年度の額だけで、款ごとの前年度の額が無い。",
+    url: "https://www.vill.tsurui.lg.jp/muranoshokai_sonsei/muranozaisei/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-223",
+  },
+  {
+    // 上砂川町（014257）。「予算の概要」（2ページ）は会計別の総額の前年度比較と、款別の当年度の円グラフだけ（職員費を別に立て、労働・農林水産業・商工費をまとめる）。
+    //   R2 は独自の分類（住民サービス費・人件費など）。R4 は文字が取れない。R8 の概要の額は4〜6月の補正を含む。奈井江町（§13-204）と同型。
+    code: "014257", name: "上砂川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書がウェブに無い。予算の概要は会計ごとの総額だけを前年度と比べており、款別は当年度の円グラフだけで、款ごとの前年度の額が無い。",
+    url: "https://town.kamisunagawa.hokkaido.jp/chosei/zaisei/752.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-223",
+  },
+  {
+    // 遠別町（014869）。「予算概要」（6ページ）の一般会計の表は性質別の6区分だけ。広報えんべつ4月号の予算記事は款の構成比（％）の円グラフだけ。
+    code: "014869", name: "遠別町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書がウェブに無い。予算の概要は性質別の区分だけで、広報紙の当初予算の記事は款の構成比だけで、款別の金額も前年度の額も無い。",
+    url: "https://www.town.embetsu.hokkaido.jp/docs/page2021031800016.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-223",
+  },
+  {
+    // 南富良野町（014621）。財政のページに予算の項目が無い（サイト内検索でも0件）。広報みなみふらの4月号「予算のあらまし」は円グラフで、
+    //   億・万円表記・当年度だけ・歳出に「職員費」、歳入に「その他」。R6 の号は文字が取れない。R5・R4・R2 は見た号に予算記事が無く、R3 は取得できていない。
+    code: "014621", name: "南富良野町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は円グラフで、当年度の額だけで款ごとの前年度の額が無く、職員費・その他の区分が混じる。",
+    url: "https://www.town.minamifurano.hokkaido.jp/kurashi-info/%e8%b2%a1%e6%94%bf/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-223",
+  },
+  {
+    // 妹背牛町（014338）。各種計画書等関係のページの財政の資料は健全化判断比率・財政状況資料集・財務書類だけで、予算の項目が無い。
+    //   広報もせうし4月号の予算特集は円グラフに万円の額を添えたもので、歳入は一部の款を「その他の収入」にまとめ、前年度との比率は会計別の総額だけ。町政執行方針・議会だよりも会計別だけ。
+    code: "014338", name: "妹背牛町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の円グラフは万円単位で、歳入の一部の款をまとめており、款ごとの前年度の額が無い。",
+    url: "https://www.town.moseushi.hokkaido.jp/gyousei/documents/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-223",
+  },
+  // ---- 第205巡ここまで ----
 ];
