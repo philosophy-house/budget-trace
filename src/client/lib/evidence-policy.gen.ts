@@ -64086,5 +64086,155 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20201204/20201204003828/https://www.town.nakatosa.lg.jp/download/?t=LD&id=1311&fid=8886",
     "license": "当ウェブサイトに掲載されている記事、画像等、全ての情報の権利は中土佐町が所有しております。記事、画像等、全ての情報の無断転載等を禁じます。",
     "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r8/R08sainyu2-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/zaisei/R08sainyu2-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r8/R08saisyutu-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/zaisei/R08saisyutu-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r7/R7sainyu2-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/kikaku/R7sainyu2-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r7/R7saisyutu-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/kikaku/R7saisyutu-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r6/R6sainyu2-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/R6sainyu2-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r6/R6saisyutu-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/R6saisyutu-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r5/R5sainyu2-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/kikaku/R5sainyu2-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r5/R5saisyutu-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/kikaku/R5saisyutu-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r4/R04sainyu2-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/R04sainyu2-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r4/R04saisyutu-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/R04saisyutu-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r3/3sainyu2-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/3sainyu2-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r3/3saisyutu-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/3saisyutu-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r2/2sainyu2-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/2sainyu2-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/nishikatsura-tosho-yosan-r2/2saisyutu-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nishikatsura.yamanashi.jp/div/0012/pdf/2saisyutu-01.pdf",
+    "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/izumozaki-yosansho-r7/00_tousho25.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.izumozaki.niigata.jp/_files/00078610/00_tousho25.pdf",
+    "license": "Copyright © IZUMOZAKI. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/izumozaki-yosansho-r6/00_tousho24a.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.izumozaki.niigata.jp/_files/00074902/00_tousho24a.pdf",
+    "license": "Copyright © IZUMOZAKI. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nagiso-yosansho-r8/R8tousyoyosansyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagiso.nagano.jp/cmsfiles/contents/0000000/484/R8tousyoyosansyo.pdf",
+    "license": "Copyright © Nagiso Town, All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/okuwa-zaisei-kohyo-r8/R08.6_zaiseikouhyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.okuwa.lg.jp/okuwa/zaisei/documents/yosan_kessan_zaiseijoukyou/R08.6_zaiseikouhyou.pdf",
+    "license": "ホームページ上で公開しているデータは、行政情報を広く知らせるためのものであり、掲載されている情報や画像等を無断で転載することは禁止されています。",
+    "target": "file"
+  },
+  "/sources/okuwa-zaisei-kohyo-r7/R07zaiseijoukyoukouhyou6gatsu.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.okuwa.lg.jp/okuwa/zaisei/documents/yosan_kessan_zaiseijoukyou/R07zaiseijoukyoukouhyou6gatsu.pdf",
+    "license": "ホームページ上で公開しているデータは、行政情報を広く知らせるためのものであり、掲載されている情報や画像等を無断で転載することは禁止されています。",
+    "target": "file"
+  },
+  "/sources/okuwa-zaisei-kohyo-r6/R06_6zaiseijokyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.okuwa.lg.jp/okuwa/zaisei/documents/yosan_kessan_zaiseijoukyou/R06_6zaiseijokyo.pdf",
+    "license": "ホームページ上で公開しているデータは、行政情報を広く知らせるためのものであり、掲載されている情報や画像等を無断で転載することは禁止されています。",
+    "target": "file"
+  },
+  "/sources/okuwa-zaisei-kohyo-r5/R05_6zaiseijokyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230810/20230810094245/http://www.vill.ookuwa.nagano.jp/data/open/cnt/3/13312/1/R05_6zaiseijokyou.pdf",
+    "license": "ホームページ上で公開しているデータは、行政情報を広く知らせるためのものであり、掲載されている情報や画像等を無断で転載することは禁止されています。",
+    "target": "file"
+  },
+  "/sources/okuwa-zaisei-kohyo-r4/R4_zaisei_kouhyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220809/20220809044326/http://www.vill.ookuwa.nagano.jp/data/open/cnt/3/13312/1/R4_zaisei_kouhyou.pdf",
+    "license": "ホームページ上で公開しているデータは、行政情報を広く知らせるためのものであり、掲載されている情報や画像等を無断で転載することは禁止されています。",
+    "target": "file"
+  },
+  "/sources/okuwa-zaisei-kohyo-r3/R3_zaiseijoukyou_6gatsu.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210812/20210812195930/http://www.vill.ookuwa.nagano.jp/data/open/cnt/3/13312/1/R3_zaiseijoukyou_6gatsu.pdf",
+    "license": "ホームページ上で公開しているデータは、行政情報を広く知らせるためのものであり、掲載されている情報や画像等を無断で転載することは禁止されています。",
+    "target": "file"
+  },
+  "/sources/okuwa-zaisei-kohyo-r2/R02zaiseikouhyou6tuki2.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20200814/20200814111143/http://www.vill.ookuwa.nagano.jp/data/open/cnt/3/13312/1/R02zaiseikouhyou6tuki2.pdf",
+    "license": "ホームページ上で公開しているデータは、行政情報を広く知らせるためのものであり、掲載されている情報や画像等を無断で転載することは禁止されています。",
+    "target": "file"
+  },
+  "/sources/funahashi-yosansho-r8/yosan01.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.funahashi.toyama.jp/gyosei/pdf/yosan01.pdf",
+    "license": "Copyright © Funahashi-mura All rights reserved.",
+    "target": "file"
   }
 };
