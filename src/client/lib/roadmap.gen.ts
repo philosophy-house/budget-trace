@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1302,
+  "budgetCount": 1307,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8464,
-  "fileCount": 11189,
+  "sourceCount": 8485,
+  "fileCount": 11211,
   "archivedCount": 6516,
   "licenseOpen": 164,
-  "licensePermission": 8203,
+  "licensePermission": 8224,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2561,6 +2561,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "七宗町",
+      "code": "215040",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "伊東市",
       "code": "222089",
       "years": 7,
@@ -5009,6 +5015,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "川本町",
+      "code": "324418",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "美郷町",
       "code": "324485",
       "years": 6,
@@ -5769,6 +5781,12 @@ export const ROADMAP_PROGRESS = {
       "code": "313840",
       "years": 5,
       "range": "R3〜R7（5年度）"
+    },
+    {
+      "name": "日野町",
+      "code": "314021",
+      "years": 5,
+      "range": "R3〜R8（5年度）"
     },
     {
       "name": "飯南町",
@@ -7183,6 +7201,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "九度山町",
       "code": "303437",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "高野町",
+      "code": "303445",
       "years": 2,
       "range": "R7〜R8（2年度）"
     },
