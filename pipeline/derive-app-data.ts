@@ -5695,6 +5695,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     })),
     // 木祖村は R8 の予算書の総括だけ（R7〜R2 は議案ページが消えてウェブに無い ⇒ unrecordable.ts）。
     { srcId: "kisomura-yosansho-r8", muniCode: "204251", muniName: "木祖村", prefName: "長野県", isPref: false },
+    // 神津島村は R4・R3 の予算書の総括だけ（R8〜R5 は会計別の総額だけ・R2 以前は掲載なし ⇒ unrecordable.ts）。
+    ...(["r4", "r3"] as const).map((fy) => ({
+      srcId: `kouzushima-yosansho-${fy}`, muniCode: "133647", muniName: "神津島村", prefName: "東京都", isPref: false,
+    })),
     // ---- 第209巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。

@@ -83694,6 +83694,33 @@ export const SOURCES: SourceEntry[] = [
       expenditureHeaderExtra: "一般財源|国県支出金|特定財源|財源内訳",
     },
   },
+  // 神津島村（東京都・団体コード 133647 ＝ 総務省 R6.json から実引き）。一般会計予算書の「歳入歳出予算事項別明細書 １ 総括」（千円）。
+  //   企画財政課のお知らせ「令和N年度一般会計予算の公表について」に置かれているのは R4・R3 だけ。
+  //   R8〜R5 は予算書を公開しておらず、議会だよりの「各会計別の予算」（会計ごとの合計）しか無い ⇒ unrecordable.ts。R2 以前は旧サイトにも予算記事が無い。
+  //   物理ページは R4・R3 とも 7/8（印字は ─6─/─7─）。前年度列は当初（R3 本年度＝R4 前年度で全30款一致）。
+  //   ⚠ HeaderExtra を外すと、Σ差0 のまま款1 が「歳入歳出予算事項別明細書総括村税」／「一般財源…議会費」に壊れる。
+  //   ライセンスはフッターの「Copyright © 2023」だけで規約のページが無い（熊野市と同じ書き方）⇒ license-no-grant.ts。リンク条項も無い ⇒ noDeepLink なし。
+  ...([
+    ["R4", "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20220401-yosansyo.pdf", "https://www.vill.kouzushima.tokyo.jp/2022-0401-3/"],
+    ["R3", "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20210413-yosan.pdf", "https://www.vill.kouzushima.tokyo.jp/2021-0413-2/"],
+  ] as const).map(([fy, url, landingPage]) => ({
+    id: `kouzushima-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 神津島村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "神津島村",
+    url,
+    landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "神津島村（一般会計・団体コード133647）",
+    license: "Copyright © 2023（神津島村公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは村サイトに見当たらない（2026-12-17 時点で確認）。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 7, expenditurePage: 8,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+      revenueHeaderExtra: "事項別明細書|^[1１]総括$",
+      expenditureHeaderExtra: "一般財源|国庫支出金",
+    },
+  } satisfies SourceEntry)),
   // ---- 第209巡ここまで ----
 ];
 

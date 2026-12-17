@@ -9945,5 +9945,21 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/gian-9.html",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
   },
+  {
+    // 神津島村（133647）R8〜R5。企画財政課のお知らせの予算書は R4・R3 だけ。議会だより（No.208・204・200・196）の当初予算の面は「各会計別の予算」で会計ごとの合計だけ、広報こうづは施政方針の文章だけ。
+    code: "133647", name: "神津島村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書が村のウェブサイトに無い。議会だよりの当初予算の記事は会計ごとの総額だけで、款別の額が無い。",
+    url: "https://www.vill.kouzushima.tokyo.jp/category/kikakuzaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  {
+    // 神津島村（133647）R2。旧サイト（Wayback 2022-11 の企画財政課の記事一覧・2015〜2022 の月別アーカイブ）に R2〜H29 の予算記事が無い。
+    code: "133647", name: "神津島村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の概要が村のウェブサイト（現行・旧サイトとも）に無い。",
+    url: "https://www.vill.kouzushima.tokyo.jp/category/kikakuzaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
   // ---- 第209巡ここまで ----
 ];
