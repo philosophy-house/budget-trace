@@ -5706,6 +5706,22 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `tsukigata-yosansho-${fy}`, muniCode: "014303", muniName: "月形町", prefName: "北海道", isPref: false,
     })),
     // ---- 第200巡ここまで ----
+    // 第209巡（§13-227）。一般会計当初予算。
+    // 栄村（長野）は R8・R7 の予算書の総括（R6 以前はウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `sakae-nagano-yosansho-${fy}`, muniCode: "206024", muniName: "栄村", prefName: "長野県", isPref: false,
+    })),
+    // 小笠原村は R8〜R2 の予算議案・説明書の総括表（H31 以前はファイルが無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ogasawara-yosansho-${fy}`, muniCode: "134210", muniName: "小笠原村", prefName: "東京都", isPref: false,
+    })),
+    // 木祖村は R8 の予算書の総括だけ（R7〜R2 は議案ページが消えてウェブに無い ⇒ unrecordable.ts）。
+    { srcId: "kisomura-yosansho-r8", muniCode: "204251", muniName: "木祖村", prefName: "長野県", isPref: false },
+    // 神津島村は R4・R3 の予算書の総括だけ（R8〜R5 は会計別の総額だけ・R2 以前は掲載なし ⇒ unrecordable.ts）。
+    ...(["r4", "r3"] as const).map((fy) => ({
+      srcId: `kouzushima-yosansho-${fy}`, muniCode: "133647", muniName: "神津島村", prefName: "東京都", isPref: false,
+    })),
+    // ---- 第209巡ここまで ----
     // 第206巡（§13-224）。一般会計当初予算。
     // 留寿都村は当初予算計上額（R8〜R2。R3・R7 は骨格予算で R4・R8 に prevNote）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

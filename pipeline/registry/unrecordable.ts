@@ -10314,4 +10314,86 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-226",
   },
   // ---- 第208巡ここまで ----
+  // ---- 第209巡（§13-227）----
+  {
+    // 栄村（長野・206024）R6〜R2。予算書は「栄村の予算について」（/docs/2945.html・初出 2025-05）の R8・R7 だけ。条例の「財政事情の公表」は画像のスキャン、広報さかえ 4月号は円グラフで款別の前年度額が無い。
+    code: "206024", name: "栄村", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の概要が村のウェブサイトに無い。",
+    url: "http://www.vill.sakae.nagano.jp/docs/2945.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  {
+    // 三宅村（133817）。当初予算の資料は「三宅村当初予算の概要」（R8〜R6）だけで、歳入は款をまとめた区分・歳出は性質別の円グラフ。前年度は会計別の総額だけ。R5 以前は概要も無い（R5.pdf は 404）。予算書は未掲載。
+    code: "133817", name: "三宅村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "予算書が村のウェブサイトに無い。当初予算の概要は歳入が款をまとめた区分、歳出が性質別の円グラフで、款ごとの前年度の額が無い。",
+    url: "https://www.vill.miyake.tokyo.jp/gyousei/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  {
+    // 新島村（133639）。財政のページは財務書類・地方消費税の使途・財政状況資料集・固定資産台帳だけ。事務報告書（H14〜R7）の「一般会計当初予算」は款別だが当年度の列だけ（前年度の列なし・歳入歳出が左右に並ぶ）。広報にいじま 5月号は円グラフで前年度比較は総額だけ。
+    code: "133639", name: "新島村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。事務報告書の款別の当初予算は当年度の額だけで、前年度の額の列が無い。",
+    url: "https://www.niijima.com/gyousei/keikaku/gyouseijyouhou/jimuhoukoku.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  {
+    // 麻績村（204463）。財政のページは工事発注見通し・財務4表・財政状況資料集だけで、旧サイト（WARP 2022-11）にも予算の資料は無い。広報「ホット・情報 麻績」は全号が画像だけの PDF で、予算の記事は円グラフ（前年度の額なし・「その他」に統合）。
+    code: "204463", name: "麻績村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "scanned-image"],
+    reason: "予算書・予算の概要が村のウェブサイト（現行・旧サイトとも）に無い。広報紙の予算の記事は画像だけで、款ごとの前年度の額も無い。",
+    url: "https://www.vill.omi.nagano.jp/omimura/zaisei/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  {
+    // 小川村（長野・205885）。財政のページに予算の項目が無く、旧サイト（WARP 2021-05）も同じ。広報おがわ 4月号の「当初予算の概要」は款をまとめた区分の円グラフ（万円）で、前年度は総額だけ。
+    code: "205885", name: "小川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の当初予算の記事は款をまとめた円グラフで、款ごとの前年度の額が無い。",
+    url: "https://www.vill.ogawa.nagano.jp/village/finance/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  {
+    // 生坂村（204480）。当初予算の資料は広報いくさか 4月号 p.3 だけ（R8〜R2 同じ様式）。表は当年度の額と構成比（万円）で前年度の列が無く、歳入は「その他」にまとめてある。財政のページ（Wayback 2024-09）に予算の資料は無い。調査時点で村のサイトは停止中（Wayback で確認）。
+    code: "204480", name: "生坂村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の当初予算の表は当年度の額だけで、前年度の額の列が無い。",
+    url: "https://www.village.ikusaka.nagano.jp/gyousei/soumuka/zaisei.htm",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  {
+    // 東白川村（215074）。予算書・予算の概要は無く、広報ひがししらかわ 4月号の円グラフ（万円・歳入は「諸収入等」「その他」にまとめる・款別の前年度額なし）だけ。公式サイトは 2026-11 からセキュリティ対応で停止中で、旧サイトは WARP で確認。
+    code: "215074", name: "東白川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の当初予算の記事は円グラフで、款ごとの前年度の額が無い。",
+    url: "https://www.vill.higashishirakawa.gifu.jp/sonsei/gyouzai/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  {
+    // 木祖村（204251）R7〜R2。予算書は議会の「過去の議案」ページにしか無く、ページは会議ごとに作り直されて古いものは消える（gian-1〜8 は 404）。WARP は館内限定公開、Wayback に議案 PDF の捕捉は無い。財政のページは消費税交付金の使途・財務4表・財政状況資料集だけ。広報・議会報の予算記事は円グラフ（上位4科目＋その他）。
+    code: "204251", name: "木祖村", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書が村のウェブサイトに残っていない（議案のページは会議ごとに差し替えられる。国立国会図書館の保存は館内限定公開）。",
+    url: "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/gian-9.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  {
+    // 神津島村（133647）R8〜R5。企画財政課のお知らせの予算書は R4・R3 だけ。議会だより（No.208・204・200・196）の当初予算の面は「各会計別の予算」で会計ごとの合計だけ、広報こうづは施政方針の文章だけ。
+    code: "133647", name: "神津島村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書が村のウェブサイトに無い。議会だよりの当初予算の記事は会計ごとの総額だけで、款別の額が無い。",
+    url: "https://www.vill.kouzushima.tokyo.jp/category/kikakuzaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  {
+    // 神津島村（133647）R2。旧サイト（Wayback 2022-11 の企画財政課の記事一覧・2015〜2022 の月別アーカイブ）に R2〜H29 の予算記事が無い。
+    code: "133647", name: "神津島村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書・予算の概要が村のウェブサイト（現行・旧サイトとも）に無い。",
+    url: "https://www.vill.kouzushima.tokyo.jp/category/kikakuzaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
+  // ---- 第209巡ここまで ----
 ];
