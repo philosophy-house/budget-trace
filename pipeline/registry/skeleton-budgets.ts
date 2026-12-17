@@ -800,4 +800,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "014575", name: "上川町", fy: "R2", evidence: "上川町予算説明書（令和8年度）p.3・p.4 の注「※令和2年度及び令和6年度は当初予算が骨格予算のため、政策関連事業補正予算後で比較しています。」（2026-12-17 に pdftotext で照合）。上川町は未収録", ref: "docs/data-sources.md §13-218" },
   { code: "016454", name: "豊頃町", fy: "R7", evidence: "広報とよころ 2026年4月号「令和８年度 予算の概要」（/uploaded/attachment/7103.pdf）「令和８年度は、一般会計の当初予算が53億１００万円で、骨格予算であった前年度当初予算との対比で２億１６００万円の減となり」・議会だより No.126「前年度６月本予算との対比では10．２パーセントの減」（2026-12-17 に pdftotext で照合。議会だよりは偵察の照合）。豊頃町は未収録", ref: "docs/data-sources.md §13-218" },
   { code: "014648", name: "和寒町", fy: "R8", evidence: "和寒町議会だより 2026年4月発行（/congress-secretariat/files/2026/04/p1-16.pdf）p.2「町長選挙が１月に行われたため骨格予算となり、予算総額は前年と比べて減少しました。」（2026-12-17 に pdftotext で照合）。和寒町は未収録", ref: "docs/data-sources.md §13-218" },
+  // 第208巡（2026-12-17・docs/data-sources.md §13-226）
+  { code: "054640", name: "東成瀬村", fy: "R8", evidence: "東成瀬村議会だより No.225（令和８年４月20日発行・/wp-content/uploads/2023/10/gikaidayori225.pdf）物理 p.2「村長選を控え、前年比▲12.4％のコンパクト「骨格予算」。」（2026-12-17 に pdftotext で照合）。R8 は未収録（予算書・概要がウェブに無い・unrecordable.ts）。R9 を足すときは前年度列が当初か肉付け後かを確かめる", ref: "docs/data-sources.md §13-226" },
 ];
