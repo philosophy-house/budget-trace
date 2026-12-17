@@ -781,6 +781,18 @@ const MUNI_SLUGS: Record<string, string> = {
   "465348": "china",
   "454311": "misato-miyazaki", // ⚠ 三郷市 112372 が "misato"。秋田（misato-akita）・島根の美郷町、宮城・埼玉・熊本の美里町とは別団体
   // ---- 第194巡ここまで ----
+  // 第196巡（2026-12-17・§13-214）
+  "104434": "katashina",
+  "013633": "assabu",
+  "035033": "noda-iwate", // ⚠ 野田市 122084 が "noda"
+  "013323": "fukushima-hokkaido", // ⚠ 福島市 072010 が "fukushima"
+  "015121": "hamatonbetsu",
+  "014559": "pippu",
+  "015717": "toyoura",
+  "063673": "tozawa",
+  "073679": "tadami",
+  "063665": "sakegawa",
+  // ---- 第196巡ここまで ----
   // 第204巡（2026-12-17・§13-222）
   "355020": "abu",
   "473022": "ogimi",

@@ -1,0 +1,12 @@
+{
+  "sourceId": "fukushima-hokkaido-yosansho-r2",
+  "files": [
+    {
+      "filename": "5924291e27c0af3badccf7af6680ca7a2.pdf",
+      "sha256": "b46e37a4d478d898ceca36b18c20839ce21eefc99d7238c3b8ec34ab6327db38",
+      "bytes": 1128759,
+      "fetchedAt": "2026-12-17T11:40:33.500Z",
+      "fetchedFrom": "https://www.town.fukushima.hokkaido.jp/gikai/wp-content/uploads/2020/03/5924291e27c0af3badccf7af6680ca7a2.pdf"
+    }
+  ]
+}
