@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1281,
+  "budgetCount": 1284,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8342,
-  "fileCount": 11072,
-  "archivedCount": 6510,
+  "sourceCount": 8362,
+  "fileCount": 11092,
+  "archivedCount": 6513,
   "licenseOpen": 164,
-  "licensePermission": 8081,
+  "licensePermission": 8101,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1049,6 +1049,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "田野畑村",
+      "code": "034843",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "一戸町",
       "code": "035246",
       "years": 7,
@@ -2029,6 +2035,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "愛川町",
       "code": "144011",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "清川村",
+      "code": "144029",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4327,6 +4339,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "桑折町",
       "code": "073016",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "鮫川村",
+      "code": "074845",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
