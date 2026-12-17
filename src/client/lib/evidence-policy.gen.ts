@@ -65503,6 +65503,66 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved.",
     "target": "file"
   },
+  "/sources/sarabetsu-zaisei-jijou-r8/zaisei8.5.pdf": {
+    "mode": "origin",
+    "href": "https://www.sarabetsu.jp/gyosei/zaisei/R8/",
+    "license": "当サイトに掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。　私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/sarabetsu-zaisei-jijou-r7/zaisei7.5.pdf": {
+    "mode": "origin",
+    "href": "https://www.sarabetsu.jp/gyosei/zaisei/R7/",
+    "license": "当サイトに掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。　私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/sarabetsu-zaisei-jijou-r6/zaisei6.5.pdf": {
+    "mode": "origin",
+    "href": "https://www.sarabetsu.jp/gyosei/zaisei/R6/",
+    "license": "当サイトに掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。　私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/sarabetsu-zaisei-jijou-r5/zaisei5.5.pdf": {
+    "mode": "origin",
+    "href": "https://www.sarabetsu.jp/gyosei/zaisei/R5/",
+    "license": "当サイトに掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。　私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/sarabetsu-zaisei-jijou-r4/zaiseir5.3.pdf": {
+    "mode": "origin",
+    "href": "https://www.sarabetsu.jp/gyosei/zaisei/R4/",
+    "license": "当サイトに掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。　私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/sarabetsu-zaisei-jijou-r3/zaiseiR3.5.pdf": {
+    "mode": "origin",
+    "href": "https://www.sarabetsu.jp/gyosei/zaisei/R3/",
+    "license": "当サイトに掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。　私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/sarabetsu-zaisei-jijou-r2/zaiseijijyouR2.5.pdf": {
+    "mode": "origin",
+    "href": "https://www.sarabetsu.jp/gyosei/zaisei/R2/",
+    "license": "当サイトに掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。　私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/tsukigata-yosansho-r8/5665.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsukigata.hokkaido.jp/uploaded/attachment/5665.pdf",
+    "license": "Copyright (C)  Town of Tsukigata. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsukigata-yosansho-r7/4394.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsukigata.hokkaido.jp/uploaded/attachment/4394.pdf",
+    "license": "Copyright (C)  Town of Tsukigata. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsukigata-yosansho-r6/3345.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsukigata.hokkaido.jp/uploaded/attachment/3345.pdf",
+    "license": "Copyright (C)  Town of Tsukigata. All Rights Reserved.",
+    "target": "file"
+  },
   "/sources/minamioguni-yosansho-r8/令和８年度　一般会計（当初）.pdf": {
     "mode": "origin",
     "href": "https://www.town.minamioguni.lg.jp/gyousei/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E3%80%80%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%EF%BC%88%E5%BD%93%E5%88%9D%EF%BC%89.pdf",
