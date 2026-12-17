@@ -793,4 +793,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "435139", name: "球磨村", fy: "R6", evidence: "広報くまむら 2024年6月号（WARP 20240608 の /gyousei/wp-content/uploads/2024/05/a1dfb7d4a80207ca51788dbd618c2cf6-1.pdf）物理 p.7「令和６年度の当初予算は、村長選挙の年であり骨格予算であったため、５月の議会臨時会で補正し肉付けを行いました。」（2026-12-17 に pdftotext で照合）。R6 は未収録（予算書がウェブに無い・unrecordable.ts）。R7 の前年度列はこの骨格の当初額（prevNote）", ref: "docs/data-sources.md §13-222" },
   // 第198巡（2026-12-17・docs/data-sources.md §13-216）
   { code: "313840", name: "日吉津村", fy: "R5", evidence: "鳥取県「令和５年度当初予算（一般会計）の概況」（/secure/1323764/r05-1.pdf）p.1「なお、令和５年度当初予算は、１８団体が通常予算、１団体（日吉津村）が骨格予算である。」（2026-12-17 に pdftotext で照合）。村の状況調には骨格の語が無い。R6 の前年度列はこの骨格の当初額（prevNote）", ref: "docs/data-sources.md §13-216" },
+  // 第208巡（2026-12-17・docs/data-sources.md §13-226）
+  { code: "054640", name: "東成瀬村", fy: "R8", evidence: "東成瀬村議会だより No.225（令和８年４月20日発行・/wp-content/uploads/2023/10/gikaidayori225.pdf）物理 p.2「村長選を控え、前年比▲12.4％のコンパクト「骨格予算」。」（2026-12-17 に pdftotext で照合）。R8 は未収録（予算書・概要がウェブに無い・unrecordable.ts）。R9 を足すときは前年度列が当初か肉付け後かを確かめる", ref: "docs/data-sources.md §13-226" },
 ];
