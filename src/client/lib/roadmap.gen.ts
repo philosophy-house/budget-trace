@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1325,
+  "budgetCount": 1327,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8569,
-  "fileCount": 11302,
+  "sourceCount": 8583,
+  "fileCount": 11316,
   "archivedCount": 6532,
   "licenseOpen": 164,
-  "licensePermission": 8308,
+  "licensePermission": 8322,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -887,6 +887,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "留寿都村",
+      "code": "013978",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "喜茂別町",
       "code": "013986",
       "years": 7,
@@ -925,6 +931,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "羽幌町",
       "code": "014842",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "幌延町",
+      "code": "015202",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
