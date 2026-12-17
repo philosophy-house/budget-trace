@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "sakegawa-kouhou-yosan-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T11:42:09.492Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 5050000,
+  "expenditureTotal": 5050000,
+  "prevRevenueTotal": 5040000,
+  "prevExpenditureTotal": 5040000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "村税",
+      "amount": 347600,
+      "prevAmount": 328564,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 25939,
+      "prevAmount": 27204,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 50,
+      "prevAmount": 50,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 550,
+      "prevAmount": 550,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 70,
+      "prevAmount": 70,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 2100,
+      "prevAmount": 2100,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 80000,
+      "prevAmount": 69000,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 1800,
+      "prevAmount": 1800,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 1050,
+      "prevAmount": 300,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 2015000,
+      "prevAmount": 1836000,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 250,
+      "prevAmount": 380,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 7503,
+      "prevAmount": 17191,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 20144,
+      "prevAmount": 20823,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 845570,
+      "prevAmount": 863504,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 262289,
+      "prevAmount": 359109,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 19177,
+      "prevAmount": 15316,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 300101,
+      "prevAmount": 160101,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 627589,
+      "prevAmount": 434761,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 150000,
+      "prevAmount": 150000,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 49518,
+      "prevAmount": 110977,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "村債",
+      "amount": 293700,
+      "prevAmount": 642200,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 68674,
+      "prevAmount": 68414,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1040514,
+      "prevAmount": 912546,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 864246,
+      "prevAmount": 783103,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 313879,
+      "prevAmount": 298357,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 437147,
+      "prevAmount": 480675,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 50110,
+      "prevAmount": 59758,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 667242,
+      "prevAmount": 300173,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 151603,
+      "prevAmount": 174520,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 507319,
+      "prevAmount": 677910,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 575724,
+      "prevAmount": 921802,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 360541,
+      "prevAmount": 360741,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 13000,
+      "prevAmount": 2000,
+      "locator": {
+        "file": "sakegawa632.pdf",
+        "page": 2
+      }
+    }
+  ]
+}
