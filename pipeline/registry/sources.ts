@@ -83685,7 +83685,8 @@ export const SOURCES: SourceEntry[] = [
   //   前年度列は当初（R8←…←R2 の6組で全款一致。R2 の前年度合計 2,336,961 は H31 予算書第1条の総額と一致）。
   //   ⚠ 骨格予算: H31・R5（各年度の予算編成方針「６月に首長選挙が予定されているため、義務的・経常的な施策を中心として予算を計上する「骨格型予算」とする。」）
   //     ⇒ R5 に本年度の注記、R6・R2 に前年度の注記、skeleton-budgets.ts に H31・R5。
-  //   R4 は年度ページ（0000002512.html）も PDF も現行サイトで 404 ⇒ Wayback（2023-02-09）の写しから取る。R5・R8 の年度ページはカテゴリ一覧に出ない（直接開けば生きている）。
+  //   R4 は年度ページ（0000002512.html）も PDF も現行サイトで 404 ⇒ Wayback（2023-02-09）の写しから取り、landingPage も Wayback の年度ページ（2022-12-01）にする
+  //     （現行のカテゴリ一覧に R4 は無い。レビュー指摘）。R5・R8 の年度ページはカテゴリ一覧に出ない（直接開けば生きている）。
   //   リンクは「リンクは自由です。リンクを張る場合は、原則としてトップページに設定してください。」（東御・東大阪・伊那型）⇒ noDeepLink。
   //   オープンデータ（BODIK・CC BY 4.0）は AED・無線LAN・マップ用の3件だけで予算に及ばない。
   ...([
@@ -83694,7 +83695,7 @@ export const SOURCES: SourceEntry[] = [
     ["R6", "https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000002/2801/6toushoyosan.pdf", "https://www.vill.minamiyamashiro.lg.jp/0000002801.html", 9],
     ["R5", "https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000002/2719/5toushoyosan.pdf", "https://www.vill.minamiyamashiro.lg.jp/0000002719.html", 8],
     ["R4", "https://web.archive.org/web/20230209120931id_/https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000002/2512/4toushoyosan.pdf",
-      "https://www.vill.minamiyamashiro.lg.jp/category/24-4-1-0-0-0-0-0-0-0.html", 8],
+      "https://web.archive.org/web/20221201104146/https://www.vill.minamiyamashiro.lg.jp/0000002512.html", 8],
     ["R3", "https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000002/2131/3toushoyosan.pdf", "https://www.vill.minamiyamashiro.lg.jp/0000002131.html", 9],
     ["R2", "https://www.vill.minamiyamashiro.lg.jp/cmsfiles/contents/0000001/1978/2toushoyosan.pdf", "https://www.vill.minamiyamashiro.lg.jp/0000001978.html", 8],
   ] as const).map(([fy, url, landingPage, rp]) => ({

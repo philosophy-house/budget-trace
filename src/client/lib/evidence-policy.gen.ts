@@ -65456,8 +65456,8 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "target": "page"
   },
   "/sources/minamiyamashiro-yosansho-r4/4toushoyosan.pdf": {
-    "mode": "origin",
-    "href": "https://www.vill.minamiyamashiro.lg.jp/category/24-4-1-0-0-0-0-0-0-0.html",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20221201104146/https://www.vill.minamiyamashiro.lg.jp/0000002512.html",
     "license": "南山城村ホームページに掲載している記事や写真、イラストなどの著作権は、南山城村およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
     "target": "page"
   },
