@@ -802,4 +802,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "014257", name: "上砂川町", fy: "R8", evidence: "令和8年第1回定例会の会議録（/material/files/group/8/kaigiroku_r8_t1.pdf）「令和８年度当初予算は、４月に任期満了に伴う町長選挙が執り行われることから、政策的な予算につきましては町長選後の議会に提案すべく各会計とも骨格予算とし、」（2026-12-17 に pdftotext で確認）", ref: "docs/data-sources.md §13-223" },
   { code: "014257", name: "上砂川町", fy: "R4", evidence: "令和4年第1回定例会の会議録（/material/files/group/8/kaigiroku_r4_t1.pdf）「令和４年度当初予算は、４月に任期満了に伴う町長選挙が執り行われることから、政策的な予算につきましては町長選挙後の議会に提案すべく、各会計とも骨格予算とし、」（2026-12-17 に pdftotext で確認）", ref: "docs/data-sources.md §13-223" },
   { code: "014621", name: "南富良野町", fy: "R8", evidence: "広報みなみふらの 2026年4月号 No.841（/wp-content/uploads/2026/03/R8.04_koho.pdf）p.3「一般会計が大幅に減少した理由は、財政的な大型事業を盛り込んでいない骨格予算となっていることによります。」（2026-12-17 に pdftotext で確認）", ref: "docs/data-sources.md §13-223" },
+  // 第208巡（2026-12-17・docs/data-sources.md §13-226）
+  { code: "054640", name: "東成瀬村", fy: "R8", evidence: "東成瀬村議会だより No.225（令和８年４月20日発行・/wp-content/uploads/2023/10/gikaidayori225.pdf）物理 p.2「村長選を控え、前年比▲12.4％のコンパクト「骨格予算」。」（2026-12-17 に pdftotext で照合）。R8 は未収録（予算書・概要がウェブに無い・unrecordable.ts）。R9 を足すときは前年度列が当初か肉付け後かを確かめる", ref: "docs/data-sources.md §13-226" },
 ];
