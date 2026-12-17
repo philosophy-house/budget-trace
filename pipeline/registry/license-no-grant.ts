@@ -479,4 +479,13 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第205巡（2026-12-17・docs/data-sources.md §13-223）: 黒松内町は著作権・利用条件・リンクの条項がサイトに無く、全ページ共通のフッターだけ
   //   （町サイト・町の情報ブログのトップ・基本情報・記事で「著作」「免責」「ポリシー」「無断」0件。オープンデータの CC BY 4.0 は道のポータルの3件だけ）
   { who: "黒松内町", license: "Copyright © 2017 KUROMATSUNAI TOWN All Rights Reserved." },
+  // 第201巡（2026-12-17・docs/data-sources.md §13-219）: 大潟村は著作権・利用条件の条項がサイトに無く、フッターだけ（サイトポリシーはリンクと個人情報だけ。
+  //   オープンデータのページも無い）。表記は HTML 上でも「c」で © ではない
+  { who: "大潟村", license: "Copyright c 2022 OGATA-MURA VILLAGE OFFICE Japan All Rights Reserved." },
+  //   小平町も同じ（「リンク基準について」は町から外へ張る基準・免責事項に利用条件なし。オープンデータは道のポータルの7種だけで予算は無い）
+  { who: "小平町", license: "Copyright © Obira Town All Rights Reserved." },
+  //   新篠津村はフッターの「リンク・著作権について」のリンク先が 404（2026-12-17）で、条項が読めない。オープンデータは HARP の16件で予算は無い
+  { who: "新篠津村", license: "Copyright © Shinshinotsu Village All rights reserved." },
+  //   剣淵町は著作権・リンク・免責・サイトポリシーのページが無い（サイトマップ・サイト内検索で0件。/link/ は相互リンク集）
+  { who: "剣淵町", license: "copyright (C) kembuchi All Rights Reserved." },
 ];
