@@ -843,6 +843,10 @@ const MUNI_SLUGS: Record<string, string> = {
   "074845": "samegawa",
   "144029": "kiyokawa",
   // ---- 第202巡ここまで ----
+  // 第205巡（2026-12-17・§13-223）
+  "015504": "oketo",
+  "013935": "kuromatsunai",
+  // ---- 第205巡ここまで ----
   // 第200巡（2026-12-17・§13-218）
   "016390": "sarabetsu",
   "014303": "tsukigata",

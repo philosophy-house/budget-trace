@@ -5696,6 +5696,16 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kiyokawa-tousho-yosan-gaiyo-${fy}`, muniCode: "144029", muniName: "清川村", prefName: "神奈川県", isPref: false,
     })),
     // ---- 第202巡ここまで ----
+    // 第205巡（§13-223）。一般会計当初予算。置戸町は財政状況の年度ページの「一般会計」、黒松内町は「予算の概要」。
+    // 置戸町は R8〜R2（R6・R2 が骨格予算で R7・R3 に prevNote）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `oketo-yosan-ippan-${fy}`, muniCode: "015504", muniName: "置戸町", prefName: "北海道", isPref: false,
+    })),
+    // 黒松内町は R8〜R2。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kuromatsunai-yosan-gaiyou-${fy}`, muniCode: "013935", muniName: "黒松内町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第205巡ここまで ----
     // 第200巡（§13-218）。一般会計当初予算。更別村は財政事情説明書（5月）の当初予算の内訳、月形町は予算書の総括の抜粋。
     // 更別村は R8〜R2（R6・R2 は前年度が骨格予算で prevNote）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
