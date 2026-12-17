@@ -1,0 +1,381 @@
+{
+  "docType": "budget-book",
+  "sourceId": "hiezu-yosan-soukatsu-r6",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T11:40:36.334Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R6",
+  "account": "一般会計",
+  "revenueTotal": 2771499,
+  "expenditureTotal": 2771499,
+  "prevRevenueTotal": 2837149,
+  "prevExpenditureTotal": 2837149,
+  "prevBasis": "当初",
+  "prevNote": "前年度（令和5年度）の当初予算は骨格予算でした。前年度の額は骨格予算の当初の額です。",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "村税",
+      "amount": 892531,
+      "prevAmount": 909056,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 11905,
+      "prevAmount": 8971,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 284,
+      "prevAmount": 303,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 2481,
+      "prevAmount": 2366,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 2253,
+      "prevAmount": 2077,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "特別法人事業税交付金",
+      "amount": 10102,
+      "prevAmount": 9336,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 99100,
+      "prevAmount": 98836,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "自動車税環境性能割交付金",
+      "amount": 1296,
+      "prevAmount": 939,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 17739,
+      "prevAmount": 5579,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 761016,
+      "prevAmount": 668608,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1,
+      "prevAmount": 509,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 101765,
+      "prevAmount": 99606,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 45405,
+      "prevAmount": 42175,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 310170,
+      "prevAmount": 242601,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 178794,
+      "prevAmount": 166444,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 10818,
+      "prevAmount": 6616,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 95232,
+      "prevAmount": 95032,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 139090,
+      "prevAmount": 132887,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 3000,
+      "prevAmount": 3000,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 25212,
+      "prevAmount": 30103,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "村債",
+      "amount": 63305,
+      "prevAmount": 312105,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-ru-p9.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 66302,
+      "prevAmount": 61139,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 551416,
+      "prevAmount": 533394,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1070108,
+      "prevAmount": 944838,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 181969,
+      "prevAmount": 178061,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 82940,
+      "prevAmount": 90929,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 17402,
+      "prevAmount": 10671,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 150178,
+      "prevAmount": 118770,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 24085,
+      "prevAmount": 266289,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 280345,
+      "prevAmount": 296187,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "公債費",
+      "amount": 272067,
+      "prevAmount": 272253,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "諸支出金",
+      "amount": 69687,
+      "prevAmount": 59618,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "予備費",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "r6dang-chu-yu-suan-zong-gua-sui-chu-p10.pdf",
+        "page": 1
+      }
+    }
+  ]
+}
