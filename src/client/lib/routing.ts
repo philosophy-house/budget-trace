@@ -1508,6 +1508,12 @@ const MUNI_SLUGS: Record<string, string> = {
   "033669": "nishiwaga",
   "034410": "sumita",
   // ---- 第188巡ここまで ----
+  // 第210巡（2026-12-17・docs/data-sources.md §13-228）
+  "264636": "ine",
+  "314030": "kofu-tottori", // ⚠ "kofu" は甲府市
+  "263672": "minamiyamashiro",
+  "393037": "tano",
+  // ---- 第210巡ここまで ----
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }

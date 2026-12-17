@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "kofu-tottori-yosansho-r8",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T14:36:02.212Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R8",
+  "account": "一般会計",
+  "revenueTotal": 4920000,
+  "expenditureTotal": 4920000,
+  "prevRevenueTotal": 5120000,
+  "prevExpenditureTotal": 5120000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "町税",
+      "amount": 736406,
+      "prevAmount": 665975,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方譲与税",
+      "amount": 46894,
+      "prevAmount": 48044,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "利子割交付金",
+      "amount": 526,
+      "prevAmount": 186,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "配当割交付金",
+      "amount": 2106,
+      "prevAmount": 1418,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 25,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 2740,
+      "prevAmount": 1672,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 30,
+      "kanName": "地方消費税交付金",
+      "amount": 81070,
+      "prevAmount": 70488,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 35,
+      "kanName": "自動車取得税交付金",
+      "amount": 498,
+      "prevAmount": 5873,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 40,
+      "kanName": "国有提供施設等所在町助成交付金",
+      "amount": 730,
+      "prevAmount": 730,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 42,
+      "kanName": "法人事業税交付金",
+      "amount": 4963,
+      "prevAmount": 4971,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 45,
+      "kanName": "地方特例交付金",
+      "amount": 5202,
+      "prevAmount": 301,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 50,
+      "kanName": "地方交付税",
+      "amount": 1880000,
+      "prevAmount": 1857200,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 60,
+      "kanName": "分担金及び負担金",
+      "amount": 21778,
+      "prevAmount": 19446,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 65,
+      "kanName": "使用料及び手数料",
+      "amount": 28642,
+      "prevAmount": 29119,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 70,
+      "kanName": "国庫支出金",
+      "amount": 493621,
+      "prevAmount": 509201,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 75,
+      "kanName": "県支出金",
+      "amount": 494489,
+      "prevAmount": 472784,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 80,
+      "kanName": "財産収入",
+      "amount": 13968,
+      "prevAmount": 17785,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 85,
+      "kanName": "寄附金",
+      "amount": 500000,
+      "prevAmount": 609000,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 90,
+      "kanName": "繰入金",
+      "amount": 336397,
+      "prevAmount": 405306,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 95,
+      "kanName": "繰越金",
+      "amount": 30000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 100,
+      "kanName": "諸収入",
+      "amount": 44970,
+      "prevAmount": 52501,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 105,
+      "kanName": "町債",
+      "amount": 195000,
+      "prevAmount": 318000,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 9
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "議会費",
+      "amount": 64293,
+      "prevAmount": 68272,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "総務費",
+      "amount": 1193609,
+      "prevAmount": 1426613,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 15,
+      "kanName": "民生費",
+      "amount": 889284,
+      "prevAmount": 1007725,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 20,
+      "kanName": "衛生費",
+      "amount": 364271,
+      "prevAmount": 352585,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 25,
+      "kanName": "労働費",
+      "amount": 10,
+      "prevAmount": 10,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 30,
+      "kanName": "農林水産業費",
+      "amount": 535147,
+      "prevAmount": 542295,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 35,
+      "kanName": "商工費",
+      "amount": 144630,
+      "prevAmount": 106718,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 40,
+      "kanName": "土木費",
+      "amount": 708550,
+      "prevAmount": 659096,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 45,
+      "kanName": "消防費",
+      "amount": 113926,
+      "prevAmount": 131596,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 50,
+      "kanName": "教育費",
+      "amount": 351062,
+      "prevAmount": 350525,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 60,
+      "kanName": "公債費",
+      "amount": 537020,
+      "prevAmount": 462754,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 65,
+      "kanName": "諸支出金",
+      "amount": 7950,
+      "prevAmount": 3684,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 90,
+      "kanName": "予備費",
+      "amount": 10248,
+      "prevAmount": 8127,
+      "locator": {
+        "file": "ling-he-8nian-du-niao-qu-xian-ri-ye-jun-jiang-fu-ting-yi-ban-hui-ji-sui-ru-sui-chu-yu-suan.pdf",
+        "page": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "sourceId": "kofu-tottori-yosansho-r4",
+  "files": [
+    {
+      "filename": "wan-quan-ti-dang-chu-yu-suan.pdf",
+      "sha256": "c7396e96b834ca7a992fa803199024fe4b7b6b7232ef77ac65fd66d3f8670dc7",
+      "bytes": 775514,
+      "fetchedAt": "2026-12-17T14:35:10.462Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20220607/20220606090003/https://www.town-kofu.jp/user/filer_public/b8/29/b829ddcb-0a1d-4bd3-9784-07c0250a56fd/wan-quan-ti-dang-chu-yu-suan.pdf"
+    }
+  ]
+}
