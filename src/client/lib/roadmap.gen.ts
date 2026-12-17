@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1320,
+  "budgetCount": 1321,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8542,
-  "fileCount": 11275,
+  "sourceCount": 8549,
+  "fileCount": 11282,
   "archivedCount": 6524,
   "licenseOpen": 164,
-  "licensePermission": 8281,
+  "licensePermission": 8288,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -883,6 +883,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "厚沢部町",
       "code": "013633",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "喜茂別町",
+      "code": "013986",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
