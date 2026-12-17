@@ -9885,7 +9885,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 国頭村（473014）。財政（/zaisei/）・行政情報（/gyousei/）のページと WordPress のメディア検索に予算書・予算の概要が無い。広報くにがみの円グラフ（R3・R2）は当年度だけ、財政事情書（R1〜R5）は補正後の予算現額と執行率、議会だよりは総額と主な事業だけ。
     code: "473014", name: "国頭村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の円グラフは当年度の額だけで、財政事情書は補正後の予算現額で、どちらも款別の前年度当初の額が無い。",
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。中身を確かめた広報紙の円グラフ（令和3年度・令和2年度）は当年度の額だけで、財政事情書は補正後の予算現額で、どちらも款別の前年度当初の額が無い。",
     url: "http://www.vill.kunigami.okinawa.jp/gyousei/",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
   },
@@ -9893,7 +9893,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 伊江村（473154）。財政状況のページ（WARP の 2015〜2026 の写しも）に予算が無い。村広報「イーハッチャー」の施政方針と議会広報「いえそん」6月号の予算は「会計別予算額調書」（会計ごとの総額）だけ。
     code: "473154", name: "伊江村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙と議会広報の予算の記事は会計ごとの総額だけで、款ごとの額が無い。",
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。中身を確かめた広報紙と議会広報の予算の記事は、会計ごとの総額だけで款ごとの額が無い。",
     url: "https://www.iejima.org/category/bunya/gyosei/gyousei/zaisei/",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
   },
@@ -9909,7 +9909,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 相良村（435104）R3〜R8。款別の前年度比較は議会だよりさがら（47・51・55・59・63・67号）の3月定例会の記事だけで、金額が「3億8,851万8千円」のような億・万・千円の表記。既存パーサはこの表記を読めない（R8 で try-parse が落ちることを確認）。R2 は訂正版の千円表で収録した。
     code: "435104", name: "相良村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3"],
     categories: ["parser-unsupported"],
-    reason: "原典は健全だが、議会だよりの款別の表が億・万・千円の表記で、こちらのパーサがこの金額の書き方を読めない。",
+    reason: "議会だよりの款別の表が億・万・千円の表記で、こちらのパーサがこの金額の書き方を読めない。",
     url: "https://www.vill.sagara.lg.jp/q/aview/57/470.html",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
   },
@@ -9933,7 +9933,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 五ケ瀬町（454435）。予算の資料は「予算の概要」ページ（/kakuka/soumu/zaimu/1808.html）の概要版1枚だけで、政策テーマ4区分の億円の金額と総額だけ（款別も前年度比較も無い）。ページは年度ごとに差し替え式で R7 以前は残っていない。予算書・議案は議会・財政のページに無い。
     code: "454435", name: "五ケ瀬町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["format-mismatch", "no-material"],
-    reason: "予算書がウェブに無い。予算の概要は政策テーマ別の金額だけで、款別の額も前年度との比較も無い。",
+    reason: "予算書がウェブに無い。予算の概要は令和8年度の1年分だけがあり、政策テーマ別の金額だけで、款別の額も前年度との比較も無い。令和7年度以前の概要はウェブに残っていない。",
     url: "https://www.town.gokase.miyazaki.jp/kakuka/soumu/zaimu/1808.html",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-217",
   },
