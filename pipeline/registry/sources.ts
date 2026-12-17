@@ -83701,6 +83701,80 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第202巡ここまで ----
+  // ==== 第200巡（2026-12-17・docs/data-sources.md §13-218）====
+  // 更別村（北海道河西郡・団体コード016390 ＝ 総務省 R6.json から実引き）。財政「更別村の財政状況」の年度ページ /gyosei/zaisei/RN/ にある
+  //   「財政事情説明書（令和N年5月）」（更別村財政事情説明書の作成及び公表に関する条例による公表）。第１「令和N年度当初予算の状況」の
+  //   物理 p.5（印字 3）第３表「一般会計歳入予算内訳」・p.7（印字 5）第５表「一般会計歳出予算内訳」。千円。歳入21款・歳出14款。合計ラベル「計」。款番号なし。
+  //   ⚠ p.5 の表の上に本文（「地方交付税が2,300,000千円…」）があり、その金額を kanNoless が款に拾う（歳入 Σ が +933,808 ずれて止まる）
+  //     ⇒ 歳入だけ revenueAmountColumns で表の範囲を座標で読む。歳出は既定の読み取りで Σ差0。
+  //   前年度列は当初（R8↔R7〜R3↔R2 の6組で全款一致）。R5 は骨格予算 ⇒ R6 に prevNote。R1 も骨格予算 ⇒ R2 に prevNote。
+  //   ⚠ R2 の前年度列（4,386,453）は R1 の説明書の当初額（4,386,368）と繰入金・総務費の2款で 85千円違う（原因は不明。R3 以降の説明書も 4,386,453 で載せる）。
+  //   R4 のファイル名は zaiseir5.3 だが表紙は「令和４年５月」。議会は R8〜R2 とも一般会計予算を原案可決（R7 は修正動議が否決）。
+  // ライセンス: 「このサイトについて」（/sitepolicy/）著作権について ⇒ 「無断」で要許可（2つの段落を原文の全角空白でつないだ）。
+  //   北海道オープンデータポータルの更別村は7件で予算・決算は0件 ⇒ 及ばない。
+  // リンク: 同ページ「なお、リンク設定をされる場合は必ず更別村ホームページのトップページ(…)へお願いします。他のページへのリンクの場合、…ご遠慮ください。」⇒ noDeepLink。
+  ...([
+    ["R8", "/file/contents/2026/23234/zaisei8.5.pdf"],
+    ["R7", "/file/contents/1931/21735/zaisei7.5.pdf"],
+    ["R6", "/file/contents/1787/19537/zaisei6.5.pdf"],
+    ["R5", "/file/contents/1703/17702/zaisei5.5.pdf"],
+    ["R4", "/file/contents/1450/16350/zaiseir5.3.pdf"],
+    ["R3", "/file/contents/1266/12320/zaiseiR3.5.pdf"],
+    ["R2", "/file/contents/1263/11070/zaiseijijyouR2.5.pdf"],
+  ] as const).map(([fy, path]) => ({
+    id: `sarabetsu-zaisei-jijou-${fy.toLowerCase()}`,
+    title: `更別村財政事情説明書（${eraYear(fy)}年5月）— ${eraYear(fy)}年度当初予算の状況（一般会計歳入予算内訳・一般会計歳出予算内訳）`,
+    publisher: "更別村",
+    url: `https://www.sarabetsu.jp${path}`,
+    landingPage: `https://www.sarabetsu.jp/gyosei/zaisei/${fy}/`,
+    noDeepLink: true,
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "更別村（一般会計・団体コード016390）",
+    license: "当サイトに掲載されている個々の情報（文章・写真・イラスト等）は、著作権の対象となっています。また、当サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。　私的使用の為の複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 5, expenditurePage: 7,
+      revenueHeading: "一般会計歳入予算内訳", expenditureHeading: "一般会計歳出予算内訳",
+      revenueTotalLabel: "計", expenditureTotalLabel: "計",
+      kanNoless: true, kanNoNumbers: true,
+      revenueAmountColumns: { top: 220, bottom: 525, name: [70, 185] as [number, number], current: [190, 260] as [number, number], previous: [300, 372] as [number, number] },
+      ...(fy === "R6" ? { prevNote: "前年度（令和5年度）の当初予算は、村長選挙を控えていたため骨格予算として編成されています（更別村財政事情説明書 令和5年5月）。前年度額はその骨格予算の当初額で、その後の補正を含みません。" }
+        : fy === "R2" ? { prevNote: "前年度（令和元年度）の当初予算は骨格予算として編成されています（更別村財政事情説明書 令和元年5月・令和2年5月）。前年度額はその骨格予算の当初額で、その後の補正を含みません。前年度額は令和2年5月の説明書に載る額で、令和元年5月の説明書の当初額（4,386,368千円）とは繰入金・総務費で85千円異なります。" }
+        : {}),
+    },
+  } satisfies SourceEntry)),
+  // 月形町（北海道樺戸郡・団体コード014303 ＝ 総務省 R6.json から実引き）。「予算の概要」（/page/3872.html）に置かれた一般会計予算の抜粋（3ページ）。
+  //   p.1「歳入歳出予算事項別明細書 1 総括」の歳入、p.2 が歳出（千円）。歳入21款・歳出13款。p.3 は社会保障4経費の表（対象外）。
+  //   ⚠ R8 の p.1 は左半分に表紙の文字（「令和８年度」「予算に関する説明書」）がある見開き ⇒ revenueCropX（外すと款1・款9 が落ちて Σ で止まる）。
+  //   ⚠ expenditureHeaderExtra を外すと款1 が「国道支出金地方債その他議会費」になり、Σ差0 のまま通る。
+  //   前年度列は当初（R8↔R7・R7↔R6 で全34款一致。R6 の前年度列は R5 のスキャン画像の当年度と全34款一致＝偵察の目視）。
+  //   町長選は9月（2024-09 は無投票）で、3年度とも「骨格」の語は無い。R8 は広報つきがた2026年4月号 p.12 で可決。
+  //   R5〜R2 は文字層の無いスキャン画像（旧サイト /secure/<id>/R?yosan.pdf と同一ファイル）⇒ unrecordable.ts。
+  // ライセンス: 2025-03 のリニューアル後のサイトに著作権・リンクの条項が無く、全ページ共通のフッターだけ ⇒ license-no-grant.ts。
+  //   旧サイトの「免責事項・著作権」（WARP 2024-07 にだけ残る）は「無断で転載、複製、改変などをすることはできません」。
+  //   リンク: 旧サイトに「原則として当サイトトップページ…へのリンク設定をお願いします」があったが現行サイトには条項が無い ⇒ noDeepLink は立てない（片品村と同じ扱い）。
+  ...([
+    ["R8", "5665"],
+    ["R7", "4394"],
+    ["R6", "3345"],
+  ] as const).map(([fy, att]) => ({
+    id: `tsukigata-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 月形町一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "月形町",
+    url: `https://www.town.tsukigata.hokkaido.jp/uploaded/attachment/${att}.pdf`,
+    landingPage: "https://www.town.tsukigata.hokkaido.jp/page/3872.html",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "月形町（一般会計・団体コード014303）",
+    license: "Copyright (C)  Town of Tsukigata. All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 1, expenditurePage: 2,
+      revenueHeading: "総括", expenditureHeading: "歳出",
+      expenditureHeaderExtra: "国道支出金地方債その他",
+      revenueCropX: { from: 460, to: 842 },
+    },
+  } satisfies SourceEntry)),
+  // ---- 第200巡ここまで ----
   // ==== 第199巡（2026-12-17・docs/data-sources.md §13-217）====
   // 南小国町（熊本県阿蘇郡・団体コード434230 ＝ 総務省 R6.json から実引き。小国町（熊本 434248）・小国町（山形 064017）とは別団体）。
   //   財政＞予算書（/gyousei/zaisei/yosan-sho/・R8 は post_46.html）の「令和８年度 一般会計（当初）」＝一般会計予算書の
