@@ -9891,7 +9891,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-225",
   },
   {
-    // 今別町（023035）。財政のページ（/gyousei/koukai/zaisei.html）は財務書類と健全化判断比率だけ。広報いまべつ4月号の当初予算は、歳出が目的別の円グラフ（当年度だけ）、
+    // 今別町（023035）。財政のページ（/gyousei/koukai/zaisei.html）は財務書類・健全化判断比率・財政状況資料集・地方消費税の使途（「当初予算」と名の付く PDF は消費税の充当先）だけ。広報いまべつ4月号の当初予算は、歳出が目的別の円グラフ（当年度だけ）、
     //   歳入は「その他諸収入 使用料及び手数料他」などにまとめた円グラフで、前年度は会計別の総額だけ。議会だより 223号（R7）にだけ歳出の款別＋前年度当初の一覧表があるが、歳入の表が無い。
     code: "023035", name: "今別町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
