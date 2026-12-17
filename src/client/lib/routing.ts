@@ -782,6 +782,13 @@ const MUNI_SLUGS: Record<string, string> = {
   "204510": "asahi-nagano", // ⚠ 千葉県旭市 122157 が "asahi"
   "203033": "koumi",
   // ---- 第191巡ここまで ----
+  // 第197巡（2026-12-17・§13-215）
+  "194239": "nishikatsura",
+  "154059": "izumozaki",
+  "204234": "nagiso",
+  "204307": "okuwa",
+  "163210": "funahashi",
+  // ---- 第197巡ここまで ----
   // 第184巡（2026-12-10・§13-202）
   "215023": "tomika",
   "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"

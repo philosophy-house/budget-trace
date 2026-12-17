@@ -1,0 +1,12 @@
+{
+  "sourceId": "funahashi-yosansho-r8",
+  "files": [
+    {
+      "filename": "yosan01.pdf",
+      "sha256": "5a8f6daedbc465853edc09d897b66810711980b32c4cafdeae07d32d1cc1d096",
+      "bytes": 1760061,
+      "fetchedAt": "2026-12-17T11:38:42.261Z",
+      "fetchedFrom": "https://www.vill.funahashi.toyama.jp/gyosei/pdf/yosan01.pdf"
+    }
+  ]
+}

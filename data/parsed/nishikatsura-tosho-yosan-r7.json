@@ -1,0 +1,391 @@
+{
+  "docType": "budget-book",
+  "sourceId": "nishikatsura-tosho-yosan-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T11:36:20.619Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 3068302,
+  "expenditureTotal": 3068302,
+  "prevRevenueTotal": 2615411,
+  "prevExpenditureTotal": 2615411,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 453446,
+      "prevAmount": 414846,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 15355,
+      "prevAmount": 14873,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 1,
+      "prevAmount": 0,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 2075,
+      "prevAmount": 1693,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 3500,
+      "prevAmount": 2192,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 4844,
+      "prevAmount": 4871,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 83385,
+      "prevAmount": 77781,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 1124,
+      "prevAmount": 1145,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 2488,
+      "prevAmount": 32024,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 1190000,
+      "prevAmount": 1178000,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 67575,
+      "prevAmount": 30606,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 30207,
+      "prevAmount": 33379,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 305542,
+      "prevAmount": 235709,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "県支出金",
+      "amount": 118929,
+      "prevAmount": 111432,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 3082,
+      "prevAmount": 1621,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 150102,
+      "prevAmount": 80266,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 404767,
+      "prevAmount": 294081,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 20000,
+      "prevAmount": 20000,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 26179,
+      "prevAmount": 22154,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 185700,
+      "prevAmount": 58737,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": null,
+      "kanName": "自動車取得税交付金",
+      "amount": 0,
+      "prevAmount": 0,
+      "locator": {
+        "file": "R7sainyu2-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 36014,
+      "prevAmount": 35165,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 794740,
+      "prevAmount": 530271,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 735912,
+      "prevAmount": 700385,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 215687,
+      "prevAmount": 236042,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 48101,
+      "prevAmount": 48244,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 65353,
+      "prevAmount": 33947,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 477339,
+      "prevAmount": 399845,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 198288,
+      "prevAmount": 181537,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 306816,
+      "prevAmount": 258528,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 8,
+      "prevAmount": 8,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 180044,
+      "prevAmount": 186439,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "予備費",
+      "amount": 10000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "R7saisyutu-01.pdf",
+        "page": 1
+      }
+    }
+  ]
+}
