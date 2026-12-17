@@ -8377,6 +8377,80 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-204",
   },
   // ---- 第186巡ここまで ----
+  // ==== 第185巡（2026-12-17・docs/data-sources.md §13-203）====
+  {
+    // 士幌町（016322）。財政状況（/town/detail.php?content=200）は財政状況資料集・健全化判断比率・財務書類だけで、予算書・予算の概要は無い。
+    //   町民総合情報紙（予算説明書・content=1141）は2026年版だけで、歳入・歳出の内訳表は億・万円、款をまとめ（「総務費・議会費その他」「民生・衛生費」）、前年度は増減額だけ。
+    //   広報しほろの「まちの主要な事業」は事業ごとの予算額だけ。R7・R5 の広報はスキャン画像。
+    code: "016322", name: "士幌町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。町の予算説明書の款別の表は款をまとめて万円で載せ、前年度は増減額だけで、款ごとの前年度の額が無い。",
+    url: "https://www.shihoro.jp/town/detail.php?content=200",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-203",
+  },
+  {
+    // 共和町（014010）。財政のカテゴリ（/administration/?category=49）に予算の項目は無く、「広報きょうわ予算特集号」（content=461・H26〜R8）だけ。
+    //   款別の表は予算額（万円）と前年度対比（％）だけで、前年度の額が無い。歳入は「地方譲与税・法人事業税交付金・環境性能割交付金」などをまとめた行がある。
+    //   R2〜R7 の特集号は ToUnicode の無いフォントで文字を読み出せない。
+    code: "014010", name: "共和町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch", "broken-text-layer"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の予算特集号の款別の表は万円の額と前年度対比の率だけで、前年度の額が無い（令和2〜7年度は文字も読み出せない）。",
+    url: "https://www.town.kyowa.hokkaido.jp/administration/?content=461",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-203",
+  },
+  {
+    // 新得町（016357）。財政のページ（/gyousei/koukai_kouhyou/soumu/zaisei/）は健全化判断指標・財務書類・財政状況資料集だけ。
+    //   議会議案のページも一般会計予算の議案だけが載っていない（R8・R7・R6 で番号が抜ける）。広報しんとく4月号の予算特集は円グラフと億・万円の丸めた額で、
+    //   歳入を「国・道支出金」「そのほか」にまとめ、前年度は増減額だけ。
+    code: "016357", name: "新得町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は円グラフと丸めた額で、款をまとめており、款ごとの前年度の額が無い。",
+    url: "https://www.shintoku-town.jp/gyousei/koukai_kouhyou/soumu/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-203",
+  },
+  {
+    // 標津町（016934）。財政状況（/administration/?category=55）は健全化判断比率・財政状況資料集・財務書類など6項目で予算は無い。
+    //   広報しべつ4月号の予算特集（R8〜R2）は歳入を財源別、歳出を性質別で万円・前年度は増減額だけ。議会だよりの科目別は円グラフ（前年度なし）。
+    code: "016934", name: "標津町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は歳出が性質別で、款別の表が無い。議会だよりの款別は円グラフで前年度の額が無い。",
+    url: "https://www.shibetsutown.jp/administration/?category=55",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-203",
+  },
+  {
+    // 新冠町（016047）。R8〜R3 は niikappu-yosan-kanbetsu-* で収録。R2 の款別内訳（r2nendoyosan.pdf）はスキャン画像（pdffonts 0・CCITT 画像1枚）。
+    code: "016047", name: "新冠町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "令和2年度の款別内訳はスキャン画像で、機械可読なテキストが無い。",
+    url: "https://www.niikappu.jp/gyose/zaise/yosan.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-203",
+  },
+  {
+    // 大樹町（016411）。R8〜R3 は taiki-yosan-taiko-* で収録。R2 の予算大綱（R2taikou.pdf・WARP）は同型だが、ページの中身が回転描画で x の crop が効かず、
+    //   ノンブル「‑ 4 ‑」「‑ 5 ‑」が歳入の款9・歳出の款8 の行頭に付いて行ごと欠ける（Σ で止まる）。
+    code: "016411", name: "大樹町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "令和2年度の予算大綱はページ番号が款の行に重なって描かれており、いまの抽出では款が欠ける。",
+    url: "https://warp.ndl.go.jp/web/20240410012906/https://www.town.taiki.hokkaido.jp/soshiki/soumu/zaisei/yosan.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-203",
+  },
+  {
+    // 鹿追町（016349）。R8・R7・R6・R4 は shikaoi-yosansho-* で収録。R5（2023yosansho.pdf）は総括の2ページ（物理 16・17）、
+    //   R3（R3yosansyo.pdf）は歳入の総括（物理 15）にテキスト層が無い。R2 は議会の議事日程のページが 2020年6月以降の会議からで、予算書がウェブに無い。
+    code: "016349", name: "鹿追町", dataset: "budget", fiscalYears: ["R5", "R3"],
+    categories: ["scanned-image"],
+    reason: "予算書の総括のページが画像で、機械可読なテキストが無い。",
+    url: "https://www.town.shikaoi.lg.jp/gikai/nittei/R5/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-203",
+  },
+  {
+    code: "016349", name: "鹿追町", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "令和2年度の予算書がウェブに無い（議会の議事日程のページは令和2年6月以降の会議から）。",
+    url: "https://www.town.shikaoi.lg.jp/gikai/nittei/R3/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-203",
+  },
+  // ---- 第185巡ここまで ----
   // ---- 第180巡（2026-12-10・docs/data-sources.md §13-198） ----
   {
     // 色麻町（宮城・044440）。財政のページは健全化判断比率・財政状況資料集・財務書類・財政計画などだけで、予算書・予算の概要が無い。

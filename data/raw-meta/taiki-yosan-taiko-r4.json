@@ -1,0 +1,12 @@
+{
+  "sourceId": "taiki-yosan-taiko-r4",
+  "files": [
+    {
+      "filename": "R4taikou.pdf",
+      "sha256": "6d94c189cdc185bbebe9d3cb534b1cbcb38618f6d6e3c1c3e3d7f8babc016496",
+      "bytes": 178006,
+      "fetchedAt": "2026-12-17T11:38:19.861Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20250110/20250110111824id_/https://www.town.taiki.hokkaido.jp/soshiki/soumu/zaisei/yosan.data/R4taikou.pdf"
+    }
+  ]
+}

@@ -5258,6 +5258,27 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     { srcId: "kunneppu-yosansho-r8", muniCode: "015491", muniName: "訓子府町", prefName: "北海道", isPref: false },
     { srcId: "biratori-yosan-gaiyousho-r8", muniCode: "016021", muniName: "平取町", prefName: "北海道", isPref: false },
     // ---- 第186巡ここまで ----
+    // 第185巡（§13-203）。新冠町は財政「予算・決算」の款別内訳（R2 はスキャン）、大樹町は予算大綱（R5〜R3 は WARP・R2 はパーサの穴）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `niikappu-yosan-kanbetsu-${fy}`, muniCode: "016047", muniName: "新冠町", prefName: "北海道", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `taiki-yosan-taiko-${fy}`, muniCode: "016411", muniName: "大樹町", prefName: "北海道", isPref: false,
+    })),
+    // 池田町（北海道）は予算説明資料（R5 だけ予算書の総括）。
+    ...(["r8", "r7", "r6", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `ikeda-hokkaido-yosan-setsumei-${fy}`, muniCode: "016446", muniName: "池田町", prefName: "北海道", isPref: false,
+    })),
+    { srcId: "ikeda-hokkaido-yosansho-r5", muniCode: "016446", muniName: "池田町", prefName: "北海道", isPref: false },
+    // 鹿追町は議会の議事日程に載る予算書の総括（R5・R3 は総括にテキスト層なし・R2 はウェブに無い）。
+    ...(["r8", "r7", "r6", "r4"] as const).map((fy) => ({
+      srcId: `shikaoi-yosansho-${fy}`, muniCode: "016349", muniName: "鹿追町", prefName: "北海道", isPref: false,
+    })),
+    // 浜中町は広報はまなか4月号の当初予算の内訳比較（R5〜R2 は Wayback の写し）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hamanaka-kouhou-tousho-yosan-${fy}`, muniCode: "016632", muniName: "浜中町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第185巡ここまで ----
     // 第175巡（§13-193）。長南町は予算大綱（予算概要）の一般会計予算【歳入】【歳出】（予算書は全年度スキャン）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `chonan-yosan-taikou-${fy}`, muniCode: "124273", muniName: "長南町", prefName: "千葉県", isPref: false,

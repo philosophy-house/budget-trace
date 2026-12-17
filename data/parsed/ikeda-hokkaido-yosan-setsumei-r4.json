@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "ikeda-hokkaido-yosan-setsumei-r4",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-17T11:43:07.950Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R4",
+  "account": "一般会計",
+  "revenueTotal": 7386989,
+  "expenditureTotal": 7386989,
+  "prevRevenueTotal": 8211631,
+  "prevExpenditureTotal": 8211631,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 658991,
+      "prevAmount": 669279,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 149260,
+      "prevAmount": 140380,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 1765,
+      "prevAmount": 1576,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 1643,
+      "prevAmount": 1664,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 2570,
+      "prevAmount": 1970,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 5291,
+      "prevAmount": 2217,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 162222,
+      "prevAmount": 146923,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 13191,
+      "prevAmount": 8014,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 2965,
+      "prevAmount": 6969,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 3237103,
+      "prevAmount": 3092243,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 876,
+      "prevAmount": 886,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "国有提供施設等所在市町村助成交付金",
+      "amount": 300,
+      "prevAmount": 300,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 57352,
+      "prevAmount": 59226,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 126744,
+      "prevAmount": 128863,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 369057,
+      "prevAmount": 362004,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "道支出金",
+      "amount": 406328,
+      "prevAmount": 415521,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 36035,
+      "prevAmount": 29024,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 271305,
+      "prevAmount": 277005,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 1013546,
+      "prevAmount": 1089826,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 182429,
+      "prevAmount": 184518,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "町債",
+      "amount": 688015,
+      "prevAmount": 1593222,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 17
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 83659,
+      "prevAmount": 84329,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 1639239,
+      "prevAmount": 1702578,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1130586,
+      "prevAmount": 1120318,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 831301,
+      "prevAmount": 718589,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林水産業費",
+      "amount": 648193,
+      "prevAmount": 611042,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工費",
+      "amount": 180226,
+      "prevAmount": 173577,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 731082,
+      "prevAmount": 757072,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 304711,
+      "prevAmount": 777846,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 809227,
+      "prevAmount": 1175678,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "災害復旧費",
+      "amount": 6303,
+      "prevAmount": 3,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "公債費",
+      "amount": 1017461,
+      "prevAmount": 1085598,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "諸支出金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "予備費",
+      "amount": 5000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "令和4年度池田町予算説明資料.pdf",
+        "page": 18
+      }
+    }
+  ]
+}

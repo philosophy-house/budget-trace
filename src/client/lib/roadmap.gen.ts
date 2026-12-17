@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1311,
+  "budgetCount": 1316,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8498,
-  "fileCount": 11231,
-  "archivedCount": 6517,
+  "sourceCount": 8528,
+  "fileCount": 11261,
+  "archivedCount": 6524,
   "licenseOpen": 164,
-  "licensePermission": 8237,
+  "licensePermission": 8267,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -953,8 +953,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "池田町",
+      "code": "016446",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "浦幌町",
       "code": "016497",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "浜中町",
+      "code": "016632",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4289,8 +4301,20 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
+      "name": "新冠町",
+      "code": "016047",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "新ひだか町",
       "code": "016101",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
+      "name": "大樹町",
+      "code": "016411",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -6027,6 +6051,12 @@ export const ROADMAP_PROGRESS = {
       "code": "015717",
       "years": 4,
       "range": "R3〜R8（4年度）"
+    },
+    {
+      "name": "鹿追町",
+      "code": "016349",
+      "years": 4,
+      "range": "R4〜R8（4年度）"
     },
     {
       "name": "岩沼市",
