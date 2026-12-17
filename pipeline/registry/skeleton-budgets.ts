@@ -752,4 +752,6 @@ export const SKELETON_BUDGETS: SkeletonBudget[] = [
   { code: "394114", name: "津野町", fy: "R7", evidence: "高知県総務部市町村振興課「令和７年度 高知県市町村普通会計当初予算の概要」（令和７年９月８日・/doc/zaisei/file_contents/file_20268123135418_1.pdf）目次の注「※ 四万十市、田野町、津野町は骨格予算（地方公共団体の長や議員の選挙時期等の関係から…）」・つのちょう議会だより 第81号 p.3「※当初予算（骨格予算）と補正予算（肉付予算）を合算しています。」（2026-12-11 に pdftotext で照合）。津野町は未収録（款別の予算表がウェブに無い・unrecordable.ts）", ref: "docs/data-sources.md §13-211" },
   // 第202巡（2026-12-17・docs/data-sources.md §13-220）。清川村の R1 は未収録（R2 から収録）
   { code: "144029", name: "清川村", fy: "R1", evidence: "村「令和２年度当初予算（案）の概要」（記者発表資料）物理 p.23（歳入）・p.25（歳出）（印字は 21・23）の前年度の列見出し「令和元年度」の下の2列「当初予算額（骨格予算）」「６月補正後 予算額（肉付け後）」（レイアウトのため語順は pdftotext の出力と前後する）（2026-12-17 に pdftotext で照合）", ref: "docs/data-sources.md §13-220" },
+  // 第204巡（2026-12-17・docs/data-sources.md §13-222）
+  { code: "435139", name: "球磨村", fy: "R6", evidence: "広報くまむら 2024年6月号（WARP 20240608 の /gyousei/wp-content/uploads/2024/05/a1dfb7d4a80207ca51788dbd618c2cf6-1.pdf）物理 p.7「令和６年度の当初予算は、村長選挙の年であり骨格予算であったため、５月の議会臨時会で補正し肉付けを行いました。」（2026-12-17 に pdftotext で照合）。R6 は未収録（予算書がウェブに無い・unrecordable.ts）。R7 の前年度列はこの骨格の当初額（prevNote）", ref: "docs/data-sources.md §13-222" },
 ];

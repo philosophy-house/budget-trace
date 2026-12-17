@@ -411,6 +411,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "津奈木町", license: "CopyRights 2015 town tsunagi Allrights Reserved." },
   { who: "与論町", license: "Copyright (C)2023 Yoron Town." },
   { who: "玉東町", license: "Copyrights(c)2021 Gyokuto Town All Rights Reserved" },
+  // 第204巡（2026-12-17・docs/data-sources.md §13-222）。3町村ともサイトに著作権・利用条件・リンクの条項が無く、フッターの表記だけ
+  //   （球磨村の旧サイトの「著作権・リンク等」は新サイトの資料に及ばない。オープンデータの規約はどれも予算に及ばない）
+  { who: "阿武町", license: "Copyright (C)2017 Town Abu. All Rights Reserved." },
+  { who: "大宜味村", license: "Copyright (c) 2023 Ogimi village.All Rights Reserved." },
+  { who: "球磨村", license: "©2025 Kuma Village" },
   // 第190巡（2026-12-11・docs/data-sources.md §13-208）: 長野原町は著作権・利用条件のページがサイトに無く、フッターの帰属表示だけ
   { who: "長野原町", license: "© NAGANOHARA TOWN" },
   // 第191巡（2026-12-11・docs/data-sources.md §13-209）: 長和町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ。
