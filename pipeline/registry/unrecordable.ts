@@ -9937,5 +9937,13 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.vill.higashishirakawa.gifu.jp/sonsei/gyouzai/zaisei/",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
   },
+  {
+    // 木祖村（204251）R7〜R2。予算書は議会の「過去の議案」ページにしか無く、ページは会議ごとに作り直されて古いものは消える（gian-1〜8 は 404）。WARP は館内限定公開、Wayback に議案 PDF の捕捉は無い。財政のページは消費税交付金の使途・財務4表・財政状況資料集だけ。広報・議会報の予算記事は円グラフ（上位4科目＋その他）。
+    code: "204251", name: "木祖村", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の予算書が村のウェブサイトに残っていない（議案のページは会議ごとに差し替えられる。国立国会図書館の保存は館内限定公開）。",
+    url: "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/gian-9.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-227",
+  },
   // ---- 第209巡ここまで ----
 ];

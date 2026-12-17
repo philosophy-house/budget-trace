@@ -83669,6 +83669,31 @@ export const SOURCES: SourceEntry[] = [
       kanNameContinuesAcrossBlank: true,
     },
   } satisfies SourceEntry)),
+  // 木祖村（長野県木曽郡・団体コード 204251 ＝ 総務省 R6.json から実引き。木曽町 204323＝kiso とは別団体）。
+  //   議会「過去の議案（令和8年3月）」（/gyoseijoho/gikai/gian-9.html）の議案第23号「令和８年度 木祖村一般会計予算」（120ページ）の
+  //   「歳入歳出予算事項別明細書 １ 総括」。千円。物理 p.12 歳入・p.13 歳出（印字 9・10）。款番号の欠番（歳入7・12・歳出5・11）は原典どおり。
+  //   ⚠ expenditureHeaderExtra は必須。無いと歳出の款1 が「一般財源国県支出金地方債その他議会費」になり Σ差0 のまま通る（南木曽町と同じ型）。
+  //   前年度列は R7 当初（議会報 №191 の R7 当初 32億5,884万円 ＝ 前年度合計 3,258,842 千円。広報きそ 395号 p.8 とも一致）。
+  //   ⚠ 議案ページは会議ごとに gian-N.html を作り直し、古いページは消える（gian-1〜8 は 404）。R7〜R2 の予算書はウェブに無い ⇒ unrecordable.ts。
+  //   リンク条項「リンク先については、木祖村公式ホームページトップページ…にお願いします」＋URL の通知依頼 ⇒ noDeepLink（戸沢村と同じ型）。
+  {
+    id: "kisomura-yosansho-r8",
+    title: "令和8年度 木祖村一般会計予算（歳入歳出予算事項別明細書 総括）",
+    publisher: "木祖村",
+    url: "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/documents/gian/R8.gian_23.pdf",
+    landingPage: "https://www.vill.kiso.nagano.jp/gyoseijoho/gikai/gian-9.html",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "木祖村（一般会計・団体コード204251）",
+    license: "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、木祖村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 12, expenditurePage: 13,
+      revenueHeading: "歳 入", expenditureHeading: "歳 出",
+      expenditureHeaderExtra: "一般財源|国県支出金|特定財源|財源内訳",
+    },
+  },
   // ---- 第209巡ここまで ----
 ];
 

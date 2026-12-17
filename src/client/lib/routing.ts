@@ -841,6 +841,7 @@ const MUNI_SLUGS: Record<string, string> = {
   // 第209巡（2026-12-17・§13-227）
   "206024": "sakae-nagano", // ⚠ 千葉県栄町 123293 が "sakae-chiba"
   "134210": "ogasawara",
+  "204251": "kisomura", // ⚠ 木曽町 204323 が "kiso"
   // ---- 第209巡ここまで ----
   // 第184巡（2026-12-10・§13-202）
   "215023": "tomika",
