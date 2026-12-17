@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1316,
+  "budgetCount": 1318,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-17",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8528,
-  "fileCount": 11261,
+  "sourceCount": 8538,
+  "fileCount": 11271,
   "archivedCount": 6524,
   "licenseOpen": 164,
-  "licensePermission": 8267,
+  "licensePermission": 8277,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -949,6 +949,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "芽室町",
       "code": "016373",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "更別村",
+      "code": "016390",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -6513,6 +6519,12 @@ export const ROADMAP_PROGRESS = {
       "code": "472018",
       "years": 4,
       "range": "R4〜R8（4年度）"
+    },
+    {
+      "name": "月形町",
+      "code": "014303",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
     },
     {
       "name": "比布町",
