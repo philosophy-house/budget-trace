@@ -5608,6 +5608,29 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `koumi-yosan-gaiyou-${fy}`, muniCode: "203033", muniName: "小海町", prefName: "長野県", isPref: false,
     })),
     // ---- 第191巡ここまで ----
+    // 第203巡（§13-221）。一般会計当初予算。
+    // 七宗町は R8・R7 が予算書の総括表、R6〜R2 が広報ひちそう4月号の予算概要（予算書はウェブに無い）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `hichiso-yosansho-${fy}`, muniCode: "215040", muniName: "七宗町", prefName: "岐阜県", isPref: false,
+    })),
+    ...(["r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `hichiso-kouho-yosan-gaiyou-${fy}`, muniCode: "215040", muniName: "七宗町", prefName: "岐阜県", isPref: false,
+    })),
+    // 山添村は R8 だけ（予算書の掲載は R8 が初めて ⇒ unrecordable.ts）。
+    { srcId: "yamazoe-yosansho-r8", muniCode: "293229", muniName: "山添村", prefName: "奈良県", isPref: false },
+    // 高野町は R8・R7 の予算の概要（R8 は骨格予算。R6 以前は款別の表が無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `koya-yosan-gaiyou-${fy}`, muniCode: "303445", muniName: "高野町", prefName: "和歌山県", isPref: false,
+    })),
+    // 日野町（鳥取）は R8・R7・R6・R4・R3 の予算書の総括（R8 は骨格予算。R5・R2 はスキャン ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r4", "r3"] as const).map((fy) => ({
+      srcId: `hino-tottori-yosansho-${fy}`, muniCode: "314021", muniName: "日野町", prefName: "鳥取県", isPref: false,
+    })),
+    // 川本町は R8〜R3 の予算説明資料の当初予算内訳表（R2 はウェブに無い ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
+      srcId: `kawamoto-shimane-yosan-setsumei-${fy}`, muniCode: "324418", muniName: "川本町", prefName: "島根県", isPref: false,
+    })),
+    // ---- 第203巡ここまで ----
     // 第202巡（§13-220）。一般会計当初予算。田野畑村は予算書の総括、鮫川村は「当初予算の状況」の一般会計の内訳、清川村は「当初予算（案）の概要」。
     // 田野畑村は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

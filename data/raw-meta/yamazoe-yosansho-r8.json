@@ -1,0 +1,19 @@
+{
+  "sourceId": "yamazoe-yosansho-r8",
+  "files": [
+    {
+      "filename": "6.歳入総括表.pdf",
+      "sha256": "769840bbd5665ab24052e812e5ec2e0a84ee2e67bc9bd35d595893fdefd503fb",
+      "bytes": 73225,
+      "fetchedAt": "2026-12-17T11:30:27.480Z",
+      "fetchedFrom": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/03/6.%E6%AD%B3%E5%85%A5%E7%B7%8F%E6%8B%AC%E8%A1%A8.pdf"
+    },
+    {
+      "filename": "7.歳出総括表.pdf",
+      "sha256": "b9a0a4d08d4f2904fffc25b7a6ee967fe07b3e9e95d80b0180c2f246e3278bbc",
+      "bytes": 62054,
+      "fetchedAt": "2026-12-17T11:30:28.090Z",
+      "fetchedFrom": "https://www.vill.yamazoe.nara.jp/life/wp-content/uploads/2026/03/7.%E6%AD%B3%E5%87%BA%E7%B7%8F%E6%8B%AC%E8%A1%A8.pdf"
+    }
+  ]
+}
