@@ -8686,6 +8686,91 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-211",
   },
   // ---- 第193巡ここまで ----
+  // ---- 第198巡（§13-216）----
+  {
+    // 九度山町（303437）R6〜R2。R8・R7 は予算書の総括で収録済み。予算書の公表ページ（/soumu/joho/yosan.html）に載っているのは R8・R7 だけで、
+    //   R6〜R2 の推測名は 404。Wayback の捕捉は 2026-03 の1件だけ、WARP の旧財政ページ（2021〜2024）は財政状況・健全化判断比率だけで予算書なし。
+    code: "303437", name: "九度山町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算書が町のウェブサイトに掲載されていない（過去の写しにも無い）。",
+    url: "https://www.town.kudoyama.lg.jp/soumu/joho/yosan.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-216",
+  },
+  {
+    // 芸西村（393070）R5〜R2。R8〜R6 は予算書の総括で収録済み。「予算」の区分（a02b10.php）は R6 当初から。サイト内検索の「当初予算」は R6〜R8 の3件だけ、
+    //   WARP の 2021-06・2023-06 の村政・行政情報ページにも予算書へのリンクが無い。
+    code: "393070", name: "芸西村", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算書が村のウェブサイトに掲載されていない（予算の掲載は令和6年度から）。",
+    url: "https://www.vill.geisei.kochi.jp/a02b10.php",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-216",
+  },
+  {
+    // 松野町（384844）R3。R8〜R4・R2 は予算書の総括で収録済み。R3 の予算書（attachment/3498.pdf）は総括の歳入に構成比が全角の「（５．７）」で並び、
+    //   パーサが全角の「．」を小数点として読まず整数の金額に読んで歳入の Σ が割れる（throw 側。歳出は parenAltRows で通る）。
+    code: "384844", name: "松野町", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["parser-unsupported"],
+    reason: "この年度の予算書は構成比が全角の数字で書かれていて、いまの読み取り処理では歳入の款の金額を正しく取り出せない。",
+    url: "https://www.town.matsuno.ehime.jp/site/zaisei/7783.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-216",
+  },
+  {
+    // 日吉津村（313840）R8・R2。R7〜R3 は収録済み。R8 は年度ページ（/予算-令和８年度/）が無く（404）、財政事情書は前年度列の無い表。
+    //   R2 は年度ページが一度も作られていない（旧サイトの一覧は H27〜H31 の次が R3。WARP 2020-06・2021-03 の捕捉で確認）。
+    code: "313840", name: "日吉津村", dataset: "budget", fiscalYears: ["R8", "R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算の資料が村のウェブサイトに掲載されていない。",
+    url: "https://www.hiezu.jp/category/各課一覧/総務課（総務室）/財政/予算状況等/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-216",
+  },
+  {
+    // 大月町（高知・394246）。町のサイトに予算のページが無い（町政情報134件・行政情報85件の記事一覧に「予算」0件）。当初予算は広報おおつき4月号の円グラフ
+    //   （当年度・万円・アウトライン化でテキスト層なし）と議会だよりの比較表（万円に丸め・歳入10区分・歳出11区分に款をまとめる。R7 の号はテキスト層なし）だけ。
+    //   広報・議会だよりの中身を見たのは R8・R7 の号だけなので、R6 以前は載せない（Wayback の過去の一覧は 2023〜2025 にあるが中身は見ていない）。
+    code: "394246", name: "大月町", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙・議会だよりの当初予算の記事は、款をまとめた万円単位の図表で、款別の前年度の額が無い。",
+    url: "https://www.town.otsuki.kochi.jp/index2.php",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-216",
+  },
+  {
+    // 仁淀川町（393878）。町のサイトの「財政」一覧（9件。Wayback 2024-01・2025-12 の版も同じ）は決算書・財務書類・財政状況資料集だけで予算の掲載が無い。
+    //   広報によど川（2020〜2026 の84号）・議会だより第83号にも款別の表は無い。決算書の「当初予算額」の列は前年度当初との比較が無い（いの町 R4 と同じ扱い）。
+    code: "393878", name: "仁淀川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "当初予算の款別の資料（予算書・予算の概要）が町のウェブサイトに掲載されておらず、広報誌・議会だよりにも款別の表が無い。",
+    url: "https://www.town.niyodogawa.lg.jp/life/list.php?hdnSKBN=B&hdnKeyword=%E8%B2%A1%E6%94%BF&hdnJPN=%C6%FC%CB%DC%B8%EC",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-216",
+  },
+  {
+    // 土佐町（393631）R8〜R3。財政のページ（hdnKey=459）は財政状況資料集と社会保障財源化分の表（民生費1行）だけ。旧サイトの総務課ページ（WARP 2025-06）も同じ。
+    //   当初予算は広報とさちょう4月号 p.2 の目的別歳出の円グラフ（千円・当年度のみ）で、前年度との比較は総額の増減だけ。R2 の4月号は中身を見ていないので載せない。
+    code: "393631", name: "土佐町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の当初予算の特集は、款別が円グラフ（当年度の千円と構成比）だけで、前年度との比較は一般会計の総額の増減しか無い。",
+    url: "https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=459",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-216",
+  },
+  {
+    // すさみ町（304069）R8〜R4。行財政のページ（/tyousei/08/）にも旧サイト（Wayback 2020-08 の /bunya/zaisei/）にも予算のページが無い。
+    //   款別は広報すさみ4月号（R7 は5月号）の円グラフだけで、当年度の千円のみ・「地方譲与税等」「その他」に款をまとめ、前年度は本文の総額だけ。R3・R2 の広報は確かめられていない。
+    code: "304069", name: "すさみ町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の円グラフは当年度の額だけで、款の一部をまとめていて、款別の前年度の額が無い。",
+    url: "https://www.town.susami.lg.jp/tyousei/08/index.html",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-216",
+  },
+  {
+    // 牟岐町（363839）。財政のカテゴリ（現行・2025-02 改修後）は財務書類1件だけ、旧サイトの「予算」カテゴリの CDX も社会保障財源化分の表だけ。
+    //   当初予算は広報むぎ5月号の円グラフ（当年度の千円・歳出「諸支出金・予備費」・歳入「諸収入他」にまとめる・前年度の款別なし。R8・R7・R5 を確認）。
+    //   R6・R4 の号は見ておらず、R3 の号はテキスト層なし・旧サイトの本体は読めていないので、確かめた R8・R7・R5 だけを載せる。
+    code: "363839", name: "牟岐町", dataset: "budget", fiscalYears: ["R8", "R7", "R5"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のサイトに当初予算の資料（予算書・予算の概要）が無い。広報紙の当初予算の記事は当年度の円グラフで、款の一部をまとめていて、款別の前年度の額が無い。",
+    url: "https://www.town.tokushima-mugi.lg.jp/category/bunya/gyosei/zaisei/",
+    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-216",
+  },
+  // ---- 第198巡ここまで ----
   // ---- 第192巡（2026-12-11・docs/data-sources.md §13-210） ----
   {
     // 明日香村（294021）。款別の歳入歳出と前年度当初の比較は年度ページ（/gyosei_ippan_zaisei_ichiran_NNyosan.html）本文の HTML の表だけで、
