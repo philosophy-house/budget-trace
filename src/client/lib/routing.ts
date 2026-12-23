@@ -811,6 +811,10 @@ const MUNI_SLUGS: Record<string, string> = {
   "473022": "ogimi",
   "435139": "kuma", // 球磨村。球磨郡の他町村（錦町・多良木町など）とは別団体
   // ---- 第204巡ここまで ----
+  // 第212巡（2026-12-23・§13-230）
+  "014095": "akaigawa",
+  "014711": "nakagawa-hokkaido", // ⚠ 長野県中川村 203866 が "nakagawa-nagano"、栃木県那珂川町 094111 が "nakagawa-tochigi"
+  // ---- 第212巡ここまで ----
   // 第211巡（2026-12-17・§13-229）
   "423831": "ojika",
   "473821": "yonaguni",
@@ -879,12 +883,18 @@ const MUNI_SLUGS: Record<string, string> = {
   // 第207巡（2026-12-17・§13-225）
   "013986": "kimobetsu",
   // ---- 第207巡ここまで ----
+  // 第220巡（2026-12-23・§13-238）
+  "465232": "yamato-kagoshima", // ⚠ 神奈川県大和市 142131 が "yamato"・熊本県山都町 434477 が "yamato-kumamoto"
+  // ---- 第220巡ここまで ----
   // 第208巡（2026-12-17・§13-226）
   "074021": "kitashiobara",
   "034851": "fudai",
   "113697": "higashichichibu",
   "133078": "hinohara",
   // ---- 第208巡ここまで ----
+  // 第214巡（2026-12-23・§13-232）
+  "155861": "awashimaura",
+  // ---- 第214巡ここまで ----
   // 第184巡（2026-12-10・§13-202）
   "215023": "tomika",
   "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"
@@ -1516,6 +1526,9 @@ const MUNI_SLUGS: Record<string, string> = {
   "033669": "nishiwaga",
   "034410": "sumita",
   // ---- 第188巡ここまで ----
+  // 第218巡（2026-12-23・docs/data-sources.md §13-236）
+  "294446": "kurotaki",
+  "336432": "nishiawakura",
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）
   "264636": "ine",
   "314030": "kofu-tottori", // ⚠ "kofu" は甲府市
