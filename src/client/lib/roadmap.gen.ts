@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1350,
+  "budgetCount": 1352,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8670,
-  "fileCount": 11403,
+  "sourceCount": 8679,
+  "fileCount": 11412,
   "archivedCount": 7232,
   "licenseOpen": 164,
-  "licensePermission": 8409,
+  "licensePermission": 8418,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -5177,6 +5177,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "西粟倉村",
+      "code": "336432",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "久米南町",
       "code": "336637",
       "years": 6,
@@ -6907,6 +6913,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "王寺町",
       "code": "294250",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "黒滝村",
+      "code": "294446",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },
