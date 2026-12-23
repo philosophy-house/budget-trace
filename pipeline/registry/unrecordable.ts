@@ -10724,4 +10724,74 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
   },
   // ---- 第210巡ここまで ----
+  // ---- 第219巡（§13-237）----
+  {
+    // 新庄村（335860）。財政状況の公表（index.php?id=134）は財政状況資料集・財務書類・地方消費税交付金の充当表だけで、予算書・予算の概要が無い。
+    //   広報「メルヘンの里新庄」4月号の「一般会計予算概要」（R2〜R8）は歳入を6区分（村税・地方交付税・国庫支出金・県支出金・村債・その他）にまとめ、
+    //   歳出は款ごとの当年度額に前年度比の増減額・増減率を括弧で添えるだけ（前年度額の列が無い）。R7・R8 の号は okayama-ebooks の画像だけ。
+    code: "335860", name: "新庄村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の一般会計予算概要は歳入を6つの区分にまとめており、歳出も款ごとの当年度の額と前年度比の増減だけで、前年度の額の列が無い。",
+    url: "http://www.vill.shinjo.okayama.jp/index.php?id=134",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
+  },
+  {
+    // 知夫村（325279）。税務・財政のページ（/gyosei/organization/soshiki/org-soumu/zeimu/）と財政状況（/gyosei/organization/441）に予算が無い（Wayback 2022-01 の版も同じ）。
+    //   広報ちぶの「一般会計当初予算」のページ（R8 2026年6月号＝画像・R7 2025年6月号 p.10・R3 2021年7月号＝画像）は円グラフで、歳出は
+    //   労働費・災害復旧費・諸支出金・予備費を1行に合算し、前年度は総額の差だけ。R6〜R4 の号には予算のページが無く、R2 は春の号がウェブに無い。
+    code: "325279", name: "知夫村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い（過去の写しにも無い）。広報紙の当初予算のページは円グラフで、歳出の一部の款を1つにまとめており、款ごとの前年度の額も無い。",
+    url: "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-soumu/zeimu/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
+  },
+  {
+    // 上勝町（363022）。財政関係の一覧（/category/bunya/gyosei/johokokai/）は財政状況資料集・財務書類・健全化判断比率などだけで、予算書・予算の概要が無い。
+    //   広報かみかつ5月号（R2〜R8）の当初予算の記事は「会計別予算の概要」（会計ごとの総額の本年度・前年度）と円グラフだけで、款別の前年度額が無く、
+    //   歳入の円グラフは国・県支出金を合算し、小さな交付金を1つにまとめている。
+    code: "363022", name: "上勝町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が町のウェブサイトに無い。広報紙の当初予算の記事は会計ごとの総額の表と円グラフだけで、款ごとの前年度の額が無く、歳入の円グラフは一部の款をまとめている。",
+    url: "https://www.kamikatsu.jp/category/bunya/gyosei/johokokai/more@docs-shinchaku.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
+  },
+  {
+    // 三原村（394271）。財政状況（life/detail.php?hdnKey=150）は財政状況資料集・健全化判断比率・財務書類などで、予算書・予算の概要が無い。
+    //   広報みはら6月号「当初予算の概要」（R2〜R8）は千円・前年度当初の列ありだが、歳入は自主財源・依存財源の下に款をまとめた9行、
+    //   歳出は性質別（人件費・扶助費・公債費・普通建設事業など）で款別の表が無い。R8・R7 の号は文字がアウトライン化されている。
+    code: "394271", name: "三原村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の当初予算の概要は、歳入が複数の款をまとめた区分、歳出が性質別（人件費・扶助費など）で、款別の表が無い。",
+    url: "https://www.vill.mihara.kochi.jp/life/detail.php?hdnKey=150",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
+  },
+  {
+    // 北川村（393053）。現行サイトの記事（life/dtl.php?hdnKey=1〜2075）の題名に「予算」が0件、Wayback の写しにも予算のページが無い。
+    //   広報きたがわの議会だより（R2〜R7 は6月号・R8 は5月号 No.717）は「各会計当初予算額」（会計名・予算額・前年度比％）と分野別の主な事業（万円）だけ。
+    code: "393053", name: "北川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い（過去の写しにも無い）。広報紙の予算の記事は会計ごとの総額と前年度比（％）、分野別の主な事業だけで、款別の表が無い。",
+    url: "https://www.kitagawamura.jp/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
+  },
+  {
+    // 馬路村（393061）。財政のページは「馬路村財政状況」（/about/administrative/1786/・財政状況資料集だけ）の1枚。WP の検索・添付 1,121件・固定記事 401件に予算が無く、
+    //   旧サイト（www.vill.umaji.kochi.jp・WARP 2020〜2022）にも無い。広報うまじ4月号（R2 312号〜R8 348号）の予算特集は、歳入が財源ごとのまとめ、
+    //   歳出が性質別の円グラフで、前年度は総額だけ。
+    code: "393061", name: "馬路村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い（過去の写しにも無い）。広報紙の予算特集は、歳入を財源ごとにまとめ、歳出を性質別（人件費・物件費など）にした円グラフで、款別の表が無い。",
+    url: "https://vill.umaji.lg.jp/about/administrative/1786/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
+  },
+  {
+    // 大川村（393649）。予算書・予算の概要・広報・議会だよりがサイトに無い（life/dtl.php?hdnKey=1100〜1760 を全件確認）。「村の財政」（hdnKey=1276）の当初予算の表は
+    //   百万円・歳出は性質別。「財政状況の公表」（R1〜R4 上半期）は款別の当初予算額・補正額・現予算額・執行額で、前年度の列が無い。
+    code: "393649", name: "大川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。財政のページの当初予算の表は歳出が性質別（百万円）で、財政状況の公表の款別の表は当初予算額と執行状況だけで前年度の額の列が無い。",
+    url: "https://www.vill.okawa.kochi.jp/life/dtl.php?hdnKey=1276",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
+  },
+  // ---- 第219巡ここまで ----
 ];
