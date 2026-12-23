@@ -9493,10 +9493,9 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
   },
   {
-    // 粟国村 R8・R6・R4・R2。財政のページ（/sonsei/214.html）は財務書類・健全化判断比率・財政状況資料集・中期財政見通しだけ。
+    // 粟国村 R8・R2。財政のページ（/sonsei/214.html）は財務書類・健全化判断比率・財政状況資料集・中期財政見通しだけ。
     //   広報あぐに（R2 4月号〜R8・84号）の4月号は施政方針で、会計別の総額と主な事業だけ。款別の表は R3 5月号 p.10 にしか無い。
-    //   議会だよりの R4・R6 の3月議会の号はテキスト0字の画像（中身は見ていない）。
-    code: "473553", name: "粟国村", dataset: "budget", fiscalYears: ["R8", "R6", "R4", "R2"],
+    code: "473553", name: "粟国村", dataset: "budget", fiscalYears: ["R8", "R2"],
     categories: ["no-material"],
     reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の施政方針は会計ごとの総額だけで、款別の予算の表が無い。",
     url: "https://www.vill.aguni.okinawa.jp/sonsei/214.html",
@@ -9508,6 +9507,15 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     code: "473553", name: "粟国村", dataset: "budget", fiscalYears: ["R7", "R5"],
     categories: ["format-mismatch"],
     reason: "予算書・予算の概要はウェブに無い。議会だよりの予算の記事はグラフで、歳入の款を「その他」にまとめており、款別の表になっていない（令和7年度は前年度の額も無い）。",
+    url: "https://www.vill.aguni.okinawa.jp/sonsei/214.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 粟国村 R6・R4。議会だより第62号（R6）・第54号（R4）の p.2 は R5 と同じ2年度比較の帯グラフで、歳入は「その他①／②」に合算。
+    //   どちらもテキスト0字の画像（レビューで描画して目視。第54号の令和3年の帯は収録した R3 と一致）。
+    code: "473553", name: "粟国村", dataset: "budget", fiscalYears: ["R6", "R4"],
+    categories: ["format-mismatch", "scanned-image"],
+    reason: "予算書・予算の概要はウェブに無い。議会だよりの予算の記事は画像のグラフで、歳入の款を「その他」にまとめており、款別の表になっていない。",
     url: "https://www.vill.aguni.okinawa.jp/sonsei/214.html",
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
   },
