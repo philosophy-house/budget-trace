@@ -497,4 +497,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
   //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
   { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
+  // 第216巡（2026-12-23・docs/data-sources.md §13-234）: 北相木村は著作権・利用条件の条項がサイトに無くフッターだけ
+  //   （フッターの「著作権について」のリンク先 /docs/283.html はプライバシーポリシー・免責事項 /docs/321.html に利用条件なし・オープンデータのページなし）
+  { who: "北相木村", license: "Copyright © 2017 Kitaaiki Village. All rights Reserved." },
 ];

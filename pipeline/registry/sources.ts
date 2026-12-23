@@ -84395,6 +84395,74 @@ export const SOURCES: SourceEntry[] = [
       expenditureHeaderExtra: "一般財源|国県支出金|特定財源|財源内訳",
     },
   },
+  // 北相木村（長野県南佐久郡・団体コード 203076 ＝ 総務省 R6.json から実引き）。予算書・予算の概要は村のサイトに無く、
+  //   R2 だけ「館報北相木」第255号（令和2年6月19日）p.5「北相木村予算」に款別の当初予算表（千円・前年度列「31年度」）がある。
+  //   ファイル名の「225」は原典のまま（第255号のファイルが ________225_____.pdf の名で置かれている）。サイトは http のみ。
+  //   左段に歳入→歳出→特別会計が縦に積まれ、右段が「主な事業」⇒ CropX 0〜290。見出しは「歳 入 単位：千円」（「歳入」だと歳入合計にも当たり throw）。
+  //   ⚠ 「10 ．地方交付税」のように款番号と「．」の間に空白があり、款名が「．地方交付税」になる（Σ差0 のまま通る）⇒ kanNamePrefixStrip「．」。
+  //   前年度列は議会だより No.19（2019年6月）p.5 の H31 当初の表と全款一致＝当初（災害復旧費の前年度 0 ＝ 台風19号の専決補正前）。
+  //   歳入末尾の「（自動車取得税交付金）」は当年度空欄・前年度 4,341 の廃止款（原典のまま）。
+  //   R3〜R8 は館報・議会だよりに款別の表が無い ⇒ unrecordable.ts。R3 は骨格予算（長野県 r3tousyo.pdf の○・skeleton-budgets.ts）。
+  //   ライセンスはフッターの Copyright だけ（「著作権について」のリンク先はプライバシーポリシー）⇒ license-no-grant.ts。リンク条項なし ⇒ noDeepLink なし。
+  {
+    id: "kitaaiki-kanpo-yosan-r2",
+    title: "館報北相木 第255号（令和2年6月19日）令和2年度北相木村予算（一般会計 歳入・歳出）",
+    publisher: "北相木村",
+    url: "http://www.vill.kitaaiki.nagano.jp/fs/2/9/9/8/9/_/________225_____.pdf",
+    landingPage: "http://www.vill.kitaaiki.nagano.jp/docs/3810.html",
+    kind: "pdf",
+    fiscalYear: "R2",
+    scope: "北相木村（一般会計・団体コード203076）",
+    license: "Copyright © 2017 Kitaaiki Village. All rights Reserved.",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 5, expenditurePage: 5, samePage: "byHeading",
+      revenueHeading: "歳入単位", expenditureHeading: "歳出単位",
+      revenueCropX: { from: 0, to: 290 }, expenditureCropX: { from: 0, to: 290 },
+      kanNamePrefixStrip: "．",
+    },
+  } satisfies SourceEntry,
+  // 王滝村（長野県木曽郡・団体コード 204293 ＝ 総務省 R6.json から実引き。大多喜町 124419＝otaki とは別団体 ⇒ id は otakimura-・スラグ otaki-nagano）。
+  //   「当初予算（案）概要書」（一般会計・特別会計・公営企業会計）の「歳入の款別比較表」「歳出の款別比較表」（千円・本年度/前年度/比較/増減率）。
+  //   ランディング「当初予算」/aboutus/zaisei/yosan/tousyo_yosan.html に R8〜R2（ほか H31〜H27）。ファイル名の規則は年度ごとに崩れる（大文字小文字・R7 だけ別名）。
+  //   款番号の無い様式で、R7 以前は款名が上段・金額行・下段の3行に折り返す ⇒ kanNoless＋kanNoNumbers（無いと R7 で「336 株式等譲渡所得割交付金」）。
+  //   ⚠ HeaderExtra は必須。無いと款1 が「歳入予算案村税」「歳出予算案議会費」（R8・Σ差0 のまま）、R7 は総括の本文が款として湧く。
+  //   R2 は地方債の表の行（一般会計・簡易水道事業費…合計）と p.18 冒頭の村債の節の「自動車税環境性能割交付金」が混ざる ⇒ R2 専用の HeaderExtra。
+  //   ⚠ R6 は p.12 の最終行「地 方 消 費 税 18,665 …」の下段「交 付 金」が p.13 の頭に来る ⇒ kanNolessAwaitTail（無いと「地方消費税」／「交付金環境性能割交付金」で Σ差0 のまま通る）。
+  //   前年度列は当初（R8←R7…R3←R2 の6組で全款一致。長野県「市町村の普通会計当初予算の概要」r3〜r6 の王滝村の行とも合う）。
+  //   R4 は村の資料自身が「準骨格予算」と書く（skeleton-budgets.ts）⇒ R5 に prevNote。
+  //   リンク条項「リンク先については、王滝村公式ホームページトップページ…にお願いします」＋URL の通知依頼 ⇒ noDeepLink（木祖村と同じ雛形）。
+  ...([
+    ["R8", "R8_toushoyosan.pdf", { revenuePage: 10, expenditurePage: 17, revenueHeading: "款別比較表", expenditureHeading: "歳出の款別比較表" }],
+    ["R7", "R7toushoyosangaiyou.pdf", { revenuePages: { from: 11, to: 12 }, expenditurePage: 19, revenueHeading: "歳入の款別比較表", expenditureHeading: "歳出の款別比較表" }],
+    ["R6", "r6_toushoyosan.pdf", { revenuePages: { from: 12, to: 13 }, expenditurePage: 20, revenueHeading: "歳入の款別比較表", expenditureHeading: "歳出の款別比較表",
+      revenueHeaderExtra: "[、。･]|項目|万|歳入予算案|予算概要書", kanNolessAwaitTail: { revenue: ["地方消費税"] } }],
+    ["R5", "r5_toushoyosan.pdf", { revenuePages: { from: 10, to: 11 }, expenditurePage: 18, revenueHeading: "歳入の款別比較表", expenditureHeading: "歳出の款別比較表",
+      prevNote: "前年度（令和4年度）の当初予算は、村長選挙のため「準骨格予算」として編成されました（王滝村「令和4年度当初予算（案）概要書」p.2「令和４年２月に村長選挙が実施されたため、令和４年度当初予算は「準骨格予算」の位置付けとなりました。」）。ここでの前年度額はその当初額で、その後の補正予算を加えた額ではありません。" }],
+    ["R4", "r4_toushoyosan.pdf", { revenuePages: { from: 10, to: 11 }, expenditurePage: 17, revenueHeading: "歳入の款別比較表", expenditureHeading: "歳出の款別比較表" }],
+    ["R3", "R3_toushoyosan.pdf", { revenuePages: { from: 9, to: 10 }, expenditurePage: 16, revenueHeading: "歳入の款別比較表", expenditureHeading: "歳出の款別比較表" }],
+    ["R2", "R2_toushoyosan.pdf", { revenuePages: { from: 11, to: 12 }, expenditurePage: 18, revenueHeading: "歳入の款別内訳", expenditureHeading: "歳出の款別内訳",
+      revenueHeaderExtra: "[、。･]|項目|万|歳入予算案|^一般会計|^簡易水道|^農業集落排水|^合計\\d",
+      expenditureHeaderExtra: "[、。･]|項目|万|歳出予算案|環境性能割" }],
+  ] as const).map(([fy, file, o]) => ({
+    id: `otakimura-yosan-gaiyo-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 王滝村当初予算（案）概要書（一般会計 款別比較表）`,
+    publisher: "王滝村",
+    url: `https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/${file}`,
+    landingPage: "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    noDeepLink: true,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "王滝村（一般会計・団体コード204293）",
+    license: "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      kanNoless: true, kanNoNumbers: true,
+      revenueHeaderExtra: "[、。･]|項目|万|歳入予算案",
+      expenditureHeaderExtra: "[、。･]|項目|万|歳出予算案",
+      ...o,
+    },
+  } satisfies SourceEntry)),
   // 神津島村（東京都・団体コード 133647 ＝ 総務省 R6.json から実引き）。一般会計予算書の「歳入歳出予算事項別明細書 １ 総括」（千円）。
   //   企画財政課のお知らせ「令和N年度一般会計予算の公表について」に置かれているのは R4・R3 だけ。
   //   R8〜R5 は予算書を公開しておらず、議会だよりの「各会計別の予算」（会計ごとの合計）しか無い ⇒ unrecordable.ts。R2 以前は旧サイトにも予算記事が無い。

@@ -5758,6 +5758,14 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kouzushima-yosansho-${fy}`, muniCode: "133647", muniName: "神津島村", prefName: "東京都", isPref: false,
     })),
     // ---- 第209巡ここまで ----
+    // 第216巡（§13-234）。一般会計当初予算。
+    // 王滝村は R8〜R2 の当初予算（案）概要書の款別比較表。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `otakimura-yosan-gaiyo-${fy}`, muniCode: "204293", muniName: "王滝村", prefName: "長野県", isPref: false,
+    })),
+    // 北相木村は R2 の館報の款別の当初予算表だけ（R3〜R8 はウェブに無い ⇒ unrecordable.ts）。
+    { srcId: "kitaaiki-kanpo-yosan-r2", muniCode: "203076", muniName: "北相木村", prefName: "長野県", isPref: false },
+    // ---- 第216巡ここまで ----
     // 第206巡（§13-224）。一般会計当初予算。
     // 留寿都村は当初予算計上額（R8〜R2。R3・R7 は骨格予算で R4・R8 に prevNote）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
