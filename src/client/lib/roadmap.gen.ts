@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1360,
+  "budgetCount": 1363,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8710,
-  "fileCount": 11448,
+  "sourceCount": 8719,
+  "fileCount": 11457,
   "archivedCount": 7236,
   "licenseOpen": 164,
-  "licensePermission": 8449,
+  "licensePermission": 8458,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -5495,6 +5495,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "渡嘉敷村",
+      "code": "473537",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "八重瀬町",
       "code": "473626",
       "years": 6,
@@ -7551,6 +7557,12 @@ export const ROADMAP_PROGRESS = {
       "code": "473065",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "多良間村",
+      "code": "473758",
+      "years": 2,
+      "range": "R3〜R4（2年度）"
     }
   ],
   "kofuDetail": {

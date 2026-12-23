@@ -9379,6 +9379,147 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-229",
   },
   // ---- 第211巡ここまで ----
+  // ---- 第221巡（§13-239）----
+  {
+    // 北大東村 R8〜R2。記事一覧（/docs/index.html〜p6・130件）・総務課の資料のページ（/docs/2022030200029/）・サイトマップに予算書・概要が無い。
+    //   広報誌・議会だよりもウェブに無い。Wayback の CDX（約1,260 URL）にも R2 以降の予算の資料は無い。財政状況資料集の XLSX は決算。
+    code: "473588", name: "北大東村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報誌・議会だよりもウェブに載っていない。",
+    url: "https://vill.kitadaito.okinawa.jp/docs/2022030200029/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 渡名喜村 R8〜R2。財政のメニュー（menuIndex.jsp?id=101520）は財務書類・健全化判断比率・財政状況資料集・経営比較分析表だけ。
+    //   トピックス全335件に当初予算の資料は無い。広報となきのバックナンバーは 2017年5月号〜2020年8月号で、款別の予算表は無い。Wayback の捕捉（UserFiles 738 URL）にも無い。
+    code: "473561", name: "渡名喜村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙（令和2年8月号まで）にも款別の予算の表が無い。",
+    url: "http://www.vill.tonaki.okinawa.jp/menuIndex.jsp?id=101520&menuid=16712&funcid=28",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 南大東村 R8〜R2。現行サイトの「予算」カテゴリ（/life/5/21/98/）は「現在、掲載されている情報はありません。」。旧サイト（WARP 2025-09-07）の行政情報にも予算のページが無い。
+    //   施政方針（R2〜R7・WARP）の予算は「会計別予算」の表（会計名・予算額・前年比）だけ。議会だよりは No.84 の1号だけで款別の表は無い。
+    code: "473570", name: "南大東村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。施政方針（令和2〜7年度）の予算は、会計ごとの総額と前年比だけで、款ごとの額が無い。",
+    url: "https://www.vill.minamidaito.okinawa.jp/life/5/21/98/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 伊平屋村 R8・R7。予算のページ（/life/5/25/107/）に予算書・概要が無い。広報いへや4月号 p.10 の表は歳出13款に前年度列があるが、
+    //   歳入は「繰越金・繰入金」「交付金等」「国・県支出金」にまとめ、自主財源・依存財源の小計を挟む（款別でない）。
+    code: "473596", name: "伊平屋村", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["format-mismatch"],
+    reason: "予算書・予算の概要はウェブに無く、広報紙の予算の表は、歳出は款別だが、歳入が款別でなく「繰越金・繰入金」「交付金等」「国・県支出金」などにまとめられている。",
+    url: "https://www.vill.iheya.okinawa.jp/life/5/25/107/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 伊平屋村 R6〜R2。広報いへや4月号 p.8 の表は、歳入が本年度と構成比だけ（前年度列なし）、歳出は性質別だけ。
+    code: "473596", name: "伊平屋村", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "予算書・予算の概要はウェブに無く、広報紙の予算の表は、歳入に前年度の額の列が無く、歳出は性質別だけで款別の表が無い。",
+    url: "https://www.vill.iheya.okinawa.jp/life/5/25/107/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 伊是名村 R8。広報いぜな 2026年4月号（No.660）p.9「令和８年度 伊是名村の予算」は画像だけ（テキスト0字）。議会だより No.190 は総額だけ。
+    code: "473600", name: "伊是名村", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["scanned-image"],
+    reason: "予算書・予算の概要はウェブに無い。広報紙の予算の記事は画像で、機械可読な文字が入っていない。",
+    url: "https://vill.izena.okinawa.jp/kouhou/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 伊是名村 R7〜R5。広報いぜな4月号 p.9 は会計別の当初予算額、歳入6区分（村税・繰入金等・地方交付税・国県支出金・村債・譲与税等）、歳出は性質別だけ。前年比は総額だけ。
+    code: "473600", name: "伊是名村", dataset: "budget", fiscalYears: ["R7", "R6", "R5"],
+    categories: ["format-mismatch"],
+    reason: "予算書・予算の概要はウェブに無い。広報紙の予算の記事は、歳入を6つの区分にまとめ、歳出は性質別だけで、款別の額と前年度の額が無い。",
+    url: "https://vill.izena.okinawa.jp/kouhou/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 伊是名村 R4〜R2。広報いぜな4月号の「一般会計予算内訳（歳入）（歳出）」は款別・千円だが「当初予算額」の1列だけ。議会だより6月号は会計別の前年度比較（R4）か万円の円グラフ。
+    code: "473600", name: "伊是名村", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "予算書・予算の概要はウェブに無い。広報紙の款別の予算の表は当年度の額だけで、前年度の額の列が無い。",
+    url: "https://vill.izena.okinawa.jp/kouhou/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 座間味村 R8〜R2。財政情報（/sonsei/zaisei/）の子ページに予算が無く、サイトマップ550リンクに「予算」0件。Wayback の旧サイトの捕捉にも予算の資料は無い。
+    //   3月定例会の会議録（R8〜R2）に載る議案の「第１表 歳入歳出予算」は款・項の当年度の額だけ。議会だより第14号は総額と前年比だけ。
+    code: "473545", name: "座間味村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。会議録に載る予算の議案の第1表は当年度の額だけで、前年度の額の列が無い。",
+    url: "https://www.vill.zamami.okinawa.jp/sonsei/zaisei/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 渡嘉敷村 R7（reiwa7nendoippannkaikeitousyoyosann.pdf）。Canon iR-ADV で取り込んだスキャン＋OCR で、総括の数字が化ける
+    //   （教育費の前年度 200,935 が 200,985、合計が「と,724,196」）。kofu-yosansho は歳入合計の行が見つからず throw する。
+    code: "473537", name: "渡嘉敷村", dataset: "budget", fiscalYears: ["R7"],
+    categories: ["scanned-image"],
+    reason: "この年度の予算書は紙をスキャンした画像で、付いている文字の読み取り結果は数字が崩れているため使えない。",
+    url: "https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 多良間村 R8〜R6。議会だよりの一覧（/gyousei/gikai/gikaidayori/）は 2018〜2023年度までで、2024年3月以降の号が無い。
+    //   広報たらま 3〜6月号（R6〜R8）に款名は0件で、4月号の施政方針は総額と主な事業だけ。予算書・概要はサイトに無い。
+    code: "473758", name: "多良間村", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。款別の当初予算を載せていた議会だよりは、この年度の号がウェブに無い。",
+    url: "https://www.vill.tarama.okinawa.jp/gyousei/gikai/gikaidayori/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 多良間村 R5。議会だより No.61（2023年3月定例会）に款別の表が無く、審議結果は総額だけ。
+    code: "473758", name: "多良間村", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["format-mismatch"],
+    reason: "予算書・予算の概要はウェブに無く、この年度の議会だよりには当初予算の総額だけで款別の表が無い。",
+    url: "https://www.vill.tarama.okinawa.jp/gyousei/gikai/gikaidayori/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 多良間村 R2。議会だより（taramagikai-202003.pdf）は Canon iR-ADV で取り込んだ画像で文字層が無い（p.2 に R3・R4 と同じ様式の表が画像で載る）。
+    //   広報たらま 2020年4月号 p.12 の予算概要は歳入に前年度列が無く、歳出は性質別。
+    code: "473758", name: "多良間村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "款別の当初予算が載る議会だよりは紙をスキャンした画像で、機械可読な文字が入っていない。",
+    url: "https://www.vill.tarama.okinawa.jp/gyousei/gikai/gikaidayori/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 粟国村 R8・R2。財政のページ（/sonsei/214.html）は財務書類・健全化判断比率・財政状況資料集・中期財政見通しだけ。
+    //   広報あぐに（R2 4月号〜R8・84号）の4月号は施政方針で、会計別の総額と主な事業だけ。款別の表は R3 5月号 p.10 にしか無い。
+    code: "473553", name: "粟国村", dataset: "budget", fiscalYears: ["R8", "R2"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の施政方針は会計ごとの総額だけで、款別の予算の表が無い。",
+    url: "https://www.vill.aguni.okinawa.jp/sonsei/214.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 粟国村 R7・R5。議会だより第66号（R7）p.2 は円グラフで当年度だけ・万円表記。第58号（R5）p.2 は帯グラフの数値ラベルで、
+    //   歳入は「その他①（寄付金、分担金・負担金、使用料・手数料、財産収入）」「その他②」に合算されている。
+    code: "473553", name: "粟国村", dataset: "budget", fiscalYears: ["R7", "R5"],
+    categories: ["format-mismatch"],
+    reason: "予算書・予算の概要はウェブに無い。議会だよりの予算の記事はグラフで、歳入の款を「その他」にまとめており、款別の表になっていない（令和7年度は前年度の額も無い）。",
+    url: "https://www.vill.aguni.okinawa.jp/sonsei/214.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  {
+    // 粟国村 R6・R4。議会だより第62号（R6）・第54号（R4）の p.2 は R5 と同じ2年度比較の帯グラフで、歳入は「その他①／②」に合算。
+    //   どちらもテキスト0字の画像（レビューで描画して目視。第54号の令和3年の帯は収録した R3 と一致）。
+    code: "473553", name: "粟国村", dataset: "budget", fiscalYears: ["R6", "R4"],
+    categories: ["format-mismatch", "scanned-image"],
+    reason: "予算書・予算の概要はウェブに無い。議会だよりの予算の記事は画像のグラフで、歳入の款を「その他」にまとめており、款別の表になっていない。",
+    url: "https://www.vill.aguni.okinawa.jp/sonsei/214.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-239",
+  },
+  // ---- 第221巡ここまで ----
   // ---- 第189巡（2026-12-11・docs/data-sources.md §13-207） ----
   {
     // 舟形町（山形・063631）。財政のページは健全化判断比率・財政状況説明書・財政状況資料集・財務4表・地方消費税交付金の充当事業だけで、予算のページが無い。

@@ -430,6 +430,12 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "小値賀町", license: "Copyright (C)2025 ojika town. All Rights Reserved." },
   //   与那国町も著作権・利用条件・リンクの条項が無く（プライバシーポリシーは「準備中」）、フッターだけ
   { who: "与那国町", license: "Copyright © 2018 town yonaguni All Rights Reserved." },
+  // 第221巡（2026-12-23・docs/data-sources.md §13-239）。渡嘉敷村はサイトに著作権・利用条件・リンクの条項が無く、全ページ共通のフッターだけ
+  { who: "渡嘉敷村", license: "Copyright (c) 2024 Tokashiki Village. All Rights Reserved." },
+  //   多良間村も著作権・利用条件・リンクの条項が無く、フッターだけ（オープンデータの規約は BODIK の2データセットだけに及ぶ）
+  { who: "多良間村", license: "Copyrights © TARAMA Village all right reserved" },
+  //   粟国村も著作権・利用条件・リンクの条項が無く（「村ホームページについて」は広告取扱基準だけ）、フッターだけ
+  { who: "粟国村", license: "Copyright (c) 2021 Aguni Village. All Rights Reserved." },
   // 第190巡（2026-12-11・docs/data-sources.md §13-208）: 長野原町は著作権・利用条件のページがサイトに無く、フッターの帰属表示だけ
   { who: "長野原町", license: "© NAGANOHARA TOWN" },
   // 第191巡（2026-12-11・docs/data-sources.md §13-209）: 長和町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ。
