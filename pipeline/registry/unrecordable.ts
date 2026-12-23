@@ -10307,7 +10307,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
   // ==== 第212巡（2026-12-23・docs/data-sources.md §13-230）====
   {
     // 赤井川村 R7〜R2。「ことしの村のしごと」（/kurashi/soumu/post.html）の R7〜R2 は R8 と同じ様式（款別・千円・前年度予算額）だが、
-    //   紙をスキャンした画像（pdftotext が空・pdffonts 0件。R5〜R2 は DocuScan、R7 は Haru Free PDF Library の画像）。WARP の年度ページの写しにも別版は無い。
+    //   紙をスキャンした画像（pdftotext が空・pdffonts 0件。R5〜R2 は DocuScan、R7・R6 は Haru Free PDF Library の画像）。WARP の年度ページの写しにも別版は無い。
     code: "014095", name: "赤井川村", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["scanned-image"],
     reason: "当初予算の概要（ことしの村のしごと）は紙をスキャンした画像で、機械可読な文字が入っていない。",
@@ -10355,10 +10355,11 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 泊村 R8〜R2。予算書・予算の概要はサイトに無い（行政情報は財政状況資料・健全化判断比率・財務書類・監査だけ）。
     //   広報とまり4月号の「歳入」「歳出」の表（千円・款別・合計行つき）は列が「予算額・構成比・増減・前年度対比」で、前年度の額の列が無い。
     //   当年度−増減は7年度とも前年度の当初と一致する（偵察の実測）が、kofu-yosansho は増減を前年度として読む（try-parse で実測）。
-    //   「前年度＝当年度−増減」で収録するかは人の判断待ち（docs §13-230）。
+    //   「前年度＝当年度−増減」で収録するかは人の判断待ち（docs §13-230）。認めないと決まったら format-mismatch に替える。
+    //   分類は南陽 R6〜R3（前年度＝当年度総額−比較で組む改修が要る）と同じ parser-unsupported。
     code: "014036", name: "泊村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["no-material", "format-mismatch"],
-    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の表は款別・千円だが、前年度の額の列が無い（増減額だけ）。",
+    categories: ["no-material", "parser-unsupported"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の表は款別・千円だが、前年度は額の列ではなく増減額で載っており、こちらの抽出処理がその読み方に対応していない。",
     url: "https://www.vill.tomari.hokkaido.jp/machizukuri/koho/",
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-230",
   },
