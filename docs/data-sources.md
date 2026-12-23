@@ -27427,7 +27427,7 @@ ojika-yosansho-r8, ojika-yosansho-r7, ojika-yosansho-r6, ojika-yosansho-r5, uken
 
 - 渡嘉敷村: 「渡嘉敷村 財政情報 【予算】」https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html （R8〜H24 を1ページに並べる。R8〜R2 は `material/files/group/1/reiwa{N}nendoippannkaikeitousyoyosann.pdf`）。H31 もスキャン。
 - 多良間村: 議会だより https://www.vill.tarama.okinawa.jp/gyousei/gikai/gikaidayori/ （年度別ページは 2018〜2023年度。R4 は `2022%e5%b9%b4%e5%ba%a6/`、R3 は `gikaidayori_2021/`）。2024年3月以降の号は一覧に無い。R5（No.61）は総額だけ、R2（taramagikai-202003.pdf）はスキャン。⚠ 広報たらま 2020年4月号は R2 の総額を 3,626,986千円と書き、議会だよりの 3,627,168 より 182千円少ない（広報は使っていない）。
-- 粟国村: 広報あぐに https://www.vill.aguni.okinawa.jp/sonsei/koho/96.html （R2〜R8 の一覧）。款別の表は R3 5月号 p.10 だけ。R3 12月号 p.5 の「財政事情書」は予算現額・収入済額（執行）で当初ではない。
+- 粟国村: 広報あぐに https://www.vill.aguni.okinawa.jp/sonsei/koho/96.html （R2〜R8 の一覧）。款別の表は R3 5月号 p.10 だけ。R3 12月号 p.5 の「財政事情書」は予算現額・収入済額（執行）で当初ではない。議会だより https://www.vill.aguni.okinawa.jp/soshiki/gikaijimu/gikaidayori/index.html の3月議会の号の p.2 は2年度比較の帯グラフ（歳入は「その他①／②」に合算）: 第54号（R4・`material/files/group/2/20220630_54gougikaidayori.pdf`・画像）・第58号（R5・`group/1/20231106agunigikaidayori58.pdf`・テキストあり）・第62号（R6・`group/1/202408gikaidayori.pdf`・画像）。第66号（R7・`group/1/20261016_gikaidayori_66.pdf`）は当年度だけの円グラフ・万円。
 - **事業報告の候補**: 伊平屋村「令和5年度 主要施策実績・効果等説明資料」https://www.vill.iheya.okinawa.jp/soshiki/3/2628.html （attachment/825.pdf・115ページ・テキスト層あり・課ごとに事業番号つきで事業費（円）・事業効果・KPI）。ほかの年度は見つからない。粟国村の施政方針（各年4月号）には課ごとの「主な事業」（千円）が本文の箇条書きで載る。
 
 #### ライセンス・リンク（確認日 2026-12-23）
