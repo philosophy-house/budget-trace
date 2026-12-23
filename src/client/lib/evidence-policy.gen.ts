@@ -65851,6 +65851,66 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "このホームページに掲載されている文章、写真、イラストレーション等に関する著作権は喜茂別町が保有しています。ただし一部の写真の著作権などについては原著作者が所有している場合があります。私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ずまちづくり振興課まちづくり振興係にお問い合わせください。",
     "target": "page"
   },
+  "/sources/yamato-kagoshima-yosan-r7/r7_sainyuuyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r7_sainyuuyosan.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r7/r7_saisyutuyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r7_saisyutuyosann.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r6/r6_sainyuuyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r6_sainyuuyosan.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r6/r6_saisyutuyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r6_saisyutuyosann.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r5/r5_sainyuuyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r5_sainyuuyosan.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r5/r5_saisyutuyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r5_saisyutuyosann.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r4/r4_sainyuuyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r4_sainyuuyosan.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r4/r4_saisyutuyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r4_saisyutuyosann.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r2/02r2sainyuuyosanngaku.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/02r2sainyuuyosanngaku.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r2/04r2saishutuyosanngaku.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/04r2saishutuyosanngaku.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
   "/sources/kitashiobara-yosansho-r8/5591.pdf": {
     "mode": "origin",
     "href": "https://www.vill.kitashiobara.fukushima.jp/soshiki/somukikaku/4179.html",
@@ -66108,6 +66168,60 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.vill.minamiyamashiro.lg.jp/0000001978.html",
     "license": "南山城村ホームページに掲載している記事や写真、イラストなどの著作権は、南山城村およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
     "target": "page"
+  },
+  "/sources/nishiawakura-yosansho-r8/eee2abeaf6b69783841763f1ddb26fef.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nishiawakura.okayama.jp/wp/令和8年度当初予算/",
+    "license": "西粟倉村ホームページに掲載されている個々の情報（文章、写真、イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/nishiawakura-yosansho-r7/1d9a69e3bd2a62ff7fcd8103ed8fe9c4.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nishiawakura.okayama.jp/wp/令和7年度当初予算/",
+    "license": "西粟倉村ホームページに掲載されている個々の情報（文章、写真、イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/nishiawakura-yosansho-r6/9ee5473d7bdbd0eb22a45a629cf8faa6-2.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nishiawakura.okayama.jp/wp/令和6年度当初予算/",
+    "license": "西粟倉村ホームページに掲載されている個々の情報（文章、写真、イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/nishiawakura-yosansho-r5/01.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nishiawakura.okayama.jp/wp/令和5年度当初予算-2/",
+    "license": "西粟倉村ホームページに掲載されている個々の情報（文章、写真、イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/nishiawakura-yosansho-r4/9ee5473d7bdbd0eb22a45a629cf8faa6.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nishiawakura.okayama.jp/wp/令和4年度当初予算/",
+    "license": "西粟倉村ホームページに掲載されている個々の情報（文章、写真、イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/nishiawakura-yosansho-r3/9ee5473d7bdbd0eb22a45a629cf8faa61.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nishiawakura.okayama.jp/wp/令和3年度当初予算/",
+    "license": "西粟倉村ホームページに掲載されている個々の情報（文章、写真、イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kurotaki-yosansho-r8/R08_ippan_00.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/03/R08_ippan_00.pdf",
+    "license": "© 黒滝村 All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kurotaki-yosansho-r7/R07_ippan_00.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2025/03/R07_ippan_00.pdf",
+    "license": "© 黒滝村 All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kurotaki-yosansho-r6/R06_ippan_00.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2024/03/R06_ippan_00.pdf",
+    "license": "© 黒滝村 All rights reserved.",
+    "target": "file"
   },
   "/sources/tano-yosansho-r4/ippan.pdf": {
     "mode": "archive",

@@ -879,6 +879,9 @@ const MUNI_SLUGS: Record<string, string> = {
   // 第207巡（2026-12-17・§13-225）
   "013986": "kimobetsu",
   // ---- 第207巡ここまで ----
+  // 第220巡（2026-12-23・§13-238）
+  "465232": "yamato-kagoshima", // ⚠ 神奈川県大和市 142131 が "yamato"・熊本県山都町 434477 が "yamato-kumamoto"
+  // ---- 第220巡ここまで ----
   // 第208巡（2026-12-17・§13-226）
   "074021": "kitashiobara",
   "034851": "fudai",
@@ -1519,6 +1522,9 @@ const MUNI_SLUGS: Record<string, string> = {
   "033669": "nishiwaga",
   "034410": "sumita",
   // ---- 第188巡ここまで ----
+  // 第218巡（2026-12-23・docs/data-sources.md §13-236）
+  "294446": "kurotaki",
+  "336432": "nishiawakura",
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）
   "264636": "ine",
   "314030": "kofu-tottori", // ⚠ "kofu" は甲府市
