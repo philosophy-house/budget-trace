@@ -1531,6 +1531,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "263672": "minamiyamashiro",
   "393037": "tano",
   // ---- 第210巡ここまで ----
+  // 第215巡（2026-12-23・docs/data-sources.md §13-233）
+  "133621": "toshimamura", // ⚠ "toshima" は豊島区
+  "204137": "tenryu",
+  "204145": "yasuoka",
+  // ---- 第215巡ここまで ----
   // 第213巡（2026-12-23・docs/data-sources.md §13-231）
   "014702": "otoineppu",
   // ---- 第213巡ここまで ----

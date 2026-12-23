@@ -503,6 +503,11 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
   //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
   { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
+  // 第215巡（2026-12-23・docs/data-sources.md §13-233）: 利島村・天龍村はサイトに著作権・利用条件・リンクの条項が無く、全ページ共通のフッターだけ
+  { who: "利島村", license: "© Toshima mura yakuba. All Rights Reserved." },
+  { who: "天龍村", license: "Copyright (C)2002-2026 Village of Tenryu All Rights Reserved" },
+  //   泰阜村も同じ（c はラテン小文字のまま）。オープンデータの CC BY 4.0 は避難所の CSV 1件だけで予算に及ばない
+  { who: "泰阜村", license: "Copyright c Yasuoka Village." },
   // 第214巡（2026-12-23・docs/data-sources.md §13-232）: 粟島浦村はサイトに著作権・利用条件・リンクの条項もオープンデータのページも無く、フッターだけ
   { who: "粟島浦村", license: "© AWASHIMAURAMURA" },
   // 第213巡（2026-12-23・docs/data-sources.md §13-231）: 音威子府村は著作権・利用規約・免責・リンクのページが無く、全ページ共通のフッターだけ
