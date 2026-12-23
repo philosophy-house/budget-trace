@@ -551,6 +551,25 @@
       "rawSha256": "64b62d7a9e376666fb0698a8931a4f49240327bf9b851598c15216c6a640bf69"
     },
     {
+      "sourceId": "aguni-kouhou-yosan-r3",
+      "url": "https://www.vill.aguni.okinawa.jp/material/files/group/1/20210430_kouhou_5_1.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223153350/https://www.vill.aguni.okinawa.jp/material/files/group/1/20210430_kouhou_5_1.pdf",
+      "waybackTimestamp": "20261223153350",
+      "checkedAt": "2026-12-23T15:58:36.354Z",
+      "sha256Match": true,
+      "waybackBytes": 10925187,
+      "rawSha256": "3d96fd02f8465b8317ab768f7599b123fa15fe0628adac68789ed12a80177a67"
+    },
+    {
+      "sourceId": "aguni-kouhou-yosan-r3",
+      "url": "https://www.vill.aguni.okinawa.jp/soshiki/somu/soumukajyouhou/kouhouaguni/reiwa_3/178.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153356/https://www.vill.aguni.okinawa.jp/soshiki/somu/soumukajyouhou/kouhouaguni/reiwa_3/178.html",
+      "waybackTimestamp": "20261223153356",
+      "checkedAt": "2026-12-23T15:58:37.793Z"
+    },
+    {
       "sourceId": "aichi-yosan-setsumeisho-r8",
       "url": "https://www.pref.aichi.jp/soshiki/zaisei/r8-gian-kansuru.html",
       "kind": "landing",
@@ -1175,6 +1194,25 @@
       "sha256Match": true,
       "waybackBytes": 1325583,
       "rawSha256": "383a5bf7f29002f5db90f1da8aceb52e48ff71f4cd86fb496acb2541589cb17d"
+    },
+    {
+      "sourceId": "akaigawa-kotoshi-no-shigoto-r8",
+      "url": "https://www.akaigawa.com/kurashi/soumu/post.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152820/https://www.akaigawa.com/kurashi/soumu/post.html",
+      "waybackTimestamp": "20261223152820",
+      "checkedAt": "2026-12-23T15:55:45.543Z"
+    },
+    {
+      "sourceId": "akaigawa-kotoshi-no-shigoto-r8",
+      "url": "https://www.akaigawa.com/manage/wp-content/uploads/2026/04/28ad2743998dc09b316a1a48d90fccd2.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223152803/https://www.akaigawa.com/manage/wp-content/uploads/2026/04/28ad2743998dc09b316a1a48d90fccd2.pdf",
+      "waybackTimestamp": "20261223152803",
+      "checkedAt": "2026-12-23T15:55:41.538Z",
+      "sha256Match": true,
+      "waybackBytes": 1593036,
+      "rawSha256": "77ee977eba594bb9aded9360aa5e78802b7c4d47efef3ee7261d12dab1122895"
     },
     {
       "sourceId": "akaiwa-yosangaiyou-r4",
@@ -5434,6 +5472,82 @@
       "waybackUrl": "https://web.archive.org/web/20261203090452/https://www.city.awara.lg.jp/mokuteki/cityinfo/cityinfo0201/p014611.html",
       "waybackTimestamp": "20261203090452",
       "checkedAt": "2026-12-10T17:15:33.059Z"
+    },
+    {
+      "sourceId": "awashimaura-yosan-setsumei-r5",
+      "url": "https://www.vill.awashimaura.lg.jp/information/administration/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155055/https://www.vill.awashimaura.lg.jp/information/administration/",
+      "waybackTimestamp": "20261223155055",
+      "checkedAt": "2026-12-23T16:49:23.919Z"
+    },
+    {
+      "sourceId": "awashimaura-yosan-setsumei-r5",
+      "url": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2024/04/ef70ba65f5cdd33f736e0d3bf626fc94.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251211090230/https://www.vill.awashimaura.lg.jp/wp-content/uploads/2024/04/ef70ba65f5cdd33f736e0d3bf626fc94.pdf",
+      "waybackTimestamp": "20251211090230",
+      "checkedAt": "2026-12-23T16:49:21.621Z",
+      "sha256Match": true,
+      "waybackBytes": 275133,
+      "rawSha256": "225e133df08e5f3dce56ea6cb4b869a06e95fea8093ca7d32770e47ea290e350"
+    },
+    {
+      "sourceId": "awashimaura-yosansho-r6",
+      "url": "https://www.vill.awashimaura.lg.jp/information/administration/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155055/https://www.vill.awashimaura.lg.jp/information/administration/",
+      "waybackTimestamp": "20261223155055",
+      "checkedAt": "2026-12-23T16:49:20.540Z"
+    },
+    {
+      "sourceId": "awashimaura-yosansho-r6",
+      "url": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2025/04/7384a0a8e108cd526a3b3de4238370d7-1.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251211093819/https://www.vill.awashimaura.lg.jp/wp-content/uploads/2025/04/7384a0a8e108cd526a3b3de4238370d7-1.pdf",
+      "waybackTimestamp": "20251211093819",
+      "checkedAt": "2026-12-23T16:49:17.935Z",
+      "sha256Match": true,
+      "waybackBytes": 1852794,
+      "rawSha256": "c5ea8a7f9c0a2817c8c8b7a655d7331be6a5ca56a29c27d6ea29b1f55c2f629c"
+    },
+    {
+      "sourceId": "awashimaura-yosansho-r7",
+      "url": "https://www.vill.awashimaura.lg.jp/information/administration/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155055/https://www.vill.awashimaura.lg.jp/information/administration/",
+      "waybackTimestamp": "20261223155055",
+      "checkedAt": "2026-12-23T16:49:14.712Z"
+    },
+    {
+      "sourceId": "awashimaura-yosansho-r7",
+      "url": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2025/04/60e19adc6279aaabc6d1a4fe2200e1cc.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251211090043/https://www.vill.awashimaura.lg.jp/wp-content/uploads/2025/04/60e19adc6279aaabc6d1a4fe2200e1cc.pdf",
+      "waybackTimestamp": "20251211090043",
+      "checkedAt": "2026-12-23T16:49:08.141Z",
+      "sha256Match": true,
+      "waybackBytes": 975171,
+      "rawSha256": "0e00d364e95d74d24896feaf403ffbc2eaa770e04b5cc57492b6655b78e45bf3"
+    },
+    {
+      "sourceId": "awashimaura-yosansho-r8",
+      "url": "https://www.vill.awashimaura.lg.jp/information/administration/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155055/https://www.vill.awashimaura.lg.jp/information/administration/",
+      "waybackTimestamp": "20261223155055",
+      "checkedAt": "2026-12-23T16:00:05.606Z"
+    },
+    {
+      "sourceId": "awashimaura-yosansho-r8",
+      "url": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2026/03/238f2e84231ee827e9a258871fffd608.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260720041252/https://www.vill.awashimaura.lg.jp/wp-content/uploads/2026/03/238f2e84231ee827e9a258871fffd608.pdf",
+      "waybackTimestamp": "20260720041252",
+      "checkedAt": "2026-12-23T15:49:32.582Z",
+      "sha256Match": true,
+      "waybackBytes": 981419,
+      "rawSha256": "a8f7eba829f2d9442c9d45ab3c61e2a854877c037e18ac108330865f7b04413a"
     },
     {
       "sourceId": "aya-yosan-shiryou-r7",
@@ -44475,6 +44589,14 @@
       "rawSha256": "5f2ec1448d02f60ebfdd97ce553840aa14539581805fb060ade05c29b5dd1b63"
     },
     {
+      "sourceId": "kimobetsu-yosansho-r8",
+      "url": "https://www.town.kimobetsu.hokkaido.jp/detail.php?content=606",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261218010726/https://www.town.kimobetsu.hokkaido.jp/detail.php?content=606",
+      "waybackTimestamp": "20261218010726",
+      "checkedAt": "2026-12-23T15:27:24.122Z"
+    },
+    {
       "sourceId": "kimotsuki-yosansho-r8",
       "url": "https://kimotsuki-town.jp/material/files/group/5/R8iltupan.pdf",
       "kind": "file",
@@ -45466,6 +45588,25 @@
       "waybackUrl": "https://web.archive.org/web/20260420181226/https://www.city.kita.lg.jp/city-information/finance/1014484/1014485.html",
       "waybackTimestamp": "20260420181226",
       "checkedAt": "2026-09-14T06:33:19.056Z"
+    },
+    {
+      "sourceId": "kitaaiki-kanpo-yosan-r2",
+      "url": "http://www.vill.kitaaiki.nagano.jp/docs/3810.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153613/http://www.vill.kitaaiki.nagano.jp/docs/3810.html",
+      "waybackTimestamp": "20261223153613",
+      "checkedAt": "2026-12-23T15:58:54.321Z"
+    },
+    {
+      "sourceId": "kitaaiki-kanpo-yosan-r2",
+      "url": "http://www.vill.kitaaiki.nagano.jp/fs/2/9/9/8/9/_/________225_____.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250624070600/http://www.vill.kitaaiki.nagano.jp/fs/2/9/9/8/9/_/________225_____.pdf",
+      "waybackTimestamp": "20250624070600",
+      "checkedAt": "2026-12-23T15:36:03.519Z",
+      "sha256Match": true,
+      "waybackBytes": 2845298,
+      "rawSha256": "014b873fdfac163a100a8079ffe411b426f55a9cd118812121699e49e6522eb2"
     },
     {
       "sourceId": "kitaakita-yosansho-r3",
@@ -54690,6 +54831,63 @@
       "waybackUrl": "https://web.archive.org/web/20261210213134/https://www.town.kuroshio.lg.jp/pb/cont/soumu-zaisei/36",
       "waybackTimestamp": "20261210213134",
       "checkedAt": "2026-12-17T13:27:41.282Z"
+    },
+    {
+      "sourceId": "kurotaki-yosansho-r6",
+      "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2024/03/R06_ippan_00.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260316030139/https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2024/03/R06_ippan_00.pdf",
+      "waybackTimestamp": "20260316030139",
+      "checkedAt": "2026-12-23T15:43:21.600Z",
+      "sha256Match": true,
+      "waybackBytes": 681427,
+      "rawSha256": "07718fa7e79f2c8e3549047d5aaf94194fb3bcf691dc15bc0c2a6a60e0c992c3"
+    },
+    {
+      "sourceId": "kurotaki-yosansho-r6",
+      "url": "https://www.vill.kurotaki.nara.jp/gyosei/yosansyo_r06/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154352/https://www.vill.kurotaki.nara.jp/gyosei/yosansyo_r06/",
+      "waybackTimestamp": "20261223154352",
+      "checkedAt": "2026-12-23T15:59:57.978Z"
+    },
+    {
+      "sourceId": "kurotaki-yosansho-r7",
+      "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2025/03/R07_ippan_00.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250806014304/https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2025/03/R07_ippan_00.pdf",
+      "waybackTimestamp": "20250806014304",
+      "checkedAt": "2026-12-23T15:43:05.928Z",
+      "sha256Match": true,
+      "waybackBytes": 745376,
+      "rawSha256": "66b3b9c87ea28c4971f74cd7cc4ec726ac777f7a515cb8f77f3c6b2570cccb0a"
+    },
+    {
+      "sourceId": "kurotaki-yosansho-r7",
+      "url": "https://www.vill.kurotaki.nara.jp/gyosei/yosansyo_r07/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154315/https://www.vill.kurotaki.nara.jp/gyosei/yosansyo_r07/",
+      "waybackTimestamp": "20261223154315",
+      "checkedAt": "2026-12-23T15:59:56.647Z"
+    },
+    {
+      "sourceId": "kurotaki-yosansho-r8",
+      "url": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/03/R08_ippan_00.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260514041001/https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/03/R08_ippan_00.pdf",
+      "waybackTimestamp": "20260514041001",
+      "checkedAt": "2026-12-23T15:42:46.123Z",
+      "sha256Match": true,
+      "waybackBytes": 766551,
+      "rawSha256": "421a1bc1ee77ef3148827542c4d91a79b1b7c21362960a76466a0b1811e063f5"
+    },
+    {
+      "sourceId": "kurotaki-yosansho-r8",
+      "url": "https://www.vill.kurotaki.nara.jp/gyosei/yosansyo_r08/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154302/https://www.vill.kurotaki.nara.jp/gyosei/yosansyo_r08/",
+      "waybackTimestamp": "20261223154302",
+      "checkedAt": "2026-12-23T15:59:54.915Z"
     },
     {
       "sourceId": "kurume-shigikai-r8",
@@ -65470,6 +65668,29 @@
       "checkedAt": "2026-10-31T08:38:43.529Z"
     },
     {
+      "sourceId": "mitsue-yosansho-r7",
+      "url": "https://www.vill.mitsue.nara.jp/material/files/group/3/R7yosan-ippan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260211094613/https://www.vill.mitsue.nara.jp/material/files/group/3/R7yosan-ippan.pdf",
+      "waybackTimestamp": "20260211094613",
+      "checkedAt": "2026-12-23T16:49:37.526Z",
+      "sha256Match": false,
+      "waybackBytes": 5242880,
+      "waybackTruncated": true,
+      "rawSha256": "2b89a306eb790c300c2bc1caaf4bffc6c9c936f50a63c0373b47d6ddd4b9aabc"
+    },
+    {
+      "sourceId": "mitsue-yosansho-r8",
+      "url": "https://www.vill.mitsue.nara.jp/material/files/group/3/R8yosan_ippan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223155355/https://www.vill.mitsue.nara.jp/material/files/group/3/R8yosan_ippan.pdf",
+      "waybackTimestamp": "20261223155355",
+      "checkedAt": "2026-12-23T16:49:28.217Z",
+      "sha256Match": true,
+      "waybackBytes": 17045427,
+      "rawSha256": "3a1579e707a357bd97a8adab74c6591cb411987f816611f5f8102c552e1aa716"
+    },
+    {
       "sourceId": "mitsuke-yosan-gaiyo-r2",
       "url": "https://www.city.mitsuke.niigata.jp/soshiki/2/3081.html",
       "kind": "landing",
@@ -72166,6 +72387,63 @@
       "rawSha256": "c54f5efd7122ec18c423ac9ee5ffbc789e0e42d56d4b838f0c77d4bf3414955e"
     },
     {
+      "sourceId": "nakagawa-hokkaido-yosan-gaiyou-r2",
+      "url": "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc-att/R2yosannogaiyo.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251028162650/https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc-att/R2yosannogaiyo.pdf",
+      "waybackTimestamp": "20251028162650",
+      "checkedAt": "2026-12-23T15:29:31.653Z",
+      "sha256Match": true,
+      "waybackBytes": 2970947,
+      "rawSha256": "e08d9cc0b33e0fb6866081044effa7397ce795da6cf83db74c2fed20049cc2e7"
+    },
+    {
+      "sourceId": "nakagawa-hokkaido-yosan-gaiyou-r2",
+      "url": "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152856/https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+      "waybackTimestamp": "20261223152856",
+      "checkedAt": "2026-12-23T15:29:36.552Z"
+    },
+    {
+      "sourceId": "nakagawa-hokkaido-yosan-gaiyou-r5",
+      "url": "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc-att/ngt2s4000004qcw4.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20241210130915/https://town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc-att/ngt2s4000004qcw4.pdf",
+      "waybackTimestamp": "20241210130915",
+      "checkedAt": "2026-12-23T15:29:13.740Z",
+      "sha256Match": true,
+      "waybackBytes": 5344776,
+      "rawSha256": "c4b00e3952065a53cc3bb1e735dd75b1dff06479d51e8e823a8f397f4cd272f7"
+    },
+    {
+      "sourceId": "nakagawa-hokkaido-yosan-gaiyou-r5",
+      "url": "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152856/https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+      "waybackTimestamp": "20261223152856",
+      "checkedAt": "2026-12-23T15:29:16.176Z"
+    },
+    {
+      "sourceId": "nakagawa-hokkaido-yosan-gaiyou-r7",
+      "url": "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc-att/onb6dr000000034o.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251028175045/https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc-att/onb6dr000000034o.pdf",
+      "waybackTimestamp": "20251028175045",
+      "checkedAt": "2026-12-23T15:28:40.174Z",
+      "sha256Match": true,
+      "waybackBytes": 9910022,
+      "rawSha256": "6fa002868b7b437c8cd9a13684b9c4ebc538efed609f7174bf3f2812f1e01cf7"
+    },
+    {
+      "sourceId": "nakagawa-hokkaido-yosan-gaiyou-r7",
+      "url": "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152856/https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+      "waybackTimestamp": "20261223152856",
+      "checkedAt": "2026-12-23T15:55:47.972Z"
+    },
+    {
       "sourceId": "nakagawa-tochigi-yosan-gaiyou-r7",
       "url": "https://www.town.tochigi-nakagawa.lg.jp/0121/info-0000000645-0.html",
       "kind": "landing",
@@ -77671,6 +77949,120 @@
       "sha256Match": true,
       "waybackBytes": 3789875,
       "rawSha256": "60061097b43979fcbaf717a47c7836aaf88bcdd516bd6f523e13bcbc15b6d4a1"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r3",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2022/03/9ee5473d7bdbd0eb22a45a629cf8faa61.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20240425030101/https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2022/03/9ee5473d7bdbd0eb22a45a629cf8faa61.pdf",
+      "waybackTimestamp": "20240425030101",
+      "checkedAt": "2026-12-23T15:42:24.973Z",
+      "sha256Match": true,
+      "waybackBytes": 4334228,
+      "rawSha256": "46dcd5da3f05d9b9c926516d0e5396729f2f9570a5d7c4d1463ec2f614c49832"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r3",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/令和3年度当初予算/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154234/https://www.vill.nishiawakura.okayama.jp/wp/%E4%BB%A4%E5%92%8C3%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97/",
+      "waybackTimestamp": "20261223154234",
+      "checkedAt": "2026-12-23T15:59:53.701Z"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r4",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2022/03/9ee5473d7bdbd0eb22a45a629cf8faa6.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20240512212501/https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2022/03/9ee5473d7bdbd0eb22a45a629cf8faa6.pdf",
+      "waybackTimestamp": "20240512212501",
+      "checkedAt": "2026-12-23T15:41:56.515Z",
+      "sha256Match": true,
+      "waybackBytes": 4259798,
+      "rawSha256": "22881468b8adda5bc209c7393231f57e6063496da3656cb5ec94051c4ac29cd9"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r4",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/令和4年度当初予算/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154206/https://www.vill.nishiawakura.okayama.jp/wp/%E4%BB%A4%E5%92%8C4%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97/",
+      "waybackTimestamp": "20261223154206",
+      "checkedAt": "2026-12-23T15:59:50.997Z"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r5",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2023/03/01.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250824194735/https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2023/03/01.pdf",
+      "waybackTimestamp": "20250824194735",
+      "checkedAt": "2026-12-23T15:41:13.658Z",
+      "sha256Match": true,
+      "waybackBytes": 3343166,
+      "rawSha256": "c89bc62326763f300b562ed6a0c17596c8a4b98f339bc82cdba42ab4eb8437a3"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r5",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/令和5年度当初予算-2/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154123/https://www.vill.nishiawakura.okayama.jp/wp/%E4%BB%A4%E5%92%8C5%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97-2/",
+      "waybackTimestamp": "20261223154123",
+      "checkedAt": "2026-12-23T15:59:43.829Z"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r6",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2022/03/9ee5473d7bdbd0eb22a45a629cf8faa6-2.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260214131032/https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2022/03/9ee5473d7bdbd0eb22a45a629cf8faa6-2.pdf",
+      "waybackTimestamp": "20260214131032",
+      "checkedAt": "2026-12-23T15:40:50.128Z",
+      "sha256Match": true,
+      "waybackBytes": 3769158,
+      "rawSha256": "bef3f06145c68e1b4b99150e7807b43e975a010127eb70226c583c12d7b9aa8e"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r6",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/令和6年度当初予算/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154058/https://www.vill.nishiawakura.okayama.jp/wp/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97/",
+      "waybackTimestamp": "20261223154058",
+      "checkedAt": "2026-12-23T15:59:42.100Z"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r7",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2022/03/1d9a69e3bd2a62ff7fcd8103ed8fe9c4.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260330132615/https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2022/03/1d9a69e3bd2a62ff7fcd8103ed8fe9c4.pdf",
+      "waybackTimestamp": "20260330132615",
+      "checkedAt": "2026-12-23T15:40:17.927Z",
+      "sha256Match": true,
+      "waybackBytes": 3851079,
+      "rawSha256": "634b7326905afd96d3a53a9fcf8e52af7c3663d03bdc993994bff481f513c3a2"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r7",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/令和7年度当初予算/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154028/https://www.vill.nishiawakura.okayama.jp/wp/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97/",
+      "waybackTimestamp": "20261223154028",
+      "checkedAt": "2026-12-23T15:59:40.204Z"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r8",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2026/02/eee2abeaf6b69783841763f1ddb26fef.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260816220110/https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/2026/02/eee2abeaf6b69783841763f1ddb26fef.pdf",
+      "waybackTimestamp": "20260816220110",
+      "checkedAt": "2026-12-23T15:39:39.834Z",
+      "sha256Match": true,
+      "waybackBytes": 1704161,
+      "rawSha256": "91786e6c8aa703591c74bc953c7bf88971985dfe186d318c5342a9de30c29040"
+    },
+    {
+      "sourceId": "nishiawakura-yosansho-r8",
+      "url": "https://www.vill.nishiawakura.okayama.jp/wp/令和8年度当初予算/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153955/https://www.vill.nishiawakura.okayama.jp/wp/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97/",
+      "waybackTimestamp": "20261223153955",
+      "checkedAt": "2026-12-23T15:59:35.040Z"
     },
     {
       "sourceId": "nishigo-yosansho-r3",
@@ -88437,6 +88829,139 @@
       "rawSha256": "3a584c87511f52607b75ab154bfb16b35cb2cdb63f0e18e9f4a456df26cee9b0"
     },
     {
+      "sourceId": "otakimura-yosan-gaiyo-r2",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/R2_toushoyosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20241218125406/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/R2_toushoyosan.pdf",
+      "waybackTimestamp": "20241218125406",
+      "checkedAt": "2026-12-23T15:39:19.992Z",
+      "sha256Match": true,
+      "waybackBytes": 2063076,
+      "rawSha256": "cc460c53d8e3894f33030e3cb3380fd4b4a144ab936ee3aea3c4e24ea5b4fe45"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r2",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153631/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "waybackTimestamp": "20261223153631",
+      "checkedAt": "2026-12-23T15:39:21.284Z"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r3",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/R3_toushoyosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20241218132952/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/R3_toushoyosan.pdf",
+      "waybackTimestamp": "20241218132952",
+      "checkedAt": "2026-12-23T15:39:00.580Z",
+      "sha256Match": true,
+      "waybackBytes": 2559288,
+      "rawSha256": "b4fa6b5e5a597cbf6bd8934a38fae86865271dd16db85d2634dfed3ef1cb75d5"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r3",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153631/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "waybackTimestamp": "20261223153631",
+      "checkedAt": "2026-12-23T15:39:01.751Z"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r4",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/r4_toushoyosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20241218125239/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/r4_toushoyosan.pdf",
+      "waybackTimestamp": "20241218125239",
+      "checkedAt": "2026-12-23T15:38:41.094Z",
+      "sha256Match": true,
+      "waybackBytes": 2721147,
+      "rawSha256": "7a6fa64608be64f8ef27977eece2e693fa12c6dd7cbf314f03e9d4de4afcec1a"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r4",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153631/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "waybackTimestamp": "20261223153631",
+      "checkedAt": "2026-12-23T15:38:43.107Z"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r5",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/r5_toushoyosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251018041532/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/r5_toushoyosan.pdf",
+      "waybackTimestamp": "20251018041532",
+      "checkedAt": "2026-12-23T15:38:20.970Z",
+      "sha256Match": true,
+      "waybackBytes": 2906263,
+      "rawSha256": "95020293b8c3f85ea7ad80c0b8ef45101ff188bfbac767b582c5535d7e343e5c"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r5",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153631/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "waybackTimestamp": "20261223153631",
+      "checkedAt": "2026-12-23T15:38:24.899Z"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r6",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/r6_toushoyosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20241218130213/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/r6_toushoyosan.pdf",
+      "waybackTimestamp": "20241218130213",
+      "checkedAt": "2026-12-23T15:37:58.839Z",
+      "sha256Match": true,
+      "waybackBytes": 2046177,
+      "rawSha256": "cb114f0a6f18518c4e517b3c6ca41ca88e150d9a35fad131f499b306f54ecaf8"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r6",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153631/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "waybackTimestamp": "20261223153631",
+      "checkedAt": "2026-12-23T15:38:00.293Z"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r7",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/R7toushoyosangaiyou.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223153743/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/R7toushoyosangaiyou.pdf",
+      "waybackTimestamp": "20261223153743",
+      "checkedAt": "2026-12-23T15:59:31.810Z",
+      "sha256Match": true,
+      "waybackBytes": 2028633,
+      "rawSha256": "9d4025ef4859043a5c6130a9ce8929acd9e7ddd129ea8ffdf25af4eb9078f89a"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r7",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153631/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "waybackTimestamp": "20261223153631",
+      "checkedAt": "2026-12-23T15:37:44.962Z"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r8",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/R8_toushoyosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223153621/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/documents/tousyo_yosan/R8_toushoyosan.pdf",
+      "waybackTimestamp": "20261223153621",
+      "checkedAt": "2026-12-23T15:59:09.498Z",
+      "sha256Match": true,
+      "waybackBytes": 2223839,
+      "rawSha256": "8bb0230a7d86307bbaee3df04c41a504bfa412a68d57013962e1528bfd5837d3"
+    },
+    {
+      "sourceId": "otakimura-yosan-gaiyo-r8",
+      "url": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153631/https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+      "waybackTimestamp": "20261223153631",
+      "checkedAt": "2026-12-23T15:59:15.364Z"
+    },
+    {
       "sourceId": "otaru-shigikai-r8",
       "url": "https://www.city.otaru.lg.jp/docs/2020113000634/file_contents/R08-01.pdf",
       "kind": "file",
@@ -88592,6 +89117,44 @@
       "sha256Match": true,
       "waybackBytes": 21141260,
       "rawSha256": "e33cba0a528bc17b1aad0cf1276957a575b19d28efcbea9b61888c4c096706ba"
+    },
+    {
+      "sourceId": "otoineppu-ippan-yosan-r3",
+      "url": "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/R3ippankaikei-yosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20240527231026/https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/R3ippankaikei-yosan.pdf",
+      "waybackTimestamp": "20240527231026",
+      "checkedAt": "2026-12-23T15:27:49.455Z",
+      "sha256Match": true,
+      "waybackBytes": 85688,
+      "rawSha256": "ed04340abbcf4122ab3e00a61c6ec817fbc96368df60ac0e0cacfd584c5b2f29"
+    },
+    {
+      "sourceId": "otoineppu-ippan-yosan-r3",
+      "url": "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/gyouzaiseihoukoku.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152744/https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/gyouzaiseihoukoku.html",
+      "waybackTimestamp": "20261223152744",
+      "checkedAt": "2026-12-23T15:27:51.247Z"
+    },
+    {
+      "sourceId": "otoineppu-ippan-yosan-r7",
+      "url": "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/R7ippannkaikeisaisyutusaisyutu-yosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260305002227/https://www.vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/R7ippannkaikeisaisyutusaisyutu-yosan.pdf",
+      "waybackTimestamp": "20260305002227",
+      "checkedAt": "2026-12-23T15:27:31.955Z",
+      "sha256Match": true,
+      "waybackBytes": 126536,
+      "rawSha256": "e5bcd92e66d14f1cb24c4a8a72ddb4e8511c451c1874eaec91a730f45b8a0276"
+    },
+    {
+      "sourceId": "otoineppu-ippan-yosan-r7",
+      "url": "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/gyouzaiseihoukoku.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152744/https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/gyouzaiseihoukoku.html",
+      "waybackTimestamp": "20261223152744",
+      "checkedAt": "2026-12-23T15:55:27.643Z"
     },
     {
       "sourceId": "otsu-shigikai-r8",
@@ -108278,6 +108841,101 @@
       "checkedAt": "2026-12-17T17:35:05.073Z"
     },
     {
+      "sourceId": "shirakawa-mura-yosangaiyou-r2",
+      "url": "https://www.vill.shirakawa.lg.jp/1393.htm",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155308/https://www.vill.shirakawa.lg.jp/1393.htm",
+      "waybackTimestamp": "20261223155308",
+      "checkedAt": "2026-12-23T15:53:45.529Z"
+    },
+    {
+      "sourceId": "shirakawa-mura-yosangaiyou-r2",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/1393/r2tousyogaiyou.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260613155835/https://www.vill.shirakawa.lg.jp/secure/1393/r2tousyogaiyou.pdf",
+      "waybackTimestamp": "20260613155835",
+      "checkedAt": "2026-12-23T15:53:44.261Z",
+      "sha256Match": true,
+      "waybackBytes": 266091,
+      "rawSha256": "b549a88a559772966e88a2d448d737fcee7629710dd4c95e4488dae8233eec05"
+    },
+    {
+      "sourceId": "shirakawa-mura-yosangaiyou-r3",
+      "url": "https://www.vill.shirakawa.lg.jp/1393.htm",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155308/https://www.vill.shirakawa.lg.jp/1393.htm",
+      "waybackTimestamp": "20261223155308",
+      "checkedAt": "2026-12-23T15:53:34.390Z"
+    },
+    {
+      "sourceId": "shirakawa-mura-yosangaiyou-r3",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/1393/r3tousyogaiyou.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260613151139/https://www.vill.shirakawa.lg.jp/secure/1393/r3tousyogaiyou.pdf",
+      "waybackTimestamp": "20260613151139",
+      "checkedAt": "2026-12-23T15:53:31.275Z",
+      "sha256Match": true,
+      "waybackBytes": 264292,
+      "rawSha256": "f8bd75269fb20bd963b8f468d49b38332983aee1e9bc003ca1a64b8967716b47"
+    },
+    {
+      "sourceId": "shirakawa-mura-yosangaiyou-r4",
+      "url": "https://www.vill.shirakawa.lg.jp/1393.htm",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155308/https://www.vill.shirakawa.lg.jp/1393.htm",
+      "waybackTimestamp": "20261223155308",
+      "checkedAt": "2026-12-23T15:53:24.115Z"
+    },
+    {
+      "sourceId": "shirakawa-mura-yosangaiyou-r4",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/1393/yosan04-01.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260613153832/https://www.vill.shirakawa.lg.jp/secure/1393/yosan04-01.pdf",
+      "waybackTimestamp": "20260613153832",
+      "checkedAt": "2026-12-23T15:53:22.772Z",
+      "sha256Match": true,
+      "waybackBytes": 245817,
+      "rawSha256": "2b0e0aa56022fb1879e6b100d158f9de0393e30997d48a3f446a884b26f0d6b4"
+    },
+    {
+      "sourceId": "shirakawa-mura-yosangaiyou-r5",
+      "url": "https://www.vill.shirakawa.lg.jp/1393.htm",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155308/https://www.vill.shirakawa.lg.jp/1393.htm",
+      "waybackTimestamp": "20261223155308",
+      "checkedAt": "2026-12-23T15:53:12.857Z"
+    },
+    {
+      "sourceId": "shirakawa-mura-yosangaiyou-r5",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/1393/20231393-1.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260613155301/https://www.vill.shirakawa.lg.jp/secure/1393/20231393-1.pdf",
+      "waybackTimestamp": "20260613155301",
+      "checkedAt": "2026-12-23T15:53:11.678Z",
+      "sha256Match": true,
+      "waybackBytes": 240052,
+      "rawSha256": "cde0fee02793058a65655048812098f69289ed132b01063a6ee6e569c8903a34"
+    },
+    {
+      "sourceId": "shirakawa-mura-yosangaiyou-r6",
+      "url": "https://www.vill.shirakawa.lg.jp/1393.htm",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155308/https://www.vill.shirakawa.lg.jp/1393.htm",
+      "waybackTimestamp": "20261223155308",
+      "checkedAt": "2026-12-23T16:00:14.098Z"
+    },
+    {
+      "sourceId": "shirakawa-mura-yosangaiyou-r6",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/1393/R6yosangaiyou.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260613160508/https://www.vill.shirakawa.lg.jp/secure/1393/R6yosangaiyou.pdf",
+      "waybackTimestamp": "20260613160508",
+      "checkedAt": "2026-12-23T15:52:57.331Z",
+      "sha256Match": true,
+      "waybackBytes": 490484,
+      "rawSha256": "3e85816ac62a49310cc87ad74b2442a3d1256a793d94f6ddec8dd51e66784c32"
+    },
+    {
       "sourceId": "shirako-yosansho-r4",
       "url": "https://www.town.shirako.lg.jp/0000000788.html",
       "kind": "landing",
@@ -119150,6 +119808,44 @@
       "rawSha256": "12f6f945c52c24333f1b75d33bd6a6d8318dc65ad2ff5d8d1537838b7dd08da2"
     },
     {
+      "sourceId": "tarama-gikaidayori-r3",
+      "url": "https://www.vill.tarama.okinawa.jp/common/uploads/3f7ad2a68d082160f755dbdd739205b9.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223153218/https://www.vill.tarama.okinawa.jp/common/uploads/3f7ad2a68d082160f755dbdd739205b9.pdf",
+      "waybackTimestamp": "20261223153218",
+      "checkedAt": "2026-12-23T15:57:53.799Z",
+      "sha256Match": true,
+      "waybackBytes": 2882602,
+      "rawSha256": "7ddc52b04fc83f049d8caa048845745acd3eb2c14b5fcfc07fd88d547a2ed2bb"
+    },
+    {
+      "sourceId": "tarama-gikaidayori-r3",
+      "url": "https://www.vill.tarama.okinawa.jp/gyousei/gikai/gikaidayori/gikaidayori_2021/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153230/https://www.vill.tarama.okinawa.jp/gyousei/gikai/gikaidayori/gikaidayori_2021/",
+      "waybackTimestamp": "20261223153230",
+      "checkedAt": "2026-12-23T15:57:54.899Z"
+    },
+    {
+      "sourceId": "tarama-gikaidayori-r4",
+      "url": "https://www.vill.tarama.okinawa.jp/common/uploads/9e068dc8292dc2a0efe1cdf36f660fba.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223153205/https://www.vill.tarama.okinawa.jp/common/uploads/9e068dc8292dc2a0efe1cdf36f660fba.pdf",
+      "waybackTimestamp": "20261223153205",
+      "checkedAt": "2026-12-23T15:57:34.367Z",
+      "sha256Match": true,
+      "waybackBytes": 8495513,
+      "rawSha256": "25396eb7dccc52bce254f4cad1d6522f83015828b79539ac6f4cba7231dcf39c"
+    },
+    {
+      "sourceId": "tarama-gikaidayori-r4",
+      "url": "https://www.vill.tarama.okinawa.jp/gyousei/gikai/gikaidayori/2022%e5%b9%b4%e5%ba%a6/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153210/https://www.vill.tarama.okinawa.jp/gyousei/gikai/gikaidayori/2022%E5%B9%B4%E5%BA%A6/",
+      "waybackTimestamp": "20261223153210",
+      "checkedAt": "2026-12-23T15:57:40.080Z"
+    },
+    {
       "sourceId": "tarui-yosansho-r4",
       "url": "https://www.town.tarui.lg.jp/page/1897.html",
       "kind": "landing",
@@ -120209,6 +120905,25 @@
       "sha256Match": true,
       "waybackBytes": 1907988,
       "rawSha256": "78f8d1bfecbb4dd346be56d143d75fb597427ed8ae1f64e4ce067022a3b06215"
+    },
+    {
+      "sourceId": "tenryu-yosan-gaiyou-r4",
+      "url": "https://www.vill-tenryu.jp/administrative/government_info/pubdocument/soumu_info/info-zaimu-file/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154705/https://www.vill-tenryu.jp/administrative/government_info/pubdocument/soumu_info/info-zaimu-file/",
+      "waybackTimestamp": "20261223154705",
+      "checkedAt": "2026-12-23T16:00:01.990Z"
+    },
+    {
+      "sourceId": "tenryu-yosan-gaiyou-r4",
+      "url": "https://www.vill-tenryu.jp/wp-content/uploads/2026/02/r4_yosangaiyou.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260417145030/https://www.vill-tenryu.jp/wp-content/uploads/2026/02/r4_yosangaiyou.pdf",
+      "waybackTimestamp": "20260417145030",
+      "checkedAt": "2026-12-23T15:46:55.648Z",
+      "sha256Match": true,
+      "waybackBytes": 604266,
+      "rawSha256": "60d2547217e12a46812d6c4c69bf0430468bfbcf7e4282682634fdfb32969fe4"
     },
     {
       "sourceId": "teshikaga-yosan-setsumeisho-r8",
@@ -121950,6 +122665,120 @@
       "waybackUrl": "https://web.archive.org/web/20261026034527/https://www.city.tokamachi.lg.jp/soshiki/somubu/zaiseika/3/gyomu/10908.html",
       "waybackTimestamp": "20261026034527",
       "checkedAt": "2026-10-26T03:45:55.300Z"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r2",
+      "url": "https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152958/https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "waybackTimestamp": "20261223152958",
+      "checkedAt": "2026-12-23T15:31:49.291Z"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r2",
+      "url": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa2nendoippannkaikeitousyoyosann.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223153147/https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa2nendoippannkaikeitousyoyosann.pdf",
+      "waybackTimestamp": "20261223153147",
+      "checkedAt": "2026-12-23T15:56:55.776Z",
+      "sha256Match": true,
+      "waybackBytes": 1019384,
+      "rawSha256": "797e396cd26c88460d5c1168a31c7cd9ff9f715b61233c0a9267d0e0f0d46806"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r3",
+      "url": "https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152958/https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "waybackTimestamp": "20261223152958",
+      "checkedAt": "2026-12-23T15:31:37.841Z"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r3",
+      "url": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa3nendoippannkaikeitousyoyosann.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223153148/https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa3nendoippannkaikeitousyoyosann.pdf",
+      "waybackTimestamp": "20261223153148",
+      "checkedAt": "2026-12-23T15:56:43.811Z",
+      "sha256Match": true,
+      "waybackBytes": 1140075,
+      "rawSha256": "98fceaf60dd2428bdc3678ac0efe0b58fff5f4a2b31e68aa88e5c46759e72ada"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r4",
+      "url": "https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152958/https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "waybackTimestamp": "20261223152958",
+      "checkedAt": "2026-12-23T15:30:25.984Z"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r4",
+      "url": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa4nendoippannkaikeitousyoyosann.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223153052/https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa4nendoippannkaikeitousyoyosann.pdf",
+      "waybackTimestamp": "20261223153052",
+      "checkedAt": "2026-12-23T15:56:31.125Z",
+      "sha256Match": true,
+      "waybackBytes": 1194139,
+      "rawSha256": "c03827cb6916e10afc5faee5498e97771ecdfb10ccd0e323460523b8a5993aeb"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r5",
+      "url": "https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152958/https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "waybackTimestamp": "20261223152958",
+      "checkedAt": "2026-12-23T15:30:15.329Z"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r5",
+      "url": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa5nendoippannkaikeitousyoyosann.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223153014/https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa5nendoippannkaikeitousyoyosann.pdf",
+      "waybackTimestamp": "20261223153014",
+      "checkedAt": "2026-12-23T15:56:22.251Z",
+      "sha256Match": true,
+      "waybackBytes": 1691312,
+      "rawSha256": "aa5ab09cecb8b8503e31505d01adb4bbfc16426c72b9db72de7f467201df653d"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r6",
+      "url": "https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152958/https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "waybackTimestamp": "20261223152958",
+      "checkedAt": "2026-12-23T15:30:07.871Z"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r6",
+      "url": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa6nendoippannkaikeitousyoyosann.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223153020/https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa6nendoippannkaikeitousyoyosann.pdf",
+      "waybackTimestamp": "20261223153020",
+      "checkedAt": "2026-12-23T15:56:14.010Z",
+      "sha256Match": true,
+      "waybackBytes": 1062582,
+      "rawSha256": "a4fc5b8d68738f89f81fad1692014a2c237933144205385c5fd1eb04a24baeef"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r8",
+      "url": "https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223152958/https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+      "waybackTimestamp": "20261223152958",
+      "checkedAt": "2026-12-23T15:56:06.012Z"
+    },
+    {
+      "sourceId": "tokashiki-yosansho-r8",
+      "url": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa8nendoippannkaikeitousyoyosann.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261223152945/https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa8nendoippannkaikeitousyoyosann.pdf",
+      "waybackTimestamp": "20261223152945",
+      "checkedAt": "2026-12-23T15:56:00.967Z",
+      "sha256Match": true,
+      "waybackBytes": 1364431,
+      "rawSha256": "7fabc9a4a7e0ba5cb7cd57d2d1f8da3071a8bbc096c367b0ab49b555bec67a46"
     },
     {
       "sourceId": "toki-yosansho-r6",
@@ -124291,6 +125120,69 @@
       "rawSha256": "3bd7b32656021f795361f8174ff0b380c3174330f234b37e28627bd1ae803e82"
     },
     {
+      "sourceId": "toshimamura-yosansho-r4",
+      "url": "https://www.toshimamura.org/about/assembly.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154430/https://www.toshimamura.org/about/assembly.html",
+      "waybackTimestamp": "20261223154430",
+      "checkedAt": "2026-12-23T16:49:03.369Z"
+    },
+    {
+      "sourceId": "toshimamura-yosansho-r5",
+      "url": "https://www.toshimamura.org/about/assembly.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154430/https://www.toshimamura.org/about/assembly.html",
+      "waybackTimestamp": "20261223154430",
+      "checkedAt": "2026-12-23T16:49:00.955Z"
+    },
+    {
+      "sourceId": "toshimamura-yosansho-r6",
+      "url": "https://www.toshimamura.org/about/assembly.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154430/https://www.toshimamura.org/about/assembly.html",
+      "waybackTimestamp": "20261223154430",
+      "checkedAt": "2026-12-23T16:48:58.923Z"
+    },
+    {
+      "sourceId": "toshimamura-yosansho-r7",
+      "url": "https://www.toshimamura.org/about/assembly.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154430/https://www.toshimamura.org/about/assembly.html",
+      "waybackTimestamp": "20261223154430",
+      "checkedAt": "2026-12-23T15:46:38.775Z"
+    },
+    {
+      "sourceId": "toshimamura-yosansho-r7",
+      "url": "https://www.toshimamura.org/fs/2/7/1/2/4/8/_/__1___.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260313070910/https://toshimamura.org/fs/2/7/1/2/4/8/_/__1___.pdf",
+      "waybackTimestamp": "20260313070910",
+      "checkedAt": "2026-12-23T15:46:33.937Z",
+      "sha256Match": true,
+      "waybackBytes": 26722632,
+      "rawSha256": "36eb19471ca72f080ffd27bbab8838d2594378245b982cbd79e0471dcde5fd1c"
+    },
+    {
+      "sourceId": "toshimamura-yosansho-r8",
+      "url": "https://www.toshimamura.org/about/assembly.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154430/https://www.toshimamura.org/about/assembly.html",
+      "waybackTimestamp": "20261223154430",
+      "checkedAt": "2026-12-23T16:00:00.065Z"
+    },
+    {
+      "sourceId": "toshimamura-yosansho-r8",
+      "url": "https://www.toshimamura.org/fs/3/4/2/2/9/7/_/__1_____HP____.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260607013947/https://www.toshimamura.org/fs/3/4/2/2/9/7/_/__1_____HP____.pdf",
+      "waybackTimestamp": "20260607013947",
+      "checkedAt": "2026-12-23T15:44:19.121Z",
+      "sha256Match": false,
+      "waybackBytes": 5242880,
+      "rawSha256": "546c3750cecb2c75f00c2fc49352c4aefee0dd5e17e3300c49e16395deef639a",
+      "waybackTruncated": true
+    },
+    {
       "sourceId": "tosu-shigikai-r8",
       "url": "https://www.city.tosu.lg.jp/site/assembly/1383.html",
       "kind": "landing",
@@ -125197,6 +126089,139 @@
       "waybackUrl": "https://web.archive.org/web/20261001173311/https://www.city.toyonaka.osaka.jp/shigikai/shigikaioshirase/giketsu_kekka/2026/reiwa8nenn3_giketu.html",
       "waybackTimestamp": "20261001173311",
       "checkedAt": "2026-10-02T12:08:24.281Z"
+    },
+    {
+      "sourceId": "toyone-yosansho-r2",
+      "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/55d4cbd97d5b98a57ff9c5cca2259aa6.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260421073655/https://www.vill.toyone.aichi.jp/material/files/group/2/55d4cbd97d5b98a57ff9c5cca2259aa6.pdf",
+      "waybackTimestamp": "20260421073655",
+      "checkedAt": "2026-12-23T15:52:33.662Z",
+      "sha256Match": true,
+      "waybackBytes": 1727326,
+      "rawSha256": "4aefbd8da5be3cae4ff867ad18ae6253756999d13288f6cdd63bad1fef0c9237"
+    },
+    {
+      "sourceId": "toyone-yosansho-r2",
+      "url": "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155105/https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "waybackTimestamp": "20261223155105",
+      "checkedAt": "2026-12-23T15:52:40.991Z"
+    },
+    {
+      "sourceId": "toyone-yosansho-r3",
+      "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/eaf33f836ef14a9ada3e3192adc989e6.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260421075438/https://www.vill.toyone.aichi.jp/material/files/group/2/eaf33f836ef14a9ada3e3192adc989e6.pdf",
+      "waybackTimestamp": "20260421075438",
+      "checkedAt": "2026-12-23T15:52:15.447Z",
+      "sha256Match": true,
+      "waybackBytes": 4265997,
+      "rawSha256": "b607e447d59eaffeac73be2e8c07abe9ba388c0541b692afc6147e50ad6539a3"
+    },
+    {
+      "sourceId": "toyone-yosansho-r3",
+      "url": "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155105/https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "waybackTimestamp": "20261223155105",
+      "checkedAt": "2026-12-23T15:52:19.511Z"
+    },
+    {
+      "sourceId": "toyone-yosansho-r4",
+      "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/6eecc15e8edc5566a99e6f1766b9c432.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260421063823/https://www.vill.toyone.aichi.jp/material/files/group/2/6eecc15e8edc5566a99e6f1766b9c432.pdf",
+      "waybackTimestamp": "20260421063823",
+      "checkedAt": "2026-12-23T15:51:52.565Z",
+      "sha256Match": true,
+      "waybackBytes": 1740154,
+      "rawSha256": "c6ed3b4bee47f160e6a786d93c20848ab7ffb177588a03b3894a05fc2b3940f7"
+    },
+    {
+      "sourceId": "toyone-yosansho-r4",
+      "url": "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155105/https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "waybackTimestamp": "20261223155105",
+      "checkedAt": "2026-12-23T15:51:56.871Z"
+    },
+    {
+      "sourceId": "toyone-yosansho-r5",
+      "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/r5yosan_toyone.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260421073115/https://www.vill.toyone.aichi.jp/material/files/group/2/r5yosan_toyone.pdf",
+      "waybackTimestamp": "20260421073115",
+      "checkedAt": "2026-12-23T15:51:37.233Z",
+      "sha256Match": true,
+      "waybackBytes": 2772123,
+      "rawSha256": "1523718df9f176e90e54af37304b7d01cffcea6c059970649a6cc37c4dd44ea4"
+    },
+    {
+      "sourceId": "toyone-yosansho-r5",
+      "url": "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155105/https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "waybackTimestamp": "20261223155105",
+      "checkedAt": "2026-12-23T15:51:39.488Z"
+    },
+    {
+      "sourceId": "toyone-yosansho-r6",
+      "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/r6yosan_toyone.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260421064247/https://www.vill.toyone.aichi.jp/material/files/group/2/r6yosan_toyone.pdf",
+      "waybackTimestamp": "20260421064247",
+      "checkedAt": "2026-12-23T15:51:15.758Z",
+      "sha256Match": true,
+      "waybackBytes": 2744220,
+      "rawSha256": "670a260dd5b548d1ff2716efcdd92e9a99760d71bf9c6d26933f8b2a51b1cf08"
+    },
+    {
+      "sourceId": "toyone-yosansho-r6",
+      "url": "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155105/https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "waybackTimestamp": "20261223155105",
+      "checkedAt": "2026-12-23T15:51:16.823Z"
+    },
+    {
+      "sourceId": "toyone-yosansho-r7",
+      "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/r7yosan_toyone.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260421073915/https://www.vill.toyone.aichi.jp/material/files/group/2/r7yosan_toyone.pdf",
+      "waybackTimestamp": "20260421073915",
+      "checkedAt": "2026-12-23T15:50:52.905Z",
+      "sha256Match": true,
+      "waybackBytes": 3251578,
+      "rawSha256": "1c94f8fece3039ffaeccb175f5685456e03c52c7f2622c902648a82bbf989cfe"
+    },
+    {
+      "sourceId": "toyone-yosansho-r7",
+      "url": "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155105/https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html",
+      "waybackTimestamp": "20261223155105",
+      "checkedAt": "2026-12-23T16:00:10.704Z"
+    },
+    {
+      "sourceId": "toyone-yosansho-r8",
+      "url": "https://www.vill.toyone.aichi.jp/gyosei/gyozaisei/1037.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223155042/https://www.vill.toyone.aichi.jp/gyosei/gyozaisei/1037.html",
+      "waybackTimestamp": "20261223155042",
+      "checkedAt": "2026-12-23T16:00:07.253Z"
+    },
+    {
+      "sourceId": "toyone-yosansho-r8",
+      "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/r8yosan_toyone.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260421065055/https://www.vill.toyone.aichi.jp/material/files/group/2/r8yosan_toyone.pdf",
+      "waybackTimestamp": "20260421065055",
+      "checkedAt": "2026-12-23T15:50:24.284Z",
+      "sha256Match": true,
+      "waybackBytes": 1256582,
+      "rawSha256": "03718ccdd2df565ffad30690d55e2ec3f4e7498ebb5814ba5a1301ba646e4c15"
     },
     {
       "sourceId": "toyooka-nagano-gaiyou-r2",
@@ -132244,6 +133269,156 @@
       "checkedAt": "2026-09-12T02:38:36.483Z"
     },
     {
+      "sourceId": "yamato-kagoshima-yosan-r2",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/02r2sainyuuyosanngaku.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20220707093917/http://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/02r2sainyuuyosanngaku.pdf",
+      "waybackTimestamp": "20220707093917",
+      "checkedAt": "2026-12-23T15:35:25.163Z",
+      "sha256Match": true,
+      "waybackBytes": 67751,
+      "rawSha256": "8c5d79fae45e3155f4a8d63df7731d2f555cf6c90aef50beaa413e1f0e50757d"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r2",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/04r2saishutuyosanngaku.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250904080734/http://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/04r2saishutuyosanngaku.pdf",
+      "waybackTimestamp": "20250904080734",
+      "checkedAt": "2026-12-23T15:35:35.467Z",
+      "sha256Match": true,
+      "waybackBytes": 58267,
+      "rawSha256": "a9125313420b88b1a0c0140db66df4220ea9938ee67751dff840fe1f23fd5d11"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r2",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r2sainyuuyosanngaku.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153546/https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r2sainyuuyosanngaku.html",
+      "waybackTimestamp": "20261223153546",
+      "checkedAt": "2026-12-23T15:58:51.558Z"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r4",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r4_sainyuuyosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250904080319/http://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r4_sainyuuyosan.pdf",
+      "waybackTimestamp": "20250904080319",
+      "checkedAt": "2026-12-23T15:35:05.062Z",
+      "sha256Match": true,
+      "waybackBytes": 81018,
+      "rawSha256": "e6057e680d4fad30934e09d9d26e9e3300f126b2075ecb955e955dbfe003376b"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r4",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r4_saisyutuyosann.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250904092742/http://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r4_saisyutuyosann.pdf",
+      "waybackTimestamp": "20250904092742",
+      "checkedAt": "2026-12-23T15:35:12.767Z",
+      "sha256Match": true,
+      "waybackBytes": 75318,
+      "rawSha256": "cc277379b483f87fa94ba27363f78dc936a930750aecee5ec08f6ebc0310bc10"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r4",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r4sainyuuyosanngaku.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153521/https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r4sainyuuyosanngaku.html",
+      "waybackTimestamp": "20261223153521",
+      "checkedAt": "2026-12-23T15:58:50.083Z"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r5",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r5_sainyuuyosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250904094332/http://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r5_sainyuuyosan.pdf",
+      "waybackTimestamp": "20250904094332",
+      "checkedAt": "2026-12-23T15:34:44.899Z",
+      "sha256Match": true,
+      "waybackBytes": 80999,
+      "rawSha256": "b6d0a691c146441c2bb5c6557d96c03887dce5fffe7b3cdc7ed1f3528b7be567"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r5",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r5_saisyutuyosann.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20251119105408/https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r5_saisyutuyosann.pdf",
+      "waybackTimestamp": "20251119105408",
+      "checkedAt": "2026-12-23T15:34:52.472Z",
+      "sha256Match": true,
+      "waybackBytes": 75321,
+      "rawSha256": "c9f1636666b76bce97808b659b94882cb173e32ac62a773e2c63f1302e427e4f"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r5",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r5sainyuuyosanngaku.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153501/https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r5sainyuuyosanngaku.html",
+      "waybackTimestamp": "20261223153501",
+      "checkedAt": "2026-12-23T15:58:47.411Z"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r6",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r6_sainyuuyosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250904102657/http://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r6_sainyuuyosan.pdf",
+      "waybackTimestamp": "20250904102657",
+      "checkedAt": "2026-12-23T15:34:25.301Z",
+      "sha256Match": true,
+      "waybackBytes": 81039,
+      "rawSha256": "196b99aaaf4f3fd07a4436cb0d6112833ee07d3c39d993623b5726600e971950"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r6",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r6_saisyutuyosann.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250904125949/http://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r6_saisyutuyosann.pdf",
+      "waybackTimestamp": "20250904125949",
+      "checkedAt": "2026-12-23T15:34:30.726Z",
+      "sha256Match": true,
+      "waybackBytes": 75370,
+      "rawSha256": "93403d1c895b73cdebf07ca4c85cf41fcc6304c15d2a4bbaee946663211a34c8"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r6",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r6sainyuuyosanngaku.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153439/https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r6sainyuuyosanngaku.html",
+      "waybackTimestamp": "20261223153439",
+      "checkedAt": "2026-12-23T15:58:44.019Z"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r7",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r7_sainyuuyosan.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250904090556/http://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r7_sainyuuyosan.pdf",
+      "waybackTimestamp": "20250904090556",
+      "checkedAt": "2026-12-23T15:34:03.329Z",
+      "sha256Match": true,
+      "waybackBytes": 80969,
+      "rawSha256": "56c036241070c0ac2f9489a25def37e59c2b233a2ed28844958ed71d764722ba"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r7",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r7_saisyutuyosann.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250904084228/http://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r7_saisyutuyosann.pdf",
+      "waybackTimestamp": "20250904084228",
+      "checkedAt": "2026-12-23T15:34:09.825Z",
+      "sha256Match": true,
+      "waybackBytes": 74655,
+      "rawSha256": "898eac4c24f4b0aa5fe76cbe4c28c9ceff9b74ed3239bfed38dbf7240538d654"
+    },
+    {
+      "sourceId": "yamato-kagoshima-yosan-r7",
+      "url": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r7sainyuuyosanngaku.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223153418/https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r7sainyuuyosanngaku.html",
+      "waybackTimestamp": "20261223153418",
+      "checkedAt": "2026-12-23T15:58:40.573Z"
+    },
+    {
       "sourceId": "yamato-kumamoto-yosansho-r2",
       "url": "https://www.town.kumamoto-yamato.lg.jp/kiji0034673/3_4673_2624_up_x7rmqhrc.pdf",
       "kind": "file",
@@ -133094,6 +134269,101 @@
       "sha256Match": true,
       "waybackBytes": 1391662,
       "rawSha256": "51f5273ee95393797e853b3e3532273de5b54e350fdf221ca853f765057065d2"
+    },
+    {
+      "sourceId": "yasuoka-yosan-gaiyou-r4",
+      "url": "https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154839/https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+      "waybackTimestamp": "20261223154839",
+      "checkedAt": "2026-12-23T15:49:21.168Z"
+    },
+    {
+      "sourceId": "yasuoka-yosan-gaiyou-r4",
+      "url": "https://www.vill.yasuoka.nagano.jp/fs/1/4/9/7/9/4/_/R4%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260615103941/https://www.vill.yasuoka.nagano.jp/fs/1/4/9/7/9/4/_/R4%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97.pdf",
+      "waybackTimestamp": "20260615103941",
+      "checkedAt": "2026-12-23T15:49:14.679Z",
+      "sha256Match": true,
+      "waybackBytes": 316897,
+      "rawSha256": "522cfbf7b3ba3630f66b32d3544557e7589daf6614870eee1acc712f08432a1a"
+    },
+    {
+      "sourceId": "yasuoka-yosan-gaiyou-r5",
+      "url": "https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154839/https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+      "waybackTimestamp": "20261223154839",
+      "checkedAt": "2026-12-23T15:48:59.166Z"
+    },
+    {
+      "sourceId": "yasuoka-yosan-gaiyou-r5",
+      "url": "https://www.vill.yasuoka.nagano.jp/fs/1/4/9/8/3/3/_/%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260615111937/https://www.vill.yasuoka.nagano.jp/fs/1/4/9/8/3/3/_/%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+      "waybackTimestamp": "20260615111937",
+      "checkedAt": "2026-12-23T15:48:52.153Z",
+      "sha256Match": true,
+      "waybackBytes": 302573,
+      "rawSha256": "2f3d8735bce08e5dc62bde4d4dbdbe6e5f00bbe4972c60d9b5f756977d99a961"
+    },
+    {
+      "sourceId": "yasuoka-yosan-gaiyou-r6",
+      "url": "https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154839/https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+      "waybackTimestamp": "20261223154839",
+      "checkedAt": "2026-12-23T15:48:42.696Z"
+    },
+    {
+      "sourceId": "yasuoka-yosan-gaiyou-r6",
+      "url": "https://www.vill.yasuoka.nagano.jp/fs/1/6/6/1/2/3/_/%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260615105129/https://www.vill.yasuoka.nagano.jp/fs/1/6/6/1/2/3/_/%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+      "waybackTimestamp": "20260615105129",
+      "checkedAt": "2026-12-23T15:48:41.092Z",
+      "sha256Match": true,
+      "waybackBytes": 351375,
+      "rawSha256": "f69fbc333889f930d3657ab63a5c20f78d9886011643172cd1188f92864c4661"
+    },
+    {
+      "sourceId": "yasuoka-yosansho-r7",
+      "url": "https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154839/https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+      "waybackTimestamp": "20261223154839",
+      "checkedAt": "2026-12-23T16:49:06.736Z"
+    },
+    {
+      "sourceId": "yasuoka-yosansho-r7",
+      "url": "https://www.vill.yasuoka.nagano.jp/fs/1/8/5/5/2/2/_/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250814112716/https://www.vill.yasuoka.nagano.jp/fs/1/8/5/5/2/2/_/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
+      "waybackTimestamp": "20250814112716",
+      "checkedAt": "2026-12-23T16:49:05.282Z",
+      "sha256Match": true,
+      "waybackBytes": 10098362,
+      "rawSha256": "f5dd35e34e5b5301d29449efaf6ab3078c6a650d42f1fe80082fc7ff5efd36fb"
+    },
+    {
+      "sourceId": "yasuoka-yosansho-r8",
+      "url": "https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261223154839/https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+      "waybackTimestamp": "20261223154839",
+      "checkedAt": "2026-12-23T16:00:04.325Z"
+    },
+    {
+      "sourceId": "yasuoka-yosansho-r8",
+      "url": "https://www.vill.yasuoka.nagano.jp/fs/2/0/7/4/6/0/_/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8%EF%BC%88%E5%BD%93%E5%88%9D%EF%BC%89.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260615113752/https://www.vill.yasuoka.nagano.jp/fs/2/0/7/4/6/0/_/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8%EF%BC%88%E5%BD%93%E5%88%9D%EF%BC%89.pdf",
+      "waybackTimestamp": "20260615113752",
+      "checkedAt": "2026-12-23T15:47:16.809Z",
+      "sha256Match": true,
+      "waybackBytes": 1094218,
+      "rawSha256": "b00dca945d78b8727e63cd7a4aebd9e5da04e0e6cfef2c346578d13d243a7bd4"
     },
     {
       "sourceId": "yatomi-yosan-gaiyou-r3",
