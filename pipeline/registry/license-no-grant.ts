@@ -497,4 +497,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
   //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
   { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
+  // 第217巡（2026-12-23・docs/data-sources.md §13-235）: 豊根村は著作権・利用条件・リンクのページがサイトに無く、全ページ共通のフッターだけ
+  //   （サイトマップ・行政情報・行財政・広報・リンク集を確認。オープンデータのページも無い）。原文は「All Right」（単数）
+  { who: "豊根村", license: "Copyright (c) 2024 Toyone Village.All Right Reserved." },
+  //   御杖村も著作権・利用規約・リンクのページが無く、全ページ共通のフッターだけ（サイトマップを確認。オープンデータ利用規約は
+  //   オープンデータサイトと避難場所一覧の1件に限る）
+  { who: "御杖村", license: "Copyright (c) 2019 Mitsue village.All Rights Reserved." },
 ];

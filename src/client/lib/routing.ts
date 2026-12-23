@@ -1518,6 +1518,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "263672": "minamiyamashiro",
   "393037": "tano",
   // ---- 第210巡ここまで ----
+  // 第217巡（2026-12-23・docs/data-sources.md §13-235）
+  "235636": "toyone",
+  "216046": "shirakawa-mura", // ⚠ 加茂郡白川町 215066 が "shirakawa-gifu"
+  "293865": "mitsue",
+  // ---- 第217巡ここまで ----
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }

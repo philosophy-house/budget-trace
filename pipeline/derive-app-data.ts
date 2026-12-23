@@ -5807,6 +5807,20 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `tano-yosansho-${fy}`, muniCode: "393037", muniName: "田野町", prefName: "高知県", isPref: false,
     })),
     // ---- 第210巡ここまで ----
+    // 第217巡（§13-235）。一般会計当初予算書の総括。
+    // 豊根村は R8〜R2（R5 は骨格的予算）。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `toyone-yosansho-${fy}`, muniCode: "235636", muniName: "豊根村", prefName: "愛知県", isPref: false,
+    })),
+    // 白川村（岐阜県）は R6〜R2 の予算の概要（R8・R7 は順位の印でパーサ待ち ⇒ unrecordable.ts）。
+    ...(["r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `shirakawa-mura-yosangaiyou-${fy}`, muniCode: "216046", muniName: "白川村", prefName: "岐阜県", isPref: false,
+    })),
+    // 御杖村は R8〜R5（R6・R5 は WARP の写し。R4 以前は掲載なし ⇒ unrecordable.ts）。
+    ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
+      srcId: `mitsue-yosansho-${fy}`, muniCode: "293865", muniName: "御杖村", prefName: "奈良県", isPref: false,
+    })),
+    // ---- 第217巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

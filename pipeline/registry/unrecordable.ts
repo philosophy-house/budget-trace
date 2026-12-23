@@ -10724,4 +10724,74 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
   },
   // ---- 第210巡ここまで ----
+  // ---- 第217巡（§13-235）----
+  {
+    // 白川村（216046）R8・R7。R6〜R2 は「予算の概要」で収録済み。R8（p.4/5）・R7（p.3/4）の「（２） 一般会計の概要」は同じ表に
+    //   構成比の順位の印「(1)〜(5)」が金額の左に入り、既定の読み方では印の数字が当年度の額に化ける（Σ が割れて止まる）。列の座標指定
+    //   （revenueAmountColumns）では「株式等譲渡所得割交付金」だけ小さい活字で行の上端が 1pt 以上ずれ、行をまとめられず throw する。
+    code: "216046", name: "白川村", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["parser-unsupported"],
+    reason: "原典の表は金額の横に順位の印が入っていて、いまの読み取り処理では款ごとの金額を正しく取り出せない。",
+    url: "https://www.vill.shirakawa.lg.jp/1393.htm",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
+  },
+  {
+    // 御杖村（293865）R4〜R2。R8〜R5 は予算書の総括で収録済み。予算書を載せる「財政関係（予算等）」（2338.html）は 2023-01-01 の作成で、
+    //   WARP の 2021-06・2022-12 のサイトマップに予算のページが無く、WARP の timemap にも R4 以前の予算書の捕捉が無い。
+    //   広報みつえ4月号の「一般会計予算」は款の金額を円グラフのラベルで載せるだけで、小さい款を「その他」にまとめ、前年度は会計別の総額だけ（R4 は画像）。
+    code: "293865", name: "御杖村", dataset: "budget", fiscalYears: ["R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書が村のウェブサイトに掲載されていない（過去の写しにも無い）。広報紙の予算記事は円グラフで、款ごとの前年度の額が無い。",
+    url: "https://www.vill.mitsue.nara.jp/kurashi/mitsuekeiziban/2338.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
+  },
+  {
+    // 北山村（304271）。情報公開のページ（/about/disclosure/）は財政状況資料集・健全化判断比率・交付金の評価などだけで、予算書・予算の概要が無い
+    //   （WARP の 2020〜2025 年の版も同じ。Wayback の CDX は平成の旧サイトの財政 PDF だけ）。広報きたやま4月号の「北山村のお金」
+    //   （R8 p.9・R7〜R4 p.7・R3 p.6・R2 p.9）は款別が当年度の円グラフのラベル（万円）だけで、前年比は「会計別予算一覧」の会計ごとの総額だけ。
+    code: "304271", name: "北山村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は款別が当年度の円グラフだけで、前年度は会計ごとの総額しか無い。",
+    url: "https://www.vill.kitayama.wakayama.jp/about/disclosure/index.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
+  },
+  {
+    // 曽爾村（293857）。サイトに予算書・予算の概要が無い（サイトマップ・/menu/21 情報公開・/menu/22 政策・議会を確認。/info/28「曽爾村の財政状況」は
+    //   財政状況資料集・健全化判断比率・財務書類だけ）。「広報曽爾」5月号の予算特集は、歳出は目的別の当年度の額と構成比の円グラフ、歳入は「その他」に
+    //   まとめた区分、前年度との比較は会計ごとの総額だけ（R3・R2 は主な款の増減を文で書くだけ。R8・R5・R2 はテキスト層なし）。Wayback の CDX に予算書の URL は無い。
+    code: "293857", name: "曽爾村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の予算特集は円グラフで、歳入の一部の款をまとめていて、款ごとの前年度の額が無い。",
+    url: "https://www.vill.soni.nara.jp/menu/17",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
+  },
+  {
+    // 笠置町（263648）R8・R7。「令和N年度笠置町一般会計予算書」（総務財政課＞財政＞財政一般。R8 frmId=2022・R7 frmId=1854）は
+    //   全ページが複合機のスキャン（フォント0件・pdftotext 0字）。R8 は96頁で総括が p.12（歳入）・p.13（歳出）。R7 は初版（79頁）と差し替え版（78頁）がある。
+    code: "263648", name: "笠置町", dataset: "budget", fiscalYears: ["R8", "R7"],
+    categories: ["scanned-image"],
+    reason: "当初予算書は紙をスキャンした画像で、機械で読める文字が入っていない。",
+    url: "https://www.town.kasagi.lg.jp/contents_detail.php?co=kak&frmId=2022",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
+  },
+  {
+    // 笠置町（263648）R6〜R2。予算書の掲載は R7（2025-04-16）が最初で、WARP の財政一般・財政の一覧（2020-05〜2024-08）にも Wayback の CDX にも予算書が無い。
+    //   広報「れんけい」（相楽東部広域連合）5月号の「笠置町 当初予算報告」は、款別が当年度の円グラフだけで、前年度との比較は会計ごとの総額だけ。
+    code: "263648", name: "笠置町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の当初予算書は町のウェブサイトに掲載されていない（過去の写しにも無い）。広報紙の予算記事は款別が当年度だけで、前年度と比べた表は会計ごとの総額だけ。",
+    url: "https://www.town.kasagi.lg.jp/soshiki_view.php?so_cd1=1&so_cd2=0&so_cd3=0&so_cd4=0&so_cd5=0&bn_cd=16&p_bn_cd=17",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
+  },
+  {
+    // 東吉野村（294535）。サイト（WordPress）に予算書・予算の概要が無い（サイト内検索「予算」「予算書」「当初」「一般会計」等で0件。財政は財政状況資料集・
+    //   財務書類・消費税の使途だけ。Wayback の CDX で uploads 以下 1,341 URL にも無い）。広報ひがしよしの4月号の円グラフ（R8 p.5・R7 p.14・R6 p.14・R3 p.11、千円）は
+    //   款別が当年度だけで、一般会計の前年度額は款別にも総額にも無い（前年比は特別会計の総額だけ）。R5・R4・R2 の4月号は Wayback の写しが途中で切れていて本文を読めていない。
+    code: "294535", name: "東吉野村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の円グラフは当年度の金額だけで、一般会計の前年度の額が無い。",
+    url: "https://vill.higashiyoshino.nara.jp/life/pr/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
+  },
+  // ---- 第217巡ここまで ----
 ];
