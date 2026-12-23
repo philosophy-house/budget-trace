@@ -84239,6 +84239,49 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第207巡ここまで ----
+  // ==== 第220巡（2026-12-23・docs/data-sources.md §13-238）====
+  // 大和村（鹿児島県大島郡・団体コード465232 ＝ 総務省 R6.json から実引き。⚠ 神奈川県大和市 142131 が "yamato"・熊本県山都町 434477 が "yamato-kumamoto" ⇒ "yamato-kagoshima"）。
+  //   財政＞予算・決算（/hpkanri/sonse/zaise/yosan-kessan/index.html）の年度ページ「令和N年度歳入予算額」「歳出予算額」にある PDF（各1ページ・千円）。
+  //   表題は「R７ 歳入当初予算額」「R７ 歳出当初予算額」、列は「区分・当年度・構成比・前年度・比較」。款番号なし・合計ラベル「合計」・減は「-」。
+  //   ⚠ PDF 本体に村名が無い（表題だけ）。取り違えは取得元 URL で確かめる。
+  //   前年度列は当初（R7←R6・R6←R5・R5←R4・R4←R3 で全款一致。R3←R2 は自動車取得税交付金→環境性能割交付金の名前替えと法人事業税交付金の新設だけ）。
+  //   R3 は歳入「法人事業税交付金」の前年度セルが空欄で比較列を前年度と読み、前年度 Σ が +700 ずれる。prevBlankAsZero は款番号の指定なので
+  //   kanNoless の様式では使えない ⇒ パーサ待ち（unrecordable.ts）。R8 は年度ページが無い（unrecordable.ts）。
+  //   リンクの条項は無い ⇒ noDeepLink なし。
+  ...([
+    ["R7", "r7_sainyuuyosan.pdf", "r7_saisyutuyosann.pdf", "r7"],
+    ["R6", "r6_sainyuuyosan.pdf", "r6_saisyutuyosann.pdf", "r6"],
+    ["R5", "r5_sainyuuyosan.pdf", "r5_saisyutuyosann.pdf", "r5"],
+    ["R4", "r4_sainyuuyosan.pdf", "r4_saisyutuyosann.pdf", "r4"],
+    ["R2", "02r2sainyuuyosanngaku.pdf", "04r2saishutuyosanngaku.pdf", "r2"],
+  ] as const).map(([fy, rev, exp, y]) => ({
+    id: `yamato-kagoshima-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 大和村一般会計 歳入・歳出当初予算額`,
+    publisher: "大和村",
+    url: null,
+    urls: [
+      `https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/${rev}`,
+      `https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/${exp}`,
+    ],
+    landingPage: `https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/${y}sainyuuyosanngaku.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "大和村（一般会計・団体コード465232）",
+    license: "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenueFile: rev,
+      expenditureFile: exp,
+      revenuePage: 1,
+      expenditurePage: 1,
+      revenueHeading: "歳入当初予算額",
+      expenditureHeading: "歳出当初予算額",
+      revenueTotalLabel: "合計",
+      expenditureTotalLabel: "合計",
+      kanNoless: true,
+    },
+  } satisfies SourceEntry)),
+  // ---- 第220巡ここまで ----
   // ==== 第208巡（2026-12-17・docs/data-sources.md §13-226）====
   // 北塩原村（福島県耶麻郡・団体コード074021 ＝ 総務省 R6.json から実引き）。総務企画課「当初予算」（/soshiki/somukikaku/4179.html）の
   //   「令和N年度 一般会計予算書」の「歳入歳出予算事項別明細書 １ 総括」。千円。歳入21〜22款・歳出14款。各年度とも表紙 p.1 に村名がある。
@@ -84598,6 +84641,84 @@ export const SOURCES: SourceEntry[] = [
             : {}),
     },
   } satisfies SourceEntry)),
+  // ---- 第218巡（§13-236）----
+  // 西粟倉村（岡山県英田郡・団体コード336432 ＝ 総務省 R6.json から実引き）。「村の財政」（/wp/村の財政/）の年度ごとの予算書ページ →
+  //   「令和N年度当初予算」の投稿にある「01.一般会計」＝一般会計予算書の「１ 総括 歳入歳出予算事項別明細書」（千円）。
+  //   物理ページは R8〜R4 が p.13/14、R3 が p.17/18（R8 の p.12 はテキストが空）。歳入20款（R3 は廃止款「自動車取得税交付金 0 / 4,638」を含む21行）、
+  //   歳出は R8〜R6 が12款（災害復旧費あり）・R5〜R3 が11款。
+  //   ⚠ HeaderExtra を外すと、歳入の款1 が「総括村税」「歳入歳出予算事項別明細書（総括）村税」、歳出の款1 が「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る。
+  //   前年度列は当初（R3←…←R8 の5組で全款一致。R3 の前年度合計 3,648,930 は R2 の「予算の概要」の一般会計 364,893万円と一致）。6冊とも「骨格」0件。
+  //   ⚠ uploads のフォルダは年度と合わない（R7・R6 が 2022/03）。R3 の投稿はアンカーが入れ子で、外側の href は R4 のファイル（…faa6.pdf）、内側の …faa61.pdf が R3。
+  //   media に同名「01一般会計予算書」の 2022/03/69cc7a98….pdf があるが中身は令和6年度補正予算（第5号）。R4 の「予算書正誤表」は目の並びと番号だけで款の金額は直していない。
+  //   R2 は予算書の掲載が無い（概要は歳入が款別でない）⇒ unrecordable.ts。
+  //   リンクは「トップページ（…）へはご自由にリンクしていただけます。…リンクされた場合は、リンク元のURLをご連絡ください」＋フレーム禁止（八幡 §13-100・勝浦と同じ字面）⇒ noDeepLink。
+  //   オープンデータ（CC-BY）の CKAN は10件で予算は0件 ⇒ 予算書に及ばない。
+  ...([
+    ["R8", "2026/02/eee2abeaf6b69783841763f1ddb26fef.pdf", "令和8年度当初予算", 13],
+    ["R7", "2022/03/1d9a69e3bd2a62ff7fcd8103ed8fe9c4.pdf", "令和7年度当初予算", 13],
+    ["R6", "2022/03/9ee5473d7bdbd0eb22a45a629cf8faa6-2.pdf", "令和6年度当初予算", 13],
+    ["R5", "2023/03/01.pdf", "令和5年度当初予算-2", 13],
+    ["R4", "2022/03/9ee5473d7bdbd0eb22a45a629cf8faa6.pdf", "令和4年度当初予算", 13],
+    ["R3", "2022/03/9ee5473d7bdbd0eb22a45a629cf8faa61.pdf", "令和3年度当初予算", 17],
+  ] as const).map(([fy, file, slug, rp]) => ({
+    id: `nishiawakura-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 西粟倉村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "西粟倉村",
+    url: `https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/${file}`,
+    landingPage: `https://www.vill.nishiawakura.okayama.jp/wp/${slug}/`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "西粟倉村（一般会計・団体コード336432）",
+    license: "西粟倉村ホームページに掲載されている個々の情報（文章、写真、イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp,
+      expenditurePage: rp + 1,
+      revenueHeading: "総 括",
+      revenueHeaderExtra: "明細書|総括",
+      expenditureHeading: "国県支出金",
+      expenditureHeaderExtra: "一般財源",
+    },
+  } satisfies SourceEntry)),
+  // 黒滝村（奈良県吉野郡・団体コード294446 ＝ 総務省 R6.json から実引き）。予算書（/gyosei/yosansyo/ の子ページ yosansyo_r06〜r08）の
+  //   一般会計予算書（R0N_ippan_00.pdf・DocuWorks）の「歳入歳出予算事項別明細書 １. 総括」（千円）。物理ページは R8 13/14、R7・R6 14/15。歳入21款・歳出14款。
+  //   ⚠ HeaderExtra を外すと、款1 が「歳入歳出予算事項別明細書総括村税」「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る。
+  //   前年度列は当初（R8←R7・R7←R6 で全款一致）。
+  //   ⚠ 骨格予算: R5（広報くろたき 2023年4月号 p.3「令和５年度当初予算は、骨格予算とさせていただき、政策的な予算につきましては、次期村長に委ねたいと考えています。」）
+  //     ⇒ R6 に前年度の注記、skeleton-budgets.ts に R5。R6・R7・R8 の予算書は「骨格」0件。
+  //   ⚠ 偵察は R8・R6 を「10ページで第1表だけ」と報告したが誤り（取得途中で切れた版を見た疑い）。実物は R8 101ページ・R6 100ページの全冊（レビューで判明）。
+  //   R5〜R2 は掲載が無い ⇒ unrecordable.ts。
+  // ライセンス: 著作権・リンクの条項がサイトに無くフッターだけ（運用管理規約は掲載基準・削除・免責・改変の条だけ。
+  //   オープンデータ CC BY 4.0 は「指定緊急避難場所一覧」の1件だけで予算に及ばない）⇒ license-no-grant.ts。リンクの条項も無い ⇒ noDeepLink なし。
+  ...([
+    ["R8", "2026/03/R08_ippan_00.pdf", "yosansyo_r08", 13],
+    ["R7", "2025/03/R07_ippan_00.pdf", "yosansyo_r07", 14],
+    ["R6", "2024/03/R06_ippan_00.pdf", "yosansyo_r06", 14],
+  ] as const).map(([fy, file, page, rp]) => ({
+    id: `kurotaki-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 黒滝村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "黒滝村",
+    url: `https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/${file}`,
+    landingPage: `https://www.vill.kurotaki.nara.jp/gyosei/${page}/`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "黒滝村（一般会計・団体コード294446）",
+    license: "© 黒滝村 All rights reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp,
+      expenditurePage: rp + 1,
+      revenueHeading: "（歳入）",
+      expenditureHeading: "（歳出）",
+      revenueHeaderExtra: "事項別明細書|総括",
+      expenditureHeaderExtra: "財源内訳|特定財源|一般財源|国県支出金",
+      ...(fy === "R6"
+        ? { prevNote: "前年度（令和5年度）の当初予算は骨格予算でした（広報くろたき 2023年4月号の前村長の文による）。前年度の額はその骨格予算の当初の額で、その後の補正による肉付け後の額ではありません。" }
+        : {}),
+    },
+  } satisfies SourceEntry)),
+  // ---- 第218巡ここまで ----
   // 田野町（高知県安芸郡・団体コード393037 ＝ 総務省 R6.json から実引き）。旧サイト（WordPress・tanocho.jp/cms/）の
   //   「令和N年度予算について」に置かれていた一般会計予算書の「1.総括 歳入歳出予算事項別明細書（当初予算）」（千円）。
   //   2025-03-10 のサイト改装で消え、元 URL は 404 ⇒ WARP（2023-03-08）の写しから取る。R8〜R5 の予算書はどのサイトにも掲載が無い ⇒ unrecordable.ts。
@@ -84635,6 +84756,56 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第210巡ここまで ----
+  // ==== 第214巡（2026-12-23・docs/data-sources.md §13-232）====
+  // 粟島浦村（新潟県岩船郡・団体コード155861 ＝ 総務省 R6.json から実引き）。行政情報ページ（/information/administration/）に
+  //   R8〜R4 の当初予算書と R8〜R5 の予算参考資料が並ぶ（年度ページは無く、ファイル名はハッシュ・月フォルダは年度と合わない）。
+  //   R8・R7・R6 = 一般会計当初予算書の「歳入歳出予算事項別明細書 １ 総括」（千円）。物理 p.17（歳入）/ p.18（歳出）で3年度とも同じ。歳入20款・歳出14款。
+  //   R5 = 予算書がスキャン画像（文字数0）のため「令和５年度当初予算説明資料（概要）」の款別表（p.3 歳入 / p.5 歳出・款番号 01〜）。
+  //     ⚠ 歳入の表の直前の地の文が款1 に付き、Σ差0 のまま款1 が「占め、以下、…村税」になる ⇒ revenueHeaderExtra "[、。]"。
+  //     R5 の款名は「環境性能割交付金」（R6 以降の予算書は「自動車税環境性能割交付金」）。原典どおりの表記揺れ。
+  //   前年度列は当初（R8←R7・R7←R6・R6←R5 の3組で全34款と合計が一致。R5 の前年度 1,319,000 は同資料の推移表の R4 と一致）。「骨格」「肉付」0件。
+  //   R8 から交流活性化事業特別会計を一般会計へ統合（前年度列は旧会計のままの当初額）。
+  //   R4 は予算書がスキャン画像で説明資料も無い。R3・R2 は掲載が無い ⇒ unrecordable.ts。
+  // ライセンス: フッターの「© AWASHIMAURAMURA」だけ（著作権・リンクの条項もオープンデータのページも無い。確認日 2026-12-23）⇒ license-no-grant.ts。
+  ...([
+    ["R8", "2026/03/238f2e84231ee827e9a258871fffd608.pdf"],
+    ["R7", "2025/04/60e19adc6279aaabc6d1a4fe2200e1cc.pdf"],
+    ["R6", "2025/04/7384a0a8e108cd526a3b3de4238370d7-1.pdf"],
+  ] as const).map(([fy, path]) => ({
+    id: `awashimaura-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 粟島浦村一般会計当初予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "粟島浦村",
+    url: `https://www.vill.awashimaura.lg.jp/wp-content/uploads/${path}`,
+    landingPage: "https://www.vill.awashimaura.lg.jp/information/administration/",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "粟島浦村（一般会計・団体コード155861）",
+    license: "© AWASHIMAURAMURA",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 17, expenditurePage: 18,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+    },
+  } satisfies SourceEntry)),
+  {
+    id: "awashimaura-yosan-setsumei-r5",
+    title: "令和5年度 粟島浦村当初予算説明資料（概要）（一般会計歳入・目的別歳出）",
+    publisher: "粟島浦村",
+    url: "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2024/04/ef70ba65f5cdd33f736e0d3bf626fc94.pdf",
+    landingPage: "https://www.vill.awashimaura.lg.jp/information/administration/",
+    kind: "pdf",
+    fiscalYear: "R5",
+    scope: "粟島浦村（一般会計・団体コード155861）",
+    license: "© AWASHIMAURAMURA",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 5,
+      revenueHeading: "３．令和５年度一般会計歳入", expenditureHeading: "(1) 目的別歳出",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      revenueHeaderExtra: "[、。]",
+    },
+  } satisfies SourceEntry,
+  // ---- 第214巡ここまで ----
   // ==== 第213巡（2026-12-23・docs/data-sources.md §13-231）====
   // 音威子府村（北海道中川郡・団体コード014702 ＝ 総務省 R6.json から実引き）。行財政報告のページ（/gyousei/gyouzaisei/gyouzaiseihoukoku.html）に
   //   款別の千円表「一般会計歳入歳出予算」がいま載っているのは R7 だけ。R3 は 2022-08 の Wayback の版ではリンクがあり、いまはページから外れているがファイルは発行元に残る。

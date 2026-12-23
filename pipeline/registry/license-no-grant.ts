@@ -497,9 +497,14 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "新篠津村", license: "Copyright © Shinshinotsu Village All rights reserved." },
   //   剣淵町は著作権・リンク・免責・サイトポリシーのページが無い（サイトマップ・サイト内検索で0件。/link/ は相互リンク集）
   { who: "剣淵町", license: "copyright (C) kembuchi All Rights Reserved." },
+  // 第218巡（2026-12-23・docs/data-sources.md §13-236）: 黒滝村は著作権・リンクの条項がサイトに無くフッターだけ（運用管理規約は掲載基準・削除・免責・改変の条だけ。
+  //   オープンデータ CC BY 4.0 は「指定緊急避難場所一覧」の1件だけで予算に及ばない）
+  { who: "黒滝村", license: "© 黒滝村 All rights reserved." },
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
   //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
   { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
+  // 第214巡（2026-12-23・docs/data-sources.md §13-232）: 粟島浦村はサイトに著作権・利用条件・リンクの条項もオープンデータのページも無く、フッターだけ
+  { who: "粟島浦村", license: "© AWASHIMAURAMURA" },
   // 第213巡（2026-12-23・docs/data-sources.md §13-231）: 音威子府村は著作権・利用規約・免責・リンクのページが無く、全ページ共通のフッターだけ
   //   （サイトマップに該当0件。北海道オープンデータポータルの音威子府村は道の資料2件で予算は無い）
   { who: "音威子府村", license: "Copyright © 2012 OTOINEPPU Village. All Rights Reserved." },

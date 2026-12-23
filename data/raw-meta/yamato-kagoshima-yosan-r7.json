@@ -1,0 +1,19 @@
+{
+  "sourceId": "yamato-kagoshima-yosan-r7",
+  "files": [
+    {
+      "filename": "r7_sainyuuyosan.pdf",
+      "sha256": "56c036241070c0ac2f9489a25def37e59c2b233a2ed28844958ed71d764722ba",
+      "bytes": 80969,
+      "fetchedAt": "2026-12-23T14:09:57.849Z",
+      "fetchedFrom": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r7_sainyuuyosan.pdf"
+    },
+    {
+      "filename": "r7_saisyutuyosann.pdf",
+      "sha256": "898eac4c24f4b0aa5fe76cbe4c28c9ceff9b74ed3239bfed38dbf7240538d654",
+      "bytes": 74655,
+      "fetchedAt": "2026-12-23T14:09:58.461Z",
+      "fetchedFrom": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r7_saisyutuyosann.pdf"
+    }
+  ]
+}
