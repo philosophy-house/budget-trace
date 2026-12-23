@@ -81620,6 +81620,107 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第211巡ここまで ----
+  // ==== 第221巡（2026-12-23・docs/data-sources.md §13-239）====
+  // 渡嘉敷村（沖縄県島尻郡・団体コード473537 ＝ 総務省 R6.json から実引き）。行政情報＞行財政＞財政・予算・決算の
+  //   「渡嘉敷村 財政情報 【予算】」（/gyoseijoho/gyozaisei/1/2153.html）にある一般会計予算書の「歳入歳出予算事項別明細書 １ 総括」。千円。
+  //   歳入は2ページにまたがる（款21 村債と歳入合計が次のページ。R5〜R3 は合計行だけ）⇒ revenuePages。歳出は財源内訳つきの1ページ。
+  //   ⚠ HeaderExtra が無いと款1 が「総括村税」「一般財源国県支出金地方債その他議会費」になり、Σ差0 のまま通る（大宜味と同じ opts）。
+  //   前年度列は当初（R6←R5・R5←R4・R4←R3・R3←R2 で全款一致。R8 の前年度列も R7 予算書の当年度額と一致）。
+  //   ⚠ R7 はスキャン＋OCR（Canon iR-ADV）で数字が化ける（合計が「と,724,196」など）⇒ 収録しない（unrecordable.ts）。
+  //   ⚠ R2 の前年度の教育費は 205,001（令和元年度当初予算書の画像では 205,002）で、前年度の歳出合計 1,616,209 が歳入合計 1,616,210 と1千円違う ⇒ prevNote。
+  //   予算書（R2〜R8）に「骨格」の語は無い。
+  //   ライセンス: 著作権・リンクの条項が無く、フッター「Copyright (c) 2024 Tokashiki Village. All Rights Reserved.」だけ ⇒ license-no-grant.ts。リンク条項なし ⇒ noDeepLink なし。
+  ...([
+    ["R8", 13, 14, 15, null],
+    ["R6", 12, 13, 14, null],
+    ["R5", 14, 15, 16, null],
+    ["R4", 14, 15, 16, null],
+    ["R3", 14, 15, 16, null],
+    ["R2", 14, 15, 16, "前年度（令和元年度）の額は、発行元の予算書で教育費が205,001千円（令和元年度当初予算書では205,002千円）となっているため、前年度の歳出合計（1,616,209千円）は、前年度の歳入合計と令和元年度当初予算書の合計（1,616,210千円）より1千円少なくなっています。数値は原典のままです。"],
+  ] as const).map(([fy, rf, rt, ep, note]) => ({
+    id: `tokashiki-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 渡嘉敷村一般会計予算（歳入歳出予算事項別明細書 総括）`,
+    publisher: "渡嘉敷村",
+    url: `https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa${fy.slice(1)}nendoippannkaikeitousyoyosann.pdf`,
+    landingPage: "https://www.vill.tokashiki.okinawa.jp/gyoseijoho/gyozaisei/1/2153.html",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "渡嘉敷村（一般会計・団体コード473537）",
+    license: "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePages: { from: rf, to: rt },
+      expenditurePage: ep,
+      revenueHeading: "歳入", expenditureHeading: "歳出",
+      revenueHeaderExtra: "総括$",
+      expenditureHeaderExtra: "^一般財源$|^国県支出金",
+      ...(note ? { prevNote: note } : {}),
+    },
+  } satisfies SourceEntry)),
+  // 多良間村（沖縄県宮古郡・団体コード473758 ＝ 総務省 R6.json から実引き）。村の公式サイトに予算書・予算の概要は無い。
+  //   「多良間村議会だより」3月定例会号の p.2「令和N年度一般会計当初予算」（千円。歳入20款・歳出11款。列は本年度・前年度・増減額・増減率・構成比）。
+  //   同じページの右段に「当初予算総括表」（会計別）、上段に款の明細（R4 は修正された商工費・予備費）が載る ⇒ CropX で x=55〜345pt に切る。
+  //   R4 は上段の明細の行（「（一社）多良間村負担金・」など）が款として混ざる（Σ で止まる）⇒ revenueHeaderExtra で落とす。
+  //   款番号が無い ⇒ kanNoless。歳入と歳出が同じページに縦に並び、合計ラベルは両方「合計」⇒ samePage。
+  //   前年度列は当初: R4 の 2021年度列＝R3 の当年度列（31款すべて一致）。R3 の 2020年度列＝R2 号（スキャン）の 2020年度列（目視で全款一致）。
+  //   ⚠ R4 は修正可決（修正動議は可否同数で議長裁決）。上段の明細は修正前の額（商工費 81,126・予備費 4,000）を取り消し線で示し、
+  //     款別の表は修正後の議決額（商工費 67,266・予備費 17,860。総額 3,116,143 は不変）。
+  //   R8〜R6 の号は一覧に無く、R5（No.61）は総額だけ、R2 はスキャン ⇒ unrecordable.ts。施政方針・議会だよりに骨格予算の記述は無い。
+  //   ライセンス: フッター「Copyrights © TARAMA Village all right reserved」だけで、著作権・リンクの条項が無い ⇒ license-no-grant.ts。
+  //     オープンデータ利用規約は BODIK の2データセットだけに及ぶ。リンクの条項が無い ⇒ noDeepLink なし。
+  ...([
+    ["R4", "9e068dc8292dc2a0efe1cdf36f660fba", "No.57", "2022%e5%b9%b4%e5%ba%a6/",
+      { revenueHeaderExtra: "本年度の財源内訳|特定財源|国県支出金|その他|地方債|財源|ふしゃぬふ|び交付金|負担金・|^補助金|補助金及|（一社）|^多良間村|予備費|^[0-9,△]+$|款）|^[0-9][0-9,]*△" }],
+    ["R3", "3f7ad2a68d082160f755dbdd739205b9", "No.53", "gikaidayori_2021/", {}],
+  ] as const).map(([fy, file, no, page, extra]) => ({
+    id: `tarama-gikaidayori-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 多良間村一般会計当初予算（多良間村議会だより ${no}）`,
+    publisher: "多良間村議会",
+    url: `https://www.vill.tarama.okinawa.jp/common/uploads/${file}.pdf`,
+    landingPage: `https://www.vill.tarama.okinawa.jp/gyousei/gikai/gikaidayori/${page}`,
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "多良間村（一般会計・団体コード473758）",
+    license: "Copyrights © TARAMA Village all right reserved",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 2, expenditurePage: 2, samePage: true, kanNoless: true,
+      revenueHeading: `${eraYear(fy)}年度一般会計当初予算`, expenditureHeading: `${eraYear(fy)}年度一般会計当初予算`,
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      revenueCropX: { from: 55, to: 345 }, expenditureCropX: { from: 55, to: 345 },
+      ...extra,
+    },
+  } satisfies SourceEntry)),
+  // 粟国村（沖縄県島尻郡・団体コード473553 ＝ 総務省 R6.json から実引き）。村のサイトに予算書・予算の概要は無い。
+  //   「広報あぐに 令和3年5月号」（16ページ）の p.10「令和３年度 一般会計予算」。千円。物理 p.10 ＝ 印字（10）。
+  //   歳入（全幅）と歳出（目的別・左半分）が同じページにあり、右半分は歳出（性質別）。p.11 は特別会計。
+  //   ⚠ 歳入の表は「自主財源」「依存財源」の縦ラベルと「小 計」行を含む ⇒ revenueCropX で縦ラベルを切り、小計はヘッダ扱いで落とす。
+  //     CropX を外すと「自主財源財産収入」などの連結が出る（連結だけなら Σ は通る型）。
+  //   ⚠ ページ冒頭の「令和３年 ５月号 （10）」を款として拾う（Σ が +3/+5 ずれる）⇒「月号」をヘッダ扱い。
+  //   款番号が無く、歳入の並びは自主財源・依存財源の順（標準の款順ではない）⇒ kanNoless。
+  //   前年度列は見出し「令和２年度 当初予算額」。前年度合計 2,449,704 ＝ 広報あぐに R2 4月号の施政方針の「一般会計 2,449,704千円」
+  //     （特別会計6つの前年度額も施政方針と一致）。R2 の款別資料がウェブに無いので款ごとの照合はできない。
+  //   ほかの年度は款別の前年度額がウェブに無い ⇒ unrecordable.ts。テキスト層のある広報・議会だよりに「骨格」の語は無い。
+  //   ライセンス: 著作権・利用条件・リンクのページが無く（「免責事項」「個人情報の取り扱い」「村ホームページについて」だけ）、
+  //     フッター「Copyright (c) 2021 Aguni Village. All Rights Reserved.」だけ ⇒ license-no-grant.ts。リンクの条項が無い ⇒ noDeepLink なし。
+  {
+    id: "aguni-kouhou-yosan-r3",
+    title: "広報あぐに 令和3年5月号「令和３年度 一般会計予算」",
+    publisher: "粟国村",
+    url: "https://www.vill.aguni.okinawa.jp/material/files/group/1/20210430_kouhou_5_1.pdf",
+    landingPage: "https://www.vill.aguni.okinawa.jp/soshiki/somu/soumukajyouhou/kouhouaguni/reiwa_3/178.html",
+    kind: "pdf", fiscalYear: "R3",
+    scope: "粟国村（一般会計・団体コード473553）",
+    license: "Copyright (c) 2021 Aguni Village. All Rights Reserved.",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 10, expenditurePage: 10,
+      kanNoless: true,
+      revenueHeading: "当初予算額", expenditureHeading: "歳出（目的別）",
+      revenueCropX: { from: 75, to: 596 },
+      revenueHeaderExtra: "小 *計|月号",
+      expenditureCropX: { from: 0, to: 300 },
+    },
+  } satisfies SourceEntry,
+  // ---- 第221巡ここまで ----
   // ---- 第189巡（2026-12-11・docs/data-sources.md §13-207） ----
   // 朝日町（山形県西村山郡・団体コード 063231 ＝ 総務省 R6.json から実引き。富山県朝日町 163431・三重県朝日町 243434 とは別団体 ⇒ id は asahi-yamagata-）。
   //   財政状況「各年度の予算概要」（6380.html）の報道用資料「令和N年度朝日町当初予算」。R3〜R8 は p.3【一般会計歳入】・p.4【一般会計歳出・目的別】（千円・合計行「合 計」）。

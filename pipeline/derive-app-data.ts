@@ -5615,6 +5615,18 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `uken-yosan-${fy}`, muniCode: "465241", muniName: "宇検村", prefName: "鹿児島県", isPref: false,
     })),
     // ---- 第211巡ここまで ----
+    // 第221巡（§13-239）。一般会計当初予算（予算書の総括）。
+    // 渡嘉敷村は R8・R6〜R2（R7 はスキャン＋OCR ⇒ unrecordable.ts。R2 は前年度の教育費の1千円差の prevNote）。
+    ...(["r8", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `tokashiki-yosansho-${fy}`, muniCode: "473537", muniName: "渡嘉敷村", prefName: "沖縄県", isPref: false,
+    })),
+    // 多良間村は R4・R3（議会だよりの3月定例会号。R4 は修正可決後の議決額。R8〜R5・R2 ⇒ unrecordable.ts）。
+    ...(["r4", "r3"] as const).map((fy) => ({
+      srcId: `tarama-gikaidayori-${fy}`, muniCode: "473758", muniName: "多良間村", prefName: "沖縄県", isPref: false,
+    })),
+    // 粟国村は R3 だけ（広報あぐに R3 5月号。ほかの年度 ⇒ unrecordable.ts）。
+    { srcId: "aguni-kouhou-yosan-r3", muniCode: "473553", muniName: "粟国村", prefName: "沖縄県", isPref: false },
+    // ---- 第221巡ここまで ----
     // 第191巡（§13-209）。一般会計当初予算。
     // 中川村は R8〜R3 の予算書の総括（R2 は予算書なし・概要が万円 ⇒ unrecordable.ts）。R7・R3 は骨格予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({

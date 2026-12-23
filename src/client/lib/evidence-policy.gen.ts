@@ -63661,6 +63661,60 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "宇検村公式ホームページに掲載された写真等についての著作権は宇検村及び写真等の提供者にあります。本サイトに掲載された内容については、法律で認められた範囲を除いて宇検村及び写真等の提供者に無断で利用することはできません。",
     "target": "file"
   },
+  "/sources/tokashiki-yosansho-r8/reiwa8nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa8nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tokashiki-yosansho-r6/reiwa6nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa6nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tokashiki-yosansho-r5/reiwa5nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa5nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tokashiki-yosansho-r4/reiwa4nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa4nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tokashiki-yosansho-r3/reiwa3nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa3nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tokashiki-yosansho-r2/reiwa2nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa2nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tarama-gikaidayori-r4/9e068dc8292dc2a0efe1cdf36f660fba.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tarama.okinawa.jp/common/uploads/9e068dc8292dc2a0efe1cdf36f660fba.pdf",
+    "license": "Copyrights © TARAMA Village all right reserved",
+    "target": "file"
+  },
+  "/sources/tarama-gikaidayori-r3/3f7ad2a68d082160f755dbdd739205b9.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tarama.okinawa.jp/common/uploads/3f7ad2a68d082160f755dbdd739205b9.pdf",
+    "license": "Copyrights © TARAMA Village all right reserved",
+    "target": "file"
+  },
+  "/sources/aguni-kouhou-yosan-r3/20210430_kouhou_5_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.aguni.okinawa.jp/material/files/group/1/20210430_kouhou_5_1.pdf",
+    "license": "Copyright (c) 2021 Aguni Village. All Rights Reserved.",
+    "target": "file"
+  },
   "/sources/asahi-yamagata-yosan-gaiyou-r8/R8yosangaiyou2.pdf": {
     "mode": "origin",
     "href": "https://www.town.asahi.yamagata.jp/material/files/group/2/R8yosangaiyou2.pdf",

@@ -816,6 +816,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "473821": "yonaguni",
   "465241": "uken",
   // ---- 第211巡ここまで ----
+  // 第221巡（2026-12-23・§13-239）
+  "473537": "tokashiki",
+  "473758": "tarama",
+  "473553": "aguni",
+  // ---- 第221巡ここまで ----
   // 第191巡（2026-12-11・§13-209）
   "203866": "nakagawa-nagano", // ⚠ 福岡県那珂川市 402311 が "nakagawa-fukuoka"、栃木県那珂川町 094111 が "nakagawa-tochigi"
   "123421": "kozaki", // 千葉県神崎町（佐賀県神埼市 412104 が "kanzaki"）
