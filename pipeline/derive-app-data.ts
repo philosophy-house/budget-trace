@@ -5844,6 +5844,24 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `tano-yosansho-${fy}`, muniCode: "393037", muniName: "田野町", prefName: "高知県", isPref: false,
     })),
     // ---- 第210巡ここまで ----
+    // 第215巡（§13-233）。一般会計当初予算。
+    // 利島村は議案書の総括 R8〜R4（R5 は否決後に可決した臨時会の版。R6〜R4 は WARP の写し）。
+    ...(["r8", "r7", "r6", "r5", "r4"] as const).map((fy) => ({
+      srcId: `toshimamura-yosansho-${fy}`, muniCode: "133621", muniName: "利島村", prefName: "東京都", isPref: false,
+    })),
+    // 天龍村は R4 の当初予算概要だけ（R2 はスキャン、ほかの年度はウェブに無い ⇒ unrecordable.ts）。
+    { srcId: "tenryu-yosan-gaiyou-r4", muniCode: "204137", muniName: "天龍村", prefName: "長野県", isPref: false },
+    // 泰阜村は R8・R7 が予算書の総括、R6〜R4・R2 が当初予算の概要（R2 は WARP の写し。R3 は掲載なし ⇒ unrecordable.ts）。
+    ...(["yosansho-r8", "yosansho-r7", "yosan-gaiyou-r6", "yosan-gaiyou-r5", "yosan-gaiyou-r4", "yosan-gaiyou-r2"] as const).map((k) => ({
+      srcId: `yasuoka-${k}`, muniCode: "204145", muniName: "泰阜村", prefName: "長野県", isPref: false,
+    })),
+    // ---- 第215巡ここまで ----
+    // 第213巡（§13-231）。一般会計当初予算。音威子府村は行財政報告の「一般会計歳入歳出予算」（款別の千円表）。
+    // 音威子府村は R7・R3（ほかの年度は広報の万円表だけ ⇒ unrecordable.ts）。
+    ...(["r7", "r3"] as const).map((fy) => ({
+      srcId: `otoineppu-ippan-yosan-${fy}`, muniCode: "014702", muniName: "音威子府村", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第213巡ここまで ----
     // 第184巡（§13-202）。一般会計当初予算。三朝町は予算説明資料の総括表、ほかは予算書の総括。
     // 富加町は R8〜R2。
     ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({

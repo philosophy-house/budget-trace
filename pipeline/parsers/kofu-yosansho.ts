@@ -400,6 +400,14 @@ interface Options {
   /** 同じ頁に「単位：千円」で始まる歳入・歳出の2表があり、それぞれ見出しの直下に無記名の合計がある様式（福智町）。 */
   leadingUnlabeledTotal?: boolean;
   /**
+   * **ラベルつきの合計行が款より上にある**様式（2026-12-23・天龍村 R4 当初予算概要「歳入歳出予算対比表」）。
+   * 表の先頭が `【 合 計 】 2,629,000 100.0 2,040,000 …` で、その下に `01 村税 …` が並ぶ。
+   * 通常は合計行で款の読み取りを打ち切るため「款行が1件も抽出できませんでした」になる。
+   * 第1款より前にある合計ラベルの行を**1本だけ**表の末尾へ移し、それより上の行（表題・列見出し）を捨てて通常の経路で読む。
+   * ⚠ 合計ラベルの行が第1款より前に1本だけ、かつ第1款が `01`/`1` で始まらないと throw する（opt-in）。
+   */
+  leadingLabeledTotal?: boolean;
+  /**
    * **前年度セルが完全な空欄の款**（側ごとに款番号で明示・2026-07-27・富山県 R8）。
    *
    * 富山の歳入款2「利子割清算金」は R8 新設で、前年度セルに **`－` すら印字されず**「皆増」の語も無い:
@@ -1225,6 +1233,9 @@ function parseKanPage(
     }
     // 金額ページ: 整数金額を2つ以上持つ行だけ（ページ番号は1つなので落ちる）
     const amountLines = amountText.split("\n").filter((l) => {
+      // 「35/160」型の印字ノンブル（2026-12-23・利島村 R8・R5 の議案書）は整数2つに数えられるので落とす。
+      //   スラッシュで2数だけの行は金額の行になりえない
+      if (/^\s*\d+\s*\/\s*\d+\s*$/.test(l)) return false;
       const ints = (l.match(AMOUNT_RE) ?? []).filter((t) => !t.includes("."));
       return ints.length >= 2;
     });
@@ -1308,6 +1319,21 @@ function parseKanPage(
     }
     // 印字された合計を末尾に移して、通常の合計・款別の読み取りを共用する。
     text = [...rows, `${totalLabel}  ${totalLine}`].join("\n");
+  }
+  if (opts.leadingLabeledTotal) {
+    // 款より上にある合計ラベルの行を末尾へ移す（Options.leadingLabeledTotal 参照）。
+    const all = text.split("\n");
+    const firstKan = all.findIndex((l) => /^\s*0?1\s+\S/.test(l));
+    const totals = all
+      .map((l, i) => ({ c: l.replace(/[\s　]/g, ""), i }))
+      .filter((x) => x.i < firstKan && x.c.includes(totalLabel.replace(/[\s　]/g, "")));
+    if (firstKan < 0 || totals.length !== 1) {
+      throw new Error(`${filename} ${pageLabel}: leadingLabeledTotal 指定だが第1款より上の「${totalLabel}」行を1つに特定できません（${totals.length}件）`);
+    }
+    const ti = totals[0]!.i;
+    // 合計より上（表題・列見出し）は捨てる。帯で切った表題の断片（天龍 R4 の歳出側の `予算対比表`）が
+    // 第1款の上段の折返しとして款名に混ざるため（Σ は差0 のまま `予算対比表議会費` になった）。
+    text = [...all.slice(ti + 1), all[ti]!].join("\n");
   }
   const locator = { file: filename, page };
 
