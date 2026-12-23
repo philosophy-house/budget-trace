@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1346,
+  "budgetCount": 1348,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8652,
-  "fileCount": 11385,
+  "sourceCount": 8656,
+  "fileCount": 11389,
   "archivedCount": 7230,
   "licenseOpen": 164,
-  "licensePermission": 8391,
+  "licensePermission": 8395,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -6609,6 +6609,12 @@ export const ROADMAP_PROGRESS = {
       "code": "014559",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "中川町",
+      "code": "014711",
+      "years": 3,
+      "range": "R2〜R7（3年度）"
     },
     {
       "name": "天塩町",
