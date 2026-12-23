@@ -84641,6 +84641,84 @@ export const SOURCES: SourceEntry[] = [
             : {}),
     },
   } satisfies SourceEntry)),
+  // ---- 第218巡（§13-236）----
+  // 西粟倉村（岡山県英田郡・団体コード336432 ＝ 総務省 R6.json から実引き）。「村の財政」（/wp/村の財政/）の年度ごとの予算書ページ →
+  //   「令和N年度当初予算」の投稿にある「01.一般会計」＝一般会計予算書の「１ 総括 歳入歳出予算事項別明細書」（千円）。
+  //   物理ページは R8〜R4 が p.13/14、R3 が p.17/18（R8 の p.12 はテキストが空）。歳入20款（R3 は廃止款「自動車取得税交付金 0 / 4,638」を含む21行）、
+  //   歳出は R8〜R6 が12款（災害復旧費あり）・R5〜R3 が11款。
+  //   ⚠ HeaderExtra を外すと、歳入の款1 が「総括村税」「歳入歳出予算事項別明細書（総括）村税」、歳出の款1 が「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る。
+  //   前年度列は当初（R3←…←R8 の5組で全款一致。R3 の前年度合計 3,648,930 は R2 の「予算の概要」の一般会計 364,893万円と一致）。6冊とも「骨格」0件。
+  //   ⚠ uploads のフォルダは年度と合わない（R7・R6 が 2022/03）。R3 の投稿はアンカーが入れ子で、外側の href は R4 のファイル（…faa6.pdf）、内側の …faa61.pdf が R3。
+  //   media に同名「01一般会計予算書」の 2022/03/69cc7a98….pdf があるが中身は令和6年度補正予算（第5号）。R4 の「予算書正誤表」は目の並びと番号だけで款の金額は直していない。
+  //   R2 は予算書の掲載が無い（概要は歳入が款別でない）⇒ unrecordable.ts。
+  //   リンクは「トップページ（…）へはご自由にリンクしていただけます。…リンクされた場合は、リンク元のURLをご連絡ください」＋フレーム禁止（八幡 §13-100・勝浦と同じ字面）⇒ noDeepLink。
+  //   オープンデータ（CC-BY）の CKAN は10件で予算は0件 ⇒ 予算書に及ばない。
+  ...([
+    ["R8", "2026/02/eee2abeaf6b69783841763f1ddb26fef.pdf", "令和8年度当初予算", 13],
+    ["R7", "2022/03/1d9a69e3bd2a62ff7fcd8103ed8fe9c4.pdf", "令和7年度当初予算", 13],
+    ["R6", "2022/03/9ee5473d7bdbd0eb22a45a629cf8faa6-2.pdf", "令和6年度当初予算", 13],
+    ["R5", "2023/03/01.pdf", "令和5年度当初予算-2", 13],
+    ["R4", "2022/03/9ee5473d7bdbd0eb22a45a629cf8faa6.pdf", "令和4年度当初予算", 13],
+    ["R3", "2022/03/9ee5473d7bdbd0eb22a45a629cf8faa61.pdf", "令和3年度当初予算", 17],
+  ] as const).map(([fy, file, slug, rp]) => ({
+    id: `nishiawakura-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 西粟倉村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "西粟倉村",
+    url: `https://www.vill.nishiawakura.okayama.jp/wp/wp-content/uploads/${file}`,
+    landingPage: `https://www.vill.nishiawakura.okayama.jp/wp/${slug}/`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "西粟倉村（一般会計・団体コード336432）",
+    license: "西粟倉村ホームページに掲載されている個々の情報（文章、写真、イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp,
+      expenditurePage: rp + 1,
+      revenueHeading: "総 括",
+      revenueHeaderExtra: "明細書|総括",
+      expenditureHeading: "国県支出金",
+      expenditureHeaderExtra: "一般財源",
+    },
+  } satisfies SourceEntry)),
+  // 黒滝村（奈良県吉野郡・団体コード294446 ＝ 総務省 R6.json から実引き）。予算書（/gyosei/yosansyo/ の子ページ yosansyo_r06〜r08）の
+  //   一般会計予算書（R0N_ippan_00.pdf・DocuWorks）の「歳入歳出予算事項別明細書 １. 総括」（千円）。物理ページは R8 13/14、R7・R6 14/15。歳入21款・歳出14款。
+  //   ⚠ HeaderExtra を外すと、款1 が「歳入歳出予算事項別明細書総括村税」「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る。
+  //   前年度列は当初（R8←R7・R7←R6 で全款一致）。
+  //   ⚠ 骨格予算: R5（広報くろたき 2023年4月号 p.3「令和５年度当初予算は、骨格予算とさせていただき、政策的な予算につきましては、次期村長に委ねたいと考えています。」）
+  //     ⇒ R6 に前年度の注記、skeleton-budgets.ts に R5。R6・R7・R8 の予算書は「骨格」0件。
+  //   ⚠ 偵察は R8・R6 を「10ページで第1表だけ」と報告したが誤り（取得途中で切れた版を見た疑い）。実物は R8 101ページ・R6 100ページの全冊（レビューで判明）。
+  //   R5〜R2 は掲載が無い ⇒ unrecordable.ts。
+  // ライセンス: 著作権・リンクの条項がサイトに無くフッターだけ（運用管理規約は掲載基準・削除・免責・改変の条だけ。
+  //   オープンデータ CC BY 4.0 は「指定緊急避難場所一覧」の1件だけで予算に及ばない）⇒ license-no-grant.ts。リンクの条項も無い ⇒ noDeepLink なし。
+  ...([
+    ["R8", "2026/03/R08_ippan_00.pdf", "yosansyo_r08", 13],
+    ["R7", "2025/03/R07_ippan_00.pdf", "yosansyo_r07", 14],
+    ["R6", "2024/03/R06_ippan_00.pdf", "yosansyo_r06", 14],
+  ] as const).map(([fy, file, page, rp]) => ({
+    id: `kurotaki-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 黒滝村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "黒滝村",
+    url: `https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/${file}`,
+    landingPage: `https://www.vill.kurotaki.nara.jp/gyosei/${page}/`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "黒滝村（一般会計・団体コード294446）",
+    license: "© 黒滝村 All rights reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp,
+      expenditurePage: rp + 1,
+      revenueHeading: "（歳入）",
+      expenditureHeading: "（歳出）",
+      revenueHeaderExtra: "事項別明細書|総括",
+      expenditureHeaderExtra: "財源内訳|特定財源|一般財源|国県支出金",
+      ...(fy === "R6"
+        ? { prevNote: "前年度（令和5年度）の当初予算は骨格予算でした（広報くろたき 2023年4月号の前村長の文による）。前年度の額はその骨格予算の当初の額で、その後の補正による肉付け後の額ではありません。" }
+        : {}),
+    },
+  } satisfies SourceEntry)),
+  // ---- 第218巡ここまで ----
   // 田野町（高知県安芸郡・団体コード393037 ＝ 総務省 R6.json から実引き）。旧サイト（WordPress・tanocho.jp/cms/）の
   //   「令和N年度予算について」に置かれていた一般会計予算書の「1.総括 歳入歳出予算事項別明細書（当初予算）」（千円）。
   //   2025-03-10 のサイト改装で消え、元 URL は 404 ⇒ WARP（2023-03-08）の写しから取る。R8〜R5 の予算書はどのサイトにも掲載が無い ⇒ unrecordable.ts。

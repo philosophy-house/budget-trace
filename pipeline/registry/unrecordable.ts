@@ -10857,6 +10857,97 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     url: "https://www.vill.sanagochi.lg.jp/category/gyosei/zaisei/",
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
   },
+  // ---- 第218巡（2026-12-23・docs/data-sources.md §13-236）----
+  {
+    // 西粟倉村（336432）R2。R8〜R3 は予算書の総括で収録済み。予算書の投稿は R3（2022-03 掲載）からで、R2 の予算書は現行サイト（WP の検索・media）にも
+    //   Wayback（/wp/ の 2019〜2021 年の前方一致 3,302 URL）にも無い。「令和2年度予算」の概要（2020/03/bf4e9a81….pdf・広報の転載）は歳出が款別だが、
+    //   歳入は自主財源・依存財源のくくり（村税・その他自主財源・村債・地方譲与税等・地方交付税・国庫・県）で万円。WARP は未確認。
+    code: "336432", name: "西粟倉村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書が村のウェブサイトに無い。予算の概要は歳入が款ごとでなく、自主財源・依存財源のくくり（万円）になっている。",
+    url: "https://www.vill.nishiawakura.okayama.jp/wp/村の財政/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
+  },
+  {
+    // 黒滝村（294446）R5〜R2。予算書の年度ページは yosansyo_r06〜r08 の3つだけで、media の検索（R05〜R02）でも予算書0件。
+    //   WARP の予算書ページの初回収集は 2024-06-06（R6 だけ）、2023-06-06 の財政カテゴリに予算書の項目は無い。広報くろたき4月号は万円に丸めた円グラフと増減率。
+    //   R8〜R6 は予算書の総括で収録済み。
+    code: "294446", name: "黒滝村", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書が村のウェブサイトに無い。広報紙の予算の記事は万円に丸めた円グラフと増減率で、前年度の額が無い。",
+    url: "https://www.vill.kurotaki.nara.jp/gyosei/yosansyo/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
+  },
+  {
+    // 川上村（奈良・294527）R8〜R3。「川上村の予算」（/life/docs/2017012800199/）は R2 の表だけで、財政状況のページは決算系だけ。議会のページに議案なし。
+    //   広報かわかみ4月号（R8 2026-4 p.7〜R3 202104 p.9）は款別の当年度を万円で示す円グラフで、前年度と比べるのは一般会計の総額だけ（歳入は「各種交付金」にまとめる）。
+    code: "294527", name: "川上村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書・予算の概要が村のウェブサイトに無い。広報紙の予算の記事は款ごとの当年度の額（万円）の円グラフで、前年度と比べているのは総額だけ。",
+    url: "https://www.vill.kawakami.nara.jp/life/docs/2017012800199/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
+  },
+  {
+    // 川上村（奈良・294527）R2。「川上村の予算」に HTML の表（歳入21款・歳出13款の R02／R01／比較・千円）だけがあり PDF が無い（苅田町 R2 と同型）。
+    //   しかも歳入の R02 列の和が 3,315,864 で記載の合計 3,316,000 と 136 千円合わない（地方消費税交付金・寄付金・予備費の行に転記の誤りが見える）。
+    code: "294527", name: "川上村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["parser-unsupported"],
+    reason: "款別と前年度額の表はウェブページ（HTML）にあるが、いまの抽出処理が HTML の表に対応していない。表の歳入の当年度の額の和が合計と合わない。",
+    url: "https://www.vill.kawakami.nara.jp/life/docs/2017012800199/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
+  },
+  {
+    // 野迫川村（294471）。財政のページ（/top/village_government/administration/zaisei/index.html）は過疎計画・公営企業・財務書類・財政状況資料集だけ。
+    //   Wayback の material/files 353件に予算書・概要は0件。議会だより（R2〜R5）は議案一覧と会計別の総額・前年度比率だけ。
+    //   広報のせがわ4月号（R8 2026_04_no576 p.4・R7〜R6 p.4・R5〜R3 p.5・R2 p.8）の一般会計予算の表は款別の当年度の額だけで、合計行も款ごとの前年度の額も無い（前年度は会計別の総額だけ）。
+    //   WARP は再生が 403（混雑）で未確認。
+    code: "294471", name: "野迫川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の一般会計予算の表は款ごとの当年度の額だけで、前年度と比べているのは会計ごとの総額だけ。",
+    url: "https://www.vill.nosegawa.nara.jp/top/village_government/administration/zaisei/index.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
+  },
+  {
+    // 上北山村（294519）。予算書・予算の概要・議会だより・財政のページがサイトに無い。款別は「広報かみきたやま」4月号 p.4（歳入）・p.5（歳出）の
+    //   棒グラフのラベル（千円・当年度と前年度。R8 202604web.pdf〜R5 158.pdf は現行サイト、R4〜R2 は旧サイト /kamikitayamaPdf/ の WARP）だけ。
+    //   前年度の額は揃っている（年度間で全区分一致）が、区分は「各種交付金」「財産収入ほか」「災害復旧費ほか」のように款をまとめ、
+    //   R3・R2 は「繰入金、寄附金、分担金及び負担金」が1区分と、年度で切り方が変わる。歳出の「農林水産商工費」が予算書の款かは未確認。
+    code: "294519", name: "上北山村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の当初予算のグラフは前年度の額もあるが、複数の款をまとめた区分（「各種交付金」「財産収入ほか」「災害復旧費ほか」など）で、年度によってまとめ方が変わる。",
+    url: "https://www.vill.kamikitayama.nara.jp/gyouseijouhou/kouhou_hiroshiki/kouhoukamikitayama/1066.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
+  },
+  {
+    // 下北山村（294501）R8〜R6。行政情報（/yakuba/yakuba4.html）の「財政関係 > 予算書」に一般会計予算書（R8 post_33・R7 post_27・R6 post_22）があり、
+    //   「歳入歳出予算事項別明細書 1 総括」（R8 p.9/10・R7 と R6 p.8/9）に本年度・前年度・比較の列があるが、3冊とも全ページが 300dpi の CCITT 画像1枚でテキスト層が無い。
+    code: "294501", name: "下北山村", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["scanned-image"],
+    reason: "予算書の款別の総括（前年度の額つき）はあるが、紙をスキャンした画像だけで、文字のデータが入っていない。",
+    url: "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba4.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
+  },
+  {
+    // 下北山村（294501）R5〜R2。Wayback の行政情報ページ（yakuba4.html）の 2020-07・2021-07・2022-06・2023-04・2024-02 の5版に予算書へのリンクが無く、
+    //   2024-06 版で初めて「令和６年度予算書」が出る。広報「下北山」4月号の当初予算は万円の円グラフ・表で、歳入の小さい款を「その他」にまとめ、款ごとの前年度が無い。WARP は 403 で未確認。
+    code: "294501", name: "下北山村", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の予算書が村のウェブサイトに無い。広報紙の当初予算の記事は万円の円グラフで、小さい款を「その他」にまとめ、款ごとの前年度の額が無い。",
+    url: "https://www.vill.shimokitayama.nara.jp/yakuba/yakuba4.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
+  },
+  {
+    // 天川村（294462）。財政のページ（/office/administration/finance・/finance/report）は「天川村の財政状況」（決算統計の経年）と健全化判断比率だけで、
+    //   固定ページ221件・お知らせ154件・投稿9件に予算のページが無い。議会のページは空。広報てんかわの予算特集（R2 2020/04 p.36〜37・R3 p.28〜29・R4 p.7・
+    //   R5 2023/03 p.9・R6〜R8 p.7/p.5/p.7）は万円で、歳入は村税・交付金・繰入金・その他の収入・地方交付税・国庫支出金・県支出金・村債の8区分にまとめている。
+    //   R4・R5 は図版・円グラフ、R6〜R8 は歳出が性質別だけ。WARP は館内限定、Wayback の CDX は Temporarily Offline で未確認。
+    code: "294462", name: "天川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の当初予算の記事は万円で、歳入を8つの区分にまとめていて款ごとになっていない。",
+    url: "https://www.vill.tenkawa.nara.jp/office/administration/finance",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
+  },
+  // ---- 第218巡ここまで ----
   {
     // 田野町（393037）R8〜R5。R4〜R2 は旧サイトの予算書の総括（WARP）で収録済み。2025-03 の改装後の現行サイトは分類「予算」「財政」「決算」が
     //   「現在、掲載情報はありません。」で、旧サイトの総務課一覧（WARP 2021-06〜2025-03 の6時点）にも R5 以降の予算のページが無い。
