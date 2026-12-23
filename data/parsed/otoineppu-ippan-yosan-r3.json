@@ -1,0 +1,424 @@
+{
+  "docType": "budget-book",
+  "sourceId": "otoineppu-ippan-yosan-r3",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-23T14:04:00.619Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R3",
+  "account": "一般会計",
+  "revenueTotal": 1954000,
+  "expenditureTotal": 1954000,
+  "prevRevenueTotal": 1983000,
+  "prevExpenditureTotal": 1983000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "村税",
+      "amount": 86717,
+      "prevAmount": 87587,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 49428,
+      "prevAmount": 49212,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 100,
+      "prevAmount": 100,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 200,
+      "prevAmount": 150,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 150,
+      "prevAmount": 150,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 180,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 18500,
+      "prevAmount": 17000,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "自動車取得税交付金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 3000,
+      "prevAmount": 2400,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 110,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 1325000,
+      "prevAmount": 1320000,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 873,
+      "prevAmount": 2177,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 49978,
+      "prevAmount": 51504,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 85984,
+      "prevAmount": 85767,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "道支出金",
+      "amount": 34083,
+      "prevAmount": 32402,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 19084,
+      "prevAmount": 20877,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄附金",
+      "amount": 6100,
+      "prevAmount": 3100,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 141927,
+      "prevAmount": 167173,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 8000,
+      "prevAmount": 8000,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 21884,
+      "prevAmount": 31297,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "村債",
+      "amount": 102700,
+      "prevAmount": 104100,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 1
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 19186,
+      "prevAmount": 19552,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 167650,
+      "prevAmount": 174210,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 229711,
+      "prevAmount": 232305,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 202813,
+      "prevAmount": 191492,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "労働費",
+      "amount": 332,
+      "prevAmount": 336,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 28756,
+      "prevAmount": 31879,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 119759,
+      "prevAmount": 108619,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 144683,
+      "prevAmount": 174182,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 99112,
+      "prevAmount": 109711,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 172051,
+      "prevAmount": 174820,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 5,
+      "prevAmount": 5,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 323709,
+      "prevAmount": 320425,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 1,
+      "prevAmount": 1,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "給与費",
+      "amount": 442816,
+      "prevAmount": 444093,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 15,
+      "kanName": "予備費",
+      "amount": 3416,
+      "prevAmount": 1370,
+      "locator": {
+        "file": "R3ippankaikei-yosan.pdf",
+        "page": 2
+      }
+    }
+  ]
+}
