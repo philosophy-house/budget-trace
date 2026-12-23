@@ -84182,6 +84182,49 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第207巡ここまで ----
+  // ==== 第220巡（2026-12-23・docs/data-sources.md §13-238）====
+  // 大和村（鹿児島県大島郡・団体コード465232 ＝ 総務省 R6.json から実引き。⚠ 神奈川県大和市 142131 が "yamato"・熊本県山都町 434477 が "yamato-kumamoto" ⇒ "yamato-kagoshima"）。
+  //   財政＞予算・決算（/hpkanri/sonse/zaise/yosan-kessan/index.html）の年度ページ「令和N年度歳入予算額」「歳出予算額」にある PDF（各1ページ・千円）。
+  //   表題は「R７ 歳入当初予算額」「R７ 歳出当初予算額」、列は「区分・当年度・構成比・前年度・比較」。款番号なし・合計ラベル「合計」・減は「-」。
+  //   ⚠ PDF 本体に村名が無い（表題だけ）。取り違えは取得元 URL で確かめる。
+  //   前年度列は当初（R7←R6・R6←R5・R5←R4・R4←R3 で全款一致。R3←R2 は自動車取得税交付金→環境性能割交付金の名前替えだけ）。
+  //   R3 は歳入「法人事業税交付金」の前年度セルが空欄で比較列を前年度と読み、前年度 Σ が +700 ずれる。prevBlankAsZero は款番号の指定なので
+  //   kanNoless の様式では使えない ⇒ パーサ待ち（unrecordable.ts）。R8 は年度ページが無い（unrecordable.ts）。
+  //   リンクの条項は無い ⇒ noDeepLink なし。
+  ...([
+    ["R7", "r7_sainyuuyosan.pdf", "r7_saisyutuyosann.pdf", "r7"],
+    ["R6", "r6_sainyuuyosan.pdf", "r6_saisyutuyosann.pdf", "r6"],
+    ["R5", "r5_sainyuuyosan.pdf", "r5_saisyutuyosann.pdf", "r5"],
+    ["R4", "r4_sainyuuyosan.pdf", "r4_saisyutuyosann.pdf", "r4"],
+    ["R2", "02r2sainyuuyosanngaku.pdf", "04r2saishutuyosanngaku.pdf", "r2"],
+  ] as const).map(([fy, rev, exp, y]) => ({
+    id: `yamato-kagoshima-yosan-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 大和村一般会計 歳入・歳出当初予算額`,
+    publisher: "大和村",
+    url: null,
+    urls: [
+      `https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/${rev}`,
+      `https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/${exp}`,
+    ],
+    landingPage: `https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/${y}sainyuuyosanngaku.html`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "大和村（一般会計・団体コード465232）",
+    license: "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenueFile: rev,
+      expenditureFile: exp,
+      revenuePage: 1,
+      expenditurePage: 1,
+      revenueHeading: "歳入当初予算額",
+      expenditureHeading: "歳出当初予算額",
+      revenueTotalLabel: "合計",
+      expenditureTotalLabel: "合計",
+      kanNoless: true,
+    },
+  } satisfies SourceEntry)),
+  // ---- 第220巡ここまで ----
   // ==== 第208巡（2026-12-17・docs/data-sources.md §13-226）====
   // 北塩原村（福島県耶麻郡・団体コード074021 ＝ 総務省 R6.json から実引き）。総務企画課「当初予算」（/soshiki/somukikaku/4179.html）の
   //   「令和N年度 一般会計予算書」の「歳入歳出予算事項別明細書 １ 総括」。千円。歳入21〜22款・歳出14款。各年度とも表紙 p.1 に村名がある。

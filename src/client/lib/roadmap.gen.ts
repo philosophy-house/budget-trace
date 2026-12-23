@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1345,
+  "budgetCount": 1346,
   "councilCount": 474,
-  "latestFetchedAt": "2026-12-17",
+  "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8650,
-  "fileCount": 11383,
+  "sourceCount": 8655,
+  "fileCount": 11393,
   "archivedCount": 7230,
   "licenseOpen": 164,
-  "licensePermission": 8389,
+  "licensePermission": 8394,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -6063,6 +6063,12 @@ export const ROADMAP_PROGRESS = {
       "code": "464911",
       "years": 5,
       "range": "R4〜R8（5年度）"
+    },
+    {
+      "name": "大和村",
+      "code": "465232",
+      "years": 5,
+      "range": "R2〜R7（5年度）"
     },
     {
       "name": "瀬戸内町",
