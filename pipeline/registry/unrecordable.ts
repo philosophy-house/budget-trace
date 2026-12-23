@@ -10725,17 +10725,9 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
   },
   {
-    // 黒滝村（294446）R8・R6。R7 は予算書の総括で収録済み。R8（R08_ippan_00.pdf）と R6（R06_ippan_00.pdf）の予算書は10ページで、
-    //   予算条文・第1表（款・項の当年度の額だけ）・第2表 地方債まで。事項別明細書が無く、media にも別ファイルが無い。
-    code: "294446", name: "黒滝村", dataset: "budget", fiscalYears: ["R8", "R6"],
-    categories: ["format-mismatch"],
-    reason: "掲載されている予算書が第1表（款・項の当年度の金額）までで、前年度の額が載った事項別明細書が無い。",
-    url: "https://www.vill.kurotaki.nara.jp/gyosei/yosansyo/",
-    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-236",
-  },
-  {
     // 黒滝村（294446）R5〜R2。予算書の年度ページは yosansyo_r06〜r08 の3つだけで、media の検索（R05〜R02）でも予算書0件。
     //   WARP の予算書ページの初回収集は 2024-06-06（R6 だけ）、2023-06-06 の財政カテゴリに予算書の項目は無い。広報くろたき4月号は万円に丸めた円グラフと増減率。
+    //   R8〜R6 は予算書の総括で収録済み。
     code: "294446", name: "黒滝村", dataset: "budget", fiscalYears: ["R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
     reason: "この年度の予算書が村のウェブサイトに無い。広報紙の予算の記事は万円に丸めた円グラフと増減率で、前年度の額が無い。",

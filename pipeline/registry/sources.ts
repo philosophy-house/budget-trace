@@ -84581,33 +84581,43 @@ export const SOURCES: SourceEntry[] = [
       expenditureHeaderExtra: "一般財源",
     },
   } satisfies SourceEntry)),
-  // 黒滝村（奈良県吉野郡・団体コード294446 ＝ 総務省 R6.json から実引き）。予算書（/gyosei/yosansyo/ の子ページ yosansyo_r0N）の
-  //   令和7年度一般会計予算書の「歳入歳出予算事項別明細書 １. 総括」（千円）。物理 p.14（歳入）・p.15（歳出）。歳入21款・歳出14款。
+  // 黒滝村（奈良県吉野郡・団体コード294446 ＝ 総務省 R6.json から実引き）。予算書（/gyosei/yosansyo/ の子ページ yosansyo_r06〜r08）の
+  //   一般会計予算書（R0N_ippan_00.pdf・DocuWorks）の「歳入歳出予算事項別明細書 １. 総括」（千円）。物理ページは R8 13/14、R7・R6 14/15。歳入21款・歳出14款。
   //   ⚠ HeaderExtra を外すと、款1 が「歳入歳出予算事項別明細書総括村税」「一般財源国県支出金地方債その他議会費」のまま Σ差0 で通る。
-  //   前年度列は当初（R6 予算書の第1表と歳入21款・歳出14款の全件が一致）。予算書に「骨格」0件。
-  //   R8・R6 の予算書は10ページで第1表（当年度の款・項の額）までしか無く前年度の列が無い、R5〜R2 は掲載が無い ⇒ unrecordable.ts。
+  //   前年度列は当初（R8←R7・R7←R6 で全款一致）。
+  //   ⚠ 骨格予算: R5（広報くろたき 2023年4月号 p.3「令和５年度当初予算は、骨格予算とさせていただき、政策的な予算につきましては、次期村長に委ねたいと考えています。」）
+  //     ⇒ R6 に前年度の注記、skeleton-budgets.ts に R5。R6・R7・R8 の予算書は「骨格」0件。
+  //   ⚠ 偵察は R8・R6 を「10ページで第1表だけ」と報告したが誤り（取得途中で切れた版を見た疑い）。実物は R8 101ページ・R6 100ページの全冊（レビューで判明）。
+  //   R5〜R2 は掲載が無い ⇒ unrecordable.ts。
   // ライセンス: 著作権・リンクの条項がサイトに無くフッターだけ（運用管理規約は掲載基準・削除・免責・改変の条だけ。
   //   オープンデータ CC BY 4.0 は「指定緊急避難場所一覧」の1件だけで予算に及ばない）⇒ license-no-grant.ts。リンクの条項も無い ⇒ noDeepLink なし。
-  {
-    id: "kurotaki-yosansho-r7",
-    title: "令和7年度 黒滝村一般会計予算書（歳入歳出予算事項別明細書 総括）",
+  ...([
+    ["R8", "2026/03/R08_ippan_00.pdf", "yosansyo_r08", 13],
+    ["R7", "2025/03/R07_ippan_00.pdf", "yosansyo_r07", 14],
+    ["R6", "2024/03/R06_ippan_00.pdf", "yosansyo_r06", 14],
+  ] as const).map(([fy, file, page, rp]) => ({
+    id: `kurotaki-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 黒滝村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
     publisher: "黒滝村",
-    url: "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2025/03/R07_ippan_00.pdf",
-    landingPage: "https://www.vill.kurotaki.nara.jp/gyosei/yosansyo_r07/",
-    kind: "pdf",
-    fiscalYear: "R7",
+    url: `https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/${file}`,
+    landingPage: `https://www.vill.kurotaki.nara.jp/gyosei/${page}/`,
+    kind: "pdf" as const,
+    fiscalYear: fy,
     scope: "黒滝村（一般会計・団体コード294446）",
     license: "© 黒滝村 All rights reserved.",
-    parser: "kofu-yosansho",
+    parser: "kofu-yosansho" as const,
     parserOptions: {
-      revenuePage: 14,
-      expenditurePage: 15,
+      revenuePage: rp,
+      expenditurePage: rp + 1,
       revenueHeading: "（歳入）",
       expenditureHeading: "（歳出）",
       revenueHeaderExtra: "事項別明細書|総括",
       expenditureHeaderExtra: "財源内訳|特定財源|一般財源|国県支出金",
+      ...(fy === "R6"
+        ? { prevNote: "前年度（令和5年度）の当初予算は骨格予算でした（広報くろたき 2023年4月号の前村長の文による）。前年度の額はその骨格予算の当初の額で、その後の補正による肉付け後の額ではありません。" }
+        : {}),
     },
-  },
+  } satisfies SourceEntry)),
   // ---- 第218巡ここまで ----
   // 田野町（高知県安芸郡・団体コード393037 ＝ 総務省 R6.json から実引き）。旧サイト（WordPress・tanocho.jp/cms/）の
   //   「令和N年度予算について」に置かれていた一般会計予算書の「1.総括 歳入歳出予算事項別明細書（当初予算）」（千円）。

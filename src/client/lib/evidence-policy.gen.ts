@@ -66121,9 +66121,21 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "西粟倉村ホームページに掲載されている個々の情報（文章、写真、イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
+  "/sources/kurotaki-yosansho-r8/R08_ippan_00.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2026/03/R08_ippan_00.pdf",
+    "license": "© 黒滝村 All rights reserved.",
+    "target": "file"
+  },
   "/sources/kurotaki-yosansho-r7/R07_ippan_00.pdf": {
     "mode": "origin",
     "href": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2025/03/R07_ippan_00.pdf",
+    "license": "© 黒滝村 All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kurotaki-yosansho-r6/R06_ippan_00.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.kurotaki.nara.jp/cms/wp-content/uploads/2024/03/R06_ippan_00.pdf",
     "license": "© 黒滝村 All rights reserved.",
     "target": "file"
   },

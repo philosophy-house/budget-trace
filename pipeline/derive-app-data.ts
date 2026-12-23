@@ -5803,8 +5803,10 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `minamiyamashiro-yosansho-${fy}`, muniCode: "263672", muniName: "南山城村", prefName: "京都府", isPref: false,
     })),
     // ---- 第218巡（§13-236）----。一般会計当初予算書の総括。
-    // 黒滝村は R7 だけ（R8・R6 は予算書が第1表まで、R5〜R2 は掲載なし ⇒ unrecordable.ts）。
-    { srcId: "kurotaki-yosansho-r7", muniCode: "294446", muniName: "黒滝村", prefName: "奈良県", isPref: false },
+    // 黒滝村は R8〜R6（R5〜R2 は掲載なし ⇒ unrecordable.ts。R6 の前年度は R5 の骨格予算）。
+    ...(["r8", "r7", "r6"] as const).map((fy) => ({
+      srcId: `kurotaki-yosansho-${fy}`, muniCode: "294446", muniName: "黒滝村", prefName: "奈良県", isPref: false,
+    })),
     // 西粟倉村は R8〜R3（R2 は予算書の掲載なし ⇒ unrecordable.ts）。
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
       srcId: `nishiawakura-yosansho-${fy}`, muniCode: "336432", muniName: "西粟倉村", prefName: "岡山県", isPref: false,

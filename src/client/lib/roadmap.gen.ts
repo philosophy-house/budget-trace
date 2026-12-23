@@ -18,11 +18,11 @@ export const ROADMAP_PROGRESS = {
   "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8657,
-  "fileCount": 11390,
+  "sourceCount": 8659,
+  "fileCount": 11392,
   "archivedCount": 7230,
   "licenseOpen": 164,
-  "licensePermission": 8396,
+  "licensePermission": 8398,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -6889,6 +6889,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "王寺町",
       "code": "294250",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "黒滝村",
+      "code": "294446",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },

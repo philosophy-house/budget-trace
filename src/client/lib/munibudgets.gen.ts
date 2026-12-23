@@ -9587,7 +9587,9 @@ export const MUNI_BUDGET_INDEX: Record<string, MuniBudgetIndexEntry> = {
     "prefName": "奈良県",
     "isPref": false,
     "fys": [
-      "R7"
+      "R8",
+      "R7",
+      "R6"
     ],
     "hasProjects": false
   },

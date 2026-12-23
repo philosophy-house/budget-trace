@@ -3479,11 +3479,6 @@ export const UNRECORDABLE_BY_CODE: Record<string, Record<string, UnrecordableNot
   "294446": {
     "budget": [
       {
-        "fyLabel": "令和8年度・令和6年度",
-        "reason": "掲載されている予算書が第1表（款・項の当年度の金額）までで、前年度の額が載った事項別明細書が無い。",
-        "checkedOn": "2026-12-23"
-      },
-      {
         "fyLabel": "令和5年度・令和4年度・令和3年度・令和2年度",
         "reason": "この年度の予算書が村のウェブサイトに無い。広報紙の予算の記事は万円に丸めた円グラフと増減率で、前年度の額が無い。",
         "checkedOn": "2026-12-23"
