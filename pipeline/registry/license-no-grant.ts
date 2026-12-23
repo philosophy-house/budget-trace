@@ -508,4 +508,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "天龍村", license: "Copyright (C)2002-2026 Village of Tenryu All Rights Reserved" },
   //   泰阜村も同じ（c はラテン小文字のまま）。オープンデータの CC BY 4.0 は避難所の CSV 1件だけで予算に及ばない
   { who: "泰阜村", license: "Copyright c Yasuoka Village." },
+  // 第214巡（2026-12-23・docs/data-sources.md §13-232）: 粟島浦村はサイトに著作権・利用条件・リンクの条項もオープンデータのページも無く、フッターだけ
+  { who: "粟島浦村", license: "© AWASHIMAURAMURA" },
+  // 第213巡（2026-12-23・docs/data-sources.md §13-231）: 音威子府村は著作権・利用規約・免責・リンクのページが無く、全ページ共通のフッターだけ
+  //   （サイトマップに該当0件。北海道オープンデータポータルの音威子府村は道の資料2件で予算は無い）
+  { who: "音威子府村", license: "Copyright © 2012 OTOINEPPU Village. All Rights Reserved." },
 ];

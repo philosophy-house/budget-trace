@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1352,
+  "budgetCount": 1355,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8675,
-  "fileCount": 11408,
+  "sourceCount": 8686,
+  "fileCount": 11424,
   "archivedCount": 7234,
   "licenseOpen": 164,
-  "licensePermission": 8414,
+  "licensePermission": 8425,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -6083,6 +6083,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "大和村",
+      "code": "465232",
+      "years": 5,
+      "range": "R2〜R7（5年度）"
+    },
+    {
       "name": "瀬戸内町",
       "code": "465259",
       "years": 5,
@@ -6313,6 +6319,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "妙高市",
       "code": "152170",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "粟島浦村",
+      "code": "155861",
       "years": 4,
       "range": "R5〜R8（4年度）"
     },
@@ -7059,6 +7071,12 @@ export const ROADMAP_PROGRESS = {
       "code": "472077",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "音威子府村",
+      "code": "014702",
+      "years": 2,
+      "range": "R3〜R7（2年度）"
     },
     {
       "name": "中標津町",
