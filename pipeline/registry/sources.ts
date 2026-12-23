@@ -85053,6 +85053,117 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第213巡ここまで ----
+  // ==== 第217巡（2026-12-23・docs/data-sources.md §13-235）====
+  // 豊根村（愛知県北設楽郡・団体コード235636 ＝ 総務省 R6.json から実引き）。当初予算書及び説明書の「歳入歳出予算事項別明細書 １ 総括」（千円）。
+  //   R8 は「当年度当初予算・中期財政計画」（1037.html）、R7〜R2 は「過去の当初予算書データ」（1021.html）。7冊とも現行サイトにある。
+  //   物理ページは7年度とも歳入 p.21・歳出 p.22（A3 横 1191×842pt）。見出しは「（歳       入）」「（歳       出）」（括弧の中に空白が多い）。
+  //   ⚠ 歳入ページの左に縦書きの「一 般 会 計」があり、-layout だと款6 の行に混ざって款6 が落ちる（Σ が割れる側）⇒ revenueCropX {600,1191}。
+  //   R3 は番号の無い廃止款「自動車取得税交付金 0／1」が村債の下に1行ある（原典どおり）。
+  //   前年度列は当初（R8←R7 … R3←R2 の6組で全款一致。R2 の前年度は H31 予算書の本年度と一致）。
+  //   R5 は村長・村議会議員の同日選挙のため骨格的予算（R5 予算概要 p.2）⇒ R5 と R6 に prevNote（skeleton-budgets.ts）。
+  //   ライセンスはフッターの Copyright だけで規約のページが無い ⇒ license-no-grant.ts。リンク条項も無い。
+  ...([
+    ["R8", "r8yosan_toyone.pdf", "https://www.vill.toyone.aichi.jp/gyosei/gyozaisei/1037.html"],
+    ["R7", "r7yosan_toyone.pdf", "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html"],
+    ["R6", "r6yosan_toyone.pdf", "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html"],
+    ["R5", "r5yosan_toyone.pdf", "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html"],
+    ["R4", "6eecc15e8edc5566a99e6f1766b9c432.pdf", "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html"],
+    ["R3", "eaf33f836ef14a9ada3e3192adc989e6.pdf", "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html"],
+    ["R2", "55d4cbd97d5b98a57ff9c5cca2259aa6.pdf", "https://www.vill.toyone.aichi.jp/soshiki/soumu/zaisei/yosan-zaiseikeikaku/1021.html"],
+  ] as const).map(([fy, file, landingPage]) => ({
+    id: `toyone-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 豊根村一般会計当初予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "豊根村",
+    url: `https://www.vill.toyone.aichi.jp/material/files/group/2/${file}`,
+    landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "豊根村（一般会計・団体コード235636）",
+    license: "Copyright (c) 2024 Toyone Village.All Right Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 21,
+      expenditurePage: 22,
+      revenueHeading: "（歳       入）",
+      expenditureHeading: "（歳       出）",
+      revenueCropX: { from: 600, to: 1191 },
+      ...(fy === "R5"
+        ? { prevNote: "本年度（令和5年度）の当初予算は骨格的予算です（村の「令和5年度予算概要」は、4月23日に村長と村議会議員の同日選挙があることから、政策的経費はできる限り補正予算で計上する骨格的予算としたうえで、継続して実施している補助事業や住民サービスに支障が生じる政策的事業は全額を計上した、と説明しています）。前年当初比は、この骨格的予算と前年度の当初予算との比較です。" }
+        : fy === "R6"
+          ? { prevNote: "前年度（令和5年度）の当初予算は骨格的予算でした（村の「令和6年度予算概要」による）。前年度の額はその骨格的予算の当初の額で、その後の補正による肉付け後の額ではありません。" }
+          : {}),
+    },
+  } satisfies SourceEntry)),
+  // 白川村（岐阜県大野郡・団体コード216046 ＝ 総務省 R6.json から実引き。⚠ 加茂郡白川町 215066＝shirakawa-gifu・加茂郡東白川村とは別団体 ⇒ スラグ shirakawa-mura）。
+  //   「予算状況について」（/1393.htm）の「予算の概要」PDF（千円・本年度当初／前年度当初）。ファイル名は年度ごとに不規則。予算書はウェブに無い。
+  //   R5〜R2 は「一般会計予算の比較」（歳入 p.2・歳出 p.3・合計行「計」）で、資料の中に団体名の印字が無い（着地ページ・村税／村債の款名・前年度の鎖で特定）。
+  //   ⚠ R5〜R2 は款番号の後に全角「．」があり、kanNamePrefixStrip が無いと「．地方交付税」のように Σ差0 のまま款名が壊れる。
+  //   R6 は「（２） 一般会計の概要」の「歳入（目的別）」「歳出（目的別）」（p.3/4・合計行「合 計」）。歳出の「12．諸支出金」は両年度とも空欄で款として出ない（Σ に影響なし）。
+  //   前年度列は当初（R3←R2 … R6←R5 で全款一致。R2 の前年度列は H31 概要の本年度と全款一致）。資料に「骨格」0件。
+  //   R8・R7 は同じ表に構成比の順位の印「(1)〜(5)」が金額の左に入り、いまのパーサでは読めない ⇒ unrecordable.ts（パーサ待ち）。
+  //   リンクは「原則自由」（トップは推奨だけ）⇒ noDeepLink なし。
+  ...([
+    ["R6", "R6yosangaiyou.pdf", 3, 4, "歳入（目的別）", "歳出（目的別）", "合計"],
+    ["R5", "20231393-1.pdf", 2, 3, "一般会計予算の比較", "歳出", "計"],
+    ["R4", "yosan04-01.pdf", 2, 3, "一般会計予算の比較", "歳出", "計"],
+    ["R3", "r3tousyogaiyou.pdf", 2, 3, "一般会計予算の比較", "歳出", "計"],
+    ["R2", "r2tousyogaiyou.pdf", 2, 3, "一般会計予算の比較", "歳出", "計"],
+  ] as const).map(([fy, file, rp, ep, rh, eh, tl]) => ({
+    id: `shirakawa-mura-yosangaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 白川村（岐阜県）一般会計当初予算の概要`,
+    publisher: "白川村",
+    url: `https://www.vill.shirakawa.lg.jp/secure/1393/${file}`,
+    landingPage: "https://www.vill.shirakawa.lg.jp/1393.htm",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "白川村（一般会計・団体コード216046）",
+    license: "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は白川村に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp,
+      expenditurePage: ep,
+      revenueHeading: rh,
+      expenditureHeading: eh,
+      revenueTotalLabel: tl,
+      expenditureTotalLabel: tl,
+      ...(fy === "R6" ? {} : { kanNamePrefixStrip: "．" }),
+    },
+  } satisfies SourceEntry)),
+  // 御杖村（奈良県宇陀郡・団体コード293865 ＝ 総務省 R6.json から実引き）。一般会計予算書の「歳入歳出予算事項別明細書 １ 総括」（千円）。
+  //   御杖村掲示板「財政関係（予算等）」（2338.html・2023-01-01 作成）。現行は R8・R7 だけで、R6・R5 は発行元から消えて WARP にだけある。
+  //   物理ページは R8・R7 9/10、R6 13/14（印字 +2）、R5 15/16（印字 +7）— 年度ごとに違う。見出しは「（歳       入）」「（歳     出）」。
+  //   款番号は 5・10・15… の飛び番、「使用料及手数料」（「び」なし）、災害復旧費・諸支出金の款は無い（いずれも原典どおり）。
+  //   前年度列は当初（R8←R7・R7←R6・R6←R5 で全33款一致。R5 の前年度合計 2,347,000 は広報みつえ R4 4月号の R4 一般会計と一致）。予算書・広報に「骨格予算」0件。
+  //   R4 以前は予算のページ自体が無く、ウェブに予算書が無い ⇒ unrecordable.ts。
+  //   ライセンスは全ページ共通のフッターの Copyright だけ（オープンデータ規約は避難場所一覧の1件に限る）⇒ license-no-grant.ts。リンク条項も無い。
+  ...([
+    ["R8", "https://www.vill.mitsue.nara.jp/material/files/group/3/R8yosan_ippan.pdf",
+      "https://www.vill.mitsue.nara.jp/kurashi/mitsuekeiziban/2338.html", 9],
+    ["R7", "https://www.vill.mitsue.nara.jp/material/files/group/3/R7yosan-ippan.pdf",
+      "https://www.vill.mitsue.nara.jp/kurashi/mitsuekeiziban/2338.html", 9],
+    ["R6", "https://warp.ndl.go.jp/20240606/20240606001345/https://www.vill.mitsue.nara.jp/material/files/group/3/R6yosan_ippan.pdf",
+      "https://warp.ndl.go.jp/20240606/20240605225945/https://www.vill.mitsue.nara.jp/kurashi/mitsuekeiziban/2338.html", 13],
+    ["R5", "https://warp.ndl.go.jp/20230606/20230606000935/https://www.vill.mitsue.nara.jp/material/files/group/3/R5yosansyo_ippan.pdf",
+      "https://warp.ndl.go.jp/20230606/20230605223244/https://www.vill.mitsue.nara.jp/kurashi/mitsuekeiziban/2338.html", 15],
+  ] as const).map(([fy, url, landingPage, rp]) => ({
+    id: `mitsue-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 御杖村一般会計予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "御杖村",
+    url,
+    landingPage,
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "御杖村（一般会計・団体コード293865）",
+    license: "Copyright (c) 2019 Mitsue village.All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp,
+      expenditurePage: rp + 1,
+      revenueHeading: "（歳入）",
+      expenditureHeading: "（歳出）",
+    },
+  } satisfies SourceEntry)),
+  // ---- 第217巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

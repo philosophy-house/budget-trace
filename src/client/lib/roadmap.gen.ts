@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1357,
+  "budgetCount": 1360,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8694,
-  "fileCount": 11432,
-  "archivedCount": 7234,
+  "sourceCount": 8710,
+  "fileCount": 11448,
+  "archivedCount": 7236,
   "licenseOpen": 164,
-  "licensePermission": 8433,
+  "licensePermission": 8449,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2857,6 +2857,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "武豊町",
       "code": "234478",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "豊根村",
+      "code": "235636",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -5753,6 +5759,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（5年度）"
     },
     {
+      "name": "白川村",
+      "code": "216046",
+      "years": 5,
+      "range": "R2〜R6（5年度）"
+    },
+    {
       "name": "浜松市",
       "code": "221309",
       "years": 5,
@@ -6487,6 +6499,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "田原本町",
       "code": "293636",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "御杖村",
+      "code": "293865",
       "years": 4,
       "range": "R5〜R8（4年度）"
     },

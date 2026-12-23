@@ -516,4 +516,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第216巡（2026-12-23・docs/data-sources.md §13-234）: 北相木村は著作権・利用条件の条項がサイトに無くフッターだけ
   //   （フッターの「著作権について」のリンク先 /docs/283.html はプライバシーポリシー・免責事項 /docs/321.html に利用条件なし・オープンデータのページなし）
   { who: "北相木村", license: "Copyright © 2017 Kitaaiki Village. All rights Reserved." },
+  // 第217巡（2026-12-23・docs/data-sources.md §13-235）: 豊根村は著作権・利用条件・リンクのページがサイトに無く、全ページ共通のフッターだけ
+  //   （サイトマップ・行政情報・行財政・広報・リンク集を確認。オープンデータのページも無い）。原文は「All Right」（単数）
+  { who: "豊根村", license: "Copyright (c) 2024 Toyone Village.All Right Reserved." },
+  //   御杖村も著作権・利用規約・リンクのページが無く、全ページ共通のフッターだけ（サイトマップを確認。オープンデータ利用規約は
+  //   オープンデータサイトと避難場所一覧の1件に限る）
+  { who: "御杖村", license: "Copyright (c) 2019 Mitsue village.All Rights Reserved." },
 ];
