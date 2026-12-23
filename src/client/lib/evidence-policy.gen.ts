@@ -65851,6 +65851,66 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "このホームページに掲載されている文章、写真、イラストレーション等に関する著作権は喜茂別町が保有しています。ただし一部の写真の著作権などについては原著作者が所有している場合があります。私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ずまちづくり振興課まちづくり振興係にお問い合わせください。",
     "target": "page"
   },
+  "/sources/yamato-kagoshima-yosan-r7/r7_sainyuuyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r7_sainyuuyosan.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r7/r7_saisyutuyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r7_saisyutuyosann.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r6/r6_sainyuuyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r6_sainyuuyosan.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r6/r6_saisyutuyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r6_saisyutuyosann.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r5/r5_sainyuuyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r5_sainyuuyosan.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r5/r5_saisyutuyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r5_saisyutuyosann.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r4/r4_sainyuuyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r4_sainyuuyosan.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r4/r4_saisyutuyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/r4_saisyutuyosann.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r2/02r2sainyuuyosanngaku.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/02r2sainyuuyosanngaku.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/yamato-kagoshima-yosan-r2/04r2saishutuyosanngaku.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/documents/04r2saishutuyosanngaku.pdf",
+    "license": "当ホームページは大和村のオフィシャルホームページになります。著作権は大和村に属し、掲載の記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
   "/sources/kitashiobara-yosansho-r8/5591.pdf": {
     "mode": "origin",
     "href": "https://www.vill.kitashiobara.fukushima.jp/soshiki/somukikaku/4179.html",

@@ -10541,6 +10541,80 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-225",
   },
   // ---- 第207巡ここまで ----
+  // ---- 第220巡（§13-238）----
+  {
+    // 大和村（465232）R3。「R３ 歳入当初予算額」（documents/r3_sainyuuyosan.pdf）の「法人事業税交付金 700 0.0%（空白）700」で前年度セルが空欄。既定の列順では比較の 700 を前年度に読み、
+    //   歳入の前年度 Σ が +700 ずれる（validate は warning どまり）。prevBlankAsZero は款番号の指定で kanNoless の様式では使えず、amountTypos は同じ行に 700 が2回あるので使えない。
+    code: "465232", name: "大和村", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["parser-unsupported"],
+    reason: "原典の表で、ある款の前年度の欄が空欄になっており、いまの読み取り処理では隣の比較の列の値を前年度の額として読んでしまう。",
+    url: "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/r3sainyuuyosanngaku.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-238",
+  },
+  {
+    // 大和村（465232）R8。財政＞予算・決算の一覧は R7 まで（R7 の年度ページは 2025-09-04 掲載）。推測名 r8sainyuuyosanngaku.html・documents/r8_…・r08_… は 404（2026-12-23）。
+    code: "465232", name: "大和村", dataset: "budget", fiscalYears: ["R8"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算額の資料が村のウェブサイトに掲載されていない。",
+    url: "https://www.vill.yamato.lg.jp/hpkanri/sonse/zaise/yosan-kessan/index.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-238",
+  },
+  {
+    // 諸塚村（454290）。行財政のページは財務書類・財政状況資料集・コロナ交付金の効果検証だけ。村報もろつか4月号（no_889.pdf R6 p.7・no_901.pdf R7 p.8・No_913.pdf R8 p.6）は
+    //   款別が円グラフのラベル（当年度だけ）、前年度と並ぶ表は「一般会計予算 歳出（性質別）」、歳入は「その他」「※交付金」にまとめる。議会だより No.185（R7）も歳出12款の当年度額だけ。
+    //   R5〜R2 は現行サイトに村報が無く、旧サイトの写し（Wayback）は調査時に停止中で未確認 ⇒ 載せない。
+    code: "454290", name: "諸塚村", dataset: "budget", fiscalYears: ["R8", "R7", "R6"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。村報の当初予算の記事は、款別の額が当年度だけの円グラフで、前年度と並べた表は性質別だけ。歳入は一部の款をまとめた区分。",
+    url: "https://www.vill.morotsuka.miyazaki.jp/sonsei/gyozaisei/index.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-238",
+  },
+  {
+    // 西米良村（454036）。財政のページは当初予算主要事業（R8〜R4・款別の表なし、総額と性質別だけ）・決算の概要・経営比較分析表・林業公社だけ。議会だより 5月号（No.157〜177）は
+    //   R7・R6 が「総務費・消防費」などにまとめた7区分、R5〜R2 が款ごとの円グラフ（万円・構成比）で、どの年度も前年度列が無い。R8 の議会だよりは未掲載。
+    code: "454036", name: "西米良村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・款別の予算の概要が掲載されていない。議会だよりの当初予算の記事は款別の額が当年度だけ（一部の年度は款をまとめた区分）で、前年度の額が無い。",
+    url: "https://www.vill.nishimera.lg.jp/village/category/c-00-admininfo/c-05",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-238",
+  },
+  {
+    // 産山村（434256）。財政のページは財政状況資料集と健全化判断比率だけ。サイト全体（916ページ・949ファイル）に予算書・当初予算説明書は0件。広報うぶやま5月号（R8〜R2）と議会だより5月号（R8〜R5）の
+    //   予算特集は目的別の当年度額（画像）と総額の前年度比だけで、歳入は「繰入金ほか」「地方譲与税ほか」。紙面に「広報うぶやま５月号に併せて配布される…当初予算説明書」とある。
+    code: "434256", name: "産山村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch", "scanned-image"],
+    reason: "村のウェブサイトに予算書・予算の説明書が掲載されていない（説明書は広報紙と一緒に紙で配られる）。広報紙・議会だよりの当初予算は款別の額が当年度だけで、歳入は一部の款をまとめた区分。表は画像で文字のデータが無い。",
+    url: "https://www.ubuyama-v.jp/sonseijoho/muranozaisei/index.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-238",
+  },
+  {
+    // 五木村（435112）。予算のカテゴリ（list00582）は記事0件（Wayback 2020・2022 も平成18年度の財政の1件だけ）。議会だより「やまめ」3月定例会号: R8 155号・R5〜R2 は款別が円グラフ（万円）で
+    //   前年度との比較表は会計別、R7 152号の款別表は「今年度予算額・構成比・対前年度増減率」だけ（前年度の額の列なし）、R6 148号はスキャン。
+    code: "435112", name: "五木村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。議会だよりの当初予算の記事は款別の額が円グラフか当年度と増減率だけの表で、前年度の額が無い。",
+    url: "https://www.vill.itsuki.lg.jp/list00525.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-238",
+  },
+  {
+    // 十島村（463043）。財政状況のページは決算・健全化比率・財務書類・財政状況資料集・消費税の使途だけ（Wayback の zaisei ディレクトリにも予算の PDF は無い）。広報としま「当初予算について報告します！」は
+    //   会計別の総額と性質別、R3（No.251）・R2（No.245）と議会だより No.113（R8）の目的別は公債費などを欠き（「※災害復旧費、貸付金、予備費は除く」）、前年度額は R3 の一部の増減額だけ。
+    code: "463043", name: "十島村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch", "scanned-image"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の記事は会計別の総額と性質別の歳出が中心で、款別の表は一部の款を欠き前年度の額が無い。多くの年度は画像で文字のデータが無い。",
+    url: "https://www.tokara.jp/profile/administration/zaisei/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-238",
+  },
+  {
+    // 三島村（463035）。財政状況のページは決算財政状況資料集・財務書類・消費税の使途だけ（サイトマップ全件に予算書0件）。議会だより3月定例会号: R8〜R5 は当年度の款別（万円）だけ、
+    //   R4・R3 は前年度と並ぶが万円で、R4 号は R3 当初を本文 19億5600万円・グラフ 19億2078万円と食い違えて書く。歳入は「交付金」1行にまとめる。R2 は総額だけ。
+    code: "463035", name: "三島村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。議会だよりの当初予算の記事は万円に丸めたグラフで、歳入は一部の款をまとめた区分。多くの年度は前年度の額が無い。",
+    url: "https://mishimamura.com/gyousei/zaisei/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-238",
+  },
+  // ---- 第220巡ここまで ----
   // ---- 第208巡（2026-12-17・docs/data-sources.md §13-226）----
   {
     // 北塩原村（074021）R5〜R2。当初予算のページ（4179.html）は R8〜R6 だけで、Wayback の旧サイト（/bunya/zaisei/）にも予算書は無い。

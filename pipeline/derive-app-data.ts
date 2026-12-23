@@ -5781,6 +5781,12 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kimobetsu-yosansho-${fy}`, muniCode: "013986", muniName: "喜茂別町", prefName: "北海道", isPref: false,
     })),
     // ---- 第207巡ここまで ----
+    // 第220巡（§13-238）。一般会計の歳入・歳出当初予算額（財政のページの年度ページ）。
+    // 大和村（鹿児島）は R7・R6・R5・R4・R2（R3 は前年度の空欄セルでパーサ待ち、R8 は掲載なし ⇒ unrecordable.ts）。
+    ...(["r7", "r6", "r5", "r4", "r2"] as const).map((fy) => ({
+      srcId: `yamato-kagoshima-yosan-${fy}`, muniCode: "465232", muniName: "大和村", prefName: "鹿児島県", isPref: false,
+    })),
+    // ---- 第220巡ここまで ----
     // 第208巡（§13-226）。一般会計当初予算。北塩原村・東秩父村・檜原村は予算書の総括、普代村は「当初予算（案）概要説明資料【資料編】」。
     // 北塩原村は R8〜R6（R5 以前はウェブに無い）。
     ...(["r8", "r7", "r6"] as const).map((fy) => ({
