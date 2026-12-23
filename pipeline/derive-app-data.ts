@@ -5603,6 +5603,14 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `kumamura-yosansho-${fy}`, muniCode: "435139", muniName: "球磨村", prefName: "熊本県", isPref: false,
     })),
     // ---- 第204巡ここまで ----
+    // 第212巡（§13-230）。一般会計当初予算。赤井川村は「ことしの村のしごと（予算概要）」、中川町は「当初予算の概要」。
+    // 赤井川村は R8 だけ（R7〜R2 はスキャン画像 ⇒ unrecordable.ts）。
+    { srcId: "akaigawa-kotoshi-no-shigoto-r8", muniCode: "014095", muniName: "赤井川村", prefName: "北海道", isPref: false },
+    // 中川町（北海道）は R7・R5・R2（R8・R6・R4・R3 はスキャン画像 ⇒ unrecordable.ts）。
+    ...(["r7", "r5", "r2"] as const).map((fy) => ({
+      srcId: `nakagawa-hokkaido-yosan-gaiyou-${fy}`, muniCode: "014711", muniName: "中川町", prefName: "北海道", isPref: false,
+    })),
+    // ---- 第212巡ここまで ----
     // 第211巡（§13-229）。一般会計当初予算（予算書の総括）。
     // 小値賀町は R8〜R5（R4〜R2 は予算書がウェブに無い ⇒ unrecordable.ts）。
     ...(["r8", "r7", "r6", "r5"] as const).map((fy) => ({
