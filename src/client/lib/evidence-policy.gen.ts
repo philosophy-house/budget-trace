@@ -66102,5 +66102,17 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20230308/20230307220808/https://tanocho.jp/cms/wp-content/uploads/2020/03/888f4f140d14d3fdc19edde1034a3539.pdf",
     "license": "Copyright(C) Tanocho All rights reserved",
     "target": "file"
+  },
+  "/sources/otoineppu-ippan-yosan-r7/R7ippannkaikeisaisyutusaisyutu-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/R7ippannkaikeisaisyutusaisyutu-yosan.pdf",
+    "license": "Copyright © 2012 OTOINEPPU Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/otoineppu-ippan-yosan-r3/R3ippankaikei-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/R3ippankaikei-yosan.pdf",
+    "license": "Copyright © 2012 OTOINEPPU Village. All Rights Reserved.",
+    "target": "file"
   }
 };

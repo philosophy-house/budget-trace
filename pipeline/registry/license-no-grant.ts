@@ -497,4 +497,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
   //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
   { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
+  // 第213巡（2026-12-23・docs/data-sources.md §13-231）: 音威子府村は著作権・利用規約・免責・リンクのページが無く、全ページ共通のフッターだけ
+  //   （サイトマップに該当0件。北海道オープンデータポータルの音威子府村は道の資料2件で予算は無い）
+  { who: "音威子府村", license: "Copyright © 2012 OTOINEPPU Village. All Rights Reserved." },
 ];

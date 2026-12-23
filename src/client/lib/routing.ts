@@ -1518,6 +1518,9 @@ const MUNI_SLUGS: Record<string, string> = {
   "263672": "minamiyamashiro",
   "393037": "tano",
   // ---- 第210巡ここまで ----
+  // 第213巡（2026-12-23・docs/data-sources.md §13-231）
+  "014702": "otoineppu",
+  // ---- 第213巡ここまで ----
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }

@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1345,
+  "budgetCount": 1346,
   "councilCount": 474,
-  "latestFetchedAt": "2026-12-17",
+  "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8650,
-  "fileCount": 11383,
+  "sourceCount": 8652,
+  "fileCount": 11385,
   "archivedCount": 7230,
   "licenseOpen": 164,
-  "licensePermission": 8389,
+  "licensePermission": 8391,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -7029,6 +7029,12 @@ export const ROADMAP_PROGRESS = {
       "code": "472077",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "音威子府村",
+      "code": "014702",
+      "years": 2,
+      "range": "R3〜R7（2年度）"
     },
     {
       "name": "中標津町",
