@@ -423,6 +423,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "阿武町", license: "Copyright (C)2017 Town Abu. All Rights Reserved." },
   { who: "大宜味村", license: "Copyright (c) 2023 Ogimi village.All Rights Reserved." },
   { who: "球磨村", license: "©2025 Kuma Village" },
+  // 第212巡（2026-12-23・docs/data-sources.md §13-230）。赤井川村はサイトに著作権・利用条件・リンクの条項が無く、全ページ共通のフッターだけ
+  //   （サイトマップ・フッターのリンクはサイトマップ／プライバシーポリシー（個人情報だけ）／リンク集／お問い合わせ／広報。オープンデータのページも無い）
+  { who: "赤井川村", license: "Copyright (c) Akaigawa Village All Rights Reserved." },
   // 第211巡（2026-12-17・docs/data-sources.md §13-229）。小値賀町はサイトに著作権・利用条件・リンクの条項が無く、全ページ共通のフッターだけ
   { who: "小値賀町", license: "Copyright (C)2025 ojika town. All Rights Reserved." },
   //   与那国町も著作権・利用条件・リンクの条項が無く（プライバシーポリシーは「準備中」）、フッターだけ
