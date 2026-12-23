@@ -66102,5 +66102,77 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20230308/20230307220808/https://tanocho.jp/cms/wp-content/uploads/2020/03/888f4f140d14d3fdc19edde1034a3539.pdf",
     "license": "Copyright(C) Tanocho All rights reserved",
     "target": "file"
+  },
+  "/sources/toshimamura-yosansho-r8/__1_____HP____.pdf": {
+    "mode": "origin",
+    "href": "https://www.toshimamura.org/fs/3/4/2/2/9/7/_/__1_____HP____.pdf",
+    "license": "© Toshima mura yakuba. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/toshimamura-yosansho-r7/__1___.pdf": {
+    "mode": "origin",
+    "href": "https://www.toshimamura.org/fs/2/7/1/2/4/8/_/__1___.pdf",
+    "license": "© Toshima mura yakuba. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/toshimamura-yosansho-r6/_03___6__1__________________.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240510/20240510024426/https://www.toshimamura.org/fs/2/2/0/3/8/9/_/_03___6__1__________________.pdf",
+    "license": "© Toshima mura yakuba. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/toshimamura-yosansho-r5/__5_1___.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230509/20230509095920/https://www.toshimamura.org/fs/1/5/9/8/1/5/_/__5_1___.pdf",
+    "license": "© Toshima mura yakuba. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/toshimamura-yosansho-r4/___4__1___________________.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220509/20220509021247/https://www.toshimamura.org/fs/1/1/8/4/0/2/_/___4__1___________________.pdf",
+    "license": "© Toshima mura yakuba. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tenryu-yosan-gaiyou-r4/r4_yosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill-tenryu.jp/wp-content/uploads/2026/02/r4_yosangaiyou.pdf",
+    "license": "Copyright (C)2002-2026 Village of Tenryu All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosansho-r8/令和８年度一般会計予算書（当初）.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yasuoka.nagano.jp/fs/2/0/7/4/6/0/_/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8%EF%BC%88%E5%BD%93%E5%88%9D%EF%BC%89.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosansho-r7/令和7年度一般会計予算書.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yasuoka.nagano.jp/fs/1/8/5/5/2/2/_/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosan-gaiyou-r6/当初予算の概要について.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yasuoka.nagano.jp/fs/1/6/6/1/2/3/_/%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosan-gaiyou-r5/当初予算の概要について.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yasuoka.nagano.jp/fs/1/4/9/8/3/3/_/%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosan-gaiyou-r4/R4当初予算.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yasuoka.nagano.jp/fs/1/4/9/7/9/4/_/R4%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosan-gaiyou-r2/R2tousyoyosankaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210513/20210512192933/https://www.vill.yasuoka.nagano.jp/fs/2/8/5/8/2/_/R2tousyoyosankaiyou.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
   }
 };

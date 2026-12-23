@@ -10724,4 +10724,99 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-228",
   },
   // ---- 第210巡ここまで ----
+  // ==== 第215巡（2026-12-23・docs/data-sources.md §13-233）====
+  {
+    // 小菅村（194425）。総務課のページ（/living/soumu/）の財政の資料は財政状況資料集と財務書類だけで、予算書・予算の概要が無い
+    //   （旧サイト 2019〜2022 の WARP・Wayback の旧ページ /living/soumu/zaisei.html も同じ）。当初予算は広報こすげ5月号
+    //   （no.556・544・532・520・508・496）の p.2〜3 だけで、どれもスキャン画像（pdffonts 0件）。款別の表は当年度の額と構成比だけ・
+    //   前年度は会計別の総額だけ。R2 の号（no.484）はサーバーに無い（404）。
+    code: "194425", name: "小菅村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3"],
+    categories: ["no-material", "scanned-image", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。当初予算が載るのは広報紙の特集だけで、紙をスキャンした画像のため文字のデータが入っていない。款別の表も当年度の額だけで、款ごとの前年度の額が無い。",
+    url: "http://www.vill.kosuge.yamanashi.jp/kouhou/index.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-233",
+  },
+  {
+    // 小菅村（194425）R2。上と同じく予算書・概要が無く、当初予算の特集が載るはずの広報こすげ 2020年5月号（no.484）もサーバーに無い（404。残る最古は no.495）。
+    code: "194425", name: "小菅村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "予算書・予算の概要が村のウェブサイトに無く、当初予算を載せた広報紙の号も掲載されていない。",
+    url: "http://www.vill.kosuge.yamanashi.jp/kouhou/index.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-233",
+  },
+  {
+    // 丹波山村（194433）。財政状況の公表（/gyousei/zaisei/index.html）は地方消費税の使途・財務書類・固定資産台帳・財政状況資料集・経営比較分析表だけ。
+    //   款別の当初予算は広報たばやまの当初予算特集だけで、款別は本年度の額の1列（R8 No.191 p.2 はテキストあり・Σ差0）・前年度は会計別の総額だけ。
+    //   R7〜R2 の号は画像だけ（pdffonts 0件）。Wayback に予算書・概要なし。WARP は館内限定公開。
+    code: "194433", name: "丹波山村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch", "scanned-image"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。当初予算が載るのは広報紙の特集だけで、款別の表は当年度の額だけ、前年度は会計ごとの総額だけ。令和7年度以前の号は画像で文字のデータも入っていない。",
+    url: "https://www.vill.tabayama.yamanashi.jp/gyousei/zaisei/index.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-233",
+  },
+  {
+    // 御蔵島村（133825）。行財政データ（/section/gyosei/datazaisei.html）は財政事情（2011-11〜2024-05）・財政状況資料集・財務書類・経営比較分析表・地方消費税の使途だけで、
+    //   予算書・予算の概要が無い（Wayback の 1,334 URL にも無し）。財政事情の款別の表は予算現額と収入済額・支出済額（当初は会計別の総額だけ）。
+    //   広報みくら R2・R3 の4月号の当初予算は会計別の総額と前年度の総額、R4 は会計別の当年度だけ、R5 以降は当初予算の記事なし。議会だよりの1定号は議決結果だけ。
+    code: "133825", name: "御蔵島村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。財政事情の款別の表は補正後の予算額と執行額で、当初予算は会計ごとの総額しか載っていない。",
+    url: "https://www.vill.mikurasima.tokyo.jp/section/gyosei/datazaisei.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-233",
+  },
+  {
+    // 利島村（133621）R3。第1回定例会議案書（WARP・差替版 r03_1st_gian_ver2.pdf p.342〜344）の総括は Σ差0 だが、
+    //   前年度の合計が歳入 1,447,000・歳出 1,432,304 で原典どうしが食い違う（差 14,696）。歳出の表に災害復旧費の行が無く、原因は未確認。
+    code: "133621", name: "利島村", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["format-mismatch"],
+    reason: "当初予算書の款別の表で、前年度の列の合計が歳入と歳出で食い違っている（歳入 14億4,700万円・歳出 14億3,230万4千円）。前年度の額を確かめられないので収録しない。原因は未確認。",
+    url: "https://warp.ndl.go.jp/20211110/20211110062904/https://www.toshimamura.org/fs/9/3/0/8/4/_/r03_1st_gian_ver2.pdf",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-233",
+  },
+  {
+    // 利島村（133621）R2。WARP の 2020-08・2020-11 の議会のページは議会だより（83〜91号）と選挙結果だけで、議案書の掲載は R3 から。
+    //   議会だより 90・91号に R2 当初の款別は無い。
+    code: "133621", name: "利島村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算書（議案書）が村のウェブサイトに掲載されていない（過去の写しにも無い）。",
+    url: "https://www.toshimamura.org/about/assembly.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-233",
+  },
+  {
+    // 青ヶ島村（134023）。サイトに財政・予算・議会のページが無い。当初予算は広報あおがしま4月号 p.2 の円グラフだけ（R2〜R8）で、
+    //   当年度だけ・歳入歳出とも「その他」に寄せた区分・前年度は総額と増減率だけ（R7 以前はグラフが画像）。R5 号のグラフは区分の値が R4 のまま。
+    //   東京都総務局「市町村当初予算状況」には目的別の行があるが普通会計で前年度の列が無い（2年版をつなぐ新パーサが要る）。WARP は館内限定公開。
+    code: "134023", name: "青ヶ島村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。当初予算が載るのは広報紙の円グラフだけで、款をまとめた区分の当年度の額しか無く、前年度は総額だけ。",
+    url: "https://www.vill.aogashima.tokyo.jp/press/index.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-233",
+  },
+  {
+    // 泰阜村（204145）R3。R8・R7・R6〜R4・R2 は収録済み。予算のリストがあった旧ページ docs/2477.html の WARP の捕捉（2021-05〜2022-02）は R2 が最新、
+    //   2022-05 は R4 だけで、R3 は一度も載っていない。広報やすおか第196号の予算特集は独自区分の歳入と性質別の歳出で款別ではない。
+    code: "204145", name: "泰阜村", dataset: "budget", fiscalYears: ["R3"],
+    categories: ["no-material"],
+    reason: "この年度の当初予算書・当初予算の概要が村のウェブサイトに掲載されていない（過去の写しにも無い）。",
+    url: "https://www.vill.yasuoka.nagano.jp/docs/63787.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-233",
+  },
+  {
+    // 天龍村（204137）R8〜R5・R3。R4 は当初予算概要で収録済み。財務関係 公表資料のページの予算概要は R4・R2 の2件だけで、予算書は無い
+    //   （WordPress のメディア検索も同じ。Wayback の旧サイトにも R4・R2・H31 だけ）。広報天龍4月号は款を抜粋した数行（万円）で款別の表ではない。WARP は未確認。
+    code: "204137", name: "天龍村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R3"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の当初予算書・当初予算の概要が村のウェブサイトに無い。広報紙の当初予算の記事は一部の款を抜き出した数行だけで、款別の表になっていない。",
+    url: "https://www.vill-tenryu.jp/administrative/government_info/pubdocument/soumu_info/info-zaimu-file/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-233",
+  },
+  {
+    // 天龍村（204137）R2。当初予算概要（r2_yosangaiyou.pdf・DocuCentre でスキャン）は R4 と同じ様式の歳入歳出予算対比表が画像で、テキスト層が無い。
+    code: "204137", name: "天龍村", dataset: "budget", fiscalYears: ["R2"],
+    categories: ["scanned-image"],
+    reason: "この年度の当初予算の概要は、款別の表が紙をスキャンした画像で、機械で読める文字が入っていない。",
+    url: "https://www.vill-tenryu.jp/wp-content/uploads/2026/02/r2_yosangaiyou.pdf",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-233",
+  },
+  // ---- 第215巡ここまで ----
 ];
