@@ -63613,6 +63613,30 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "©2025 Kuma Village",
     "target": "file"
   },
+  "/sources/akaigawa-kotoshi-no-shigoto-r8/28ad2743998dc09b316a1a48d90fccd2.pdf": {
+    "mode": "origin",
+    "href": "https://www.akaigawa.com/manage/wp-content/uploads/2026/04/28ad2743998dc09b316a1a48d90fccd2.pdf",
+    "license": "Copyright (c) Akaigawa Village All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nakagawa-hokkaido-yosan-gaiyou-r7/onb6dr000000034o.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+    "license": "当町のサイトの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、中川町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/nakagawa-hokkaido-yosan-gaiyou-r5/ngt2s4000004qcw4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+    "license": "当町のサイトの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、中川町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/nakagawa-hokkaido-yosan-gaiyou-r2/R2yosannogaiyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+    "license": "当町のサイトの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、中川町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
   "/sources/ojika-yosansho-r8/R8_ippannkaikei.pdf": {
     "mode": "origin",
     "href": "https://www.town.ojika.lg.jp/material/files/group/2/R8_ippannkaikei.pdf",

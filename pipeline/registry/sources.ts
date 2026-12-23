@@ -81524,6 +81524,63 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第204巡ここまで ----
+  // ==== 第212巡（2026-12-23・docs/data-sources.md §13-230）====
+  // 赤井川村（北海道余市郡・団体コード014095 ＝ 総務省 R6.json から実引き）。「ことしの村のしごと」（/kurashi/soumu/post.html）の
+  //   R8「ことしの村のしごと ～令和８年度予算概要～」（23ページ・テキスト層あり）の p.4「一般会計の内訳（歳入）」・p.5「一般会計の内訳（歳出）」。
+  //   千円。列は款／本年度予算／割合／前年度予算額／比較（増減・比率）。歳入21款・歳出12款。合計行は「合　　計」。
+  //   前年度列は当初（p.3 本文「前年当初予算に比べ…」・R7 版 p.4・p.5 の本年度列と33款すべて一致＝R7 版はスキャン画像を目で読んで突合）。
+  //   R7〜R2 は同じ様式だがスキャン画像（テキスト層なし）⇒ unrecordable.ts。骨格の記述は R8〜R2 のどの年度にも無い。
+  //   ライセンス: 著作権・利用条件・リンクのページが無く、フッター「Copyright (c) Akaigawa Village All Rights Reserved.」だけ ⇒ license-no-grant.ts。
+  //   リンクの条項が無い ⇒ noDeepLink なし。
+  {
+    id: "akaigawa-kotoshi-no-shigoto-r8",
+    title: "令和8年度 ことしの村のしごと（予算概要）（一般会計 歳入・歳出）",
+    publisher: "赤井川村",
+    url: "https://www.akaigawa.com/manage/wp-content/uploads/2026/04/28ad2743998dc09b316a1a48d90fccd2.pdf",
+    landingPage: "https://www.akaigawa.com/kurashi/soumu/post.html",
+    kind: "pdf", fiscalYear: "R8",
+    scope: "赤井川村（一般会計・団体コード014095）",
+    license: "Copyright (c) Akaigawa Village All Rights Reserved.",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 4, expenditurePage: 5,
+      revenueHeading: "一般会計の内訳（歳入）", expenditureHeading: "一般会計の内訳（歳出）",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+    },
+  },
+  // 中川町（北海道中川郡・団体コード014711 ＝ 総務省 R6.json から実引き）。企画財政「財政状況」（b02d3l0000001elc.html）の
+  //   「令和N年度 当初予算の概要」の「Ⅲ 一般会計歳入予算規模」と「〈１ 歳出目的別予算額〉」。千円。款番号なし（kanNoless）。歳入21款・歳出14款。
+  //   物理ページは印字＋1（表紙にノンブルなし）。歳入は自主財源・依存財源の順で並び、款の標準順ではない。歳出の款13 は「給与費」（独立した款）。
+  //   ⚠ 歳入表の左端に縦書きの「自主財源／依存財源」があり、revenueCropX で落とす（境界は bbox: R7 はラベル xMax 100.3／款名 xMin 106.56、R5・R2 は 94.48／101.58）。
+  //     kanNamePrefixStrip:"自主財源依存" でも Σ差0 で通るが、R2 の「自動車取得税交付金」の「自」が削られる（偵察の実測）ので使わない。
+  //   前年度列は当初（R7 の前年度列は広報ナカガワ 2024年5月号の R6 当年度と万円の位で14款一致、総額は R7 概要 p.4 の推移表と一致）。
+  //   R8・R6・R4・R3 は同じ様式だがスキャン画像（テキスト層なし）⇒ unrecordable.ts。骨格の記述は R7・R5・R2 の全文と R6・R4・R3 の p.3 に無い。
+  //   ライセンス: 「著作権・リンク・免責事項」（/info/copyright.html）。リンク「本サイトへのリンクはフリーですが、リンクを行う場合は事前にご連絡ください。」
+  //   ＝ §11h 第2群（要連絡）⇒ noDeepLink。
+  ...([
+    ["R7", "onb6dr000000034o.pdf", 7, 9, 102, 595],
+    ["R5", "ngt2s4000004qcw4.pdf", 6, 8, 97, 627],
+    ["R2", "R2yosannogaiyo.pdf", 6, 8, 97, 627],
+  ] as const).map(([fy, file, rp, ep, cx, cw]) => ({
+    id: `nakagawa-hokkaido-yosan-gaiyou-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 中川町当初予算の概要（一般会計 歳入・歳出）`,
+    publisher: "中川町",
+    url: `https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc-att/${file}`,
+    landingPage: "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+    kind: "pdf" as const, fiscalYear: fy,
+    scope: "中川町（一般会計・団体コード014711）",
+    license: "当町のサイトの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、中川町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    noDeepLink: true,
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: rp, expenditurePage: ep,
+      revenueHeading: "一般会計歳入予算規模", expenditureHeading: "歳出目的別予算額",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      kanNoless: true,
+      revenueCropX: { from: cx, to: cw },
+    },
+  } satisfies SourceEntry)),
+  // ---- 第212巡ここまで ----
   // ==== 第211巡（2026-12-17・docs/data-sources.md §13-229）====
   // 小値賀町（長崎県北松浦郡・団体コード423831 ＝ 総務省 R6.json から実引き）。「小値賀町の予算書」（/gyosei_joho/7/1/461.html）から
   //   年度ページ（soshiki/soumu/1/6/1/N.html）へ進み、「一般会計（当初）」PDF の「歳入歳出予算事項別明細書 １ 総括」。千円。歳入21款・歳出13款。
