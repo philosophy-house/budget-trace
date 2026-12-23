@@ -10445,6 +10445,76 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-219",
   },
   // ---- 第201巡ここまで ----
+  // ==== 第212巡（2026-12-23・docs/data-sources.md §13-230）====
+  {
+    // 赤井川村 R7〜R2。「ことしの村のしごと」（/kurashi/soumu/post.html）の R7〜R2 は R8 と同じ様式（款別・千円・前年度予算額）だが、
+    //   紙をスキャンした画像（pdftotext が空・pdffonts 0件。R5〜R2 は DocuScan、R7・R6 は Haru Free PDF Library の画像）。WARP の年度ページの写しにも別版は無い。
+    code: "014095", name: "赤井川村", dataset: "budget", fiscalYears: ["R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["scanned-image"],
+    reason: "当初予算の概要（ことしの村のしごと）は紙をスキャンした画像で、機械可読な文字が入っていない。",
+    url: "https://www.akaigawa.com/kurashi/soumu/post.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-230",
+  },
+  {
+    // 中川町（北海道）R8・R6・R4・R3。財政状況（b02d3l0000001elc.html）の「当初予算の概要」は R7・R5・R2 と同じ様式だが、
+    //   コピー機のスキャン（DocuCentre。pdffonts 0件・pdftotext は改ページだけ）。広報ナカガワ5月号の予算特集は万円の丸め、議会だよりは会計別の総額だけ。
+    code: "014711", name: "中川町", dataset: "budget", fiscalYears: ["R8", "R6", "R4", "R3"],
+    categories: ["scanned-image"],
+    reason: "当初予算の概要は紙をスキャンした画像で、機械可読な文字が入っていない（広報紙の予算特集は万円単位）。",
+    url: "https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-230",
+  },
+  {
+    // 中頓別町 R8〜R2。「私たちのまちのしごとと予算」（/bunya/5419/）のダイジェスト版は万円・款を合算（国からの分配金・その他・予備費・労働費）・
+    //   前年度は対前年比（%）だけ（R4〜R2 は画像）。予算説明資料は事業ごとの説明で、款別の一覧・前年度列・合計行が無い。予算書はサイトに無い。
+    code: "015130", name: "中頓別町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch"],
+    reason: "予算書がウェブに無い。予算のダイジェスト版は万円単位で一部の款をまとめており、款ごとの前年度は増減率だけで額が無い。予算説明資料は事業ごとの説明で、款別の前年度の額が無い。",
+    url: "https://www.town.nakatombetsu.hokkaido.jp/bunya/5419/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-230",
+  },
+  {
+    // 幌加内町 R8〜R2。サイトに予算書・予算説明書・予算の概要が無い（財政状況は決算カード・資料集・健全化判断比率だけ）。
+    //   広報ほろかない4月号の「令和N年度予算」見開きは、各会計予算統括表（前年度は会計別の総額だけ）と円グラフ（万円・職員費を別立て・その他にまとめた区分）。
+    code: "014729", name: "幌加内町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は円グラフで、万円単位で、款と違う区分にまとめてあり、前年度は会計ごとの総額だけ。",
+    url: "https://www.town.horokanai.hokkaido.jp/information/zaisei",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-230",
+  },
+  {
+    // 初山別村 R8〜R2。財政状況（/gyosei/gyoseijoho/zaiseijokyo.html）の「予算概要説明書」は R8〜R6 だけで、款別の比較は棒グラフ（百万円・小数1桁）、
+    //   歳入は「各交付金」「使用料等」「その他」にまとめてある。R5〜R2 の説明書はサイトにも Wayback の掲載ページの写しにも無い。
+    //   広報しょさんべつ5月号の「各会計予算の概要」は円グラフで、前年度は総額の差だけ（R4 の号は画像）。
+    code: "014851", name: "初山別村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["format-mismatch", "no-material"],
+    reason: "予算概要説明書の款別の比較は百万円単位の棒グラフで、歳入は款をまとめてある（令和5年度以前の説明書はウェブに無い）。広報紙の予算の記事は円グラフで、前年度は総額だけ。",
+    url: "https://www.vill.shosanbetsu.lg.jp/gyosei/gyoseijoho/zaiseijokyo.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-230",
+  },
+  {
+    // 泊村 R8〜R2。予算書・予算の概要はサイトに無い（行政情報は財政状況資料・健全化判断比率・財務書類・監査だけ）。
+    //   広報とまり4月号の「歳入」「歳出」の表（千円・款別・合計行つき）は列が「予算額・構成比・増減・前年度対比」で、前年度の額の列が無い。
+    //   当年度−増減は7年度とも前年度の当初と一致する（偵察の実測）が、kofu-yosansho は増減を前年度として読む（try-parse で実測）。
+    //   「前年度＝当年度−増減」で収録するかは人の判断待ち（docs §13-230）。認めないと決まったら format-mismatch に替える。
+    //   分類は南陽 R6〜R3（前年度＝当年度総額−比較で組む改修が要る）と同じ parser-unsupported。
+    code: "014036", name: "泊村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "parser-unsupported"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の表は款別・千円だが、前年度は額の列ではなく増減額で載っており、こちらの抽出処理がその読み方に対応していない。",
+    url: "https://www.vill.tomari.hokkaido.jp/machizukuri/koho/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-230",
+  },
+  {
+    // 島牧村 R8〜R2。村のサイトに予算のページが無い（行政カテゴリの全リンク・content=140〜175 を確認）。
+    //   広報しままき4月号の当初予算の記事は円グラフ（R8〜R6 は万円、R5〜R2 は千円）で当年度だけ、前年度は一般会計の総額の増減だけ。
+    //   議会広報「かりば」・行政執行方針は会計ごとの総額と前年度比だけ。
+    code: "013919", name: "島牧村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要がウェブに無い。広報紙の当初予算の記事は円グラフで、款ごとの前年度の額が無い（令和6年度以降は万円単位）。",
+    url: "https://www.vill.shimamaki.lg.jp/category/detail.php?category=administration&content=144",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-230",
+  },
+  // ---- 第212巡ここまで ----
   // ==== 第206巡（2026-12-17・docs/data-sources.md §13-224）====
   {
     // 奥尻町（013676）。「財政・予算・決算」カテゴリ（/hotnews/category/161.html）は財政状況資料集・財務書類など7件で予算は0件。議会のページも議案・予算書なし。
