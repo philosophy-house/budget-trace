@@ -872,6 +872,10 @@ const MUNI_SLUGS: Record<string, string> = {
   "204251": "kisomura", // ⚠ 木曽町 204323 が "kiso"
   "133647": "kozushima",
   // ---- 第209巡ここまで ----
+  // 第216巡（2026-12-23・§13-234）
+  "204293": "otaki-nagano", // ⚠ 大多喜町 124419 が "otaki"
+  "203076": "kitaaiki",
+  // ---- 第216巡ここまで ----
   // 第206巡（2026-12-17・§13-224）
   "013978": "rusutsu",
   "015202": "horonobe",
@@ -879,12 +883,18 @@ const MUNI_SLUGS: Record<string, string> = {
   // 第207巡（2026-12-17・§13-225）
   "013986": "kimobetsu",
   // ---- 第207巡ここまで ----
+  // 第220巡（2026-12-23・§13-238）
+  "465232": "yamato-kagoshima", // ⚠ 神奈川県大和市 142131 が "yamato"・熊本県山都町 434477 が "yamato-kumamoto"
+  // ---- 第220巡ここまで ----
   // 第208巡（2026-12-17・§13-226）
   "074021": "kitashiobara",
   "034851": "fudai",
   "113697": "higashichichibu",
   "133078": "hinohara",
   // ---- 第208巡ここまで ----
+  // 第214巡（2026-12-23・§13-232）
+  "155861": "awashimaura",
+  // ---- 第214巡ここまで ----
   // 第184巡（2026-12-10・§13-202）
   "215023": "tomika",
   "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"
@@ -1530,6 +1540,14 @@ const MUNI_SLUGS: Record<string, string> = {
   "216046": "shirakawa-mura", // ⚠ 加茂郡白川町 215066 が "shirakawa-gifu"
   "293865": "mitsue",
   // ---- 第217巡ここまで ----
+  // 第215巡（2026-12-23・docs/data-sources.md §13-233）
+  "133621": "toshimamura", // ⚠ "toshima" は豊島区
+  "204137": "tenryu",
+  "204145": "yasuoka",
+  // ---- 第215巡ここまで ----
+  // 第213巡（2026-12-23・docs/data-sources.md §13-231）
+  "014702": "otoineppu",
+  // ---- 第213巡ここまで ----
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }
