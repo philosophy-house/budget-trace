@@ -11049,4 +11049,60 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-232",
   },
   // ---- 第214巡ここまで ----
+  // ==== 第213巡（2026-12-23・docs/data-sources.md §13-231）====
+  {
+    // 西興部村（015628）。財政情報のページは健全化判断比率・財政状況資料集・財務書類と社会保障4経費の事業別の表だけ。予算書・予算説明書はウェブに無い。
+    //   広報にしおこっぺ春号の「予算の概要」（R7〜R2 は WARP にだけある）は歳入が款をまとめた区分の当年度の円グラフ、歳出が性質別（万円）。前年度は総額だけ。
+    code: "015628", name: "西興部村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算説明書がウェブに無い。広報紙の予算の概要は、歳入が款をまとめた区分の当年度の円グラフ、歳出が性質別で、前年度と比べているのは一般会計の総額などだけ。",
+    url: "https://www.vill.nishiokoppe.lg.jp/section/kikaku/feeuub0000002hgc.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-231",
+  },
+  {
+    // 音威子府村（014702）R8・R6・R5・R4・R2。R7・R3 は行財政報告の款別の千円表で収録済み。ほかの年度は千円の款別表がウェブに無い（Wayback の6時点・CDX で確認）。
+    //   広報おといねっぷの「当初予算成立」記事の万円表だけで、歳入は「各種交付金」などにまとめて款の順序も違う。WARP の memento は 403 で見ていない。
+    code: "014702", name: "音威子府村", dataset: "budget", fiscalYears: ["R8", "R6", "R5", "R4", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "この年度の款別の千円表がウェブに無い。広報紙の当初予算の記事は万円の表で、歳入は交付金などをまとめた区分になっている。",
+    url: "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/gyouzaiseihoukoku.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-231",
+  },
+  {
+    // 西目屋村（023434）。行財政のページは決算系と交付金の事業評価の5件だけ。議会だよりはサイトに無い。
+    //   広報にしめや5月号「村の予算」は歳出が款別の当年度の額（1人あたりの円・「その他」あり）、歳入は7区分の円グラフ。前年度は総額だけ。
+    code: "023434", name: "西目屋村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の予算の記事は歳出が款別の当年度の額（「その他」の区分あり）、歳入は区分をまとめた円グラフで、前年度と比べているのは一般会計の総額だけ。",
+    url: "https://www.nishimeya.jp/sonseijoho/gyozaisei/index.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-231",
+  },
+  {
+    // 七ケ宿町（043028）。財政情報に予算書が無い。「町の家計簿」（R2〜R7・R8 は未掲載）は区分別・性質別（万円）で款別の表が無い。
+    //   議会だよりの款別の歳出は当年度の万円だけで歳入は6項目の抜き出し。上半期財政状況は補正後の予算現額で前年度列が無い。
+    code: "043028", name: "七ケ宿町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "町のウェブサイトに予算書が無い。当初予算のあらまし（町の家計簿）は歳入を区分別・歳出を性質別で示しており、款別の表が無い。議会だよりの款別の歳出は当年度の金額（万円）だけで、歳入は一部の項目の抜き出し。",
+    url: "https://town.shichikashuku.miyagi.jp/town/finance.html",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-231",
+  },
+  {
+    // 三島町（福島・074446）。当初予算のページがサイトに無い（総務課のページ一覧・サイトマップ・Wayback の CDX）。
+    //   広報みしま4月号は歳入が款別の円グラフ（万円・前年度なし）・歳出は性質別。議会だよりの「当初予算の額」は会計別の総額と前年度額だけ。
+    code: "074446", name: "三島町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が町のウェブサイトに無い。広報紙の当初予算の記事は歳入が款別の円グラフ（万円）で款ごとの前年度の額が無く、歳出は性質別。議会だよりの当初予算の表は会計別の総額と前年度額だけ。",
+    url: "https://www.town.mishima.fukushima.jp/site/koho/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-231",
+  },
+  {
+    // 葛尾村（075485）。財政・統計・条例と公開・財政情報に予算の資料が無い。広報かつらお4月号「当初予算のあらまし」は款をまとめた当年度の円グラフ（千円）で、
+    //   前年度と比べているのは会計ごとの総額だけ。議会だよりの「主な歳出予算」は事業ごとの額。
+    code: "075485", name: "葛尾村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    categories: ["no-material", "format-mismatch"],
+    reason: "予算書・予算の概要が村のウェブサイトに無い。広報紙の当初予算の記事は款をまとめた当年度の円グラフで、前年度と比べているのは会計ごとの総額だけ。",
+    url: "https://www.katsurao.org/life/3/18/54/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-231",
+  },
+  // ---- 第213巡ここまで ----
 ];

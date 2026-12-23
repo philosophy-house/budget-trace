@@ -505,4 +505,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
   // 第214巡（2026-12-23・docs/data-sources.md §13-232）: 粟島浦村はサイトに著作権・利用条件・リンクの条項もオープンデータのページも無く、フッターだけ
   { who: "粟島浦村", license: "© AWASHIMAURAMURA" },
+  // 第213巡（2026-12-23・docs/data-sources.md §13-231）: 音威子府村は著作権・利用規約・免責・リンクのページが無く、全ページ共通のフッターだけ
+  //   （サイトマップに該当0件。北海道オープンデータポータルの音威子府村は道の資料2件で予算は無い）
+  { who: "音威子府村", license: "Copyright © 2012 OTOINEPPU Village. All Rights Reserved." },
 ];

@@ -84806,6 +84806,38 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry,
   // ---- 第214巡ここまで ----
+  // ==== 第213巡（2026-12-23・docs/data-sources.md §13-231）====
+  // 音威子府村（北海道中川郡・団体コード014702 ＝ 総務省 R6.json から実引き）。行財政報告のページ（/gyousei/gyouzaisei/gyouzaiseihoukoku.html）に
+  //   款別の千円表「一般会計歳入歳出予算」がいま載っているのは R7 だけ。R3 は 2022-08 の Wayback の版ではリンクがあり、いまはページから外れているがファイルは発行元に残る。
+  //   R7: 「令和７年度一般会計予算款別集計表」（本文に村名なし。総額 2,632,000 が広報おといねっぷ 2025年3月号の「26 億 3,200 万円」と一致）。歳入・歳出とも p.1 に縦積み（samePage）。
+  //   R3: 「令和３年度 音威子府村一般会計予算」。歳入 p.1・歳出 p.2。
+  //   見出しは「(歳 入)」「(歳 出）」（括弧の全角・半角は原典どおり）。合計ラベルは「歳 入 合 計」のように空白入りなので「合計」を指定。千円。
+  //   歳入21款（R3 は自動車取得税交付金があって22）・歳出15款（款14「給与費」は原典どおり）。
+  //   前年度列は当初: R7→R6 当初 2,122,000（広報 2024年4月号「21 億 2,200 万円」）・R3→R2 当初 1,983,000（広報 2020年3月号「19 億 8,300 万円」）。隣り合う年度の千円表が無いので千円同士の照合はできない。
+  //   R8・R6・R5・R4・R2 は広報の万円表だけ ⇒ unrecordable.ts。骨格・修正の記載は0件。
+  // ライセンス: 著作権・利用規約・リンクのページが無く、全ページ共通のフッターだけ ⇒ license-no-grant.ts。リンク条項なし ⇒ noDeepLink なし。
+  ...([
+    ["R7", "R7ippannkaikeisaisyutusaisyutu-yosan.pdf", "令和７年度一般会計予算款別集計表", true],
+    ["R3", "R3ippankaikei-yosan.pdf", "令和３年度 音威子府村一般会計予算", false],
+  ] as const).map(([fy, file, title, samePage]) => ({
+    id: `otoineppu-ippan-yosan-${fy.toLowerCase()}`,
+    title,
+    publisher: "音威子府村",
+    url: `https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/${file}`,
+    landingPage: "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/gyouzaiseihoukoku.html",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "音威子府村（一般会計・団体コード014702）",
+    license: "Copyright © 2012 OTOINEPPU Village. All Rights Reserved.",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 1, expenditurePage: samePage ? 1 : 2,
+      ...(samePage ? { samePage: true } : {}),
+      revenueHeading: "(歳入)", expenditureHeading: "(歳出）",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+    },
+  } satisfies SourceEntry)),
+  // ---- 第213巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

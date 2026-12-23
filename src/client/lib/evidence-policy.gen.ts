@@ -66264,5 +66264,17 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2024/04/ef70ba65f5cdd33f736e0d3bf626fc94.pdf",
     "license": "© AWASHIMAURAMURA",
     "target": "file"
+  },
+  "/sources/otoineppu-ippan-yosan-r7/R7ippannkaikeisaisyutusaisyutu-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/R7ippannkaikeisaisyutusaisyutu-yosan.pdf",
+    "license": "Copyright © 2012 OTOINEPPU Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/otoineppu-ippan-yosan-r3/R3ippankaikei-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/R3ippankaikei-yosan.pdf",
+    "license": "Copyright © 2012 OTOINEPPU Village. All Rights Reserved.",
+    "target": "file"
   }
 };
