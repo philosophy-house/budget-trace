@@ -84578,6 +84578,56 @@ export const SOURCES: SourceEntry[] = [
     },
   } satisfies SourceEntry)),
   // ---- 第210巡ここまで ----
+  // ==== 第214巡（2026-12-23・docs/data-sources.md §13-232）====
+  // 粟島浦村（新潟県岩船郡・団体コード155861 ＝ 総務省 R6.json から実引き）。行政情報ページ（/information/administration/）に
+  //   R8〜R4 の当初予算書と R8〜R5 の予算参考資料が並ぶ（年度ページは無く、ファイル名はハッシュ・月フォルダは年度と合わない）。
+  //   R8・R7・R6 = 一般会計当初予算書の「歳入歳出予算事項別明細書 １ 総括」（千円）。物理 p.17（歳入）/ p.18（歳出）で3年度とも同じ。歳入20款・歳出14款。
+  //   R5 = 予算書がスキャン画像（文字数0）のため「令和５年度当初予算説明資料（概要）」の款別表（p.3 歳入 / p.5 歳出・款番号 01〜）。
+  //     ⚠ 歳入の表の直前の地の文が款1 に付き、Σ差0 のまま款1 が「占め、以下、…村税」になる ⇒ revenueHeaderExtra "[、。]"。
+  //     R5 の款名は「環境性能割交付金」（R6 以降の予算書は「自動車税環境性能割交付金」）。原典どおりの表記揺れ。
+  //   前年度列は当初（R8←R7・R7←R6・R6←R5 の3組で全34款と合計が一致。R5 の前年度 1,319,000 は同資料の推移表の R4 と一致）。「骨格」「肉付」0件。
+  //   R8 から交流活性化事業特別会計を一般会計へ統合（前年度列は旧会計のままの当初額）。
+  //   R4 は予算書がスキャン画像で説明資料も無い。R3・R2 は掲載が無い ⇒ unrecordable.ts。
+  // ライセンス: フッターの「© AWASHIMAURAMURA」だけ（著作権・リンクの条項もオープンデータのページも無い。確認日 2026-12-23）⇒ license-no-grant.ts。
+  ...([
+    ["R8", "2026/03/238f2e84231ee827e9a258871fffd608.pdf"],
+    ["R7", "2025/04/60e19adc6279aaabc6d1a4fe2200e1cc.pdf"],
+    ["R6", "2025/04/7384a0a8e108cd526a3b3de4238370d7-1.pdf"],
+  ] as const).map(([fy, path]) => ({
+    id: `awashimaura-yosansho-${fy.toLowerCase()}`,
+    title: `${eraYear(fy)}年度 粟島浦村一般会計当初予算書（歳入歳出予算事項別明細書 総括）`,
+    publisher: "粟島浦村",
+    url: `https://www.vill.awashimaura.lg.jp/wp-content/uploads/${path}`,
+    landingPage: "https://www.vill.awashimaura.lg.jp/information/administration/",
+    kind: "pdf" as const,
+    fiscalYear: fy,
+    scope: "粟島浦村（一般会計・団体コード155861）",
+    license: "© AWASHIMAURAMURA",
+    parser: "kofu-yosansho" as const,
+    parserOptions: {
+      revenuePage: 17, expenditurePage: 18,
+      revenueHeading: "（歳入）", expenditureHeading: "（歳出）",
+    },
+  } satisfies SourceEntry)),
+  {
+    id: "awashimaura-yosan-setsumei-r5",
+    title: "令和5年度 粟島浦村当初予算説明資料（概要）（一般会計歳入・目的別歳出）",
+    publisher: "粟島浦村",
+    url: "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2024/04/ef70ba65f5cdd33f736e0d3bf626fc94.pdf",
+    landingPage: "https://www.vill.awashimaura.lg.jp/information/administration/",
+    kind: "pdf",
+    fiscalYear: "R5",
+    scope: "粟島浦村（一般会計・団体コード155861）",
+    license: "© AWASHIMAURAMURA",
+    parser: "kofu-yosansho",
+    parserOptions: {
+      revenuePage: 3, expenditurePage: 5,
+      revenueHeading: "３．令和５年度一般会計歳入", expenditureHeading: "(1) 目的別歳出",
+      revenueTotalLabel: "合計", expenditureTotalLabel: "合計",
+      revenueHeaderExtra: "[、。]",
+    },
+  } satisfies SourceEntry,
+  // ---- 第214巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

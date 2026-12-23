@@ -497,4 +497,6 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
   //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
   { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
+  // 第214巡（2026-12-23・docs/data-sources.md §13-232）: 粟島浦村はサイトに著作権・利用条件・リンクの条項もオープンデータのページも無く、フッターだけ
+  { who: "粟島浦村", license: "© AWASHIMAURAMURA" },
 ];

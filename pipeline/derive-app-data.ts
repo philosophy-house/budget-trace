@@ -5789,6 +5789,11 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
       srcId: `hinohara-yosansho-${fy}`, muniCode: "133078", muniName: "檜原村", prefName: "東京都", isPref: false,
     })),
     // ---- 第208巡ここまで ----
+    // 第214巡（§13-232）。粟島浦村は R8〜R6 が予算書の総括、R5 が当初予算説明資料（概要）（R4 はスキャン・R3・R2 は掲載なし ⇒ unrecordable.ts）。
+    ...(["awashimaura-yosansho-r8", "awashimaura-yosansho-r7", "awashimaura-yosansho-r6", "awashimaura-yosan-setsumei-r5"] as const).map((srcId) => ({
+      srcId, muniCode: "155861", muniName: "粟島浦村", prefName: "新潟県", isPref: false,
+    })),
+    // ---- 第214巡ここまで ----
     // 第210巡（§13-228）。一般会計当初予算書の総括。
     // 伊根町は R8〜R6（R5・R4 は WARP の写しが文字化けで revenueSpread と復号の併用がパーサ待ち、R3 は総括が画像、R2 は掲載なし ⇒ unrecordable.ts）。
     ...(["r8", "r7", "r6"] as const).map((fy) => ({

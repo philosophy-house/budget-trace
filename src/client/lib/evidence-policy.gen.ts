@@ -66102,5 +66102,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://warp.ndl.go.jp/20230308/20230307220808/https://tanocho.jp/cms/wp-content/uploads/2020/03/888f4f140d14d3fdc19edde1034a3539.pdf",
     "license": "Copyright(C) Tanocho All rights reserved",
     "target": "file"
+  },
+  "/sources/awashimaura-yosansho-r8/238f2e84231ee827e9a258871fffd608.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2026/03/238f2e84231ee827e9a258871fffd608.pdf",
+    "license": "© AWASHIMAURAMURA",
+    "target": "file"
+  },
+  "/sources/awashimaura-yosansho-r7/60e19adc6279aaabc6d1a4fe2200e1cc.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2025/04/60e19adc6279aaabc6d1a4fe2200e1cc.pdf",
+    "license": "© AWASHIMAURAMURA",
+    "target": "file"
+  },
+  "/sources/awashimaura-yosansho-r6/7384a0a8e108cd526a3b3de4238370d7-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2025/04/7384a0a8e108cd526a3b3de4238370d7-1.pdf",
+    "license": "© AWASHIMAURAMURA",
+    "target": "file"
+  },
+  "/sources/awashimaura-yosan-setsumei-r5/ef70ba65f5cdd33f736e0d3bf626fc94.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2024/04/ef70ba65f5cdd33f736e0d3bf626fc94.pdf",
+    "license": "© AWASHIMAURAMURA",
+    "target": "file"
   }
 };
