@@ -10741,7 +10741,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   労働費・災害復旧費・諸支出金・予備費を1行に合算し、前年度は総額の差だけ。R6〜R4 の号には予算のページが無く、R2 は春の号がウェブに無い。
     code: "325279", name: "知夫村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "予算書・予算の概要が村のウェブサイトに無い（過去の写しにも無い）。広報紙の当初予算のページは円グラフで、歳出の一部の款を1つにまとめており、款ごとの前年度の額も無い。",
+    reason: "予算書・予算の概要が村のウェブサイトに無い（Wayback の写しにも無い）。広報紙の当初予算のページ（ある年度だけ）は円グラフで、歳出の一部の款を1つにまとめており、款ごとの前年度の額も無い。",
     url: "https://www.vill.chibu.lg.jp/gyosei/organization/soshiki/org-soumu/zeimu/",
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
   },
@@ -10770,7 +10770,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   広報きたがわの議会だより（R2〜R7 は6月号・R8 は5月号 No.717）は「各会計当初予算額」（会計名・予算額・前年度比％）と分野別の主な事業（万円）だけ。
     code: "393053", name: "北川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "予算書・予算の概要が村のウェブサイトに無い（過去の写しにも無い）。広報紙の予算の記事は会計ごとの総額と前年度比（％）、分野別の主な事業だけで、款別の表が無い。",
+    reason: "予算書・予算の概要が村のウェブサイトに無い（読めた Wayback の写しにも無い）。広報紙の予算の記事は会計ごとの総額と前年度比（％）、分野別の主な事業だけで、款別の表が無い。",
     url: "https://www.kitagawamura.jp/",
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
   },
@@ -10780,7 +10780,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   歳出が性質別の円グラフで、前年度は総額だけ。
     code: "393061", name: "馬路村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "予算書・予算の概要が村のウェブサイトに無い（過去の写しにも無い）。広報紙の予算特集は、歳入を財源ごとにまとめ、歳出を性質別（人件費・物件費など）にした円グラフで、款別の表が無い。",
+    reason: "予算書・予算の概要が村のウェブサイトに無い（旧サイトの国立国会図書館の写しにも無い）。広報紙の予算特集は、歳入を財源ごとにまとめ、歳出を性質別（人件費・物件費など）にした円グラフで、款別の表が無い。",
     url: "https://vill.umaji.lg.jp/about/administrative/1786/",
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
   },
@@ -10789,7 +10789,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     //   百万円・歳出は性質別。「財政状況の公表」（R1〜R4 上半期）は款別の当初予算額・補正額・現予算額・執行額で、前年度の列が無い。
     code: "393649", name: "大川村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
-    reason: "予算書・予算の概要が村のウェブサイトに無い。財政のページの当初予算の表は歳出が性質別（百万円）で、財政状況の公表の款別の表は当初予算額と執行状況だけで前年度の額の列が無い。",
+    reason: "予算書・予算の概要が村のウェブサイトに無い。財政のページの当初予算の表（令和4年度まで）は歳出が性質別（百万円）で、財政状況の公表の款別の表は当初予算額と執行状況だけで前年度の額の列が無い。",
     url: "https://www.vill.okawa.kochi.jp/life/dtl.php?hdnKey=1276",
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-237",
   },
