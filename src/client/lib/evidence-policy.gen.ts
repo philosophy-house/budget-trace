@@ -66055,6 +66055,54 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、木祖村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
     "target": "page"
   },
+  "/sources/kitaaiki-kanpo-yosan-r2/________225_____.pdf": {
+    "mode": "origin",
+    "href": "http://www.vill.kitaaiki.nagano.jp/fs/2/9/9/8/9/_/________225_____.pdf",
+    "license": "Copyright © 2017 Kitaaiki Village. All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/otakimura-yosan-gaiyo-r8/R8_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r7/R7toushoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r6/r6_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r5/r5_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r4/r4_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r3/R3_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r2/R2_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
   "/sources/kouzushima-yosansho-r4/20220401-yosansyo.pdf": {
     "mode": "origin",
     "href": "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20220401-yosansyo.pdf",

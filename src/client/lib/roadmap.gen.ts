@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1355,
+  "budgetCount": 1357,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8686,
-  "fileCount": 11424,
+  "sourceCount": 8694,
+  "fileCount": 11432,
   "archivedCount": 7234,
   "licenseOpen": 164,
-  "licensePermission": 8425,
+  "licensePermission": 8433,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2485,6 +2485,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "松川町",
       "code": "204021",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "王滝村",
+      "code": "204293",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },

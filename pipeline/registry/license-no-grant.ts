@@ -513,4 +513,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第213巡（2026-12-23・docs/data-sources.md §13-231）: 音威子府村は著作権・利用規約・免責・リンクのページが無く、全ページ共通のフッターだけ
   //   （サイトマップに該当0件。北海道オープンデータポータルの音威子府村は道の資料2件で予算は無い）
   { who: "音威子府村", license: "Copyright © 2012 OTOINEPPU Village. All Rights Reserved." },
+  // 第216巡（2026-12-23・docs/data-sources.md §13-234）: 北相木村は著作権・利用条件の条項がサイトに無くフッターだけ
+  //   （フッターの「著作権について」のリンク先 /docs/283.html はプライバシーポリシー・免責事項 /docs/321.html に利用条件なし・オープンデータのページなし）
+  { who: "北相木村", license: "Copyright © 2017 Kitaaiki Village. All rights Reserved." },
 ];

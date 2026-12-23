@@ -567,6 +567,14 @@ interface Options {
    * そのまま書く。指定が無いと `環境性能割` で確定し、下段 `交付金` は次の款の断片に化ける（末尾の款なら捨てられる）。
    */
   abolishedAwaitTail?: { revenue?: string[]; expenditure?: string[] };
+  /**
+   * **`kanNoless` で、上段の名前と金額が同じ行にあり下段が続く款名**（側ごと・2026-12-23・王滝村 R6）。
+   * kanNoless の分岐は「金額行の名前欄が空なら下段を待つ」だけなので、`地 方 消 費 税  18,665  18,696 …` /
+   * （改ページ）/ `交 付 金` のように**名前欄が空でない金額行**の下段は待たれず、`地方消費税` で確定し、
+   * 下段 `交付金` は次の款の頭に付く（`交付金環境性能割交付金`。Σ 差0 のまま＝最も危険な型）。
+   * `kanNameContinues` は款番号で指定するので番号の無い様式には効かない。上段の款名（字間の空白を除いた形）をそのまま書く。
+   */
+  kanNolessAwaitTail?: { revenue?: string[]; expenditure?: string[] };
   /** 「主な事業一覧」のページ範囲（1-origin・両端含む） */
   projectPages?: { from: number; to: number };
   /** 分冊形式（R2・R3）: 款別一覧表のファイル名。未指定なら単一ファイル */
@@ -1088,6 +1096,10 @@ function parseKanPage(
   // 廃止款で下段を待つ款名（Options.abolishedAwaitTail 参照）
   const abolishedTails = new Set(
     (side === "revenue" ? opts.abolishedAwaitTail?.revenue : opts.abolishedAwaitTail?.expenditure) ?? [],
+  );
+  // kanNoless で上段の名前つき金額行のあと下段を待つ款名（Options.kanNolessAwaitTail 参照）
+  const kanNolessTails = new Set(
+    (side === "revenue" ? opts.kanNolessAwaitTail?.revenue : opts.kanNolessAwaitTail?.expenditure) ?? [],
   );
   // 款名の末尾から落とす注記（Options.kanNameSuffixStrip 参照）
   const suffixSrc = side === "revenue" ? opts.kanNameSuffixStrip?.revenue : opts.kanNameSuffixStrip?.expenditure;
@@ -1711,6 +1723,12 @@ function parseKanPage(
         reset();
         continue;
       }
+      // `kanNolessAwaitTail`（Options 参照）の款は**改ページを跨いで**下段を待つ（王滝村 R6 は上段がページ末・
+      //   下段がページ頭で、間に空行と柱が入る）。宣言した款名に限るので、遠くの断片を拾う心配は宣言側が負う。
+      if (openLine && openLine.kanNo == null && kanNolessTails.has(openLine.kanName)) {
+        reset();
+        continue;
+      }
       reset(); // 行間の空行で断片を破棄（款は空行を挟まず連続する）
       openLine = null; // 下段折返しは款行の直後に来る。空行を挟んだら別物
       continue;
@@ -2081,7 +2099,7 @@ function parseKanPage(
       // **金額は全件正しく Σ も4系統すべて差0 で通る＝検証ゲートを完全に素通りする**。
       // 既存の唯一の kanNoless ソース（岡山）は款行に折返しが無く、この穴は潜在していた。
       // 上段だけの折返し様式では下段を待たない（Options.kanNolessUpperOnly 参照・宇都宮）
-      emit(null, pendName + namePart, ints, raw, namePart === "" && !opts.kanNolessUpperOnly);
+      emit(null, pendName + namePart, ints, raw, (namePart === "" && !opts.kanNolessUpperOnly) || kanNolessTails.has(pendName + namePart));
     } else if (tokens.length === 0) {
       // 金額のない款名断片（折返しの上段/下段）。日本語断片のみ採る。
       // 「款名 （A）（%）…」等の列見出し行は款名に混ぜない。
