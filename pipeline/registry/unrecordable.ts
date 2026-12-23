@@ -10759,9 +10759,17 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 曽爾村（293857）。サイトに予算書・予算の概要が無い（サイトマップ・/menu/21 情報公開・/menu/22 政策・議会を確認。/info/28「曽爾村の財政状況」は
     //   財政状況資料集・健全化判断比率・財務書類だけ）。「広報曽爾」5月号の予算特集は、歳出は目的別の当年度の額と構成比の円グラフ、歳入は「その他」に
     //   まとめた区分、前年度との比較は会計ごとの総額だけ（R3・R2 は主な款の増減を文で書くだけ。R8・R5・R2 はテキスト層なし）。Wayback の CDX に予算書の URL は無い。
-    code: "293857", name: "曽爾村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    code: "293857", name: "曽爾村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],
     reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の予算特集は円グラフで、歳入の一部の款をまとめていて、款ごとの前年度の額が無い。",
+    url: "https://www.vill.soni.nara.jp/menu/17",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
+  },
+  {
+    // 曽爾村（293857）R5。予算書・予算の概要がサイトに無いのは上と同じ。R5 の広報5月号（R5/2023_05.pdf）はテキスト層が無く、予算特集の紙面を目で確かめていない ⇒ no-material だけ。
+    code: "293857", name: "曽爾村", dataset: "budget", fiscalYears: ["R5"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。",
     url: "https://www.vill.soni.nara.jp/menu/17",
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
   },
@@ -10787,9 +10795,18 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     // 東吉野村（294535）。サイト（WordPress）に予算書・予算の概要が無い（サイト内検索「予算」「予算書」「当初」「一般会計」等で0件。財政は財政状況資料集・
     //   財務書類・消費税の使途だけ。Wayback の CDX で uploads 以下 1,341 URL にも無い）。広報ひがしよしの4月号の円グラフ（R8 p.5・R7 p.14・R6 p.14・R3 p.11、千円）は
     //   款別が当年度だけで、一般会計の前年度額は款別にも総額にも無い（前年比は特別会計の総額だけ）。R5・R4・R2 の4月号は Wayback の写しが途中で切れていて本文を読めていない。
-    code: "294535", name: "東吉野村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
+    code: "294535", name: "東吉野村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R3"],
     categories: ["no-material", "format-mismatch"],
     reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。広報紙の当初予算の円グラフは当年度の金額だけで、一般会計の前年度の額が無い。",
+    url: "https://vill.higashiyoshino.nara.jp/life/pr/",
+    checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
+  },
+  {
+    // 東吉野村（294535）R5・R4・R2。予算書・予算の概要がサイトに無いのは上と同じ。広報4月号は Wayback の写しが 1,048,576 B で切れていて本文を読めず
+    //   （WARP は館内限定公開）、広報の様式は確かめていない ⇒ no-material だけ。
+    code: "294535", name: "東吉野村", dataset: "budget", fiscalYears: ["R5", "R4", "R2"],
+    categories: ["no-material"],
+    reason: "村のウェブサイトに予算書・予算の概要が掲載されていない。",
     url: "https://vill.higashiyoshino.nara.jp/life/pr/",
     checkedOn: "2026-12-23", ref: "docs/data-sources.md §13-235",
   },
