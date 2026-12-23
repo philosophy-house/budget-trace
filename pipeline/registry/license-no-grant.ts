@@ -423,6 +423,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "阿武町", license: "Copyright (C)2017 Town Abu. All Rights Reserved." },
   { who: "大宜味村", license: "Copyright (c) 2023 Ogimi village.All Rights Reserved." },
   { who: "球磨村", license: "©2025 Kuma Village" },
+  // 第212巡（2026-12-23・docs/data-sources.md §13-230）。赤井川村はサイトに著作権・利用条件・リンクの条項が無く、全ページ共通のフッターだけ
+  //   （サイトマップ・フッターのリンクはサイトマップ／プライバシーポリシー（個人情報だけ）／リンク集／お問い合わせ／広報。オープンデータのページも無い）
+  { who: "赤井川村", license: "Copyright (c) Akaigawa Village All Rights Reserved." },
   // 第211巡（2026-12-17・docs/data-sources.md §13-229）。小値賀町はサイトに著作権・利用条件・リンクの条項が無く、全ページ共通のフッターだけ
   { who: "小値賀町", license: "Copyright (C)2025 ojika town. All Rights Reserved." },
   //   与那国町も著作権・利用条件・リンクの条項が無く（プライバシーポリシーは「準備中」）、フッターだけ
@@ -494,6 +497,9 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "新篠津村", license: "Copyright © Shinshinotsu Village All rights reserved." },
   //   剣淵町は著作権・リンク・免責・サイトポリシーのページが無い（サイトマップ・サイト内検索で0件。/link/ は相互リンク集）
   { who: "剣淵町", license: "copyright (C) kembuchi All Rights Reserved." },
+  // 第218巡（2026-12-23・docs/data-sources.md §13-236）: 黒滝村は著作権・リンクの条項がサイトに無くフッターだけ（運用管理規約は掲載基準・削除・免責・改変の条だけ。
+  //   オープンデータ CC BY 4.0 は「指定緊急避難場所一覧」の1件だけで予算に及ばない）
+  { who: "黒滝村", license: "© 黒滝村 All rights reserved." },
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
   //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
   { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },

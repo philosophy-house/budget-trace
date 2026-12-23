@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1345,
+  "budgetCount": 1350,
   "councilCount": 474,
-  "latestFetchedAt": "2026-12-17",
+  "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8650,
-  "fileCount": 11383,
+  "sourceCount": 8668,
+  "fileCount": 11406,
   "archivedCount": 7230,
   "licenseOpen": 164,
-  "licensePermission": 8389,
+  "licensePermission": 8407,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -5171,6 +5171,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "西粟倉村",
+      "code": "336432",
+      "years": 6,
+      "range": "R3〜R8（6年度）"
+    },
+    {
       "name": "久米南町",
       "code": "336637",
       "years": 6,
@@ -6065,6 +6071,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R4〜R8（5年度）"
     },
     {
+      "name": "大和村",
+      "code": "465232",
+      "years": 5,
+      "range": "R2〜R7（5年度）"
+    },
+    {
       "name": "瀬戸内町",
       "code": "465259",
       "years": 5,
@@ -6611,6 +6623,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "中川町",
+      "code": "014711",
+      "years": 3,
+      "range": "R2〜R7（3年度）"
+    },
+    {
       "name": "天塩町",
       "code": "014877",
       "years": 3,
@@ -6883,6 +6901,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "王寺町",
       "code": "294250",
+      "years": 3,
+      "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "黒滝村",
+      "code": "294446",
       "years": 3,
       "range": "R6〜R8（3年度）"
     },
