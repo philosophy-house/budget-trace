@@ -63685,6 +63685,60 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "宇検村公式ホームページに掲載された写真等についての著作権は宇検村及び写真等の提供者にあります。本サイトに掲載された内容については、法律で認められた範囲を除いて宇検村及び写真等の提供者に無断で利用することはできません。",
     "target": "file"
   },
+  "/sources/tokashiki-yosansho-r8/reiwa8nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa8nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tokashiki-yosansho-r6/reiwa6nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa6nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tokashiki-yosansho-r5/reiwa5nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa5nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tokashiki-yosansho-r4/reiwa4nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa4nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tokashiki-yosansho-r3/reiwa3nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa3nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tokashiki-yosansho-r2/reiwa2nendoippannkaikeitousyoyosann.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/reiwa2nendoippannkaikeitousyoyosann.pdf",
+    "license": "Copyright (c) 2024 Tokashiki Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tarama-gikaidayori-r4/9e068dc8292dc2a0efe1cdf36f660fba.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tarama.okinawa.jp/common/uploads/9e068dc8292dc2a0efe1cdf36f660fba.pdf",
+    "license": "Copyrights © TARAMA Village all right reserved",
+    "target": "file"
+  },
+  "/sources/tarama-gikaidayori-r3/3f7ad2a68d082160f755dbdd739205b9.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.tarama.okinawa.jp/common/uploads/3f7ad2a68d082160f755dbdd739205b9.pdf",
+    "license": "Copyrights © TARAMA Village all right reserved",
+    "target": "file"
+  },
+  "/sources/aguni-kouhou-yosan-r3/20210430_kouhou_5_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.aguni.okinawa.jp/material/files/group/1/20210430_kouhou_5_1.pdf",
+    "license": "Copyright (c) 2021 Aguni Village. All Rights Reserved.",
+    "target": "file"
+  },
   "/sources/asahi-yamagata-yosan-gaiyou-r8/R8yosangaiyou2.pdf": {
     "mode": "origin",
     "href": "https://www.town.asahi.yamagata.jp/material/files/group/2/R8yosangaiyou2.pdf",
@@ -66055,6 +66109,54 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、木祖村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
     "target": "page"
   },
+  "/sources/kitaaiki-kanpo-yosan-r2/________225_____.pdf": {
+    "mode": "origin",
+    "href": "http://www.vill.kitaaiki.nagano.jp/fs/2/9/9/8/9/_/________225_____.pdf",
+    "license": "Copyright © 2017 Kitaaiki Village. All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/otakimura-yosan-gaiyo-r8/R8_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r7/R7toushoyosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r6/r6_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r5/r5_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r4/r4_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r3/R3_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
+  "/sources/otakimura-yosan-gaiyo-r2/R2_toushoyosan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.otaki.nagano.jp/aboutus/zaisei/yosan/tousyo_yosan.html",
+    "license": "「私的使用のための複製」や「引用」等著作権法上認められる場合を除き、王滝村の許可なく当村サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配付することを禁止します。",
+    "target": "page"
+  },
   "/sources/kouzushima-yosansho-r4/20220401-yosansyo.pdf": {
     "mode": "origin",
     "href": "https://www.vill.kouzushima.tokyo.jp/images/2023/03/20220401-yosansyo.pdf",
@@ -66239,6 +66341,210 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "mode": "archive",
     "href": "https://warp.ndl.go.jp/20230308/20230307220808/https://tanocho.jp/cms/wp-content/uploads/2020/03/888f4f140d14d3fdc19edde1034a3539.pdf",
     "license": "Copyright(C) Tanocho All rights reserved",
+    "target": "file"
+  },
+  "/sources/toshimamura-yosansho-r8/__1_____HP____.pdf": {
+    "mode": "origin",
+    "href": "https://www.toshimamura.org/fs/3/4/2/2/9/7/_/__1_____HP____.pdf",
+    "license": "© Toshima mura yakuba. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/toshimamura-yosansho-r7/__1___.pdf": {
+    "mode": "origin",
+    "href": "https://www.toshimamura.org/fs/2/7/1/2/4/8/_/__1___.pdf",
+    "license": "© Toshima mura yakuba. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/toshimamura-yosansho-r6/_03___6__1__________________.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240510/20240510024426/https://www.toshimamura.org/fs/2/2/0/3/8/9/_/_03___6__1__________________.pdf",
+    "license": "© Toshima mura yakuba. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/toshimamura-yosansho-r5/__5_1___.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230509/20230509095920/https://www.toshimamura.org/fs/1/5/9/8/1/5/_/__5_1___.pdf",
+    "license": "© Toshima mura yakuba. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/toshimamura-yosansho-r4/___4__1___________________.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20220509/20220509021247/https://www.toshimamura.org/fs/1/1/8/4/0/2/_/___4__1___________________.pdf",
+    "license": "© Toshima mura yakuba. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tenryu-yosan-gaiyou-r4/r4_yosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill-tenryu.jp/wp-content/uploads/2026/02/r4_yosangaiyou.pdf",
+    "license": "Copyright (C)2002-2026 Village of Tenryu All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosansho-r8/令和８年度一般会計予算書（当初）.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yasuoka.nagano.jp/fs/2/0/7/4/6/0/_/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8%EF%BC%88%E5%BD%93%E5%88%9D%EF%BC%89.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosansho-r7/令和7年度一般会計予算書.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yasuoka.nagano.jp/fs/1/8/5/5/2/2/_/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E4%BC%9A%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosan-gaiyou-r6/当初予算の概要について.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yasuoka.nagano.jp/fs/1/6/6/1/2/3/_/%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosan-gaiyou-r5/当初予算の概要について.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yasuoka.nagano.jp/fs/1/4/9/8/3/3/_/%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97%E3%81%AE%E6%A6%82%E8%A6%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosan-gaiyou-r4/R4当初予算.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.yasuoka.nagano.jp/fs/1/4/9/7/9/4/_/R4%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/yasuoka-yosan-gaiyou-r2/R2tousyoyosankaiyou.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20210513/20210512192933/https://www.vill.yasuoka.nagano.jp/fs/2/8/5/8/2/_/R2tousyoyosankaiyou.pdf",
+    "license": "Copyright c Yasuoka Village.",
+    "target": "file"
+  },
+  "/sources/awashimaura-yosansho-r8/238f2e84231ee827e9a258871fffd608.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2026/03/238f2e84231ee827e9a258871fffd608.pdf",
+    "license": "© AWASHIMAURAMURA",
+    "target": "file"
+  },
+  "/sources/awashimaura-yosansho-r7/60e19adc6279aaabc6d1a4fe2200e1cc.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2025/04/60e19adc6279aaabc6d1a4fe2200e1cc.pdf",
+    "license": "© AWASHIMAURAMURA",
+    "target": "file"
+  },
+  "/sources/awashimaura-yosansho-r6/7384a0a8e108cd526a3b3de4238370d7-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2025/04/7384a0a8e108cd526a3b3de4238370d7-1.pdf",
+    "license": "© AWASHIMAURAMURA",
+    "target": "file"
+  },
+  "/sources/awashimaura-yosan-setsumei-r5/ef70ba65f5cdd33f736e0d3bf626fc94.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.awashimaura.lg.jp/wp-content/uploads/2024/04/ef70ba65f5cdd33f736e0d3bf626fc94.pdf",
+    "license": "© AWASHIMAURAMURA",
+    "target": "file"
+  },
+  "/sources/otoineppu-ippan-yosan-r7/R7ippannkaikeisaisyutusaisyutu-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/R7ippannkaikeisaisyutusaisyutu-yosan.pdf",
+    "license": "Copyright © 2012 OTOINEPPU Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/otoineppu-ippan-yosan-r3/R3ippankaikei-yosan.pdf": {
+    "mode": "origin",
+    "href": "https://vill.otoineppu.hokkaido.jp/gyousei/gyouzaisei/files/R3ippankaikei-yosan.pdf",
+    "license": "Copyright © 2012 OTOINEPPU Village. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/toyone-yosansho-r8/r8yosan_toyone.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.toyone.aichi.jp/material/files/group/2/r8yosan_toyone.pdf",
+    "license": "Copyright (c) 2024 Toyone Village.All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/toyone-yosansho-r7/r7yosan_toyone.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.toyone.aichi.jp/material/files/group/2/r7yosan_toyone.pdf",
+    "license": "Copyright (c) 2024 Toyone Village.All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/toyone-yosansho-r6/r6yosan_toyone.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.toyone.aichi.jp/material/files/group/2/r6yosan_toyone.pdf",
+    "license": "Copyright (c) 2024 Toyone Village.All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/toyone-yosansho-r5/r5yosan_toyone.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.toyone.aichi.jp/material/files/group/2/r5yosan_toyone.pdf",
+    "license": "Copyright (c) 2024 Toyone Village.All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/toyone-yosansho-r4/6eecc15e8edc5566a99e6f1766b9c432.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.toyone.aichi.jp/material/files/group/2/6eecc15e8edc5566a99e6f1766b9c432.pdf",
+    "license": "Copyright (c) 2024 Toyone Village.All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/toyone-yosansho-r3/eaf33f836ef14a9ada3e3192adc989e6.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.toyone.aichi.jp/material/files/group/2/eaf33f836ef14a9ada3e3192adc989e6.pdf",
+    "license": "Copyright (c) 2024 Toyone Village.All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/toyone-yosansho-r2/55d4cbd97d5b98a57ff9c5cca2259aa6.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.toyone.aichi.jp/material/files/group/2/55d4cbd97d5b98a57ff9c5cca2259aa6.pdf",
+    "license": "Copyright (c) 2024 Toyone Village.All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/shirakawa-mura-yosangaiyou-r6/R6yosangaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.shirakawa.lg.jp/secure/1393/R6yosangaiyou.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は白川村に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/shirakawa-mura-yosangaiyou-r5/20231393-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.shirakawa.lg.jp/secure/1393/20231393-1.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は白川村に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/shirakawa-mura-yosangaiyou-r4/yosan04-01.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.shirakawa.lg.jp/secure/1393/yosan04-01.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は白川村に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/shirakawa-mura-yosangaiyou-r3/r3tousyogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.shirakawa.lg.jp/secure/1393/r3tousyogaiyou.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は白川村に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/shirakawa-mura-yosangaiyou-r2/r2tousyogaiyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.shirakawa.lg.jp/secure/1393/r2tousyogaiyou.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は白川村に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/mitsue-yosansho-r8/R8yosan_ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.mitsue.nara.jp/material/files/group/3/R8yosan_ippan.pdf",
+    "license": "Copyright (c) 2019 Mitsue village.All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mitsue-yosansho-r7/R7yosan-ippan.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.mitsue.nara.jp/material/files/group/3/R7yosan-ippan.pdf",
+    "license": "Copyright (c) 2019 Mitsue village.All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mitsue-yosansho-r6/R6yosan_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20240606/20240606001345/https://www.vill.mitsue.nara.jp/material/files/group/3/R6yosan_ippan.pdf",
+    "license": "Copyright (c) 2019 Mitsue village.All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mitsue-yosansho-r5/R5yosansyo_ippan.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20230606/20230606000935/https://www.vill.mitsue.nara.jp/material/files/group/3/R5yosansyo_ippan.pdf",
+    "license": "Copyright (c) 2019 Mitsue village.All Rights Reserved.",
     "target": "file"
   }
 };

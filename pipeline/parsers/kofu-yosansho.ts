@@ -400,6 +400,14 @@ interface Options {
   /** 同じ頁に「単位：千円」で始まる歳入・歳出の2表があり、それぞれ見出しの直下に無記名の合計がある様式（福智町）。 */
   leadingUnlabeledTotal?: boolean;
   /**
+   * **ラベルつきの合計行が款より上にある**様式（2026-12-23・天龍村 R4 当初予算概要「歳入歳出予算対比表」）。
+   * 表の先頭が `【 合 計 】 2,629,000 100.0 2,040,000 …` で、その下に `01 村税 …` が並ぶ。
+   * 通常は合計行で款の読み取りを打ち切るため「款行が1件も抽出できませんでした」になる。
+   * 第1款より前にある合計ラベルの行を**1本だけ**表の末尾へ移し、それより上の行（表題・列見出し）を捨てて通常の経路で読む。
+   * ⚠ 合計ラベルの行が第1款より前に1本だけ、かつ第1款が `01`/`1` で始まらないと throw する（opt-in）。
+   */
+  leadingLabeledTotal?: boolean;
+  /**
    * **前年度セルが完全な空欄の款**（側ごとに款番号で明示・2026-07-27・富山県 R8）。
    *
    * 富山の歳入款2「利子割清算金」は R8 新設で、前年度セルに **`－` すら印字されず**「皆増」の語も無い:
@@ -559,6 +567,14 @@ interface Options {
    * そのまま書く。指定が無いと `環境性能割` で確定し、下段 `交付金` は次の款の断片に化ける（末尾の款なら捨てられる）。
    */
   abolishedAwaitTail?: { revenue?: string[]; expenditure?: string[] };
+  /**
+   * **`kanNoless` で、上段の名前と金額が同じ行にあり下段が続く款名**（側ごと・2026-12-23・王滝村 R6）。
+   * kanNoless の分岐は「金額行の名前欄が空なら下段を待つ」だけなので、`地 方 消 費 税  18,665  18,696 …` /
+   * （改ページ）/ `交 付 金` のように**名前欄が空でない金額行**の下段は待たれず、`地方消費税` で確定し、
+   * 下段 `交付金` は次の款の頭に付く（`交付金環境性能割交付金`。Σ 差0 のまま＝最も危険な型）。
+   * `kanNameContinues` は款番号で指定するので番号の無い様式には効かない。上段の款名（字間の空白を除いた形）をそのまま書く。
+   */
+  kanNolessAwaitTail?: { revenue?: string[]; expenditure?: string[] };
   /** 「主な事業一覧」のページ範囲（1-origin・両端含む） */
   projectPages?: { from: number; to: number };
   /** 分冊形式（R2・R3）: 款別一覧表のファイル名。未指定なら単一ファイル */
@@ -1081,6 +1097,10 @@ function parseKanPage(
   const abolishedTails = new Set(
     (side === "revenue" ? opts.abolishedAwaitTail?.revenue : opts.abolishedAwaitTail?.expenditure) ?? [],
   );
+  // kanNoless で上段の名前つき金額行のあと下段を待つ款名（Options.kanNolessAwaitTail 参照）
+  const kanNolessTails = new Set(
+    (side === "revenue" ? opts.kanNolessAwaitTail?.revenue : opts.kanNolessAwaitTail?.expenditure) ?? [],
+  );
   // 款名の末尾から落とす注記（Options.kanNameSuffixStrip 参照）
   const suffixSrc = side === "revenue" ? opts.kanNameSuffixStrip?.revenue : opts.kanNameSuffixStrip?.expenditure;
   const suffixRe = suffixSrc ? new RegExp(suffixSrc) : null;
@@ -1213,6 +1233,9 @@ function parseKanPage(
     }
     // 金額ページ: 整数金額を2つ以上持つ行だけ（ページ番号は1つなので落ちる）
     const amountLines = amountText.split("\n").filter((l) => {
+      // 「35/160」型の印字ノンブル（2026-12-23・利島村 R8・R5 の議案書）は整数2つに数えられるので落とす。
+      //   スラッシュで2数だけの行は金額の行になりえない
+      if (/^\s*\d+\s*\/\s*\d+\s*$/.test(l)) return false;
       const ints = (l.match(AMOUNT_RE) ?? []).filter((t) => !t.includes("."));
       return ints.length >= 2;
     });
@@ -1296,6 +1319,21 @@ function parseKanPage(
     }
     // 印字された合計を末尾に移して、通常の合計・款別の読み取りを共用する。
     text = [...rows, `${totalLabel}  ${totalLine}`].join("\n");
+  }
+  if (opts.leadingLabeledTotal) {
+    // 款より上にある合計ラベルの行を末尾へ移す（Options.leadingLabeledTotal 参照）。
+    const all = text.split("\n");
+    const firstKan = all.findIndex((l) => /^\s*0?1\s+\S/.test(l));
+    const totals = all
+      .map((l, i) => ({ c: l.replace(/[\s　]/g, ""), i }))
+      .filter((x) => x.i < firstKan && x.c.includes(totalLabel.replace(/[\s　]/g, "")));
+    if (firstKan < 0 || totals.length !== 1) {
+      throw new Error(`${filename} ${pageLabel}: leadingLabeledTotal 指定だが第1款より上の「${totalLabel}」行を1つに特定できません（${totals.length}件）`);
+    }
+    const ti = totals[0]!.i;
+    // 合計より上（表題・列見出し）は捨てる。帯で切った表題の断片（天龍 R4 の歳出側の `予算対比表`）が
+    // 第1款の上段の折返しとして款名に混ざるため（Σ は差0 のまま `予算対比表議会費` になった）。
+    text = [...all.slice(ti + 1), all[ti]!].join("\n");
   }
   const locator = { file: filename, page };
 
@@ -1685,6 +1723,12 @@ function parseKanPage(
         reset();
         continue;
       }
+      // `kanNolessAwaitTail`（Options 参照）の款は**改ページを跨いで**下段を待つ（王滝村 R6 は上段がページ末・
+      //   下段がページ頭で、間に空行と柱が入る）。宣言した款名に限るので、遠くの断片を拾う心配は宣言側が負う。
+      if (openLine && openLine.kanNo == null && kanNolessTails.has(openLine.kanName)) {
+        reset();
+        continue;
+      }
       reset(); // 行間の空行で断片を破棄（款は空行を挟まず連続する）
       openLine = null; // 下段折返しは款行の直後に来る。空行を挟んだら別物
       continue;
@@ -2055,7 +2099,7 @@ function parseKanPage(
       // **金額は全件正しく Σ も4系統すべて差0 で通る＝検証ゲートを完全に素通りする**。
       // 既存の唯一の kanNoless ソース（岡山）は款行に折返しが無く、この穴は潜在していた。
       // 上段だけの折返し様式では下段を待たない（Options.kanNolessUpperOnly 参照・宇都宮）
-      emit(null, pendName + namePart, ints, raw, namePart === "" && !opts.kanNolessUpperOnly);
+      emit(null, pendName + namePart, ints, raw, (namePart === "" && !opts.kanNolessUpperOnly) || kanNolessTails.has(pendName + namePart));
     } else if (tokens.length === 0) {
       // 金額のない款名断片（折返しの上段/下段）。日本語断片のみ採る。
       // 「款名 （A）（%）…」等の列見出し行は款名に混ぜない。

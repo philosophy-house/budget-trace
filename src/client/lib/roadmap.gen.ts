@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1350,
+  "budgetCount": 1363,
   "councilCount": 474,
   "latestFetchedAt": "2026-12-23",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8668,
-  "fileCount": 11406,
-  "archivedCount": 7230,
+  "sourceCount": 8719,
+  "fileCount": 11457,
+  "archivedCount": 7236,
   "licenseOpen": 164,
-  "licensePermission": 8407,
+  "licensePermission": 8458,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -2489,6 +2489,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "王滝村",
+      "code": "204293",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "大桑村",
       "code": "204307",
       "years": 7,
@@ -2851,6 +2857,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "武豊町",
       "code": "234478",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "豊根村",
+      "code": "235636",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4871,6 +4883,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "泰阜村",
+      "code": "204145",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "瑞穂市",
       "code": "212164",
       "years": 6,
@@ -5477,6 +5495,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（6年度）"
     },
     {
+      "name": "渡嘉敷村",
+      "code": "473537",
+      "years": 6,
+      "range": "R2〜R8（6年度）"
+    },
+    {
       "name": "八重瀬町",
       "code": "473626",
       "years": 6,
@@ -5681,6 +5705,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（5年度）"
     },
     {
+      "name": "利島村",
+      "code": "133621",
+      "years": 5,
+      "range": "R4〜R8（5年度）"
+    },
+    {
       "name": "東御市",
       "code": "202193",
       "years": 5,
@@ -5733,6 +5763,12 @@ export const ROADMAP_PROGRESS = {
       "code": "215210",
       "years": 5,
       "range": "R2〜R8（5年度）"
+    },
+    {
+      "name": "白川村",
+      "code": "216046",
+      "years": 5,
+      "range": "R2〜R6（5年度）"
     },
     {
       "name": "浜松市",
@@ -6311,6 +6347,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R5〜R8（4年度）"
     },
     {
+      "name": "粟島浦村",
+      "code": "155861",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
       "name": "能登町",
       "code": "174637",
       "years": 4,
@@ -6463,6 +6505,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "田原本町",
       "code": "293636",
+      "years": 4,
+      "range": "R5〜R8（4年度）"
+    },
+    {
+      "name": "御杖村",
+      "code": "293865",
       "years": 4,
       "range": "R5〜R8（4年度）"
     },
@@ -7055,6 +7103,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R6〜R8（3年度）"
     },
     {
+      "name": "音威子府村",
+      "code": "014702",
+      "years": 2,
+      "range": "R3〜R7（2年度）"
+    },
+    {
       "name": "中標津町",
       "code": "016926",
       "years": 2,
@@ -7503,6 +7557,12 @@ export const ROADMAP_PROGRESS = {
       "code": "473065",
       "years": 2,
       "range": "R7〜R8（2年度）"
+    },
+    {
+      "name": "多良間村",
+      "code": "473758",
+      "years": 2,
+      "range": "R3〜R4（2年度）"
     }
   ],
   "kofuDetail": {

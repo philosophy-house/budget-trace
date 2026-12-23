@@ -820,6 +820,11 @@ const MUNI_SLUGS: Record<string, string> = {
   "473821": "yonaguni",
   "465241": "uken",
   // ---- 第211巡ここまで ----
+  // 第221巡（2026-12-23・§13-239）
+  "473537": "tokashiki",
+  "473758": "tarama",
+  "473553": "aguni",
+  // ---- 第221巡ここまで ----
   // 第191巡（2026-12-11・§13-209）
   "203866": "nakagawa-nagano", // ⚠ 福岡県那珂川市 402311 が "nakagawa-fukuoka"、栃木県那珂川町 094111 が "nakagawa-tochigi"
   "123421": "kozaki", // 千葉県神崎町（佐賀県神埼市 412104 が "kanzaki"）
@@ -872,6 +877,10 @@ const MUNI_SLUGS: Record<string, string> = {
   "204251": "kisomura", // ⚠ 木曽町 204323 が "kiso"
   "133647": "kozushima",
   // ---- 第209巡ここまで ----
+  // 第216巡（2026-12-23・§13-234）
+  "204293": "otaki-nagano", // ⚠ 大多喜町 124419 が "otaki"
+  "203076": "kitaaiki",
+  // ---- 第216巡ここまで ----
   // 第206巡（2026-12-17・§13-224）
   "013978": "rusutsu",
   "015202": "horonobe",
@@ -888,6 +897,9 @@ const MUNI_SLUGS: Record<string, string> = {
   "113697": "higashichichibu",
   "133078": "hinohara",
   // ---- 第208巡ここまで ----
+  // 第214巡（2026-12-23・§13-232）
+  "155861": "awashimaura",
+  // ---- 第214巡ここまで ----
   // 第184巡（2026-12-10・§13-202）
   "215023": "tomika",
   "294411": "yoshino", // 奈良県吉野町。⚠ 吉野ヶ里町 413275 は "yoshinogari"、吉野川市 362051 は "yoshinogawa"
@@ -1528,6 +1540,19 @@ const MUNI_SLUGS: Record<string, string> = {
   "263672": "minamiyamashiro",
   "393037": "tano",
   // ---- 第210巡ここまで ----
+  // 第217巡（2026-12-23・docs/data-sources.md §13-235）
+  "235636": "toyone",
+  "216046": "shirakawa-mura", // ⚠ 加茂郡白川町 215066 が "shirakawa-gifu"
+  "293865": "mitsue",
+  // ---- 第217巡ここまで ----
+  // 第215巡（2026-12-23・docs/data-sources.md §13-233）
+  "133621": "toshimamura", // ⚠ "toshima" は豊島区
+  "204137": "tenryu",
+  "204145": "yasuoka",
+  // ---- 第215巡ここまで ----
+  // 第213巡（2026-12-23・docs/data-sources.md §13-231）
+  "014702": "otoineppu",
+  // ---- 第213巡ここまで ----
 };
 
 interface KnownMuni { code: string; name: string; pref: string; slug: string; }

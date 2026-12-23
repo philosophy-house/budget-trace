@@ -430,6 +430,12 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "小値賀町", license: "Copyright (C)2025 ojika town. All Rights Reserved." },
   //   与那国町も著作権・利用条件・リンクの条項が無く（プライバシーポリシーは「準備中」）、フッターだけ
   { who: "与那国町", license: "Copyright © 2018 town yonaguni All Rights Reserved." },
+  // 第221巡（2026-12-23・docs/data-sources.md §13-239）。渡嘉敷村はサイトに著作権・利用条件・リンクの条項が無く、全ページ共通のフッターだけ
+  { who: "渡嘉敷村", license: "Copyright (c) 2024 Tokashiki Village. All Rights Reserved." },
+  //   多良間村も著作権・利用条件・リンクの条項が無く、フッターだけ（オープンデータの規約は BODIK の2データセットだけに及ぶ）
+  { who: "多良間村", license: "Copyrights © TARAMA Village all right reserved" },
+  //   粟国村も著作権・利用条件・リンクの条項が無く（「村ホームページについて」は広告取扱基準だけ）、フッターだけ
+  { who: "粟国村", license: "Copyright (c) 2021 Aguni Village. All Rights Reserved." },
   // 第190巡（2026-12-11・docs/data-sources.md §13-208）: 長野原町は著作権・利用条件のページがサイトに無く、フッターの帰属表示だけ
   { who: "長野原町", license: "© NAGANOHARA TOWN" },
   // 第191巡（2026-12-11・docs/data-sources.md §13-209）: 長和町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ。
@@ -503,4 +509,23 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   // 第210巡（2026-12-17・docs/data-sources.md §13-228）: 田野町は旧サイト（予算書の掲載元・WARP）に著作権・利用条件のページが無くフッターだけ。
   //   現行サイトの「田野町オープンデータ利用規約」（CC）が旧サイトの予算書に及ぶかは割れる（いの町と同型）ので要許可へ倒す
   { who: "田野町", license: "Copyright(C) Tanocho All rights reserved" },
+  // 第215巡（2026-12-23・docs/data-sources.md §13-233）: 利島村・天龍村はサイトに著作権・利用条件・リンクの条項が無く、全ページ共通のフッターだけ
+  { who: "利島村", license: "© Toshima mura yakuba. All Rights Reserved." },
+  { who: "天龍村", license: "Copyright (C)2002-2026 Village of Tenryu All Rights Reserved" },
+  //   泰阜村も同じ（c はラテン小文字のまま）。オープンデータの CC BY 4.0 は避難所の CSV 1件だけで予算に及ばない
+  { who: "泰阜村", license: "Copyright c Yasuoka Village." },
+  // 第214巡（2026-12-23・docs/data-sources.md §13-232）: 粟島浦村はサイトに著作権・利用条件・リンクの条項もオープンデータのページも無く、フッターだけ
+  { who: "粟島浦村", license: "© AWASHIMAURAMURA" },
+  // 第213巡（2026-12-23・docs/data-sources.md §13-231）: 音威子府村は著作権・利用規約・免責・リンクのページが無く、全ページ共通のフッターだけ
+  //   （サイトマップに該当0件。北海道オープンデータポータルの音威子府村は道の資料2件で予算は無い）
+  { who: "音威子府村", license: "Copyright © 2012 OTOINEPPU Village. All Rights Reserved." },
+  // 第216巡（2026-12-23・docs/data-sources.md §13-234）: 北相木村は著作権・利用条件の条項がサイトに無くフッターだけ
+  //   （フッターの「著作権について」のリンク先 /docs/283.html はプライバシーポリシー・免責事項 /docs/321.html に利用条件なし・オープンデータのページなし）
+  { who: "北相木村", license: "Copyright © 2017 Kitaaiki Village. All rights Reserved." },
+  // 第217巡（2026-12-23・docs/data-sources.md §13-235）: 豊根村は著作権・利用条件・リンクのページがサイトに無く、全ページ共通のフッターだけ
+  //   （サイトマップ・行政情報・行財政・広報・リンク集を確認。オープンデータのページも無い）。原文は「All Right」（単数）
+  { who: "豊根村", license: "Copyright (c) 2024 Toyone Village.All Right Reserved." },
+  //   御杖村も著作権・利用規約・リンクのページが無く、全ページ共通のフッターだけ（サイトマップを確認。オープンデータ利用規約は
+  //   オープンデータサイトと避難場所一覧の1件に限る）
+  { who: "御杖村", license: "Copyright (c) 2019 Mitsue village.All Rights Reserved." },
 ];
