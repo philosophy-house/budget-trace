@@ -1,0 +1,75 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nayoro-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:16:31.983Z",
+  "fiscalYear": "R8",
+  "body": "名寄市議会",
+  "seats": 15,
+  "asOf": "2023-05-08",
+  "factions": [
+    {
+      "name": "市政クラブ",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "東川孝義",
+        "東千春",
+        "清水一夫",
+        "遠藤隆男",
+        "水間健詞",
+        "今村芳彦",
+        "谷聡",
+        "山田典幸"
+      ],
+      "locator": {
+        "file": "nayoro_l5o8uj0000000149.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "市民ネット",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "高野美枝子",
+        "倉澤宏",
+        "山崎真由美"
+      ],
+      "locator": {
+        "file": "nayoro_l5o8uj0000000149.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "会派に属さない議員",
+      "seats": 4,
+      "isIndependent": true,
+      "members": [
+        "高橋伸典",
+        "川村幸栄",
+        "佐藤靖",
+        "中畠孝幸"
+      ],
+      "locator": {
+        "file": "nayoro_l5o8uj0000000149.html",
+        "row": 3
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第18号",
+    "billName": "令和８年度名寄市一般会計予算",
+    "sessionLabel": "令和８年第１回名寄市議会定例会",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "可決",
+    "locator": {
+      "file": "nayoro_ii35kh000000hh4g.pdf",
+      "page": 3
+    }
+  },
+  "rosterTitle": "会派構成等（令和5年5月8日現在・議決前の魚拓）",
+  "resultTitle": "令和８年第１回名寄市議会定例会会議録"
+}

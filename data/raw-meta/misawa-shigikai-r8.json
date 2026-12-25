@@ -1,0 +1,29 @@
+{
+  "sourceId": "misawa-shigikai-r8",
+  "files": [
+    {
+      "filename": "misawa_kaiha-ichiran.html",
+      "sha256": "ee6054080222b4049562bf29c57407517d73c451d51eabb4e54d6aa11913a7d7",
+      "bytes": 23544,
+      "fetchedAt": "2026-12-25T08:16:29.020Z",
+      "fetchedFrom": "https://www.city.misawa.lg.jp/index.cfm/24,0,119,311,html",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "misawa_20260319-153011.pdf",
+      "sha256": "923ef292fe962fc20a00d80fd95322ce9e5a5f113a41e10e96a8a53e66a1283c",
+      "bytes": 164881,
+      "fetchedAt": "2026-12-25T08:16:29.335Z",
+      "fetchedFrom": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf"
+    },
+    {
+      "filename": "misawa_20260319-153246.pdf",
+      "sha256": "4f77afa83e7cf67226080a89f5ba6f93e2184a5e7b81b3c0e1b4f6dfe2989a79",
+      "bytes": 92183,
+      "fetchedAt": "2026-12-25T08:16:29.500Z",
+      "fetchedFrom": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153246.pdf"
+    }
+  ]
+}

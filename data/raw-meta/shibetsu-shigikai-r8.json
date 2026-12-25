@@ -1,0 +1,26 @@
+{
+  "sourceId": "shibetsu-shigikai-r8",
+  "files": [
+    {
+      "filename": "shibetsu_2709.html",
+      "sha256": "24f649bbdffc6fd886aeaf50aa85d3f81405bd91ff83d7b1421baebb567e8946",
+      "bytes": 67670,
+      "fetchedAt": "2026-12-25T08:16:29.124Z",
+      "fetchedFrom": "https://web.archive.org/web/20260305084245id_/https://www.city.shibetsu.lg.jp/gyoseisaito/shiseijoho/gikai/8/2709.html"
+    },
+    {
+      "filename": "shibetsu_R8-1teikekka.pdf",
+      "sha256": "744dc9001b44b7694089ce264b23da6d38c50a5ac6008a926c01456751507985",
+      "bytes": 69006,
+      "fetchedAt": "2026-12-25T08:16:29.318Z",
+      "fetchedFrom": "https://www.city.shibetsu.lg.jp/material/files/group/36/R8-1teikekka.pdf"
+    },
+    {
+      "filename": "shibetsu_R8-1tei-5.pdf",
+      "sha256": "1d1831f58a6286790cbd6b91739f78da381bc326d6774e0ea7bc494874431b78",
+      "bytes": 307397,
+      "fetchedAt": "2026-12-25T08:16:29.419Z",
+      "fetchedFrom": "https://www.city.shibetsu.lg.jp/material/files/group/36/R8-1tei-5.pdf"
+    }
+  ]
+}

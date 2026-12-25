@@ -31144,43 +31144,43 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   "/sources/hirakawa-yosan-gaiyou-r8/R8yosangaiyou.pdf": {
     "mode": "origin",
     "href": "https://www.city.hirakawa.lg.jp/jouhou/zaisei/tousyoyosangaiyou.html",
-    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 …（市章・ロゴマーク・キャラクターデザインの項は中略）… 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
     "target": "page"
   },
   "/sources/hirakawa-yosan-gaiyou-r7/R7yosangaiyou.pdf": {
     "mode": "origin",
     "href": "https://www.city.hirakawa.lg.jp/jouhou/zaisei/tousyoyosangaiyou.html",
-    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 …（市章・ロゴマーク・キャラクターデザインの項は中略）… 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
     "target": "page"
   },
   "/sources/hirakawa-yosan-gaiyou-r6/R6_yosangaiyo.pdf": {
     "mode": "origin",
     "href": "https://www.city.hirakawa.lg.jp/jouhou/zaisei/tousyoyosangaiyou.html",
-    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 …（市章・ロゴマーク・キャラクターデザインの項は中略）… 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
     "target": "page"
   },
   "/sources/hirakawa-yosan-gaiyou-r5/R5_yosangaiyo.pdf": {
     "mode": "origin",
     "href": "https://www.city.hirakawa.lg.jp/jouhou/zaisei/tousyoyosangaiyou.html",
-    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 …（市章・ロゴマーク・キャラクターデザインの項は中略）… 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
     "target": "page"
   },
   "/sources/hirakawa-yosan-gaiyou-r4/R4_yosangaiyo.pdf": {
     "mode": "origin",
     "href": "https://www.city.hirakawa.lg.jp/jouhou/zaisei/tousyoyosangaiyou.html",
-    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 …（市章・ロゴマーク・キャラクターデザインの項は中略）… 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
     "target": "page"
   },
   "/sources/hirakawa-yosan-gaiyou-r3/R3_yosangaiyo.pdf": {
     "mode": "origin",
     "href": "https://www.city.hirakawa.lg.jp/jouhou/zaisei/tousyoyosangaiyou.html",
-    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 …（市章・ロゴマーク・キャラクターデザインの項は中略）… 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
     "target": "page"
   },
   "/sources/hirakawa-yosan-gaiyou-r2/R2_yosangaiyo.pdf": {
     "mode": "origin",
     "href": "https://www.city.hirakawa.lg.jp/jouhou/zaisei/tousyoyosangaiyou.html",
-    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 …（市章・ロゴマーク・キャラクターデザインの項は中略）… 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
     "target": "page"
   },
   "/sources/kamaishi-yosansho-r8/file_20263135153643_1.pdf": {
@@ -49157,6 +49157,270 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "mode": "origin",
     "href": "https://www1.g-reiki.net/kitahiroshima/reiki_honbun/f000RG00000022.html",
     "license": "Copyright © Kitahiroshima City All rights reserved.",
+    "target": "page"
+  },
+  "/sources/misawa-shigikai-r8/misawa_kaiha-ichiran.html": {
+    "mode": "origin",
+    "href": "https://www.city.misawa.lg.jp/index.cfm/24,0,119,311,html",
+    "license": "All rights reserved. Copyright (C) MISAWA CITY",
+    "target": "file"
+  },
+  "/sources/misawa-shigikai-r8/misawa_20260319-153011.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+    "license": "All rights reserved. Copyright (C) MISAWA CITY",
+    "target": "file"
+  },
+  "/sources/misawa-shigikai-r8/misawa_20260319-153246.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153246.pdf",
+    "license": "All rights reserved. Copyright (C) MISAWA CITY",
+    "target": "file"
+  },
+  "/sources/kuroishi-shigikai-r8/kuroishi_kaihameibo.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260109/20260108194605id_/https://www.city.kuroishi.aomori.jp/shisei/gikai/kaihameibo.html",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/kuroishi-shigikai-r8/kuroishi_R08_1T_G_0318.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kuroishi.aomori.jp/shisei/gikai/files/R08_1T_G_0318.pdf",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/kuroishi-shigikai-r8/kuroishi_gikaidayori53.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kuroishi.aomori.jp/shisei/gikai/files/gikaidayori53.pdf",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/kuroishi-shigikai-r8/kuroishi_c005RG00000059.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/city.kuroishi/reiki_honbun/c005RG00000059.html",
+    "license": "これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められる場合を除き、無断で複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/hirakawa-shigikai-r8/hirakawa_kaiha_syoukai.html": {
+    "mode": "origin",
+    "href": "https://www.city.hirakawa.lg.jp/jouhou/gikai/nittei/kekka.html",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "target": "page"
+  },
+  "/sources/hirakawa-shigikai-r8/hirakawa_0801_teirei_giketsukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.hirakawa.lg.jp/jouhou/gikai/nittei/kekka.html",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "target": "page"
+  },
+  "/sources/hirakawa-shigikai-r8/hirakawa_0801_teirei_kaigiroku_0323.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.hirakawa.lg.jp/jouhou/gikai/nittei/kekka.html",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "target": "page"
+  },
+  "/sources/hirakawa-shigikai-r8/hirakawa_82_ikkatsu.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.hirakawa.lg.jp/jouhou/gikai/nittei/kekka.html",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "target": "page"
+  },
+  "/sources/hirakawa-shigikai-r8/hirakawa_giintoha.html": {
+    "mode": "origin",
+    "href": "https://www.city.hirakawa.lg.jp/jouhou/gikai/nittei/kekka.html",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 市章、ロゴマーク、キャラクターデザイン等 それぞれの申請方法から申請してください。 市のキャッチフレーズとロゴマーク 平川市シティプロモーション用キャッチフレーズとロゴマーク 平川市食育推進キャラクタ「ひらかわ元気ファミリー」 平川市観光推進キャラクター「ヤーヤくん」 写真、画像、動画、歌詞、音源データ、PDFドキュメント、Wordファイル、Excelファイル、パワーポイント資料",
+    "target": "page"
+  },
+  "/sources/takikawa-shigikai-r8/takikawa_2851.html": {
+    "mode": "origin",
+    "href": "https://www.city.takikawa.lg.jp/page/23445.html",
+    "license": "当ホームページ上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として滝川市に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。当ホームページ上の文書・画像等の無断使用・転載を禁止します。もし、これらの文書等について転載等を希望される場合は、あらかじめご相談ください。",
+    "target": "page"
+  },
+  "/sources/takikawa-shigikai-r8/takikawa_19192.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takikawa.lg.jp/page/23445.html",
+    "license": "当ホームページ上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として滝川市に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。当ホームページ上の文書・画像等の無断使用・転載を禁止します。もし、これらの文書等について転載等を希望される場合は、あらかじめご相談ください。",
+    "target": "page"
+  },
+  "/sources/takikawa-shigikai-r8/takikawa_19871.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takikawa.lg.jp/page/23445.html",
+    "license": "当ホームページ上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として滝川市に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。当ホームページ上の文書・画像等の無断使用・転載を禁止します。もし、これらの文書等について転載等を希望される場合は、あらかじめご相談ください。",
+    "target": "page"
+  },
+  "/sources/takikawa-shigikai-r8/takikawa_2845.html": {
+    "mode": "origin",
+    "href": "https://www.city.takikawa.lg.jp/page/23445.html",
+    "license": "当ホームページ上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として滝川市に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。当ホームページ上の文書・画像等の無断使用・転載を禁止します。もし、これらの文書等について転載等を希望される場合は、あらかじめご相談ください。",
+    "target": "page"
+  },
+  "/sources/wakkanai-shigikai-r8/wakkanai_kaiha.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20251114151658id_/https://www.city.wakkanai.hokkaido.jp/gikai/kousei/kaiha/",
+    "license": "当ホームページに掲載されている文書や画像等のファイル及びその内容に関する著作権利は、原則として稚内市に帰属し、関係法令により保護されています。また、当ホームページに掲載された社名や商品名などの名称は、一般に関係法人等の公開された標章、登録標章です。掲載されている文書や画像等は、「私的使用のための複製」や「引用」など法的に認められている場合を除き、稚内市の許可なく、複製、転載、改変、印刷、販売、配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/wakkanai-shigikai-r8/wakkanai_20260317105523.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.wakkanai.hokkaido.jp/files/00000900/00000985/20260317105523.pdf",
+    "license": "当ホームページに掲載されている文書や画像等のファイル及びその内容に関する著作権利は、原則として稚内市に帰属し、関係法令により保護されています。また、当ホームページに掲載された社名や商品名などの名称は、一般に関係法人等の公開された標章、登録標章です。掲載されている文書や画像等は、「私的使用のための複製」や「引用」など法的に認められている場合を除き、稚内市の許可なく、複製、転載、改変、印刷、販売、配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/wakkanai-shigikai-r8/wakkanai_20260317105549.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.wakkanai.hokkaido.jp/files/00000900/00000985/20260317105549.pdf",
+    "license": "当ホームページに掲載されている文書や画像等のファイル及びその内容に関する著作権利は、原則として稚内市に帰属し、関係法令により保護されています。また、当ホームページに掲載された社名や商品名などの名称は、一般に関係法人等の公開された標章、登録標章です。掲載されている文書や画像等は、「私的使用のための複製」や「引用」など法的に認められている場合を除き、稚内市の許可なく、複製、転載、改変、印刷、販売、配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/wakkanai-shigikai-r8/wakkanai_shikumi.html": {
+    "mode": "origin",
+    "href": "https://www.city.wakkanai.hokkaido.jp/gikai/kousei/shikumi/",
+    "license": "当ホームページに掲載されている文書や画像等のファイル及びその内容に関する著作権利は、原則として稚内市に帰属し、関係法令により保護されています。また、当ホームページに掲載された社名や商品名などの名称は、一般に関係法人等の公開された標章、登録標章です。掲載されている文書や画像等は、「私的使用のための複製」や「引用」など法的に認められている場合を除き、稚内市の許可なく、複製、転載、改変、印刷、販売、配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/nayoro-shigikai-r8/nayoro_l5o8uj0000000149.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260215111825id_/http://www.city.nayoro.lg.jp/assembly/l5o8uj0000000149.html",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として名寄市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "page"
+  },
+  "/sources/nayoro-shigikai-r8/nayoro_ii35kh000000hwk2.pdf": {
+    "mode": "origin",
+    "href": "http://www.city.nayoro.lg.jp/assembly/ii35kh000000ct6j-att/ii35kh000000hwk2.pdf",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として名寄市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "file"
+  },
+  "/sources/nayoro-shigikai-r8/nayoro_ii35kh000000hh4g.pdf": {
+    "mode": "origin",
+    "href": "http://www.city.nayoro.lg.jp/assembly/ii35kh000000cpqn-att/ii35kh000000hh4g.pdf",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として名寄市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "file"
+  },
+  "/sources/nemuro-shigikai-r8/nemuro_1432.html": {
+    "mode": "origin",
+    "href": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/gikai/nemuroshigi/giinsyoukai/1432.html",
+    "license": "Copyright (c) Nemuro City All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/nemuro-shigikai-r8/nemuro_r8nenn2gatuteireigiketukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nemuro.hokkaido.jp/material/files/group/27/r8nenn2gatuteireigiketukekka.pdf",
+    "license": "Copyright (c) Nemuro City All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/nemuro-shigikai-r8/nemuro_3534.html": {
+    "mode": "origin",
+    "href": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/gikai/nemuroshigi/shigikaitoha/3534.html",
+    "license": "Copyright (c) Nemuro City All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/mombetsu-shigikai-r8/mombetsu_content_20260327_135103.pdf": {
+    "mode": "origin",
+    "href": "https://mombetsu.jp/assets/images/content/content_20260327_135103.pdf",
+    "license": "このホームページの著作権は原則として紋別市に帰属します。このホームページの内容を無断で複写複製することは、著作権の侵害になります。",
+    "target": "file"
+  },
+  "/sources/mombetsu-shigikai-r8/mombetsu_content_20260605_172139.pdf": {
+    "mode": "origin",
+    "href": "https://mombetsu.jp/assets/images/content/content_20260605_172139.pdf",
+    "license": "このホームページの著作権は原則として紋別市に帰属します。このホームページの内容を無断で複写複製することは、著作権の侵害になります。",
+    "target": "file"
+  },
+  "/sources/fukagawa-shigikai-r8/fukagawa_i1r7hk00000002z9.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20251211121432id_/https://www.city.fukagawa.lg.jp/gikai/giin/i1r7hk00000002z9.html",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として深川市に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "page"
+  },
+  "/sources/fukagawa-shigikai-r8/fukagawa_i1r7hk00000003pr.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260121011542id_/https://www.city.fukagawa.lg.jp/gikai/giin/i1r7hk00000003pr.html",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として深川市に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "page"
+  },
+  "/sources/fukagawa-shigikai-r8/fukagawa_h2o1uk00000003sv.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.fukagawa.lg.jp/gikai/gikai/h2o1uk00000002b9-att/h2o1uk00000003sv.pdf",
+    "license": "当サイトの文章や画像、添付書類等の各ファイル及びその内容に関する諸権利は、原則として深川市に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、許可無く無断で使用（転載、複製、印刷、配布、放送、送信、翻訳、販売及び貸与等を含む。）することは、著作権法で禁じられています。",
+    "target": "file"
+  },
+  "/sources/rumoi-shigikai-r8/rumoi_gik_00008.html": {
+    "mode": "origin",
+    "href": "https://www.e-rumoi.jp/gikai/gik_00032.html",
+    "license": "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/rumoi-shigikai-r8/rumoi_000079888.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-rumoi.jp/gikai/gik_00032.html",
+    "license": "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/rumoi-shigikai-r8/rumoi_gik_00001.html": {
+    "mode": "origin",
+    "href": "https://www.e-rumoi.jp/gikai/gik_00032.html",
+    "license": "市ホームページに掲載している文章、写真、画像、映像その他の著作物の著作権は、留萌市または原著作者が保有しています。私的使用のための複製又は引用など著作権法で認められている場合を除き、著作権者の事前の許諾無しに、これらの著作物を複製、公衆送信、翻案等することはできません。利用承諾については、各市ホームページに記載している各課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/sunagawa-shigikai-r8/sunagawa_giinitiranreiwa1.html": {
+    "mode": "origin",
+    "href": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/giinitiranreiwa1.html",
+    "license": "砂川市ホームページに掲載されている文書・写真・画像などの著作権は、原則として砂川市に帰属します。ただし、一部の画像などの著作権は、原著作者が所有しています。｢私的使用｣や｢引用｣など著作権法上認められる場合を除き、砂川市の許可なく文書・写真などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/sunagawa-shigikai-r8/sunagawa_R7siminclubhokoku.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/files/R7siminclubhokoku.pdf",
+    "license": "砂川市ホームページに掲載されている文書・写真・画像などの著作権は、原則として砂川市に帰属します。ただし、一部の画像などの著作権は、原著作者が所有しています。｢私的使用｣や｢引用｣など著作権法上認められる場合を除き、砂川市の許可なく文書・写真などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/sunagawa-shigikai-r8/sunagawa_R7siminnokoehokoku.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/files/R7siminnokoehokoku.pdf",
+    "license": "砂川市ホームページに掲載されている文書・写真・画像などの著作権は、原則として砂川市に帰属します。ただし、一部の画像などの著作権は、原著作者が所有しています。｢私的使用｣や｢引用｣など著作権法上認められる場合を除き、砂川市の許可なく文書・写真などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/sunagawa-shigikai-r8/sunagawa_H7zentaisyusi.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/files/H7zentaisyusi.pdf",
+    "license": "砂川市ホームページに掲載されている文書・写真・画像などの著作権は、原則として砂川市に帰属します。ただし、一部の画像などの著作権は、原著作者が所有しています。｢私的使用｣や｢引用｣など著作権法上認められる場合を除き、砂川市の許可なく文書・写真などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/sunagawa-shigikai-r8/sunagawa_giketukekkahyou2R8-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/giketsukekka/files/giketukekkahyou2R8-1.pdf",
+    "license": "砂川市ホームページに掲載されている文書・写真・画像などの著作権は、原則として砂川市に帰属します。ただし、一部の画像などの著作権は、原著作者が所有しています。｢私的使用｣や｢引用｣など著作権法上認められる場合を除き、砂川市の許可なく文書・写真などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/sunagawa-shigikai-r8/sunagawa_837.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/kaigiroku/2026/files/01/837.pdf",
+    "license": "砂川市ホームページに掲載されている文書・写真・画像などの著作権は、原則として砂川市に帰属します。ただし、一部の画像などの著作権は、原著作者が所有しています。｢私的使用｣や｢引用｣など著作権法上認められる場合を除き、砂川市の許可なく文書・写真などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/ashibetsu-shigikai-r8/ashibetsu_kaihameibo_R7.2.17.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ashibetsu.hokkaido.jp/fs/2/7/1/9/4/4/_/_____R7.2.17___.pdf",
+    "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ashibetsu-shigikai-r8/ashibetsu_giketsukekka_R08_3.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ashibetsu.hokkaido.jp/fs/3/3/1/1/3/6/_/______R08_3____.pdf",
+    "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ashibetsu-shigikai-r8/ashibetsu_sanpi_R08_3.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ashibetsu.hokkaido.jp/fs/3/3/1/1/3/5/_/______R08_3___________.pdf",
+    "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/ashibetsu-shigikai-r8/ashibetsu_4943.html": {
+    "mode": "origin",
+    "href": "https://www.city.ashibetsu.hokkaido.jp/docs/4943.html",
+    "license": "Copyright © Ashibetsu City 2018 All Rights Reserved.",
     "target": "page"
   },
   "/sources/tokaimura-songikai-r8/tokaimura_1846.html": {

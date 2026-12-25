@@ -1,0 +1,95 @@
+{
+  "docType": "council-composition",
+  "sourceId": "sunagawa-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:16:32.195Z",
+  "fiscalYear": "R8",
+  "body": "砂川市議会",
+  "seats": 13,
+  "asOf": "2025-03-19",
+  "factions": [
+    {
+      "name": "創生会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "多比良和伸",
+        "石田健太",
+        "伊藤俊喜",
+        "水島美喜子",
+        "山下克己"
+      ],
+      "locator": {
+        "file": "sunagawa_giinitiranreiwa1.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "市民クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "是枝貴裕",
+        "鈴木伸之",
+        "中道博武"
+      ],
+      "locator": {
+        "file": "sunagawa_giinitiranreiwa1.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "公正会・市民の声連合",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "小黒弘",
+        "沢田広志",
+        "武田真"
+      ],
+      "locator": {
+        "file": "sunagawa_giinitiranreiwa1.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "辻勲"
+      ],
+      "locator": {
+        "file": "sunagawa_giinitiranreiwa1.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "高田浩子"
+      ],
+      "locator": {
+        "file": "sunagawa_giinitiranreiwa1.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第 7号",
+    "billName": "令和８年度砂川市一般会計予算",
+    "sessionLabel": "令和８年第１回砂川市議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "sunagawa_giketukekkahyou2R8-1.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "砂川市議会 議員一覧（令和7年3月19日現在）",
+  "resultTitle": "令和8年第1回砂川市議会定例会議決結果表"
+}
