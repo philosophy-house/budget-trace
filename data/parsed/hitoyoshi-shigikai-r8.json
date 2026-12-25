@@ -1,0 +1,183 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hitoyoshi-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:14:52.438Z",
+  "fiscalYear": "R8",
+  "body": "人吉市議会",
+  "seats": 15,
+  "asOf": "2025-06-17",
+  "factions": [
+    {
+      "name": "改進クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "宮﨑保",
+        "池田芳隆"
+      ],
+      "locator": {
+        "file": "hitoyoshi_kaihabetsu_meibo_r70617.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "新生クラブ",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "松村太",
+        "徳川禎郁",
+        "牛塚孝浩",
+        "宮原将志"
+      ],
+      "locator": {
+        "file": "hitoyoshi_kaihabetsu_meibo_r70617.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "市民クラブ",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "西信八郎",
+        "平田清吉",
+        "田中哲",
+        "福屋法晴"
+      ],
+      "locator": {
+        "file": "hitoyoshi_kaihabetsu_meibo_r70617.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "会派に属さない議員",
+      "seats": 5,
+      "isIndependent": true,
+      "members": [
+        "大塚則男",
+        "井上光浩",
+        "川上紗智子",
+        "豊永貞夫",
+        "村上恵一"
+      ],
+      "locator": {
+        "file": "hitoyoshi_kaihabetsu_meibo_r70617.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議第11号",
+    "billName": "令和８年度 人吉市一般会計予算",
+    "sessionLabel": "令和８年３月第１回人吉市議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "hitoyoshi_giketsu_r8_3.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "会派別名簿（令和7年6月17日現在）",
+  "resultTitle": "令和８年３月第１回人吉市議会定例会議決事件一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "ひとよし市議会だより 第128号（令和8年5月1日）p.10 「表決が割れた」議案とその議員別表決",
+    "sourceFile": "hitoyoshi_gikaidayori_128.pdf",
+    "columns": [
+      {
+        "label": "川上紗智子",
+        "faction": "会派に属さない議員",
+        "member": "川上紗智子",
+        "stance": "反対"
+      },
+      {
+        "label": "松村太",
+        "faction": "新生クラブ",
+        "member": "松村太",
+        "stance": "賛成"
+      },
+      {
+        "label": "徳川禎郁",
+        "faction": "新生クラブ",
+        "member": "徳川禎郁",
+        "stance": "賛成"
+      },
+      {
+        "label": "池田芳隆",
+        "faction": "改進クラブ",
+        "member": "池田芳隆",
+        "stance": "賛成"
+      },
+      {
+        "label": "牛塚孝浩",
+        "faction": "新生クラブ",
+        "member": "牛塚孝浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮﨑保",
+        "faction": "改進クラブ",
+        "member": "宮﨑保",
+        "stance": "賛成"
+      },
+      {
+        "label": "大塚則男",
+        "faction": "会派に属さない議員",
+        "member": "大塚則男",
+        "stance": "賛成"
+      },
+      {
+        "label": "平田清吉",
+        "faction": "市民クラブ",
+        "member": "平田清吉",
+        "stance": "賛成"
+      },
+      {
+        "label": "井上光浩",
+        "faction": "会派に属さない議員",
+        "member": "井上光浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "豊永貞夫",
+        "faction": "会派に属さない議員",
+        "member": "豊永貞夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "西信八郎",
+        "faction": "市民クラブ",
+        "member": "西信八郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "村上恵一",
+        "faction": "会派に属さない議員",
+        "member": "村上恵一",
+        "stance": "賛成"
+      },
+      {
+        "label": "田中哲",
+        "faction": "市民クラブ",
+        "member": "田中哲",
+        "stance": "賛成"
+      },
+      {
+        "label": "福屋法晴",
+        "faction": "市民クラブ",
+        "member": "福屋法晴",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮原将志",
+        "faction": "新生クラブ",
+        "member": "宮原将志",
+        "stance": "議長"
+      }
+    ]
+  }
+}

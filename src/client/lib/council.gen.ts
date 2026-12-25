@@ -64850,6 +64850,257 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "432032": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "人吉市議会",
+      "seats": 15,
+      "asOf": "2025-06-17",
+      "asOfLabel": "2025年6月17日",
+      "factions": [
+        {
+          "name": "新生クラブ",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "市民クラブ",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "改進クラブ",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "会派に属さない議員",
+          "seats": 5,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議第11号",
+        "billName": "令和８年度 人吉市一般会計予算",
+        "sessionLabel": "令和８年３月第１回人吉市議会定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 人吉市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "会派別名簿（令和7年6月17日現在）",
+        "localUrl": "/sources/hitoyoshi-shigikai-r8/hitoyoshi_kaihabetsu_meibo_r70617.pdf",
+        "originUrl": "https://www.city.hitoyoshi.lg.jp/resource.php?e=7a1e04899b5cea3ce6ffb53e0bb9668be8027136f89b9ae034f5db58cd6c2e41f862ab29f6059cbf36c6725e3799cdcd",
+        "archiveUrl": "https://www.city.hitoyoshi.lg.jp/resource.php?e=7a1e04899b5cea3ce6ffb53e0bb9668be8027136f89b9ae034f5db58cd6c2e41f862ab29f6059cbf36c6725e3799cdcd"
+      },
+      "result": {
+        "title": "令和８年３月第１回人吉市議会定例会議決事件一覧",
+        "localUrl": "/sources/hitoyoshi-shigikai-r8/hitoyoshi_giketsu_r8_3.pdf",
+        "originUrl": "https://www.city.hitoyoshi.lg.jp/resource.php?e=e62cf2c3f51c7dfb4cc643ed44326e022865ca37b7ab10162f5fc15919d06af858cc1ad0702842f1a330e1ac00e627e8",
+        "archiveUrl": "https://www.city.hitoyoshi.lg.jp/resource.php?e=e62cf2c3f51c7dfb4cc643ed44326e022865ca37b7ab10162f5fc15919d06af858cc1ad0702842f1a330e1ac00e627e8"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 13,
+          "議長": 1,
+          "反対": 1
+        },
+        "byFaction": [
+          {
+            "faction": "改進クラブ",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "池田芳隆",
+                "stance": "賛成"
+              },
+              {
+                "name": "宮﨑保",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "新生クラブ",
+            "counts": {
+              "賛成": 3,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "松村太",
+                "stance": "賛成"
+              },
+              {
+                "name": "徳川禎郁",
+                "stance": "賛成"
+              },
+              {
+                "name": "牛塚孝浩",
+                "stance": "賛成"
+              },
+              {
+                "name": "宮原将志",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "市民クラブ",
+            "counts": {
+              "賛成": 4
+            },
+            "members": [
+              {
+                "name": "平田清吉",
+                "stance": "賛成"
+              },
+              {
+                "name": "西信八郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "田中哲",
+                "stance": "賛成"
+              },
+              {
+                "name": "福屋法晴",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "会派に属さない議員",
+            "counts": {
+              "反対": 1,
+              "賛成": 4
+            },
+            "members": [
+              {
+                "name": "川上紗智子",
+                "stance": "反対"
+              },
+              {
+                "name": "大塚則男",
+                "stance": "賛成"
+              },
+              {
+                "name": "井上光浩",
+                "stance": "賛成"
+              },
+              {
+                "name": "豊永貞夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "村上恵一",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "ひとよし市議会だより 第128号（令和8年5月1日）p.10 「表決が割れた」議案とその議員別表決",
+          "localUrl": "/sources/hitoyoshi-shigikai-r8/hitoyoshi_gikaidayori_128.pdf",
+          "originUrl": "https://www.city.hitoyoshi.lg.jp/resource.php?e=eea7cd44d5352ef8524e7d0e28a22bdf75b08efbd7abba1251fc01050ec6f177e6b574035957da9161632a3fdcec5b02",
+          "archiveUrl": "https://www.city.hitoyoshi.lg.jp/resource.php?e=eea7cd44d5352ef8524e7d0e28a22bdf75b08efbd7abba1251fc01050ec6f177e6b574035957da9161632a3fdcec5b02"
+        }
+      }
+    }
+  ],
+  "432059": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "水俣市議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2025-07-16",
+      "asOfLabel": "2025年7月16日",
+      "factions": [
+        {
+          "name": "真志会",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "自民新未来",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "Ｉ❜ｓ水俣",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "光政会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "こども未来会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "参政会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "ネクストすまいる",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "議第９号",
+        "billName": "令和８年度一般会計予算",
+        "sessionLabel": "令和８年３月定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 水俣市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "会派構成（令和7年7月16日現在）",
+        "localUrl": "/sources/minamata-shigikai-r8/kiji003739_index.html",
+        "originUrl": "https://warp.ndl.go.jp/20260306/20260306041739id_/https://www.city.minamata.lg.jp/gikai/kiji003739/index.html",
+        "archiveUrl": "https://warp.ndl.go.jp/20260306/20260306041739id_/https://www.city.minamata.lg.jp/gikai/kiji003739/index.html"
+      },
+      "result": {
+        "title": "令和８年議会だより 第106号（令和８年３月定例会）の見出し",
+        "localUrl": "/sources/minamata-shigikai-r8/kiji0034575_index.html",
+        "originUrl": "https://www.city.minamata.lg.jp/gikai/kiji0034575/index.html",
+        "archiveUrl": "https://www.city.minamata.lg.jp/gikai/kiji0034575/index.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "432130": [
     {
       "fy": "R8",
