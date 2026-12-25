@@ -89783,6 +89783,61 @@ export const SOURCES: SourceEntry[] = [
       },
     },
   },
+  {
+    // 飛騨市議会（団体コード 212172）。会派の無い議会（noFactions・none）。議会基本条例 第5条は会派の結成を認めるが、会派名簿のページが「令和６年３月６日現在、会派はございません。」（2024-03-06 更新のまま掲載中・2026-12-26 確認）
+    // 議決と賛否は同じページ。「賛否が分かれた議案」の議案第34号の表（議員名の行と賛否の行の2行×13列）は件名が表の外にあるので、本文の並びで読む（anchor は列見出しの末尾「籠山 高原 賛否」、anchorEvidence で議案第34号の表に絞る）
+    // 原典の列見出しは姓だけ。議長の列のセルは「― 議長」で凡例に無いので ignoreChars で飛ばし、議長が澤であることは議会役員構成のページ（59121.html・2026-02-24 更新）で確かめる。役員構成のページの13人の姓と表の13列が一致する（目視）
+    // 定数の原文は議会サイトで見つかっていない（議会基本条例 第25条は定数条例を引くだけ）ので teisu は書かない。画面は「現員 13」
+    id: "hida-shigikai-r8",
+    title: "令和8年度 飛騨市議会の構成（会派なし・賛否）と当初予算の議決",
+    publisher: "飛騨市議会",
+    url: null,
+    urls: [
+      "https://www.city.hida.gifu.jp/soshiki/25/80802.html",
+      "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html",
+      "https://www.city.hida.gifu.jp/site/gikai/59121.html",
+    ],
+    landingPage: "https://www.city.hida.gifu.jp/soshiki/25/80802.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "飛騨市議会（団体コード212172）",
+    license: HIDA_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "飛騨市議会",
+      noFactions: {"status": "none", "url": "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html", "title": "飛騨市議会 会派名簿（令和6年3月6日現在）", "text": "会派はございません", "asOf": "2024-03-06", "asOfText": "令和６年３月６日現在"},
+      votes: {"url": "https://www.city.hida.gifu.jp/soshiki/25/80802.html", "title": "令和8年第2回定例会 上程・議決等結果（賛否の状況）", "basis": "member", "legend": {"○": "賛成", "×": "反対"}, "legendText": "○：賛成、×：反対", "anchor": "籠山 高原 賛否", "maxGap": 5, "ignoreChars": "―議長", "symbols": "○○○○○○○○○××○", "columns": [{"label": "佐藤"}, {"label": "中田"}, {"label": "小笠原"}, {"label": "水上"}, {"label": "上ケ吹"}, {"label": "森"}, {"label": "井端"}, {"label": "住田"}, {"label": "前川"}, {"label": "野村"}, {"label": "籠山"}, {"label": "高原"}], "blank": [{"label": "澤", "stance": "議長", "evidence": "議長 澤 史朗", "evidenceUrl": "https://www.city.hida.gifu.jp/site/gikai/59121.html"}], "headerWeakReason": "原典の列見出しが姓だけで、1字の姓「森」がある（同じ姓の議員はいない）", "anchorEvidence": {"text": "議案第34号　令和８年度飛騨市一般会計予算 賛否の状況（○：賛成、×：反対） 議員名 佐藤 中田 小笠原 水上 上ケ吹 森 井端 澤 住田 前川 野村 籠山 高原 賛否"}},
+      resolution: {"url": "https://www.city.hida.gifu.jp/soshiki/25/80802.html", "title": "令和8年第2回定例会 上程・議決等結果", "table": "row", "billNo": "議案第34号", "billName": "令和８年度飛騨市一般会計予算", "sessionLabel": "令和8年 第2回定例会", "decidedDate": "2026-03-17", "result": "原案可決", "farOk": ["billNo"]},
+    },
+  },
+  {
+    // 雲仙市議会（団体コード 422134）。会派の無い議会（noFactions・none・everyMember）。議席順名簿の会派欄が17人全員「無会派」（2026-02-26 更新・議決後の 2026-04-20 の魚拓でも同じ版）
+    // 「市議会の概要」（令和8年4月1日）の「会派別構成 無会派 17人」は議決日より後の日付なので使わない
+    // 議員ごとの賛否は公表資料が見つかっていない（賛否は未収録）。画面は帯を出さず、定数と議決だけ。名簿の氏名は書き写していない
+    id: "unzen-shigikai-r8",
+    title: "令和8年度 雲仙市議会の構成（会派なし）と当初予算の議決",
+    publisher: "雲仙市議会",
+    url: null,
+    urls: [
+      "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf",
+      "https://web.archive.org/web/20260420055622id_/https://www.city.unzen.nagasaki.jp/kiji003626/index.html",
+      "https://www.city.unzen.nagasaki.jp/kiji0031384/index.html",
+    ],
+    landingPage: "https://www.city.unzen.nagasaki.jp/kiji0034340/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "雲仙市議会（定数17・団体コード422134）",
+    license: UNZEN_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "雲仙市議会",
+      teisu: 17,
+      teisuText: "条例により17人と定めています",
+      teisuUrl: "https://www.city.unzen.nagasaki.jp/kiji0031384/index.html",
+      noFactions: {"status": "none", "url": "https://web.archive.org/web/20260420055622id_/https://www.city.unzen.nagasaki.jp/kiji003626/index.html", "title": "雲仙市議会 議席順名簿（2026年2月26日更新）", "text": "無会派", "everyMember": true, "asOf": "2026-02-26", "asOfText": "2026年2月26日"},
+      resolution: {"url": "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf", "title": "令和8年第1回定例会 上程案件及び処理結果", "billNo": "議案第25号", "billName": "令和８年度雲仙市一般会計予算案", "sessionLabel": "令和8年第1回", "decidedDate": "2026-03-24", "result": "原案可決"},
+    },
+  },
   // ---- 第228巡ここまで ----
 ];
 

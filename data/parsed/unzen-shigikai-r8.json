@@ -1,0 +1,34 @@
+{
+  "docType": "council-composition",
+  "sourceId": "unzen-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-25T16:22:40.077Z",
+  "fiscalYear": "R8",
+  "body": "雲仙市議会",
+  "seats": 17,
+  "asOf": "2026-03-24",
+  "teisu": 17,
+  "factions": [],
+  "noFactions": {
+    "status": "none",
+    "title": "雲仙市議会 議席順名簿（2026年2月26日更新）",
+    "url": "https://web.archive.org/web/20260420055622id_/https://www.city.unzen.nagasaki.jp/kiji003626/index.html",
+    "asOf": "2026-02-26",
+    "allIndependent": true
+  },
+  "resolution": {
+    "billNo": "議案第25号",
+    "billName": "令和８年度雲仙市一般会計予算案",
+    "sessionLabel": "令和8年第1回",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "3_4340_20476_up_t8baeoa7.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会 上程案件及び処理結果",
+  "resultTitle": "令和8年第1回定例会 上程案件及び処理結果"
+}

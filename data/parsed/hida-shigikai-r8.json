@@ -1,0 +1,142 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hida-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-25T16:22:36.561Z",
+  "fiscalYear": "R8",
+  "body": "飛騨市議会",
+  "seats": 13,
+  "asOf": "2026-03-17",
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 13,
+      "isIndependent": true,
+      "members": [
+        "佐藤",
+        "中田",
+        "小笠原",
+        "水上",
+        "上ケ吹",
+        "森",
+        "井端",
+        "住田",
+        "前川",
+        "野村",
+        "籠山",
+        "高原",
+        "澤"
+      ],
+      "locator": {
+        "file": "80802.html",
+        "row": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "none",
+    "title": "飛騨市議会 会派名簿（令和6年3月6日現在）",
+    "url": "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html",
+    "asOf": "2024-03-06",
+    "allIndependent": false
+  },
+  "resolution": {
+    "billNo": "議案第34号",
+    "billName": "令和８年度飛騨市一般会計予算",
+    "sessionLabel": "令和8年 第2回定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "80802.html"
+    }
+  },
+  "rosterTitle": "令和8年第2回定例会 上程・議決等結果（賛否の状況）",
+  "resultTitle": "令和8年第2回定例会 上程・議決等結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年第2回定例会 上程・議決等結果（賛否の状況）",
+    "sourceFile": "80802.html",
+    "columns": [
+      {
+        "label": "佐藤",
+        "faction": "無会派",
+        "member": "佐藤",
+        "stance": "賛成"
+      },
+      {
+        "label": "中田",
+        "faction": "無会派",
+        "member": "中田",
+        "stance": "賛成"
+      },
+      {
+        "label": "小笠原",
+        "faction": "無会派",
+        "member": "小笠原",
+        "stance": "賛成"
+      },
+      {
+        "label": "水上",
+        "faction": "無会派",
+        "member": "水上",
+        "stance": "賛成"
+      },
+      {
+        "label": "上ケ吹",
+        "faction": "無会派",
+        "member": "上ケ吹",
+        "stance": "賛成"
+      },
+      {
+        "label": "森",
+        "faction": "無会派",
+        "member": "森",
+        "stance": "賛成"
+      },
+      {
+        "label": "井端",
+        "faction": "無会派",
+        "member": "井端",
+        "stance": "賛成"
+      },
+      {
+        "label": "住田",
+        "faction": "無会派",
+        "member": "住田",
+        "stance": "賛成"
+      },
+      {
+        "label": "前川",
+        "faction": "無会派",
+        "member": "前川",
+        "stance": "賛成"
+      },
+      {
+        "label": "野村",
+        "faction": "無会派",
+        "member": "野村",
+        "stance": "反対"
+      },
+      {
+        "label": "籠山",
+        "faction": "無会派",
+        "member": "籠山",
+        "stance": "反対"
+      },
+      {
+        "label": "高原",
+        "faction": "無会派",
+        "member": "高原",
+        "stance": "賛成"
+      },
+      {
+        "label": "澤",
+        "faction": "無会派",
+        "member": "澤",
+        "stance": "議長"
+      }
+    ]
+  }
+}

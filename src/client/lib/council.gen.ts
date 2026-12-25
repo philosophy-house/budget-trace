@@ -46,7 +46,17 @@ export interface Council {
     result: string;
   };
   sourceTitle: string;
-  roster: CouncilEvidence;
+  /**
+   * 会派の無い議会（council-transcribed 0.9.0）。画面は会派の帯の代わりに賛否の帯を出す。none＝会派が無いと原文で確かめた
+   * （allIndependent は、名簿の全員が無会派）。not-found＝確認した資料に「会派」の語が無い（「会派が無い」とは書かない）。
+   * このとき roster は null、factions は「無会派」1件か空、asOf は議決日
+   */
+  noFactions?:
+    | { status: "none"; asOfLabel: string; allIndependent: boolean; source: CouncilEvidence }
+    | { status: "not-found"; checked: { kind: string; title: string; source: CouncilEvidence | null }[] };
+  /** noFactions のとき: 賛否表から議員の数が分かっているか（false なら seats は定数で、現員ではない） */
+  membersKnown?: boolean;
+  roster: CouncilEvidence | null;
   result: CouncilEvidence;
   /**
    * 当初予算の議決での賛否（甲府以外・原典で公表している議会だけ）。basis は原典の賛否表の列の単位
@@ -33486,6 +33496,136 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "localUrl": "/sources/kani-shigikai-r8/result-803-2-4-2.html",
           "originUrl": "https://gikai-kani.lg.jp/archives/result/result-803-2-4-2",
           "archiveUrl": "https://web.archive.org/web/20261030112122/https://gikai-kani.lg.jp/archives/result/result-803-2-4-2"
+        }
+      }
+    }
+  ],
+  "212172": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "飛騨市議会",
+      "seats": 13,
+      "asOf": "2026-03-17",
+      "asOfLabel": "2026年3月17日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 13,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第34号",
+        "billName": "令和８年度飛騨市一般会計予算",
+        "sessionLabel": "令和8年 第2回定例会",
+        "decidedDate": "2026-03-17",
+        "decidedDateLabel": "令和8年3月17日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 飛騨市議会の構成（会派なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "none",
+        "asOfLabel": "2024年3月6日",
+        "allIndependent": false,
+        "source": {
+          "title": "飛騨市議会 会派名簿（令和6年3月6日現在）",
+          "localUrl": "/sources/hida-shigikai-r8/kaihameibo.html",
+          "originUrl": "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html",
+          "archiveUrl": "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html"
+        }
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第2回定例会 上程・議決等結果",
+        "localUrl": "/sources/hida-shigikai-r8/80802.html",
+        "originUrl": "https://www.city.hida.gifu.jp/soshiki/25/80802.html",
+        "archiveUrl": "https://www.city.hida.gifu.jp/soshiki/25/80802.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 10,
+          "反対": 2,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 10,
+              "反対": 2,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "佐藤",
+                "stance": "賛成"
+              },
+              {
+                "name": "中田",
+                "stance": "賛成"
+              },
+              {
+                "name": "小笠原",
+                "stance": "賛成"
+              },
+              {
+                "name": "水上",
+                "stance": "賛成"
+              },
+              {
+                "name": "上ケ吹",
+                "stance": "賛成"
+              },
+              {
+                "name": "森",
+                "stance": "賛成"
+              },
+              {
+                "name": "井端",
+                "stance": "賛成"
+              },
+              {
+                "name": "住田",
+                "stance": "賛成"
+              },
+              {
+                "name": "前川",
+                "stance": "賛成"
+              },
+              {
+                "name": "野村",
+                "stance": "反対"
+              },
+              {
+                "name": "籠山",
+                "stance": "反対"
+              },
+              {
+                "name": "高原",
+                "stance": "賛成"
+              },
+              {
+                "name": "澤",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和8年第2回定例会 上程・議決等結果（賛否の状況）",
+          "localUrl": "/sources/hida-shigikai-r8/80802.html",
+          "originUrl": "https://www.city.hida.gifu.jp/soshiki/25/80802.html",
+          "archiveUrl": "https://www.city.hida.gifu.jp/soshiki/25/80802.html"
         }
       }
     }
@@ -68439,6 +68579,48 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/saikai-shigikai-r8/R8dai1kaiteireikaisinngikekkateiseibann.pdf",
         "originUrl": "https://www.city.saikai.nagasaki.jp/material/files/group/25/R8dai1kaiteireikaisinngikekkateiseibann.pdf",
         "archiveUrl": "https://web.archive.org/web/20261225110152/https://www.city.saikai.nagasaki.jp/material/files/group/25/R8dai1kaiteireikaisinngikekkateiseibann.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "422134": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "雲仙市議会",
+      "seats": 17,
+      "teisu": 17,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第25号",
+        "billName": "令和８年度雲仙市一般会計予算案",
+        "sessionLabel": "令和8年第1回",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 雲仙市議会の構成（会派なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "none",
+        "asOfLabel": "2026年2月26日",
+        "allIndependent": true,
+        "source": {
+          "title": "雲仙市議会 議席順名簿（2026年2月26日更新）",
+          "localUrl": "/sources/unzen-shigikai-r8/index.html",
+          "originUrl": "https://web.archive.org/web/20260420055622id_/https://www.city.unzen.nagasaki.jp/kiji003626/index.html",
+          "archiveUrl": "https://web.archive.org/web/20260420055622id_/https://www.city.unzen.nagasaki.jp/kiji003626/index.html"
+        }
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会 上程案件及び処理結果",
+        "localUrl": "/sources/unzen-shigikai-r8/3_4340_20476_up_t8baeoa7.pdf",
+        "originUrl": "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf",
+        "archiveUrl": "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null

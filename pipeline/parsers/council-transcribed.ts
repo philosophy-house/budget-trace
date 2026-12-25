@@ -220,7 +220,12 @@ const noFactionsSchema = z.discriminatedUnion("status", [
     status: z.literal("none"),
     url: z.string().url(),
     title: z.string().min(1),
-    text: z.string().min(5),
+    text: z.string().min(3),
+    /**
+     * 名簿の議員1人ごとに「無会派」と書いてある議会（雲仙）。text（「無会派」）の出現数が定数（欠員を除く）と同じことを見る。
+     * 賛否表の無い議会で欠員があると数を決められないので使えない
+     */
+    everyMember: z.literal(true).optional(),
     /** 原文の基準日（「令和６年３月６日現在」）。画面で会派が無いことの時点として出す */
     asOf: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
     asOfText: z.string().min(1),
@@ -1492,7 +1497,8 @@ function withNoFactionDefaults(source: SourceEntry): unknown {
   for (const k of ["factions", "roster", "asOf", "asOfText", "departures", "votesParts"]) {
     if (po[k] != null) throw new Error(`${source.id}: noFactions の議会に ${k} は書きません`);
   }
-  if (po.teisu == null) throw new Error(`${source.id}: noFactions の議会には teisu（定数）が要ります（人数の網がほかに無い）`);
+  // 賛否表があれば、記号の並び（途切れずに終わりまで一致）と列見出しの順が1人の書き落としを捕まえるので、定数は任意
+  if (po.teisu == null && po.votes == null) throw new Error(`${source.id}: 賛否表の無い noFactions の議会には teisu（定数）が要ります`);
   const votes = po.votes as z.input<typeof votesSchema> | undefined;
   if (votes && votes.basis !== "member") throw new Error(`${source.id}: noFactions の議会の votes は basis: "member" だけです`);
   if (votes?.unanimousText) throw new Error(`${source.id}: noFactions の議会に unanimousText は使えません（議員ごとの記号の無い賛否は出さない）`);
@@ -1502,8 +1508,9 @@ function withNoFactionDefaults(source: SourceEntry): unknown {
     ...po,
     asOf: res.decidedDate,
     asOfText: res.billName,
+    ...(votes && po.teisu == null ? { noTotalReason: "会派の無い議会は議員を賛否表の列から取り、記号の並びと列見出しで照合する" } : {}),
     roster: votes ? { url: votes.headerUrl ?? votes.url, title: votes.title } : { url: res.url, title: res.title },
-    factions: [{ name: "無会派", members, independent: true, noDeclaredCount: true }],
+    factions: [{ name: "無会派", members, independent: true, noDeclaredCount: true, noCountReason: "会派の無い議会は議員を賛否表の列から取る（記号の並びと列見出しで照合）" }],
     ...(votes ? { votes: { ...votes, columns: (votes.columns ?? []).map((c) => ({ ...c, faction: "無会派", member: c.member ?? c.label })) } } : {}),
   };
 }
@@ -1874,7 +1881,9 @@ export function parseCouncilTranscribed(
       if (nf.asOf > opt.resolution.decidedDate) missing.push(`会派が無いことの基準日 ${nf.asOf} が議決日より後です（議決時に無かったことを示さない）`);
       const denies = /会派(制度?|構成|名)?[はがを:：]?(現在)?(、)?(ありません|ございません|ない|なし|無し|結成されていません|結成していない|結成していません)/.test(t);
       const counted = t.match(/無会派(\d+)[人名]/);
-      if (!denies && !(counted && Number(counted[1]) === seats)) {
+      const marked = nf.everyMember ? Math.max(0, ...views.map((v) => v.text.split(t).length - 1)) : null;
+      if (nf.everyMember && (t !== "無会派" || marked !== seats)) missing.push(`everyMember: 「${nf.text}」は名簿に ${marked} 回、議員は ${seats}人（text は「無会派」にする）`);
+      if (!nf.everyMember && !denies && !(counted && Number(counted[1]) === seats)) {
         missing.push(`原文「${nf.text}」は会派が無いことを述べていません（「会派はございません」「会派がない」など、または「無会派N人」で N が現員 ${seats}）`);
       }
     } else {
@@ -2397,7 +2406,7 @@ export function parseCouncilTranscribed(
       ? {
           noFactions:
             opt.noFactions.status === "none"
-              ? { status: "none" as const, title: opt.noFactions.title, url: opt.noFactions.url, asOf: opt.noFactions.asOf }
+              ? { status: "none" as const, title: opt.noFactions.title, url: opt.noFactions.url, asOf: opt.noFactions.asOf, allIndependent: opt.noFactions.everyMember === true || norm(opt.noFactions.text).includes("無会派") }
               : { status: "not-found" as const, checked: opt.noFactions.checked.map((c) => ({ kind: c.kind, title: c.title, ...(c.url ? { url: c.url } : {}) })) },
         }
       : {}),

@@ -68652,5 +68652,41 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.city.kami.lg.jp/site/gikai/dayori81.html",
     "license": "「香美市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として香美市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
     "target": "page"
+  },
+  "/sources/hida-shigikai-r8/80802.html": {
+    "mode": "origin",
+    "href": "https://www.city.hida.gifu.jp/soshiki/25/80802.html",
+    "license": "本サイトおよび本サイト上に掲載されている個々の文章、写真、映像、音楽、音声、その他の著作物（以下、総称して「コンテンツ」といいます）に関する著作権は、飛騨市または原著作者に帰属します。コンテンツついてのお問合せ、引用・転用・転載などをご希望の場合には、コンテンツ内に記載された担当課へ直接ご連絡ください。なお、担当課が不明な場合や、著作権の取り扱いそのものに対するご質問などは下記までお願いします。ただしコンテンツ内の文書、写真、イラスト、意匠など市以外の第三者が著作権を有する場合もあり、ご回答が遅れる場合やご要望に応じかねる場合もあります。",
+    "target": "page"
+  },
+  "/sources/hida-shigikai-r8/kaihameibo.html": {
+    "mode": "origin",
+    "href": "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html",
+    "license": "本サイトおよび本サイト上に掲載されている個々の文章、写真、映像、音楽、音声、その他の著作物（以下、総称して「コンテンツ」といいます）に関する著作権は、飛騨市または原著作者に帰属します。コンテンツついてのお問合せ、引用・転用・転載などをご希望の場合には、コンテンツ内に記載された担当課へ直接ご連絡ください。なお、担当課が不明な場合や、著作権の取り扱いそのものに対するご質問などは下記までお願いします。ただしコンテンツ内の文書、写真、イラスト、意匠など市以外の第三者が著作権を有する場合もあり、ご回答が遅れる場合やご要望に応じかねる場合もあります。",
+    "target": "page"
+  },
+  "/sources/hida-shigikai-r8/59121.html": {
+    "mode": "origin",
+    "href": "https://www.city.hida.gifu.jp/site/gikai/59121.html",
+    "license": "本サイトおよび本サイト上に掲載されている個々の文章、写真、映像、音楽、音声、その他の著作物（以下、総称して「コンテンツ」といいます）に関する著作権は、飛騨市または原著作者に帰属します。コンテンツついてのお問合せ、引用・転用・転載などをご希望の場合には、コンテンツ内に記載された担当課へ直接ご連絡ください。なお、担当課が不明な場合や、著作権の取り扱いそのものに対するご質問などは下記までお願いします。ただしコンテンツ内の文書、写真、イラスト、意匠など市以外の第三者が著作権を有する場合もあり、ご回答が遅れる場合やご要望に応じかねる場合もあります。",
+    "target": "page"
+  },
+  "/sources/unzen-shigikai-r8/3_4340_20476_up_t8baeoa7.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf",
+    "license": "本ホームページの文書・画像等を無断で使用・転載することを禁止します。",
+    "target": "file"
+  },
+  "/sources/unzen-shigikai-r8/index.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260420055622id_/https://www.city.unzen.nagasaki.jp/kiji003626/index.html",
+    "license": "本ホームページの文書・画像等を無断で使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/unzen-shigikai-r8/kiji0031384__index.html": {
+    "mode": "origin",
+    "href": "https://www.city.unzen.nagasaki.jp/kiji0031384/index.html",
+    "license": "本ホームページの文書・画像等を無断で使用・転載することを禁止します。",
+    "target": "page"
   }
 };

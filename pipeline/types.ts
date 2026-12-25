@@ -626,7 +626,7 @@ export const councilCompositionDocSchema = z.object({
    */
   noFactions: z
     .discriminatedUnion("status", [
-      z.object({ status: z.literal("none"), title: z.string(), url: z.string(), asOf: z.string() }),
+      z.object({ status: z.literal("none"), title: z.string(), url: z.string(), asOf: z.string(), /** 全員が無会派と名簿にある（会派制が無いとまでは原文が言っていない） */ allIndependent: z.boolean() }),
       z.object({ status: z.literal("not-found"), checked: z.array(z.object({ kind: z.string(), title: z.string(), url: z.string().optional() })) }),
     ])
     .optional(),
