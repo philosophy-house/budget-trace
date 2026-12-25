@@ -1,0 +1,19 @@
+{
+  "sourceId": "mombetsu-shigikai-r8",
+  "files": [
+    {
+      "filename": "mombetsu_content_20260327_135103.pdf",
+      "sha256": "5631c57d3ab4c6f708a14308cf48f231afcde891daf4b7fa7ef366f4183166a4",
+      "bytes": 117296,
+      "fetchedAt": "2026-12-25T08:16:29.123Z",
+      "fetchedFrom": "https://mombetsu.jp/assets/images/content/content_20260327_135103.pdf"
+    },
+    {
+      "filename": "mombetsu_content_20260605_172139.pdf",
+      "sha256": "dadd1debed3491c6a64b23da6fba7844e1a9c76578ac6ad6e225c10a866bf661",
+      "bytes": 162581,
+      "fetchedAt": "2026-12-25T08:16:29.336Z",
+      "fetchedFrom": "https://mombetsu.jp/assets/images/content/content_20260605_172139.pdf"
+    }
+  ]
+}

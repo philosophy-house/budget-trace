@@ -1,0 +1,33 @@
+{
+  "sourceId": "takikawa-shigikai-r8",
+  "files": [
+    {
+      "filename": "takikawa_2851.html",
+      "sha256": "1ac8672b8260fb5b38c9fbb22d1ed10f36da5dcc6d371535ad94970c7fbdc77b",
+      "bytes": 27098,
+      "fetchedAt": "2026-12-25T08:16:29.120Z",
+      "fetchedFrom": "https://web.archive.org/web/20260207051037id_/https://www.city.takikawa.lg.jp/page/2851.html"
+    },
+    {
+      "filename": "takikawa_19192.pdf",
+      "sha256": "9eb52e55f7f8e7d1694d4720781474efe0cce71fc077eba4cf1d145eb37cb0eb",
+      "bytes": 204392,
+      "fetchedAt": "2026-12-25T08:16:29.333Z",
+      "fetchedFrom": "https://www.city.takikawa.lg.jp/uploaded/attachment/19192.pdf"
+    },
+    {
+      "filename": "takikawa_19871.pdf",
+      "sha256": "f3f1a2c7c71045186205eb814351d252be200450ea848db2291d7632c1f2819d",
+      "bytes": 231083,
+      "fetchedAt": "2026-12-25T08:16:29.499Z",
+      "fetchedFrom": "https://www.city.takikawa.lg.jp/uploaded/attachment/19871.pdf"
+    },
+    {
+      "filename": "takikawa_2845.html",
+      "sha256": "0ee881067fd059d43c281733a0d9af92741b2f2f66783b8d35af6a2d19d90b06",
+      "bytes": 28246,
+      "fetchedAt": "2026-12-25T08:16:29.751Z",
+      "fetchedFrom": "https://www.city.takikawa.lg.jp/page/2845.html"
+    }
+  ]
+}
