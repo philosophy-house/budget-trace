@@ -1,0 +1,204 @@
+{
+  "docType": "council-composition",
+  "sourceId": "misawa-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:16:31.587Z",
+  "fiscalYear": "R8",
+  "body": "三沢市議会",
+  "seats": 18,
+  "asOf": "2024-03-22",
+  "factions": [
+    {
+      "name": "市民クラブ",
+      "seats": 11,
+      "isIndependent": false,
+      "members": [
+        "馬場騎一",
+        "小比類巻雅彦",
+        "瀬崎雅弘",
+        "舩見昌功",
+        "加澤明",
+        "佐々木卓也",
+        "下山光義",
+        "小比類巻孝幸",
+        "久保田隆二",
+        "小比類巻大晃",
+        "浅野一朗"
+      ],
+      "locator": {
+        "file": "misawa_kaiha-ichiran.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "かがやき",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "西村盛男",
+        "遠藤泰子"
+      ],
+      "locator": {
+        "file": "misawa_kaiha-ichiran.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "新政クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "堤喜一郎",
+        "澤口正義"
+      ],
+      "locator": {
+        "file": "misawa_kaiha-ichiran.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "会派に属しない議員",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "鈴木重正",
+        "奥本菜保巳",
+        "春日洋子"
+      ],
+      "locator": {
+        "file": "misawa_kaiha-ichiran.html",
+        "row": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第４号",
+    "billName": "令和８年度三沢市一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "misawa_20260319-153011.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "会派一覧（令和6年3月22日時点）",
+  "resultTitle": "議決結果一覧表（令和８年第１回定例会）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和８年第１回定例会 議員別議案等賛否一覧表",
+    "sourceFile": "misawa_20260319-153246.pdf",
+    "columns": [
+      {
+        "label": "浅野一朗",
+        "faction": "市民クラブ",
+        "member": "浅野一朗",
+        "stance": "賛成"
+      },
+      {
+        "label": "小比類巻大晃",
+        "faction": "市民クラブ",
+        "member": "小比類巻大晃",
+        "stance": "賛成"
+      },
+      {
+        "label": "久保田隆二",
+        "faction": "市民クラブ",
+        "member": "久保田隆二",
+        "stance": "賛成"
+      },
+      {
+        "label": "舩見昌功",
+        "faction": "市民クラブ",
+        "member": "舩見昌功",
+        "stance": "賛成"
+      },
+      {
+        "label": "小比類巻孝幸",
+        "faction": "市民クラブ",
+        "member": "小比類巻孝幸",
+        "stance": "賛成"
+      },
+      {
+        "label": "下山光義",
+        "faction": "市民クラブ",
+        "member": "下山光義",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐々木卓也",
+        "faction": "市民クラブ",
+        "member": "佐々木卓也",
+        "stance": "賛成"
+      },
+      {
+        "label": "瀬崎雅弘",
+        "faction": "市民クラブ",
+        "member": "瀬崎雅弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "小比類巻雅彦",
+        "faction": "市民クラブ",
+        "member": "小比類巻雅彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "馬場騎一",
+        "faction": "市民クラブ",
+        "member": "馬場騎一",
+        "stance": "賛成"
+      },
+      {
+        "label": "遠藤泰子",
+        "faction": "かがやき",
+        "member": "遠藤泰子",
+        "stance": "賛成"
+      },
+      {
+        "label": "西村盛男",
+        "faction": "かがやき",
+        "member": "西村盛男",
+        "stance": "賛成"
+      },
+      {
+        "label": "澤口正義",
+        "faction": "新政クラブ",
+        "member": "澤口正義",
+        "stance": "賛成"
+      },
+      {
+        "label": "堤喜一郎",
+        "faction": "新政クラブ",
+        "member": "堤喜一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木重正",
+        "faction": "会派に属しない議員",
+        "member": "鈴木重正",
+        "stance": "賛成"
+      },
+      {
+        "label": "奥本菜保巳",
+        "faction": "会派に属しない議員",
+        "member": "奥本菜保巳",
+        "stance": "欠席"
+      },
+      {
+        "label": "春日洋子",
+        "faction": "会派に属しない議員",
+        "member": "春日洋子",
+        "stance": "賛成"
+      },
+      {
+        "label": "加澤明",
+        "faction": "市民クラブ",
+        "member": "加澤明",
+        "stance": "議長"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "sourceId": "nayoro-shigikai-r8",
+  "files": [
+    {
+      "filename": "nayoro_l5o8uj0000000149.html",
+      "sha256": "bfe3b7ac328b5079015419f64d54ca758ee316e207be4bdb683957b532bb1dc7",
+      "bytes": 11083,
+      "fetchedAt": "2026-12-25T08:16:29.122Z",
+      "fetchedFrom": "https://web.archive.org/web/20260215111825id_/http://www.city.nayoro.lg.jp/assembly/l5o8uj0000000149.html"
+    },
+    {
+      "filename": "nayoro_ii35kh000000hwk2.pdf",
+      "sha256": "b407aafda01c5b4fd816823846f785a5a1ee89e2dbe2666decce0f6e2c90f748",
+      "bytes": 80388,
+      "fetchedAt": "2026-12-25T08:16:29.306Z",
+      "fetchedFrom": "http://www.city.nayoro.lg.jp/assembly/ii35kh000000ct6j-att/ii35kh000000hwk2.pdf"
+    },
+    {
+      "filename": "nayoro_ii35kh000000hh4g.pdf",
+      "sha256": "5697687b503ab3779fcba39a0ea7f2ebcec4757d8574b09ba70976337e9907f9",
+      "bytes": 1491755,
+      "fetchedAt": "2026-12-25T08:16:29.417Z",
+      "fetchedFrom": "http://www.city.nayoro.lg.jp/assembly/ii35kh000000cpqn-att/ii35kh000000hh4g.pdf"
+    }
+  ]
+}

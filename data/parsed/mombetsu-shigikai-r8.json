@@ -1,0 +1,194 @@
+{
+  "docType": "council-composition",
+  "sourceId": "mombetsu-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:16:31.854Z",
+  "fiscalYear": "R8",
+  "body": "紋別市議会",
+  "seats": 15,
+  "asOf": "2026-03-17",
+  "factions": [
+    {
+      "name": "市民の声",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "石井友也",
+        "保村幸二",
+        "喜多俊晴",
+        "宮川正己"
+      ],
+      "locator": {
+        "file": "mombetsu_content_20260327_135103.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "未来の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "田中勝彦",
+        "鈴木敏弘",
+        "加藤裕貴"
+      ],
+      "locator": {
+        "file": "mombetsu_content_20260327_135103.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "市政会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "石田久就",
+        "阿部秀明",
+        "飯田弘明"
+      ],
+      "locator": {
+        "file": "mombetsu_content_20260327_135103.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "希望の会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "佐藤昌樹",
+        "宮川法親"
+      ],
+      "locator": {
+        "file": "mombetsu_content_20260327_135103.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "諸派",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "橘有三",
+        "梶川友子",
+        "野村淳一"
+      ],
+      "locator": {
+        "file": "mombetsu_content_20260327_135103.pdf",
+        "page": 2
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第４号",
+    "billName": "令和８年度紋別市一般会計予算",
+    "sessionLabel": "令和８年第１回紋別市議会定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "mombetsu_content_20260327_135103.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和８年第１回定例会議決結果及び議案に対する賛否一覧表の会派・議員の表頭",
+  "resultTitle": "令和８年第１回紋別市議会定例会 議決事件一覧表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和８年第１回定例会議決結果及び議案に対する賛否一覧表",
+    "sourceFile": "mombetsu_content_20260327_135103.pdf",
+    "columns": [
+      {
+        "label": "石井友也",
+        "faction": "市民の声",
+        "member": "石井友也",
+        "stance": "賛成"
+      },
+      {
+        "label": "保村幸二",
+        "faction": "市民の声",
+        "member": "保村幸二",
+        "stance": "賛成"
+      },
+      {
+        "label": "喜多俊晴",
+        "faction": "市民の声",
+        "member": "喜多俊晴",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮川正己",
+        "faction": "市民の声",
+        "member": "宮川正己",
+        "stance": "賛成"
+      },
+      {
+        "label": "田中勝彦",
+        "faction": "未来の会",
+        "member": "田中勝彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "加藤裕貴",
+        "faction": "未来の会",
+        "member": "加藤裕貴",
+        "stance": "賛成"
+      },
+      {
+        "label": "石田久就",
+        "faction": "市政会",
+        "member": "石田久就",
+        "stance": "賛成"
+      },
+      {
+        "label": "阿部秀明",
+        "faction": "市政会",
+        "member": "阿部秀明",
+        "stance": "賛成"
+      },
+      {
+        "label": "飯田弘明",
+        "faction": "市政会",
+        "member": "飯田弘明",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤昌樹",
+        "faction": "希望の会",
+        "member": "佐藤昌樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮川法親",
+        "faction": "希望の会",
+        "member": "宮川法親",
+        "stance": "賛成"
+      },
+      {
+        "label": "橘有三",
+        "faction": "諸派",
+        "member": "橘有三",
+        "stance": "賛成"
+      },
+      {
+        "label": "梶川友子",
+        "faction": "諸派",
+        "member": "梶川友子",
+        "stance": "賛成"
+      },
+      {
+        "label": "野村淳一",
+        "faction": "諸派",
+        "member": "野村淳一",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木敏弘",
+        "faction": "未来の会",
+        "member": "鈴木敏弘",
+        "stance": "議長"
+      }
+    ]
+  }
+}
