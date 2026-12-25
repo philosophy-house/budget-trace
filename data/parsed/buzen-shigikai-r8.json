@@ -1,0 +1,140 @@
+{
+  "docType": "council-composition",
+  "sourceId": "buzen-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:22:19.278Z",
+  "fiscalYear": "R8",
+  "body": "豊前市議会",
+  "seats": 12,
+  "asOf": "2026-03-23",
+  "factions": [
+    {
+      "name": "新世清友会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "平田精一",
+        "内丸伸一",
+        "秋成英人"
+      ],
+      "locator": {
+        "file": "r8_3kaiha.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 9,
+      "isIndependent": true,
+      "members": [
+        "宇都宮正博",
+        "爪丸雄太",
+        "渡辺美智子",
+        "増田泰造",
+        "梅丸晃",
+        "村上勝二",
+        "為藤直美",
+        "郡司掛八千代",
+        "岡本清靖"
+      ],
+      "locator": {
+        "file": "r8_3kaiha.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１８号",
+    "billName": "令和８年度豊前市一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "r8-3kekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "豊前市議会 会派別一覧表（令和８年３月現在）",
+  "resultTitle": "令和８年３月定例会 議案審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和８年３月定例会 議案審議結果",
+    "sourceFile": "r8-3kekka.pdf",
+    "columns": [
+      {
+        "label": "宇都宮正博",
+        "faction": "無会派",
+        "member": "宇都宮正博",
+        "stance": "賛成"
+      },
+      {
+        "label": "爪丸雄太",
+        "faction": "無会派",
+        "member": "爪丸雄太",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡辺美智子",
+        "faction": "無会派",
+        "member": "渡辺美智子",
+        "stance": "賛成"
+      },
+      {
+        "label": "増田泰造",
+        "faction": "無会派",
+        "member": "増田泰造",
+        "stance": "賛成"
+      },
+      {
+        "label": "梅丸晃",
+        "faction": "無会派",
+        "member": "梅丸晃",
+        "stance": "賛成"
+      },
+      {
+        "label": "村上勝二",
+        "faction": "無会派",
+        "member": "村上勝二",
+        "stance": "反対"
+      },
+      {
+        "label": "為藤直美",
+        "faction": "無会派",
+        "member": "為藤直美",
+        "stance": "賛成"
+      },
+      {
+        "label": "内丸伸一",
+        "faction": "新世清友会",
+        "member": "内丸伸一",
+        "stance": "賛成"
+      },
+      {
+        "label": "秋成英人",
+        "faction": "新世清友会",
+        "member": "秋成英人",
+        "stance": "賛成"
+      },
+      {
+        "label": "郡司掛八千代",
+        "faction": "無会派",
+        "member": "郡司掛八千代",
+        "stance": "賛成"
+      },
+      {
+        "label": "平田精一",
+        "faction": "新世清友会",
+        "member": "平田精一",
+        "stance": "賛成"
+      },
+      {
+        "label": "岡本清靖",
+        "faction": "無会派",
+        "member": "岡本清靖",
+        "stance": "議長"
+      }
+    ]
+  }
+}

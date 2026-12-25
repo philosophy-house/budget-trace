@@ -1,0 +1,32 @@
+{
+  "sourceId": "bungoono-shigikai-r8",
+  "files": [
+    {
+      "filename": "giketu-R8-1.pdf",
+      "sha256": "6ced627adc20fe1f3c3d25f6939e93ce202d06f8aaff58eb4feb8fa40c30720a",
+      "bytes": 247273,
+      "fetchedAt": "2026-12-25T08:21:51.379Z",
+      "fetchedFrom": "https://www.bungo-ohno.jp/docs/2026013000057/file_contents/giketu-R8-1.pdf"
+    },
+    {
+      "filename": "2015011400280.html",
+      "sha256": "fca33edf8301706717eddafbb5f11d64394d5f8de152edf5bab1edb073c39e97",
+      "bytes": 16346,
+      "fetchedAt": "2026-12-25T08:21:52.050Z",
+      "fetchedFrom": "https://www.bungo-ohno.jp/docs/2015011400280/",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "2026013000064.html",
+      "sha256": "05026ca104fae3064ad5ff03a16cdee2ae4fa492915068a7d2f72ddd595d4e3e",
+      "bytes": 26838,
+      "fetchedAt": "2026-12-25T08:21:52.485Z",
+      "fetchedFrom": "https://www.bungo-ohno.jp/docs/2026013000064/",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

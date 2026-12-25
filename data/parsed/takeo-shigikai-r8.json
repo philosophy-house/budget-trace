@@ -1,0 +1,274 @@
+{
+  "docType": "council-composition",
+  "sourceId": "takeo-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:22:19.905Z",
+  "fiscalYear": "R8",
+  "body": "武雄市議会",
+  "seats": 20,
+  "asOf": "2026-03-16",
+  "teisu": 20,
+  "factions": [
+    {
+      "name": "市民ネットワーク",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "池田大生"
+      ],
+      "locator": {
+        "file": "index.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "江原一雄"
+      ],
+      "locator": {
+        "file": "index.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "政和クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "石橋敏伸",
+        "吉原新司",
+        "江口康成"
+      ],
+      "locator": {
+        "file": "index.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "政策研究クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "吉川里己",
+        "古賀珠理"
+      ],
+      "locator": {
+        "file": "index.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "政策新風会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "末藤正幸",
+        "豊村貴司"
+      ],
+      "locator": {
+        "file": "index.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "政策研究会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "山口昌宏",
+        "上田雄一"
+      ],
+      "locator": {
+        "file": "index.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "武雄正政クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "杉原豊喜",
+        "中山稔"
+      ],
+      "locator": {
+        "file": "index.html",
+        "row": 7
+      }
+    },
+    {
+      "name": "新政策研究会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "牟田勝浩",
+        "古川盛義",
+        "毛利清彦"
+      ],
+      "locator": {
+        "file": "index.html",
+        "row": 8
+      }
+    },
+    {
+      "name": "自由クラブ",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "松尾初秋",
+        "朝長勇",
+        "山﨑健",
+        "山口幸二"
+      ],
+      "locator": {
+        "file": "index.html",
+        "row": 9
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第２０号議案",
+    "billName": "令和８年度武雄市一般会計予算",
+    "sessionLabel": "令和８年３月武雄市議会定例会",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "可決",
+    "locator": {
+      "file": "202603giketu.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和7年度政務活動実績報告書（交付対象期間 令和7年4月1日～令和8年3月31日）の会派名称・代表者・構成員",
+  "resultTitle": "令和8年3月定例会 議決結果（賛否表）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年3月定例会 賛否表",
+    "sourceFile": "202603giketu.pdf",
+    "columns": [
+      {
+        "label": "古賀珠理",
+        "faction": "政策研究クラブ",
+        "member": "古賀珠理",
+        "stance": "賛成"
+      },
+      {
+        "label": "山﨑健",
+        "faction": "自由クラブ",
+        "member": "山﨑健",
+        "stance": "賛成"
+      },
+      {
+        "label": "毛利清彦",
+        "faction": "新政策研究会",
+        "member": "毛利清彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "中山稔",
+        "faction": "武雄正政クラブ",
+        "member": "中山稔",
+        "stance": "賛成"
+      },
+      {
+        "label": "江口康成",
+        "faction": "政和クラブ",
+        "member": "江口康成",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉原新司",
+        "faction": "政和クラブ",
+        "member": "吉原新司",
+        "stance": "賛成"
+      },
+      {
+        "label": "朝長勇",
+        "faction": "自由クラブ",
+        "member": "朝長勇",
+        "stance": "賛成"
+      },
+      {
+        "label": "豊村貴司",
+        "faction": "政策新風会",
+        "member": "豊村貴司",
+        "stance": "賛成"
+      },
+      {
+        "label": "上田雄一",
+        "faction": "政策研究会",
+        "member": "上田雄一",
+        "stance": "賛成"
+      },
+      {
+        "label": "古川盛義",
+        "faction": "新政策研究会",
+        "member": "古川盛義",
+        "stance": "賛成"
+      },
+      {
+        "label": "山口幸二",
+        "faction": "自由クラブ",
+        "member": "山口幸二",
+        "stance": "賛成"
+      },
+      {
+        "label": "池田大生",
+        "faction": "市民ネットワーク",
+        "member": "池田大生",
+        "stance": "賛成"
+      },
+      {
+        "label": "石橋敏伸",
+        "faction": "政和クラブ",
+        "member": "石橋敏伸",
+        "stance": "賛成"
+      },
+      {
+        "label": "末藤正幸",
+        "faction": "政策新風会",
+        "member": "末藤正幸",
+        "stance": "賛成"
+      },
+      {
+        "label": "松尾初秋",
+        "faction": "自由クラブ",
+        "member": "松尾初秋",
+        "stance": "賛成"
+      },
+      {
+        "label": "山口昌宏",
+        "faction": "政策研究会",
+        "member": "山口昌宏",
+        "stance": "賛成"
+      },
+      {
+        "label": "牟田勝浩",
+        "faction": "新政策研究会",
+        "member": "牟田勝浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "杉原豊喜",
+        "faction": "武雄正政クラブ",
+        "member": "杉原豊喜",
+        "stance": "賛成"
+      },
+      {
+        "label": "江原一雄",
+        "faction": "日本共産党",
+        "member": "江原一雄",
+        "stance": "反対"
+      },
+      {
+        "label": "吉川里己",
+        "faction": "政策研究クラブ",
+        "member": "吉川里己",
+        "stance": "議長"
+      }
+    ]
+  }
+}

@@ -51283,6 +51283,204 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "Copyright (c)2023 Aikawa town. All Rights Reserved.／愛川町議会ウェブサイト「情報公開に関する注意事項（著作権等）」（kouhou/17213.html）: 「私的使用のための複製」や「引用」など、著作権法で認められている場合を除き、無断での複製・転載・転用はできません。",
     "target": "file"
   },
+  "/sources/takeo-shigikai-r8/index.html": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/shisei/shigikai/katudouhi/r07houkokusho/index.html",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "page"
+  },
+  "/sources/takeo-shigikai-r8/202603giketu.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/shisei/shigikai/R7gikai/202603/202603giketu.pdf",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/takeo-shigikai-r8/202603teirei06.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/shisei/shigikai/R7gikai/202603/202603teirei06.pdf",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/takeo-shigikai-r8/202504gikai_pamphlet.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.takeo.lg.jp/shisei/shigikai/202504gikai_pamphlet.pdf",
+    "license": "提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/goto-shigikai-r8/20190316030408.html": {
+    "mode": "origin",
+    "href": "https://www.city.goto.nagasaki.jp/s001/010/010/010/040/20190316030408.html",
+    "license": "本サイトの文字、写真、イラストなどの個々の情報に関する著作権は、五島市またはその情報提供者に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。本サイトのコンテンツを著作権法上で認められている「私的使用」や「引用」の範囲を超えて使用することをご希望の際は、五島市まで、お問い合わせください。",
+    "target": "page"
+  },
+  "/sources/goto-shigikai-r8/20200421120408.html": {
+    "mode": "origin",
+    "href": "https://www.city.goto.nagasaki.jp/s001/010/010/010/040/20190316030408.html",
+    "license": "本サイトの文字、写真、イラストなどの個々の情報に関する著作権は、五島市またはその情報提供者に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。本サイトのコンテンツを著作権法上で認められている「私的使用」や「引用」の範囲を超えて使用することをご希望の際は、五島市まで、お問い合わせください。",
+    "target": "page"
+  },
+  "/sources/goto-shigikai-r8/20190316171035.html": {
+    "mode": "origin",
+    "href": "https://www.city.goto.nagasaki.jp/s001/010/010/010/040/20190316030408.html",
+    "license": "本サイトの文字、写真、イラストなどの個々の情報に関する著作権は、五島市またはその情報提供者に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。本サイトのコンテンツを著作権法上で認められている「私的使用」や「引用」の範囲を超えて使用することをご希望の際は、五島市まで、お問い合わせください。",
+    "target": "page"
+  },
+  "/sources/tsushima-nagasaki-shigikai-r8/450.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20250914235812id_/https://www.city.tsushima.nagasaki.jp/gyousei/soshiki/gikaijimukyoku/gikai/450.html",
+    "license": "Copyright(c)2021 Tsushima city. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/tsushima-nagasaki-shigikai-r8/R8-1T-shingikekka-sanpi2.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tsushima.nagasaki.jp/material/files/group/2/R8-1T-shingikekka-sanpi2.pdf",
+    "license": "Copyright(c)2021 Tsushima city. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsushima-nagasaki-shigikai-r8/tsushimashigikai-gaiyou-R7-10.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tsushima.nagasaki.jp/material/files/group/2/tsushimashigikai-gaiyou-R7-10.pdf",
+    "license": "Copyright(c)2021 Tsushima city. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsushima-nagasaki-shigikai-r8/R8-1T-kaigiroku-0316.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tsushima.nagasaki.jp/material/files/group/2/R8-1T-kaigiroku-0316.pdf",
+    "license": "Copyright(c)2021 Tsushima city. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/saikai-shigikai-r8/gikai81.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.saikai.nagasaki.jp/material/files/group/25/gikai81.pdf",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、西海市または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/saikai-shigikai-r8/R8dai1kaiteireikaisinngikekkateiseibann.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.saikai.nagasaki.jp/material/files/group/25/R8dai1kaiteireikaisinngikekkateiseibann.pdf",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、西海市または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/saikai-shigikai-r8/2312.html": {
+    "mode": "origin",
+    "href": "https://www.city.saikai.nagasaki.jp/shisei/4/4/2312.html",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、西海市または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "page"
+  },
+  "/sources/buzen-shigikai-r8/r8_3kaiha.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r8_3kaiha.pdf",
+    "license": "Copyright © Buzen City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/buzen-shigikai-r8/r8-3kekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r8-3kekka.pdf",
+    "license": "Copyright © Buzen City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/buzen-shigikai-r8/r7-12seihuku.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r7-12seihuku.pdf",
+    "license": "Copyright © Buzen City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/buzen-shigikai-r8/r8-3iinnkai.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r8-3iinnkai.pdf",
+    "license": "Copyright © Buzen City. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/bungoono-shigikai-r8/giketu-R8-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.bungo-ohno.jp/docs/2026013000057/file_contents/giketu-R8-1.pdf",
+    "license": "当市ホームページにおいて提供されているコンテンツおよびその内容に関する一切の権利は、原則として豊後大野市に帰属します。（一部の画像などの著作権は、原著作者が所有しています）「私的使用による複製」や「引用」などの著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像などを、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。使用等を希望される方は、各ページに記載されている担当課へ、事前に、ご相談ください。",
+    "target": "file"
+  },
+  "/sources/bungoono-shigikai-r8/2015011400280.html": {
+    "mode": "origin",
+    "href": "https://www.bungo-ohno.jp/docs/2015011400280/",
+    "license": "当市ホームページにおいて提供されているコンテンツおよびその内容に関する一切の権利は、原則として豊後大野市に帰属します。（一部の画像などの著作権は、原著作者が所有しています）「私的使用による複製」や「引用」などの著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像などを、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。使用等を希望される方は、各ページに記載されている担当課へ、事前に、ご相談ください。",
+    "target": "file"
+  },
+  "/sources/bungoono-shigikai-r8/2026013000064.html": {
+    "mode": "origin",
+    "href": "https://www.bungo-ohno.jp/docs/2026013000064/",
+    "license": "当市ホームページにおいて提供されているコンテンツおよびその内容に関する一切の権利は、原則として豊後大野市に帰属します。（一部の画像などの著作権は、原著作者が所有しています）「私的使用による複製」や「引用」などの著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像などを、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。使用等を希望される方は、各ページに記載されている担当課へ、事前に、ご相談ください。",
+    "target": "file"
+  },
+  "/sources/kitsuki-shigikai-r8/kaihameibo_20250901.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kitsuki.lg.jp/shiseimachidukuri/shigikai/gian_kekka/2/12244.html",
+    "license": "「杵築市公式ウェブサイト」に掲載されている情報（文書、写真、イラストなど）は原則として杵築市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kitsuki-shigikai-r8/2598.html": {
+    "mode": "origin",
+    "href": "https://www.city.kitsuki.lg.jp/shiseimachidukuri/shigikai/gian_kekka/2/12244.html",
+    "license": "「杵築市公式ウェブサイト」に掲載されている情報（文書、写真、イラストなど）は原則として杵築市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kitsuki-shigikai-r8/gikaidayori80.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kitsuki.lg.jp/shiseimachidukuri/shigikai/gian_kekka/2/12244.html",
+    "license": "「杵築市公式ウェブサイト」に掲載されている情報（文書、写真、イラストなど）は原則として杵築市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kitsuki-shigikai-r8/R8_1teirei_kekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kitsuki.lg.jp/shiseimachidukuri/shigikai/gian_kekka/2/12244.html",
+    "license": "「杵築市公式ウェブサイト」に掲載されている情報（文書、写真、イラストなど）は原則として杵築市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kitsuki-shigikai-r8/r8-1_teireinittei.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kitsuki.lg.jp/shiseimachidukuri/shigikai/gian_kekka/2/12244.html",
+    "license": "「杵築市公式ウェブサイト」に掲載されている情報（文書、写真、イラストなど）は原則として杵築市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kitsuki-shigikai-r8/2603.html": {
+    "mode": "origin",
+    "href": "https://www.city.kitsuki.lg.jp/shiseimachidukuri/shigikai/gian_kekka/2/12244.html",
+    "license": "「杵築市公式ウェブサイト」に掲載されている情報（文書、写真、イラストなど）は原則として杵築市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kunisaki-shigikai-r8/syuushihoukokusyo8.html": {
+    "mode": "origin",
+    "href": "https://www.city.kunisaki.oita.jp/site/gikai/10.html",
+    "license": "「国東市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として国東市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kunisaki-shigikai-r8/29910.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kunisaki.oita.jp/site/gikai/10.html",
+    "license": "「国東市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として国東市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kunisaki-shigikai-r8/8.html": {
+    "mode": "origin",
+    "href": "https://www.city.kunisaki.oita.jp/site/gikai/10.html",
+    "license": "「国東市公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として国東市に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/taketa-shigikai-r8/gikaidayoririnnjigouR7.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.taketa.oita.jp/material/files/group/26/gikaidayoririnnjigouR7.pdf",
+    "license": "Copyright (c) 2021 Taketa city. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taketa-shigikai-r8/R8dai1kaigiketukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.taketa.oita.jp/material/files/group/26/R8dai1kaigiketukekka.pdf",
+    "license": "Copyright (c) 2021 Taketa city. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taketa-shigikai-r8/R7_sishutujoukyouitiranhyou.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.taketa.oita.jp/material/files/group/26/R7_sishutujoukyouitiranhyou.pdf",
+    "license": "Copyright (c) 2021 Taketa city. All Rights Reserved.",
+    "target": "file"
+  },
   "/sources/tamura-yosan-gaiyou-r8/R8当初予算_市HP用 (1).pdf": {
     "mode": "origin",
     "href": "https://www.city.tamura.lg.jp/soshiki/3/assets/R8%E5%BD%93%E5%88%9D%E4%BA%88%E7%AE%97_%E5%B8%82HP%E7%94%A8%20%281%29.pdf",

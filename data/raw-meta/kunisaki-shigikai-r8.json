@@ -1,0 +1,26 @@
+{
+  "sourceId": "kunisaki-shigikai-r8",
+  "files": [
+    {
+      "filename": "syuushihoukokusyo8.html",
+      "sha256": "d4608fa0dad463e391d9c9caf188566e4858719d239a9ad1d65e08b06cada1ab",
+      "bytes": 56169,
+      "fetchedAt": "2026-12-25T08:22:05.067Z",
+      "fetchedFrom": "https://www.city.kunisaki.oita.jp/site/gikai/syuushihoukokusyo8.html"
+    },
+    {
+      "filename": "29910.pdf",
+      "sha256": "f74e11544a73711ffabcef1c1c304ee24dd69bd3fe2f0ad9880104b85c9b8b2b",
+      "bytes": 171010,
+      "fetchedAt": "2026-12-25T08:22:05.874Z",
+      "fetchedFrom": "https://www.city.kunisaki.oita.jp/uploaded/attachment/29910.pdf"
+    },
+    {
+      "filename": "8.html",
+      "sha256": "280cfa6ec2494e8598ca77782f090e90a6ae39979fae6b59180f6a0445b0652f",
+      "bytes": 37348,
+      "fetchedAt": "2026-12-25T08:22:07.089Z",
+      "fetchedFrom": "https://web.archive.org/web/20251207130833id_/https://www.city.kunisaki.oita.jp/site/gikai/8.html"
+    }
+  ]
+}
