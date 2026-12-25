@@ -65849,50 +65849,6 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   {
-    // 会派と氏名は議会だより第91号（2025年12月発行）p.3「会派構成に変更がありました」。会派の欄のある議員名簿のページ（1001743.html）は自宅住所・電話つきなので urls に入れない
-    // 議決（2026-03-19）を挟む WARP の捕捉 2026-03-04（ページの更新日 令和7年10月16日）と 2026-06-12（更新日 令和8年4月7日）の議員名簿は、どちらも第91号と同じ14人・同じ会派（目視）。武田豊治議員が日本維新の会から無所属へ移るのは更新日 令和8年7月13日の版から＝議決後。第95号（2026年11月）の会派表は使わない
-    // 人数は議決当日の会議録「出席議員数は14人」（欠席0）。定数15・欠員1（欠員の原典は住所つきの名簿だけなので teisu は掛けない）。氏名の照合 confirmUrls は、第91号が「脇村」・会議録が「𦚰村」（U+266B0）と字が違い、パーサが寄せないので掛けない
-    // 議員ごとの賛否は公表が無い（会議録は「全員起立」）
-    // asOf: 表に「○月○日現在」の印字が無いので、第91号 p.12（裏表紙）の「２０２５・12・１発行」を基準日にした（南丹と同じ＝だよりの発行日）
-    // noDeepLink: 予算の行と同じ（同じ公式サイト）
-    // 照合の残った弱さ: 会期名の切り詰め・asOf だけの書き換え
-    id: "arida-shigikai-r8",
-    title: "令和8年度 有田市議会の構成（会派別議席数）と当初予算の議決",
-    publisher: "有田市議会",
-    url: null,
-    urls: [
-      "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/001/787/gikaidayori91.pdf",
-      "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/001/787/gikaidayori93.pdf",
-      "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/005/615/4_r08_02_giansingi.pdf",
-    ],
-    landingPage: "https://www.city.arida.lg.jp/shigikai/1001787.html",
-    kind: "pdf",
-    fiscalYear: "R8",
-    scope: "有田市議会（定数15・欠員1・団体コード302040）",
-    license: "当ホームページに掲載されている文章や画像等の各ファイル及びその内容に関する諸権利は、原則として有田市またはコンテンツ提供者に帰属し、国際条約・法律等によって保護されています。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。",
-    noDeepLink: true,
-    parser: "council-transcribed",
-    parserOptions: {
-      body: "有田市議会",
-      asOf: "2025-12-01",
-      asOfText: "２０２５・12・１発行",
-      factionMarker: "☆(?!会派代表)|友和クラブ無所属",
-      totalText: {"text": "出席議員数は14人", "url": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/005/615/4_r08_02_giansingi.pdf"},
-      roster: {"url": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/001/787/gikaidayori91.pdf", "title": "ありだ市議会だより第91号（2025年12月）会派構成"},
-      factions: [
-        {"name": "日本維新の会", "members": ["武田豊治"], "noDeclaredCount": true, "noCountReason": "会派構成表は会派ごとの人数を印字せず、定数15に対する欠員1の原文は自宅住所つきの議員名簿にしか無い。全体の人数は議決当日の会議録「出席議員数は14人」と会派の印の数で照合する", "page": 3, "box": [42, 706, 64, 94]},
-        {"name": "公明党", "members": ["岡田行弘"], "noDeclaredCount": true, "noCountReason": "会派構成表は会派ごとの人数を印字せず、定数15に対する欠員1の原文は自宅住所つきの議員名簿にしか無い。全体の人数は議決当日の会議録「出席議員数は14人」と会派の印の数で照合する", "page": 3, "box": [106, 706, 64, 94]},
-        {"name": "政有会", "members": ["成川満", "中西登志明"], "noDeclaredCount": true, "noCountReason": "会派構成表は会派ごとの人数を印字せず、定数15に対する欠員1の原文は自宅住所つきの議員名簿にしか無い。全体の人数は議決当日の会議録「出席議員数は14人」と会派の印の数で照合する", "page": 3, "box": [170, 706, 64, 94]},
-        {"name": "有志会", "members": ["川島強", "花野仁志"], "noDeclaredCount": true, "noCountReason": "会派構成表は会派ごとの人数を印字せず、定数15に対する欠員1の原文は自宅住所つきの議員名簿にしか無い。全体の人数は議決当日の会議録「出席議員数は14人」と会派の印の数で照合する", "page": 3, "box": [234, 706, 64, 94]},
-        {"name": "未来共創", "members": ["脇村隆生", "嶋田英"], "noDeclaredCount": true, "noCountReason": "会派構成表は会派ごとの人数を印字せず、定数15に対する欠員1の原文は自宅住所つきの議員名簿にしか無い。全体の人数は議決当日の会議録「出席議員数は14人」と会派の印の数で照合する", "page": 3, "box": [298, 706, 63, 94]},
-        {"name": "仁政会", "members": ["一ノ瀬敦子", "児嶋清秋"], "noDeclaredCount": true, "noCountReason": "会派構成表は会派ごとの人数を印字せず、定数15に対する欠員1の原文は自宅住所つきの議員名簿にしか無い。全体の人数は議決当日の会議録「出席議員数は14人」と会派の印の数で照合する", "page": 3, "box": [361, 706, 64, 94]},
-        {"name": "友和クラブ", "members": ["福永広次", "生駒三雄", "堀川明"], "noDeclaredCount": true, "noCountReason": "会派構成表は会派ごとの人数を印字せず、定数15に対する欠員1の原文は自宅住所つきの議員名簿にしか無い。全体の人数は議決当日の会議録「出席議員数は14人」と会派の印の数で照合する", "page": 3, "box": [425, 706, 64, 94]},
-        {"name": "無所属", "members": ["西口正助"], "noDeclaredCount": true, "noCountReason": "会派構成表は会派ごとの人数を印字せず、定数15に対する欠員1の原文は自宅住所つきの議員名簿にしか無い。全体の人数は議決当日の会議録「出席議員数は14人」と会派の印の数で照合する", "page": 3, "box": [489, 706, 63, 94], "independent": true},
-      ],
-      resolution: {"url": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/001/787/gikaidayori93.pdf", "title": "ありだ市議会だより第93号（2026年5月）2月定例会 議案審議結果表", "alsoUrls": ["https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/005/615/4_r08_02_giansingi.pdf"], "billNo": "議案第21号", "billName": "令和8年度有田市一般会計予算", "sessionLabel": "令和８年有田市議会２月定例会", "decidedDate": "2026-03-19", "result": "可決"},
-    },
-  },
-  {
     // 会派と氏名は議会だより第63号（令和5年6月1日）p.15「会派構成 令和5年5月18日現在」。会派の欄のある議員名簿のページ（info/290）は自宅住所・電話つきなので urls に入れない
     // 議決（2026-03-19）を挟む WARP の捕捉 2026-03-04（ページの更新日 2026-01-05）と 2026-06-12 の info/290 の会派表は、どちらも「令和5年5月18日現在」の印字のままで、第63号と同じ15人・同じ会派（目視）＝発行元が議決の前後とも同じ基準日の表を掲げていた。任期は令和9年4月30日まで。定数15は議決前の WARP 2026-03-04 の info/547
     // 議決日は議決結果の一覧が「8・3・19」（中黒区切り）で日付として照合できないので、議会だより第75号の会期の末日「令和８年３月１９日」で照合する（一覧の行の議決年月日は目視で 8・3・19）
@@ -65979,10 +65935,10 @@ export const SOURCES: SourceEntry[] = [
   },
   {
     // 会派と氏名は「市政と議会の概要」令和8年版（PDF の作成 2026-07-08）PDF 14ページ目「（３）会派別議員 R6.5.23」。会派ごとの枠で照合。R7年版も同じ基準日の表で、同じ頁の年齢別議員数は R7.4.1 に更新されている
-    // 議決時点の裏付け: 議員名簿ページの魚拓 2025-12-08（更新日 2025-06-25）の16人の会派が全員一致（会派の欄「なし」が山根兼三郎。自宅の町名つきなので urls に入れない）。2025-12-08 から議決 2026-03-18 まで異動なしは【推定】。氏名は議決後のだより167号の表頭16人で照合（confirmUrls）
+    // 議決時点の裏付け: 議員名簿ページの魚拓 2025-12-08（更新日 2025-06-25）の16人の会派が全員一致（会派の欄「なし」が山根兼三郎。自宅の町名つきなので urls に入れない）。2025-12-08 から議決 2026-03-18 まで異動なしは【推定】。議決後のだより167号の表頭の16人とも一致（目視。下の理由で urls には入れない）
     // 現在の議員名簿は2026年5月の市議選後の14人なので使わない
     // 議決: 会議結果一覧表の結果「（R8.3.18原案可決 ）」は議案第22〜27号の結合セル（Excel 版では22号の行 E42）。件名の後ろに離れて出るので afterWindow 200
-    // 賛否: だより167号 p.9。結果の欄は「〃」（可決の継承）。議長 石橋孝義の列は記号でなく縦書きの「議長職は表決権なし」（目視）。議長の氏名の原文は164号の議長選挙の記事
+    // 賛否: だより167号 p.9 に議員ごとの表（賛成13・反対2・議長1）があるが、表紙の題字に学校名と個人の氏名（生徒とみられる）があるので raw に入れず、賛否は未収録（八代・§6-19 の前例）。議長選挙を載せた164号も同じ
     // 通る改ざん: 会派名の前方への短縮（日本共産党）・independent を外す・議決年だけの書き換え（2025-03-18）・会期名の短縮・asOf の1日違い
     id: "gotsu-shigikai-r8",
     title: "令和8年度 江津市議会の構成（会派別議席数）と当初予算の議決",
@@ -65991,8 +65947,6 @@ export const SOURCES: SourceEntry[] = [
     urls: [
       "https://www.city.gotsu.lg.jp/uploaded/attachment/21522.pdf",
       "https://www.city.gotsu.lg.jp/uploaded/attachment/20760.pdf",
-      "https://www.city.gotsu.lg.jp/uploaded/attachment/20991.pdf",
-      "https://www.city.gotsu.lg.jp/uploaded/attachment/19432.pdf",
     ],
     landingPage: "https://www.city.gotsu.lg.jp/site/gikai/1877.html",
     kind: "page",
@@ -66005,16 +65959,16 @@ export const SOURCES: SourceEntry[] = [
       asOf: "2024-05-23",
       asOfText: "R6.5.23",
       factionMarker: "新政クラブ|市民クラブ|日本共産党江津市議会議員団|創政クラブ|会派に属しない議員",
-      totalText: {"text": "現在の16人", "url": "https://www.city.gotsu.lg.jp/uploaded/attachment/20991.pdf"},
-      roster: {"url": "https://www.city.gotsu.lg.jp/uploaded/attachment/21522.pdf", "title": "市政と議会の概要 令和8年版 p.9「（３）会派別議員」", "confirmUrls": ["https://www.city.gotsu.lg.jp/uploaded/attachment/20991.pdf"]},
+      teisu: 16,
+      teisuText: "２６人 １６人",
+      roster: {"url": "https://www.city.gotsu.lg.jp/uploaded/attachment/21522.pdf", "title": "市政と議会の概要 令和8年版 p.9「（３）会派別議員」"},
       factions: [
-        {"name": "新政クラブ", "members": ["森元健二", "渡辺信明", "坂田優美", "寺前克宏", "下谷忠広", "坂手洋介", "鍛治恵巳子", "藤間義明", "河野正行"], "page": 14, "box": [55, 520, 475, 51], "noDeclaredCount": true, "noCountReason": "会派別議員の表に会派ごとの人数の印字が無い。全体の人数は議決後のだより167号の「現在の16人」と照合する"},
-        {"name": "市民クラブ", "members": ["植田圭介", "植田好雄"], "page": 14, "box": [55, 574, 475, 14], "noDeclaredCount": true, "noCountReason": "会派別議員の表に会派ごとの人数の印字が無い。全体の人数は議決後のだより167号の「現在の16人」と照合する"},
-        {"name": "日本共産党江津市議会議員団", "members": ["多田伸治", "森川佳英"], "page": 14, "box": [55, 592, 475, 14], "noDeclaredCount": true, "noCountReason": "会派別議員の表に会派ごとの人数の印字が無い。全体の人数は議決後のだより167号の「現在の16人」と照合する"},
-        {"name": "創政クラブ", "members": ["森脇悦朗", "石橋孝義"], "page": 14, "box": [55, 609, 475, 14], "noDeclaredCount": true, "noCountReason": "会派別議員の表に会派ごとの人数の印字が無い。全体の人数は議決後のだより167号の「現在の16人」と照合する"},
-        {"name": "会派に属しない議員", "members": ["山根兼三郎"], "page": 14, "box": [55, 627, 475, 14], "noDeclaredCount": true, "noCountReason": "会派別議員の表に会派ごとの人数の印字が無い。全体の人数は議決後のだより167号の「現在の16人」と照合する", "independent": true},
+        {"name": "新政クラブ", "members": ["森元健二", "渡辺信明", "坂田優美", "寺前克宏", "下谷忠広", "坂手洋介", "鍛治恵巳子", "藤間義明", "河野正行"], "page": 14, "box": [55, 520, 475, 51], "noDeclaredCount": true, "noCountReason": "会派別議員の表に会派ごとの人数の印字が無い。同じ資料の「議員定数の変遷」の条例定数16と照合する"},
+        {"name": "市民クラブ", "members": ["植田圭介", "植田好雄"], "page": 14, "box": [55, 574, 475, 14], "noDeclaredCount": true, "noCountReason": "会派別議員の表に会派ごとの人数の印字が無い。同じ資料の「議員定数の変遷」の条例定数16と照合する"},
+        {"name": "日本共産党江津市議会議員団", "members": ["多田伸治", "森川佳英"], "page": 14, "box": [55, 592, 475, 14], "noDeclaredCount": true, "noCountReason": "会派別議員の表に会派ごとの人数の印字が無い。同じ資料の「議員定数の変遷」の条例定数16と照合する"},
+        {"name": "創政クラブ", "members": ["森脇悦朗", "石橋孝義"], "page": 14, "box": [55, 609, 475, 14], "noDeclaredCount": true, "noCountReason": "会派別議員の表に会派ごとの人数の印字が無い。同じ資料の「議員定数の変遷」の条例定数16と照合する"},
+        {"name": "会派に属しない議員", "members": ["山根兼三郎"], "page": 14, "box": [55, 627, 475, 14], "noDeclaredCount": true, "noCountReason": "会派別議員の表に会派ごとの人数の印字が無い。同じ資料の「議員定数の変遷」の条例定数16と照合する", "independent": true},
       ],
-      votes: {"url": "https://www.city.gotsu.lg.jp/uploaded/attachment/20991.pdf", "title": "ごうつ市議会だより 第167号 議決結果【第１回議会定例会】", "basis": "member", "legend": {"○": "賛成", "●": "反対"}, "legendText": ["○：賛成", "●：反対"], "anchor": "令和8年度島根県江津市一般会計予算を定めることに 議案第22号", "headerUrl": "https://www.city.gotsu.lg.jp/uploaded/attachment/20991.pdf", "symbols": "○○○○○○○○○●○●○○○", "columns": [{"label": "森元健二"}, {"label": "植田圭介"}, {"label": "渡辺信明"}, {"label": "坂田優美"}, {"label": "寺前克宏"}, {"label": "下谷忠広"}, {"label": "坂手洋介"}, {"label": "植田好雄"}, {"label": "鍛治恵巳子"}, {"label": "多田伸治"}, {"label": "山根兼三郎"}, {"label": "森川佳英"}, {"label": "藤間義明"}, {"label": "森脇悦朗"}, {"label": "河野正行"}], "blank": [{"label": "石橋孝義", "stance": "議長", "evidence": "新議長に石橋孝義議員が選出されました", "evidenceUrl": "https://www.city.gotsu.lg.jp/uploaded/attachment/19432.pdf"}]},
       resolution: {"url": "https://www.city.gotsu.lg.jp/uploaded/attachment/20760.pdf", "title": "令和８年 第１回 議会定例会 会議結果一覧表", "billNo": "議案第22号", "billName": "令和8年度島根県江津市一般会計予算を定めることについて", "sessionLabel": "令和８年 第１回 議会定例会", "decidedDate": "2026-03-18", "result": "原案可決", "afterWindow": 200},
     },
   },

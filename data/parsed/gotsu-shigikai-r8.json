@@ -3,11 +3,12 @@
   "sourceId": "gotsu-shigikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.8.23",
-  "parsedAt": "2026-12-25T08:47:27.884Z",
+  "parsedAt": "2026-12-25T08:52:34.902Z",
   "fiscalYear": "R8",
   "body": "江津市議会",
   "seats": 16,
   "asOf": "2024-05-23",
+  "teisu": 16,
   "factions": [
     {
       "name": "新政クラブ",
@@ -94,108 +95,5 @@
     }
   },
   "rosterTitle": "市政と議会の概要 令和8年版 p.9「（３）会派別議員」",
-  "resultTitle": "令和８年 第１回 議会定例会 会議結果一覧表",
-  "votes": {
-    "basis": "member",
-    "sourceTitle": "ごうつ市議会だより 第167号 議決結果【第１回議会定例会】",
-    "sourceFile": "20991.pdf",
-    "columns": [
-      {
-        "label": "森元健二",
-        "faction": "新政クラブ",
-        "member": "森元健二",
-        "stance": "賛成"
-      },
-      {
-        "label": "植田圭介",
-        "faction": "市民クラブ",
-        "member": "植田圭介",
-        "stance": "賛成"
-      },
-      {
-        "label": "渡辺信明",
-        "faction": "新政クラブ",
-        "member": "渡辺信明",
-        "stance": "賛成"
-      },
-      {
-        "label": "坂田優美",
-        "faction": "新政クラブ",
-        "member": "坂田優美",
-        "stance": "賛成"
-      },
-      {
-        "label": "寺前克宏",
-        "faction": "新政クラブ",
-        "member": "寺前克宏",
-        "stance": "賛成"
-      },
-      {
-        "label": "下谷忠広",
-        "faction": "新政クラブ",
-        "member": "下谷忠広",
-        "stance": "賛成"
-      },
-      {
-        "label": "坂手洋介",
-        "faction": "新政クラブ",
-        "member": "坂手洋介",
-        "stance": "賛成"
-      },
-      {
-        "label": "植田好雄",
-        "faction": "市民クラブ",
-        "member": "植田好雄",
-        "stance": "賛成"
-      },
-      {
-        "label": "鍛治恵巳子",
-        "faction": "新政クラブ",
-        "member": "鍛治恵巳子",
-        "stance": "賛成"
-      },
-      {
-        "label": "多田伸治",
-        "faction": "日本共産党江津市議会議員団",
-        "member": "多田伸治",
-        "stance": "反対"
-      },
-      {
-        "label": "山根兼三郎",
-        "faction": "会派に属しない議員（山根兼三郎）",
-        "member": "山根兼三郎",
-        "stance": "賛成"
-      },
-      {
-        "label": "森川佳英",
-        "faction": "日本共産党江津市議会議員団",
-        "member": "森川佳英",
-        "stance": "反対"
-      },
-      {
-        "label": "藤間義明",
-        "faction": "新政クラブ",
-        "member": "藤間義明",
-        "stance": "賛成"
-      },
-      {
-        "label": "森脇悦朗",
-        "faction": "創政クラブ",
-        "member": "森脇悦朗",
-        "stance": "賛成"
-      },
-      {
-        "label": "河野正行",
-        "faction": "新政クラブ",
-        "member": "河野正行",
-        "stance": "賛成"
-      },
-      {
-        "label": "石橋孝義",
-        "faction": "創政クラブ",
-        "member": "石橋孝義",
-        "stance": "議長"
-      }
-    ]
-  }
+  "resultTitle": "令和８年 第１回 議会定例会 会議結果一覧表"
 }
