@@ -1,0 +1,208 @@
+{
+  "docType": "council-composition",
+  "sourceId": "atami-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:37.648Z",
+  "fiscalYear": "R8",
+  "body": "熱海市議会",
+  "seats": 14,
+  "asOf": "2026-02-10",
+  "factions": [
+    {
+      "name": "熱海成風会",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "稲村千尋",
+        "川口健",
+        "竹部隆",
+        "越村修",
+        "赤尾光一",
+        "杉山恭平",
+        "室伏友三"
+      ],
+      "locator": {
+        "file": "1002426_warp20260510.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "明日の熱海",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "金森和道",
+        "新野陽平"
+      ],
+      "locator": {
+        "file": "1002426_warp20260510.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "熱海市民クラブ",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "橋本一実"
+      ],
+      "locator": {
+        "file": "1002426_warp20260510.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "女性の会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "泉明寺みずほ"
+      ],
+      "locator": {
+        "file": "1002426_warp20260510.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "公明熱海",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "後藤雄一"
+      ],
+      "locator": {
+        "file": "1002426_warp20260510.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "高井一幸"
+      ],
+      "locator": {
+        "file": "1002426_warp20260510.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "新政熱海",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "山田景照"
+      ],
+      "locator": {
+        "file": "1002426_warp20260510.html",
+        "row": 7
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第1号",
+    "billName": "令和8年度熱海市一般会計予算",
+    "sessionLabel": "令和8年2月定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "1018208.html"
+    }
+  },
+  "rosterTitle": "熱海市議会 会派別名簿（更新日 令和8年2月10日）— 国立国会図書館 WARP の 2026-05-10 の収集",
+  "resultTitle": "令和8年2月定例会 審議結果（本会議）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和８年２月定例会 審議結果（本会議） 議案第１号の行（議員ごと・議席順）",
+    "sourceFile": "R8.2kekka.pdf",
+    "columns": [
+      {
+        "label": "稲村千尋",
+        "faction": "熱海成風会",
+        "member": "稲村千尋",
+        "stance": "賛成"
+      },
+      {
+        "label": "川口健",
+        "faction": "熱海成風会",
+        "member": "川口健",
+        "stance": "賛成"
+      },
+      {
+        "label": "竹部隆",
+        "faction": "熱海成風会",
+        "member": "竹部隆",
+        "stance": "賛成"
+      },
+      {
+        "label": "越村修",
+        "faction": "熱海成風会",
+        "member": "越村修",
+        "stance": "賛成"
+      },
+      {
+        "label": "杉山恭平",
+        "faction": "熱海成風会",
+        "member": "杉山恭平",
+        "stance": "賛成"
+      },
+      {
+        "label": "室伏友三",
+        "faction": "熱海成風会",
+        "member": "室伏友三",
+        "stance": "賛成"
+      },
+      {
+        "label": "後藤雄一",
+        "faction": "公明熱海",
+        "member": "後藤雄一",
+        "stance": "賛成"
+      },
+      {
+        "label": "新野陽平",
+        "faction": "明日の熱海",
+        "member": "新野陽平",
+        "stance": "賛成"
+      },
+      {
+        "label": "金森和道",
+        "faction": "明日の熱海",
+        "member": "金森和道",
+        "stance": "賛成"
+      },
+      {
+        "label": "泉明寺みずほ",
+        "faction": "女性の会",
+        "member": "泉明寺みずほ",
+        "stance": "賛成"
+      },
+      {
+        "label": "橋本一実",
+        "faction": "熱海市民クラブ",
+        "member": "橋本一実",
+        "stance": "賛成"
+      },
+      {
+        "label": "山田景照",
+        "faction": "新政熱海",
+        "member": "山田景照",
+        "stance": "賛成"
+      },
+      {
+        "label": "高井一幸",
+        "faction": "日本共産党",
+        "member": "高井一幸",
+        "stance": "反対"
+      },
+      {
+        "label": "赤尾光一",
+        "faction": "熱海成風会",
+        "member": "赤尾光一",
+        "stance": "議長"
+      }
+    ]
+  }
+}
