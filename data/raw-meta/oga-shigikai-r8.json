@@ -1,0 +1,40 @@
+{
+  "sourceId": "oga-shigikai-r8",
+  "files": [
+    {
+      "filename": "kaihabetugiinnmeibo_r7_3_10.pdf",
+      "sha256": "5d0d54ef551e66ec58a568f88e87d9e7db9182f447c29d1060246aa609afdb3b",
+      "bytes": 49990,
+      "fetchedAt": "2026-12-25T08:11:52.648Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260418/20260407033915id_/https://www.city.oga.akita.jp/material/files/group/16/kaihabetugiinnmeibo_r7_3_10.pdf"
+    },
+    {
+      "filename": "1843.html",
+      "sha256": "db619aae841318afd0140994ff6ad438276ca15fdf93db79b0a3eb32f557002c",
+      "bytes": 47056,
+      "fetchedAt": "2026-12-25T08:11:53.482Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260418/20260407033915id_/https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/1843.html"
+    },
+    {
+      "filename": "202603teireikaigiketukekka.pdf",
+      "sha256": "9c701a96a4476284bdda575535da501039fb27aac69e05302449072467cd2ef4",
+      "bytes": 123993,
+      "fetchedAt": "2026-12-25T08:11:54.295Z",
+      "fetchedFrom": "https://www.city.oga.akita.jp/material/files/group/16/202603teireikaigiketukekka.pdf"
+    },
+    {
+      "filename": "r8_3gatuteireikai5.pdf",
+      "sha256": "d04a01fec09b2c6a90323930f50b089d95f2e2f97204a6fc0798ae9d46b248d2",
+      "bytes": 668459,
+      "fetchedAt": "2026-12-25T08:11:55.034Z",
+      "fetchedFrom": "https://www.city.oga.akita.jp/material/files/group/16/r8_3gatuteireikai5.pdf"
+    },
+    {
+      "filename": "1846.html",
+      "sha256": "a18a14683c60ce6552dd223582b1bba0c90b52688627889153b97d03c6a42341",
+      "bytes": 59853,
+      "fetchedAt": "2026-12-25T08:11:55.592Z",
+      "fetchedFrom": "https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/1846.html"
+    }
+  ]
+}

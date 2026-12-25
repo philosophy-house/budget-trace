@@ -1,0 +1,215 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kuji-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:21:51.329Z",
+  "fiscalYear": "R8",
+  "body": "久慈市議会",
+  "seats": 18,
+  "asOf": "2026-03-03",
+  "factions": [
+    {
+      "name": "政風会",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "小栁正人",
+        "小倉利之",
+        "清水崇文",
+        "畑中勇吉",
+        "佐々木栄幸",
+        "大沢俊光"
+      ],
+      "locator": {
+        "file": "kaiha_index_warp20260406.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "自民クラブ",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "下川原光昭",
+        "小林光彦",
+        "山内七恵",
+        "八重櫻友夫"
+      ],
+      "locator": {
+        "file": "kaiha_index_warp20260406.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "新政会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "中平浩志",
+        "河野聡平",
+        "山田光"
+      ],
+      "locator": {
+        "file": "kaiha_index_warp20260406.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "日本共産党久慈市議団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "橋上洋子",
+        "城内仲悦"
+      ],
+      "locator": {
+        "file": "kaiha_index_warp20260406.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "会派に属さない議員",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "川村妙子",
+        "佐々木貴",
+        "濱欠明宏"
+      ],
+      "locator": {
+        "file": "kaiha_index_warp20260406.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第 1 号",
+    "billName": "令和８年度久慈市一般会計予算",
+    "sessionLabel": "第19回久慈市議会定例会議",
+    "decidedDate": "2026-03-03",
+    "decidedDateLabel": "令和8年3月3日",
+    "result": "原案可決",
+    "locator": {
+      "file": "kekka01.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "久慈市議会 会派（自民クラブは令和8年3月3日 くじ未来会議より会派名変更。3月15日の補欠選挙で加わった2人を含む版・国立国会図書館 WARP 2026-04-06 収集）と会派個人名簿",
+  "resultTitle": "第19回久慈市議会定例会議 議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "第19回定例会議 議案等賛否一覧",
+    "sourceFile": "sannpi08.pdf",
+    "columns": [
+      {
+        "label": "川村妙子",
+        "faction": "会派に属さない議員",
+        "member": "川村妙子",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐々木貴",
+        "faction": "会派に属さない議員",
+        "member": "佐々木貴",
+        "stance": "賛成"
+      },
+      {
+        "label": "河野聡平",
+        "faction": "新政会",
+        "member": "河野聡平",
+        "stance": "賛成"
+      },
+      {
+        "label": "橋上洋子",
+        "faction": "日本共産党久慈市議団",
+        "member": "橋上洋子",
+        "stance": "反対"
+      },
+      {
+        "label": "小林光彦",
+        "faction": "自民クラブ",
+        "member": "小林光彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "山内七恵",
+        "faction": "自民クラブ",
+        "member": "山内七恵",
+        "stance": "賛成"
+      },
+      {
+        "label": "下川原光昭",
+        "faction": "自民クラブ",
+        "member": "下川原光昭",
+        "stance": "賛成"
+      },
+      {
+        "label": "小倉利之",
+        "faction": "政風会",
+        "member": "小倉利之",
+        "stance": "賛成"
+      },
+      {
+        "label": "清水崇文",
+        "faction": "政風会",
+        "member": "清水崇文",
+        "stance": "賛成"
+      },
+      {
+        "label": "山田光",
+        "faction": "新政会",
+        "member": "山田光",
+        "stance": "賛成"
+      },
+      {
+        "label": "城内仲悦",
+        "faction": "日本共産党久慈市議団",
+        "member": "城内仲悦",
+        "stance": "反対"
+      },
+      {
+        "label": "八重櫻友夫",
+        "faction": "自民クラブ",
+        "member": "八重櫻友夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "小栁正人",
+        "faction": "政風会",
+        "member": "小栁正人",
+        "stance": "賛成"
+      },
+      {
+        "label": "畑中勇吉",
+        "faction": "政風会",
+        "member": "畑中勇吉",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐々木栄幸",
+        "faction": "政風会",
+        "member": "佐々木栄幸",
+        "stance": "賛成"
+      },
+      {
+        "label": "大沢俊光",
+        "faction": "政風会",
+        "member": "大沢俊光",
+        "stance": "賛成"
+      },
+      {
+        "label": "中平浩志",
+        "faction": "新政会",
+        "member": "中平浩志",
+        "stance": "賛成"
+      },
+      {
+        "label": "濱欠明宏",
+        "faction": "会派に属さない議員",
+        "member": "濱欠明宏",
+        "stance": "議長"
+      }
+    ]
+  }
+}
