@@ -1084,7 +1084,7 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
     const self = Object.entries(vo.legend).every(([k, v]) => norm(k).includes(v));
     const plain = Object.entries(vo.legend).every(([k, v]) => (norm(k) === "○" && v === "賛成") || (norm(k) === "×" && (v === "反対" || v === "賛成でない")));
     // 書いた凡例の原文に、legend の組（「○：賛成」「×：賛成でない」）がそのままあること
-    const quoted = Object.entries(vo.legend).every(([k, v]) => new RegExp(`${norm(k)}:${v}(?!でない)`).test(norm(vo.legendOutsideRaw ?? "")));
+    const quoted = Object.entries(vo.legend).every(([k, v]) => new RegExp(`${norm(k)} ?: ?${v}(?=$|[ 、,。.」』)〕\\]])`).test(normKeepSpace(vo.legendOutsideRaw ?? "")));
     if (vo.legendOutsideRaw && !ctx.noFactions) missing.push(`legendOutsideRaw は会派の無い議会（noFactions）でだけ使えます`);
     if (vo.legendOutsideRaw && !quoted) missing.push(`legendOutsideRaw に legend の組（「○：賛成」など）がそのまま書かれていません`);
     if (!self && !(ctx.noFactions && vo.legendOutsideRaw && plain && quoted)) missing.push(`凡例の原文（legendText）がありません — 記号（○×など）の意味は原典の凡例で確かめる`);
@@ -1895,10 +1895,22 @@ export function parseCouncilTranscribed(
       if (!new RegExp(`(?<!\\d)${mo}月${d}日`).test(norm(nf.asOfText)) || !(norm(nf.asOfText).includes(`令和${y - 2018}年`) || norm(nf.asOfText).includes(`${y}年`)))
         missing.push(`会派が無いことの基準日 ${nf.asOf} が原文「${nf.asOfText}」と合いません`);
       if (nf.asOf > opt.resolution.decidedDate) missing.push(`会派が無いことの基準日 ${nf.asOf} が議決日より後です（議決時に無かったことを示さない）`);
-      // 会派が無いことの原文は、原典の中で**言い切って終わる**こと（後ろが句読点・括弧の閉じ・「ため」「ので」）。断片だけを見ると
-      // 「会派がない議員は次のとおり」「会派がないわけではありません」や、会派欄の「会派なし」（ほかの議員には会派がある）で通った（#617 のレビュー）
-      const DENY = /会派(制度?|構成)?[はがを]?(現在)?、?(ありません|ございません|ない|なし|無し|結成されていません|結成していない|結成していません)$/;
-      const denied = DENY.test(t) && views.some((v) => boundedAll(v.text, t).some((at) => /^([。、.」』)]|ため|ので)/.test(v.text.slice(at + t.length))));
+      // 会派が無いことの原文は、原典の中で**言い切って終わる**こと。断片だけを見ると「会派がない議員は次のとおり」「会派がないわけでは
+      // ありません」で通った（#617 のレビュー1巡目）。議員1人についての記載（会派欄の「会派なし」・「所属会派はありません」）も議会の
+      // 会派の有無ではないので、「なし」「無し」は everyMember でだけ受け、直前が「所属」の出現は数えない（2巡目）
+      const DENY = /会派(制度?|構成)?[はがを]?(現在)?、?(ありません|ございません|ない|結成されていません|結成していない|結成していません)$/;
+      // 句点の無い段落の終わりを見るため、空白（HTML のタグ・改行）を1つ残した本文で探す
+      const spacedRe = new RegExp([...t].map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join(" ?"), "g");
+      const denied =
+        DENY.test(t) &&
+        views.some((v) =>
+          [...(v.spaced ?? v.text).matchAll(spacedRe)].some((m) => {
+            const all = v.spaced ?? v.text;
+            if (/所属 ?(の ?)?$/.test(all.slice(Math.max(0, m.index - 6), m.index))) return false;
+            const rest = all.slice(m.index + m[0].length);
+            return /^ ?($|[。、,.」』)]|ため|ので|ことから)/.test(rest) || (rest.startsWith(" ") && !/^ (議員|わけ|こと|と|の)/.test(rest));
+          }),
+        );
       if (nf.everyMember) {
         const marked = Math.max(0, ...views.map((v) => v.text.split(t).length - 1));
         if (!["無会派", "会派なし"].includes(t) || marked !== seats) missing.push(`everyMember: 「${nf.text}」は名簿に ${marked} 回、議員は ${seats}人（text は「無会派」か「会派なし」にする）`);
