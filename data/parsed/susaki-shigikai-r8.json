@@ -1,0 +1,119 @@
+{
+  "docType": "council-composition",
+  "sourceId": "susaki-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:44.965Z",
+  "fiscalYear": "R8",
+  "body": "須崎市議会",
+  "seats": 14,
+  "asOf": "2026-03-18",
+  "teisu": 14,
+  "factions": [
+    {
+      "name": "新緑会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "大﨑宏明",
+        "西村泰一",
+        "髙橋祐平",
+        "山本啓介"
+      ],
+      "locator": {
+        "file": "downfile4024780621.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "新生クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "松田健",
+        "森光一晴",
+        "吉野寛招"
+      ],
+      "locator": {
+        "file": "downfile4024780621.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "市民の会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "髙橋立一",
+        "土居信一"
+      ],
+      "locator": {
+        "file": "downfile4024780621.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "宮田志野",
+        "杉山愛子"
+      ],
+      "locator": {
+        "file": "downfile4024780621.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "海青会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "海地雅弘"
+      ],
+      "locator": {
+        "file": "downfile4024780621.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "佐々木學"
+      ],
+      "locator": {
+        "file": "downfile4024780621.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "南風の会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "森田收三"
+      ],
+      "locator": {
+        "file": "downfile4024780621.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "市議案第１７号",
+    "billName": "令和８年度須崎市一般会計予算について",
+    "sessionLabel": "第４９４回須崎市議会３月定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "downfile8743732485.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和7年度政務活動費収支報告書（各会派所属議員）",
+  "resultTitle": "第494回須崎市議会3月定例会 議決一覧表"
+}

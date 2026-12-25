@@ -1,0 +1,177 @@
+{
+  "docType": "council-composition",
+  "sourceId": "katsuyama-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:38.767Z",
+  "fiscalYear": "R8",
+  "body": "勝山市議会",
+  "seats": 14,
+  "asOf": "2026-02-01",
+  "teisu": 14,
+  "factions": [
+    {
+      "name": "市政会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "石垣智史",
+        "近藤栄紀",
+        "下道惠子",
+        "丸山忠男",
+        "帰山寿憲"
+      ],
+      "locator": {
+        "file": "33022.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "公明党（安岡孝一）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "安岡孝一"
+      ],
+      "locator": {
+        "file": "33022.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "日本共産党（山田安信）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "山田安信"
+      ],
+      "locator": {
+        "file": "33022.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "会派に所属しない議員",
+      "seats": 7,
+      "isIndependent": true,
+      "members": [
+        "李江嵐",
+        "吉田将克",
+        "浦上雄次",
+        "森かよ子",
+        "冨士根信子",
+        "下牧一郎",
+        "松山信裕"
+      ],
+      "locator": {
+        "file": "33022.pdf",
+        "page": 7
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第51号",
+    "billName": "令和８年度 勝山市一般会計予算",
+    "sessionLabel": "令和８年３月勝山市議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "35656.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "かつやま議会だより第95号（2025年4月）代表質問・一般質問の会派名つきの見出し（人数・無所属の議員は第100号 p.2「令和７年度 政務活動費交付金収支状況」）",
+  "resultTitle": "令和８年３月勝山市議会定例会 審議結果一覧表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "かつやま議会だより第99号 p.13「表決結果」議案第51号の行（議員ごと・記名投票）",
+    "sourceFile": "36098.pdf",
+    "columns": [
+      {
+        "label": "石垣智史",
+        "faction": "市政会",
+        "member": "石垣智史",
+        "stance": "賛成"
+      },
+      {
+        "label": "李江嵐",
+        "faction": "会派に所属しない議員",
+        "member": "李江嵐",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉田将克",
+        "faction": "会派に所属しない議員",
+        "member": "吉田将克",
+        "stance": "賛成"
+      },
+      {
+        "label": "浦上雄次",
+        "faction": "会派に所属しない議員",
+        "member": "浦上雄次",
+        "stance": "賛成"
+      },
+      {
+        "label": "森かよ子",
+        "faction": "会派に所属しない議員",
+        "member": "森かよ子",
+        "stance": "反対"
+      },
+      {
+        "label": "安岡孝一",
+        "faction": "公明党（安岡孝一）",
+        "member": "安岡孝一",
+        "stance": "賛成"
+      },
+      {
+        "label": "冨士根信子",
+        "faction": "会派に所属しない議員",
+        "member": "冨士根信子",
+        "stance": "賛成"
+      },
+      {
+        "label": "下牧一郎",
+        "faction": "会派に所属しない議員",
+        "member": "下牧一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "下道惠子",
+        "faction": "市政会",
+        "member": "下道惠子",
+        "stance": "賛成"
+      },
+      {
+        "label": "丸山忠男",
+        "faction": "市政会",
+        "member": "丸山忠男",
+        "stance": "賛成"
+      },
+      {
+        "label": "松山信裕",
+        "faction": "会派に所属しない議員",
+        "member": "松山信裕",
+        "stance": "賛成"
+      },
+      {
+        "label": "帰山寿憲",
+        "faction": "市政会",
+        "member": "帰山寿憲",
+        "stance": "賛成"
+      },
+      {
+        "label": "山田安信",
+        "faction": "日本共産党（山田安信）",
+        "member": "山田安信",
+        "stance": "反対"
+      },
+      {
+        "label": "近藤栄紀",
+        "faction": "市政会",
+        "member": "近藤栄紀",
+        "stance": "議長"
+      }
+    ]
+  }
+}

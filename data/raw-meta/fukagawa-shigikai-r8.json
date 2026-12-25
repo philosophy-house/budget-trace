@@ -1,0 +1,26 @@
+{
+  "sourceId": "fukagawa-shigikai-r8",
+  "files": [
+    {
+      "filename": "fukagawa_i1r7hk00000002z9.html",
+      "sha256": "759b5747dd95ded3e2445e7ef6bb55d4c47d956127beaf2c3332b5c47d151c1f",
+      "bytes": 17787,
+      "fetchedAt": "2026-12-25T08:16:29.123Z",
+      "fetchedFrom": "https://web.archive.org/web/20251211121432id_/https://www.city.fukagawa.lg.jp/gikai/giin/i1r7hk00000002z9.html"
+    },
+    {
+      "filename": "fukagawa_i1r7hk00000003pr.html",
+      "sha256": "f1e0ba224b1f5428597187212b5ae8b2a027b4a00929da3664a0a0861a7f534c",
+      "bytes": 11941,
+      "fetchedAt": "2026-12-25T08:16:29.334Z",
+      "fetchedFrom": "https://web.archive.org/web/20260121011542id_/https://www.city.fukagawa.lg.jp/gikai/giin/i1r7hk00000003pr.html"
+    },
+    {
+      "filename": "fukagawa_h2o1uk00000003sv.pdf",
+      "sha256": "057afd57ba7a71c7cd2a32c7d5e4757ec2224731182597a5baef5a0ee9962869",
+      "bytes": 111268,
+      "fetchedAt": "2026-12-25T08:16:29.419Z",
+      "fetchedFrom": "https://www.city.fukagawa.lg.jp/gikai/gikai/h2o1uk00000002b9-att/h2o1uk00000003sv.pdf"
+    }
+  ]
+}

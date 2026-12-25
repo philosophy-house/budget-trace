@@ -1,0 +1,47 @@
+{
+  "sourceId": "sunagawa-shigikai-r8",
+  "files": [
+    {
+      "filename": "sunagawa_giinitiranreiwa1.html",
+      "sha256": "09a735e8a7d36bfaeee3254a225aec24fc8a437b6f0fd262e72881bb0d75cbf0",
+      "bytes": 18936,
+      "fetchedAt": "2026-12-25T08:16:29.125Z",
+      "fetchedFrom": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/giinitiranreiwa1.html"
+    },
+    {
+      "filename": "sunagawa_R7siminclubhokoku.pdf",
+      "sha256": "aff301cf65948ba631542c8ca783439e393c4b6e83589fee379bd4a50ab20a5c",
+      "bytes": 449172,
+      "fetchedAt": "2026-12-25T08:16:29.311Z",
+      "fetchedFrom": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/files/R7siminclubhokoku.pdf"
+    },
+    {
+      "filename": "sunagawa_R7siminnokoehokoku.pdf",
+      "sha256": "b9ce0febd056aa42638dae034e25c9fc6a9bb3ad356b60bf729f8171026fb990",
+      "bytes": 135542,
+      "fetchedAt": "2026-12-25T08:16:29.498Z",
+      "fetchedFrom": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/files/R7siminnokoehokoku.pdf"
+    },
+    {
+      "filename": "sunagawa_H7zentaisyusi.pdf",
+      "sha256": "f80e8c9a7bfae420a7d756b3007ff8012e46493c6a9271f9b7bccb30466eadcb",
+      "bytes": 162626,
+      "fetchedAt": "2026-12-25T08:16:29.629Z",
+      "fetchedFrom": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/files/H7zentaisyusi.pdf"
+    },
+    {
+      "filename": "sunagawa_giketukekkahyou2R8-1.pdf",
+      "sha256": "312be72a59a928c194bf841644f86f989355187a312f6fe70fdcb73eb32cb0df",
+      "bytes": 151511,
+      "fetchedAt": "2026-12-25T08:16:29.776Z",
+      "fetchedFrom": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/giketsukekka/files/giketukekkahyou2R8-1.pdf"
+    },
+    {
+      "filename": "sunagawa_837.pdf",
+      "sha256": "2b450b66da390127ac5c03f8c1eb6ead3eb4393abd6de36dafd0098cc6100ef0",
+      "bytes": 290319,
+      "fetchedAt": "2026-12-25T08:16:29.939Z",
+      "fetchedFrom": "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/kaigiroku/2026/files/01/837.pdf"
+    }
+  ]
+}

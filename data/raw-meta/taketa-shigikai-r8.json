@@ -1,0 +1,26 @@
+{
+  "sourceId": "taketa-shigikai-r8",
+  "files": [
+    {
+      "filename": "gikaidayoririnnjigouR7.pdf",
+      "sha256": "5b7aa5e906e69a1a57d06d377ef8f47895efafbb5dc5cb667f1b22c68441db9d",
+      "bytes": 2536135,
+      "fetchedAt": "2026-12-25T08:22:09.100Z",
+      "fetchedFrom": "https://www.city.taketa.oita.jp/material/files/group/26/gikaidayoririnnjigouR7.pdf"
+    },
+    {
+      "filename": "R8dai1kaigiketukekka.pdf",
+      "sha256": "b1429b5403fe5320a98420d4c7ed059241064590374e5458bf9e730b5dc811e6",
+      "bytes": 155935,
+      "fetchedAt": "2026-12-25T08:22:10.364Z",
+      "fetchedFrom": "https://www.city.taketa.oita.jp/material/files/group/26/R8dai1kaigiketukekka.pdf"
+    },
+    {
+      "filename": "R7_sishutujoukyouitiranhyou.pdf",
+      "sha256": "ec3d45c35278722775c1a62889727ac9bb623408b77cc154916a1a12e204aeed",
+      "bytes": 134328,
+      "fetchedAt": "2026-12-25T08:22:10.788Z",
+      "fetchedFrom": "https://www.city.taketa.oita.jp/material/files/group/26/R7_sishutujoukyouitiranhyou.pdf"
+    }
+  ]
+}

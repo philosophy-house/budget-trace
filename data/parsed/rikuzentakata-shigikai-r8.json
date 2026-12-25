@@ -1,0 +1,189 @@
+{
+  "docType": "council-composition",
+  "sourceId": "rikuzentakata-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:11:56.751Z",
+  "fiscalYear": "R8",
+  "body": "陸前高田市議会",
+  "seats": 16,
+  "asOf": "2026-03-17",
+  "factions": [
+    {
+      "name": "創生会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "福田利喜",
+        "鵜浦昌也",
+        "菅野秀一郎"
+      ],
+      "locator": {
+        "file": "6028.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "とうほく未来創生",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "木村聡",
+        "佐々木良麻"
+      ],
+      "locator": {
+        "file": "6028.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "日本共産党陸前高田市議団",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "藤倉泰治",
+        "大坪涼子",
+        "伊勢純"
+      ],
+      "locator": {
+        "file": "6028.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "会派に所属しない議員",
+      "seats": 8,
+      "isIndependent": true,
+      "members": [
+        "小林卓",
+        "大和田加代子",
+        "中野貴徳",
+        "佐々木一義",
+        "大坂俊",
+        "菅野広紀",
+        "伊藤明彦",
+        "及川修一"
+      ],
+      "locator": {
+        "file": "6028.html",
+        "row": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第16号",
+    "billName": "令和8年度陸前高田市一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "9444.html"
+    }
+  },
+  "rosterTitle": "会派別名簿（更新日 2026年4月1日）",
+  "resultTitle": "令和8年第1回定例会審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "りくぜんたかた市議会だより 第136号 p.9「採決状況一覧」",
+    "sourceFile": "136_8-9.pdf",
+    "columns": [
+      {
+        "label": "佐々木良麻",
+        "faction": "とうほく未来創生",
+        "member": "佐々木良麻",
+        "stance": "賛成"
+      },
+      {
+        "label": "菅野秀一郎",
+        "faction": "創生会",
+        "member": "菅野秀一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "小林卓",
+        "faction": "会派に所属しない議員",
+        "member": "小林卓",
+        "stance": "賛成"
+      },
+      {
+        "label": "木村聡",
+        "faction": "とうほく未来創生",
+        "member": "木村聡",
+        "stance": "賛成"
+      },
+      {
+        "label": "大和田加代子",
+        "faction": "会派に所属しない議員",
+        "member": "大和田加代子",
+        "stance": "賛成"
+      },
+      {
+        "label": "中野貴徳",
+        "faction": "会派に所属しない議員",
+        "member": "中野貴徳",
+        "stance": "欠席"
+      },
+      {
+        "label": "伊勢純",
+        "faction": "日本共産党陸前高田市議団",
+        "member": "伊勢純",
+        "stance": "反対"
+      },
+      {
+        "label": "佐々木一義",
+        "faction": "会派に所属しない議員",
+        "member": "佐々木一義",
+        "stance": "賛成"
+      },
+      {
+        "label": "大坂俊",
+        "faction": "会派に所属しない議員",
+        "member": "大坂俊",
+        "stance": "賛成"
+      },
+      {
+        "label": "菅野広紀",
+        "faction": "会派に所属しない議員",
+        "member": "菅野広紀",
+        "stance": "賛成"
+      },
+      {
+        "label": "大坪涼子",
+        "faction": "日本共産党陸前高田市議団",
+        "member": "大坪涼子",
+        "stance": "反対"
+      },
+      {
+        "label": "福田利喜",
+        "faction": "創生会",
+        "member": "福田利喜",
+        "stance": "賛成"
+      },
+      {
+        "label": "藤倉泰治",
+        "faction": "日本共産党陸前高田市議団",
+        "member": "藤倉泰治",
+        "stance": "賛成"
+      },
+      {
+        "label": "伊藤明彦",
+        "faction": "会派に所属しない議員",
+        "member": "伊藤明彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "鵜浦昌也",
+        "faction": "創生会",
+        "member": "鵜浦昌也",
+        "stance": "賛成"
+      },
+      {
+        "label": "及川修一",
+        "faction": "会派に所属しない議員",
+        "member": "及川修一",
+        "stance": "議長"
+      }
+    ]
+  }
+}

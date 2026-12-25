@@ -1,0 +1,36 @@
+{
+  "sourceId": "hakui-shigikai-r8",
+  "files": [
+    {
+      "filename": "kaihakousei20251001.pdf",
+      "sha256": "35c2ec4f1174901aa3ba6431553f2a2125c5dc1cc053035ac67c979ffbe03d0d",
+      "bytes": 50261,
+      "fetchedAt": "2026-12-25T08:17:26.177Z",
+      "fetchedFrom": "https://www.city.hakui.lg.jp/material/files/group/18/kaihakousei20251001.pdf"
+    },
+    {
+      "filename": "shigikaidayori0804.pdf",
+      "sha256": "bf043ad73dce07f8a25344ba723c5304f7f5c92b62516cb87502dda3772630ac",
+      "bytes": 4309597,
+      "fetchedAt": "2026-12-25T08:17:26.330Z",
+      "fetchedFrom": "https://www.city.hakui.lg.jp/material/files/group/18/shigikaidayori0804.pdf"
+    },
+    {
+      "filename": "kaigiroku_1058.html",
+      "sha256": "6345a9599ac2b3cc7046ddd1bda1eb4eab306199e3e3f71c8f9d27fe014ff58b",
+      "bytes": 81864,
+      "fetchedAt": "2026-12-25T08:17:26.800Z",
+      "fetchedFrom": "https://www.city.hakui.ishikawa.dbsr.jp/100000?Template=document&Id=1058",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "17230.html",
+      "sha256": "59475b2f71289942de8f4618e734460939bc1b767e0f3c6f263f6614e948d25b",
+      "bytes": 40056,
+      "fetchedAt": "2026-12-25T08:17:26.856Z",
+      "fetchedFrom": "https://www.city.hakui.lg.jp/soshiki/gikai/gikaijimukyoku/2/9/7_3/17230.html"
+    }
+  ]
+}

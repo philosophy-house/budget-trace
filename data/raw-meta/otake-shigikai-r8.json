@@ -1,0 +1,49 @@
+{
+  "sourceId": "otake-shigikai-r8",
+  "files": [
+    {
+      "filename": "aramashi2025.pdf",
+      "sha256": "e5a0936c92941bd0a003f765f3b0aa3b7a0128fd6d977a00633f1e5c6262fdd4",
+      "bytes": 4198460,
+      "fetchedAt": "2026-12-25T08:17:28.539Z",
+      "fetchedFrom": "https://www.city.otake.hiroshima.jp/material/files/group/18/aramashi2025.pdf"
+    },
+    {
+      "filename": "8621.html",
+      "sha256": "22bb5c371eb474415071497126ac3a175045df20cddc53b8ee4a968fdd52ca48",
+      "bytes": 64574,
+      "fetchedAt": "2026-12-25T08:17:29.213Z",
+      "fetchedFrom": "https://www.city.otake.hiroshima.jp/soshiki/shigikai/gikaijimu/kaiginonitteinado/honnkaigi/0803/8621.html"
+    },
+    {
+      "filename": "otake_R080325A.html",
+      "sha256": "61ca8aff55682be6e7df15255e463ed2aa711f8079be502ca733251f5d7c86b6",
+      "bytes": 54682,
+      "fetchedAt": "2026-12-25T08:17:29.301Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/otake/cgi-bin3/GetText3.exe?Code=lz6h3qf8qy7x1mv7pk&fileName=R080325A&startPos=-1",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "otake_R080309A.html",
+      "sha256": "59f226a21ce7141c213125fb9fa0a1f3a34d32c24ba2ec9b072be47a52829b3e",
+      "bytes": 178974,
+      "fetchedAt": "2026-12-25T08:17:29.432Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/otake/cgi-bin3/GetText3.exe?Code=lz6h3qf8qy7x1mv7pk&fileName=R080309A&startPos=-1",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "otake_R070908_2B03.html",
+      "sha256": "d9159c6153f146aa9eb1952b84407085e4f75ca16e6777d8fcf2bfd297a279ad",
+      "bytes": 7067,
+      "fetchedAt": "2026-12-25T08:17:29.544Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/otake/cgi-bin3/GetText3.exe?Code=lz6h3qf8qy7x1mv7pk&fileName=R070908_2B03&startPos=-1",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

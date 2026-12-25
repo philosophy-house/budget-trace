@@ -1,0 +1,26 @@
+{
+  "sourceId": "komatsushima-shigikai-r8",
+  "files": [
+    {
+      "filename": "1624_wb20260313.html",
+      "sha256": "770026cd399703c726f436a46361c2715d57e44ac69db9ceb6d3815bfe998e92",
+      "bytes": 28175,
+      "fetchedAt": "2026-12-25T08:17:31.135Z",
+      "fetchedFrom": "https://web.archive.org/web/20260313203526id_/https://www.city.komatsushima.lg.jp/docs/1624.html"
+    },
+    {
+      "filename": "5651068.html",
+      "sha256": "7e1d96251feb36be6872eb470124e5871ad7ed29b271de8b1c0fb97f5b2c88d4",
+      "bytes": 76851,
+      "fetchedAt": "2026-12-25T08:17:31.212Z",
+      "fetchedFrom": "https://www.city.komatsushima.lg.jp/docs/5651068.html"
+    },
+    {
+      "filename": "R8.2_議員の賛否表.pdf",
+      "sha256": "9c07dd03ed4dce96bab1e385b1458345281ed37d3e9ceeb0dd8eccf0f8c2cf57",
+      "bytes": 151048,
+      "fetchedAt": "2026-12-25T08:17:31.309Z",
+      "fetchedFrom": "https://www.city.komatsushima.lg.jp/fs/6/1/9/8/0/6/_/R8.2_%E8%AD%B0%E5%93%A1%E3%81%AE%E8%B3%9B%E5%90%A6%E8%A1%A8.pdf"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "sourceId": "kami-kochi-shigikai-r8",
+  "files": [
+    {
+      "filename": "50655.pdf",
+      "sha256": "90dd679b50d1ec65a16cfe1e37bbf4fda8fcc90deff7f0d8d9a74a0dc5a8ac36",
+      "bytes": 310471,
+      "fetchedAt": "2026-12-25T08:17:39.140Z",
+      "fetchedFrom": "https://www.city.kami.lg.jp/uploaded/attachment/50655.pdf"
+    },
+    {
+      "filename": "51556.pdf",
+      "sha256": "3fc2ea4df969b1a75216566f23d61c1e5a1ee0c1aa87d55539edb8efdc55796f",
+      "bytes": 12169769,
+      "fetchedAt": "2026-12-25T08:17:39.231Z",
+      "fetchedFrom": "https://www.city.kami.lg.jp/uploaded/attachment/51556.pdf"
+    },
+    {
+      "filename": "katsudouhi2025.html",
+      "sha256": "59251c4713544ad6a9ddebe00b94098630cf80fadb2db1cfd30b5e577f9c1d86",
+      "bytes": 45876,
+      "fetchedAt": "2026-12-25T08:17:40.418Z",
+      "fetchedFrom": "https://www.city.kami.lg.jp/site/gikai/katsudouhi2025.html"
+    }
+  ]
+}

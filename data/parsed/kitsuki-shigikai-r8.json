@@ -1,0 +1,260 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kitsuki-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:22:21.578Z",
+  "fiscalYear": "R8",
+  "body": "杵築市議会",
+  "seats": 18,
+  "asOf": "2025-09-01",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "壱五一会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "田中正治",
+        "阿部素也",
+        "堀典義",
+        "泥谷修",
+        "多田忍"
+      ],
+      "locator": {
+        "file": "kaihameibo_20250901.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "市民クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "小春稔",
+        "小野義美",
+        "渡辺雄爾"
+      ],
+      "locator": {
+        "file": "kaihameibo_20250901.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "令和会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "真鍋公博",
+        "工藤壮一郎",
+        "坂本哲知"
+      ],
+      "locator": {
+        "file": "kaihameibo_20250901.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "新生きつき",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "二宮健太郎",
+        "酒井健太"
+      ],
+      "locator": {
+        "file": "kaihameibo_20250901.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "加来喬"
+      ],
+      "locator": {
+        "file": "kaihameibo_20250901.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "新風会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "岩尾育郎"
+      ],
+      "locator": {
+        "file": "kaihameibo_20250901.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "田原祐二"
+      ],
+      "locator": {
+        "file": "kaihameibo_20250901.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "市民と歩む会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "船尾はるな"
+      ],
+      "locator": {
+        "file": "kaihameibo_20250901.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（木元洋一郎）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "木元洋一郎"
+      ],
+      "locator": {
+        "file": "kaihameibo_20250901.pdf",
+        "page": 11
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１号",
+    "billName": "令和８年度杵築市一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "R8_1teirei_kekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "杵築市議会 会派名簿（令和7年9月1日現在）",
+  "resultTitle": "令和８年第１回定例会 議決結果表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "きつき市議会だより第80号 p.5「議案の賛否」",
+    "sourceFile": "gikaidayori80.pdf",
+    "columns": [
+      {
+        "label": "坂本哲知",
+        "faction": "令和会",
+        "member": "坂本哲知",
+        "stance": "賛成"
+      },
+      {
+        "label": "木元洋一郎",
+        "faction": "無所属（木元洋一郎）",
+        "member": "木元洋一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "酒井健太",
+        "faction": "新生きつき",
+        "member": "酒井健太",
+        "stance": "賛成"
+      },
+      {
+        "label": "船尾はるな",
+        "faction": "市民と歩む会",
+        "member": "船尾はるな",
+        "stance": "賛成"
+      },
+      {
+        "label": "多田忍",
+        "faction": "壱五一会",
+        "member": "多田忍",
+        "stance": "賛成"
+      },
+      {
+        "label": "工藤壮一郎",
+        "faction": "令和会",
+        "member": "工藤壮一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "真鍋公博",
+        "faction": "令和会",
+        "member": "真鍋公博",
+        "stance": "賛成"
+      },
+      {
+        "label": "阿部素也",
+        "faction": "壱五一会",
+        "member": "阿部素也",
+        "stance": "賛成"
+      },
+      {
+        "label": "田原祐二",
+        "faction": "公明党",
+        "member": "田原祐二",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀典義",
+        "faction": "壱五一会",
+        "member": "堀典義",
+        "stance": "賛成"
+      },
+      {
+        "label": "田中正治",
+        "faction": "壱五一会",
+        "member": "田中正治",
+        "stance": "賛成"
+      },
+      {
+        "label": "二宮健太郎",
+        "faction": "新生きつき",
+        "member": "二宮健太郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "小野義美",
+        "faction": "市民クラブ",
+        "member": "小野義美",
+        "stance": "賛成"
+      },
+      {
+        "label": "岩尾育郎",
+        "faction": "新風会",
+        "member": "岩尾育郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "加来喬",
+        "faction": "日本共産党",
+        "member": "加来喬",
+        "stance": "反対"
+      },
+      {
+        "label": "渡辺雄爾",
+        "faction": "市民クラブ",
+        "member": "渡辺雄爾",
+        "stance": "賛成"
+      },
+      {
+        "label": "小春稔",
+        "faction": "市民クラブ",
+        "member": "小春稔",
+        "stance": "賛成"
+      },
+      {
+        "label": "泥谷修",
+        "faction": "壱五一会",
+        "member": "泥谷修",
+        "stance": "議長"
+      }
+    ]
+  }
+}

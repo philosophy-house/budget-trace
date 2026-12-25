@@ -2620,18 +2620,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-10-22", ref: "docs/data-sources.md §13-96",
   },
   {
-    // 宇佐市（442119）R8〜R2。1年度も収録できていない（§13-97）。
-    // 「当初予算（一般会計）の概要」p.4 歳入・p.5 歳出（目的別）は7年度とも同じ様式・テキスト層あり。歳出は CropX と kanNoless で Σ 差0（偵察）。
-    // 歳入の「ゴルフ場利用税交付金」は款名が2行に折り返し、金額が名前欄の空いた別行に来る（`200   134   66   49.3`）。当年度額にカンマが無いので
-    // kanNoless でも行頭の数字が款番号に読まれて1列ずれ、全年度で歳入の Σ が割れる。amountTypos での回避は採らない（原典の誤植ではない）。
-    code: "442119", name: "宇佐市", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason:
-      "款別の歳入の表のうち、ゴルフ場利用税交付金の行は款名が2行に折り返して金額が別の行に来るため、こちらの抽出処理では金額の先頭の数字を款の番号と取り違え、歳入の合計が合わなくなる。原典の表は健全。",
-    url: "https://www.city.usa.oita.jp/sougo/soshiki/10/gyozaiseikeiei/2/1_2/index.html",
-    checkedOn: "2026-10-22", ref: "docs/data-sources.md §13-97",
-  },
-  {
     // 茅野市（202142）R7。R8 は収録済み（§13-98）。予算書 37082.pdf・概要 37081.pdf は現行 404、Wayback 2025-04-01 に完全版（偵察）。
     code: "202142", name: "茅野市", dataset: "budget", fiscalYears: ["R7"],
     categories: ["broken-text-layer"],
@@ -5502,16 +5490,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-169",
   },
   {
-    // 中之条町（群馬県・104213）R8〜R2。「当初予算の概要」p.5 に歳入22款・歳出13款と前年度当初額があり、7年度とも Σ 差0・
-    //   前年度列は当初（R3・R2 は WARP）。合計行「予算総額」が表の先頭に1行だけあって歳入・歳出で共用し、歳入合計・歳出合計の行が無い。
-    //   kofu-yosansho は合計行より後ろを読まないので 7年度とも throw する（samePage でも throw）。先頭の合計を両側で共用する分岐が要る。
-    code: "104213", name: "中之条町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason: "款別の表は公表されているが、歳入と歳出の合計が表の先頭の「予算総額」1行にまとめてあり、こちらの抽出処理が対応していない。",
-    url: "https://www.town.nakanojo.gunma.jp/soshiki/2/1286.html",
-    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-169",
-  },
-  {
     // 富士川町（山梨県・193682）R8〜R2。町が公表する当初予算の資料は広報ふじかわ5月号の特集と議会だよりだけ。
     //   広報の歳入は款別でない（国・県支出金を合算・「その他」に一括）、議会だよりは万円四捨五入。どちらも款ごとの前年度額が無い。
     code: "193682", name: "富士川町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
@@ -7136,16 +7114,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
   },
   {
-    // 佐久穂町（203092）。「歳入歳出当初予算」（p.2 一般会計歳入・p.3 歳出（目的別）・千円）は前年度当初の列があり Σ差0 だが、ラベルつきの合計行「合 計」が款1 の上にある。
-    //   kofu-yosansho は合計行より後ろを読まない（if (li >= totalIdx) break;）ので7年度とも「款行が1件も抽出できませんでした」で throw。
-    //   パーサの opt-in 案と同じ型の団体は issue #539。
-    code: "203092", name: "佐久穂町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason: "款別の表は前年度当初の列もあり健全だが、合計の行が表の先頭（最初の款の上）にある。この様式の読み取りに対応していない。",
-    url: "https://www.town.sakuho.nagano.jp/choseijoho/gyoseijoho/zaisei/sogoseisaku_7398.html",
-    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-183",
-  },
-  {
     // 塩谷町（093840）R6。年度ページの /Link/Pdf/3065 が指す /div/kikaku/pdf/yosan/r6ippan.pdf は発行元 404・WARP 404・Wayback に PDF の捕捉なし。
     code: "093840", name: "塩谷町", dataset: "budget", fiscalYears: ["R6"],
     categories: ["no-material"],
@@ -7617,15 +7585,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
   },
   {
-    // 大江町（山形 063240）。予算の概要（R8〜R2・H31）の歳入で、款5 株式等譲渡所得割交付金が「番号＋上段／金額だけの行／下段」の3行組で、
-    //   kanIndentMax に金額行が捨てられ Σ差 −1。kanFragmentsIndented でも直らない（#553）。歳出は読める。
-    code: "063240", name: "大江町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason: "予算の概要は前年度と並べた款別の表を載せていて健全だが、歳入の一部の款が3行に折り返して金額だけの行が深く字下げされる組み方で、いまの読み取り処理では1つの款が落ちて合計が合わない。",
-    url: "https://www.town.oe.yamagata.jp/government/information-statistics/zaisei/223",
-    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
-  },
-  {
     // 新地町（075612）R2。R8〜R3 は広報しんち4月5日号の見開きで収録済み。R2 号（koho2020.04.05.pdf）の表は前年度の列が無く、
     //   町税・地方交付税が内訳行に分かれ、通常予算／復興予算の別建て。
     code: "075612", name: "新地町", dataset: "budget", fiscalYears: ["R2"],
@@ -7672,14 +7631,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     categories: ["scanned-image"],
     reason: "この年度の予算書・説明書・概要は紙をスキャンした画像で、文字として読み取れない。",
     url: "https://www.vill.yahiko.niigata.jp/administration/?content=268",
-    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
-  },
-  {
-    // 三川町（064262）R8。概況 R8gaikyo_11.pdf の款8 自動車取得税交付金（当年度空欄・前年度 1・増減率だけ）が落ちて前年度 Σ −1（#554）。
-    code: "064262", name: "三川町", dataset: "budget", fiscalYears: ["R8"],
-    categories: ["parser-unsupported"],
-    reason: "町の概況の当初予算の表は健全だが、当年度が空欄で前年度の額だけがある款の行を、いまの読み取り処理では拾えず、款が1つ欠ける。",
-    url: "https://www.town.mikawa.yamagata.jp/town/matisiryou/gaikyou.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-193",
   },
   {
@@ -8238,16 +8189,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     categories: ["no-material", "format-mismatch"],
     reason: "町のウェブサイトに予算書・当初予算の概要が掲載されていない。広報紙の当初予算の記事は万円単位に丸めた額で、前年度の額が無く、歳入の交付金はまとめて載せている。",
     url: "https://www.town.tateshina.nagano.jp/gyoseijoho/gyozaisei/index.html",
-    checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-194",
-  },
-  {
-    // 大島町（東京都・133612）。「東京都大島町予算資料」p.2 一般会計歳入・p.3 目的別歳出（千円・テキスト層あり）。当年度総額と前年度総額のあいだに
-    //   一般財源（歳出は財源内訳も）の列が挟まり、空欄のセルで整数が詰まって前年度の添字が行ごとに動く。既定の推測は前年度に一般財源を読む（R8 歳入は Σ差0 で通る）。
-    //   文字が回転して描かれ、座標で列を選ぶ指定も合わない ⇒ issue #551。
-    code: "133612", name: "大島町", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason: "予算資料には款別の当初予算と前年度の額があるが、表の列の並びがこちらの読み取り処理に合わず、前年度の額を正しく読み分けられない。",
-    url: "https://www.town.oshima.tokyo.jp/soshiki/seisaku/yosan12.html",
     checkedOn: "2026-12-10", ref: "docs/data-sources.md §13-194",
   },
   {
@@ -9170,15 +9111,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
   },
   {
-    // 只見町（073679）R2。R8〜R3 は広報ただみ4月号で収録済み。R2 の広報（A4 横1ページ）は版面が崩れて款名が化け（「分担金及び負担金法人事業税交付金」）、歳出は11款しか取れない。
-    //   R2 の「当初予算の概要」（/File/2020/03/17/只見町当初予算の概要R2.pdf）は合計行「会計計」が表の先頭にある様式で、kofu-yosansho が読めない（issue #539 と同型）。
-    code: "073679", name: "只見町", dataset: "budget", fiscalYears: ["R2"],
-    categories: ["parser-unsupported", "broken-text-layer"],
-    reason: "この年度の当初予算の概要は合計の行が表の先頭にある様式で、抽出処理が対応していない。広報紙の表は PDF の文字の並びが崩れていて、款名を正しく読み取れない。",
-    url: "https://www.town.tadami.lg.jp/referenceroom/2019/10/003050.html",
-    checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-214",
-  },
-  {
     // 鮭川村（063665）R2。R8〜R3 は広報さけがわ4月号で収録済み。予算書・予算の概要はサイトに無い。
     //   R2（2020年4月号 No.560）の歳入の表は款6 が「地方消費税交付金 1,800／0 皆増」、款7 が「自動車取得税交付金 53,000／52,000」と印字され、
     //   末尾に別の行「自動車取得税交付金 0／2,400 皆減」もある。R3 の前年度列（法人事業税交付金 1,800・地方消費税交付金 53,000）と H31 の当年度から見ると、
@@ -9623,16 +9555,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
   },
   {
-    // 刈羽村（新潟・155047）。予算書の総括（R8〜R2）は揃っていて Σ・前年度当初の鎖も成り立つが、総括のページが非埋め込みの MS-Mincho で、
-    //   -layout では金額の桁が縦に割れ、visibleTextOnly で描き直すと「2, 919, 394」とカンマの後に空白が入って金額が割れる（Σ で止まる）。
-    //   連結する opt-in オプションが要る ⇒ issue #565。年度をそろえて入れられるようになったらこの記録を消す（derive が止める）。
-    code: "155047", name: "刈羽村", dataset: "budget", fiscalYears: ["R8", "R7", "R6", "R5", "R4", "R3", "R2"],
-    categories: ["parser-unsupported"],
-    reason: "予算書の款別の総括表は掲載されているが、文字の配置の情報が崩れていて、いまの読み取り処理では金額を正しく読めない。",
-    url: "https://www.vill.kariwa.niigata.jp/www/gov/result.jsp?life_genre=074",
-    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
-  },
-  {
     // 矢祭町（福島・074829）R8・R7。一般会計予算書が全ページスキャン画像（R8 は72ページに画像72枚・R7 は145ページに画像145枚。pdftotext は改ページだけ）。
     //   広報やまつり4月号の予算記事は歳入が主要科目、歳出が性質別の構成比で、款別の表と前年度比較が無い（R2〜R8 同じ型）。
     code: "074829", name: "矢祭町", dataset: "budget", fiscalYears: ["R8", "R7"],
@@ -9647,14 +9569,6 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     code: "074829", name: "矢祭町", dataset: "budget", fiscalYears: ["R6"],
     categories: ["broken-text-layer"],
     reason: "この年度の予算書は、款別の総括表に款の名前が文字のデータとして入っていない。発行元のウェブサイトからは削除されていて、外部のアーカイブの写しで確認した。",
-    url: "https://www.town.yamatsuri.fukushima.jp/page/dir000056.html",
-    checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
-  },
-  {
-    // 矢祭町 R5。予算書（発行元は 404・Wayback 20230526053705）はテキスト層が健全で款名もきれいだが、款行の金額が「967, 444」とカンマの後で割れる ⇒ 刈羽村と同じ issue #565。
-    code: "074829", name: "矢祭町", dataset: "budget", fiscalYears: ["R5"],
-    categories: ["parser-unsupported"],
-    reason: "この年度の予算書の款別の総括表は、金額の数字の間に空白が入っていて、いまの読み取り処理では金額を正しく読めない。発行元のウェブサイトからは削除されていて、外部のアーカイブの写しで確認した。",
     url: "https://www.town.yamatsuri.fukushima.jp/page/dir000056.html",
     checkedOn: "2026-12-11", ref: "docs/data-sources.md §13-208",
   },
@@ -10277,7 +10191,7 @@ export const UNRECORDABLE: UnrecordableRecord[] = [
     checkedOn: "2026-12-17", ref: "docs/data-sources.md §13-218",
   },
   {
-    // 下川町（014681）R6〜R2。R8・R7 は「一般会計歳入歳出事項別明細書」が公開されているが、歳出の2桁の款番号が -layout で割れてパーサ待ち（issue #591）。
+    // 下川町（014681）R6〜R2。R8・R7 は「一般会計歳入歳出事項別明細書」で収録済み（第222巡・§13-240）。
     //   「予算状況」のページは 2025-03（R7）が最初で、財政のインデックスの Wayback（2022-05・2024-06）にも無い。予算説明書「知ってなっとく」は款別の予算額だけで前年度の額が無い。
     code: "014681", name: "下川町", dataset: "budget", fiscalYears: ["R6", "R5", "R4", "R3", "R2"],
     categories: ["no-material", "format-mismatch"],

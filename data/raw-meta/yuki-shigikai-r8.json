@@ -1,0 +1,47 @@
+{
+  "sourceId": "yuki-shigikai-r8",
+  "files": [
+    {
+      "filename": "page000030.html",
+      "sha256": "72f93fcda9842ba7ea12ea868dd5de715de79a52e6f831aef18b180639d83baf",
+      "bytes": 14653,
+      "fetchedAt": "2026-12-25T08:13:41.747Z",
+      "fetchedFrom": "https://www.city.yuki.lg.jp/assembly/giinmeibo/page000030.html"
+    },
+    {
+      "filename": "1778116673_doc_154_0.pdf",
+      "sha256": "255113c9fb0c800d41813d30893927cf82048b82204dba5f09a102eee1c6f8ac",
+      "bytes": 6874993,
+      "fetchedAt": "2026-12-25T08:13:43.747Z",
+      "fetchedFrom": "https://www.city.yuki.lg.jp/data/doc/1778116673_doc_154_0.pdf"
+    },
+    {
+      "filename": "1773907190_doc_154_0.pdf",
+      "sha256": "20bd069e21481dd464360a7c3e4ae3774c3f5a3cd6252985ac34b798880f6b2e",
+      "bytes": 109799,
+      "fetchedAt": "2026-12-25T08:13:48.877Z",
+      "fetchedFrom": "https://www.city.yuki.lg.jp/data/doc/1773907190_doc_154_0.pdf"
+    },
+    {
+      "filename": "page000122.html",
+      "sha256": "cd9d74813a4ef2219bbf1b97a6dd6492fb62a2f4338d401d41889e6c59e7d26c",
+      "bytes": 14851,
+      "fetchedAt": "2026-12-25T08:13:49.408Z",
+      "fetchedFrom": "https://www.city.yuki.lg.jp/assembly/gaiyou/page000122.html"
+    },
+    {
+      "filename": "page000119.html",
+      "sha256": "c79c53b7cdc954a965d752664f92c51f9f834c3b4d0dde7e2be5529dddd0a343",
+      "bytes": 59751,
+      "fetchedAt": "2026-12-25T08:13:50.585Z",
+      "fetchedFrom": "https://web.archive.org/web/20260518100427id_/https://www.city.yuki.lg.jp/assembly/teireikai-rinjikai/page000119.html"
+    },
+    {
+      "filename": "www.city.yuki.lg.jp__page000030.html",
+      "sha256": "72f93fcda9842ba7ea12ea868dd5de715de79a52e6f831aef18b180639d83baf",
+      "bytes": 14653,
+      "fetchedAt": "2026-12-25T08:13:51.475Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407144119id_/https://www.city.yuki.lg.jp/assembly/giinmeibo/page000030.html"
+    }
+  ]
+}

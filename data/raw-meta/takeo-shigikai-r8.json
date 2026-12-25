@@ -1,0 +1,33 @@
+{
+  "sourceId": "takeo-shigikai-r8",
+  "files": [
+    {
+      "filename": "index.html",
+      "sha256": "4dfdbca128a7a0ca20176fbd23b56175c07b0dbd039c88486ad4c19146020cab",
+      "bytes": 15456,
+      "fetchedAt": "2026-12-25T08:21:34.168Z",
+      "fetchedFrom": "https://www.city.takeo.lg.jp/shisei/shigikai/katudouhi/r07houkokusho/index.html"
+    },
+    {
+      "filename": "202603giketu.pdf",
+      "sha256": "84ff69e85ccb0f277a920be6ee4d20fd8008f5ee850d4b75d7930dd5d0cc31b3",
+      "bytes": 224674,
+      "fetchedAt": "2026-12-25T08:21:34.924Z",
+      "fetchedFrom": "https://www.city.takeo.lg.jp/shisei/shigikai/R7gikai/202603/202603giketu.pdf"
+    },
+    {
+      "filename": "202603teirei06.pdf",
+      "sha256": "81cb7e803fd205ff81d08e5acd47679b8344448985dfc7d499de76beba29ecdb",
+      "bytes": 601928,
+      "fetchedAt": "2026-12-25T08:21:35.911Z",
+      "fetchedFrom": "https://www.city.takeo.lg.jp/shisei/shigikai/R7gikai/202603/202603teirei06.pdf"
+    },
+    {
+      "filename": "202504gikai_pamphlet.pdf",
+      "sha256": "9f89400cb0e96b994bdefcbb14e5acf72e80f1dbc8103e76d75141ae76411808",
+      "bytes": 967981,
+      "fetchedAt": "2026-12-25T08:21:36.850Z",
+      "fetchedFrom": "https://www.city.takeo.lg.jp/shisei/shigikai/202504gikai_pamphlet.pdf"
+    }
+  ]
+}

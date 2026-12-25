@@ -1,0 +1,26 @@
+{
+  "sourceId": "goto-shigikai-r8",
+  "files": [
+    {
+      "filename": "20190316030408.html",
+      "sha256": "8d2bff7c7657e36b49066e00479c1cffb2ec3b2d5e5f6941d37d16dd1c937ff2",
+      "bytes": 19175,
+      "fetchedAt": "2026-12-25T08:21:38.580Z",
+      "fetchedFrom": "https://web.archive.org/web/20250908155120id_/https://www.city.goto.nagasaki.jp/s001/010/010/010/040/20190316030408.html"
+    },
+    {
+      "filename": "20200421120408.html",
+      "sha256": "6cc1bfb04c988a8d464657ae5a88378adc1a6887da1ee6370260144f317127bb",
+      "bytes": 28237,
+      "fetchedAt": "2026-12-25T08:21:39.674Z",
+      "fetchedFrom": "https://www.city.goto.nagasaki.jp/s001/010/010/010/100/20200421120408.html"
+    },
+    {
+      "filename": "20190316171035.html",
+      "sha256": "f49c53b3760973a9d1b9740f953878f0d072b8a7a87503186c38a97f9066d7a4",
+      "bytes": 20301,
+      "fetchedAt": "2026-12-25T08:21:40.311Z",
+      "fetchedFrom": "https://www.city.goto.nagasaki.jp/s001/010/010/010/010/20190316171035.html"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yanai-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:45.125Z",
+  "fiscalYear": "R8",
+  "body": "柳井市議会",
+  "seats": 16,
+  "asOf": "2026-01-09",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "柳井市民クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "友座泰",
+        "ジョンソン彩奈",
+        "中本英宏"
+      ],
+      "locator": {
+        "file": "41023.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "新政クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "坂ノ井徳",
+        "中川隆志"
+      ],
+      "locator": {
+        "file": "41023.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "政友クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "藤沢宏司",
+        "田中晴美"
+      ],
+      "locator": {
+        "file": "41023.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "政和会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "平井保彦",
+        "山本達也"
+      ],
+      "locator": {
+        "file": "41023.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "柳翔会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "岡龍一",
+        "斉郷孝"
+      ],
+      "locator": {
+        "file": "41023.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "柳進会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "山本澪馬",
+        "佐々木久美"
+      ],
+      "locator": {
+        "file": "41023.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "明日のかたち",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "平岡実千男"
+      ],
+      "locator": {
+        "file": "41023.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "三島好雄"
+      ],
+      "locator": {
+        "file": "41023.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "長友光子"
+      ],
+      "locator": {
+        "file": "41023.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１１号",
+    "billName": "令和８年度柳井市一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "可決",
+    "locator": {
+      "file": "41935.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "会派等の届出状況（令和8年1月9日現在）",
+  "resultTitle": "令和8年第1回定例会 議案整理簿"
+}

@@ -1,0 +1,178 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ashibetsu-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:16:31.952Z",
+  "fiscalYear": "R8",
+  "body": "芦別市議会",
+  "seats": 11,
+  "asOf": "2025-02-17",
+  "teisu": 11,
+  "factions": [
+    {
+      "name": "創政会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "林伸樹",
+        "田森良隆",
+        "大鎌光純"
+      ],
+      "locator": {
+        "file": "ashibetsu_kaihameibo_R7.2.17.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "新星クラブ",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "新村充",
+        "竹内真",
+        "石川洋一",
+        "藤田悠介"
+      ],
+      "locator": {
+        "file": "ashibetsu_kaihameibo_R7.2.17.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日本共産党（松井邦男）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "松井邦男"
+      ],
+      "locator": {
+        "file": "ashibetsu_kaihameibo_R7.2.17.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（若松市政）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "若松市政"
+      ],
+      "locator": {
+        "file": "ashibetsu_kaihameibo_R7.2.17.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "こうせい（清澤茂宏）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "清澤茂宏"
+      ],
+      "locator": {
+        "file": "ashibetsu_kaihameibo_R7.2.17.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "公明党（松尾達矢）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "松尾達矢"
+      ],
+      "locator": {
+        "file": "ashibetsu_kaihameibo_R7.2.17.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１３号",
+    "billName": "令和８年度芦別市一般会計予算",
+    "sessionLabel": "令和８年第３回芦別市議会（定例会）",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "ashibetsu_giketsukekka_R08_3.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "芦別市議会 会派名簿（令和7年2月17日現在）",
+  "resultTitle": "令和8年第3回芦別市議会（定例会）議決結果表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年第3回市議会定例会 賛否の公表",
+    "sourceFile": "ashibetsu_sanpi_R08_3.pdf",
+    "columns": [
+      {
+        "label": "新村充",
+        "faction": "新星クラブ",
+        "member": "新村充",
+        "stance": "賛成"
+      },
+      {
+        "label": "竹内真",
+        "faction": "新星クラブ",
+        "member": "竹内真",
+        "stance": "賛成"
+      },
+      {
+        "label": "石川洋一",
+        "faction": "新星クラブ",
+        "member": "石川洋一",
+        "stance": "賛成"
+      },
+      {
+        "label": "藤田悠介",
+        "faction": "新星クラブ",
+        "member": "藤田悠介",
+        "stance": "賛成"
+      },
+      {
+        "label": "大鎌光純",
+        "faction": "創政会",
+        "member": "大鎌光純",
+        "stance": "議長"
+      },
+      {
+        "label": "林伸樹",
+        "faction": "創政会",
+        "member": "林伸樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "田森良隆",
+        "faction": "創政会",
+        "member": "田森良隆",
+        "stance": "賛成"
+      },
+      {
+        "label": "松井邦男",
+        "faction": "日本共産党（松井邦男）",
+        "member": "松井邦男",
+        "stance": "反対"
+      },
+      {
+        "label": "若松市政",
+        "faction": "無所属（若松市政）",
+        "member": "若松市政",
+        "stance": "反対"
+      },
+      {
+        "label": "清澤茂宏",
+        "faction": "こうせい（清澤茂宏）",
+        "member": "清澤茂宏",
+        "stance": "賛成"
+      },
+      {
+        "label": "松尾達矢",
+        "faction": "公明党（松尾達矢）",
+        "member": "松尾達矢",
+        "stance": "賛成"
+      }
+    ]
+  }
+}
