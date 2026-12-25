@@ -1,0 +1,40 @@
+{
+  "sourceId": "hirakawa-shigikai-r8",
+  "files": [
+    {
+      "filename": "hirakawa_kaiha_syoukai.html",
+      "sha256": "d76a43d12c12382ac9ce53b3787179a9ead7797b5e6cc2a9c0f67b54936e0731",
+      "bytes": 15788,
+      "fetchedAt": "2026-12-25T08:16:29.120Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260109/20260108213307id_/https://www.city.hirakawa.lg.jp/jouhou/gikai/jouhou/kaiha_syoukai.html"
+    },
+    {
+      "filename": "hirakawa_0801_teirei_giketsukekka.pdf",
+      "sha256": "50237c14e71938e7dbd7d821a54c7a4077e6751c1261204884148356bfd00abf",
+      "bytes": 109985,
+      "fetchedAt": "2026-12-25T08:16:29.310Z",
+      "fetchedFrom": "https://www.city.hirakawa.lg.jp/jouhou/gikai/nittei/files/0801_teirei_giketsukekka.pdf"
+    },
+    {
+      "filename": "hirakawa_0801_teirei_kaigiroku_0323.pdf",
+      "sha256": "ca36b09f2a19e5bb0ba84032d7affc79d6dbc5f2614d4ab1bcad2d0ea0fa54b5",
+      "bytes": 609993,
+      "fetchedAt": "2026-12-25T08:16:29.424Z",
+      "fetchedFrom": "https://www.city.hirakawa.lg.jp/jouhou/gikai/nittei/files/0801_teirei_kaigiroku_0323.pdf"
+    },
+    {
+      "filename": "hirakawa_82_ikkatsu.pdf",
+      "sha256": "4c0e225ffa4b85426b37fcb3d20888f427465d3065f513e111c05c8356594ad6",
+      "bytes": 3330547,
+      "fetchedAt": "2026-12-25T08:16:29.743Z",
+      "fetchedFrom": "https://www.city.hirakawa.lg.jp/jouhou/gikai/tayori/files/82_ikkatsu.pdf"
+    },
+    {
+      "filename": "hirakawa_giintoha.html",
+      "sha256": "3d234878e461d55c18cb3d0735730e6ac47487da0b875a4895c35c9599dd975e",
+      "bytes": 15274,
+      "fetchedAt": "2026-12-25T08:16:30.472Z",
+      "fetchedFrom": "https://www.city.hirakawa.lg.jp/jouhou/gikai/about/giintoha.html"
+    }
+  ]
+}

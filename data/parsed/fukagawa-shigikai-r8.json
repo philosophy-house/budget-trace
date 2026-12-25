@@ -1,0 +1,96 @@
+{
+  "docType": "council-composition",
+  "sourceId": "fukagawa-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:16:31.600Z",
+  "fiscalYear": "R8",
+  "body": "深川市議会",
+  "seats": 14,
+  "asOf": "2023-12-06",
+  "factions": [
+    {
+      "name": "公政クラブ",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "鶴岡恵司",
+        "北村薫",
+        "近沢弘幸",
+        "有働正夫",
+        "村上誠"
+      ],
+      "locator": {
+        "file": "fukagawa_i1r7hk00000002z9.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "民主クラブ",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "田畑陽美",
+        "伊藤美恵子",
+        "大前昭代",
+        "新田旺"
+      ],
+      "locator": {
+        "file": "fukagawa_i1r7hk00000002z9.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "令和公明クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "宮澤孝司",
+        "松本雅祐",
+        "山本時雄"
+      ],
+      "locator": {
+        "file": "fukagawa_i1r7hk00000002z9.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "一人会派（佐々木一夫）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "佐々木一夫"
+      ],
+      "locator": {
+        "file": "fukagawa_i1r7hk00000002z9.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "一人会派（松原やす子）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "松原やす子"
+      ],
+      "locator": {
+        "file": "fukagawa_i1r7hk00000002z9.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第９号",
+    "billName": "令和８年度深川市一般会計予算",
+    "sessionLabel": "令和８年第１回深川市議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "fukagawa_h2o1uk00000003sv.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "議員名簿（令和5年12月6日現在・議決前の魚拓）",
+  "resultTitle": "令和８年第１回深川市議会定例会議決結果表"
+}

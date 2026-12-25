@@ -1,0 +1,99 @@
+{
+  "docType": "council-composition",
+  "sourceId": "takikawa-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:16:31.551Z",
+  "fiscalYear": "R8",
+  "body": "滝川市議会",
+  "seats": 16,
+  "asOf": "2024-11-01",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "新政会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "田村勇",
+        "山口清悦",
+        "安樂良幸",
+        "好川章",
+        "福井雅章"
+      ],
+      "locator": {
+        "file": "takikawa_2851.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "市民ネットワーク",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "関藤龍也",
+        "山本正信",
+        "荒木文一",
+        "藤田哲也",
+        "荻野仁史"
+      ],
+      "locator": {
+        "file": "takikawa_2851.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "会派清新",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "高橋江海子",
+        "木下八重子",
+        "柴田文男"
+      ],
+      "locator": {
+        "file": "takikawa_2851.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "三上裕久",
+        "堀重雄"
+      ],
+      "locator": {
+        "file": "takikawa_2851.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "日本共産党（寄谷猛男）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "寄谷猛男"
+      ],
+      "locator": {
+        "file": "takikawa_2851.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案 １",
+    "billName": "令和８年度滝川市一般会計予算",
+    "sessionLabel": "令和８年第１回滝川市議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "takikawa_19192.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "会派所属議員および会派無所属議員一覧（令和6年11月01日現在・議決前の魚拓）",
+  "resultTitle": "令和８年第１回滝川市議会定例会議決結果表"
+}
