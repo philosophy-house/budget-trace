@@ -1,0 +1,112 @@
+{
+  "docType": "council-composition",
+  "sourceId": "wakkanai-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:16:31.459Z",
+  "fiscalYear": "R8",
+  "body": "稚内市議会",
+  "seats": 18,
+  "asOf": "2025-07-01",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "市民クラブ",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "中村公博",
+        "田端かがり",
+        "川崎真哉",
+        "伊藤正志",
+        "吉田大輔"
+      ],
+      "locator": {
+        "file": "wakkanai_kaiha.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "自民政友会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "岡本雄輔",
+        "栃木潤子",
+        "森敬四郎",
+        "横澤輝樹"
+      ],
+      "locator": {
+        "file": "wakkanai_kaiha.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "鈴木茂行",
+        "鈴木利行",
+        "近藤文恵"
+      ],
+      "locator": {
+        "file": "wakkanai_kaiha.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "佐藤由加里",
+        "安藤秀明"
+      ],
+      "locator": {
+        "file": "wakkanai_kaiha.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "志政会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "千葉一幸",
+        "平尾護"
+      ],
+      "locator": {
+        "file": "wakkanai_kaiha.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "無所属",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "吉田孝史",
+        "相内玲子"
+      ],
+      "locator": {
+        "file": "wakkanai_kaiha.html",
+        "row": 6
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第10号",
+    "billName": "令和８年度稚内市一般会計予算",
+    "sessionLabel": "令和8年第2回稚内市議会（定例会）",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "原案可決",
+    "locator": {
+      "file": "wakkanai_20260317105523.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "会派構成（令和7年（2025年）7月1日現在・議決前の魚拓）",
+  "resultTitle": "令和8年第2回稚内市議会（定例会）議決結果表"
+}

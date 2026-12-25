@@ -1,0 +1,33 @@
+{
+  "sourceId": "ashibetsu-shigikai-r8",
+  "files": [
+    {
+      "filename": "ashibetsu_kaihameibo_R7.2.17.pdf",
+      "sha256": "87e0fa958aa39050da985112b694a86910da1bff584de23af669ec1935c58944",
+      "bytes": 27507,
+      "fetchedAt": "2026-12-25T08:16:29.125Z",
+      "fetchedFrom": "https://www.city.ashibetsu.hokkaido.jp/fs/2/7/1/9/4/4/_/_____R7.2.17___.pdf"
+    },
+    {
+      "filename": "ashibetsu_giketsukekka_R08_3.pdf",
+      "sha256": "2047261173de0f8d83c820ba2023a1920b4bb0c669c67d04a8f7c29c4edd0277",
+      "bytes": 90755,
+      "fetchedAt": "2026-12-25T08:16:29.336Z",
+      "fetchedFrom": "https://www.city.ashibetsu.hokkaido.jp/fs/3/3/1/1/3/6/_/______R08_3____.pdf"
+    },
+    {
+      "filename": "ashibetsu_sanpi_R08_3.pdf",
+      "sha256": "49f66fe1ab4b6230f5e31cd936363c0e7b9d367c93492663ca04debe79377afd",
+      "bytes": 106287,
+      "fetchedAt": "2026-12-25T08:16:29.461Z",
+      "fetchedFrom": "https://www.city.ashibetsu.hokkaido.jp/fs/3/3/1/1/3/5/_/______R08_3___________.pdf"
+    },
+    {
+      "filename": "ashibetsu_4943.html",
+      "sha256": "d6badf3817cdc6fa51960ee672ac8fca0fc44183322c11c01b3beebe4b21a0eb",
+      "bytes": 40096,
+      "fetchedAt": "2026-12-25T08:16:29.569Z",
+      "fetchedFrom": "https://www.city.ashibetsu.hokkaido.jp/docs/4943.html"
+    }
+  ]
+}
