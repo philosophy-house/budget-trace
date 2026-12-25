@@ -1,0 +1,54 @@
+{
+  "sourceId": "minamata-shigikai-r8",
+  "files": [
+    {
+      "filename": "kiji003739_index.html",
+      "sha256": "8aafb5964c31f5a1491a95bcd39118300aba56e0d2a5ae0c164e4f306c0ac1c2",
+      "bytes": 33599,
+      "fetchedAt": "2026-12-25T08:14:50.355Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260306/20260306041739id_/https://www.city.minamata.lg.jp/gikai/kiji003739/index.html"
+    },
+    {
+      "filename": "kiji0034575_index.html",
+      "sha256": "3d4fb4e1b2f2bc8d7db110b3e6403165428480b3348e2099d4a2b1d41310505b",
+      "bytes": 35432,
+      "fetchedAt": "2026-12-25T08:14:50.431Z",
+      "fetchedFrom": "https://www.city.minamata.lg.jp/gikai/kiji0034575/index.html"
+    },
+    {
+      "filename": "GetText3_R080319A_2.html",
+      "sha256": "59b998b456beff64118cdd80ec50c8ebdc45718643bc305d087d32a54a783286",
+      "bytes": 6109,
+      "fetchedAt": "2026-12-25T08:14:50.551Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/minamata/cgi-bin3/GetText3.exe?wkk8a6vzsepjknofr4/R080319A/2/10/1//0/0"
+    },
+    {
+      "filename": "GetText3_R080319A_35252.html",
+      "sha256": "89410ac15b271ffae43f42925477a4d9cd7037ded29d321fce864b02a28338d3",
+      "bytes": 896,
+      "fetchedAt": "2026-12-25T08:14:50.638Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/minamata/cgi-bin3/GetText3.exe?wkk8a6vzsepjknofr4/R080319A/35252/10/1//0/0"
+    },
+    {
+      "filename": "GetText3_R080319A_35646.html",
+      "sha256": "6ba1e7a55c1f40e889b45b78faaf99a1eeef37d4706bfc996bd0327ad3e5fd50",
+      "bytes": 663,
+      "fetchedAt": "2026-12-25T08:14:50.719Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/minamata/cgi-bin3/GetText3.exe?wkk8a6vzsepjknofr4/R080319A/35646/10/1//0/0"
+    },
+    {
+      "filename": "3_4674_up_8e3qwzhj.pdf",
+      "sha256": "cf08ad65476a4511b48b0f7435443d9b45e538ab447ed4bc994e9bc9cfb024c2",
+      "bytes": 89168,
+      "fetchedAt": "2026-12-25T08:14:50.785Z",
+      "fetchedFrom": "https://www.city.minamata.lg.jp/gikai/kiji0034674/3_4674_up_8e3qwzhj.pdf"
+    },
+    {
+      "filename": "kiji003740_index.html",
+      "sha256": "bc67c0031367146e0bd50a7aec5c4d6193fb6b85bf273f5adbcd92d88a92246d",
+      "bytes": 30412,
+      "fetchedAt": "2026-12-25T08:14:50.894Z",
+      "fetchedFrom": "https://www.city.minamata.lg.jp/gikai/kiji003740/index.html"
+    }
+  ]
+}

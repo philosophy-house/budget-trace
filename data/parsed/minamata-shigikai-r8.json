@@ -1,0 +1,142 @@
+{
+  "docType": "council-composition",
+  "sourceId": "minamata-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:14:52.875Z",
+  "fiscalYear": "R8",
+  "body": "水俣市議会",
+  "seats": 16,
+  "asOf": "2025-07-16",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "真志会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "小路貴紀",
+        "杉本康宏",
+        "木戸理江",
+        "桑原一知",
+        "真野頼隆"
+      ],
+      "locator": {
+        "file": "kiji003739_index.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "自民新未来",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "田口憲雄",
+        "森川武治"
+      ],
+      "locator": {
+        "file": "kiji003739_index.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "Ｉ❜ｓ水俣",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "藤本壽子",
+        "杉迫一樹"
+      ],
+      "locator": {
+        "file": "kiji003739_index.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "髙岡朱美",
+        "平岡朱"
+      ],
+      "locator": {
+        "file": "kiji003739_index.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "光政会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "松本和幸"
+      ],
+      "locator": {
+        "file": "kiji003739_index.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "牧下恭之"
+      ],
+      "locator": {
+        "file": "kiji003739_index.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "こども未来会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "吉野誠"
+      ],
+      "locator": {
+        "file": "kiji003739_index.html",
+        "row": 7
+      }
+    },
+    {
+      "name": "参政会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "肥山美緒"
+      ],
+      "locator": {
+        "file": "kiji003739_index.html",
+        "row": 8
+      }
+    },
+    {
+      "name": "ネクストすまいる",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "岩村龍男"
+      ],
+      "locator": {
+        "file": "kiji003739_index.html",
+        "row": 9
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議第９号",
+    "billName": "令和８年度一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "kiji0034575_index.html"
+    }
+  },
+  "rosterTitle": "会派構成（令和7年7月16日現在）",
+  "resultTitle": "令和８年議会だより 第106号（令和８年３月定例会）の見出し"
+}
