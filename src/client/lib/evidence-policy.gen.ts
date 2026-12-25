@@ -49081,6 +49081,384 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "本サイトに掲載の文章、画像などの著作権は、湯沢市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
     "target": "page"
   },
+  "/sources/kamaishi-shigikai-r8/file_202649494522_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+    "license": "著作権法上認められた場合を除き、当サイトの記事、写真、表、図面、グラフなど、内容の全部又は一部を、釜石市に無断で利用することはできません。",
+    "target": "page"
+  },
+  "/sources/kamaishi-shigikai-r8/docs_2026052600034.html": {
+    "mode": "origin",
+    "href": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+    "license": "著作権法上認められた場合を除き、当サイトの記事、写真、表、図面、グラフなど、内容の全部又は一部を、釜石市に無断で利用することはできません。",
+    "target": "page"
+  },
+  "/sources/kamaishi-shigikai-r8/docs_2025051500024.html": {
+    "mode": "origin",
+    "href": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+    "license": "著作権法上認められた場合を除き、当サイトの記事、写真、表、図面、グラフなど、内容の全部又は一部を、釜石市に無断で利用することはできません。",
+    "target": "page"
+  },
+  "/sources/kamaishi-shigikai-r8/docs_2026052600010.html": {
+    "mode": "origin",
+    "href": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+    "license": "著作権法上認められた場合を除き、当サイトの記事、写真、表、図面、グラフなど、内容の全部又は一部を、釜石市に無断で利用することはできません。",
+    "target": "page"
+  },
+  "/sources/kamaishi-shigikai-r8/file_20263135183121_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+    "license": "著作権法上認められた場合を除き、当サイトの記事、写真、表、図面、グラフなど、内容の全部又は一部を、釜石市に無断で利用することはできません。",
+    "target": "page"
+  },
+  "/sources/ninohe-shigikai-r8/080212kaiha.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/gikai/pdf/080212kaiha.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-shigikai-r8/info_17_warp20260406.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260415/20260406012741id_/https://www.city.ninohe.lg.jp/info/17",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-shigikai-r8/2025_seimukatudouhi.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/gikai/pdf/seimu/2025_seimukatudouhi.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-shigikai-r8/2026_3giketukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/gikai/pdf/2026_3giketukekka.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/tono-shigikai-r8/kaiha_78282_wb20260207.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260207125825id_/https://www.city.tono.iwate.jp/index.cfm/49,78282,266,557,html",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-shigikai-r8/20260527-094755.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.lg.jp/material/files/group/36/20260527-094755.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-shigikai-r8/20260708-140259.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.lg.jp/material/files/group/36/20260708-140259.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-shigikai-r8/956.html": {
+    "mode": "origin",
+    "href": "https://www.city.tono.lg.jp/shisei/gikai/3/2/9/956.html",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "page"
+  },
+  "/sources/ofunato-shigikai-r8/contents-33578_wb20251221.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20251221024523id_/https://www.city.ofunato.iwate.jp/archive/contents-33578",
+    "license": "本サイトに掲載の文章、画像などの著作権は、大船渡市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
+    "target": "file"
+  },
+  "/sources/ofunato-shigikai-r8/contents-33578.html": {
+    "mode": "origin",
+    "href": "https://www.city.ofunato.iwate.jp/archive/contents-33578",
+    "license": "本サイトに掲載の文章、画像などの著作権は、大船渡市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
+    "target": "file"
+  },
+  "/sources/ofunato-shigikai-r8/令和8年大船渡市議会第1回定例会議案賛否一覧表.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000005955_00/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%A4%A7%E8%88%B9%E6%B8%A1%E5%B8%82%E8%AD%B0%E4%BC%9A%E7%AC%AC1%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E8%AD%B0%E6%A1%88%E8%B3%9B%E5%90%A6%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+    "license": "本サイトに掲載の文章、画像などの著作権は、大船渡市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
+    "target": "file"
+  },
+  "/sources/ofunato-shigikai-r8/p20260217143949.html": {
+    "mode": "origin",
+    "href": "https://www.city.ofunato.iwate.jp/archive/p20260217143949",
+    "license": "本サイトに掲載の文章、画像などの著作権は、大船渡市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
+    "target": "file"
+  },
+  "/sources/ofunato-shigikai-r8/contents-14710.html": {
+    "mode": "origin",
+    "href": "https://www.city.ofunato.iwate.jp/archive/contents-14710",
+    "license": "本サイトに掲載の文章、画像などの著作権は、大船渡市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
+    "target": "file"
+  },
+  "/sources/ofunato-shigikai-r8/議長・副議長、常任委員会等名簿.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002927_00/%E8%AD%B0%E9%95%B7%E3%83%BB%E5%89%AF%E8%AD%B0%E9%95%B7%E3%80%81%E5%B8%B8%E4%BB%BB%E5%A7%94%E5%93%A1%E4%BC%9A%E7%AD%89%E5%90%8D%E7%B0%BF.pdf",
+    "license": "本サイトに掲載の文章、画像などの著作権は、大船渡市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
+    "target": "file"
+  },
+  "/sources/kuji-shigikai-r8/kaiha_index_warp20260406.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260415/20260406014648id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/index.html",
+    "license": "「久慈市ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、「久慈市ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kuji-shigikai-r8/kaiha_index_warp20260108.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260108/20260108025305id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/index.html",
+    "license": "「久慈市ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、「久慈市ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kuji-shigikai-r8/sannpi08.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kuji.lg.jp/material/files/group/51/sannpi08.pdf",
+    "license": "「久慈市ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、「久慈市ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/kuji-shigikai-r8/kekka01.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kuji.lg.jp/material/files/group/51/kekka01.pdf",
+    "license": "「久慈市ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、「久慈市ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/kuji-shigikai-r8/kaiha_5_warp20260406.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260415/20260406045518id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/5/index.html",
+    "license": "「久慈市ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、「久慈市ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kuji-shigikai-r8/kaiha_1_warp20260406.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260415/20260406045517id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/1/index.html",
+    "license": "「久慈市ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、「久慈市ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kuji-shigikai-r8/kaiha_4_warp20260406.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260415/20260406045520id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/4/index.html",
+    "license": "「久慈市ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、「久慈市ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kuji-shigikai-r8/kaiha_6_warp20260406.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260415/20260406045521id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/6/index.html",
+    "license": "「久慈市ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、「久慈市ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kuji-shigikai-r8/kaiha_3_warp20260406.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260415/20260406045522id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/3/index.html",
+    "license": "「久慈市ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、「久慈市ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/tamura-shigikai-r8/令和７年度政務活動費収支報告一覧.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tamura.lg.jp/soshiki/27/assets/%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E6%94%BF%E5%8B%99%E6%B4%BB%E5%8B%95%E8%B2%BB%E5%8F%8E%E6%94%AF%E5%A0%B1%E5%91%8A%E4%B8%80%E8%A6%A7.pdf",
+    "license": "田村市ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として田村市に帰属します。また、一部の画像等の著作権は、田村市以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/tamura-shigikai-r8/審議結果260310.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tamura.lg.jp/soshiki/27/assets/%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C260310.pdf",
+    "license": "田村市ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として田村市に帰属します。また、一部の画像等の著作権は、田村市以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/tamura-shigikai-r8/gikai-gaiyou.html": {
+    "mode": "origin",
+    "href": "https://www.city.tamura.lg.jp/site/gikai/gikai-gaiyou.html",
+    "license": "田村市ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として田村市に帰属します。また、一部の画像等の著作権は、田村市以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/shiroishi-shigikai-r8/507.html": {
+    "mode": "origin",
+    "href": "https://www.city.shiroishi.miyagi.jp/site/gikai/507.html",
+    "license": "白石市のホームページに掲載している個々の情報（文章、画像、イラストなど）に関する諸権利は、原則として白石市に帰属します。本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。また、本ホームページの内容の全部または一部について、無断で改変することもできません。",
+    "target": "page"
+  },
+  "/sources/shiroishi-shigikai-r8/28994.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/28994.pdf",
+    "license": "白石市のホームページに掲載している個々の情報（文章、画像、イラストなど）に関する諸権利は、原則として白石市に帰属します。本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。また、本ホームページの内容の全部または一部について、無断で改変することもできません。",
+    "target": "file"
+  },
+  "/sources/shiroishi-shigikai-r8/c207RG00000020.html": {
+    "mode": "origin",
+    "href": "https://www.city.shiroishi.miyagi.jp/reiki/reiki_honbun/c207RG00000020.html",
+    "license": "白石市のホームページに掲載している個々の情報（文章、画像、イラストなど）に関する諸権利は、原則として白石市に帰属します。本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。また、本ホームページの内容の全部または一部について、無断で改変することもできません。",
+    "target": "page"
+  },
+  "/sources/kakuda-shigikai-r8/90.html": {
+    "mode": "origin",
+    "href": "https://www.city.kakuda.lg.jp/soshiki/19/17069.html",
+    "license": "「角田市ホームページ」(city.kakuda.lg.jp)から発信するコンテンツの著作権は角田市に帰属します。",
+    "target": "page"
+  },
+  "/sources/kakuda-shigikai-r8/17069_90344_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kakuda.lg.jp/soshiki/19/17069.html",
+    "license": "「角田市ホームページ」(city.kakuda.lg.jp)から発信するコンテンツの著作権は角田市に帰属します。",
+    "target": "page"
+  },
+  "/sources/kaminoyama-shigikai-r8/kaihabetu.html": {
+    "mode": "origin",
+    "href": "https://www.city.kaminoyama.yamagata.jp/site/gikai/kaihabetu.html",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として上山市に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "page"
+  },
+  "/sources/kaminoyama-shigikai-r8/dbsr_Id394.html": {
+    "mode": "origin",
+    "href": "https://www.city.kaminoyama.yamagata.dbsr.jp/631442?Template=document&Id=394",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として上山市に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/kaminoyama-shigikai-r8/dbsr_Id393.html": {
+    "mode": "origin",
+    "href": "https://www.city.kaminoyama.yamagata.dbsr.jp/631442?Template=document&Id=393",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として上山市に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/kaminoyama-shigikai-r8/yakuwari.html": {
+    "mode": "origin",
+    "href": "https://www.city.kaminoyama.yamagata.jp/site/gikai/yakuwari.html",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として上山市に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "page"
+  },
+  "/sources/nanyo-shigikai-r8/meibo_123_wb20250421.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20250421101640id_/http://www.city.nanyo.yamagata.jp/meibo/123",
+    "license": "南陽市ホームページに掲載している文書、画像などのファイルやその内容(以下「内容等」という)については、原則として南陽市に帰属します。ただし、一部の内容等の著作権は、原著作者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当市ホームページに掲載されている内容等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメールなどでご相談ください。",
+    "target": "file"
+  },
+  "/sources/nanyo-shigikai-r8/meibo_123.html": {
+    "mode": "origin",
+    "href": "http://www.city.nanyo.yamagata.jp/meibo/123",
+    "license": "南陽市ホームページに掲載している文書、画像などのファイルやその内容(以下「内容等」という)については、原則として南陽市に帰属します。ただし、一部の内容等の著作権は、原著作者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当市ホームページに掲載されている内容等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメールなどでご相談ください。",
+    "target": "file"
+  },
+  "/sources/nanyo-shigikai-r8/teireigaiyo_6395.html": {
+    "mode": "origin",
+    "href": "http://www.city.nanyo.yamagata.jp/teireigaiyo/6395",
+    "license": "南陽市ホームページに掲載している文書、画像などのファイルやその内容(以下「内容等」という)については、原則として南陽市に帰属します。ただし、一部の内容等の著作権は、原著作者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当市ホームページに掲載されている内容等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメールなどでご相談ください。",
+    "target": "file"
+  },
+  "/sources/hachimantai-shigikai-r8/27031.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.hachimantai.lg.jp/site/gikaidayori/30706.html",
+    "license": "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hachimantai-shigikai-r8/26586.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.hachimantai.lg.jp/site/gikaidayori/30706.html",
+    "license": "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hachimantai-shigikai-r8/r080317.html": {
+    "mode": "origin",
+    "href": "https://www.city.hachimantai.lg.jp/site/gikaidayori/30706.html",
+    "license": "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hachimantai-shigikai-r8/1023.html": {
+    "mode": "origin",
+    "href": "https://www.city.hachimantai.lg.jp/site/gikaidayori/30706.html",
+    "license": "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/rikuzentakata-shigikai-r8/6028.html": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/3/6028.html",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "page"
+  },
+  "/sources/rikuzentakata-shigikai-r8/136_10-11.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/material/files/group/57/136_10-11.pdf",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "file"
+  },
+  "/sources/rikuzentakata-shigikai-r8/137_16-17.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/material/files/group/57/137_16-17.pdf",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "file"
+  },
+  "/sources/rikuzentakata-shigikai-r8/136_8-9.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/material/files/group/57/136_8-9.pdf",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "file"
+  },
+  "/sources/rikuzentakata-shigikai-r8/9444.html": {
+    "mode": "origin",
+    "href": "https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/4/R801190/9444.html",
+    "license": "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    "target": "page"
+  },
+  "/sources/kazuno-shigikai-r8/7534.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260416/20260407073826id_/https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/3/2/7534.html",
+    "license": "鹿角市ホームページに掲載されている記事、図表、写真等は著作権の対象となっています。また、ホームページ全体も編集著作権の対象となっており、これらは鹿角市に帰属します。これらの情報について、著作権法上認められている場合を除き、無断で複製、転用等することはできません。また、本ホームページの内容の全部または一部について無断で改変することもできません。鹿角市ホームページの内容を転載・掲載する場合は,どのような形式・媒体を利用する場合で鹿角市へ届け出をお願いします。",
+    "target": "page"
+  },
+  "/sources/kazuno-shigikai-r8/0803sanpi.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kazuno.lg.jp/material/files/group/18/0803sanpi.pdf",
+    "license": "鹿角市ホームページに掲載されている記事、図表、写真等は著作権の対象となっています。また、ホームページ全体も編集著作権の対象となっており、これらは鹿角市に帰属します。これらの情報について、著作権法上認められている場合を除き、無断で複製、転用等することはできません。また、本ホームページの内容の全部または一部について無断で改変することもできません。鹿角市ホームページの内容を転載・掲載する場合は,どのような形式・媒体を利用する場合で鹿角市へ届け出をお願いします。",
+    "target": "file"
+  },
+  "/sources/kazuno-shigikai-r8/0803giketukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kazuno.lg.jp/material/files/group/18/0803giketukekka.pdf",
+    "license": "鹿角市ホームページに掲載されている記事、図表、写真等は著作権の対象となっています。また、ホームページ全体も編集著作権の対象となっており、これらは鹿角市に帰属します。これらの情報について、著作権法上認められている場合を除き、無断で複製、転用等することはできません。また、本ホームページの内容の全部または一部について無断で改変することもできません。鹿角市ホームページの内容を転載・掲載する場合は,どのような形式・媒体を利用する場合で鹿角市へ届け出をお願いします。",
+    "target": "file"
+  },
+  "/sources/kazuno-shigikai-r8/3076.html": {
+    "mode": "origin",
+    "href": "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/5/3076.html",
+    "license": "鹿角市ホームページに掲載されている記事、図表、写真等は著作権の対象となっています。また、ホームページ全体も編集著作権の対象となっており、これらは鹿角市に帰属します。これらの情報について、著作権法上認められている場合を除き、無断で複製、転用等することはできません。また、本ホームページの内容の全部または一部について無断で改変することもできません。鹿角市ホームページの内容を転載・掲載する場合は,どのような形式・媒体を利用する場合で鹿角市へ届け出をお願いします。",
+    "target": "page"
+  },
+  "/sources/oga-shigikai-r8/kaihabetugiinnmeibo_r7_3_10.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260418/20260407033915id_/https://www.city.oga.akita.jp/material/files/group/16/kaihabetugiinnmeibo_r7_3_10.pdf",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/oga-shigikai-r8/1843.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260418/20260407033915id_/https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/1843.html",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/oga-shigikai-r8/202603teireikaigiketukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.oga.akita.jp/material/files/group/16/202603teireikaigiketukekka.pdf",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/oga-shigikai-r8/r8_3gatuteireikai5.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.oga.akita.jp/material/files/group/16/r8_3gatuteireikai5.pdf",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/oga-shigikai-r8/1846.html": {
+    "mode": "origin",
+    "href": "https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/1846.html",
+    "license": "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/semboku-shigikai-r8/20260227_kaiha.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.semboku.akita.jp/government/assembly/documents/20260227_kaiha.pdf",
+    "license": "「仙北市ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「仙北市ウェブサイト」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/semboku-shigikai-r8/kekka260317.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+    "license": "「仙北市ウェブサイト」に掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、「仙北市ウェブサイト」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
   "/sources/ebetsu-shigikai-r8/8025_20260123072452.html": {
     "mode": "archive",
     "href": "https://web.archive.org/web/20260123072452id_/https://www.city.ebetsu.hokkaido.jp/site/gikai/8025.html",

@@ -1,0 +1,86 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nanyo-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:12:35.419Z",
+  "fiscalYear": "R8",
+  "body": "南陽市議会",
+  "seats": 16,
+  "asOf": "2024-04-04",
+  "factions": [
+    {
+      "name": "保守公明クラブ",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "山口裕昭",
+        "伊藤英司",
+        "大友太朗",
+        "佐藤和広",
+        "中村孝律",
+        "外山弘樹",
+        "佐藤信行"
+      ],
+      "locator": {
+        "file": "meibo_123_wb20250421.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "六合会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "須藤清市",
+        "茂出木純也",
+        "髙岡遼多"
+      ],
+      "locator": {
+        "file": "meibo_123_wb20250421.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "真政会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "板垣致江子",
+        "高橋一郎"
+      ],
+      "locator": {
+        "file": "meibo_123_wb20250421.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "会派に属さない議員",
+      "seats": 4,
+      "isIndependent": true,
+      "members": [
+        "小松武美",
+        "濱田藤兵衛",
+        "島津善衞門",
+        "遠藤榮吉"
+      ],
+      "locator": {
+        "file": "meibo_123_wb20250421.html",
+        "row": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議第６号",
+    "billName": "令和８年度南陽市一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案どおり可決",
+    "locator": {
+      "file": "teireigaiyo_6395.html"
+    }
+  },
+  "rosterTitle": "議会会派選出議員及び委員（令和６年４月４日変更・Internet Archive 2025-04-21 捕捉）",
+  "resultTitle": "令和８年３月定例会（議案内容・議決結果）"
+}

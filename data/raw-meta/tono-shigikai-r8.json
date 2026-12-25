@@ -1,0 +1,36 @@
+{
+  "sourceId": "tono-shigikai-r8",
+  "files": [
+    {
+      "filename": "kaiha_78282_wb20260207.html",
+      "sha256": "813cf004f606fd34487578e575493c7a3b6201c086c65a4117e1c2d00963d9da",
+      "bytes": 35540,
+      "fetchedAt": "2026-12-25T08:26:22.174Z",
+      "fetchedFrom": "https://web.archive.org/web/20260207125825id_/https://www.city.tono.iwate.jp/index.cfm/49,78282,266,557,html",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "20260527-094755.pdf",
+      "sha256": "c8922a439d5c4cc417a1eb51004b8633ee7b94d2cbf89eab68aecd7216b8e730",
+      "bytes": 93347,
+      "fetchedAt": "2026-12-25T08:26:23.742Z",
+      "fetchedFrom": "https://www.city.tono.lg.jp/material/files/group/36/20260527-094755.pdf"
+    },
+    {
+      "filename": "20260708-140259.pdf",
+      "sha256": "3ad3c3a732e826b8a4eb92f6e81c70751058c5b89dfec45a02251d0a44811c53",
+      "bytes": 248292,
+      "fetchedAt": "2026-12-25T08:26:24.851Z",
+      "fetchedFrom": "https://www.city.tono.lg.jp/material/files/group/36/20260708-140259.pdf"
+    },
+    {
+      "filename": "956.html",
+      "sha256": "b9f6fbad7f8ef824ac0d55026bab602b7da928ad35cfee14b183cf86c1f12027",
+      "bytes": 74570,
+      "fetchedAt": "2026-12-25T08:26:25.951Z",
+      "fetchedFrom": "https://www.city.tono.lg.jp/shisei/gikai/3/2/9/956.html"
+    }
+  ]
+}

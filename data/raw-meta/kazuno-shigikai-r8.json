@@ -1,0 +1,33 @@
+{
+  "sourceId": "kazuno-shigikai-r8",
+  "files": [
+    {
+      "filename": "7534.html",
+      "sha256": "88b3f090ee3a7711d72634017cd680b0a242c9c8a148e343561222baca5dc8c4",
+      "bytes": 51143,
+      "fetchedAt": "2026-12-25T08:11:52.424Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260416/20260407073826id_/https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/3/2/7534.html"
+    },
+    {
+      "filename": "0803sanpi.pdf",
+      "sha256": "f5ad659e5c6c156bbdd39fd9d42fc9890a8b39925c6c18eae2509f1ba148d281",
+      "bytes": 23418,
+      "fetchedAt": "2026-12-25T08:11:53.178Z",
+      "fetchedFrom": "https://www.city.kazuno.lg.jp/material/files/group/18/0803sanpi.pdf"
+    },
+    {
+      "filename": "0803giketukekka.pdf",
+      "sha256": "44fe6bc6146a3b74b287d45ed85a9ca08f29c5574598396003f1000c4847a60f",
+      "bytes": 81946,
+      "fetchedAt": "2026-12-25T08:11:53.672Z",
+      "fetchedFrom": "https://www.city.kazuno.lg.jp/material/files/group/18/0803giketukekka.pdf"
+    },
+    {
+      "filename": "3076.html",
+      "sha256": "e361b2a4a1f602d33854fac045bdb19d318893e8e08c616a7f85f9b2061096ee",
+      "bytes": 51011,
+      "fetchedAt": "2026-12-25T08:11:54.175Z",
+      "fetchedFrom": "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/5/3076.html"
+    }
+  ]
+}

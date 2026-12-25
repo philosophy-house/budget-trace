@@ -1,0 +1,33 @@
+{
+  "sourceId": "hachimantai-shigikai-r8",
+  "files": [
+    {
+      "filename": "27031.pdf",
+      "sha256": "4705004b6a4520168ee30cb8bf604628e46de49d38cb1b4a962fdb566049bc67",
+      "bytes": 922731,
+      "fetchedAt": "2026-12-25T08:11:51.349Z",
+      "fetchedFrom": "https://www.city.hachimantai.lg.jp/uploaded/attachment/27031.pdf"
+    },
+    {
+      "filename": "26586.pdf",
+      "sha256": "4add03c53363c705f6cde3a84191087e3e1b58acda4fcbf6f254f8dd6b990bc8",
+      "bytes": 137509,
+      "fetchedAt": "2026-12-25T08:11:52.166Z",
+      "fetchedFrom": "https://www.city.hachimantai.lg.jp/uploaded/attachment/26586.pdf"
+    },
+    {
+      "filename": "r080317.html",
+      "sha256": "302914546e0db611bdd1fbc460de9caebb5c2938b0ac91279905cc3d85ad1506",
+      "bytes": 34787,
+      "fetchedAt": "2026-12-25T08:11:52.594Z",
+      "fetchedFrom": "https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/r08/r080317.html"
+    },
+    {
+      "filename": "1023.html",
+      "sha256": "3cbf9365087f475c77acfccb8ae34971e776a3c4aefae08006eae0b6d3cc6dd1",
+      "bytes": 36083,
+      "fetchedAt": "2026-12-25T08:11:53.025Z",
+      "fetchedFrom": "https://www.city.hachimantai.lg.jp/site/gikai/1023.html"
+    }
+  ]
+}
