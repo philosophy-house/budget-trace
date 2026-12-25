@@ -33291,8 +33291,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "body": "本巣市議会",
       "seats": 16,
       "teisu": 16,
-      "asOf": "2026-03-01",
-      "asOfLabel": "2026年3月1日",
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
       "factions": [
         {
           "name": "本巣自由の会",
