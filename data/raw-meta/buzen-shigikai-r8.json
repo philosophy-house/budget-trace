@@ -1,0 +1,33 @@
+{
+  "sourceId": "buzen-shigikai-r8",
+  "files": [
+    {
+      "filename": "r8_3kaiha.pdf",
+      "sha256": "ac5da12f8d9c6d4f9bd78191decfb1675931956014bf822499d1d3a5f2c8d65c",
+      "bytes": 54427,
+      "fetchedAt": "2026-12-25T08:21:48.079Z",
+      "fetchedFrom": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r8_3kaiha.pdf"
+    },
+    {
+      "filename": "r8-3kekka.pdf",
+      "sha256": "71fed437df96b4d6e93963be2eb5793ee3a9bfeb1839b504559ff5e0e5693e3f",
+      "bytes": 157150,
+      "fetchedAt": "2026-12-25T08:21:48.943Z",
+      "fetchedFrom": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r8-3kekka.pdf"
+    },
+    {
+      "filename": "r7-12seihuku.pdf",
+      "sha256": "223ea4aaba6a87c3d6dc1668075090558fb68caeca0dfaa282d02aa974e3da75",
+      "bytes": 44147,
+      "fetchedAt": "2026-12-25T08:21:49.565Z",
+      "fetchedFrom": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r7-12seihuku.pdf"
+    },
+    {
+      "filename": "r8-3iinnkai.pdf",
+      "sha256": "a2062182756fa2052577263426acce8000d9d5bc974df9290e3b6426d0edb9e0",
+      "bytes": 82290,
+      "fetchedAt": "2026-12-25T08:21:50.216Z",
+      "fetchedFrom": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r8-3iinnkai.pdf"
+    }
+  ]
+}

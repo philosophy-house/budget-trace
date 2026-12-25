@@ -1,0 +1,85 @@
+{
+  "docType": "council-composition",
+  "sourceId": "taketa-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:22:21.112Z",
+  "fiscalYear": "R8",
+  "body": "竹田市議会",
+  "seats": 14,
+  "asOf": "2025-06-01",
+  "factions": [
+    {
+      "name": "忠恕ユニット",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "阿南智博",
+        "阿部雅彦",
+        "佐藤市蔵"
+      ],
+      "locator": {
+        "file": "gikaidayoririnnjigouR7.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "創生会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "後藤建一",
+        "賀籠六めぐみ",
+        "佐藤美樹"
+      ],
+      "locator": {
+        "file": "gikaidayoririnnjigouR7.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "前進の会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "工藤忠孝",
+        "熊野忠政",
+        "池見傑",
+        "中村光三",
+        "本郷敦子"
+      ],
+      "locator": {
+        "file": "gikaidayoririnnjigouR7.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "会派に属さない議員",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "副田富雄",
+        "上島貞子",
+        "山村英治"
+      ],
+      "locator": {
+        "file": "gikaidayoririnnjigouR7.pdf",
+        "page": 6
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１４号",
+    "billName": "令和８年度竹田市一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "可決",
+    "locator": {
+      "file": "R8dai1kaigiketukekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "たけた市議会だより臨時号（令和7年6月1日）所属会派一覧",
+  "resultTitle": "令和８年第１回定例会 議決結果一覧表"
+}

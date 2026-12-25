@@ -1,0 +1,33 @@
+{
+  "sourceId": "hitoyoshi-shigikai-r8",
+  "files": [
+    {
+      "filename": "hitoyoshi_kaihabetsu_meibo_r70617.pdf",
+      "sha256": "ea960c94f8faee6679f682b150bbd7378f9a22741b8471232c65dd277b68393e",
+      "bytes": 52060,
+      "fetchedAt": "2026-12-25T08:14:48.024Z",
+      "fetchedFrom": "https://www.city.hitoyoshi.lg.jp/resource.php?e=7a1e04899b5cea3ce6ffb53e0bb9668be8027136f89b9ae034f5db58cd6c2e41f862ab29f6059cbf36c6725e3799cdcd"
+    },
+    {
+      "filename": "21259.html",
+      "sha256": "8ef73f6183da5f3aab85e367edab6e54b4d77d3aceb5dcad678162db67c31759",
+      "bytes": 32501,
+      "fetchedAt": "2026-12-25T08:14:48.494Z",
+      "fetchedFrom": "https://web.archive.org/web/20251205015752id_/https://www.city.hitoyoshi.lg.jp/shisei/gikaijyoho/giin_shokai/21259"
+    },
+    {
+      "filename": "hitoyoshi_giketsu_r8_3.pdf",
+      "sha256": "0cb8b62667b8fcf8728eaeacb6bfa2e08d12a068e178bbbdc92a1e4f7397deea",
+      "bytes": 196120,
+      "fetchedAt": "2026-12-25T08:14:48.619Z",
+      "fetchedFrom": "https://www.city.hitoyoshi.lg.jp/resource.php?e=e62cf2c3f51c7dfb4cc643ed44326e022865ca37b7ab10162f5fc15919d06af858cc1ad0702842f1a330e1ac00e627e8"
+    },
+    {
+      "filename": "hitoyoshi_gikaidayori_128.pdf",
+      "sha256": "2938e2605c293edd78a69fc6972f8d418e397d81f1f2830ae5b99f208434331a",
+      "bytes": 8400506,
+      "fetchedAt": "2026-12-25T08:14:48.886Z",
+      "fetchedFrom": "https://www.city.hitoyoshi.lg.jp/resource.php?e=eea7cd44d5352ef8524e7d0e28a22bdf75b08efbd7abba1251fc01050ec6f177e6b574035957da9161632a3fdcec5b02"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "sourceId": "shimanto-shigikai-r8",
+  "files": [
+    {
+      "filename": "2025-093.pdf",
+      "sha256": "4b1ed666e773e637117f1d79e861b080fa1f3b1b0bd5ae168fec46c280668510",
+      "bytes": 11769843,
+      "fetchedAt": "2026-12-25T08:17:32.589Z",
+      "fetchedFrom": "https://city.shimanto.gsl-service.net/_files/00094184/2025-093.pdf"
+    },
+    {
+      "filename": "R8-3.pdf",
+      "sha256": "85b7289532010c82eaf13ec105c5ea31dbde52185471180f0c27ef6fc4bf96e5",
+      "bytes": 223164,
+      "fetchedAt": "2026-12-25T08:17:33.747Z",
+      "fetchedFrom": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "filename": "no85.pdf",
+      "sha256": "b3dd351d7df00d16aeda2b09910b33b40af281f4b12834242bcb841b333581b2",
+      "bytes": 47746988,
+      "fetchedAt": "2026-12-25T08:17:33.867Z",
+      "fetchedFrom": "https://city.shimanto.gsl-service.net/_files/00099103/no85.pdf"
+    },
+    {
+      "filename": "20269HP.pdf",
+      "sha256": "180e3c83cadba4f4bb6940e9aaf2ee72cf29900fdc05e2ede57609f7c75724cd",
+      "bytes": 6657427,
+      "fetchedAt": "2026-12-25T08:17:38.551Z",
+      "fetchedFrom": "https://city.shimanto.gsl-service.net/_files/00100618/20269HP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "docType": "council-composition",
+  "sourceId": "bungoono-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:22:37.827Z",
+  "fiscalYear": "R8",
+  "body": "豊後大野市議会",
+  "seats": 16,
+  "asOf": "2026-03-25",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "新政会",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "後藤雅克",
+        "衞藤竜哉",
+        "穴見眞児",
+        "吉藤里美",
+        "嶺英治",
+        "工藤秀典",
+        "高野辰代"
+      ],
+      "locator": {
+        "file": "giketu-R8-1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "創生会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "佐藤辰己",
+        "赤峰映洋",
+        "三代政彦"
+      ],
+      "locator": {
+        "file": "giketu-R8-1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "れいめい会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "田嶋栄一",
+        "原田健蔵",
+        "佐藤昭生"
+      ],
+      "locator": {
+        "file": "giketu-R8-1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "政友会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "小野順一",
+        "赤嶺信武"
+      ],
+      "locator": {
+        "file": "giketu-R8-1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無会派（沓掛義範）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "沓掛義範"
+      ],
+      "locator": {
+        "file": "giketu-R8-1.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第25号議案",
+    "billName": "令和8年度豊後大野市一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "可決",
+    "locator": {
+      "file": "giketu-R8-1.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第1回豊後大野市議会定例会議決結果賛否一覧表",
+  "resultTitle": "令和8年第1回豊後大野市議会定例会議決結果賛否一覧表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年第1回豊後大野市議会定例会議決結果賛否一覧表",
+    "sourceFile": "giketu-R8-1.pdf",
+    "columns": [
+      {
+        "label": "後藤雅克",
+        "faction": "新政会",
+        "member": "後藤雅克",
+        "stance": "賛成"
+      },
+      {
+        "label": "衞藤竜哉",
+        "faction": "新政会",
+        "member": "衞藤竜哉",
+        "stance": "賛成"
+      },
+      {
+        "label": "穴見眞児",
+        "faction": "新政会",
+        "member": "穴見眞児",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉藤里美",
+        "faction": "新政会",
+        "member": "吉藤里美",
+        "stance": "賛成"
+      },
+      {
+        "label": "嶺英治",
+        "faction": "新政会",
+        "member": "嶺英治",
+        "stance": "賛成"
+      },
+      {
+        "label": "工藤秀典",
+        "faction": "新政会",
+        "member": "工藤秀典",
+        "stance": "賛成"
+      },
+      {
+        "label": "高野辰代",
+        "faction": "新政会",
+        "member": "高野辰代",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤辰己",
+        "faction": "創生会",
+        "member": "佐藤辰己",
+        "stance": "賛成"
+      },
+      {
+        "label": "赤峰映洋",
+        "faction": "創生会",
+        "member": "赤峰映洋",
+        "stance": "賛成"
+      },
+      {
+        "label": "三代政彦",
+        "faction": "創生会",
+        "member": "三代政彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "田嶋栄一",
+        "faction": "れいめい会",
+        "member": "田嶋栄一",
+        "stance": "賛成"
+      },
+      {
+        "label": "原田健蔵",
+        "faction": "れいめい会",
+        "member": "原田健蔵",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤昭生",
+        "faction": "れいめい会",
+        "member": "佐藤昭生",
+        "stance": "賛成"
+      },
+      {
+        "label": "小野順一",
+        "faction": "政友会",
+        "member": "小野順一",
+        "stance": "賛成"
+      },
+      {
+        "label": "赤嶺信武",
+        "faction": "政友会",
+        "member": "赤嶺信武",
+        "stance": "賛成"
+      },
+      {
+        "label": "沓掛義範",
+        "faction": "無会派（沓掛義範）",
+        "member": "沓掛義範",
+        "stance": "議長"
+      }
+    ]
+  }
+}

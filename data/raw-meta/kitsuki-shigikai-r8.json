@@ -1,0 +1,47 @@
+{
+  "sourceId": "kitsuki-shigikai-r8",
+  "files": [
+    {
+      "filename": "kaihameibo_20250901.pdf",
+      "sha256": "80219809d121b77cf02121ccb458d07123e1247623039b8bb95d2ec014793697",
+      "bytes": 43393,
+      "fetchedAt": "2026-12-25T08:21:53.475Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260304/20260304063156id_/https://www.city.kitsuki.lg.jp/material/files/group/30/kaihameibo_20250901.pdf"
+    },
+    {
+      "filename": "2598.html",
+      "sha256": "f72651abf2cbcd5396f6d1bfef365f7057dd460632b955d63cbd91e2b4852fa6",
+      "bytes": 44275,
+      "fetchedAt": "2026-12-25T08:21:54.380Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260304/20260304025252id_/https://www.city.kitsuki.lg.jp/shiseimachidukuri/shigikai/giin_shokai/2598.html"
+    },
+    {
+      "filename": "gikaidayori80.pdf",
+      "sha256": "d559d48599649287d2c1834bf5f7166c63c36b204644eadde85026f51021b3f2",
+      "bytes": 5249209,
+      "fetchedAt": "2026-12-25T08:22:01.613Z",
+      "fetchedFrom": "https://www.city.kitsuki.lg.jp/material/files/group/30/gikaidayori80.pdf"
+    },
+    {
+      "filename": "R8_1teirei_kekka.pdf",
+      "sha256": "0172eeb6a26ae6d5ae80fe00755908d35e7b16180d72e971117ec2ef2e8d40cc",
+      "bytes": 221571,
+      "fetchedAt": "2026-12-25T08:22:03.100Z",
+      "fetchedFrom": "https://www.city.kitsuki.lg.jp/material/files/group/30/R8_1teirei_kekka.pdf"
+    },
+    {
+      "filename": "r8-1_teireinittei.pdf",
+      "sha256": "4db3ad44b60576bc6489afb13f9a571a01261c114d4b0640c34f3f3f63ba383f",
+      "bytes": 60001,
+      "fetchedAt": "2026-12-25T08:22:03.638Z",
+      "fetchedFrom": "https://www.city.kitsuki.lg.jp/material/files/group/30/r8-1_teireinittei.pdf"
+    },
+    {
+      "filename": "2603.html",
+      "sha256": "3c70deb90bf2590fa4a47a031904384a06a48d9310372c32dec28fd277d67e59",
+      "bytes": 46437,
+      "fetchedAt": "2026-12-25T08:22:04.073Z",
+      "fetchedFrom": "https://www.city.kitsuki.lg.jp/shiseimachidukuri/shigikai/annai/2603.html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "sourceId": "saikai-shigikai-r8",
+  "files": [
+    {
+      "filename": "gikai81.pdf",
+      "sha256": "98bb1054ee334b54352f1e1dcc4a161e80093b400a7d78bb82c66eddf072d820",
+      "bytes": 3231319,
+      "fetchedAt": "2026-12-25T08:21:45.798Z",
+      "fetchedFrom": "https://www.city.saikai.nagasaki.jp/material/files/group/25/gikai81.pdf"
+    },
+    {
+      "filename": "R8dai1kaiteireikaisinngikekkateiseibann.pdf",
+      "sha256": "7a88379890d70d99c2aa66745d6c6e2feb4dcecf2a3006a6a55603d74349f2df",
+      "bytes": 73531,
+      "fetchedAt": "2026-12-25T08:21:46.721Z",
+      "fetchedFrom": "https://www.city.saikai.nagasaki.jp/material/files/group/25/R8dai1kaiteireikaisinngikekkateiseibann.pdf"
+    },
+    {
+      "filename": "2312.html",
+      "sha256": "df5f951375d49d212223c3e591c13d6906462162b193646a71c338d32fb3756f",
+      "bytes": 37383,
+      "fetchedAt": "2026-12-25T08:21:47.212Z",
+      "fetchedFrom": "https://www.city.saikai.nagasaki.jp/shisei/4/4/2312.html"
+    }
+  ]
+}

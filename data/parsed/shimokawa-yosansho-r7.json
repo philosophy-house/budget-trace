@@ -1,0 +1,380 @@
+{
+  "docType": "budget-book",
+  "sourceId": "shimokawa-yosansho-r7",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-25T08:03:48.445Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R7",
+  "account": "一般会計",
+  "revenueTotal": 6066000,
+  "expenditureTotal": 6066000,
+  "prevRevenueTotal": 5614000,
+  "prevExpenditureTotal": 5614000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 349547,
+      "prevAmount": 344799,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 119500,
+      "prevAmount": 120400,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 100,
+      "prevAmount": 100,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 1000,
+      "prevAmount": 900,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 900,
+      "prevAmount": 1000,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 7000,
+      "prevAmount": 5000,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 81900,
+      "prevAmount": 80300,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "環境性能割交付金",
+      "amount": 10600,
+      "prevAmount": 7700,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "地方特例交付金",
+      "amount": 900,
+      "prevAmount": 900,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方交付税",
+      "amount": 2940000,
+      "prevAmount": 2890000,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 600,
+      "prevAmount": 600,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "分担金及び負担金",
+      "amount": 39070,
+      "prevAmount": 26839,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "使用料及び手数料",
+      "amount": 103988,
+      "prevAmount": 107446,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "国庫支出金",
+      "amount": 265150,
+      "prevAmount": 232929,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "道支出金",
+      "amount": 430930,
+      "prevAmount": 498728,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "財産収入",
+      "amount": 234622,
+      "prevAmount": 230744,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "寄附金",
+      "amount": 59500,
+      "prevAmount": 69500,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "繰入金",
+      "amount": 226980,
+      "prevAmount": 178566,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰越金",
+      "amount": 30000,
+      "prevAmount": 30000,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "諸収入",
+      "amount": 206913,
+      "prevAmount": 162849,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "町債",
+      "amount": 956800,
+      "prevAmount": 624700,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 7
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 35552,
+      "prevAmount": 37451,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 546483,
+      "prevAmount": 471364,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 771323,
+      "prevAmount": 733367,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 754005,
+      "prevAmount": 390301,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 5,
+      "kanName": "農林業費",
+      "amount": 650071,
+      "prevAmount": 718425,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "商工労働費",
+      "amount": 392486,
+      "prevAmount": 378397,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "土木費",
+      "amount": 540061,
+      "prevAmount": 664952,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "消防費",
+      "amount": 235603,
+      "prevAmount": 177273,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "教育費",
+      "amount": 638189,
+      "prevAmount": 530663,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "公債費",
+      "amount": 672883,
+      "prevAmount": 692907,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "給与費",
+      "amount": 826617,
+      "prevAmount": 817083,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "予備費",
+      "amount": 2727,
+      "prevAmount": 1817,
+      "locator": {
+        "file": "01_令和7年度一般会計歳入歳出事項別明細書.pdf",
+        "page": 10
+      }
+    }
+  ]
+}

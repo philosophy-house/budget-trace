@@ -1,0 +1,33 @@
+{
+  "sourceId": "tsushima-nagasaki-shigikai-r8",
+  "files": [
+    {
+      "filename": "450.html",
+      "sha256": "37d400fb5d3261e02aa3d2447ddb002b1c3008126222f6a32899e98a297d9147",
+      "bytes": 47461,
+      "fetchedAt": "2026-12-25T08:21:42.140Z",
+      "fetchedFrom": "https://web.archive.org/web/20250914235812id_/https://www.city.tsushima.nagasaki.jp/gyousei/soshiki/gikaijimukyoku/gikai/450.html"
+    },
+    {
+      "filename": "R8-1T-shingikekka-sanpi2.pdf",
+      "sha256": "68dadf6b8a31a85752cfd69bab7e33d448de0dace30cc2aa1fa258d4520e68a4",
+      "bytes": 213941,
+      "fetchedAt": "2026-12-25T08:21:43.032Z",
+      "fetchedFrom": "https://www.city.tsushima.nagasaki.jp/material/files/group/2/R8-1T-shingikekka-sanpi2.pdf"
+    },
+    {
+      "filename": "tsushimashigikai-gaiyou-R7-10.pdf",
+      "sha256": "c5cf9477dfa616cb8f1fbeec89ece181e1406752ecc0f36403b0df0def27149d",
+      "bytes": 1320274,
+      "fetchedAt": "2026-12-25T08:21:43.726Z",
+      "fetchedFrom": "https://www.city.tsushima.nagasaki.jp/material/files/group/2/tsushimashigikai-gaiyou-R7-10.pdf"
+    },
+    {
+      "filename": "R8-1T-kaigiroku-0316.pdf",
+      "sha256": "7583ad0cd60210a8c24ca34b58a95a8bb94269cbc1ff9734bb6fab3199b10d3b",
+      "bytes": 630491,
+      "fetchedAt": "2026-12-25T08:21:44.428Z",
+      "fetchedFrom": "https://www.city.tsushima.nagasaki.jp/material/files/group/2/R8-1T-kaigiroku-0316.pdf"
+    }
+  ]
+}

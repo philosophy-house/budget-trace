@@ -1,0 +1,110 @@
+{
+  "docType": "council-composition",
+  "sourceId": "saikai-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:22:19.014Z",
+  "fiscalYear": "R8",
+  "body": "西海市議会",
+  "seats": 16,
+  "asOf": "2026-03-19",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "創生会",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "西川勝則",
+        "杉山誠治",
+        "荒木吉登",
+        "百岳忠彦",
+        "石﨑義信",
+        "中村和也",
+        "川口正幸",
+        "川口隆之"
+      ],
+      "locator": {
+        "file": "gikai81.pdf",
+        "page": 15
+      }
+    },
+    {
+      "name": "西海市議会日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "渕瀬栄子"
+      ],
+      "locator": {
+        "file": "gikai81.pdf",
+        "page": 15
+      }
+    },
+    {
+      "name": "新濤の風",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "片山智弘",
+        "戸浦善彦"
+      ],
+      "locator": {
+        "file": "gikai81.pdf",
+        "page": 15
+      }
+    },
+    {
+      "name": "志政会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "打田清"
+      ],
+      "locator": {
+        "file": "gikai81.pdf",
+        "page": 15
+      }
+    },
+    {
+      "name": "壱粒会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "平井満洋",
+        "宮原達也"
+      ],
+      "locator": {
+        "file": "gikai81.pdf",
+        "page": 15
+      }
+    },
+    {
+      "name": "新政会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "浅川容行",
+        "谷口雅樹"
+      ],
+      "locator": {
+        "file": "gikai81.pdf",
+        "page": 15
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第19号",
+    "billName": "令和８年度西海市一般会計予算",
+    "sessionLabel": "令和８年第１回西海市議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R8dai1kaiteireikaisinngikekkateiseibann.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "さいかい市議会だより VOL.81（2026.8.5）p.15「西海市議会会派一覧」（令和７年度 政務活動費収支実績一覧と同じ頁）",
+  "resultTitle": "令和８年第１回西海市議会定例会で審議した案件及び結果"
+}

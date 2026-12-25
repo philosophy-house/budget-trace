@@ -1,0 +1,242 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tsushima-nagasaki-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:22:21.219Z",
+  "fiscalYear": "R8",
+  "body": "対馬市議会",
+  "seats": 17,
+  "asOf": "2025-06-10",
+  "teisu": 17,
+  "factions": [
+    {
+      "name": "新政会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "陶山荘太郎",
+        "坂本充弘",
+        "上野洋次郎",
+        "島居真吾"
+      ],
+      "locator": {
+        "file": "450.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "未来改革",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "東圭一",
+        "内山吉寿",
+        "糸瀬雅之"
+      ],
+      "locator": {
+        "file": "450.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "新友会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "針谷広己",
+        "吉野元",
+        "諸松瀬里奈"
+      ],
+      "locator": {
+        "file": "450.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "対政会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "波田政和",
+        "大浦孝司"
+      ],
+      "locator": {
+        "file": "450.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "対馬の風",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "佐伯達也",
+        "安田壽和"
+      ],
+      "locator": {
+        "file": "450.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "市民協働",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "脇本啓喜"
+      ],
+      "locator": {
+        "file": "450.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "公明",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "黒田昭雄"
+      ],
+      "locator": {
+        "file": "450.html",
+        "row": 7
+      }
+    },
+    {
+      "name": "議長（春田新一）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "春田新一"
+      ],
+      "locator": {
+        "file": "450.html",
+        "row": 8
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第15号",
+    "billName": "令和８年度対馬市一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R8-1T-shingikekka-sanpi2.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "会派別議員名簿（令和7年6月10日調製・2025-09-14 の魚拓）",
+  "resultTitle": "議案の審議結果及び議員別賛否一覧（令和8年第1回定例会）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "議案の審議結果及び議員別賛否一覧（令和8年第1回定例会）",
+    "sourceFile": "R8-1T-shingikekka-sanpi2.pdf",
+    "columns": [
+      {
+        "label": "針谷広己",
+        "faction": "新友会",
+        "member": "針谷広己",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉野元",
+        "faction": "新友会",
+        "member": "吉野元",
+        "stance": "賛成"
+      },
+      {
+        "label": "諸松瀬里奈",
+        "faction": "新友会",
+        "member": "諸松瀬里奈",
+        "stance": "賛成"
+      },
+      {
+        "label": "東圭一",
+        "faction": "未来改革",
+        "member": "東圭一",
+        "stance": "賛成"
+      },
+      {
+        "label": "内山吉寿",
+        "faction": "未来改革",
+        "member": "内山吉寿",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐伯達也",
+        "faction": "対馬の風",
+        "member": "佐伯達也",
+        "stance": "賛成"
+      },
+      {
+        "label": "安田壽和",
+        "faction": "対馬の風",
+        "member": "安田壽和",
+        "stance": "賛成"
+      },
+      {
+        "label": "糸瀬雅之",
+        "faction": "未来改革",
+        "member": "糸瀬雅之",
+        "stance": "賛成"
+      },
+      {
+        "label": "陶山荘太郎",
+        "faction": "新政会",
+        "member": "陶山荘太郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "坂本充弘",
+        "faction": "新政会",
+        "member": "坂本充弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "脇本啓喜",
+        "faction": "市民協働",
+        "member": "脇本啓喜",
+        "stance": "反対"
+      },
+      {
+        "label": "黒田昭雄",
+        "faction": "公明",
+        "member": "黒田昭雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "波田政和",
+        "faction": "対政会",
+        "member": "波田政和",
+        "stance": "賛成"
+      },
+      {
+        "label": "上野洋次郎",
+        "faction": "新政会",
+        "member": "上野洋次郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "大浦孝司",
+        "faction": "対政会",
+        "member": "大浦孝司",
+        "stance": "賛成"
+      },
+      {
+        "label": "島居真吾",
+        "faction": "新政会",
+        "member": "島居真吾",
+        "stance": "賛成"
+      },
+      {
+        "label": "春田新一",
+        "faction": "議長（春田新一）",
+        "member": "春田新一",
+        "stance": "議長"
+      }
+    ]
+  }
+}
