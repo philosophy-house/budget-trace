@@ -79981,8 +79981,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "fyLabel": "令和8年度 当初予算",
       "body": "遠野市議会",
       "seats": 17,
-      "asOf": "2024-12-03",
-      "asOfLabel": "2024年12月3日",
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
       "factions": [
         {
           "name": "とおの新政会",
