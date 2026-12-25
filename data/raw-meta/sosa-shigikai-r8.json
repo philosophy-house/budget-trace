@@ -1,0 +1,19 @@
+{
+  "sourceId": "sosa-shigikai-r8",
+  "files": [
+    {
+      "filename": "1772772587_doc_203_0.pdf",
+      "sha256": "6a4ee322fbbe02b5fe0c1f4a0fa9aa1c5ac339e6d6e2089af8ba1e77c623be5d",
+      "bytes": 42881,
+      "fetchedAt": "2026-12-25T08:12:28.455Z",
+      "fetchedFrom": "https://www.city.sosa.lg.jp/data/doc/1772772587_doc_203_0.pdf"
+    },
+    {
+      "filename": "page006902.html",
+      "sha256": "b05eab0e4f2dfe275dd00a0674e60418c39f5ef5f4b8d84bc3ec6fb7c264c890",
+      "bytes": 46889,
+      "fetchedAt": "2026-12-25T08:12:29.339Z",
+      "fetchedFrom": "https://www.city.sosa.lg.jp/page/page006902.html"
+    }
+  ]
+}
