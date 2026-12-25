@@ -1,0 +1,402 @@
+{
+  "docType": "budget-book",
+  "sourceId": "sakuho-tousho-yosan-r2",
+  "parser": "kofu-yosansho",
+  "parserVersion": "0.2.0",
+  "parsedAt": "2026-12-25T08:03:47.524Z",
+  "unit": "thousandYen",
+  "fiscalYear": "R2",
+  "account": "一般会計",
+  "revenueTotal": 9306456,
+  "expenditureTotal": 9306456,
+  "prevRevenueTotal": 8963000,
+  "prevExpenditureTotal": 8963000,
+  "prevBasis": "当初",
+  "facts": [
+    {
+      "side": "revenue",
+      "kanNo": 1,
+      "kanName": "町税",
+      "amount": 1026526,
+      "prevAmount": 1022786,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 2,
+      "kanName": "地方譲与税",
+      "amount": 143484,
+      "prevAmount": 139296,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 3,
+      "kanName": "利子割交付金",
+      "amount": 1318,
+      "prevAmount": 2104,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 4,
+      "kanName": "配当割交付金",
+      "amount": 3113,
+      "prevAmount": 3528,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 5,
+      "kanName": "株式等譲渡所得割交付金",
+      "amount": 3210,
+      "prevAmount": 2008,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 6,
+      "kanName": "法人事業税交付金",
+      "amount": 3075,
+      "prevAmount": 0,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 7,
+      "kanName": "地方消費税交付金",
+      "amount": 198668,
+      "prevAmount": 195411,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 8,
+      "kanName": "ゴルフ場利用税交付金",
+      "amount": 5698,
+      "prevAmount": 6278,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 9,
+      "kanName": "環境性能割交付金",
+      "amount": 22464,
+      "prevAmount": 19763,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 10,
+      "kanName": "地方特例交付金",
+      "amount": 3925,
+      "prevAmount": 3925,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 11,
+      "kanName": "地方交付税",
+      "amount": 3806113,
+      "prevAmount": 3811083,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 12,
+      "kanName": "交通安全対策特別交付金",
+      "amount": 1554,
+      "prevAmount": 1719,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 13,
+      "kanName": "分担金及び負担金",
+      "amount": 29488,
+      "prevAmount": 66040,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 14,
+      "kanName": "使用料及び手数料",
+      "amount": 104997,
+      "prevAmount": 105520,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 15,
+      "kanName": "国庫支出金",
+      "amount": 2178179,
+      "prevAmount": 372417,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 16,
+      "kanName": "県支出金",
+      "amount": 382568,
+      "prevAmount": 382694,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 17,
+      "kanName": "財産収入",
+      "amount": 76985,
+      "prevAmount": 85335,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 18,
+      "kanName": "寄付金",
+      "amount": 13000,
+      "prevAmount": 11000,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 19,
+      "kanName": "繰入金",
+      "amount": 430506,
+      "prevAmount": 1256152,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 20,
+      "kanName": "繰越金",
+      "amount": 50000,
+      "prevAmount": 50000,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 21,
+      "kanName": "諸収入",
+      "amount": 266881,
+      "prevAmount": 164061,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "revenue",
+      "kanNo": 22,
+      "kanName": "町債",
+      "amount": 554704,
+      "prevAmount": 1261880,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 2
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 1,
+      "kanName": "議会費",
+      "amount": 72917,
+      "prevAmount": 77326,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 2,
+      "kanName": "総務費",
+      "amount": 931416,
+      "prevAmount": 2492883,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 3,
+      "kanName": "民生費",
+      "amount": 1688926,
+      "prevAmount": 1624867,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 4,
+      "kanName": "衛生費",
+      "amount": 1038601,
+      "prevAmount": 937460,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 6,
+      "kanName": "農林水産業費",
+      "amount": 403341,
+      "prevAmount": 494609,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 7,
+      "kanName": "商工費",
+      "amount": 169655,
+      "prevAmount": 176554,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 8,
+      "kanName": "土木費",
+      "amount": 791609,
+      "prevAmount": 839807,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 9,
+      "kanName": "消防費",
+      "amount": 244261,
+      "prevAmount": 239777,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 10,
+      "kanName": "教育費",
+      "amount": 562568,
+      "prevAmount": 497570,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 11,
+      "kanName": "災害復旧費",
+      "amount": 2088210,
+      "prevAmount": 0,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 12,
+      "kanName": "公債費",
+      "amount": 1152778,
+      "prevAmount": 1243312,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 13,
+      "kanName": "諸支出金",
+      "amount": 108708,
+      "prevAmount": 291155,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    },
+    {
+      "side": "expenditure",
+      "kanNo": 14,
+      "kanName": "予備費",
+      "amount": 53466,
+      "prevAmount": 47680,
+      "locator": {
+        "file": "令和２年度歳入歳出当初予算.pdf",
+        "page": 3
+      }
+    }
+  ]
+}
