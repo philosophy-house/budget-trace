@@ -63384,6 +63384,96 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   {
+    // 名簿は「令和７年４月１日現在」の版（Wayback 2025-12-21 の捕捉＝議決前）。議決後の「令和8年4月20日現在」の版（発行元の今のページ）と、会派・人数・全20人の所属が同じ（役職だけが違う）。【推定】間の異動は無い
+    // 賛否一覧表の20列の氏名は名簿の全20人と1対1。猪股明廣の「廣」は賛否一覧表の PDF の文字に入っていない（画像では「廣」の異体）ので、見出しは「猪股明」で照合する
+    // 議長 伊藤力也の「／」は symbols に入れず blank に書く（議決月日「3/17」の「/」が同じ字になり、記号の並びの頭と読まれるため）。議長であることは「議長・副議長、常任委員会等名簿」（2026年5月19日更新の版）で照合する
+    id: "ofunato-shigikai-r8",
+    title: "令和8年度 大船渡市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "大船渡市議会",
+    url: null,
+    urls: [
+      "https://web.archive.org/web/20251221024523id_/https://www.city.ofunato.iwate.jp/archive/contents-33578",
+      "https://www.city.ofunato.iwate.jp/archive/contents-33578",
+      "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000005955_00/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%A4%A7%E8%88%B9%E6%B8%A1%E5%B8%82%E8%AD%B0%E4%BC%9A%E7%AC%AC1%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E8%AD%B0%E6%A1%88%E8%B3%9B%E5%90%A6%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
+      "https://www.city.ofunato.iwate.jp/archive/p20260217143949",
+      "https://www.city.ofunato.iwate.jp/archive/contents-14710",
+      "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002927_00/%E8%AD%B0%E9%95%B7%E3%83%BB%E5%89%AF%E8%AD%B0%E9%95%B7%E3%80%81%E5%B8%B8%E4%BB%BB%E5%A7%94%E5%93%A1%E4%BC%9A%E7%AD%89%E5%90%8D%E7%B0%BF.pdf",
+    ],
+    landingPage: "https://www.city.ofunato.iwate.jp/archive/p20260217143949",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "大船渡市議会（定数20・団体コード032034）",
+    license: "本サイトに掲載の文章、画像などの著作権は、大船渡市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "大船渡市議会",
+      asOf: "2025-04-01",
+      asOfText: "大船渡市議会会派名簿（令和７年４月１日現在）",
+      teisu: 20,
+      teisuText: "現在の議員定数は20名となっています。",
+      teisuUrl: "https://www.city.ofunato.iwate.jp/archive/contents-14710",
+      vacancies: 0,
+      factionMarker: "\\([0-9]+名\\)",
+      roster: {"url":"https://web.archive.org/web/20251221024523id_/https://www.city.ofunato.iwate.jp/archive/contents-33578","title":"大船渡市議会会派名簿（令和７年４月１日現在）の Wayback Machine の捕捉（2025-12-21・議決前）","confirmUrls":["https://www.city.ofunato.iwate.jp/archive/contents-33578"]},
+      factions: [
+        {"name":"新政同友会","declared":"新政同友会 （６名）","members":["熊谷昭浩","西風雅史","小松則也","菅原実","今野善信","三浦隆"]},
+        {"name":"光政会","declared":"光政会 （５名）","members":["森亨","佐藤優子","宮﨑和貴","渡辺徹","伊藤力也"]},
+        {"name":"清陵会","declared":"清陵会 （３名）","members":["遠藤章","猪股明廣","岡澤駿"]},
+        {"name":"改革大船渡","declared":"改革大船渡 （２名）","members":["船砥英久","船野章"]},
+        {"name":"日本共産党大船渡市議団","declared":"日本共産党大船渡市議団 （２名）","members":["滝田松男","山本和義"]},
+        {"name":"会派に属さない議員","declared":"会派に属さない議員 （２名）","members":["森操","小松龍一"],"independent":true},
+      ],
+      votes: {"url":"https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000005955_00/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%A4%A7%E8%88%B9%E6%B8%A1%E5%B8%82%E8%AD%B0%E4%BC%9A%E7%AC%AC1%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E8%AD%B0%E6%A1%88%E8%B3%9B%E5%90%A6%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf","title":"令和８年第１回定例会 議案一覧表（議案賛否一覧表）","basis":"member","legend":{"○":"賛成","×":"反対","退":"退席","欠":"欠席"},"legendText":"議案等の賛成者は「○」、反対者は「×」、退席者は「退」、⽋席者は「⽋」と表記しています。議⻑は裁決に加わらないため「／」としています。","anchor":"令和８年度大船渡市一般会計予算を定めることについて","maxGap":10,"symbols":"○○○欠○○○○○○○○○○○○○○○","columns":[{"label":"岡澤駿"},{"label":"小松則也"},{"label":"猪股明","member":"猪股明廣"},{"label":"遠藤章"},{"label":"宮﨑和貴"},{"label":"佐藤優子"},{"label":"渡辺徹"},{"label":"西風雅史"},{"label":"菅原実"},{"label":"森亨"},{"label":"船砥英久"},{"label":"小松龍一"},{"label":"山本和義"},{"label":"森操"},{"label":"熊谷昭浩"},{"label":"滝田松男"},{"label":"船野章"},{"label":"三浦隆"},{"label":"今野善信"}],"blank":[{"label":"伊藤力也","stance":"議長","evidence":"議 長 伊藤 力也","evidenceUrl":"https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002927_00/%E8%AD%B0%E9%95%B7%E3%83%BB%E5%89%AF%E8%AD%B0%E9%95%B7%E3%80%81%E5%B8%B8%E4%BB%BB%E5%A7%94%E5%93%A1%E4%BC%9A%E7%AD%89%E5%90%8D%E7%B0%BF.pdf"}]},
+      resolution: {"url":"https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000005955_00/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%A4%A7%E8%88%B9%E6%B8%A1%E5%B8%82%E8%AD%B0%E4%BC%9A%E7%AC%AC1%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E8%AD%B0%E6%A1%88%E8%B3%9B%E5%90%A6%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf","title":"令和８年第１回定例会 議案一覧表（議案賛否一覧表）","billNo":"議案第２号","billName":"令和８年度大船渡市一般会計予算を定めることについて","sessionLabel":"令和８年第１回定例会","decidedDate":"2026-03-17","result":"原案可決"},
+    },
+  },
+  {
+    // 会派名簿は、会派ごとの「会派個人名簿」の5ページ（国立国会図書館 WARP の 2026-04-06 の捕捉・日付の印字なし。発行元の今の版も同じ）。議決当日の賛否一覧の18人と全員1対1で、3/15 の補欠選挙で当選した中居正剛・二子賢一（議決時はいない）は載っていない＝議決時点の18人のまま
+    // 議決前の「会派」の一覧ページ（WARP 2026-01-08 の捕捉）は、2/5 に辞職した岩城凌（当時の「くじ未来会議」代表）を含む19人で、岩城を除く18人の所属は議決時点と同じ（目視）。岩城の辞職を書いた原典（No.87）は住所つきなので departures は使わない
+    // 「会派」の一覧ページ（roster・WARP 2026-04-06）は補選後の2人を含む版なので、所属の照合には使わない。会派名の変更日の原文だけを照合する
+    // 議決時点の会派別の構成は、くじ市議会だより No.87（令和8年4月15日）p.9 の賛否の表の表頭（会派の見出し＋氏名）とも一致（目視）。No.87 は新議員2人の町名・電話つきなので urls に入れない
+    // 会派名「自民クラブ」は議決日と同じ 3/3 に「くじ未来会議」から変更。市議会だよりの賛否の表の見出しは「くじ未来会議（※1）…3月3日から自民クラブに改称」。変更と議決（10:34）の前後は未確認
+    // 定数20（令和7年度議会要覧「議員定数 20人」）・現員18・欠員2（賛否一覧の2番・6番が「-」）。欠員の数を書いた原文が無いので teisu は掛けない
+    // 凡例は2か所で違う。使った印（●）に合う2ページ目の「※ ○は賛成 ●は反対…」に従う（1ページ目の下は「×：反対」）
+    id: "kuji-shigikai-r8",
+    title: "令和8年度 久慈市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "久慈市議会",
+    url: null,
+    urls: [
+      "https://warp.ndl.go.jp/20260415/20260406014648id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/index.html",
+      "https://warp.ndl.go.jp/20260108/20260108025305id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/index.html",
+      "https://www.city.kuji.lg.jp/material/files/group/51/sannpi08.pdf",
+      "https://www.city.kuji.lg.jp/material/files/group/51/kekka01.pdf",
+      "https://warp.ndl.go.jp/20260415/20260406045518id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/5/index.html",
+      "https://warp.ndl.go.jp/20260415/20260406045517id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/1/index.html",
+      "https://warp.ndl.go.jp/20260415/20260406045520id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/4/index.html",
+      "https://warp.ndl.go.jp/20260415/20260406045521id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/6/index.html",
+      "https://warp.ndl.go.jp/20260415/20260406045522id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/3/index.html",
+    ],
+    landingPage: "https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/44/99/5597.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "久慈市議会（定数20・団体コード032077）",
+    license: "「久慈市ホームページ」に掲載されている情報（文章、写真、イラスト、画像など）は、著作権の対象となっています。また、「久慈市ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "久慈市議会",
+      asOf: "2026-03-03",
+      asOfText: "令和8年3月3日 くじ未来会議より会派名変更",
+      noTotalReason: "現員・欠員の数を書いた住所の無い原典が見つからない（議員一覧は住所・電話つき、議会要覧は令和7年6月1日現在）。全員は議決当日の議員ごとの賛否の列（18列）との1対1で照合する",
+      roster: {"url":"https://warp.ndl.go.jp/20260415/20260406014648id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/index.html","title":"久慈市議会 会派（自民クラブは令和8年3月3日 くじ未来会議より会派名変更・国立国会図書館 WARP 2026-04-06 収集）と会派個人名簿","confirmUrls":["https://www.city.kuji.lg.jp/material/files/group/51/sannpi08.pdf","https://warp.ndl.go.jp/20260108/20260108025305id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/index.html"]},
+      factions: [
+        {"name":"政風会","url":"https://warp.ndl.go.jp/20260415/20260406045518id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/5/index.html","members":["小栁正人","小倉利之","清水崇文","畑中勇吉","佐々木栄幸","大沢俊光"],"noDeclaredCount":true,"noCountReason":"会派ごとの名簿のページに人数の印字が無い。全員は議決当日の議員ごとの賛否の列（18列）との1対1で照合する"},
+        {"name":"自民クラブ","url":"https://warp.ndl.go.jp/20260415/20260406045517id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/1/index.html","members":["下川原光昭","小林光彦","山内七恵","八重櫻友夫"],"noDeclaredCount":true,"noCountReason":"会派ごとの名簿のページに人数の印字が無い。全員は議決当日の議員ごとの賛否の列（18列）との1対1で照合する"},
+        {"name":"新政会","url":"https://warp.ndl.go.jp/20260415/20260406045520id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/4/index.html","members":["中平浩志","河野聡平","山田光"],"noDeclaredCount":true,"noCountReason":"会派ごとの名簿のページに人数の印字が無い。全員は議決当日の議員ごとの賛否の列（18列）との1対1で照合する"},
+        {"name":"日本共産党久慈市議団","url":"https://warp.ndl.go.jp/20260415/20260406045521id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/6/index.html","members":["橋上洋子","城内仲悦"],"noDeclaredCount":true,"noCountReason":"会派ごとの名簿のページに人数の印字が無い。全員は議決当日の議員ごとの賛否の列（18列）との1対1で照合する"},
+        {"name":"会派に属さない議員","url":"https://warp.ndl.go.jp/20260415/20260406045522id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/3/index.html","members":["川村妙子","佐々木貴","濱欠明宏"],"noDeclaredCount":true,"noCountReason":"会派ごとの名簿のページに人数の印字が無い。全員は議決当日の議員ごとの賛否の列（18列）との1対1で照合する","independent":true},
+      ],
+      votes: {"url":"https://www.city.kuji.lg.jp/material/files/group/51/sannpi08.pdf","title":"第19回定例会議 議案等賛否一覧","basis":"member","legend":{"○":"賛成","●":"反対","除":"除斥","欠":"欠席","棄":"棄権","退":"退席","―":"議長"},"legendText":["○は賛成 ●は反対 除は除斥 欠は欠席 棄は棄権 ／は欠員 ―は議長","退は退席"],"anchor":"令和８年度久慈市一般会計予算","maxGap":2,"symbols":"○○○●○○○○○○●○○○○○○―","columns":[{"label":"川村妙子"},{"label":"佐々木貴"},{"label":"河野聡平"},{"label":"橋上洋子"},{"label":"小林光彦"},{"label":"山内七恵"},{"label":"下川原光昭"},{"label":"小倉利之"},{"label":"清水崇文"},{"label":"山田光"},{"label":"城内仲悦"},{"label":"八重櫻友夫"},{"label":"小栁正人"},{"label":"畑中勇吉"},{"label":"佐々木栄幸"},{"label":"大沢俊光"},{"label":"中平浩志"},{"label":"濱欠明宏"}]},
+      resolution: {"url":"https://www.city.kuji.lg.jp/material/files/group/51/kekka01.pdf","title":"第19回久慈市議会定例会議 議決結果","billNo":"第 1 号","billName":"令和８年度久慈市一般会計予算","sessionLabel":"第19回久慈市議会定例会議","decidedDate":"2026-03-03","result":"原案可決"},
+    },
+  },
+  {
     // 名簿: 住所の無い議決前の会派名簿が見つからない（議員名簿は住所・電話つき、現行の会派名簿は改選後の令和8年6月16日現在）。議会の「令和7年度 政務活動費収支報告一覧」（R7.4～R8.3・2026-05-12 作成）の会派名と備考欄の所属議員を、会派ごとの列の枠で切った（印西・志摩の型）。asOf は議決日
     // 議決時点の構成【推定】: 年度の表なので議決日そのものの名簿ではない。交付額は各会派とも 人数×年24万円（政友会 1,200,000＝5人、至誠会 960,000＝4人、ほか2会派 720,000＝3人、無会派3人は各240,000）で、12か月分の満額。議決の3か月前の議会だより第84号 p.2 の表（令和7年12月12日・会派の見出し＋18人）とも全員一致（目視）。第84号は市民の氏名と町名が載るので raw に入れない
     // 人数の網: 定数18（市議会の概要「条例定数：１８名」。改選後の版だが、改選前も18人が在籍）＝現員18。factionMarker は会派の交付額の欄3種（4つ）と「無会派の議員」の並び（1つに数える）
