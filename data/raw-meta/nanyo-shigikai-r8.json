@@ -1,0 +1,35 @@
+{
+  "sourceId": "nanyo-shigikai-r8",
+  "files": [
+    {
+      "filename": "meibo_123_wb20250421.html",
+      "sha256": "4195a554f6ff906c4821aa9a2a1a037e16dc0ca76d3fc9d343e921a4f284244e",
+      "bytes": 18794,
+      "fetchedAt": "2026-12-25T08:12:25.347Z",
+      "fetchedFrom": "https://web.archive.org/web/20250421101640id_/http://www.city.nanyo.yamagata.jp/meibo/123",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "meibo_123.html",
+      "sha256": "747af38f73f9ca384059662dd16563bb1fdcde554df01ce9322419b4621551c1",
+      "bytes": 18848,
+      "fetchedAt": "2026-12-25T08:12:26.664Z",
+      "fetchedFrom": "http://www.city.nanyo.yamagata.jp/meibo/123",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "teireigaiyo_6395.html",
+      "sha256": "0f48d388b17bf98a108f022df9631b4289300508ce3c611c1fbada2be6623b24",
+      "bytes": 26449,
+      "fetchedAt": "2026-12-25T08:12:27.651Z",
+      "fetchedFrom": "http://www.city.nanyo.yamagata.jp/teireigaiyo/6395",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

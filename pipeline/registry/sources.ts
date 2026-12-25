@@ -63384,6 +63384,399 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   {
+    // 名簿: 住所の無い議決前の会派名簿が見つからない（議員名簿は住所・電話つき、現行の会派名簿は改選後の令和8年6月16日現在）。議会の「令和7年度 政務活動費収支報告一覧」（R7.4～R8.3・2026-05-12 作成）の会派名と備考欄の所属議員を、会派ごとの列の枠で切った（印西・志摩の型）。asOf は議決日
+    // 議決時点の構成【推定】: 年度の表なので議決日そのものの名簿ではない。交付額は各会派とも 人数×年24万円（政友会 1,200,000＝5人、至誠会 960,000＝4人、ほか2会派 720,000＝3人、無会派3人は各240,000）で、12か月分の満額。議決の3か月前の議会だより第84号 p.2 の表（令和7年12月12日・会派の見出し＋18人）とも全員一致（目視）。第84号は市民の氏名と町名が載るので raw に入れない
+    // 人数の網: 定数18（市議会の概要「条例定数：１８名」。改選後の版だが、改選前も18人が在籍）＝現員18。factionMarker は会派の交付額の欄3種（4つ）と「無会派の議員」の並び（1つに数える）
+    // 無会派の3人は表では氏名が見出しで備考が「無会派の議員」。1人ずつの枠にし independent にした
+    // 議決: 議案等審議結果 PDF の行「議案第２５号 令和８年度田村市一般会計予算について 令和８年３月１０日 原案可決」。議員ごと・会派ごとの賛否の公表は見つからない
+    // この任期は令和8年4月30日まで。議決後に改選があった
+    id: "tamura-shigikai-r8",
+    title: "令和8年度 田村市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "田村市議会",
+    url: null,
+    urls: [
+      "https://www.city.tamura.lg.jp/soshiki/27/assets/%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E6%94%BF%E5%8B%99%E6%B4%BB%E5%8B%95%E8%B2%BB%E5%8F%8E%E6%94%AF%E5%A0%B1%E5%91%8A%E4%B8%80%E8%A6%A7.pdf",
+      "https://www.city.tamura.lg.jp/soshiki/27/assets/%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C260310.pdf",
+      "https://www.city.tamura.lg.jp/site/gikai/gikai-gaiyou.html",
+    ],
+    landingPage: "https://www.city.tamura.lg.jp/site/page_18.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "田村市議会（定数18・団体コード072117）",
+    license: "田村市ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として田村市に帰属します。また、一部の画像等の著作権は、田村市以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "田村市議会",
+      asOf: "2026-03-10",
+      asOfText: "令和7年度 (R7.4～R8.3)",
+      teisu: 18,
+      teisuText: "条例定数：１８名",
+      teisuUrl: "https://www.city.tamura.lg.jp/site/gikai/gikai-gaiyou.html",
+      vacancies: 0,
+      roster: {"url":"https://www.city.tamura.lg.jp/soshiki/27/assets/%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E6%94%BF%E5%8B%99%E6%B4%BB%E5%8B%95%E8%B2%BB%E5%8F%8E%E6%94%AF%E5%A0%B1%E5%91%8A%E4%B8%80%E8%A6%A7.pdf","title":"令和7年度 政務活動費収支報告一覧（会派（議員）名・備考欄の所属議員）"},
+      factions: [
+        {"name":"政友会","members":["猪瀬明","蒲生康博","大河原孝志","吉田一雄","橋本紀一"],"page":1,"box":[239,110,57,350],"noDeclaredCount":true,"noCountReason":"政務活動費の年度の一覧は会派ごとの人数を印字しない（交付額と所属議員の氏名だけ）。議会全体は定数18、会派の数は交付額の欄で照合する"},
+        {"name":"至誠会","members":["大和田博","吉田文夫","管野公治","安瀬信一"],"page":1,"box":[297,110,57,350],"noDeclaredCount":true,"noCountReason":"政務活動費の年度の一覧は会派ごとの人数を印字しない（交付額と所属議員の氏名だけ）。議会全体は定数18、会派の数は交付額の欄で照合する"},
+        {"name":"市民netたむら","members":["菊地武司","石井忠治","渡邉照雄"],"page":1,"box":[355,110,57,350],"noDeclaredCount":true,"noCountReason":"政務活動費の年度の一覧は会派ごとの人数を印字しない（交付額と所属議員の氏名だけ）。議会全体は定数18、会派の数は交付額の欄で照合する"},
+        {"name":"改革未来たむら","members":["佐藤重実","石井忠重","遠藤雄一"],"page":1,"box":[412,110,58,350],"noDeclaredCount":true,"noCountReason":"政務活動費の年度の一覧は会派ごとの人数を印字しない（交付額と所属議員の氏名だけ）。議会全体は定数18、会派の数は交付額の欄で照合する"},
+        {"name":"無会派","members":["二瓶恵美子"],"page":1,"box":[470,110,57,350],"noDeclaredCount":true,"noCountReason":"政務活動費の年度の一覧は会派ごとの人数を印字しない（交付額と所属議員の氏名だけ）。議会全体は定数18、会派の数は交付額の欄で照合する","independent":true},
+        {"name":"無会派","members":["半谷理孝"],"page":1,"box":[528,110,57,350],"noDeclaredCount":true,"noCountReason":"政務活動費の年度の一覧は会派ごとの人数を印字しない（交付額と所属議員の氏名だけ）。議会全体は定数18、会派の数は交付額の欄で照合する","independent":true},
+        {"name":"無会派","members":["大橋幹一"],"page":1,"box":[586,110,57,350],"noDeclaredCount":true,"noCountReason":"政務活動費の年度の一覧は会派ごとの人数を印字しない（交付額と所属議員の氏名だけ）。議会全体は定数18、会派の数は交付額の欄で照合する","independent":true},
+      ],
+      resolution: {"url":"https://www.city.tamura.lg.jp/soshiki/27/assets/%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C260310.pdf","title":"令和8年田村市議会3月定例会の議案等審議結果","billNo":"議案第２５号","billName":"令和８年度田村市一般会計予算について","sessionLabel":"令和８年田村市議会３月定例会","decidedDate":"2026-03-10","result":"原案可決"},
+      factionMarker: "1,200,000|960,000|720,000|(?<!無会派の議員)無会派の議員",
+    },
+  },
+  {
+    // 名簿: 白石市議会「会派別名簿」（site/gikai/507.html・令和7年3月10日現在・現行ページ）。会派ごとの印字「（8人）」などを declared、「(N人)」の5つを factionMarker、定数16（議員定数条例）を teisu で照合
+    // 議決時点の構成【推定】: 名簿は議決の約1年前の版だが、2026年12月の取得時も更新されていない。議決前の議員名簿（504.html・令和7年12月9日現在・住所つきなので raw に入れない）の会派欄とも16人全員が一致（目視）。議決のあった第475回定例会の審議結果 PDF p.4 の賛否表（2月24日）に16人全員の氏名（confirmUrls）
+    // 名簿は髙子秀明議員を「高子」と書き、正しくは「はしごだか」と注記する。注記と審議結果 PDF の表記に合わせて「髙」にした
+    // 賛否: 審議結果 PDF p.4 は意見が分かれた議案（第19号・第34号）だけの表で、当初予算の行が無い。原典は予算の賛否を書かないので votes は無し
+    // ライセンスは予算の行と同じ
+    // 議決の窓: 既定の60字だと次の行の提出年月日（2月13日）が入り、議決日を 2/13 に書き換えても通るので、afterWindow を10字（「原案可決3月6日」まで）に狭めた
+    id: "shiroishi-shigikai-r8",
+    title: "令和8年度 白石市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "白石市議会",
+    url: null,
+    urls: [
+      "https://www.city.shiroishi.miyagi.jp/site/gikai/507.html",
+      "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/28994.pdf",
+      "https://www.city.shiroishi.miyagi.jp/reiki/reiki_honbun/c207RG00000020.html",
+    ],
+    landingPage: "https://www.city.shiroishi.miyagi.jp/site/gikai/561.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "白石市議会（定数16・団体コード042064）",
+    license: "白石市のホームページに掲載している個々の情報（文章、画像、イラストなど）に関する諸権利は、原則として白石市に帰属します。本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。また、本ホームページの内容の全部または一部について、無断で改変することもできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "白石市議会",
+      asOf: "2025-03-10",
+      asOfText: "(令和7年3月10日現在)",
+      teisu: 16,
+      teisuText: "第91条第1項の規定により、16人とする。",
+      teisuUrl: "https://www.city.shiroishi.miyagi.jp/reiki/reiki_honbun/c207RG00000020.html",
+      vacancies: 0,
+      factionMarker: "\\(\\d+人\\)",
+      roster: {"url":"https://www.city.shiroishi.miyagi.jp/site/gikai/507.html","title":"白石市議会 会派別名簿（令和7年3月10日現在）","confirmUrls":["https://www.city.shiroishi.miyagi.jp/uploaded/attachment/28994.pdf"]},
+      factions: [
+        {"name":"新風未来の会","declared":"新風未来の会（8人）","members":["小川正人","四竈英夫","角張一郎","大内卓也","佐久間儀郎","松野久郎","佐藤秀行","佐久間順子"]},
+        {"name":"自民市民の会","declared":"自民市民の会（4人）","members":["沼倉啓介","澁谷政義","伊藤勝美","髙子秀明"]},
+        {"name":"信志の会","declared":"信志の会（2人）","members":["村上由紀","角張大治"]},
+        {"name":"日本共産党","declared":"日本共産党（1人）","members":["佐藤龍彦"]},
+        {"name":"公明党","declared":"公明党（1人）","members":["大森貴之"]},
+      ],
+      resolution: {"url":"https://www.city.shiroishi.miyagi.jp/uploaded/attachment/28994.pdf","title":"第475回白石市議会定例会（議案・審議結果）","billNo":"議案第35号","billName":"令和８年度白石市一般会計予算","sessionLabel":"第475回白石市議会定例会","decidedDate":"2026-03-06","result":"原案可決","afterWindow":10},
+    },
+  },
+  {
+    // 名簿: 角田市議会「会派名簿」（soshiki/19/90.html・更新日 2025年8月18日・現行ページ）。会派ごとの印字「（3人）」などを declared、「(N人)」の5つを factionMarker で照合
+    // 議決時点の構成: 議案・審議結果 PDF（2026-03-13 作成）の賛否表の表頭（会派の見出し＋氏名の縦書き）が名簿の15人・5会派と一致（目視。氏名は confirmUrls と賛否の列でパーサも照合）
+    // 定数16（soshiki/19/112.html・2019年の条例改正の案内）に対し現員15。1人が 2025-08-18 付けで辞職し、名簿は同日更新の版。欠員の人数を印字した原文が無いので teisu は掛けていない
+    // 「会派に所属しない議員」4人には副議長の堀田孝一・議長の馬場道晴を含む（名簿の備考）
+    // 賛否: 議案第21号の行は 賛成12・反対2（日本共産党角田市議団）・議長1（空欄の斜線・blank）。反対の記号は凡例が「×」、表の文字は「✕」（U+2715）。凡例の「－：退席又は欠席」は予算の行に無く、1語に決まらないので legend に入れていない
+    // 議決日の弱さ: 予算の行に提出年月日（2月17日）と議決年月日（3月12日）が並ぶので、議決日を 2/17 に書き換えても通る（越谷型）。目視で確認
+    // ライセンス・noDeepLink は予算の行と同じ（「トップページ以外へのリンクは原則として禁止します。」site/userguide/operation.html）
+    // PDF p.3 に人権擁護委員候補者の氏名（住所・居住地の印字なし）がある
+    id: "kakuda-shigikai-r8",
+    title: "令和8年度 角田市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "角田市議会",
+    url: null,
+    urls: [
+      "https://www.city.kakuda.lg.jp/soshiki/19/90.html",
+      "https://www.city.kakuda.lg.jp/uploaded/life/17069_90344_misc.pdf",
+    ],
+    landingPage: "https://www.city.kakuda.lg.jp/soshiki/19/17069.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "角田市議会（団体コード042081）",
+    license: "「角田市ホームページ」(city.kakuda.lg.jp)から発信するコンテンツの著作権は角田市に帰属します。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "角田市議会",
+      asOf: "2025-08-18",
+      asOfText: "更新日：2025年8月18日更新",
+      factionMarker: "\\(\\d+人\\)",
+      roster: {"url":"https://www.city.kakuda.lg.jp/soshiki/19/90.html","title":"角田市議会 会派名簿（2025年8月18日更新）","confirmUrls":["https://www.city.kakuda.lg.jp/uploaded/life/17069_90344_misc.pdf"]},
+      factions: [
+        {"name":"会派一心","declared":"会派一心（3人）","members":["菊地利衛","渡邊誠","戸村眞喜夫"]},
+        {"name":"かくだ未来倶楽部","declared":"かくだ未来倶楽部（3人）","members":["武藤広一","星隆悦","菅野マホ"]},
+        {"name":"会派翔誠","declared":"会派翔誠（3人）","members":["湯村勇","瀧口聖人","齋藤強"]},
+        {"name":"日本共産党角田市議団","declared":"日本共産党角田市議団（2人）","members":["日下七郎","八島定雄"]},
+        {"name":"会派に所属しない議員","declared":"会派に所属しない議員（4人）","members":["齋藤克敏","柄目孝治","堀田孝一","馬場道晴"],"independent":true},
+      ],
+      votes: {"url":"https://www.city.kakuda.lg.jp/uploaded/life/17069_90344_misc.pdf","title":"第436回定例会（令和8年2月定例会）議案・審議結果","basis":"member","legend":{"○":"賛成","✕":"反対"},"legendText":["○：賛成","×：反対","議長（馬場 道晴）は採決に加わりません"],"anchor":"令和８年度角田市一般会計予算","headerBbox":true,"symbols":"○○○○○○○○○✕✕○○○","columns":[{"label":"菊地利衛"},{"label":"渡邊誠"},{"label":"戸村眞喜夫"},{"label":"武藤広一"},{"label":"星隆悦"},{"label":"菅野マホ"},{"label":"湯村勇"},{"label":"瀧口聖人"},{"label":"齋藤強"},{"label":"日下七郎"},{"label":"八島定雄"},{"label":"齋藤克敏"},{"label":"柄目孝治"},{"label":"堀田孝一"}],"blank":[{"label":"馬場道晴","stance":"議長","evidence":"議長（馬場 道晴）は採決に加わりません"}]},
+      resolution: {"url":"https://www.city.kakuda.lg.jp/uploaded/life/17069_90344_misc.pdf","title":"第436回定例会（令和8年2月定例会）議案・審議結果","billNo":"議案第21号","billName":"令和８年度角田市一般会計予算","sessionLabel":"第４３６回定例会","decidedDate":"2026-03-12","result":"原案可決"},
+    },
+  },
+  {
+    // 名簿は「会派別名簿」（掲載日 2026年1月30日更新・「令和8年1月30日～」）。現行のページがそのまま議決前の版。議決日（3/17）の会議録の名簿（出席13人・欠席1人・欠員1人）に14名全員が出る
+    // 市議会だより238号 p.6 の「会派・交渉団体（令和８年２月１０日現在）」とも全員・全会派が一致（目視）。同じ号は議員でない人の「氏名（地区名）」（人権擁護委員候補者）があるので urls に入れない
+    // 欠員1は議席5番（1/21 の臨時会の賛否表には小松正和議員の名があり、2/4 の臨時会では欠員。だより238号）。会派名簿の基準日より前に抜けている
+    // 議決は会議録（令和８年第553回定例会 第３日・3/17）。予算7件（議第7〜13号）を一括で「予算特別委員長報告の議案７件は原案可決でありますが、予算特別委員長報告のとおり決することに御異議ありませんか。」と諮り、異議なしで決した（resultBlock）。だより238号の結果表も議第７号「原案可決」（目視）
+    // 会派に属しない1名の見出しは原典の語「会派に属しない者」のまま
+    // 賛否: だよりの賛否一覧表は賛否が分かれた議案だけで、R8 当初予算の行は無い（異議なしの簡易採決）
+    id: "kaminoyama-shigikai-r8",
+    title: "令和8年度 上山市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "上山市議会",
+    url: null,
+    urls: [
+      "https://www.city.kaminoyama.yamagata.jp/site/gikai/kaihabetu.html",
+      "https://www.city.kaminoyama.yamagata.dbsr.jp/631442?Template=document&Id=394",
+      "https://www.city.kaminoyama.yamagata.dbsr.jp/631442?Template=document&Id=393",
+      "https://www.city.kaminoyama.yamagata.jp/site/gikai/yakuwari.html",
+    ],
+    landingPage: "https://www.city.kaminoyama.yamagata.jp/site/gikai/kaihabetu.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "上山市議会（定数15・団体コード062073）",
+    license: "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として上山市に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "上山市議会",
+      asOf: "2026-01-30",
+      asOfText: "令和8年1月30日～",
+      teisu: 15,
+      teisuText: "15人の市議会議員で構成される議会",
+      teisuUrl: "https://www.city.kaminoyama.yamagata.jp/site/gikai/yakuwari.html",
+      vacancies: 1,
+      vacanciesText: "欠　　員（１人）",
+      vacanciesUrl: "https://www.city.kaminoyama.yamagata.dbsr.jp/631442?Template=document&Id=394",
+      factionMarker: "\\(\\d+人\\)",
+      roster: {"url":"https://www.city.kaminoyama.yamagata.jp/site/gikai/kaihabetu.html","title":"会派別名簿（令和8年1月30日～）","confirmUrls":["https://www.city.kaminoyama.yamagata.dbsr.jp/631442?Template=document&Id=394"]},
+      factions: [
+        {"name":"蔵王","declared":"（3人）","members":["谷江正照","尾形みち子","長澤長右衛門"]},
+        {"name":"市民クラブ","declared":"（3人）","members":["佐藤昇","枝松直樹","中川とみ子"]},
+        {"name":"孝山会","declared":"（5人）","members":["大沢芳朋","髙橋要市","川崎朋巳","棚井裕一","木村泰之"]},
+        {"name":"無所属の会","declared":"（2人）","members":["守岡等","川口豊"]},
+        {"name":"会派に属しない者","declared":"（1人）","members":["川口宏美"],"independent":true},
+      ],
+      resolution: {"url":"https://www.city.kaminoyama.yamagata.dbsr.jp/631442?Template=document&Id=393","title":"令和８年第553回定例会（第３日・3月17日）会議録 本文","alsoUrls":["https://www.city.kaminoyama.yamagata.dbsr.jp/631442?Template=document&Id=394"],"resultBlock":{"heading":"予算特別委員長報告の議案７件は原案可決でありますが"},"farOk":["decidedDate"],"decidedDateText":"令和８年３月１７日（火曜日）午前１０時　開議","billNo":"議第７号","billName":"令和８年度上山市一般会計予算","sessionLabel":"令和８年第553回定例会","decidedDate":"2026-03-17","result":"原案可決"},
+    },
+  },
+  {
+    // 名簿は議決前の魚拓（2025-04-21 捕捉）の「会派選出議員・委員名簿」（令和６年４月４日変更・正副議長と委員の任期は令和８年３月３１日まで）。発行元の同じ URL は議決後の版（令和8年9月15日変更）に差し替わっている
+    // 議決後の版（confirmUrls）に16名全員が出る。議決後の 4/6 に茂出木純也議員が六合会から会派に属さない議員へ移った（なんよう議会だより186号 p.16 の「令和８年４月６日現在」）。議決時の3月定例会の一般質問の欄（同号 p.10）は「茂出木純也（六合会）」
+    // 【推定】基準日（R6.4.4）から議決（R8.3.19）まで会派の異動は無い。支え: 議会だより179〜184・186号の一般質問の会派欄、令和7年度の政務活動費（会派3つと無会派の遠藤・島津・濱田・小松の4名）、令和７年４月１日現在の会派別人数 7・3・2・4（議会要覧。住所つきなので urls に入れない）
+    // 条例定数16は住所つきの議会要覧にしか見つからないので teisu は持たせず、会派の人数の印字（7・3・2・4）と会派の数で照合する
+    // 会派の照合は label 方式（委員会の欄の「氏名(会派名)」）。区間だけだと、同じページに会派名と氏名が繰り返し出るため真政会と会派に属さない議員の1人ずつの入れ替えが通った（実測）
+    // 賛否: 議会だより186号に賛否の表が無い
+    // 結果: 同じページの前文「委員会に付託されていた全ての議案、新年度予算案を原案どおり可決しました。」の語（resultBlock）。議案の表の予算の行の結果の欄は「議決」とだけ印字されている（可否の語ではないので使わない）
+    id: "nanyo-shigikai-r8",
+    title: "令和8年度 南陽市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "南陽市議会",
+    url: null,
+    urls: [
+      "https://web.archive.org/web/20250421101640id_/http://www.city.nanyo.yamagata.jp/meibo/123",
+      "http://www.city.nanyo.yamagata.jp/meibo/123",
+      "http://www.city.nanyo.yamagata.jp/teireigaiyo/6395",
+    ],
+    landingPage: "http://www.city.nanyo.yamagata.jp/teireigaiyo/6395",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "南陽市議会（団体コード062138）",
+    license: "南陽市ホームページに掲載している文書、画像などのファイルやその内容(以下「内容等」という)については、原則として南陽市に帰属します。ただし、一部の内容等の著作権は、原著作者が所有しています。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、当市ホームページに掲載されている内容等のコンテンツの引用及び転載をされる際には、ホームページ管理者にメールなどでご相談ください。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "南陽市議会",
+      asOf: "2024-04-04",
+      asOfText: "令和６年４月４日変更",
+      labelWindow: 12,
+      factionMarker: "\\(\\d+名\\)[^()、◎]{4,6}(\\(会長\\)|、)",
+      roster: {"url":"https://web.archive.org/web/20250421101640id_/http://www.city.nanyo.yamagata.jp/meibo/123","title":"議会会派選出議員及び委員（令和６年４月４日変更・Internet Archive 2025-04-21 捕捉）","confirmUrls":["http://www.city.nanyo.yamagata.jp/meibo/123"]},
+      factions: [
+        {"name":"保守公明クラブ","declared":"保守公明クラブ(７名)","members":["山口裕昭","伊藤英司","大友太朗","佐藤和広","中村孝律","外山弘樹","佐藤信行"],"label":"保守公明クラブ"},
+        {"name":"六合会","declared":"六合会（りくごうかい）(３名)","members":["須藤清市","茂出木純也","髙岡遼多"],"label":"六合会"},
+        {"name":"真政会","declared":"真政会（２名）","members":["板垣致江子","高橋一郎"],"label":"真政会"},
+        {"name":"会派に属さない議員","declared":"会派に属さない議員(４名)","members":["小松武美","濱田藤兵衛","島津善衞門","遠藤榮吉"],"label":"会派に属さない議員","independent":true},
+      ],
+      resolution: {"url":"http://www.city.nanyo.yamagata.jp/teireigaiyo/6395","title":"令和８年３月定例会（議案内容・議決結果）","billNo":"議第６号","billName":"令和８年度南陽市一般会計予算","sessionLabel":"令和８年３月定例会","decidedDate":"2026-03-19","result":"原案どおり可決","resultBlock":{"heading":"委員会に付託されていた全ての議案、新年度予算案を原案どおり可決しました。"}},
+    },
+  },
+  {
+    // 名簿: 議決後の議会だより No.83 p.8「賛否の分かれた議案の採決結果」の表頭（議席1〜18番の氏名と会派）。議決時点の構成そのもの（湯沢・一宮の型）。会派は氏名の直後の「（八起会）」を label で照合。基準日の印字が無いので asOf は議決日
+    // 議決後の 2026-05-01 に任期が替わり（定数18から17）、今の会派別議員名簿（site/gikai/1047.html・2026-05-15 更新）は新しい議員の構成なので使わない。議決前の版は Wayback が 2025-01-16 まで、WARP は館内限定公開
+    // 人数の網: 定数18（市議会のしくみのページの令和4年5月1日〜の行）＝現員18、議決当日の会議録の「ただいまの出席議員は18名であります。」、会議録の出席議員の欄に18人全員（confirmUrls・欠席なし）
+    // 議決: 議決結果 PDF の行（原案可決）。この PDF は議案番号が件名の後ろの行に組まれるので、番号は会議録の「議案第30号 令和８年度八幡平市一般会計予算」で照合（alsoUrls）。議決日は議会だより p.8 の「令和８年度八幡平市一般会計予算・３月17日本会議」（farOk）。会議録の発言は「委員長報告のとおり可決されました」
+    // 賛否: 議会だより p.8 の表。記号でなく「賛成」「反対」の語。議長（工藤隆一・八起会）の列は「ー」で凡例が無いので blank とし、会議録の「議長（工藤隆一君）」で照合
+    // No.83 の訂正のお知らせ（site/gikaidayori/31157.html）は p.4 の写真説明と p.6 の条例名だけで、p.8 の表には掛からない
+    // 会派ごとの人数の印字は無い（noDeclaredCount）。氏名と会派名の並びで1人ずつ照合する
+    id: "hachimantai-shigikai-r8",
+    title: "令和8年度 八幡平市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "八幡平市議会",
+    url: null,
+    urls: [
+      "https://www.city.hachimantai.lg.jp/uploaded/attachment/27031.pdf",
+      "https://www.city.hachimantai.lg.jp/uploaded/attachment/26586.pdf",
+      "https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/r08/r080317.html",
+      "https://www.city.hachimantai.lg.jp/site/gikai/1023.html",
+    ],
+    landingPage: "https://www.city.hachimantai.lg.jp/site/gikaidayori/30706.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "八幡平市議会（定数18・団体コード032140）",
+    license: "八幡平市ホームページに掲載されている情報（文章、写真、イラスト等）は、著作権の対象となっています。また、八幡平市ホームページ自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "八幡平市議会",
+      asOf: "2026-03-17",
+      asOfText: "令和８年第１回定例会 賛否の分かれた議案の採決結果",
+      teisu: 18,
+      teisuText: "令和4年5月1日〜：18人（令和3年7月9日一部改正の「八幡平市議会議員定数条例」を適用）",
+      teisuUrl: "https://www.city.hachimantai.lg.jp/site/gikai/1023.html",
+      vacancies: 0,
+      totalText: {"text":"ただいまの出席議員は18名であります。","url":"https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/r08/r080317.html"},
+      labelWindow: 8,
+      roster: {"url":"https://www.city.hachimantai.lg.jp/uploaded/attachment/27031.pdf","title":"はちまんたい議会だより「ギカイのひろば」No.83（令和8年5月14日発行）p.8「賛否の分かれた議案の採決結果」","confirmUrls":["https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/r08/r080317.html"]},
+      factions: [
+        {"name":"八起会","members":["外山一則","田村正元","関治人","羽沢寿隆","勝又安正","立花安文","井上辰男","工藤隆一"],"label":"（八起会）","noDeclaredCount":true},
+        {"name":"日本共産党","members":["齊藤隆雄","髙橋悦郎"],"label":"（日本共産党）","noDeclaredCount":true},
+        {"name":"自由クラブ","members":["熊澤博","工藤直道"],"label":"（自由クラブ）","noDeclaredCount":true},
+        {"name":"市民クラブ","members":["渡辺義光","髙橋光幸"],"label":"（市民クラブ）","noDeclaredCount":true},
+        {"name":"松西会","members":["工藤多弘","古川津好"],"label":"（松西会）","noDeclaredCount":true},
+        {"name":"無会派","members":["山口朋文","北口功"],"label":"（無会派）","noDeclaredCount":true,"independent":true},
+      ],
+      votes: {"url":"https://www.city.hachimantai.lg.jp/uploaded/attachment/27031.pdf","title":"はちまんたい議会だより「ギカイのひろば」No.83 p.8「賛否の分かれた議案の採決結果」","basis":"member","legend":{"賛成":"賛成","反対":"反対"},"anchor":"令和８年度八幡平市一般会計予算","symbolSep":",","symbols":"賛成,賛成,賛成,反対,賛成,賛成,賛成,賛成,賛成,賛成,賛成,賛成,賛成,賛成,反対,賛成,賛成","columns":[{"label":"山口朋文"},{"label":"外山一則"},{"label":"田村正元"},{"label":"齊藤隆雄"},{"label":"関治人"},{"label":"羽沢寿隆"},{"label":"工藤多弘"},{"label":"勝又安正"},{"label":"北口功"},{"label":"熊澤博"},{"label":"立花安文"},{"label":"渡辺義光"},{"label":"工藤直道"},{"label":"古川津好"},{"label":"髙橋悦郎"},{"label":"髙橋光幸"},{"label":"井上辰男"}],"blank":[{"label":"工藤隆一","stance":"議長","evidence":"議長（工藤隆一君）","evidenceUrl":"https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/r08/r080317.html"}]},
+      resolution: {"url":"https://www.city.hachimantai.lg.jp/uploaded/attachment/26586.pdf","title":"令和８年八幡平市議会第１回定例会 議決結果","alsoUrls":["https://www.city.hachimantai.lg.jp/shigikai/kaigiroku/r08/r080317.html","https://www.city.hachimantai.lg.jp/uploaded/attachment/27031.pdf"],"farOk":["decidedDate"],"decidedDateText":"令和８年度八幡平市一般会計予算・３月17日本会議","billNo":"議案第30号","billName":"令和８年度八幡平市一般会計予算","sessionLabel":"令和８年八幡平市議会第１回定例会","decidedDate":"2026-03-17","result":"原案可決"},
+    },
+  },
+  {
+    // 名簿: 会派別名簿のページ（更新日 2026年4月1日）の会派ごとの区間。議決（3/17）の2週間後の版で、議決前の版は魚拓0件・WARP は館内限定公開で取れない。基準日の印字が無いので asOf は議決日（足立・箕面の前例）、asOfText は議会だより第137号の「令和７年度 政務活動費執行状況」（年度の表・寒河江の型）
+    // 議決時点の根拠: 同じ定例会の議会だより第136号 p.10 の一般質問の一覧に、3会派の8人全員が会派名つきで出る（創生会3・とうほく未来創生2・日本共産党3）。創生会はこの原典の「氏名（創生会）」でパーサが照合し（label）、ほかの2会派は目視。会派に属さない8人は第137号 p.17 の令和7年度政務活動費の表の、議員個人への交付の行の枠で照合。表の注記の会派の異動は R7.8.19 の碧い風の解散だけ
+    // 【推定】3/17 と 4/1 の間に会派の出入りが無いこと（一般質問の一覧・年度の政務活動費の表・4/1 の名簿の3つが全員一致）
+    // 中野貴徳議員は 3/31 付けで議員辞職（第137号 p.17）。議決当日は在職で、賛否の表では「欠」。今の会派別名簿は「会派に所属しない議員（8人）」の見出しのまま7人だけを並べる。見出しの8人は中野議員を含む人数と読み、declared に使った
+    // 会派名: 名簿のページの字のまま「日本共産党陸前高田市議団」（議会だよりは「日本共産党」）
+    // 議決: 第1回定例会審議結果の表の行。結果は原案可決（起立採決・賛成12・反対2＝第136号 p.8 の本文と賛否の列が一致）。この予算への附帯決議案（発議第1号）は否決
+    // 賛否: 第136号 p.9 の採決状況一覧。anchor は -raw で前の行の最後の記号「議」（議長の列）が議案番号の直前に続き、「議案第16号」だけでは語の途中とみなされて読めないので、その1字を含めて「議議案第16号」にした
+    // 定数の原文は見つからないので scope にも書かない（議員名簿 3/6026.html は自宅住所つきなので使わない）
+    id: "rikuzentakata-shigikai-r8",
+    title: "令和8年度 陸前高田市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "陸前高田市議会",
+    url: null,
+    urls: [
+      "https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/3/6028.html",
+      "https://www.city.rikuzentakata.iwate.jp/material/files/group/57/136_10-11.pdf",
+      "https://www.city.rikuzentakata.iwate.jp/material/files/group/57/137_16-17.pdf",
+      "https://www.city.rikuzentakata.iwate.jp/material/files/group/57/136_8-9.pdf",
+      "https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/4/R801190/9444.html",
+    ],
+    landingPage: "https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/4/R801190/9444.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "陸前高田市議会（団体コード032107）",
+    license: "当ホームページに掲載されている情報は、明記されているものを除き、すべて陸前高田市が著作権を保有しています。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "陸前高田市議会",
+      asOf: "2026-03-17",
+      asOfText: "令和７年度 政務活動費執行状況",
+      noTotalReason: "定数を印字した住所の無い原典が見つからない（議員名簿のページは自宅住所つき）。全員は議決の議員ごとの賛否の列（16列）との1対1で照合する",
+      labelUrl: "https://www.city.rikuzentakata.iwate.jp/material/files/group/57/136_10-11.pdf",
+      labelWindow: 12,
+      roster: {"url":"https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/3/6028.html","title":"会派別名簿（更新日 2026年4月1日）"},
+      factions: [
+        {"name":"創生会","members":["福田利喜","鵜浦昌也","菅野秀一郎"],"label":"（創生会）","declared":"創生会（3人）"},
+        {"name":"とうほく未来創生","members":["木村聡","佐々木良麻"],"declared":"とうほく未来創生（2人）"},
+        {"name":"日本共産党陸前高田市議団","members":["藤倉泰治","大坪涼子","伊勢純"],"declared":"日本共産党陸前高田市議団（3人）"},
+        {"name":"会派に所属しない議員","members":["小林卓","大和田加代子","中野貴徳","佐々木一義","大坂俊","菅野広紀","伊藤明彦","及川修一"],"independent":true,"url":"https://www.city.rikuzentakata.iwate.jp/material/files/group/57/137_16-17.pdf","page":1,"box":[336,275,84,122],"declared":"会派に所属しない議員（8人）","declaredIn":"https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/3/6028.html","nameAbsentReason":"議会だより第137号 p.17 の政務活動費執行状況の表は、会派に属さない議員を1人1行で並べ、行に「会派に所属しない議員」の字が無い（表の上の本文に「会派に属さない議員は議員個人に交付」）。枠の本文は氏名のほか「(R7.9月分から)(R7.9月分から)」だけ","noSiblingReason":"会派に属さない議員8人だけを政務活動費の表（別のファイル）で照合し、3会派は会派別名簿のページで照合するため、同じファイルに会派の枠が無い"},
+      ],
+      votes: {"url":"https://www.city.rikuzentakata.iwate.jp/material/files/group/57/136_8-9.pdf","title":"りくぜんたかた市議会だより 第136号 p.9「採決状況一覧」","basis":"member","legend":{"○":"賛成","×":"反対","欠":"欠席","議":"議長"},"legendText":"「〇」は賛成、「×」は反対、「欠」は欠席、「議」は議長のため採否に参加せず。","anchor":"議議案第16号","symbols":"○○○○○欠×○○○×○○○○議","columns":[{"label":"佐々木良麻"},{"label":"菅野秀一郎"},{"label":"小林卓"},{"label":"木村聡"},{"label":"大和田加代子"},{"label":"中野貴徳"},{"label":"伊勢純"},{"label":"佐々木一義"},{"label":"大坂俊"},{"label":"菅野広紀"},{"label":"大坪涼子"},{"label":"福田利喜"},{"label":"藤倉泰治"},{"label":"伊藤明彦"},{"label":"鵜浦昌也"},{"label":"及川修一"}]},
+      resolution: {"url":"https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/4/R801190/9444.html","title":"令和8年第1回定例会審議結果","table":"row","billNo":"議案第16号","billName":"令和8年度陸前高田市一般会計予算","sessionLabel":"令和8年第1回定例会","decidedDate":"2026-03-17","decidedDateText":"令和8年3月17日","result":"原案可決"},
+    },
+  },
+  {
+    // 名簿は議決（3/19）の後の 2026-04-07 の WARP 捕捉でも「令和7年5月27日現在」のまま＝議決時点の構成。今のページも本文は同じ（2026-12-25 に確認）だが、改選・異動で上書きされるので捕捉を原典にする
+    // 全議員の氏名は、同じ定例会の「議案賛否一覧」（議案第46号・3/19 議決）の表頭の18人と一致する
+    // この賛否一覧は割れた議案だけの表で、当初予算（議案第37号）の行が無い。賛否は載せていない
+    // 議案番号は原典の「3 議案」の表の番号の欄の字のまま（37）
+    // 定数の原文は「議会のしくみ」。同じページの「現員数(令和8年4月1日現在) 18人」で欠員なし
+    // 名簿は人数の印字が無い（リンク先の PDF には6名・5名・3名・4名とあり、書き写しと一致）
+    // 議会のしくみのページと議決結果表の人事案件に候補者の氏名は無い
+    // 会派の数の網（factionMarker）は会派ごとに1人の「会長」と、無会派の見出し（表題とセルで2度続けて出る）。これで無会派を誠心会へ合流させた書き写しが止まる
+    id: "kazuno-shigikai-r8",
+    title: "令和8年度 鹿角市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "鹿角市議会",
+    url: null,
+    urls: [
+      "https://warp.ndl.go.jp/20260416/20260407073826id_/https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/3/2/7534.html",
+      "https://www.city.kazuno.lg.jp/material/files/group/18/0803sanpi.pdf",
+      "https://www.city.kazuno.lg.jp/material/files/group/18/0803giketukekka.pdf",
+      "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/5/3076.html",
+    ],
+    landingPage: "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/6/14024.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "鹿角市議会（定数18・団体コード052094）",
+    license: "鹿角市ホームページに掲載されている記事、図表、写真等は著作権の対象となっています。また、ホームページ全体も編集著作権の対象となっており、これらは鹿角市に帰属します。これらの情報について、著作権法上認められている場合を除き、無断で複製、転用等することはできません。また、本ホームページの内容の全部または一部について無断で改変することもできません。鹿角市ホームページの内容を転載・掲載する場合は,どのような形式・媒体を利用する場合で鹿角市へ届け出をお願いします。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "鹿角市議会",
+      asOf: "2025-05-27",
+      asOfText: "令和7年5月27日現在の会派等の構成は次のとおりです。",
+      teisu: 18,
+      teisuText: "条例定数 18人",
+      teisuUrl: "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/5/3076.html",
+      vacancies: 0,
+      roster: {"url":"https://warp.ndl.go.jp/20260416/20260407073826id_/https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/3/2/7534.html","title":"会派別議員名簿（令和7年5月27日現在）の国立国会図書館 WARP の捕捉（2026-04-07）","confirmUrls":["https://www.city.kazuno.lg.jp/material/files/group/18/0803sanpi.pdf"]},
+      factions: [
+        {"name":"鹿真会・公明","members":["中山一男","兎澤祐一","舘花一仁","佐藤大介","田村富男","児玉悦朗"],"noDeclaredCount":true},
+        {"name":"新時代かづの","members":["湯瀬弘充","奈良明日香","綱木裕一","赤坂勲","栗山尚記"],"noDeclaredCount":true},
+        {"name":"誠心会","members":["宮野和秀","浅石昌敏","成田哲男"],"noDeclaredCount":true},
+        {"name":"無会派","members":["丸岡孝文","保田直美","安保真希","松村託磨"],"independent":true,"noDeclaredCount":true},
+      ],
+      resolution: {"url":"https://www.city.kazuno.lg.jp/material/files/group/18/0803giketukekka.pdf","title":"令和8年第2回鹿角市議会定例会 議案等審議結果一覧表","billNo":"37","billName":"令和8年度鹿角市一般会計予算","sessionLabel":"令和8年第2回鹿角市議会定例会","decidedDate":"2026-03-19","result":"原案可決"},
+      factionMarker: "(?<!副)会長|無会派\\s*無会派",
+    },
+  },
+  {
+    // 名簿は議決（3/17）の後の 2026-04-07 の WARP 捕捉の「会派議員名簿」のページ（更新日 2025年03月18日）からリンクされていた版＝議決時点の構成。今のページは 4/12 の市議選の後の版（令和8年4月23日現在・別ファイル）で、この PDF は現行サイトで 404
+    // 議決当日の会議録（3月定例会5日目）の出席議員16人（欠席なし）と全員が一致することを目視で確かめた。会議録の本文は「蓬田司」の「蓬」の字が文字として取れない（画像では読める）ので confirmUrls には入れず、総数「出席議員（１６人）」だけを機械で照合する
+    // 議会だより №90（2026年4月1日）の「現職議員で構成する全６会派」とも合う
+    // 賛否: 会議録では議案第1号から第32号までを一括して「御異議なしと認めます」。議員ごとの表は無いので載せていない
+    // 議決日は議決結果の表の外（見出し「議決年月日：令和8年3月17日」）にある
+    // 会議録には人事案件の候補者の氏名（住所・居住地なし）が出る（p.140）
+    // 定数の原文のページは改選後の版（任期は令和12年まで）。定数の値だけに使う
+    id: "oga-shigikai-r8",
+    title: "令和8年度 男鹿市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "男鹿市議会",
+    url: null,
+    urls: [
+      "https://warp.ndl.go.jp/20260418/20260407033915id_/https://www.city.oga.akita.jp/material/files/group/16/kaihabetugiinnmeibo_r7_3_10.pdf",
+      "https://warp.ndl.go.jp/20260418/20260407033915id_/https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/1843.html",
+      "https://www.city.oga.akita.jp/material/files/group/16/202603teireikaigiketukekka.pdf",
+      "https://www.city.oga.akita.jp/material/files/group/16/r8_3gatuteireikai5.pdf",
+      "https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/1846.html",
+    ],
+    landingPage: "https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/giketsukekka/8269.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "男鹿市議会（定数16・団体コード052060）",
+    license: "男鹿市ホームページに掲載されている文章や画像等は、男鹿市または、文章、画像等提供者に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "男鹿市議会",
+      asOf: "2025-03-10",
+      asOfText: "令和７年３月１０日現在",
+      teisu: 16,
+      teisuText: "男鹿市では条例で16人となっており",
+      teisuUrl: "https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/1846.html",
+      vacancies: 0,
+      totalText: {"text":"出席議員（１６人）","url":"https://www.city.oga.akita.jp/material/files/group/16/r8_3gatuteireikai5.pdf"},
+      roster: {"url":"https://warp.ndl.go.jp/20260418/20260407033915id_/https://www.city.oga.akita.jp/material/files/group/16/kaihabetugiinnmeibo_r7_3_10.pdf","title":"男鹿市議会 会派議員名簿（令和７年３月１０日現在・国立国会図書館 WARP 2026-04-07 捕捉）","linkedFrom":{"url":"https://warp.ndl.go.jp/20260418/20260407033915id_/https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/1843.html","text":"会派別議員名簿 (PDFファイル: 48.9KB)"}},
+      factions: [
+        {"name":"市民クラブ","members":["畠山富勝","船木正博","鈴木元章","太田穣","小野肇"],"declared":"市民クラブ ５","box":[64,157,467,154],"page":1},
+        {"name":"政和会","members":["三浦利通","笹川圭光","蓬田司","吉田洋平","小松穂積"],"declared":"政和会 ５","box":[64,313,467,154],"page":1},
+        {"name":"明政会","members":["佐藤誠","古仲清尚","吉田清孝"],"declared":"明政会 ３","box":[64,469,467,104],"page":1},
+        {"name":"日本共産党","members":["安田健次郎"],"declared":"日本共産党 １","box":[64,575,467,54],"page":1},
+        {"name":"公明党","members":["進藤優子"],"declared":"公明党 １","box":[64,631,467,55],"page":1},
+        {"name":"新風会","members":["田井博之"],"declared":"新風会 １","box":[64,688,467,55],"page":1},
+      ],
+      resolution: {"url":"https://www.city.oga.akita.jp/material/files/group/16/202603teireikaigiketukekka.pdf","title":"令和8年3月男鹿市議会定例会提出案件の議決結果","billNo":"議案第24号","billName":"令和８年度男鹿市一般会計予算について","sessionLabel":"令和8年3月男鹿市議会定例会","decidedDate":"2026-03-17","result":"原案可決","farOk":["decidedDate"],"decidedDateText":"議決年月日：令和8年3月17日"},
+    },
+  },
+  {
     // 江別市議会（団体コード 012173）。名簿は「会派」（site/gikai/8025.html・「令和7年6月11日現在」・掲載日 2025年6月11日更新）の議決前の魚拓 20260123072452 の id_。会派名から次の会派名までの区間方式（6会派25人。会派ごとの人数の印字は無い）。CDX のダイジェストは 2026-01-23 と議決後の 2026-05-20 で同じ（議決をまたいで改版されていない）で、今の発行元のページも同じ掲載日・同じ本文
     // 議決時点の構成: 議決当日（3/25）の「令和８年 第１回定例会 議案等に係る賛否の結果」（80696.pdf・作成 2026-03-26）の表頭が、政和会7・公明党5・民主・市民の会5・えべつ地域創生の会4・日本共産党議員団2・無所属1・無所属1 の会派の見出しの下に25人の氏名で、名簿と全員・会派ごとに一致する（賛否の列で全員を照合・会派の対応は目視）。名簿の「無所属」は1つの見出しに2人を並べるので、名簿の書き方のまま1つの independent（無所属・2人）として書いた
     // 人数の網: 定数25（「議会の運営」442.html の議決前の魚拓 20260219063106「市民の代表として選ばれた25人（定数）の議員で構成し」）＝現員25・欠員0 と、賛否の列（24列＋議長の blank）が名簿の全員とちょうど対応すること。会派ごとの人数の印字は名簿にも賛否表にも無い（noDeclaredCount）
