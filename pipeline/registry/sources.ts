@@ -85268,6 +85268,288 @@ export const SOURCES: SourceEntry[] = [
   // ---- 第217巡ここまで ----
   // ---- 第228巡: 議会の構成（瀬戸内・四国・山口）。docs/data-sources.md §6-39 ----
   {
+    // 美作市議会（団体コード 332151）。会派名を議員名簿の議員ごとの欄「会派：○○」に載せる（1人の会派が3つある）。会派名簿・会派ごとの人数のページは無い。会派制の条例・規程の原文は未確認（政務活動費のページに「令和3年度までは各会派ごとに交付しています。」）
+    // 名簿: 議員名簿のページ（1450088758164.html）の WARP 2025-12-05 の収集。会派は氏名の直後の「会派：○○」を略称（label）として照合する（labelWindow 34 は読み仮名と議席番号を挟むため）。このページには日付の印字が無いので、asOf は収集日、asOfText は「議員数16名（定数16）」（蕨の前例）
+    // 議決時点の構成の根拠: 議決（2026-02-27）の前 2025-12-05 と後 2026-03-05 の WARP の収集、2026-07-19 の Wayback、2026-12-25 の発行元の版で、名簿の部分（議席番号・氏名・会派）が全文一致。12/5〜2/27 に変わって元に戻った可能性だけは否定できない【推定】。議決当日の賛否表に16人全員が出る（confirmUrls）
+    // 会派に属さない議員: 名簿に「会派：」の行が無い9人（島いったつ・中西竜太・新免まさのり・角南良雄・和田いさお・青山慶・中山忠明・鈴木悦子・安藤功）。原典に「無所属」等の語は無いので INDEPENDENT_NAMES の「会派に属さない議員」とし（柳川の前例）、在籍は議決当日の賛否表（p.3）の表頭の1人ずつの枠で照合する
+    // 人数の網: 「議員数16名（定数16）」＝現員16（teisu）。会派ごとの人数の印字は無い（noCountReason）
+    // 議決: 「議会結果：第1回（3月）定例会」（803kekka.pdf・作成 2026-02-27）の行「議案第22号 令和８年度美作市一般会計予算 令和8年2月27日 原案可決」。会期名は同日の賛否表の表題「令和８年３月定例会」
+    // 賛否: 議員ごと。美作市議会だより第18号（令和8年3月定例会）p.9 の表の議案第22号の行「可決 〇×15 議」（凡例「賛成：〇 賛成でない：× … 議長：議（議長は表決に加わりません。)」）。賛成15・議長1（安藤功）。市のサイトの賛否表 803sanpi.pdf も同じ並び（目視）だが凡例が無いので使わない。第18号の注記「賛否状況は、議員の申告等に基づいて作成しています。」
+    // ライセンス: 予算の行（mimasaka-yosansho-r8）と同じ「著作権について」の原文（議会のページも市の公式サイト）。noDeepLink は予算の行に無く、付けない
+    // raw の個人情報: 5件とも全文を検索し、電話・〒は議会事務局・市役所のものだけ。議案の人事案件は件名だけ。第18号 p.2 に議員研修会の講師（議員でない人）の氏名と所属の寺の名前が1人ある（居住地・年齢なし）
+    // 照合の残った弱さ: 会派のある議員を枠ごと「会派に属さない議員」へ移す（枠は会派の有無を照合しない）、会派名と略称を一緒に切り詰める（「公明党」）、会派に属さない議員の呼び名を無所属に替える、議決日の年、asOf だけの書き換え、が通る
+    // 1人の会派3つは、名簿が「会派：○○」と会派名で載せるので会派名のまま書き、independent にしていない（浜田の前例）。改ざん38通り中5通りが通る、の確認はこれを直す前の書き写しに対するもの
+    id: "mimasaka-shigikai-r8",
+    title: "令和8年度 美作市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "美作市議会",
+    url: null,
+    urls: [
+      "https://warp.ndl.go.jp/20251206/20251205211536id_/https://www.city.mimasaka.lg.jp/shisei/shigikai/meibo/1450088758164.html",
+      "https://warp.ndl.go.jp/20260305/20260305003742id_/https://www.city.mimasaka.lg.jp/shisei/shigikai/meibo/1450088758164.html",
+      "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+      "https://www.city.mimasaka.lg.jp/material/files/group/35/803kekka.pdf",
+      "https://www.city.mimasaka.lg.jp/material/files/group/35/gikaidayori-18.pdf",
+    ],
+    landingPage: "https://www.city.mimasaka.lg.jp/shisei/shigikai/kekka/8690.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "美作市議会（定数16・団体コード332151）",
+    license: "本サイト上のコンテンツは、美作市およびその他団体ならびに第三者が有する著作権により保護されております。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用等を希望される方は、各ページに記載されている担当所属へ、事前にご相談ください。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "美作市議会",
+      asOf: "2025-12-05",
+      asOfText: "議員数16名（定数16）",
+      teisu: 16,
+      teisuText: "議員数16名（定数16）",
+      teisuUrl: "https://warp.ndl.go.jp/20251206/20251205211536id_/https://www.city.mimasaka.lg.jp/shisei/shigikai/meibo/1450088758164.html",
+      labelWindow: 34,
+      roster: {
+        url: "https://warp.ndl.go.jp/20251206/20251205211536id_/https://www.city.mimasaka.lg.jp/shisei/shigikai/meibo/1450088758164.html",
+        title: "美作市議会 議員名簿（2025年12月5日 国立国会図書館 WARP 収集）",
+        confirmUrls: [
+          "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+          "https://warp.ndl.go.jp/20260305/20260305003742id_/https://www.city.mimasaka.lg.jp/shisei/shigikai/meibo/1450088758164.html",
+        ],
+      },
+      factions: [
+        {
+          name: "美作躍動会",
+          label: "会派：美作躍動会",
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["山本真樹", "西山正志"],
+        },
+        {
+          name: "公明党美作市議団",
+          label: "会派：公明党美作市議団",
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["和田広宣", "山本雅彦"],
+        },
+        {
+          name: "勇智会",
+          label: "会派：勇智会",
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["うねめよりえ"],
+        },
+        {
+          name: "美聞直道会",
+          label: "会派：美聞直道会",
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["神原一寿"],
+        },
+        {
+          name: "美作をよくする会",
+          label: "会派：美作をよくする会",
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["西村大司"],
+        },
+        {
+          name: "会派に属さない議員",
+          independent: true,
+          url: "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+          page: 3,
+          box: [412, 64, 17, 80],
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["島いったつ"],
+          nameAbsentReason: "枠の本文は氏名だけ（議決当日の賛否表の表頭の氏名1人分の枠で、名前「会派に属さない議員」の字は無い）。名前の根拠は議員名簿のこの議員の欄に「会派：」の行が無いこと",
+          noSiblingReason: "賛否表には会派の欄が無く、会派のある議員は議員名簿（HTML）の「会派：○○」を略称として照合している。この枠は在籍の確認だけ",
+        },
+        {
+          name: "会派に属さない議員",
+          independent: true,
+          url: "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+          page: 3,
+          box: [436, 64, 17, 80],
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["中西竜太"],
+          nameAbsentReason: "枠の本文は氏名だけ（議決当日の賛否表の表頭の氏名1人分の枠で、名前「会派に属さない議員」の字は無い）。名前の根拠は議員名簿のこの議員の欄に「会派：」の行が無いこと",
+          noSiblingReason: "賛否表には会派の欄が無く、会派のある議員は議員名簿（HTML）の「会派：○○」を略称として照合している。この枠は在籍の確認だけ",
+        },
+        {
+          name: "会派に属さない議員",
+          independent: true,
+          url: "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+          page: 3,
+          box: [508, 64, 17, 80],
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["新免まさのり"],
+          nameAbsentReason: "枠の本文は氏名だけ（議決当日の賛否表の表頭の氏名1人分の枠で、名前「会派に属さない議員」の字は無い）。名前の根拠は議員名簿のこの議員の欄に「会派：」の行が無いこと",
+          noSiblingReason: "賛否表には会派の欄が無く、会派のある議員は議員名簿（HTML）の「会派：○○」を略称として照合している。この枠は在籍の確認だけ",
+        },
+        {
+          name: "会派に属さない議員",
+          independent: true,
+          url: "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+          page: 3,
+          box: [532, 64, 17, 80],
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["角南良雄"],
+          nameAbsentReason: "枠の本文は氏名だけ（議決当日の賛否表の表頭の氏名1人分の枠で、名前「会派に属さない議員」の字は無い）。名前の根拠は議員名簿のこの議員の欄に「会派：」の行が無いこと",
+          noSiblingReason: "賛否表には会派の欄が無く、会派のある議員は議員名簿（HTML）の「会派：○○」を略称として照合している。この枠は在籍の確認だけ",
+        },
+        {
+          name: "会派に属さない議員",
+          independent: true,
+          url: "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+          page: 3,
+          box: [580, 64, 17, 80],
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["和田いさお"],
+          nameAbsentReason: "枠の本文は氏名だけ（議決当日の賛否表の表頭の氏名1人分の枠で、名前「会派に属さない議員」の字は無い）。名前の根拠は議員名簿のこの議員の欄に「会派：」の行が無いこと",
+          noSiblingReason: "賛否表には会派の欄が無く、会派のある議員は議員名簿（HTML）の「会派：○○」を略称として照合している。この枠は在籍の確認だけ",
+        },
+        {
+          name: "会派に属さない議員",
+          independent: true,
+          url: "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+          page: 3,
+          box: [604, 64, 17, 80],
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["青山慶"],
+          nameAbsentReason: "枠の本文は氏名だけ（議決当日の賛否表の表頭の氏名1人分の枠で、名前「会派に属さない議員」の字は無い）。名前の根拠は議員名簿のこの議員の欄に「会派：」の行が無いこと",
+          noSiblingReason: "賛否表には会派の欄が無く、会派のある議員は議員名簿（HTML）の「会派：○○」を略称として照合している。この枠は在籍の確認だけ",
+        },
+        {
+          name: "会派に属さない議員",
+          independent: true,
+          url: "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+          page: 3,
+          box: [651, 64, 17, 80],
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["中山忠明"],
+          nameAbsentReason: "枠の本文は氏名だけ（議決当日の賛否表の表頭の氏名1人分の枠で、名前「会派に属さない議員」の字は無い）。名前の根拠は議員名簿のこの議員の欄に「会派：」の行が無いこと",
+          noSiblingReason: "賛否表には会派の欄が無く、会派のある議員は議員名簿（HTML）の「会派：○○」を略称として照合している。この枠は在籍の確認だけ",
+        },
+        {
+          name: "会派に属さない議員",
+          independent: true,
+          url: "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+          page: 3,
+          box: [699, 64, 17, 80],
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["鈴木悦子"],
+          nameAbsentReason: "枠の本文は氏名だけ（議決当日の賛否表の表頭の氏名1人分の枠で、名前「会派に属さない議員」の字は無い）。名前の根拠は議員名簿のこの議員の欄に「会派：」の行が無いこと",
+          noSiblingReason: "賛否表には会派の欄が無く、会派のある議員は議員名簿（HTML）の「会派：○○」を略称として照合している。この枠は在籍の確認だけ",
+        },
+        {
+          name: "会派に属さない議員",
+          independent: true,
+          url: "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf",
+          page: 3,
+          box: [747, 64, 17, 80],
+          noDeclaredCount: true,
+          noCountReason: "議員名簿は会派ごとの人数を印字しない。議会全体は「議員数16名（定数16）」＝現員16で1人の書き落としを捕まえる",
+          members: ["安藤功"],
+          nameAbsentReason: "枠の本文は氏名だけ（議決当日の賛否表の表頭の氏名1人分の枠で、名前「会派に属さない議員」の字は無い）。名前の根拠は議員名簿のこの議員の欄に「会派：」の行が無いこと",
+          noSiblingReason: "賛否表には会派の欄が無く、会派のある議員は議員名簿（HTML）の「会派：○○」を略称として照合している。この枠は在籍の確認だけ",
+        },
+      ],
+      votes: {
+        url: "https://www.city.mimasaka.lg.jp/material/files/group/35/gikaidayori-18.pdf",
+        title: "美作市議会だより第18号 p.9「審議結果 3月定例会」",
+        basis: "member",
+        legend: {
+          "〇": "賛成",
+          "議": "議長",
+        },
+        legendText: "賛成：〇 賛成でない：× 除斥：除 退席：退 欠席：欠 議長：議（議長は表決に加わりません。)",
+        anchor: "令和８年度美作市一般会計予算",
+        maxGap: 4,
+        headerBbox: true,
+        symbols: "〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇議",
+        columns: [
+          {
+            label: "うねめよりえ",
+            member: "うねめよりえ",
+          },
+          {
+            label: "島いったつ",
+            member: "島いったつ",
+          },
+          {
+            label: "中西竜太",
+            member: "中西竜太",
+          },
+          {
+            label: "神原一寿",
+            member: "神原一寿",
+          },
+          {
+            label: "山本真樹",
+            member: "山本真樹",
+          },
+          {
+            label: "新免まさのり",
+            member: "新免まさのり",
+          },
+          {
+            label: "角南良雄",
+            member: "角南良雄",
+          },
+          {
+            label: "西村大司",
+            member: "西村大司",
+          },
+          {
+            label: "和田いさお",
+            member: "和田いさお",
+          },
+          {
+            label: "青山慶",
+            member: "青山慶",
+          },
+          {
+            label: "和田広宣",
+            member: "和田広宣",
+          },
+          {
+            label: "中山忠明",
+            member: "中山忠明",
+          },
+          {
+            label: "山本雅彦",
+            member: "山本雅彦",
+          },
+          {
+            label: "鈴木悦子",
+            member: "鈴木悦子",
+          },
+          {
+            label: "西山正志",
+            member: "西山正志",
+          },
+          {
+            label: "安藤功",
+            member: "安藤功",
+          },
+        ],
+      },
+      resolution: {
+        url: "https://www.city.mimasaka.lg.jp/material/files/group/35/803kekka.pdf",
+        title: "令和8年第1回（3月）定例会 議会結果",
+        billNo: "議案第22号",
+        billName: "令和８年度美作市一般会計予算",
+        alsoUrls: ["https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf"],
+        sessionLabel: "令和８年３月定例会",
+        decidedDate: "2026-02-27",
+        result: "原案可決",
+      },
+    },
+  },
+  {
     // 竹原市議会（団体コード 342033）。定数14・議決時の現員13。会派は2人以上（市議会のページ 3160.html）で、1人の議員は名簿の「無会派」
     // 名簿: 会派別議員名簿（3187.html・令和8年1月27日現在）の WARP 収集 20260305020740。発行元の今のページは「令和8年12月17日現在」（市議選の後）に変わっているので使えない
     // 議決時点の構成: 収集（3月5日）は会期中（2月17日〜3月13日）で、その時点でも1月27日現在の版のまま。名簿の13人が議決当日（3月13日）の会議録の出席議員13人と一致（confirmUrls）。3月5日から13日までの会派の異動の有無は、それを示す原文が無く未確認

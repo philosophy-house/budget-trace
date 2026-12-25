@@ -1,0 +1,40 @@
+{
+  "sourceId": "mimasaka-shigikai-r8",
+  "files": [
+    {
+      "filename": "1450088758164_warp20251205.html",
+      "sha256": "86fd7287cb7431f4f3778fb6929248962b7c437faed10dc32592bd34e12a20f6",
+      "bytes": 100556,
+      "fetchedAt": "2026-12-25T08:19:45.435Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20251206/20251205211536id_/https://www.city.mimasaka.lg.jp/shisei/shigikai/meibo/1450088758164.html"
+    },
+    {
+      "filename": "1450088758164_warp20260305.html",
+      "sha256": "86fd7287cb7431f4f3778fb6929248962b7c437faed10dc32592bd34e12a20f6",
+      "bytes": 100556,
+      "fetchedAt": "2026-12-25T08:19:46.530Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260305/20260305003742id_/https://www.city.mimasaka.lg.jp/shisei/shigikai/meibo/1450088758164.html"
+    },
+    {
+      "filename": "803sanpi.pdf",
+      "sha256": "d96d18923a694bb84e772f83245850b8e98f53e59e9f096194c2bec58ae33bd8",
+      "bytes": 202593,
+      "fetchedAt": "2026-12-25T08:19:46.676Z",
+      "fetchedFrom": "https://www.city.mimasaka.lg.jp/material/files/group/35/803sanpi.pdf"
+    },
+    {
+      "filename": "803kekka.pdf",
+      "sha256": "6fc175b732c73c3e9e9b586738a50998fb590fc60a923715363e0839b12e1a1a",
+      "bytes": 123676,
+      "fetchedAt": "2026-12-25T08:19:46.786Z",
+      "fetchedFrom": "https://www.city.mimasaka.lg.jp/material/files/group/35/803kekka.pdf"
+    },
+    {
+      "filename": "gikaidayori-18.pdf",
+      "sha256": "71f51116a78eb905eeadba7136b1c761dcf2057f5bb6f249579f96a3af3a8b9a",
+      "bytes": 2201764,
+      "fetchedAt": "2026-12-25T08:19:46.879Z",
+      "fetchedFrom": "https://www.city.mimasaka.lg.jp/material/files/group/35/gikaidayori-18.pdf"
+    }
+  ]
+}
