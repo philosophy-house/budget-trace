@@ -1,0 +1,99 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shiroishi-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:11:51.508Z",
+  "fiscalYear": "R8",
+  "body": "白石市議会",
+  "seats": 16,
+  "asOf": "2025-03-10",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "新風未来の会",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "小川正人",
+        "四竈英夫",
+        "角張一郎",
+        "大内卓也",
+        "佐久間儀郎",
+        "松野久郎",
+        "佐藤秀行",
+        "佐久間順子"
+      ],
+      "locator": {
+        "file": "507.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "自民市民の会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "沼倉啓介",
+        "澁谷政義",
+        "伊藤勝美",
+        "髙子秀明"
+      ],
+      "locator": {
+        "file": "507.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "信志の会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "村上由紀",
+        "角張大治"
+      ],
+      "locator": {
+        "file": "507.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "佐藤龍彦"
+      ],
+      "locator": {
+        "file": "507.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "大森貴之"
+      ],
+      "locator": {
+        "file": "507.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第35号",
+    "billName": "令和８年度白石市一般会計予算",
+    "sessionLabel": "第475回白石市議会定例会",
+    "decidedDate": "2026-03-06",
+    "decidedDateLabel": "令和8年3月6日",
+    "result": "原案可決",
+    "locator": {
+      "file": "28994.pdf",
+      "page": 3
+    }
+  },
+  "rosterTitle": "白石市議会 会派別名簿（令和7年3月10日現在）",
+  "resultTitle": "第475回白石市議会定例会（議案・審議結果）"
+}

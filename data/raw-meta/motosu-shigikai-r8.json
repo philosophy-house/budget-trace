@@ -1,0 +1,47 @@
+{
+  "sourceId": "motosu-shigikai-r8",
+  "files": [
+    {
+      "filename": "R7shimohannki_seimukatudouhi.pdf",
+      "sha256": "6df9b483a30f58b30600a4db07fc66a25159e50562ed2a83ba0d292cccd355c8",
+      "bytes": 56157,
+      "fetchedAt": "2026-12-25T08:17:26.933Z",
+      "fetchedFrom": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000000/397/R7shimohannki_seimukatudouhi.pdf"
+    },
+    {
+      "filename": "R8dai3_shingikekka.pdf",
+      "sha256": "addd370e62deea3ea7ea74c65b4636d214ac4a4d7066ec2917921b9e0e66d6ee",
+      "bytes": 106389,
+      "fetchedAt": "2026-12-25T08:17:26.996Z",
+      "fetchedFrom": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3067/R8dai3_shingikekka.pdf"
+    },
+    {
+      "filename": "gikaiddayori90.pdf",
+      "sha256": "8f73605dca1025fa5537904654553e4cc643bd129beff3768d12feb2d070f3f6",
+      "bytes": 8702501,
+      "fetchedAt": "2026-12-25T08:17:27.096Z",
+      "fetchedFrom": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3113/gikaiddayori90.pdf"
+    },
+    {
+      "filename": "0000000390.html",
+      "sha256": "afc5bc5cf6d78768d794144c55e1a4010409c27f623c895348fa13e5195f7db7",
+      "bytes": 20068,
+      "fetchedAt": "2026-12-25T08:17:28.007Z",
+      "fetchedFrom": "https://www.city.motosu.lg.jp/0000000390.html"
+    },
+    {
+      "filename": "0000000397.html",
+      "sha256": "cbd7e3f95a66aba690428cb10090b4b02da6bb7ea11435e2e3e71721b7ac4d09",
+      "bytes": 21934,
+      "fetchedAt": "2026-12-25T08:17:28.070Z",
+      "fetchedFrom": "https://www.city.motosu.lg.jp/0000000397.html"
+    },
+    {
+      "filename": "0000000379_wb20260417.html",
+      "sha256": "e80ce21a2f70ef4c5749417d159dc1da1088106f41ec3efa8a4b00570ab7b027",
+      "bytes": 20770,
+      "fetchedAt": "2026-12-25T08:17:28.138Z",
+      "fetchedFrom": "https://web.archive.org/web/20260417091013id_/https://www.city.motosu.lg.jp/0000000379.html"
+    }
+  ]
+}

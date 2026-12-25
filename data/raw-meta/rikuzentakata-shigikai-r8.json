@@ -1,0 +1,40 @@
+{
+  "sourceId": "rikuzentakata-shigikai-r8",
+  "files": [
+    {
+      "filename": "6028.html",
+      "sha256": "19051424bd1f0a518e964dfdd206b3cf0604384e4186dc7346ef8d73f22f0c92",
+      "bytes": 48823,
+      "fetchedAt": "2026-12-25T08:11:52.352Z",
+      "fetchedFrom": "https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/3/6028.html"
+    },
+    {
+      "filename": "136_10-11.pdf",
+      "sha256": "ee9e7f1916caee4213c0dc738d4bfd448470b54e42bf343a03454a661dfd0f98",
+      "bytes": 561655,
+      "fetchedAt": "2026-12-25T08:11:53.308Z",
+      "fetchedFrom": "https://www.city.rikuzentakata.iwate.jp/material/files/group/57/136_10-11.pdf"
+    },
+    {
+      "filename": "137_16-17.pdf",
+      "sha256": "29caa263e6ba36a7ee4fdf22828eae5bc27b8bee096cd8d60a4cc207e213eb51",
+      "bytes": 757224,
+      "fetchedAt": "2026-12-25T08:11:54.108Z",
+      "fetchedFrom": "https://www.city.rikuzentakata.iwate.jp/material/files/group/57/137_16-17.pdf"
+    },
+    {
+      "filename": "136_8-9.pdf",
+      "sha256": "da2a319609e8c893024644fabeae6ef7337e5ba8009dcec6a91c81d0141cabcd",
+      "bytes": 766886,
+      "fetchedAt": "2026-12-25T08:11:54.885Z",
+      "fetchedFrom": "https://www.city.rikuzentakata.iwate.jp/material/files/group/57/136_8-9.pdf"
+    },
+    {
+      "filename": "9444.html",
+      "sha256": "e61e5098dcff1edda52dd91ed2234d97ad9d516fe37dfae178ddcd8b19d0beeb",
+      "bytes": 59042,
+      "fetchedAt": "2026-12-25T08:11:55.476Z",
+      "fetchedFrom": "https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/4/R801190/9444.html"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hirakawa-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:16:31.821Z",
+  "fiscalYear": "R8",
+  "body": "平川市議会",
+  "seats": 16,
+  "asOf": "2026-01-08",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "ひらかわ市民クラブ",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "工藤秀一",
+        "原田淳",
+        "小野誠",
+        "佐藤保",
+        "桑田公憲",
+        "福士稔",
+        "石田昭弘"
+      ],
+      "locator": {
+        "file": "hirakawa_kaiha_syoukai.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "美郷会",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "山谷洋朗",
+        "北山弘光",
+        "葛西厚平",
+        "齋藤剛",
+        "石田隆芳",
+        "水木悟志"
+      ],
+      "locator": {
+        "file": "hirakawa_kaiha_syoukai.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "市政公明",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "中畑一二美",
+        "葛西勇人"
+      ],
+      "locator": {
+        "file": "hirakawa_kaiha_syoukai.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "齋藤律子"
+      ],
+      "locator": {
+        "file": "hirakawa_kaiha_syoukai.html",
+        "row": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１６号",
+    "billName": "令和８年度平川市一般会計予算案",
+    "sessionLabel": "令和８年第１回平川市議会定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "hirakawa_0801_teirei_giketsukekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "会派紹介（2026年1月8日収集の国立国会図書館 WARP）",
+  "resultTitle": "議決議案一覧表（令和８年第１回定例会）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "ひらかわ市議会だより第82号 賛否が分かれた議案等",
+    "sourceFile": "hirakawa_82_ikkatsu.pdf",
+    "columns": [
+      {
+        "label": "水木悟志",
+        "faction": "美郷会",
+        "member": "水木悟志",
+        "stance": "賛成"
+      },
+      {
+        "label": "葛西厚平",
+        "faction": "美郷会",
+        "member": "葛西厚平",
+        "stance": "賛成"
+      },
+      {
+        "label": "小野誠",
+        "faction": "ひらかわ市民クラブ",
+        "member": "小野誠",
+        "stance": "賛成"
+      },
+      {
+        "label": "北山弘光",
+        "faction": "美郷会",
+        "member": "北山弘光",
+        "stance": "欠席"
+      },
+      {
+        "label": "葛西勇人",
+        "faction": "市政公明",
+        "member": "葛西勇人",
+        "stance": "賛成"
+      },
+      {
+        "label": "山谷洋朗",
+        "faction": "美郷会",
+        "member": "山谷洋朗",
+        "stance": "賛成"
+      },
+      {
+        "label": "中畑一二美",
+        "faction": "市政公明",
+        "member": "中畑一二美",
+        "stance": "賛成"
+      },
+      {
+        "label": "石田昭弘",
+        "faction": "ひらかわ市民クラブ",
+        "member": "石田昭弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "石田隆芳",
+        "faction": "美郷会",
+        "member": "石田隆芳",
+        "stance": "議長"
+      },
+      {
+        "label": "工藤秀一",
+        "faction": "ひらかわ市民クラブ",
+        "member": "工藤秀一",
+        "stance": "賛成"
+      },
+      {
+        "label": "福士稔",
+        "faction": "ひらかわ市民クラブ",
+        "member": "福士稔",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤保",
+        "faction": "ひらかわ市民クラブ",
+        "member": "佐藤保",
+        "stance": "賛成"
+      },
+      {
+        "label": "原田淳",
+        "faction": "ひらかわ市民クラブ",
+        "member": "原田淳",
+        "stance": "賛成"
+      },
+      {
+        "label": "桑田公憲",
+        "faction": "ひらかわ市民クラブ",
+        "member": "桑田公憲",
+        "stance": "欠席"
+      },
+      {
+        "label": "齋藤剛",
+        "faction": "美郷会",
+        "member": "齋藤剛",
+        "stance": "賛成"
+      },
+      {
+        "label": "齋藤律子",
+        "faction": "日本共産党",
+        "member": "齋藤律子",
+        "stance": "反対"
+      }
+    ]
+  }
+}

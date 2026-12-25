@@ -1,0 +1,39 @@
+{
+  "sourceId": "wakkanai-shigikai-r8",
+  "files": [
+    {
+      "filename": "wakkanai_kaiha.html",
+      "sha256": "386efcdd65bfadbc8745309e60c51eff1975b4c6c2717845e31381f1c245c662",
+      "bytes": 18902,
+      "fetchedAt": "2026-12-25T08:16:29.121Z",
+      "fetchedFrom": "https://web.archive.org/web/20251114151658id_/https://www.city.wakkanai.hokkaido.jp/gikai/kousei/kaiha/",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "wakkanai_20260317105523.pdf",
+      "sha256": "73c4d2dc52571df44d471797e9789ae82687bd60005e5d38c6d5b813b9e80c69",
+      "bytes": 154230,
+      "fetchedAt": "2026-12-25T08:16:29.350Z",
+      "fetchedFrom": "https://www.city.wakkanai.hokkaido.jp/files/00000900/00000985/20260317105523.pdf"
+    },
+    {
+      "filename": "wakkanai_20260317105549.pdf",
+      "sha256": "7c7e460b7b79b719e5dcaeeaa15da520696ef4a047bc0b11f9172a67a733a2dc",
+      "bytes": 302139,
+      "fetchedAt": "2026-12-25T08:16:29.526Z",
+      "fetchedFrom": "https://www.city.wakkanai.hokkaido.jp/files/00000900/00000985/20260317105549.pdf"
+    },
+    {
+      "filename": "wakkanai_shikumi.html",
+      "sha256": "bc674ba79d64076d28fb519e2d3ec9c7fb9e2621056519e7b9e2a49ac742112d",
+      "bytes": 20858,
+      "fetchedAt": "2026-12-25T08:16:29.752Z",
+      "fetchedFrom": "https://www.city.wakkanai.hokkaido.jp/gikai/kousei/shikumi/",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

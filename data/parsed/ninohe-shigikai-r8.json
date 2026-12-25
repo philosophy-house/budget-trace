@@ -1,0 +1,99 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ninohe-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:26:27.665Z",
+  "fiscalYear": "R8",
+  "body": "二戸市議会",
+  "seats": 17,
+  "asOf": "2026-02-12",
+  "factions": [
+    {
+      "name": "にのへ未来創生会",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "沼井賢壮",
+        "出堀満則",
+        "戸来守和",
+        "堀野忠教",
+        "菅原規正",
+        "小田島行伸",
+        "田代博之"
+      ],
+      "locator": {
+        "file": "080212kaiha.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "清和会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "岩崎敬郎",
+        "土佐野淳"
+      ],
+      "locator": {
+        "file": "080212kaiha.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "優和会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "髙村人司",
+        "駒木昇",
+        "新畑鉄男"
+      ],
+      "locator": {
+        "file": "080212kaiha.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日本共産党二戸市議団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "畠中泰子",
+        "田口一男"
+      ],
+      "locator": {
+        "file": "080212kaiha.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "柴田清克",
+        "田川晃",
+        "内沢真申"
+      ],
+      "locator": {
+        "file": "080212kaiha.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第15号",
+    "billName": "令和８年度二戸市一般会計予算",
+    "sessionLabel": "令和８年３月二戸市議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "2026_3giketukekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "会派の状況（令和8年2月12日現在）",
+  "resultTitle": "令和８年３月二戸市議会定例会議決結果一覧"
+}

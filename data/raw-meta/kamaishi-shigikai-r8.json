@@ -1,0 +1,49 @@
+{
+  "sourceId": "kamaishi-shigikai-r8",
+  "files": [
+    {
+      "filename": "file_202649494522_1.pdf",
+      "sha256": "71c041c5e32315c9347a6951d9e58b5c5bf4c96e48d19f77ea8b5ad5d7836e6e",
+      "bytes": 112112,
+      "fetchedAt": "2026-12-25T08:26:21.611Z",
+      "fetchedFrom": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2025051500024/file_contents/file_202649494522_1.pdf"
+    },
+    {
+      "filename": "docs_2026052600034.html",
+      "sha256": "e3f0bce1f257072737ea852f0f24c33b470262d5ea7df0c2090b0d7a01d49806",
+      "bytes": 19278,
+      "fetchedAt": "2026-12-25T08:26:22.935Z",
+      "fetchedFrom": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "docs_2025051500024.html",
+      "sha256": "e961f472c482a7b030cdc44200b03eec5ccf4d58a3dcfbb398db7b37d16098cb",
+      "bytes": 22610,
+      "fetchedAt": "2026-12-25T08:26:23.985Z",
+      "fetchedFrom": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2025051500024/",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "docs_2026052600010.html",
+      "sha256": "f551bc98984d9ed6d0d8f3d6bc62c4ab7b9572086d473b410589fee4f3d5275c",
+      "bytes": 30721,
+      "fetchedAt": "2026-12-25T08:26:25.056Z",
+      "fetchedFrom": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600010/",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "file_20263135183121_1.pdf",
+      "sha256": "c2c42c5006831a300349f96a73bf965af7821efa433ee1dcea1fd9b36534dcdc",
+      "bytes": 335311,
+      "fetchedAt": "2026-12-25T08:26:26.098Z",
+      "fetchedFrom": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026022000031/file_contents/file_20263135183121_1.pdf"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kakuda-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:11:51.291Z",
+  "fiscalYear": "R8",
+  "body": "角田市議会",
+  "seats": 15,
+  "asOf": "2025-08-18",
+  "factions": [
+    {
+      "name": "会派一心",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "菊地利衛",
+        "渡邊誠",
+        "戸村眞喜夫"
+      ],
+      "locator": {
+        "file": "90.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "かくだ未来倶楽部",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "武藤広一",
+        "星隆悦",
+        "菅野マホ"
+      ],
+      "locator": {
+        "file": "90.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "会派翔誠",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "湯村勇",
+        "瀧口聖人",
+        "齋藤強"
+      ],
+      "locator": {
+        "file": "90.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "日本共産党角田市議団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "日下七郎",
+        "八島定雄"
+      ],
+      "locator": {
+        "file": "90.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員",
+      "seats": 4,
+      "isIndependent": true,
+      "members": [
+        "齋藤克敏",
+        "柄目孝治",
+        "堀田孝一",
+        "馬場道晴"
+      ],
+      "locator": {
+        "file": "90.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第21号",
+    "billName": "令和８年度角田市一般会計予算",
+    "sessionLabel": "第４３６回定例会",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "原案可決",
+    "locator": {
+      "file": "17069_90344_misc.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "角田市議会 会派名簿（2025年8月18日更新）",
+  "resultTitle": "第436回定例会（令和8年2月定例会）議案・審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "第436回定例会（令和8年2月定例会）議案・審議結果",
+    "sourceFile": "17069_90344_misc.pdf",
+    "columns": [
+      {
+        "label": "菊地利衛",
+        "faction": "会派一心",
+        "member": "菊地利衛",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡邊誠",
+        "faction": "会派一心",
+        "member": "渡邊誠",
+        "stance": "賛成"
+      },
+      {
+        "label": "戸村眞喜夫",
+        "faction": "会派一心",
+        "member": "戸村眞喜夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "武藤広一",
+        "faction": "かくだ未来倶楽部",
+        "member": "武藤広一",
+        "stance": "賛成"
+      },
+      {
+        "label": "星隆悦",
+        "faction": "かくだ未来倶楽部",
+        "member": "星隆悦",
+        "stance": "賛成"
+      },
+      {
+        "label": "菅野マホ",
+        "faction": "かくだ未来倶楽部",
+        "member": "菅野マホ",
+        "stance": "賛成"
+      },
+      {
+        "label": "湯村勇",
+        "faction": "会派翔誠",
+        "member": "湯村勇",
+        "stance": "賛成"
+      },
+      {
+        "label": "瀧口聖人",
+        "faction": "会派翔誠",
+        "member": "瀧口聖人",
+        "stance": "賛成"
+      },
+      {
+        "label": "齋藤強",
+        "faction": "会派翔誠",
+        "member": "齋藤強",
+        "stance": "賛成"
+      },
+      {
+        "label": "日下七郎",
+        "faction": "日本共産党角田市議団",
+        "member": "日下七郎",
+        "stance": "反対"
+      },
+      {
+        "label": "八島定雄",
+        "faction": "日本共産党角田市議団",
+        "member": "八島定雄",
+        "stance": "反対"
+      },
+      {
+        "label": "齋藤克敏",
+        "faction": "会派に所属しない議員",
+        "member": "齋藤克敏",
+        "stance": "賛成"
+      },
+      {
+        "label": "柄目孝治",
+        "faction": "会派に所属しない議員",
+        "member": "柄目孝治",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀田孝一",
+        "faction": "会派に所属しない議員",
+        "member": "堀田孝一",
+        "stance": "賛成"
+      },
+      {
+        "label": "馬場道晴",
+        "faction": "会派に所属しない議員",
+        "member": "馬場道晴",
+        "stance": "議長"
+      }
+    ]
+  }
+}
