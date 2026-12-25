@@ -1,0 +1,134 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kunisaki-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:22:18.900Z",
+  "fiscalYear": "R8",
+  "body": "国東市議会",
+  "seats": 18,
+  "asOf": "2026-03-13",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "新世会",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "木田憲治",
+        "宮園正敏",
+        "唯有幸明",
+        "堤康二郎",
+        "元永安行",
+        "野田忠治"
+      ],
+      "locator": {
+        "file": "syuushihoukokusyo8.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "新風会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "丸小野宣康",
+        "堀田一則",
+        "大谷和義"
+      ],
+      "locator": {
+        "file": "syuushihoukokusyo8.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "市民クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "森正二",
+        "萱島祥彦"
+      ],
+      "locator": {
+        "file": "syuushihoukokusyo8.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "市民改革クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "吉田眞津子",
+        "瀧口由美子"
+      ],
+      "locator": {
+        "file": "syuushihoukokusyo8.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "白石徳明"
+      ],
+      "locator": {
+        "file": "syuushihoukokusyo8.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "緑風会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "石川泰也"
+      ],
+      "locator": {
+        "file": "syuushihoukokusyo8.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "自由民主党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "後藤貴志",
+        "松本光生"
+      ],
+      "locator": {
+        "file": "syuushihoukokusyo8.html",
+        "row": 7
+      }
+    },
+    {
+      "name": "無会派（和田圭介）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "和田圭介"
+      ],
+      "locator": {
+        "file": "syuushihoukokusyo8.html",
+        "row": 8
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第7号",
+    "billName": "令和8年度国東市一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決（賛成多数）",
+    "locator": {
+      "file": "29910.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和7年度国東市議会政務活動費収支報告・活動報告（会派別）",
+  "resultTitle": "令和8年第1回定例会 議会の結果"
+}
