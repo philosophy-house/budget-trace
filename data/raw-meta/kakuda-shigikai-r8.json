@@ -1,0 +1,19 @@
+{
+  "sourceId": "kakuda-shigikai-r8",
+  "files": [
+    {
+      "filename": "90.html",
+      "sha256": "df1ca6fa3d395722565f95b87a3b844cad409865b0a88597c8f786a767820578",
+      "bytes": 21019,
+      "fetchedAt": "2026-12-25T08:11:49.212Z",
+      "fetchedFrom": "https://www.city.kakuda.lg.jp/soshiki/19/90.html"
+    },
+    {
+      "filename": "17069_90344_misc.pdf",
+      "sha256": "96e981b726853c02f39e444150fb624289acd2c926e931d4791c35a29e09afe4",
+      "bytes": 289040,
+      "fetchedAt": "2026-12-25T08:11:50.051Z",
+      "fetchedFrom": "https://www.city.kakuda.lg.jp/uploaded/life/17069_90344_misc.pdf"
+    }
+  ]
+}

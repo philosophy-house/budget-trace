@@ -1,0 +1,96 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kaminoyama-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:12:35.441Z",
+  "fiscalYear": "R8",
+  "body": "上山市議会",
+  "seats": 14,
+  "asOf": "2026-01-30",
+  "teisu": 15,
+  "factions": [
+    {
+      "name": "蔵王",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "谷江正照",
+        "尾形みち子",
+        "長澤長右衛門"
+      ],
+      "locator": {
+        "file": "kaihabetu.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "市民クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "佐藤昇",
+        "枝松直樹",
+        "中川とみ子"
+      ],
+      "locator": {
+        "file": "kaihabetu.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "孝山会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "大沢芳朋",
+        "髙橋要市",
+        "川崎朋巳",
+        "棚井裕一",
+        "木村泰之"
+      ],
+      "locator": {
+        "file": "kaihabetu.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "無所属の会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "守岡等",
+        "川口豊"
+      ],
+      "locator": {
+        "file": "kaihabetu.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "会派に属しない者（川口宏美）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "川口宏美"
+      ],
+      "locator": {
+        "file": "kaihabetu.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議第７号",
+    "billName": "令和８年度上山市一般会計予算",
+    "sessionLabel": "令和８年第553回定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "dbsr_Id393.html"
+    }
+  },
+  "rosterTitle": "会派別名簿（令和8年1月30日～）",
+  "resultTitle": "令和８年第553回定例会（第３日・3月17日）会議録 本文"
+}

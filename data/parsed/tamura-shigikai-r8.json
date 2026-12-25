@@ -1,0 +1,123 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tamura-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:11:51.759Z",
+  "fiscalYear": "R8",
+  "body": "田村市議会",
+  "seats": 18,
+  "asOf": "2026-03-10",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "政友会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "猪瀬明",
+        "蒲生康博",
+        "大河原孝志",
+        "吉田一雄",
+        "橋本紀一"
+      ],
+      "locator": {
+        "file": "令和７年度政務活動費収支報告一覧.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "至誠会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "大和田博",
+        "吉田文夫",
+        "管野公治",
+        "安瀬信一"
+      ],
+      "locator": {
+        "file": "令和７年度政務活動費収支報告一覧.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "市民netたむら",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "菊地武司",
+        "石井忠治",
+        "渡邉照雄"
+      ],
+      "locator": {
+        "file": "令和７年度政務活動費収支報告一覧.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "改革未来たむら",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "佐藤重実",
+        "石井忠重",
+        "遠藤雄一"
+      ],
+      "locator": {
+        "file": "令和７年度政務活動費収支報告一覧.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無会派（二瓶恵美子）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "二瓶恵美子"
+      ],
+      "locator": {
+        "file": "令和７年度政務活動費収支報告一覧.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無会派（半谷理孝）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "半谷理孝"
+      ],
+      "locator": {
+        "file": "令和７年度政務活動費収支報告一覧.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無会派（大橋幹一）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "大橋幹一"
+      ],
+      "locator": {
+        "file": "令和７年度政務活動費収支報告一覧.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第２５号",
+    "billName": "令和８年度田村市一般会計予算について",
+    "sessionLabel": "令和８年田村市議会３月定例会",
+    "decidedDate": "2026-03-10",
+    "decidedDateLabel": "令和8年3月10日",
+    "result": "原案可決",
+    "locator": {
+      "file": "審議結果260310.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和7年度 政務活動費収支報告一覧（会派（議員）名・備考欄の所属議員）",
+  "resultTitle": "令和8年田村市議会3月定例会の議案等審議結果"
+}

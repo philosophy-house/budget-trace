@@ -1,0 +1,89 @@
+{
+  "sourceId": "kuji-shigikai-r8",
+  "files": [
+    {
+      "filename": "kaiha_index_warp20260406.html",
+      "sha256": "6d52d15146e9144448a64fee213e88afbad89b9895c2efb14737eda02301f8ff",
+      "bytes": 30595,
+      "fetchedAt": "2026-12-25T08:13:54.786Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260415/20260406014648id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/index.html",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "kaiha_index_warp20260108.html",
+      "sha256": "1208028ebd544cd99ef36d5ed76eb7a59cab422fcf0b7004d27a9d506d0ee19e",
+      "bytes": 30280,
+      "fetchedAt": "2026-12-25T08:13:56.176Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260108/20260108025305id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/index.html",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "sannpi08.pdf",
+      "sha256": "a5064568693a894500d3bd446b274ac17b45d1016517e47727e02a6dc098b363",
+      "bytes": 378079,
+      "fetchedAt": "2026-12-25T08:13:57.471Z",
+      "fetchedFrom": "https://www.city.kuji.lg.jp/material/files/group/51/sannpi08.pdf"
+    },
+    {
+      "filename": "kekka01.pdf",
+      "sha256": "9bda6386ddcd5ba70fcaa547e2a01c750a4f0271ec5a1ffd35c62dd1ee1a381c",
+      "bytes": 100559,
+      "fetchedAt": "2026-12-25T08:13:58.630Z",
+      "fetchedFrom": "https://www.city.kuji.lg.jp/material/files/group/51/kekka01.pdf"
+    },
+    {
+      "filename": "kaiha_5_warp20260406.html",
+      "sha256": "12ff2a603dd467e5c994051215ef7eb3ee0b8ac37a0e53b450cf3a942441fa8d",
+      "bytes": 27661,
+      "fetchedAt": "2026-12-25T08:13:59.703Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260415/20260406045518id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/5/index.html",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "kaiha_1_warp20260406.html",
+      "sha256": "3ee83aefb46f7f9a574232665dcceedcd6c40f5cd066a7a183abda3a09d1b637",
+      "bytes": 27268,
+      "fetchedAt": "2026-12-25T08:14:00.780Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260415/20260406045517id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/1/index.html",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "kaiha_4_warp20260406.html",
+      "sha256": "895d101661ff1602b25cf68780de98e102e451688e69cf620fc226c499f297c0",
+      "bytes": 26959,
+      "fetchedAt": "2026-12-25T08:14:01.928Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260415/20260406045520id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/4/index.html",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "kaiha_6_warp20260406.html",
+      "sha256": "6788a06504bfc4919a7cc1aca95a6871a669199aa57511adda3d8500e62723d8",
+      "bytes": 26814,
+      "fetchedAt": "2026-12-25T08:14:03.057Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260415/20260406045521id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/6/index.html",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "kaiha_3_warp20260406.html",
+      "sha256": "a26a3bb504bed1037a653063aedfdb083a913c962fef39326ec0b072c2d85486",
+      "bytes": 27034,
+      "fetchedAt": "2026-12-25T08:14:04.080Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260415/20260406045522id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/3/index.html",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

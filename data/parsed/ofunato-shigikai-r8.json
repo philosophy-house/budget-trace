@@ -1,0 +1,241 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ofunato-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:14:26.757Z",
+  "fiscalYear": "R8",
+  "body": "大船渡市議会",
+  "seats": 20,
+  "asOf": "2025-04-01",
+  "teisu": 20,
+  "factions": [
+    {
+      "name": "新政同友会",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "熊谷昭浩",
+        "西風雅史",
+        "小松則也",
+        "菅原実",
+        "今野善信",
+        "三浦隆"
+      ],
+      "locator": {
+        "file": "contents-33578_wb20251221.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "光政会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "森亨",
+        "佐藤優子",
+        "宮﨑和貴",
+        "渡辺徹",
+        "伊藤力也"
+      ],
+      "locator": {
+        "file": "contents-33578_wb20251221.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "清陵会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "遠藤章",
+        "猪股明廣",
+        "岡澤駿"
+      ],
+      "locator": {
+        "file": "contents-33578_wb20251221.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "改革大船渡",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "船砥英久",
+        "船野章"
+      ],
+      "locator": {
+        "file": "contents-33578_wb20251221.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "日本共産党大船渡市議団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "滝田松男",
+        "山本和義"
+      ],
+      "locator": {
+        "file": "contents-33578_wb20251221.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "会派に属さない議員",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "森操",
+        "小松龍一"
+      ],
+      "locator": {
+        "file": "contents-33578_wb20251221.html",
+        "row": 6
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第２号",
+    "billName": "令和８年度大船渡市一般会計予算を定めることについて",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "令和8年大船渡市議会第1回定例会議案賛否一覧表.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "大船渡市議会会派名簿（令和７年４月１日現在）の Wayback Machine の捕捉（2025-12-21・議決前）",
+  "resultTitle": "令和８年第１回定例会 議案一覧表（議案賛否一覧表）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和８年第１回定例会 議案一覧表（議案賛否一覧表）",
+    "sourceFile": "令和8年大船渡市議会第1回定例会議案賛否一覧表.pdf",
+    "columns": [
+      {
+        "label": "岡澤駿",
+        "faction": "清陵会",
+        "member": "岡澤駿",
+        "stance": "賛成"
+      },
+      {
+        "label": "小松則也",
+        "faction": "新政同友会",
+        "member": "小松則也",
+        "stance": "賛成"
+      },
+      {
+        "label": "猪股明",
+        "faction": "清陵会",
+        "member": "猪股明廣",
+        "stance": "賛成"
+      },
+      {
+        "label": "遠藤章",
+        "faction": "清陵会",
+        "member": "遠藤章",
+        "stance": "欠席"
+      },
+      {
+        "label": "宮﨑和貴",
+        "faction": "光政会",
+        "member": "宮﨑和貴",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤優子",
+        "faction": "光政会",
+        "member": "佐藤優子",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡辺徹",
+        "faction": "光政会",
+        "member": "渡辺徹",
+        "stance": "賛成"
+      },
+      {
+        "label": "西風雅史",
+        "faction": "新政同友会",
+        "member": "西風雅史",
+        "stance": "賛成"
+      },
+      {
+        "label": "菅原実",
+        "faction": "新政同友会",
+        "member": "菅原実",
+        "stance": "賛成"
+      },
+      {
+        "label": "森亨",
+        "faction": "光政会",
+        "member": "森亨",
+        "stance": "賛成"
+      },
+      {
+        "label": "船砥英久",
+        "faction": "改革大船渡",
+        "member": "船砥英久",
+        "stance": "賛成"
+      },
+      {
+        "label": "小松龍一",
+        "faction": "会派に属さない議員",
+        "member": "小松龍一",
+        "stance": "賛成"
+      },
+      {
+        "label": "山本和義",
+        "faction": "日本共産党大船渡市議団",
+        "member": "山本和義",
+        "stance": "賛成"
+      },
+      {
+        "label": "森操",
+        "faction": "会派に属さない議員",
+        "member": "森操",
+        "stance": "賛成"
+      },
+      {
+        "label": "熊谷昭浩",
+        "faction": "新政同友会",
+        "member": "熊谷昭浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "滝田松男",
+        "faction": "日本共産党大船渡市議団",
+        "member": "滝田松男",
+        "stance": "賛成"
+      },
+      {
+        "label": "船野章",
+        "faction": "改革大船渡",
+        "member": "船野章",
+        "stance": "賛成"
+      },
+      {
+        "label": "三浦隆",
+        "faction": "新政同友会",
+        "member": "三浦隆",
+        "stance": "賛成"
+      },
+      {
+        "label": "今野善信",
+        "faction": "新政同友会",
+        "member": "今野善信",
+        "stance": "賛成"
+      },
+      {
+        "label": "伊藤力也",
+        "faction": "光政会",
+        "member": "伊藤力也",
+        "stance": "議長"
+      }
+    ]
+  }
+}

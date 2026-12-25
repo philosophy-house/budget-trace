@@ -1,0 +1,57 @@
+{
+  "sourceId": "katsuyama-shigikai-r8",
+  "files": [
+    {
+      "filename": "33022.pdf",
+      "sha256": "91e62eab56499679249c6c8330a8f1aafdb1973dab22e9b5d81f28c438baa2ff",
+      "bytes": 4881976,
+      "fetchedAt": "2026-12-25T08:17:29.768Z",
+      "fetchedFrom": "https://www.city.katsuyama.fukui.jp/uploaded/attachment/33022.pdf"
+    },
+    {
+      "filename": "37027.pdf",
+      "sha256": "0e5022e9d0815e1bd3a52c7f2e8eaf7154f32edfc1c7a9692bb926d1fd57ebc3",
+      "bytes": 764307,
+      "fetchedAt": "2026-12-25T08:17:30.371Z",
+      "fetchedFrom": "https://www.city.katsuyama.fukui.jp/uploaded/attachment/37027.pdf"
+    },
+    {
+      "filename": "37035.pdf",
+      "sha256": "5528184d7241925219916ecbbc195fa66a2b92d4f32c6dcbf998fd6d0d4ad83a",
+      "bytes": 726926,
+      "fetchedAt": "2026-12-25T08:17:30.484Z",
+      "fetchedFrom": "https://www.city.katsuyama.fukui.jp/uploaded/attachment/37035.pdf"
+    },
+    {
+      "filename": "36098.pdf",
+      "sha256": "4b2942f6b191a491c55ff91342ab045aa4120e306fe67fda256c1abc97bc21b8",
+      "bytes": 1248857,
+      "fetchedAt": "2026-12-25T08:17:30.617Z",
+      "fetchedFrom": "https://www.city.katsuyama.fukui.jp/uploaded/attachment/36098.pdf"
+    },
+    {
+      "filename": "35656.pdf",
+      "sha256": "689b55adeee932373c90066e577a8fb833a4b110550a4379df985f4e97b7bbba",
+      "bytes": 85858,
+      "fetchedAt": "2026-12-25T08:17:30.784Z",
+      "fetchedFrom": "https://www.city.katsuyama.fukui.jp/uploaded/attachment/35656.pdf"
+    },
+    {
+      "filename": "kaigiroku_R080319A_230.html",
+      "sha256": "70cce25d150aab7df0647efec92ba9fb1a75cacaeaf017a494513c9992de7df4",
+      "bytes": 6692,
+      "fetchedAt": "2026-12-25T08:17:30.904Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/katsuyama-gikai/cgi-bin3/GetText3.exe?rk3a7lnk3realijdj0/R080319A/230/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "605.html",
+      "sha256": "e2f8204f9598bf08c8feb794cb1c76b799ecc7dbe98a551b9bc1fb9e2c8d5fd5",
+      "bytes": 26216,
+      "fetchedAt": "2026-12-25T08:17:31.149Z",
+      "fetchedFrom": "https://www.city.katsuyama.fukui.jp/site/sigikai/605.html"
+    }
+  ]
+}

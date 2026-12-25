@@ -1,0 +1,227 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hachimantai-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:11:54.326Z",
+  "fiscalYear": "R8",
+  "body": "八幡平市議会",
+  "seats": 18,
+  "asOf": "2026-03-17",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "八起会",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "外山一則",
+        "田村正元",
+        "関治人",
+        "羽沢寿隆",
+        "勝又安正",
+        "立花安文",
+        "井上辰男",
+        "工藤隆一"
+      ],
+      "locator": {
+        "file": "27031.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "齊藤隆雄",
+        "髙橋悦郎"
+      ],
+      "locator": {
+        "file": "27031.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "自由クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "熊澤博",
+        "工藤直道"
+      ],
+      "locator": {
+        "file": "27031.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "市民クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "渡辺義光",
+        "髙橋光幸"
+      ],
+      "locator": {
+        "file": "27031.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "松西会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "工藤多弘",
+        "古川津好"
+      ],
+      "locator": {
+        "file": "27031.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "山口朋文",
+        "北口功"
+      ],
+      "locator": {
+        "file": "27031.pdf",
+        "page": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第30号",
+    "billName": "令和８年度八幡平市一般会計予算",
+    "sessionLabel": "令和８年八幡平市議会第１回定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "26586.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "はちまんたい議会だより「ギカイのひろば」No.83（令和8年5月14日発行）p.8「賛否の分かれた議案の採決結果」",
+  "resultTitle": "令和８年八幡平市議会第１回定例会 議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "はちまんたい議会だより「ギカイのひろば」No.83 p.8「賛否の分かれた議案の採決結果」",
+    "sourceFile": "27031.pdf",
+    "columns": [
+      {
+        "label": "山口朋文",
+        "faction": "無会派",
+        "member": "山口朋文",
+        "stance": "賛成"
+      },
+      {
+        "label": "外山一則",
+        "faction": "八起会",
+        "member": "外山一則",
+        "stance": "賛成"
+      },
+      {
+        "label": "田村正元",
+        "faction": "八起会",
+        "member": "田村正元",
+        "stance": "賛成"
+      },
+      {
+        "label": "齊藤隆雄",
+        "faction": "日本共産党",
+        "member": "齊藤隆雄",
+        "stance": "反対"
+      },
+      {
+        "label": "関治人",
+        "faction": "八起会",
+        "member": "関治人",
+        "stance": "賛成"
+      },
+      {
+        "label": "羽沢寿隆",
+        "faction": "八起会",
+        "member": "羽沢寿隆",
+        "stance": "賛成"
+      },
+      {
+        "label": "工藤多弘",
+        "faction": "松西会",
+        "member": "工藤多弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "勝又安正",
+        "faction": "八起会",
+        "member": "勝又安正",
+        "stance": "賛成"
+      },
+      {
+        "label": "北口功",
+        "faction": "無会派",
+        "member": "北口功",
+        "stance": "賛成"
+      },
+      {
+        "label": "熊澤博",
+        "faction": "自由クラブ",
+        "member": "熊澤博",
+        "stance": "賛成"
+      },
+      {
+        "label": "立花安文",
+        "faction": "八起会",
+        "member": "立花安文",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡辺義光",
+        "faction": "市民クラブ",
+        "member": "渡辺義光",
+        "stance": "賛成"
+      },
+      {
+        "label": "工藤直道",
+        "faction": "自由クラブ",
+        "member": "工藤直道",
+        "stance": "賛成"
+      },
+      {
+        "label": "古川津好",
+        "faction": "松西会",
+        "member": "古川津好",
+        "stance": "賛成"
+      },
+      {
+        "label": "髙橋悦郎",
+        "faction": "日本共産党",
+        "member": "髙橋悦郎",
+        "stance": "反対"
+      },
+      {
+        "label": "髙橋光幸",
+        "faction": "市民クラブ",
+        "member": "髙橋光幸",
+        "stance": "賛成"
+      },
+      {
+        "label": "井上辰男",
+        "faction": "八起会",
+        "member": "井上辰男",
+        "stance": "賛成"
+      },
+      {
+        "label": "工藤隆一",
+        "faction": "八起会",
+        "member": "工藤隆一",
+        "stance": "議長"
+      }
+    ]
+  }
+}

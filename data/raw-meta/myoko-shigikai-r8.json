@@ -1,0 +1,33 @@
+{
+  "sourceId": "myoko-shigikai-r8",
+  "files": [
+    {
+      "filename": "会派別名簿（令和7年7月31日現在）.pdf",
+      "sha256": "f764998402630cfd34a06d8c6cb73ebda873f003fca63d3e84235ab6dc422612",
+      "bytes": 85675,
+      "fetchedAt": "2026-12-25T08:15:42.917Z",
+      "fetchedFrom": "https://www.city.myoko.niigata.jp/fs/2/7/5/6/5/5/_/%E4%BC%9A%E6%B4%BE%E5%88%A5%E5%90%8D%E7%B0%BF%EF%BC%88%E4%BB%A4%E5%92%8C7%E5%B9%B47%E6%9C%8831%E6%97%A5%E7%8F%BE%E5%9C%A8%EF%BC%89.pdf"
+    },
+    {
+      "filename": "080401kaiha.pdf",
+      "sha256": "75a075be47fc854ff6c917f2c447f55300db1cfc45b0c980e12d9eacb85631df",
+      "bytes": 85072,
+      "fetchedAt": "2026-12-25T08:15:43.537Z",
+      "fetchedFrom": "https://www.city.myoko.niigata.jp/fs/2/8/8/0/0/6/_/080401kaiha.pdf"
+    },
+    {
+      "filename": "令和８年第２回(３月)妙高市議会定例会における審議結果.pdf",
+      "sha256": "288254210729eaf861ebc2d68d22a5396532a77da81fc25e31c8568d63f8f903",
+      "bytes": 63168,
+      "fetchedAt": "2026-12-25T08:15:43.948Z",
+      "fetchedFrom": "https://www.city.myoko.niigata.jp/fs/2/8/8/9/8/1/_/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%92%E5%9B%9E(%EF%BC%93%E6%9C%88)%E5%A6%99%E9%AB%98%E5%B8%82%E8%AD%B0%E4%BC%9A%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+      "filename": "652.html",
+      "sha256": "f9de4e247bc41128db3c4076834bb89414a39eb4bae3b9d6b6da3688061a2fc8",
+      "bytes": 33633,
+      "fetchedAt": "2026-12-25T08:15:44.405Z",
+      "fetchedFrom": "https://www.city.myoko.niigata.jp/docs/652.html"
+    }
+  ]
+}

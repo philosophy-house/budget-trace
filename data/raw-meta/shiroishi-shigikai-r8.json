@@ -1,0 +1,26 @@
+{
+  "sourceId": "shiroishi-shigikai-r8",
+  "files": [
+    {
+      "filename": "507.html",
+      "sha256": "8c67a5fe78adbb6f96680c1985878769e554afc742b031e68ac438474d52c74b",
+      "bytes": 15750,
+      "fetchedAt": "2026-12-25T08:11:49.030Z",
+      "fetchedFrom": "https://www.city.shiroishi.miyagi.jp/site/gikai/507.html"
+    },
+    {
+      "filename": "28994.pdf",
+      "sha256": "db80069f0e850c0bacc6fc4d593668d3e2ed96445961de7c514bf8b0ecad9106",
+      "bytes": 142081,
+      "fetchedAt": "2026-12-25T08:11:49.822Z",
+      "fetchedFrom": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/28994.pdf"
+    },
+    {
+      "filename": "c207RG00000020.html",
+      "sha256": "61ac3083e532aa8897e2a2d281548baf51b0b0b7c4af11e5dce6e4e8b3c6ce16",
+      "bytes": 8907,
+      "fetchedAt": "2026-12-25T08:11:50.411Z",
+      "fetchedFrom": "https://www.city.shiroishi.miyagi.jp/reiki/reiki_honbun/c207RG00000020.html"
+    }
+  ]
+}

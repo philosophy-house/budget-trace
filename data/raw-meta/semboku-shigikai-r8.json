@@ -1,0 +1,19 @@
+{
+  "sourceId": "semboku-shigikai-r8",
+  "files": [
+    {
+      "filename": "20260227_kaiha.pdf",
+      "sha256": "5f3a2ccca78169bc6c8f4ed517110f9352610c7255ddff05d52f572520c223e4",
+      "bytes": 147334,
+      "fetchedAt": "2026-12-25T08:12:52.799Z",
+      "fetchedFrom": "https://www.city.semboku.akita.jp/government/assembly/documents/20260227_kaiha.pdf"
+    },
+    {
+      "filename": "kekka260317.pdf",
+      "sha256": "a77f6f328f3cb91b72901d09484908304469c37bae84e0784c6fb741ed2cba58",
+      "bytes": 135637,
+      "fetchedAt": "2026-12-25T08:12:53.828Z",
+      "fetchedFrom": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf"
+    }
+  ]
+}

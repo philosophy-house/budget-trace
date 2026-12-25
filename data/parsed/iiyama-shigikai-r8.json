@@ -1,0 +1,120 @@
+{
+  "docType": "council-composition",
+  "sourceId": "iiyama-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:33.627Z",
+  "fiscalYear": "R8",
+  "body": "飯山市議会",
+  "seats": 16,
+  "asOf": "2025-05-08",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "政新会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "山﨑一郎",
+        "髙橋達幸"
+      ],
+      "locator": {
+        "file": "kaiha_warp20260509.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "敬政会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "吉越利明",
+        "岸田眞紀",
+        "髙澤富士子"
+      ],
+      "locator": {
+        "file": "kaiha_warp20260509.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "日本共産党飯山市会議員団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "小林喜美治",
+        "荻原章一"
+      ],
+      "locator": {
+        "file": "kaiha_warp20260509.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "市民輝けいいやま",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "村松正勝",
+        "髙橋春三",
+        "松本淳一"
+      ],
+      "locator": {
+        "file": "kaiha_warp20260509.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "緑新会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "佐藤正夫",
+        "常田徳子"
+      ],
+      "locator": {
+        "file": "kaiha_warp20260509.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "絆",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "渋川芳三",
+        "上松永林"
+      ],
+      "locator": {
+        "file": "kaiha_warp20260509.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "無所属",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "山崎武雄",
+        "西澤一彦"
+      ],
+      "locator": {
+        "file": "kaiha_warp20260509.html",
+        "row": 7
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "4",
+    "billName": "令和８年度飯山市一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "修正可決",
+    "locator": {
+      "file": "61253.html"
+    }
+  },
+  "rosterTitle": "会派一覧（令和7年５月８日現在）",
+  "resultTitle": "令和８年３月定例会上程議案及び審査結果"
+}

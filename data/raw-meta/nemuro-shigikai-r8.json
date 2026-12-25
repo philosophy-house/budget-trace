@@ -1,0 +1,26 @@
+{
+  "sourceId": "nemuro-shigikai-r8",
+  "files": [
+    {
+      "filename": "nemuro_1432.html",
+      "sha256": "e6513a73a641abd8f721f59a84f41b5ecb5e054de2abd6bd709e142998a62ca9",
+      "bytes": 48050,
+      "fetchedAt": "2026-12-25T08:16:29.122Z",
+      "fetchedFrom": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/gikai/nemuroshigi/giinsyoukai/1432.html"
+    },
+    {
+      "filename": "nemuro_r8nenn2gatuteireigiketukekka.pdf",
+      "sha256": "803605fe9998191dcf48497d4622d6d6860349bfe7f93fcccc277a83e5518bf6",
+      "bytes": 134774,
+      "fetchedAt": "2026-12-25T08:16:29.337Z",
+      "fetchedFrom": "https://www.city.nemuro.hokkaido.jp/material/files/group/27/r8nenn2gatuteireigiketukekka.pdf"
+    },
+    {
+      "filename": "nemuro_3534.html",
+      "sha256": "3fcf54e58431e8ea86e786c8bfae25d5f1d6f08b7cdae0c7d77b6a101ee10ca6",
+      "bytes": 34575,
+      "fetchedAt": "2026-12-25T08:16:29.497Z",
+      "fetchedFrom": "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/gikai/nemuroshigi/shigikaitoha/3534.html"
+    }
+  ]
+}
