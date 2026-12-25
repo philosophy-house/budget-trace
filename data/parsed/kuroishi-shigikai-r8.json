@@ -1,0 +1,213 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kuroishi-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:16:31.895Z",
+  "fiscalYear": "R8",
+  "body": "黒石市議会",
+  "seats": 16,
+  "asOf": "2026-01-08",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "自民・公明クラブ",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "中田博文",
+        "北山一衛",
+        "大久保朝泰",
+        "後藤隆夫",
+        "工藤俊広",
+        "大溝雅昭"
+      ],
+      "locator": {
+        "file": "kuroishi_kaihameibo.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "黒石自民クラブ",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "村上啓二",
+        "今大介",
+        "三上廣大",
+        "村上隆昭",
+        "工藤和行",
+        "黒石ナナ子"
+      ],
+      "locator": {
+        "file": "kuroishi_kaihameibo.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "工藤禎子"
+      ],
+      "locator": {
+        "file": "kuroishi_kaihameibo.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "黒石市民倶楽部",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "佐々木隆"
+      ],
+      "locator": {
+        "file": "kuroishi_kaihameibo.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "黒石茶話会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "成田浩基"
+      ],
+      "locator": {
+        "file": "kuroishi_kaihameibo.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "黒志クラブ",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "八戸実"
+      ],
+      "locator": {
+        "file": "kuroishi_kaihameibo.html",
+        "row": 6
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第３０号",
+    "billName": "令和８年度黒石市一般会計予算",
+    "sessionLabel": "令和８年第１回黒石市議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "kuroishi_R08_1T_G_0318.pdf",
+      "page": 5
+    }
+  },
+  "rosterTitle": "会派名簿（2026年1月8日収集の国立国会図書館 WARP）",
+  "resultTitle": "令和８年第１回黒石市議会定例会審議議案",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "黒石市議会だより第53号 令和８年第１回定例会の審議議案と賛否状況について",
+    "sourceFile": "kuroishi_gikaidayori53.pdf",
+    "columns": [
+      {
+        "label": "後藤隆夫",
+        "faction": "自民・公明クラブ",
+        "member": "後藤隆夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "八戸実",
+        "faction": "黒志クラブ",
+        "member": "八戸実",
+        "stance": "賛成"
+      },
+      {
+        "label": "成田浩基",
+        "faction": "黒石茶話会",
+        "member": "成田浩基",
+        "stance": "賛成"
+      },
+      {
+        "label": "工藤和行",
+        "faction": "黒石自民クラブ",
+        "member": "工藤和行",
+        "stance": "議長"
+      },
+      {
+        "label": "工藤禎子",
+        "faction": "日本共産党",
+        "member": "工藤禎子",
+        "stance": "反対"
+      },
+      {
+        "label": "大久保朝泰",
+        "faction": "自民・公明クラブ",
+        "member": "大久保朝泰",
+        "stance": "賛成"
+      },
+      {
+        "label": "大溝雅昭",
+        "faction": "自民・公明クラブ",
+        "member": "大溝雅昭",
+        "stance": "賛成"
+      },
+      {
+        "label": "黒石ナナ子",
+        "faction": "黒石自民クラブ",
+        "member": "黒石ナナ子",
+        "stance": "賛成"
+      },
+      {
+        "label": "三上廣大",
+        "faction": "黒石自民クラブ",
+        "member": "三上廣大",
+        "stance": "賛成"
+      },
+      {
+        "label": "今大介",
+        "faction": "黒石自民クラブ",
+        "member": "今大介",
+        "stance": "賛成"
+      },
+      {
+        "label": "工藤俊広",
+        "faction": "自民・公明クラブ",
+        "member": "工藤俊広",
+        "stance": "賛成"
+      },
+      {
+        "label": "北山一衛",
+        "faction": "自民・公明クラブ",
+        "member": "北山一衛",
+        "stance": "賛成"
+      },
+      {
+        "label": "中田博文",
+        "faction": "自民・公明クラブ",
+        "member": "中田博文",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐々木隆",
+        "faction": "黒石市民倶楽部",
+        "member": "佐々木隆",
+        "stance": "賛成"
+      },
+      {
+        "label": "村上啓二",
+        "faction": "黒石自民クラブ",
+        "member": "村上啓二",
+        "stance": "賛成"
+      },
+      {
+        "label": "村上隆昭",
+        "faction": "黒石自民クラブ",
+        "member": "村上隆昭",
+        "stance": "賛成"
+      }
+    ]
+  }
+}

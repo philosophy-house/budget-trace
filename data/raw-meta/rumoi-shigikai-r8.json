@@ -1,0 +1,26 @@
+{
+  "sourceId": "rumoi-shigikai-r8",
+  "files": [
+    {
+      "filename": "rumoi_gik_00008.html",
+      "sha256": "2531b8a9ed94ae6c5e95c96b6a3b125ce938050404ea7f69c36dfcb91757e2f0",
+      "bytes": 29672,
+      "fetchedAt": "2026-12-25T08:16:29.124Z",
+      "fetchedFrom": "https://web.archive.org/web/20260211055948id_/https://www.e-rumoi.jp/gikai/gik_00008.html"
+    },
+    {
+      "filename": "rumoi_000079888.pdf",
+      "sha256": "dedd6bb8bc7895cdf469357b87b51d9a662f4fd62e7f0c2e3c06d6d601b88a26",
+      "bytes": 56722,
+      "fetchedAt": "2026-12-25T08:16:29.336Z",
+      "fetchedFrom": "https://www.e-rumoi.jp/content/000079888.pdf"
+    },
+    {
+      "filename": "rumoi_gik_00001.html",
+      "sha256": "e0bb76d821797ee624686abdff4b25d28c010c58582fae6d956e0f20fa67235a",
+      "bytes": 27220,
+      "fetchedAt": "2026-12-25T08:16:29.460Z",
+      "fetchedFrom": "https://www.e-rumoi.jp/gikai/gik_00001.html"
+    }
+  ]
+}
