@@ -1,0 +1,142 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tono-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:26:28.266Z",
+  "fiscalYear": "R8",
+  "body": "遠野市議会",
+  "seats": 17,
+  "asOf": "2024-12-03",
+  "factions": [
+    {
+      "name": "とおの新政会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "新田勝見",
+        "佐々木敦緒",
+        "菊池美也",
+        "宮田勝美",
+        "千田由美子"
+      ],
+      "locator": {
+        "file": "kaiha_78282_wb20260207.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "みらい遠野",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "瀧本孝一",
+        "佐々木大三郎",
+        "菊池浩士",
+        "菊池忠信",
+        "菊池美之"
+      ],
+      "locator": {
+        "file": "kaiha_78282_wb20260207.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "会派に属さない議員（平野昇）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "平野昇"
+      ],
+      "locator": {
+        "file": "kaiha_78282_wb20260207.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "会派に属さない議員（昆明美）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "昆明美"
+      ],
+      "locator": {
+        "file": "kaiha_78282_wb20260207.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "会派に属さない議員（小松正真）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "小松正真"
+      ],
+      "locator": {
+        "file": "kaiha_78282_wb20260207.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "会派に属さない議員（佐々木恵美子）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "佐々木恵美子"
+      ],
+      "locator": {
+        "file": "kaiha_78282_wb20260207.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "会派に属さない議員（小林立栄）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "小林立栄"
+      ],
+      "locator": {
+        "file": "kaiha_78282_wb20260207.html",
+        "row": 7
+      }
+    },
+    {
+      "name": "会派に属さない議員（荒川栄悦）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "荒川栄悦"
+      ],
+      "locator": {
+        "file": "kaiha_78282_wb20260207.html",
+        "row": 8
+      }
+    },
+    {
+      "name": "会派に属さない議員（多田勉）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "多田勉"
+      ],
+      "locator": {
+        "file": "kaiha_78282_wb20260207.html",
+        "row": 9
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第22号",
+    "billName": "令和8年度遠野市一般会計予算",
+    "sessionLabel": "令和8年3月定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "956.html"
+    }
+  },
+  "rosterTitle": "会派別議員名簿（令和6年12月3日現在）",
+  "resultTitle": "令和8年3月定例会審議結果"
+}

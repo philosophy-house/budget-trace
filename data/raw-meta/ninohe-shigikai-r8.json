@@ -1,0 +1,36 @@
+{
+  "sourceId": "ninohe-shigikai-r8",
+  "files": [
+    {
+      "filename": "080212kaiha.pdf",
+      "sha256": "b4053f4d487a16800975a357e6a28a4a9de39272cd0ce8e0d259845202b5350d",
+      "bytes": 46937,
+      "fetchedAt": "2026-12-25T08:26:21.569Z",
+      "fetchedFrom": "https://www.city.ninohe.lg.jp/div/gikai/pdf/080212kaiha.pdf"
+    },
+    {
+      "filename": "info_17_warp20260406.html",
+      "sha256": "b978a2cbef52da89e8e3ab1300af58c507ecf926d38fdc8c79fd858dabfc6dfe",
+      "bytes": 60844,
+      "fetchedAt": "2026-12-25T08:26:23.060Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260415/20260406012741id_/https://www.city.ninohe.lg.jp/info/17",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "2025_seimukatudouhi.pdf",
+      "sha256": "9ba8f54d8a8b0e260f17732049e4d98b95d614a8a5b1a17a38db53eae34a18bc",
+      "bytes": 61463,
+      "fetchedAt": "2026-12-25T08:26:24.023Z",
+      "fetchedFrom": "https://www.city.ninohe.lg.jp/div/gikai/pdf/seimu/2025_seimukatudouhi.pdf"
+    },
+    {
+      "filename": "2026_3giketukekka.pdf",
+      "sha256": "5566483e90145a546a78924e9328538a2d4258815e682ec9b8bbe128ba1427a5",
+      "bytes": 102413,
+      "fetchedAt": "2026-12-25T08:26:25.008Z",
+      "fetchedFrom": "https://www.city.ninohe.lg.jp/div/gikai/pdf/2026_3giketukekka.pdf"
+    }
+  ]
+}
