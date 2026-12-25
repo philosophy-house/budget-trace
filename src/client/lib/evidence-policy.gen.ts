@@ -51333,25 +51333,25 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/myoko-shigikai-r8/会派別名簿（令和7年7月31日現在）.pdf": {
     "mode": "origin",
-    "href": "https://www.city.myoko.niigata.jp/docs/609.html",
+    "href": "https://www.city.myoko.niigata.jp/docs/77924.html",
     "license": "妙高市ホームページ（以下「当ホームページ」といいます。）で提供するすべてのコンテンツ（情報・文章・画像など)について、権利者の許可なく複製・転用・販売といった二次利用をすることをかたく禁じます。",
     "target": "page"
   },
   "/sources/myoko-shigikai-r8/080401kaiha.pdf": {
     "mode": "origin",
-    "href": "https://www.city.myoko.niigata.jp/docs/609.html",
+    "href": "https://www.city.myoko.niigata.jp/docs/77924.html",
     "license": "妙高市ホームページ（以下「当ホームページ」といいます。）で提供するすべてのコンテンツ（情報・文章・画像など)について、権利者の許可なく複製・転用・販売といった二次利用をすることをかたく禁じます。",
     "target": "page"
   },
   "/sources/myoko-shigikai-r8/令和８年第２回(３月)妙高市議会定例会における審議結果.pdf": {
     "mode": "origin",
-    "href": "https://www.city.myoko.niigata.jp/docs/609.html",
+    "href": "https://www.city.myoko.niigata.jp/docs/77924.html",
     "license": "妙高市ホームページ（以下「当ホームページ」といいます。）で提供するすべてのコンテンツ（情報・文章・画像など)について、権利者の許可なく複製・転用・販売といった二次利用をすることをかたく禁じます。",
     "target": "page"
   },
   "/sources/myoko-shigikai-r8/652.html": {
     "mode": "origin",
-    "href": "https://www.city.myoko.niigata.jp/docs/609.html",
+    "href": "https://www.city.myoko.niigata.jp/docs/77924.html",
     "license": "妙高市ホームページ（以下「当ホームページ」といいます。）で提供するすべてのコンテンツ（情報・文章・画像など)について、権利者の許可なく複製・転用・販売といった二次利用をすることをかたく禁じます。",
     "target": "page"
   },
@@ -51367,9 +51367,9 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、加茂市の許可なく無断で複製・転用することはできません。",
     "target": "file"
   },
-  "/sources/kamo-shigikai-r8/令和8年加茂市議会3月定例会会議録.pdf": {
+  "/sources/kamo-shigikai-r8/加茂市議会だよりNo.233.pdf": {
     "mode": "origin",
-    "href": "https://www.city.kamo.niigata.jp/fs/2/1/2/4/9/9/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf",
+    "href": "https://www.city.kamo.niigata.jp/fs/2/0/9/8/9/4/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.233.pdf",
     "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、加茂市の許可なく無断で複製・転用することはできません。",
     "target": "file"
   },
@@ -51382,6 +51382,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   "/sources/kamo-shigikai-r8/hatuann.R8.6-4.pdf": {
     "mode": "origin",
     "href": "https://www.city.kamo.niigata.jp/fs/2/1/4/1/4/3/_/hatuann.R8.6-4.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、加茂市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/kamo-shigikai-r8/令和8年加茂市議会1月臨時会会議録.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamo.niigata.jp/fs/2/0/6/5/9/4/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A1%E6%9C%88%E8%87%A8%E6%99%82%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf",
     "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、加茂市の許可なく無断で複製・転用することはできません。",
     "target": "file"
   },

@@ -67298,12 +67298,13 @@ export const SOURCES: SourceEntry[] = [
   {
     // 妙高市議会（団体コード 152170）。会議の資料は市の公式サイトの「妙高市議会」の下にある
     // 名簿: 会派別構成員名簿「R7.７.31 現在」（PDF・2025-07-31 作成・住所なし）。会派名の区間で照合する。秀峰会4・みょうこう創生会3・妙高はね馬クラブ2・公明党1・妙高市 日本共産党議員団1・会派に所属していない議員4＝15
-    // 議決時点の構成: 議決（3/23）の翌日 2026-03-24 に作成された次の版「R8.4.1 現在」（080401kaiha.pdf）が、15人とも同じ所属（違いはみょうこう創生会の役職だけ）。confirmUrls で15人の氏名を照合し、所属の一致は目視。2つの版の間に別の版があったかは未確認。市議会だより No.85（2026.5.1 発行）p.16 の3月定例会の賛否表にも議長（小嶋正彰）を除く14人の氏名が並ぶ（目視・raw に入れていない）
+    // 議決時点の構成: 議決（3/23）の翌日 2026-03-24 に作成された次の版「R8.4.1 現在」（080401kaiha.pdf）が、15人とも同じ所属（違いはみょうこう創生会の役職だけ）。confirmUrls で15人の氏名を照合し、所属の一致は目視。2つの版の間に別の版があったかは未確認で、【推定】間の一時的な異動までは否定できない。市議会だより No.85（2026.5.1 発行）p.16 の3月定例会の賛否表にも議長（小嶋正彰）を除く14人の氏名が並ぶ（目視・raw に入れていない）
     // 人数の網: 会派ごとの印字人数・factionMarker（人数の印字5回＋「会派に所属していない議員」＝6）・totalText（政務活動費のページの「令和7年度分報告（議員15名）」。年度の数字7をパーサが読むので「年度分報告（議員15名）」と書いた。同じ文は令和6年度の行にもある）。定数・欠員の原文は市のサイトで見つからず、入れていない
     // 議決: 審議結果の一覧の「議案第３号 令和８年度新潟県妙高市一般会計予算 原案可決 R8.3.23」
     // 賛否は入れていない: 市議会だより No.85 p.16 は「下記議案が全員賛成承認・可決されました。」の見出しの一覧に第３号を載せるが、全員賛成の文が件名の行から離れている
     // license は予算の行（myoko-yosansho-r8）と同じ原文。予算の行が noDeepLink を立てているので、この行も立てる
     // raw: 個人の住所・電話は無い（市役所・議会事務局のものだけ）
+    // landingPage は審議結果のページ。会派名簿を置く「議会構成」（docs/609.html）は、住所欄つきの議員名簿の PDF にもリンクしているので使わない（noDeepLink なので画面の出典の行き先は landingPage になる）
     // 改ざんで通った型: 会派名の前方の切り詰め（「創生会」）・議決日の年（2027）・asOf だけの書き換え・confirmUrls を外す・会派に所属していない4人を2つに分ける
     id: "myoko-shigikai-r8",
     title: "令和8年度 妙高市議会の構成（会派別議席数）と当初予算の議決",
@@ -67315,7 +67316,7 @@ export const SOURCES: SourceEntry[] = [
       "https://www.city.myoko.niigata.jp/fs/2/8/8/9/8/1/_/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%92%E5%9B%9E(%EF%BC%93%E6%9C%88)%E5%A6%99%E9%AB%98%E5%B8%82%E8%AD%B0%E4%BC%9A%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C.pdf",
       "https://www.city.myoko.niigata.jp/docs/652.html",
     ],
-    landingPage: "https://www.city.myoko.niigata.jp/docs/609.html",
+    landingPage: "https://www.city.myoko.niigata.jp/docs/77924.html",
     kind: "page",
     fiscalYear: "R8",
     scope: "妙高市議会（団体コード152170）",
@@ -67337,13 +67338,13 @@ export const SOURCES: SourceEntry[] = [
     // 加茂市議会（団体コード 152099）
     // 名簿: 加茂市議会だより No.232（2026.1.31 発行・住所なし）p.8「議員賛否の状況」の表頭を会派の枠で照合する。会派青天4・大志の会3・市政倶楽部・日本共産党4・国民民主の会1・公明党1＝13。⚠ 佐藤俊夫は大志の会（文字の抽出順では会派青天の後ろに続いて見えるので、罫線を画像で確かめて枠を決めた）。「国民民主の会」は2行に割れるので nameParts
     // asOf は、この表の議案第82号の議決日 2025-12-15（令和７年12月定例会議決事項等一覧表の「１２．１５」・目視）。表に日付の印字は無く、asOfText は見出し「12月定例会 議案等審議結果」
-    // 議決時点の構成: 議決当日の会議録（令和8年3月定例会 第4号・3月17日）が、出席12人・欠席1人（佐藤俊夫）・欠員2人で、同じ13人（confirmUrls）。6月定例会の表（No.234 p.12）の会派と所属も No.232 と同じ（氏名は confirmUrls、所属は目視）
-    // 人数の網: 定数15（議員発案第4号の新旧対照表の改正前「15人とする。」。13人への改正は令和8年7月1日以後に告示される一般選挙から）−欠員2（会議録「欠員議員（２名）」）＝13
-    // 議決: 議決事項等一覧表の「第 ３ 号議案 令和８年度加茂市一般会計予算 ３．１７ 原案可決」。「３．１７」の形をパーサが読まないので、議決日は会議録の「令和8年3月17日（火曜日）午前9時30分開議」で照合する
-    // 賛否は入れていない: 予算の採決は第3号〜第9号の一括で、会議録は「異議なし」。議員ごとの表は無い
+    // 議決時点の構成: 議決の前の1月臨時会（1/22）の会議録が出席12人・欠席1人（佐藤俊夫）・欠員2人で同じ13人、議決の後の6月定例会の表（No.234 p.12）も同じ13人（どちらも confirmUrls。No.234 の会派と所属が No.232 と同じことは目視）。議決当日（3月定例会 第4号・3/17）の会議録も出席12・欠席1・欠員2で同じ13人（目視。市民の居住地に触れた発言があるので raw に入れていない）。【推定】表と表の間の一時的な会派の異動までは否定できない
+    // 人数の網: 定数15（議員発案第4号の新旧対照表の改正前「15人とする。」。13人への改正は令和8年7月1日以後に告示される一般選挙から）−欠員2（1月臨時会の会議録「欠員議員（２名）」。議決当日も欠員2なのは目視）＝13
+    // 議決: 議決事項等一覧表の「第 ３ 号議案 令和８年度加茂市一般会計予算 ３．１７ 原案可決」。「３．１７」の形をパーサが読まないので、議決日は だより No.233 p.10 の「令和８年３月17日報告」（令和８年３月定例会最終日の委員長報告の日付）で照合する
+    // 賛否は入れていない: 予算の採決は第3号〜第9号の一括で、議決当日の会議録は「異議なし」（目視）。議員ごとの表は無い
     // license は予算の行（kamo-yosansho-r8）と同じ原文
-    // raw: 個人の住所は無い。住所つきの議員名簿のページ（docs/30315.html）は raw にも landingPage にも入れていない
-    // 改ざんで通った型: 議決日を3/4に替えて開議の原文も3/4にする（2か所）・会派名の切り詰め（「青天」）・会派名に枠の最初の氏名を足す（「大志の会佐藤俊夫」）・議決日の年（2027）・asOf だけの書き換え・confirmUrls を外す
+    // raw: 個人の住所は無い（だより No.233 に市議のパネリストの出身市があるだけ）。住所つきの議員名簿のページ（docs/30315.html）と3月定例会の会議録は raw にも landingPage にも入れていない
+    // 改ざんで通った型: 議決日を3/4に替えてdecidedDateTextも3/4にする（2か所）・会派名の切り詰め（「青天」）・会派名に枠の最初の氏名を足す（「大志の会佐藤俊夫」）・議決日の年（2027）・asOf だけの書き換え・confirmUrls を外す
     id: "kamo-shigikai-r8",
     title: "令和8年度 加茂市議会の構成（会派別議席数）と当初予算の議決",
     publisher: "加茂市議会",
@@ -67351,9 +67352,10 @@ export const SOURCES: SourceEntry[] = [
     urls: [
       "https://www.city.kamo.niigata.jp/fs/2/0/4/1/0/9/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.232.pdf",
       "https://www.city.kamo.niigata.jp/fs/2/0/6/6/4/7/_/giketu.R8.3.pdf",
-      "https://www.city.kamo.niigata.jp/fs/2/1/2/4/9/9/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf",
+      "https://www.city.kamo.niigata.jp/fs/2/0/9/8/9/4/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.233.pdf",
       "https://www.city.kamo.niigata.jp/fs/2/1/6/1/4/2/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.234.pdf",
       "https://www.city.kamo.niigata.jp/fs/2/1/4/1/4/3/_/hatuann.R8.6-4.pdf",
+      "https://www.city.kamo.niigata.jp/fs/2/0/6/5/9/4/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A1%E6%9C%88%E8%87%A8%E6%99%82%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf",
     ],
     landingPage: "https://www.city.kamo.niigata.jp/docs/323886.html",
     kind: "page",
@@ -67370,10 +67372,10 @@ export const SOURCES: SourceEntry[] = [
       teisuUrl: "https://www.city.kamo.niigata.jp/fs/2/1/4/1/4/3/_/hatuann.R8.6-4.pdf",
       vacancies: 2,
       vacanciesText: "欠員議員（２名）",
-      vacanciesUrl: "https://www.city.kamo.niigata.jp/fs/2/1/2/4/9/9/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf",
-      roster: {"url":"https://www.city.kamo.niigata.jp/fs/2/0/4/1/0/9/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.232.pdf","title":"加茂市議会だより No.232（令和8年1月31日発行）「議員賛否の状況」（12月定例会）","confirmUrls":["https://www.city.kamo.niigata.jp/fs/2/1/2/4/9/9/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf","https://www.city.kamo.niigata.jp/fs/2/1/6/1/4/2/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.234.pdf"]},
+      vacanciesUrl: "https://www.city.kamo.niigata.jp/fs/2/0/6/5/9/4/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A1%E6%9C%88%E8%87%A8%E6%99%82%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf",
+      roster: {"url":"https://www.city.kamo.niigata.jp/fs/2/0/4/1/0/9/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.232.pdf","title":"加茂市議会だより No.232（令和8年1月31日発行）「議員賛否の状況」（12月定例会）","confirmUrls":["https://www.city.kamo.niigata.jp/fs/2/0/6/5/9/4/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A1%E6%9C%88%E8%87%A8%E6%99%82%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf","https://www.city.kamo.niigata.jp/fs/2/1/6/1/4/2/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.234.pdf"]},
       factions: [{"name":"会派青天","noDeclaredCount":true,"box":[236,485,100,75],"page":8,"members":["山田宗","森友和","大橋一久","白川克広"]},{"name":"大志の会","noDeclaredCount":true,"box":[337,485,71,75],"page":8,"members":["佐藤俊夫","滝沢茂秋","森山一理"]},{"name":"市政倶楽部・日本共産党","noDeclaredCount":true,"box":[410,485,98,75],"page":8,"members":["近藤ゆみ","田中雅史","杉田優子","関龍雄"]},{"name":"国民民主の会","noDeclaredCount":true,"box":[512,485,25,75],"page":8,"members":["森川豊"],"nameParts":["国民民","主の会"]},{"name":"公明党","noDeclaredCount":true,"box":[538,485,26,75],"page":8,"members":["三沢嘉男"]}],
-      resolution: {"url":"https://www.city.kamo.niigata.jp/fs/2/0/6/6/4/7/_/giketu.R8.3.pdf","title":"令和８年加茂市議会３月定例会議決事項等一覧表","billNo":"第 ３ 号議案","billName":"令和８年度加茂市一般会計予算","sessionLabel":"令和８年加茂市議会３月定例会","decidedDate":"2026-03-17","result":"原案可決","alsoUrls":["https://www.city.kamo.niigata.jp/fs/2/1/2/4/9/9/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf"],"farOk":["decidedDate"],"decidedDateText":"令和8年3月17日（火曜日）午前9時30分開議"},
+      resolution: {"url":"https://www.city.kamo.niigata.jp/fs/2/0/6/6/4/7/_/giketu.R8.3.pdf","title":"令和８年加茂市議会３月定例会議決事項等一覧表","billNo":"第 ３ 号議案","billName":"令和８年度加茂市一般会計予算","sessionLabel":"令和８年加茂市議会３月定例会","decidedDate":"2026-03-17","result":"原案可決","alsoUrls":["https://www.city.kamo.niigata.jp/fs/2/0/9/8/9/4/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.233.pdf"],"farOk":["decidedDate"],"decidedDateText":"令和８年３月17日報告"},
     },
   },
   // ---- 第110巡（2026-11-26・docs/data-sources.md §13-127） ----
