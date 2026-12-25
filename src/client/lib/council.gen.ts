@@ -79844,6 +79844,217 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "032115": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "釜石市議会",
+      "seats": 18,
+      "teisu": 18,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [
+        {
+          "name": "創政会",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "21世紀の会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "民政クラブ",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "令和クラブ",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "至誠の会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派",
+          "seats": 2,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第20号",
+        "billName": "令和8年度釜石市一般会計予算",
+        "sessionLabel": "令和８年３月定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 釜石市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "令和7年度 釜石市議会政務活動費収支決算表（会派名・議員名）",
+        "localUrl": "/sources/kamaishi-shigikai-r8/file_202649494522_1.pdf",
+        "originUrl": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2025051500024/file_contents/file_202649494522_1.pdf",
+        "archiveUrl": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2025051500024/file_contents/file_202649494522_1.pdf"
+      },
+      "result": {
+        "title": "令和８年３月定例会の市長提出議案（議決結果）",
+        "localUrl": "/sources/kamaishi-shigikai-r8/file_20263135183121_1.pdf",
+        "originUrl": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026022000031/file_contents/file_20263135183121_1.pdf",
+        "archiveUrl": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026022000031/file_contents/file_20263135183121_1.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "032131": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "二戸市議会",
+      "seats": 17,
+      "asOf": "2026-02-12",
+      "asOfLabel": "2026年2月12日",
+      "factions": [
+        {
+          "name": "にのへ未来創生会",
+          "seats": 7,
+          "isIndependent": false
+        },
+        {
+          "name": "優和会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "清和会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党二戸市議団",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派",
+          "seats": 3,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第15号",
+        "billName": "令和８年度二戸市一般会計予算",
+        "sessionLabel": "令和８年３月二戸市議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 二戸市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "会派の状況（令和8年2月12日現在）",
+        "localUrl": "/sources/ninohe-shigikai-r8/080212kaiha.pdf",
+        "originUrl": "https://www.city.ninohe.lg.jp/div/gikai/pdf/080212kaiha.pdf",
+        "archiveUrl": "https://www.city.ninohe.lg.jp/div/gikai/pdf/080212kaiha.pdf"
+      },
+      "result": {
+        "title": "令和８年３月二戸市議会定例会議決結果一覧",
+        "localUrl": "/sources/ninohe-shigikai-r8/2026_3giketukekka.pdf",
+        "originUrl": "https://www.city.ninohe.lg.jp/div/gikai/pdf/2026_3giketukekka.pdf",
+        "archiveUrl": "https://www.city.ninohe.lg.jp/div/gikai/pdf/2026_3giketukekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "032085": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "遠野市議会",
+      "seats": 17,
+      "asOf": "2024-12-03",
+      "asOfLabel": "2024年12月3日",
+      "factions": [
+        {
+          "name": "とおの新政会",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "みらい遠野",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "会派に属さない議員（平野昇）",
+          "seats": 1,
+          "isIndependent": true
+        },
+        {
+          "name": "会派に属さない議員（昆明美）",
+          "seats": 1,
+          "isIndependent": true
+        },
+        {
+          "name": "会派に属さない議員（小松正真）",
+          "seats": 1,
+          "isIndependent": true
+        },
+        {
+          "name": "会派に属さない議員（佐々木恵美子）",
+          "seats": 1,
+          "isIndependent": true
+        },
+        {
+          "name": "会派に属さない議員（小林立栄）",
+          "seats": 1,
+          "isIndependent": true
+        },
+        {
+          "name": "会派に属さない議員（荒川栄悦）",
+          "seats": 1,
+          "isIndependent": true
+        },
+        {
+          "name": "会派に属さない議員（多田勉）",
+          "seats": 1,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第22号",
+        "billName": "令和8年度遠野市一般会計予算",
+        "sessionLabel": "令和8年3月定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 遠野市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "会派別議員名簿（令和6年12月3日現在）",
+        "localUrl": "/sources/tono-shigikai-r8/kaiha_78282_wb20260207.html",
+        "originUrl": "https://web.archive.org/web/20260207125825id_/https://www.city.tono.iwate.jp/index.cfm/49,78282,266,557,html",
+        "archiveUrl": "https://web.archive.org/web/20260207125825id_/https://www.city.tono.iwate.jp/index.cfm/49,78282,266,557,html"
+      },
+      "result": {
+        "title": "令和8年3月定例会審議結果",
+        "localUrl": "/sources/tono-shigikai-r8/956.html",
+        "originUrl": "https://www.city.tono.lg.jp/shisei/gikai/3/2/9/956.html",
+        "archiveUrl": "https://www.city.tono.lg.jp/shisei/gikai/3/2/9/956.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "032034": [
     {
       "fy": "R8",
@@ -80106,7 +80317,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       },
       "sourceTitle": "令和8年度 久慈市議会の構成（会派別議席数）と当初予算の議決",
       "roster": {
-        "title": "久慈市議会 会派（自民クラブは令和8年3月3日 くじ未来会議より会派名変更・国立国会図書館 WARP 2026-04-06 収集）と会派個人名簿",
+        "title": "久慈市議会 会派（自民クラブは令和8年3月3日 くじ未来会議より会派名変更。3月15日の補欠選挙で加わった2人を含む版・国立国会図書館 WARP 2026-04-06 収集）と会派個人名簿",
         "localUrl": "/sources/kuji-shigikai-r8/kaiha_index_warp20260406.html",
         "originUrl": "https://warp.ndl.go.jp/20260415/20260406014648id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/index.html",
         "archiveUrl": "https://warp.ndl.go.jp/20260415/20260406014648id_/https://www.city.kuji.lg.jp/gyosei_joho/kujisigikai/2/1/index.html"

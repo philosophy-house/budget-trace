@@ -49081,6 +49081,84 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "本サイトに掲載の文章、画像などの著作権は、湯沢市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
     "target": "page"
   },
+  "/sources/kamaishi-shigikai-r8/file_202649494522_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+    "license": "著作権法上認められた場合を除き、当サイトの記事、写真、表、図面、グラフなど、内容の全部又は一部を、釜石市に無断で利用することはできません。",
+    "target": "page"
+  },
+  "/sources/kamaishi-shigikai-r8/docs_2026052600034.html": {
+    "mode": "origin",
+    "href": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+    "license": "著作権法上認められた場合を除き、当サイトの記事、写真、表、図面、グラフなど、内容の全部又は一部を、釜石市に無断で利用することはできません。",
+    "target": "page"
+  },
+  "/sources/kamaishi-shigikai-r8/docs_2025051500024.html": {
+    "mode": "origin",
+    "href": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+    "license": "著作権法上認められた場合を除き、当サイトの記事、写真、表、図面、グラフなど、内容の全部又は一部を、釜石市に無断で利用することはできません。",
+    "target": "page"
+  },
+  "/sources/kamaishi-shigikai-r8/docs_2026052600010.html": {
+    "mode": "origin",
+    "href": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+    "license": "著作権法上認められた場合を除き、当サイトの記事、写真、表、図面、グラフなど、内容の全部又は一部を、釜石市に無断で利用することはできません。",
+    "target": "page"
+  },
+  "/sources/kamaishi-shigikai-r8/file_20263135183121_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2026052600034/",
+    "license": "著作権法上認められた場合を除き、当サイトの記事、写真、表、図面、グラフなど、内容の全部又は一部を、釜石市に無断で利用することはできません。",
+    "target": "page"
+  },
+  "/sources/ninohe-shigikai-r8/080212kaiha.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/gikai/pdf/080212kaiha.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-shigikai-r8/info_17_warp20260406.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260415/20260406012741id_/https://www.city.ninohe.lg.jp/info/17",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-shigikai-r8/2025_seimukatudouhi.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/gikai/pdf/seimu/2025_seimukatudouhi.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/ninohe-shigikai-r8/2026_3giketukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ninohe.lg.jp/div/gikai/pdf/2026_3giketukekka.pdf",
+    "license": "1.4 本利用ルールが適用されないコンテンツについて 以下のコンテンツについては、本利用ルールの適用外です。 1.組織や特定の事業を表すシンボルマーク、ロゴ、キャラクターデザイン、写真、動画その他以下のファイル形式のもの .zip,.doc,.docx,.xls,.xlsx,.xlsm,.ppt,.pptx,.mp3,.mp4,.mov,.wmv,.mpeg,.gif,.jpg,.jpeg,.fla,.png,.csv,.pdf",
+    "target": "file"
+  },
+  "/sources/tono-shigikai-r8/kaiha_78282_wb20260207.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260207125825id_/https://www.city.tono.iwate.jp/index.cfm/49,78282,266,557,html",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-shigikai-r8/20260527-094755.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.lg.jp/material/files/group/36/20260527-094755.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-shigikai-r8/20260708-140259.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tono.lg.jp/material/files/group/36/20260708-140259.pdf",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/tono-shigikai-r8/956.html": {
+    "mode": "origin",
+    "href": "https://www.city.tono.lg.jp/shisei/gikai/3/2/9/956.html",
+    "license": "当ホームページで使用しているすべてのデータの無断転載を禁じます。",
+    "target": "page"
+  },
   "/sources/ofunato-shigikai-r8/contents-33578_wb20251221.html": {
     "mode": "archive",
     "href": "https://web.archive.org/web/20251221024523id_/https://www.city.ofunato.iwate.jp/archive/contents-33578",
