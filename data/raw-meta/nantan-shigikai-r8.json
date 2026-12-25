@@ -1,0 +1,68 @@
+{
+  "sourceId": "nantan-shigikai-r8",
+  "files": [
+    {
+      "filename": "1021723_1_501_32.pdf",
+      "sha256": "c96772b773ed44a69f246bebf253bec61bdcf1a588b480132e54e8060ad75cf6",
+      "bytes": 6585045,
+      "fetchedAt": "2026-12-25T08:38:48.854Z",
+      "fetchedFrom": "https://www.city.nantan.kyoto.jp/www/gove/144/009/000/1002870/1021723_1_501_32.pdf"
+    },
+    {
+      "filename": "index_47836.html",
+      "sha256": "816478607b57e92ea79bc0e3f99ef26305154b28e477639f2b09ed414493d9c3",
+      "bytes": 11736,
+      "fetchedAt": "2026-12-25T08:38:50.575Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260209/20260208113624id_/https://www.city.nantan.kyoto.jp/www/gove/144/004/000/index_47836.html"
+    },
+    {
+      "filename": "index_47840.html",
+      "sha256": "480a42aafa95e45a845568f117ebf6baa2acde21b1f1079f7c537c3069610d27",
+      "bytes": 11725,
+      "fetchedAt": "2026-12-25T08:38:51.005Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260209/20260208113625id_/https://www.city.nantan.kyoto.jp/www/gove/144/004/000/index_47840.html"
+    },
+    {
+      "filename": "index_1004627.html",
+      "sha256": "a3aa2d11d5518c1091b5424d48c6d777c34d85b762304b4dcbfa7de6feddb2cb",
+      "bytes": 11642,
+      "fetchedAt": "2026-12-25T08:38:51.428Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260209/20260208113626id_/https://www.city.nantan.kyoto.jp/www/gove/144/004/000/index_1004627.html"
+    },
+    {
+      "filename": "index_1004626.html",
+      "sha256": "47df898bf44f1d680d629ddd120a38bd0ab56fdc42efc0de42e9f0574deb204b",
+      "bytes": 11471,
+      "fetchedAt": "2026-12-25T08:38:51.957Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260209/20260208113627id_/https://www.city.nantan.kyoto.jp/www/gove/144/004/000/index_1004626.html"
+    },
+    {
+      "filename": "index_47841.html",
+      "sha256": "460fd4322fd45ef6b345579e116bfdfb1b070f5bb42b07db9536d14531e8a7e5",
+      "bytes": 11380,
+      "fetchedAt": "2026-12-25T08:38:52.465Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260209/20260208113628id_/https://www.city.nantan.kyoto.jp/www/gove/144/004/000/index_47841.html"
+    },
+    {
+      "filename": "index_47842.html",
+      "sha256": "944775f343aed247ea9efe555ed6414dfaf800c394356da4c2a089948bf915e4",
+      "bytes": 11424,
+      "fetchedAt": "2026-12-25T08:38:52.953Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260209/20260208113629id_/https://www.city.nantan.kyoto.jp/www/gove/144/004/000/index_47842.html"
+    },
+    {
+      "filename": "1021309_1_501_109.pdf",
+      "sha256": "0d6492702972f72814e576e91f0ef4cd079010ade3086217af08966006c40ef6",
+      "bytes": 64492,
+      "fetchedAt": "2026-12-25T08:38:53.407Z",
+      "fetchedFrom": "https://www.city.nantan.kyoto.jp/www/gove/144/001/000/77839/1021309_1_501_109.pdf"
+    },
+    {
+      "filename": "index_83666.html",
+      "sha256": "c2ec626b0c3e3acf4bcf65fc1c609ad9ec0d26a6b2256948a182fb65892ed505",
+      "bytes": 12201,
+      "fetchedAt": "2026-12-25T08:38:53.940Z",
+      "fetchedFrom": "https://www.city.nantan.kyoto.jp/www/gove/144/010/000/index_83666.html"
+    }
+  ]
+}

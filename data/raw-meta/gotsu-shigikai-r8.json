@@ -1,0 +1,19 @@
+{
+  "sourceId": "gotsu-shigikai-r8",
+  "files": [
+    {
+      "filename": "21522.pdf",
+      "sha256": "1f2a83058d592ba05df6061f86a368897640817583e3a5d9c3f62b1b2cbeaa1a",
+      "bytes": 2641947,
+      "fetchedAt": "2026-12-25T08:40:16.117Z",
+      "fetchedFrom": "https://www.city.gotsu.lg.jp/uploaded/attachment/21522.pdf"
+    },
+    {
+      "filename": "20760.pdf",
+      "sha256": "36c0ab8a403987a8e6d14f5c05e1c3535287fa439d1f6d3a9c9f39456b6666da",
+      "bytes": 125017,
+      "fetchedAt": "2026-12-25T08:40:16.929Z",
+      "fetchedFrom": "https://www.city.gotsu.lg.jp/uploaded/attachment/20760.pdf"
+    }
+  ]
+}

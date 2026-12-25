@@ -1,0 +1,180 @@
+{
+  "docType": "council-composition",
+  "sourceId": "miyazu-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:40:32.625Z",
+  "fiscalYear": "R8",
+  "body": "宮津市議会",
+  "seats": 13,
+  "asOf": "2025-04-01",
+  "factions": [
+    {
+      "name": "蒼風会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "坂根栄六",
+        "堀未季",
+        "長本義浩",
+        "横川秀哉"
+      ],
+      "locator": {
+        "file": "5676.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "新無所属クラブ",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "幾世恭典",
+        "久保浩",
+        "星野和彦",
+        "河原末彦"
+      ],
+      "locator": {
+        "file": "5676.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "松本隆",
+        "松浦登美義"
+      ],
+      "locator": {
+        "file": "5676.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "日本共産党宮津市会議員団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "小濃孝之",
+        "宇都宮綾"
+      ],
+      "locator": {
+        "file": "5676.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "無会派（安田裕美）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "安田裕美"
+      ],
+      "locator": {
+        "file": "5676.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議第１号",
+    "billName": "令和８年度宮津市一般会計予算",
+    "sessionLabel": "令和８年第１回（３月）定例会",
+    "decidedDate": "2026-03-30",
+    "decidedDateLabel": "令和8年3月30日",
+    "result": "原案可決",
+    "locator": {
+      "file": "14444.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "会派別名簿（令和7年4月1日現在・議決前 2026-03-11 の魚拓）",
+  "resultTitle": "令和８年第１回（３月）定例会付議事件一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "みやづ市議会だより No.123（2026年5月20日発行）賛否の分かれた議案",
+    "sourceFile": "14879.pdf",
+    "columns": [
+      {
+        "label": "坂根栄六",
+        "faction": "蒼風会",
+        "member": "坂根栄六",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀未季",
+        "faction": "蒼風会",
+        "member": "堀未季",
+        "stance": "賛成"
+      },
+      {
+        "label": "長本義浩",
+        "faction": "蒼風会",
+        "member": "長本義浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "横川秀哉",
+        "faction": "蒼風会",
+        "member": "横川秀哉",
+        "stance": "賛成"
+      },
+      {
+        "label": "幾世恭典",
+        "faction": "新無所属クラブ",
+        "member": "幾世恭典",
+        "stance": "賛成"
+      },
+      {
+        "label": "星野和彦",
+        "faction": "新無所属クラブ",
+        "member": "星野和彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "河原末彦",
+        "faction": "新無所属クラブ",
+        "member": "河原末彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "久保浩",
+        "faction": "新無所属クラブ",
+        "member": "久保浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "松浦登美義",
+        "faction": "公明党",
+        "member": "松浦登美義",
+        "stance": "議長"
+      },
+      {
+        "label": "松本隆",
+        "faction": "公明党",
+        "member": "松本隆",
+        "stance": "賛成"
+      },
+      {
+        "label": "小濃孝之",
+        "faction": "日本共産党宮津市会議員団",
+        "member": "小濃孝之",
+        "stance": "反対"
+      },
+      {
+        "label": "宇都宮綾",
+        "faction": "日本共産党宮津市会議員団",
+        "member": "宇都宮綾",
+        "stance": "反対"
+      },
+      {
+        "label": "安田裕美",
+        "faction": "無会派（安田裕美）",
+        "member": "安田裕美",
+        "stance": "賛成"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yabu-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:40:33.151Z",
+  "fiscalYear": "R8",
+  "body": "養父市議会",
+  "seats": 16,
+  "asOf": "2024-11-08",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "ふるさと創生",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "西垣司",
+        "高橋展子",
+        "深澤巧",
+        "西垣勲一",
+        "石本毅",
+        "田路之雄",
+        "前田稔",
+        "井戸弘美"
+      ],
+      "locator": {
+        "file": "kaihameibo061108.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "養父の未来",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "藤原芳巳",
+        "西田雄一",
+        "淨慶耕造",
+        "塚本正彦",
+        "北山愛"
+      ],
+      "locator": {
+        "file": "kaihameibo061108.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "川瀬稔",
+        "津﨑和男",
+        "谷垣満"
+      ],
+      "locator": {
+        "file": "kaihameibo061108.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第3号",
+    "billName": "令和8年度養父市一般会計予算",
+    "sessionLabel": "第132回定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "修正可決",
+    "locator": {
+      "file": "13708.html"
+    }
+  },
+  "rosterTitle": "養父市議会議員会派別名簿（令和６年11月８日現在・議決前 2026-03-04 の国立国会図書館 WARP の捕捉）",
+  "resultTitle": "第132回養父市議会定例会における議決結果"
+}

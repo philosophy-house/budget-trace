@@ -1,0 +1,36 @@
+{
+  "sourceId": "shingu-wakayama-shigikai-r8",
+  "files": [
+    {
+      "filename": "no63.pdf",
+      "sha256": "617e016890be878dfaae331f7f79ce9f279caec3b9512882771afa369447686d",
+      "bytes": 2068719,
+      "fetchedAt": "2026-12-25T08:39:48.765Z",
+      "fetchedFrom": "https://www.city.shingu.lg.jp/div/gikai-1/pdf/gikaidayori/no63.pdf"
+    },
+    {
+      "filename": "info_547.html",
+      "sha256": "9223692c24b87d0f894d255dbb9658e7b633601819a58d34a99b2e289b1f0c35",
+      "bytes": 43350,
+      "fetchedAt": "2026-12-25T08:39:49.092Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260304/20260304020215id_/https://www.city.shingu.lg.jp/info/547",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "R80319.pdf",
+      "sha256": "41cf0af0904a479e9ed5eb62d0359c3e230764686469f5e97f3dd76c5b58ace6",
+      "bytes": 210420,
+      "fetchedAt": "2026-12-25T08:39:49.170Z",
+      "fetchedFrom": "https://www.city.shingu.lg.jp/div/gikai-1/pdf/giketsu-kekka/R80319.pdf"
+    },
+    {
+      "filename": "no75.pdf",
+      "sha256": "526ae19a7068de6ae21f74ef29608eb1f65f1839d6216c1cb2ab7376c30e92ef",
+      "bytes": 2304425,
+      "fetchedAt": "2026-12-25T08:39:49.281Z",
+      "fetchedFrom": "https://www.city.shingu.lg.jp/div/gikai-1/pdf/gikaidayori/no75.pdf"
+    }
+  ]
+}

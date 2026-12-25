@@ -1,0 +1,26 @@
+{
+  "sourceId": "miyazu-shigikai-r8",
+  "files": [
+    {
+      "filename": "5676.html",
+      "sha256": "2e7c33261f63e8c085b659f095ca54d4f457302274be69fdf4f43b404965acf7",
+      "bytes": 27599,
+      "fetchedAt": "2026-12-25T08:38:41.733Z",
+      "fetchedFrom": "https://web.archive.org/web/20260311045107id_/https://www.city.miyazu.kyoto.jp/site/gikai/5676.html"
+    },
+    {
+      "filename": "14879.pdf",
+      "sha256": "9b418a80029b51add3af68b9ef393c27191f501ecda17c73aaad3ef64681c837",
+      "bytes": 7866952,
+      "fetchedAt": "2026-12-25T08:38:45.137Z",
+      "fetchedFrom": "https://www.city.miyazu.kyoto.jp/uploaded/attachment/14879.pdf"
+    },
+    {
+      "filename": "14444.pdf",
+      "sha256": "15147e28aa7947b347060c1a93cb43ba9f41f895158c38701d6cda1d7e3e8252",
+      "bytes": 94567,
+      "fetchedAt": "2026-12-25T08:38:47.459Z",
+      "fetchedFrom": "https://www.city.miyazu.kyoto.jp/uploaded/attachment/14444.pdf"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "docType": "council-composition",
+  "sourceId": "sakaiminato-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:40:34.764Z",
+  "fiscalYear": "R8",
+  "body": "境港市議会",
+  "seats": 15,
+  "asOf": "2026-03-25",
+  "teisu": 15,
+  "factions": [
+    {
+      "name": "自由未来",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "荒井秀行",
+        "加藤文治",
+        "吉井巧",
+        "松本晶彦",
+        "十河淳",
+        "高梨健作",
+        "邨田拓斗"
+      ],
+      "locator": {
+        "file": "00114697-uCnuyn.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "きょうどう",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "森岡俊夫",
+        "平松謙治",
+        "柊康弘"
+      ],
+      "locator": {
+        "file": "00114697-uCnuyn.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "境港市議会公明党議員団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "田口俊介",
+        "足田法行"
+      ],
+      "locator": {
+        "file": "00114697-uCnuyn.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "笑顔つなぐ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "岩本和貴",
+        "柴田秀樹"
+      ],
+      "locator": {
+        "file": "00114697-uCnuyn.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（安田共子）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "安田共子"
+      ],
+      "locator": {
+        "file": "00114697-uCnuyn.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第９号",
+    "billName": "令和８年度境港市一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "index.php_view_119742.html"
+    }
+  },
+  "rosterTitle": "令和８年３月定例会 議決結果一覧表【議案】の会派・議員名の表頭",
+  "resultTitle": "令和８年３月定例会議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和８年３月定例会 議決結果一覧表【議案】",
+    "sourceFile": "00114697-uCnuyn.pdf",
+    "columns": [
+      {
+        "label": "荒井秀行",
+        "faction": "自由未来",
+        "member": "荒井秀行",
+        "stance": "賛成"
+      },
+      {
+        "label": "加藤文治",
+        "faction": "自由未来",
+        "member": "加藤文治",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉井巧",
+        "faction": "自由未来",
+        "member": "吉井巧",
+        "stance": "議長"
+      },
+      {
+        "label": "松本晶彦",
+        "faction": "自由未来",
+        "member": "松本晶彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "十河淳",
+        "faction": "自由未来",
+        "member": "十河淳",
+        "stance": "賛成"
+      },
+      {
+        "label": "高梨健作",
+        "faction": "自由未来",
+        "member": "高梨健作",
+        "stance": "賛成"
+      },
+      {
+        "label": "邨田拓斗",
+        "faction": "自由未来",
+        "member": "邨田拓斗",
+        "stance": "賛成"
+      },
+      {
+        "label": "森岡俊夫",
+        "faction": "きょうどう",
+        "member": "森岡俊夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "平松謙治",
+        "faction": "きょうどう",
+        "member": "平松謙治",
+        "stance": "賛成"
+      },
+      {
+        "label": "柊康弘",
+        "faction": "きょうどう",
+        "member": "柊康弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "田口俊介",
+        "faction": "境港市議会公明党議員団",
+        "member": "田口俊介",
+        "stance": "賛成"
+      },
+      {
+        "label": "足田法行",
+        "faction": "境港市議会公明党議員団",
+        "member": "足田法行",
+        "stance": "賛成"
+      },
+      {
+        "label": "岩本和貴",
+        "faction": "笑顔つなぐ",
+        "member": "岩本和貴",
+        "stance": "賛成"
+      },
+      {
+        "label": "柴田秀樹",
+        "faction": "笑顔つなぐ",
+        "member": "柴田秀樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "安田共子",
+        "faction": "無所属（安田共子）",
+        "member": "安田共子",
+        "stance": "反対"
+      }
+    ]
+  }
+}

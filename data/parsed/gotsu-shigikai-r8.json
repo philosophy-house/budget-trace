@@ -1,0 +1,99 @@
+{
+  "docType": "council-composition",
+  "sourceId": "gotsu-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:52:34.902Z",
+  "fiscalYear": "R8",
+  "body": "江津市議会",
+  "seats": 16,
+  "asOf": "2024-05-23",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "新政クラブ",
+      "seats": 9,
+      "isIndependent": false,
+      "members": [
+        "森元健二",
+        "渡辺信明",
+        "坂田優美",
+        "寺前克宏",
+        "下谷忠広",
+        "坂手洋介",
+        "鍛治恵巳子",
+        "藤間義明",
+        "河野正行"
+      ],
+      "locator": {
+        "file": "21522.pdf",
+        "page": 14
+      }
+    },
+    {
+      "name": "市民クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "植田圭介",
+        "植田好雄"
+      ],
+      "locator": {
+        "file": "21522.pdf",
+        "page": 14
+      }
+    },
+    {
+      "name": "日本共産党江津市議会議員団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "多田伸治",
+        "森川佳英"
+      ],
+      "locator": {
+        "file": "21522.pdf",
+        "page": 14
+      }
+    },
+    {
+      "name": "創政クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "森脇悦朗",
+        "石橋孝義"
+      ],
+      "locator": {
+        "file": "21522.pdf",
+        "page": 14
+      }
+    },
+    {
+      "name": "会派に属しない議員（山根兼三郎）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "山根兼三郎"
+      ],
+      "locator": {
+        "file": "21522.pdf",
+        "page": 14
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第22号",
+    "billName": "令和8年度島根県江津市一般会計予算を定めることについて",
+    "sessionLabel": "令和８年 第１回 議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "20760.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "市政と議会の概要 令和8年版 p.9「（３）会派別議員」",
+  "resultTitle": "令和８年 第１回 議会定例会 会議結果一覧表"
+}

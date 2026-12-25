@@ -1,0 +1,47 @@
+{
+  "sourceId": "asago-shigikai-r8",
+  "files": [
+    {
+      "filename": "16594.pdf",
+      "sha256": "c291a69a90dea7b6c15655cf063b14604403e6f981316e4cef0aec9278d11b48",
+      "bytes": 60164,
+      "fetchedAt": "2026-12-25T08:39:50.281Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260613/20260612163142id_/https://www.city.asago.hyogo.jp/uploaded/attachment/16594.pdf"
+    },
+    {
+      "filename": "2687.html",
+      "sha256": "0baedfd30448a274dbfd8ceb8e1de64ca17a1542cdb14894704fae27d9fb5825",
+      "bytes": 24041,
+      "fetchedAt": "2026-12-25T08:39:51.022Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260613/20260612114109id_/https://www.city.asago.hyogo.jp/site/gikai/2687.html"
+    },
+    {
+      "filename": "16625.pdf",
+      "sha256": "75ceb207847e8e59a4c2a78939ae9bdd150a45b816fc6920efc21691c27469d1",
+      "bytes": 72891,
+      "fetchedAt": "2026-12-25T08:39:51.801Z",
+      "fetchedFrom": "https://www.city.asago.hyogo.jp/uploaded/attachment/16625.pdf"
+    },
+    {
+      "filename": "24764.html",
+      "sha256": "c36e940b027305d6623785d2122d1d659c952b53c47ea382fedc0a19a016460e",
+      "bytes": 43277,
+      "fetchedAt": "2026-12-25T08:39:52.367Z",
+      "fetchedFrom": "https://www.city.asago.hyogo.jp/site/gikai/24764.html"
+    },
+    {
+      "filename": "18287.pdf",
+      "sha256": "537a76c79c575184cd9bcf910d5f87dbb5a8b4d190b5ecbc644e8693210c5b53",
+      "bytes": 232602,
+      "fetchedAt": "2026-12-25T08:39:52.911Z",
+      "fetchedFrom": "https://www.city.asago.hyogo.jp/uploaded/attachment/18287.pdf"
+    },
+    {
+      "filename": "r166RG00001083.html",
+      "sha256": "d4bf9cae3f5b434f23955dc757d37138a2c5e3b62ba170fee1aec7e734879627",
+      "bytes": 7221,
+      "fetchedAt": "2026-12-25T08:39:53.351Z",
+      "fetchedFrom": "https://www.city.asago.hyogo.jp/reiki/reiki_honbun/r166RG00001083.html"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "docType": "council-composition",
+  "sourceId": "asago-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:40:32.642Z",
+  "fiscalYear": "R8",
+  "body": "朝来市議会",
+  "seats": 16,
+  "asOf": "2025-11-01",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "清風の絆",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "水田文夫",
+        "加藤貴之",
+        "浅田郁雄",
+        "上谷大介",
+        "西本英輔"
+      ],
+      "locator": {
+        "file": "16594.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "自由倶楽部",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "日下茂",
+        "大垣加奈子",
+        "横尾正信",
+        "尾﨑里美",
+        "平山貴彦"
+      ],
+      "locator": {
+        "file": "16594.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "朝来市創生の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "森下恒夫",
+        "松井道信",
+        "藤原正伸"
+      ],
+      "locator": {
+        "file": "16594.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日新会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "吉田俊平",
+        "関綾乃"
+      ],
+      "locator": {
+        "file": "16594.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "会派に属さない議員（上田幸広）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "上田幸広"
+      ],
+      "locator": {
+        "file": "16594.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第28号",
+    "billName": "令和８年度朝来市一般会計予算について",
+    "sessionLabel": "第4回定例会（令和8年3月）",
+    "decidedDate": "2026-03-26",
+    "decidedDateLabel": "令和8年3月26日",
+    "result": "原案可決",
+    "locator": {
+      "file": "24764.html"
+    }
+  },
+  "rosterTitle": "朝来市議会 会派構成等（令和7年11月1日現在・国立国会図書館 WARP の保存）",
+  "resultTitle": "第4回定例会（令和8年3月）審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "議案に対する賛否の状況（令和8年3月26日）",
+    "sourceFile": "18287.pdf",
+    "columns": [
+      {
+        "label": "関綾乃",
+        "faction": "日新会",
+        "member": "関綾乃",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉田俊平",
+        "faction": "日新会",
+        "member": "吉田俊平",
+        "stance": "賛成"
+      },
+      {
+        "label": "横尾正信",
+        "faction": "自由倶楽部",
+        "member": "横尾正信",
+        "stance": "賛成"
+      },
+      {
+        "label": "平山貴彦",
+        "faction": "自由倶楽部",
+        "member": "平山貴彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "松井道信",
+        "faction": "朝来市創生の会",
+        "member": "松井道信",
+        "stance": "賛成"
+      },
+      {
+        "label": "藤原正伸",
+        "faction": "朝来市創生の会",
+        "member": "藤原正伸",
+        "stance": "賛成"
+      },
+      {
+        "label": "西本英輔",
+        "faction": "清風の絆",
+        "member": "西本英輔",
+        "stance": "賛成"
+      },
+      {
+        "label": "上谷大介",
+        "faction": "清風の絆",
+        "member": "上谷大介",
+        "stance": "賛成"
+      },
+      {
+        "label": "尾﨑里美",
+        "faction": "自由倶楽部",
+        "member": "尾﨑里美",
+        "stance": "賛成"
+      },
+      {
+        "label": "大垣加奈子",
+        "faction": "自由倶楽部",
+        "member": "大垣加奈子",
+        "stance": "賛成"
+      },
+      {
+        "label": "上田幸広",
+        "faction": "会派に属さない議員（上田幸広）",
+        "member": "上田幸広",
+        "stance": "賛成"
+      },
+      {
+        "label": "森下恒夫",
+        "faction": "朝来市創生の会",
+        "member": "森下恒夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "水田文夫",
+        "faction": "清風の絆",
+        "member": "水田文夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "加藤貴之",
+        "faction": "清風の絆",
+        "member": "加藤貴之",
+        "stance": "賛成"
+      },
+      {
+        "label": "日下茂",
+        "faction": "自由倶楽部",
+        "member": "日下茂",
+        "stance": "賛成"
+      },
+      {
+        "label": "浅田郁雄",
+        "faction": "清風の絆",
+        "member": "浅田郁雄",
+        "stance": "議長"
+      }
+    ]
+  }
+}
