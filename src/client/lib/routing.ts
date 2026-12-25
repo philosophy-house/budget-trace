@@ -825,6 +825,16 @@ const MUNI_SLUGS: Record<string, string> = {
   "473758": "tarama",
   "473553": "aguni",
   // ---- 第221巡ここまで ----
+  // 第222巡（2026-12-25・§13-240）
+  "442119": "usa",
+  "063240": "oe",
+  "203092": "sakuho",
+  "104213": "nakanojo",
+  "133612": "oshima", // 東京都大島町（山口県周防大島町 353051 は "suooshima"）
+  "155047": "kariwa",
+  "074829": "yamatsuri",
+  "014681": "shimokawa",
+  // ---- 第222巡ここまで ----
   // 第191巡（2026-12-11・§13-209）
   "203866": "nakagawa-nagano", // ⚠ 福岡県那珂川市 402311 が "nakagawa-fukuoka"、栃木県那珂川町 094111 が "nakagawa-tochigi"
   "123421": "kozaki", // 千葉県神崎町（佐賀県神埼市 412104 が "kanzaki"）

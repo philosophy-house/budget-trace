@@ -436,6 +436,10 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "多良間村", license: "Copyrights © TARAMA Village all right reserved" },
   //   粟国村も著作権・利用条件・リンクの条項が無く（「村ホームページについて」は広告取扱基準だけ）、フッターだけ
   { who: "粟国村", license: "Copyright (c) 2021 Aguni Village. All Rights Reserved." },
+  // 第222巡（2026-12-25・docs/data-sources.md §13-240）。3団体ともサイトに著作権・利用条件・リンクの条項が無く、全ページ共通のフッターだけ
+  { who: "宇佐市", license: "Copyright (c)2022 USA City. All Rights Reserved." },
+  { who: "大江町", license: "Copyright © 2021 大江町 All Rights Reserved." },
+  { who: "下川町", license: "Copyright © SHIMOKAWA Town. All Rights Reserved." },
   // 第190巡（2026-12-11・docs/data-sources.md §13-208）: 長野原町は著作権・利用条件のページがサイトに無く、フッターの帰属表示だけ
   { who: "長野原町", license: "© NAGANOHARA TOWN" },
   // 第191巡（2026-12-11・docs/data-sources.md §13-209）: 長和町は著作権・利用条件・リンクの条項がサイトに無く、フッターだけ。

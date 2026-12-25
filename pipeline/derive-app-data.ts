@@ -5300,7 +5300,7 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     ...(["r4", "r3"] as const).map((fy) => ({
       srcId: `yahiko-yosansho-${fy}`, muniCode: "153427", muniName: "弥彦村", prefName: "新潟県", isPref: false,
     })),
-    // 三川町は三川町概況 第11章の一般会計予算（WARP。R8 はパーサ未対応、R7 は版が無い ⇒ unrecordable.ts）。
+    // 三川町は三川町概況 第11章の一般会計予算（WARP。R8 は第222巡のブロック、R7 は版が無い ⇒ unrecordable.ts）。
     ...(["r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
       srcId: `mikawa-yamagata-gaikyo-${fy}`, muniCode: "064262", muniName: "三川町", prefName: "山形県", isPref: false,
     })),
@@ -5635,6 +5635,33 @@ export const DECISION_SOURCES: Record<string, { city: DecisionEvidenceCard[]; to
     // 粟国村は R3 だけ（広報あぐに R3 5月号。ほかの年度 ⇒ unrecordable.ts）。
     { srcId: "aguni-kouhou-yosan-r3", muniCode: "473553", muniName: "粟国村", prefName: "沖縄県", isPref: false },
     // ---- 第221巡ここまで ----
+    // 第222巡（§13-240）。kofu-yosansho の opt-in の改修で読めるようになった団体の一般会計当初予算。
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `usa-yosan-gaiyou-${fy}`, muniCode: "442119", muniName: "宇佐市", prefName: "大分県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `oe-yosan-gaiyou-${fy}`, muniCode: "063240", muniName: "大江町", prefName: "山形県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `sakuho-tousho-yosan-${fy}`, muniCode: "203092", muniName: "佐久穂町", prefName: "長野県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `nakanojo-yosan-gaiyou-${fy}`, muniCode: "104213", muniName: "中之条町", prefName: "群馬県", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `oshima-yosan-shiryou-${fy}`, muniCode: "133612", muniName: "大島町", prefName: "東京都", isPref: false,
+    })),
+    ...(["r8", "r7", "r6", "r5", "r4", "r3", "r2"] as const).map((fy) => ({
+      srcId: `kariwa-yosansho-${fy}`, muniCode: "155047", muniName: "刈羽村", prefName: "新潟県", isPref: false,
+    })),
+    ...(["r8", "r7"] as const).map((fy) => ({
+      srcId: `shimokawa-yosansho-${fy}`, muniCode: "014681", muniName: "下川町", prefName: "北海道", isPref: false,
+    })),
+    // 矢祭町は R5 だけ（ほかの年度 ⇒ unrecordable.ts）。
+    { srcId: "yamatsuri-yosansho-r5", muniCode: "074829", muniName: "矢祭町", prefName: "福島県", isPref: false },
+    { srcId: "mikawa-yamagata-gaikyo-r8", muniCode: "064262", muniName: "三川町", prefName: "山形県", isPref: false },
+    { srcId: "tadami-tousho-yosan-r2", muniCode: "073679", muniName: "只見町", prefName: "福島県", isPref: false },
+    // ---- 第222巡ここまで ----
     // 第191巡（§13-209）。一般会計当初予算。
     // 中川村は R8〜R3 の予算書の総括（R2 は予算書なし・概要が万円 ⇒ unrecordable.ts）。R7・R3 は骨格予算。
     ...(["r8", "r7", "r6", "r5", "r4", "r3"] as const).map((fy) => ({
