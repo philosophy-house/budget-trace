@@ -1,0 +1,75 @@
+{
+  "docType": "council-composition",
+  "sourceId": "semboku-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:12:54.554Z",
+  "fiscalYear": "R8",
+  "body": "仙北市議会",
+  "seats": 15,
+  "asOf": "2026-02-27",
+  "factions": [
+    {
+      "name": "蒼生会",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "小林幸悦",
+        "真崎寿浩",
+        "高橋輝彦",
+        "武藤義彦",
+        "門脇晃幸",
+        "黒沢龍己"
+      ],
+      "locator": {
+        "file": "20260227_kaiha.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "新成せんぼく",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "青柳宗五郎",
+        "小田島広仁",
+        "中村和彦"
+      ],
+      "locator": {
+        "file": "20260227_kaiha.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "会派所属無し",
+      "seats": 6,
+      "isIndependent": true,
+      "members": [
+        "西宮三春",
+        "澤田雅亮",
+        "熊谷一夫",
+        "平岡裕子",
+        "田口寿宜",
+        "荒木田俊一"
+      ],
+      "locator": {
+        "file": "20260227_kaiha.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第２２号",
+    "billName": "令和８年度仙北市一般会計予算",
+    "sessionLabel": "令和８年 第２回 仙北市議会定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "kekka260317.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "仙北市議会会派所属名簿（令和8年2月27日変更）",
+  "resultTitle": "令和８年 第２回 仙北市議会定例会 審議結果"
+}
