@@ -13,16 +13,16 @@ export interface RoadmapItem {
 
 export const ROADMAP_PROGRESS = {
   "fullCount": 1,
-  "budgetCount": 1363,
+  "budgetCount": 1371,
   "councilCount": 474,
-  "latestFetchedAt": "2026-12-23",
+  "latestFetchedAt": "2026-12-25",
   "muniCount": 1741,
   "prefCount": 47,
-  "sourceCount": 8719,
-  "fileCount": 11457,
-  "archivedCount": 7299,
+  "sourceCount": 8766,
+  "fileCount": 11504,
+  "archivedCount": 7302,
   "licenseOpen": 164,
-  "licensePermission": 8458,
+  "licensePermission": 8505,
   "licenseUnverified": 97,
   "kessanRange": "R2〜R6（5年度）",
   "kofuBudgetRange": "R2〜R8（7年度）",
@@ -1265,6 +1265,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "大江町",
+      "code": "063240",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "真室川町",
       "code": "063649",
       "years": 7,
@@ -1321,6 +1327,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "下郷町",
       "code": "073628",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "只見町",
+      "code": "073679",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -1573,6 +1585,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "吉岡町",
       "code": "103454",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "中之条町",
+      "code": "104213",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2063,6 +2081,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "大島町",
+      "code": "133612",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "八丈町",
       "code": "134015",
       "years": 7,
@@ -2215,6 +2239,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "津南町",
       "code": "154822",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "刈羽村",
+      "code": "155047",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -2443,6 +2473,12 @@ export const ROADMAP_PROGRESS = {
     {
       "name": "安曇野市",
       "code": "202207",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
+      "name": "佐久穂町",
+      "code": "203092",
       "years": 7,
       "range": "R2〜R8（7年度）"
     },
@@ -4145,6 +4181,12 @@ export const ROADMAP_PROGRESS = {
       "range": "R2〜R8（7年度）"
     },
     {
+      "name": "宇佐市",
+      "code": "442119",
+      "years": 7,
+      "range": "R2〜R8（7年度）"
+    },
+    {
       "name": "豊後大野市",
       "code": "442127",
       "years": 7,
@@ -4523,14 +4565,14 @@ export const ROADMAP_PROGRESS = {
       "range": "R3〜R8（6年度）"
     },
     {
-      "name": "桑折町",
-      "code": "073016",
+      "name": "三川町",
+      "code": "064262",
       "years": 6,
-      "range": "R3〜R8（6年度）"
+      "range": "R2〜R8（6年度）"
     },
     {
-      "name": "只見町",
-      "code": "073679",
+      "name": "桑折町",
+      "code": "073016",
       "years": 6,
       "range": "R3〜R8（6年度）"
     },
@@ -5589,12 +5631,6 @@ export const ROADMAP_PROGRESS = {
       "code": "063819",
       "years": 5,
       "range": "R3〜R8（5年度）"
-    },
-    {
-      "name": "三川町",
-      "code": "064262",
-      "years": 5,
-      "range": "R2〜R6（5年度）"
     },
     {
       "name": "西郷村",
@@ -7101,6 +7137,12 @@ export const ROADMAP_PROGRESS = {
       "code": "472077",
       "years": 3,
       "range": "R6〜R8（3年度）"
+    },
+    {
+      "name": "下川町",
+      "code": "014681",
+      "years": 2,
+      "range": "R7〜R8（2年度）"
     },
     {
       "name": "音威子府村",
