@@ -215,7 +215,7 @@ const votesSchema = z.object({
 /**
  * 会派の無い議会（0.9.0・2026-12-26 に見せ方を決めた。docs §6-42）。画面は会派の帯の代わりに賛否の帯を出す。
  * - none: **会派が無いことを原文で確かめた**議会。text は「会派はございません」「当市議会には会派がないため」のような原文か、
- *   全員が無会派であることの印字（「無会派 17人」＝数が現員と同じ）。画面は「この議会に会派はありません」と書く
+ *   名簿の全員に「無会派」とあること（everyMember）。画面は「この議会に会派はありません」と書く
  * - not-found: 「会派が無い」と書いた原文は無いが、確認した資料に「会派」の語が1つも出ない議会。画面は断定せず、
  *   「会派の記載は、確認した資料（…）に見つかっていません」と資料の名前を書く。名簿・議会だより・議会基本条例の3種を必ず確認する
  * ⚠ 会派があるのに所属議員を確かめられない議会（鹿島・行方の型）には**使わない**（会派が無いように見える）
@@ -922,6 +922,8 @@ export interface VotesCtx {
   missing: string[];
   /** 議決の件名と議案番号（照合済みのもの）。単一の採決の anchor をこれに結び付ける（0.8.8） */
   bill: { billNo: string; billName: string };
+  /** 会派の無い議会（noFactions）か。legendOutsideRaw を使ってよいのはこのときだけ */
+  noFactions?: boolean;
   /** 議決の結果の語（「原案可決」など）。可決の採決で賛成が過半であることの検査に使う（0.8.21） */
   result?: string;
 }
@@ -1081,7 +1083,11 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
   if (vo.legendText == null) {
     const self = Object.entries(vo.legend).every(([k, v]) => norm(k).includes(v));
     const plain = Object.entries(vo.legend).every(([k, v]) => (norm(k) === "○" && v === "賛成") || (norm(k) === "×" && (v === "反対" || v === "賛成でない")));
-    if (!self && !(vo.legendOutsideRaw && plain)) missing.push(`凡例の原文（legendText）がありません — 記号（○×など）の意味は原典の凡例で確かめる`);
+    // 書いた凡例の原文に、legend の組（「○：賛成」「×：賛成でない」）がそのままあること
+    const quoted = Object.entries(vo.legend).every(([k, v]) => new RegExp(`${norm(k)}:${v}(?!でない)`).test(norm(vo.legendOutsideRaw ?? "")));
+    if (vo.legendOutsideRaw && !ctx.noFactions) missing.push(`legendOutsideRaw は会派の無い議会（noFactions）でだけ使えます`);
+    if (vo.legendOutsideRaw && !quoted) missing.push(`legendOutsideRaw に legend の組（「○：賛成」など）がそのまま書かれていません`);
+    if (!self && !(ctx.noFactions && vo.legendOutsideRaw && plain && quoted)) missing.push(`凡例の原文（legendText）がありません — 記号（○×など）の意味は原典の凡例で確かめる`);
   }
   for (const lt of vo.legendText == null ? [] : Array.isArray(vo.legendText) ? vo.legendText : [vo.legendText]) {
     if (!has(vdoc.views, lt)) missing.push(`${vf.filename}: 凡例の原文「${lt}」が見つかりません`);
@@ -1508,6 +1514,9 @@ function withNoFactionDefaults(source: SourceEntry): unknown {
   if (po.teisu == null && po.votes == null) throw new Error(`${source.id}: 賛否表の無い noFactions の議会には teisu（定数）が要ります`);
   const votes = po.votes as z.input<typeof votesSchema> | undefined;
   if (votes && votes.basis !== "member") throw new Error(`${source.id}: noFactions の議会の votes は basis: "member" だけです`);
+  // 名簿との突き合わせが無いので、議長を書き落とすと現員がそのまま1人減る
+  if (votes?.noChairReason) throw new Error(`${source.id}: noFactions の議会に noChairReason は使えません（議長を blank か列で示す）`);
+  if (po.vacancies != null && po.teisu == null) throw new Error(`${source.id}: vacancies には teisu が要ります`);
   if (votes?.unanimousText) throw new Error(`${source.id}: noFactions の議会に unanimousText は使えません（議員ごとの記号の無い賛否は出さない）`);
   const res = po.resolution as { url: string; title: string; decidedDate: string; billName: string };
   const members = votes ? [...(votes.columns ?? []).map((c) => c.member ?? c.label), ...(votes.blank ?? []).map((b) => b.label)] : [];
@@ -1883,15 +1892,18 @@ export function parseCouncilTranscribed(
       if (!views.some((v) => v.text.includes(t))) missing.push(`${nf.url}: 会派が無いことの原文「${nf.text}」が見つかりません`);
       if (!has(views, nf.asOfText)) missing.push(`${nf.url}: 会派が無いことの基準日「${nf.asOfText}」が見つかりません`);
       const [y, mo, d] = nf.asOf.split("-").map(Number) as [number, number, number];
-      if (!norm(nf.asOfText).includes(`${mo}月${d}日`) || !(norm(nf.asOfText).includes(`令和${y - 2018}年`) || norm(nf.asOfText).includes(`${y}年`)))
+      if (!new RegExp(`(?<!\\d)${mo}月${d}日`).test(norm(nf.asOfText)) || !(norm(nf.asOfText).includes(`令和${y - 2018}年`) || norm(nf.asOfText).includes(`${y}年`)))
         missing.push(`会派が無いことの基準日 ${nf.asOf} が原文「${nf.asOfText}」と合いません`);
       if (nf.asOf > opt.resolution.decidedDate) missing.push(`会派が無いことの基準日 ${nf.asOf} が議決日より後です（議決時に無かったことを示さない）`);
-      const denies = /会派(制度?|構成|名)?[はがを:：]?(現在)?(、)?(ありません|ございません|ない|なし|無し|結成されていません|結成していない|結成していません)/.test(t);
-      const counted = t.match(/無会派(\d+)[人名]/);
-      const marked = nf.everyMember ? Math.max(0, ...views.map((v) => v.text.split(t).length - 1)) : null;
-      if (nf.everyMember && (t !== "無会派" || marked !== seats)) missing.push(`everyMember: 「${nf.text}」は名簿に ${marked} 回、議員は ${seats}人（text は「無会派」にする）`);
-      if (!nf.everyMember && !denies && !(counted && Number(counted[1]) === seats)) {
-        missing.push(`原文「${nf.text}」は会派が無いことを述べていません（「会派はございません」「会派がない」など、または「無会派N人」で N が現員 ${seats}）`);
+      // 会派が無いことの原文は、原典の中で**言い切って終わる**こと（後ろが句読点・括弧の閉じ・「ため」「ので」）。断片だけを見ると
+      // 「会派がない議員は次のとおり」「会派がないわけではありません」や、会派欄の「会派なし」（ほかの議員には会派がある）で通った（#617 のレビュー）
+      const DENY = /会派(制度?|構成)?[はがを]?(現在)?、?(ありません|ございません|ない|なし|無し|結成されていません|結成していない|結成していません)$/;
+      const denied = DENY.test(t) && views.some((v) => boundedAll(v.text, t).some((at) => /^([。、.」』)]|ため|ので)/.test(v.text.slice(at + t.length))));
+      if (nf.everyMember) {
+        const marked = Math.max(0, ...views.map((v) => v.text.split(t).length - 1));
+        if (!["無会派", "会派なし"].includes(t) || marked !== seats) missing.push(`everyMember: 「${nf.text}」は名簿に ${marked} 回、議員は ${seats}人（text は「無会派」か「会派なし」にする）`);
+      } else if (!denied) {
+        missing.push(`原文「${nf.text}」は会派が無いことを言い切っていません（「会派はございません」「会派がない」などで終わり、原典で直後が句読点か「ため」「ので」であること）`);
       }
     } else {
       for (const c of nf.checked) {
@@ -2368,7 +2380,7 @@ export function parseCouncilTranscribed(
   let votesOut: VotesOut | undefined;
   let partsOut: (VotesOut & { part: string })[] | undefined;
   if (opt.votes && opt.votesParts) throw new Error(`${source.id}: votes と votesParts は同時に使わない`);
-  const vctx: VotesCtx = { sourceId: source.id, factionsOpt: factionsLive, factions, rosterViews: roster.views, fileFor, missing, bill: { billNo: r.billNo, billName: r.billName }, result: r.result };
+  const vctx: VotesCtx = { sourceId: source.id, factionsOpt: factionsLive, factions, rosterViews: roster.views, fileFor, missing, bill: { billNo: r.billNo, billName: r.billName }, result: r.result, noFactions: opt.noFactions != null };
   if (opt.votes) votesOut = verifyVotes(vctx, opt.votes);
   if (opt.votesParts) {
     partsOut = opt.votesParts.map((vp) => {
@@ -2413,7 +2425,7 @@ export function parseCouncilTranscribed(
       ? {
           noFactions:
             opt.noFactions.status === "none"
-              ? { status: "none" as const, title: opt.noFactions.title, url: opt.noFactions.url, asOf: opt.noFactions.asOf, allIndependent: opt.noFactions.everyMember === true || norm(opt.noFactions.text).includes("無会派") }
+              ? { status: "none" as const, title: opt.noFactions.title, url: opt.noFactions.url, asOf: opt.noFactions.asOf, allIndependent: opt.noFactions.everyMember === true }
               : { status: "not-found" as const, checked: opt.noFactions.checked.map((c) => ({ kind: c.kind, title: c.title, ...(c.url ? { url: c.url } : {}) })) },
         }
       : {}),

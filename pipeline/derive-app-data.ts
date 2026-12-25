@@ -8707,7 +8707,7 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
     "kofu-zaisei-jokyo": "予算執行状況（速報）",
     "kofu-toukei-zaisei": "款別ドリルダウンの項テーブル（当初→最終→決算→執行率）",
     "kofu-gikai": "議会の構成（会派別議席・議決）",
-    "council-transcribed": "議会の構成（会派別議席・賛否・議決）",
+    "council-transcribed": "議会の構成（会派別議席・議決）",
     "kofu-gyousei-hyouka": "主な事業の評価バッジ",
     "kofu-jigyou-houkoku": "事業報告（成果）",
     "kawasaki-jigyou-hyouka": "事業報告（成果）",
@@ -8739,7 +8739,12 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
     const originUrl = cardLanding ?? sourceUrl;
     // 保存版を原典にした場合も、市指定の入口と原本の保存状況は独立している。
     const isArchiveOrigin = isArchiveUrl(sourceUrl);
-    const used = USED_BY_PARSER[s.parser];
+    // 会派の無い議会は会派別議席を持たないので、実際に載せているものを書く
+    const usedDoc = s.parser === "council-transcribed" ? anyParsedDocSchema.parse(readJson(parsedPath(s.id))) : null;
+    const used =
+      usedDoc?.docType === "council-composition" && usedDoc.noFactions
+        ? `議会の構成（${usedDoc.votes ? "賛否・" : ""}議決・会派の有無）`
+        : USED_BY_PARSER[s.parser];
     if (!used) {
       throw new Error(
         `${s.id}: パーサ "${s.parser}" が USED_BY_PARSER に未登録です。` +

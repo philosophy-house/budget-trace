@@ -1330,7 +1330,6 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
             const COLORS: Record<string, string> = { 賛成: "#1798D0", 反対: "#B3261E", 賛成でない: "#B3261E" };
             const shownUrls = [shownCouncil.result.localUrl, vparts[0]?.source.localUrl];
             const srcs = nf.status === "none" ? [nf.source] : nf.checked.flatMap((c) => (c.source ? [c.source] : []));
-            const kinds = nf.status === "not-found" ? [...new Set(nf.checked.map((c) => (c.kind === "その他" ? c.title : c.kind)))].join("、") : "";
             return {
               bars: vparts.map((vp) => {
                 const total = Object.values(vp.tally).reduce((a, n) => a + n, 0);
@@ -1350,7 +1349,7 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
                   ? nf.allIndependent
                     ? `この議会の議員は、全員が無会派です（${nf.asOfLabel}現在の議会の公表）。`
                     : `この議会に会派はありません（${nf.asOfLabel}現在の議会の公表）。`
-                  : `この議会の会派の記載は、確認した資料（${kinds}）に見つかっていません。`,
+                  : `この議会の会派の記載は、確認した資料に見つかっていません。確認した資料は、${nf.checked.map((c) => c.title).join("、")}です。`,
               chips: srcs
                 .filter((e, i) => !shownUrls.includes(e.localUrl) && srcs.findIndex((o) => o.localUrl === e.localUrl) === i)
                 .map((e) => ({
