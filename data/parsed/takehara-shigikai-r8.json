@@ -1,0 +1,158 @@
+{
+  "docType": "council-composition",
+  "sourceId": "takehara-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:45.143Z",
+  "fiscalYear": "R8",
+  "body": "竹原市議会",
+  "seats": 13,
+  "asOf": "2026-01-27",
+  "factions": [
+    {
+      "name": "飛翔会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "道法知江",
+        "大川弘雄",
+        "山元経穂",
+        "下垣内和春",
+        "村上まゆ子"
+      ],
+      "locator": {
+        "file": "3187_warp20260305.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "改進会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "今田佳男",
+        "堀越賢二"
+      ],
+      "locator": {
+        "file": "3187_warp20260305.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 6,
+      "isIndependent": true,
+      "members": [
+        "松本進",
+        "宇野武則",
+        "吉田基",
+        "川本円",
+        "高重洋介",
+        "蕎麦田俊夫"
+      ],
+      "locator": {
+        "file": "3187_warp20260305.html",
+        "row": 3
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第8号",
+    "billName": "令和８年度竹原市一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "8-1giketukekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "会派別議員名簿（令和8年1月27日現在）",
+  "resultTitle": "令和8年第1回定例会 議決の結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年第1回定例会 議決の結果",
+    "sourceFile": "8-1giketukekka.pdf",
+    "columns": [
+      {
+        "label": "村上",
+        "faction": "飛翔会",
+        "member": "村上まゆ子",
+        "stance": "賛成"
+      },
+      {
+        "label": "蕎麦田",
+        "faction": "無会派",
+        "member": "蕎麦田俊夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "下垣内",
+        "faction": "飛翔会",
+        "member": "下垣内和春",
+        "stance": "賛成"
+      },
+      {
+        "label": "今田",
+        "faction": "改進会",
+        "member": "今田佳男",
+        "stance": "賛成"
+      },
+      {
+        "label": "山元",
+        "faction": "飛翔会",
+        "member": "山元経穂",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀越",
+        "faction": "改進会",
+        "member": "堀越賢二",
+        "stance": "賛成"
+      },
+      {
+        "label": "川本",
+        "faction": "無会派",
+        "member": "川本円",
+        "stance": "賛成"
+      },
+      {
+        "label": "大川",
+        "faction": "飛翔会",
+        "member": "大川弘雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "道法",
+        "faction": "飛翔会",
+        "member": "道法知江",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉田",
+        "faction": "無会派",
+        "member": "吉田基",
+        "stance": "賛成"
+      },
+      {
+        "label": "宇野",
+        "faction": "無会派",
+        "member": "宇野武則",
+        "stance": "賛成"
+      },
+      {
+        "label": "松本",
+        "faction": "無会派",
+        "member": "松本進",
+        "stance": "賛成"
+      },
+      {
+        "label": "高重洋介",
+        "faction": "無会派",
+        "member": "高重洋介",
+        "stance": "議長"
+      }
+    ]
+  }
+}

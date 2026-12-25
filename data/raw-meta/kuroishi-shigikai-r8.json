@@ -1,0 +1,33 @@
+{
+  "sourceId": "kuroishi-shigikai-r8",
+  "files": [
+    {
+      "filename": "kuroishi_kaihameibo.html",
+      "sha256": "144506329482248436e49cdc2e1849148f8f86313a89554d7efa51a839f34dc1",
+      "bytes": 10754,
+      "fetchedAt": "2026-12-25T08:16:29.119Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260109/20260108194605id_/https://www.city.kuroishi.aomori.jp/shisei/gikai/kaihameibo.html"
+    },
+    {
+      "filename": "kuroishi_R08_1T_G_0318.pdf",
+      "sha256": "da1b2a9c482b658b349a025636f6277e4d88568d05d1c6aa3e73a4abd75c44cf",
+      "bytes": 153436,
+      "fetchedAt": "2026-12-25T08:16:29.305Z",
+      "fetchedFrom": "https://www.city.kuroishi.aomori.jp/shisei/gikai/files/R08_1T_G_0318.pdf"
+    },
+    {
+      "filename": "kuroishi_gikaidayori53.pdf",
+      "sha256": "5df457c987d54df051d64b3feb3ef165142d3e00c7023156eeebd0a7a05d8124",
+      "bytes": 9014696,
+      "fetchedAt": "2026-12-25T08:16:29.414Z",
+      "fetchedFrom": "https://www.city.kuroishi.aomori.jp/shisei/gikai/files/gikaidayori53.pdf"
+    },
+    {
+      "filename": "kuroishi_c005RG00000059.html",
+      "sha256": "0358a32ddcfd6d4ccef63a93a455c68cc22cb4409651ea9a3ddb701907a0f6fa",
+      "bytes": 7948,
+      "fetchedAt": "2026-12-25T08:16:30.421Z",
+      "fetchedFrom": "https://www1.g-reiki.net/city.kuroishi/reiki_honbun/c005RG00000059.html"
+    }
+  ]
+}

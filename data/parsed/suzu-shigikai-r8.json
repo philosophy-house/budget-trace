@@ -1,0 +1,73 @@
+{
+  "docType": "council-composition",
+  "sourceId": "suzu-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:20:48.880Z",
+  "fiscalYear": "R8",
+  "body": "珠洲市議会",
+  "seats": 12,
+  "asOf": "2026-01-05",
+  "teisu": 12,
+  "factions": [
+    {
+      "name": "同志会",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "堺健司",
+        "川端孝",
+        "菊谷正好",
+        "寺井秀樹",
+        "向山忠秀",
+        "森井洋光"
+      ],
+      "locator": {
+        "file": "1415_wb20260118.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "真珠会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "浦秀一",
+        "濱田隆伸"
+      ],
+      "locator": {
+        "file": "1415_wb20260118.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 4,
+      "isIndependent": true,
+      "members": [
+        "番匠雅典",
+        "小谷内毅",
+        "三盃三千三",
+        "中板秀一郎"
+      ],
+      "locator": {
+        "file": "1415_wb20260118.html",
+        "row": 3
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "市長提出議案第 15 号",
+    "billName": "令和８年度珠洲市一般会計予算",
+    "sessionLabel": "第2回3月定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "10134.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "珠洲市議会議員名簿（更新日 2026年1月5日）— Wayback Machine の 2026-01-18 の収集",
+  "resultTitle": "議決一覧（令和8年 第2回3月定例会）"
+}

@@ -1,0 +1,40 @@
+{
+  "sourceId": "yanai-shigikai-r8",
+  "files": [
+    {
+      "filename": "41023.pdf",
+      "sha256": "e3d103fa821ca66d507b7c8dec87da36f1a81d52a6683634a7f82fb2116da244",
+      "bytes": 45386,
+      "fetchedAt": "2026-12-25T08:17:29.625Z",
+      "fetchedFrom": "https://www.city-yanai.jp/uploaded/attachment/41023.pdf"
+    },
+    {
+      "filename": "41935.pdf",
+      "sha256": "6cf291adfc85430c99f47bbe63164cc03ba764dfdece45d45be7f11198c1a18a",
+      "bytes": 117446,
+      "fetchedAt": "2026-12-25T08:17:29.711Z",
+      "fetchedFrom": "https://www.city-yanai.jp/uploaded/attachment/41935.pdf"
+    },
+    {
+      "filename": "41936.pdf",
+      "sha256": "5d1bda7a77ff30f5d9368ac5bc326384d7822f91111b9e42ae2127eb371b231c",
+      "bytes": 95812,
+      "fetchedAt": "2026-12-25T08:17:29.773Z",
+      "fetchedFrom": "https://www.city-yanai.jp/uploaded/attachment/41936.pdf"
+    },
+    {
+      "filename": "42979.pdf",
+      "sha256": "51a1e57e38baa2b618ca33fe5fb6aac4935ce829afd13e18c2446eb4225b4a58",
+      "bytes": 76593,
+      "fetchedAt": "2026-12-25T08:17:30.002Z",
+      "fetchedFrom": "https://www.city-yanai.jp/uploaded/attachment/42979.pdf"
+    },
+    {
+      "filename": "youkososhigikaihe-2.html",
+      "sha256": "6edd2a5d686ff74396e39d6c7b77bf4e3510b087aa97dc708c9b75e13648fa55",
+      "bytes": 19447,
+      "fetchedAt": "2026-12-25T08:17:30.190Z",
+      "fetchedFrom": "https://www.city-yanai.jp/soshiki/1/youkososhigikaihe-2.html"
+    }
+  ]
+}

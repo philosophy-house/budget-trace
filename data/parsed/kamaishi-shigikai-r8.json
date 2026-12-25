@@ -1,0 +1,123 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kamaishi-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:26:27.703Z",
+  "fiscalYear": "R8",
+  "body": "釜石市議会",
+  "seats": 18,
+  "asOf": "2026-03-13",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "創政会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "磯﨑翔太",
+        "古川愛明",
+        "井筒健太郎",
+        "菊地広隆"
+      ],
+      "locator": {
+        "file": "file_202649494522_1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "令和クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "菊池秀明",
+        "高橋松一"
+      ],
+      "locator": {
+        "file": "file_202649494522_1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "21世紀の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "佐々木義昭",
+        "千葉榮",
+        "野田忠幸"
+      ],
+      "locator": {
+        "file": "file_202649494522_1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "民政クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "三浦一泰",
+        "遠藤幸徳",
+        "佐藤憲弘"
+      ],
+      "locator": {
+        "file": "file_202649494522_1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "山﨑長栄",
+        "細田孝子"
+      ],
+      "locator": {
+        "file": "file_202649494522_1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "至誠の会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "工藤聡一郎",
+        "佐々木聡"
+      ],
+      "locator": {
+        "file": "file_202649494522_1.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "村田信之",
+        "深澤秋子"
+      ],
+      "locator": {
+        "file": "file_202649494522_1.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第20号",
+    "billName": "令和8年度釜石市一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "可決",
+    "locator": {
+      "file": "file_20263135183121_1.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和7年度 釜石市議会政務活動費収支決算表（会派名・議員名）",
+  "resultTitle": "令和８年３月定例会の市長提出議案（議決結果）"
+}

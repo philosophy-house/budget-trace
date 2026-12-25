@@ -1,0 +1,36 @@
+{
+  "sourceId": "susaki-shigikai-r8",
+  "files": [
+    {
+      "filename": "downfile4024780621.pdf",
+      "sha256": "a3ae9d5c095586025611db03b90539aaace7ffdb88857b9192589d36e48549dd",
+      "bytes": 105306,
+      "fetchedAt": "2026-12-25T08:17:32.319Z",
+      "fetchedFrom": "https://www.city.susaki.lg.jp/data/fd_16brcm14q45daa/downfile4024780621.pdf"
+    },
+    {
+      "filename": "downfile1482047636.pdf",
+      "sha256": "365352624ce588a185be8f2b9c4270daf0c677e9e54457e54f51013e2af56a46",
+      "bytes": 112064,
+      "fetchedAt": "2026-12-25T08:17:32.372Z",
+      "fetchedFrom": "https://www.city.susaki.lg.jp/data/fd_16m21q1c5e7if2/downfile1482047636.pdf"
+    },
+    {
+      "filename": "downfile8743732485.pdf",
+      "sha256": "ec3b74054078009cef9e545227c5fc52d5402e94d5f55219662f05675d0c6c38",
+      "bytes": 163018,
+      "fetchedAt": "2026-12-25T08:17:32.429Z",
+      "fetchedFrom": "https://www.city.susaki.lg.jp/data/fd_16locnbkt6hcu3/downfile8743732485.pdf"
+    },
+    {
+      "filename": "susaki_135.html",
+      "sha256": "ab29cd3bdbedfdcafb857ad0ac342a7cd08c0599b282573940a8ff2c9c2dd122",
+      "bytes": 10431,
+      "fetchedAt": "2026-12-25T08:17:32.511Z",
+      "fetchedFrom": "https://www.city.susaki.lg.jp/life/detail.php?hdnKey=135",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

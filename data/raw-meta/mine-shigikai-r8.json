@@ -1,0 +1,40 @@
+{
+  "sourceId": "mine-shigikai-r8",
+  "files": [
+    {
+      "filename": "kaihaitiran20240509_warp20260305.pdf",
+      "sha256": "4e821318fa86a1ea786a79c4e874b92a330b3d1aff59138074e2cd8f6b0f9086",
+      "bytes": 100598,
+      "fetchedAt": "2026-12-25T08:17:30.356Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260306/20260305073751id_/https://www2.city.mine.lg.jp/material/files/group/24/kaihaitiran20240509.pdf"
+    },
+    {
+      "filename": "1086_warp20260305.html",
+      "sha256": "b6fc1afe33436abdea927a6439a2220755ed746ce762bc22f4842d99502f6565",
+      "bytes": 36629,
+      "fetchedAt": "2026-12-25T08:17:30.424Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260306/20260305044241id_/https://www2.city.mine.lg.jp/soshiki/gikai/shigikai/sigikaikousei/1086.html"
+    },
+    {
+      "filename": "202603191.pdf",
+      "sha256": "4f06fa0c546f90088626197fcc193f36683aa4add61c2a69e12fc25cea176cd9",
+      "bytes": 105904,
+      "fetchedAt": "2026-12-25T08:17:30.500Z",
+      "fetchedFrom": "https://www2.city.mine.lg.jp/material/files/group/24/202603191.pdf"
+    },
+    {
+      "filename": "20260319.pdf",
+      "sha256": "4dda1c552265ad3ad22317ab4b4c8bf597323281eb49b65ca6e235b685715d23",
+      "bytes": 713158,
+      "fetchedAt": "2026-12-25T08:17:30.637Z",
+      "fetchedFrom": "https://www2.city.mine.lg.jp/material/files/group/24/20260319.pdf"
+    },
+    {
+      "filename": "kaihaichiran.pdf",
+      "sha256": "7113f1e73a2f3a71c5667deb9c68d3a70cd77efa39680b175ab376eaee51455e",
+      "bytes": 100269,
+      "fetchedAt": "2026-12-25T08:17:30.904Z",
+      "fetchedFrom": "https://www2.city.mine.lg.jp/material/files/group/24/kaihaichiran.pdf"
+    }
+  ]
+}

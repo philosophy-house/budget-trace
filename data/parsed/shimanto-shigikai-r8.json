@@ -1,0 +1,111 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shimanto-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:48.263Z",
+  "fiscalYear": "R8",
+  "body": "四万十市議会",
+  "seats": 18,
+  "asOf": "2025-09-01",
+  "factions": [
+    {
+      "name": "市民クラブ",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "寺尾真吾",
+        "宮﨑努",
+        "平野正",
+        "山崎司",
+        "上岡真一",
+        "前田和哉",
+        "川村真生",
+        "鳥谷恵生"
+      ],
+      "locator": {
+        "file": "2025-093.pdf",
+        "page": 21
+      }
+    },
+    {
+      "name": "日本共産党四万十市議団",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "大西友亮",
+        "川村一朗",
+        "谷田道子",
+        "川渕誠司"
+      ],
+      "locator": {
+        "file": "2025-093.pdf",
+        "page": 21
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "山下幸子",
+        "澤良宜由美"
+      ],
+      "locator": {
+        "file": "2025-093.pdf",
+        "page": 21
+      }
+    },
+    {
+      "name": "四万十立志の会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "西尾祐佐",
+        "松浦伸"
+      ],
+      "locator": {
+        "file": "2025-093.pdf",
+        "page": 21
+      }
+    },
+    {
+      "name": "社民党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "廣瀨正明"
+      ],
+      "locator": {
+        "file": "2025-093.pdf",
+        "page": 21
+      }
+    },
+    {
+      "name": "四万十クラブ",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "上岡正"
+      ],
+      "locator": {
+        "file": "2025-093.pdf",
+        "page": 21
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "9",
+    "billName": "令和８年度四万十市一般会計予算について",
+    "sessionLabel": "令和８年３月四万十市議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R8-3.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "四万十市議会だより No.82（令和7年度 政務活動費の交付状況）",
+  "resultTitle": "令和8年3月四万十市議会定例会 議決結果一覧"
+}

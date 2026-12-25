@@ -1,0 +1,39 @@
+{
+  "sourceId": "kaminoyama-shigikai-r8",
+  "files": [
+    {
+      "filename": "kaihabetu.html",
+      "sha256": "2763758b1b868fc62cbd63671e1a4abedcfe168238a5350cfc810a6c1580f851",
+      "bytes": 30477,
+      "fetchedAt": "2026-12-25T08:12:24.798Z",
+      "fetchedFrom": "https://www.city.kaminoyama.yamagata.jp/site/gikai/kaihabetu.html"
+    },
+    {
+      "filename": "dbsr_Id394.html",
+      "sha256": "50fc25f5fef26632703343471add33d4fbf3d8020846294b0efadf036ee5ec8b",
+      "bytes": 22552,
+      "fetchedAt": "2026-12-25T08:12:26.619Z",
+      "fetchedFrom": "https://www.city.kaminoyama.yamagata.dbsr.jp/631442?Template=document&Id=394",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "dbsr_Id393.html",
+      "sha256": "acf6ad069fd0c6b6a8e255813b6d73b6b2dc37ac78b9db7ba69adc00ecc6fb45",
+      "bytes": 108529,
+      "fetchedAt": "2026-12-25T08:12:32.656Z",
+      "fetchedFrom": "https://www.city.kaminoyama.yamagata.dbsr.jp/631442?Template=document&Id=393",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "yakuwari.html",
+      "sha256": "a4852d7a40dd45cfb3f526160fa8c273c825088cb6f4bb054065e9b2d3e8d6d9",
+      "bytes": 29659,
+      "fetchedAt": "2026-12-25T08:12:33.791Z",
+      "fetchedFrom": "https://www.city.kaminoyama.yamagata.jp/site/gikai/yakuwari.html"
+    }
+  ]
+}

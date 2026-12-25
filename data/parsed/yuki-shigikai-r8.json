@@ -1,0 +1,124 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yuki-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:14:09.255Z",
+  "fiscalYear": "R8",
+  "body": "結城市議会",
+  "seats": 18,
+  "asOf": "2025-04-01",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "ゆうき会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "上野豊",
+        "立川博敏",
+        "稲葉里子"
+      ],
+      "locator": {
+        "file": "page000030.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "結和会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "伊藤英雄",
+        "舘野徹弥",
+        "沼田育男",
+        "大橋康則",
+        "平塚明"
+      ],
+      "locator": {
+        "file": "page000030.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "民結会",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "永塚英恵",
+        "石川周三",
+        "大里克友",
+        "土田構治",
+        "佐藤仁",
+        "早瀬悦弘",
+        "船橋清"
+      ],
+      "locator": {
+        "file": "page000030.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "会派に属さない議員",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "関晴美",
+        "鈴木良雄",
+        "平陽子"
+      ],
+      "locator": {
+        "file": "page000030.html",
+        "row": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１２号",
+    "billName": "令和８年度結城市一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "1773907190_doc_154_0.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "結城市議会 会派名簿（令和7年4月1日現在）",
+  "resultTitle": "令和8年第1回定例会 議決結果一覧",
+  "votes": {
+    "basis": "faction",
+    "unanimousText": "全員一致",
+    "sourceTitle": "令和8年第1回定例会 議決結果一覧・賛否一覧表（2026年3月18日更新）",
+    "sourceFile": "page000119.html",
+    "columns": [
+      {
+        "label": "佐藤仁",
+        "faction": "民結会",
+        "member": "佐藤仁",
+        "stance": "議長"
+      },
+      {
+        "label": "ゆうき会",
+        "faction": "ゆうき会",
+        "stance": "賛成"
+      },
+      {
+        "label": "結和会",
+        "faction": "結和会",
+        "stance": "賛成"
+      },
+      {
+        "label": "民結会",
+        "faction": "民結会",
+        "stance": "賛成"
+      },
+      {
+        "label": "会派に属さない議員",
+        "faction": "会派に属さない議員",
+        "stance": "賛成"
+      }
+    ]
+  }
+}

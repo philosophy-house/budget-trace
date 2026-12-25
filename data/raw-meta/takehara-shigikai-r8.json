@@ -1,0 +1,33 @@
+{
+  "sourceId": "takehara-shigikai-r8",
+  "files": [
+    {
+      "filename": "3187_warp20260305.html",
+      "sha256": "11b15f47a2ce7ebb06e78645da48bea060df258fe256d0c6816456428ea644ab",
+      "bytes": 60690,
+      "fetchedAt": "2026-12-25T08:17:26.800Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260305/20260305020740id_/https://www.city.takehara.lg.jp/gyoseijoho/takeharashigikai/giinshokai/3187.html"
+    },
+    {
+      "filename": "8-1giketukekka.pdf",
+      "sha256": "14a2cb4bf9a5a50fd1e01c8bb76eb94d1848fcd6375b78c217078e241bf62014",
+      "bytes": 80942,
+      "fetchedAt": "2026-12-25T08:17:27.461Z",
+      "fetchedFrom": "https://www.city.takehara.lg.jp/material/files/group/20/8-1giketukekka.pdf"
+    },
+    {
+      "filename": "8-2teireikai0313.pdf",
+      "sha256": "6bca208d8cc0eea780bdd7b06d9c3743491ea6e4d0747d6c461a99eef0367798",
+      "bytes": 374511,
+      "fetchedAt": "2026-12-25T08:17:27.777Z",
+      "fetchedFrom": "https://www.city.takehara.lg.jp/material/files/group/20/8-2teireikai0313.pdf"
+    },
+    {
+      "filename": "8325.html",
+      "sha256": "37d2e33c4c6a9ac0751c210c89cabba9a8e80b95059f7963e09f4b5ee89dbe61",
+      "bytes": 64504,
+      "fetchedAt": "2026-12-25T08:17:28.051Z",
+      "fetchedFrom": "https://www.city.takehara.lg.jp/gyoseijoho/takeharashigikai/kaiginokekka/2/8325.html"
+    }
+  ]
+}

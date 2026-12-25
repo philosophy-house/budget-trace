@@ -1,0 +1,36 @@
+{
+  "sourceId": "iiyama-shigikai-r8",
+  "files": [
+    {
+      "filename": "kaiha_warp20260509.html",
+      "sha256": "6363778ae4e133ff90a6f96364858e5ca44ceac35fa30f7f5dc4f49bf59a4978",
+      "bytes": 17347,
+      "fetchedAt": "2026-12-25T08:17:25.617Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260512/20260509214258id_/https://www.city.iiyama.nagano.jp/soshiki/gikai/giinnosyoukai.html/kaiha.html"
+    },
+    {
+      "filename": "40-43.pdf",
+      "sha256": "6c87a5868d8c313e5ef7705627b7b1051ecbd9851c1568091aae21d1fe03abcc",
+      "bytes": 1263436,
+      "fetchedAt": "2026-12-25T08:17:25.705Z",
+      "fetchedFrom": "https://www.city.iiyama.nagano.jp/assets/files/kikakuzaisei/koho/R08.04/40-43.pdf"
+    },
+    {
+      "filename": "R8_gikaigaiyou_2_.pdf",
+      "sha256": "bfa93ee9f8b96c80d452283356d73541cc7ef1f382aab49b8d80523bb18a7b0d",
+      "bytes": 817663,
+      "fetchedAt": "2026-12-25T08:17:25.872Z",
+      "fetchedFrom": "https://www.city.iiyama.nagano.jp/assets/files/gikai/gaiyou/R8_gikaigaiyou%20(2).pdf"
+    },
+    {
+      "filename": "61253.html",
+      "sha256": "d0d7af2527e278ee04052027b130741c2c3b8aa51e3225c735570d5133585b22",
+      "bytes": 42368,
+      "fetchedAt": "2026-12-25T08:17:26.067Z",
+      "fetchedFrom": "https://www.city.iiyama.nagano.jp/soshiki/gikai/teireikairinjikajyouhou.html/61216/61253",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}
