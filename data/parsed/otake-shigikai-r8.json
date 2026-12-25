@@ -1,0 +1,130 @@
+{
+  "docType": "council-composition",
+  "sourceId": "otake-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:47.772Z",
+  "fiscalYear": "R8",
+  "body": "大竹市議会",
+  "seats": 15,
+  "asOf": "2025-08-01",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "政啓クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "末広天佑",
+        "西村一啓",
+        "細川雅子"
+      ],
+      "locator": {
+        "file": "aramashi2025.pdf",
+        "page": 28
+      }
+    },
+    {
+      "name": "調の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "山代英資",
+        "小田上尚典",
+        "寺岡公章"
+      ],
+      "locator": {
+        "file": "aramashi2025.pdf",
+        "page": 28
+      }
+    },
+    {
+      "name": "創成会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "北地範久",
+        "小出哲義",
+        "藤川和弘"
+      ],
+      "locator": {
+        "file": "aramashi2025.pdf",
+        "page": 26
+      }
+    },
+    {
+      "name": "市民の味方",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "豊川和也",
+        "日域究"
+      ],
+      "locator": {
+        "file": "aramashi2025.pdf",
+        "page": 28
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "中川智之"
+      ],
+      "locator": {
+        "file": "aramashi2025.pdf",
+        "page": 28
+      }
+    },
+    {
+      "name": "志青会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "中野友博"
+      ],
+      "locator": {
+        "file": "aramashi2025.pdf",
+        "page": 28
+      }
+    },
+    {
+      "name": "オリーブネット",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "岡和明"
+      ],
+      "locator": {
+        "file": "aramashi2025.pdf",
+        "page": 28
+      }
+    },
+    {
+      "name": "風",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "山崎年一"
+      ],
+      "locator": {
+        "file": "aramashi2025.pdf",
+        "page": 28
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第2号",
+    "billName": "令和8年度大竹市一般会計予算",
+    "sessionLabel": "令和8年3月定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "8621.html"
+    }
+  },
+  "rosterTitle": "令和7年度 市政のあらまし「市議会議員」（所属会派・党）",
+  "resultTitle": "令和8年3月定例会提出議案等一覧"
+}

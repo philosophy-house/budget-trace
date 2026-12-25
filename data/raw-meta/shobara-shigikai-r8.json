@@ -1,0 +1,26 @@
+{
+  "sourceId": "shobara-shigikai-r8",
+  "files": [
+    {
+      "filename": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+      "sha256": "f34a25a814a5725e6a5238fdf2e9aeb5640a06eb5823fe9a5e5d49c0ad7b90dd",
+      "bytes": 350210,
+      "fetchedAt": "2026-12-25T08:17:28.113Z",
+      "fetchedFrom": "https://www.city.shobara.hiroshima.jp/gikai/c353b7a99a5fca4839560a0ff97605c6.pdf"
+    },
+    {
+      "filename": "post_10.html",
+      "sha256": "a798cb7e65e0eda39fae2da9ad4c6de741c4815b30919b5dbdff7840f137b4af",
+      "bytes": 43247,
+      "fetchedAt": "2026-12-25T08:17:28.371Z",
+      "fetchedFrom": "https://www.city.shobara.hiroshima.jp/gikai/information/decision/post_10.html"
+    },
+    {
+      "filename": "H419901010035_j.html",
+      "sha256": "234a59968b20acb1bff90387bddf5f4850fd97056ab8c1c71ebaf911861623e2",
+      "bytes": 11037,
+      "fetchedAt": "2026-12-25T08:17:28.448Z",
+      "fetchedFrom": "https://www.city.shobara.hiroshima.jp/d1w_reiki/H419901010035/H419901010035_j.html"
+    }
+  ]
+}

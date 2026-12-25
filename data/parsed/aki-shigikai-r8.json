@@ -1,0 +1,209 @@
+{
+  "docType": "council-composition",
+  "sourceId": "aki-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:46.537Z",
+  "fiscalYear": "R8",
+  "body": "安芸市議会",
+  "seats": 14,
+  "asOf": "2026-03-19",
+  "factions": [
+    {
+      "name": "こころざし自由の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "長野弘昌",
+        "小松進也",
+        "小松文人"
+      ],
+      "locator": {
+        "file": "aki_80861.pdf",
+        "page": 16
+      }
+    },
+    {
+      "name": "自由の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "小松進",
+        "徳久研二",
+        "尾原進一"
+      ],
+      "locator": {
+        "file": "aki_80861.pdf",
+        "page": 13
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "川島憲彦",
+        "千光士伊勢男"
+      ],
+      "locator": {
+        "file": "aki_80861.pdf",
+        "page": 9
+      }
+    },
+    {
+      "name": "市民の風",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "藤田伸也",
+        "山下裕"
+      ],
+      "locator": {
+        "file": "aki_80861.pdf",
+        "page": 12
+      }
+    },
+    {
+      "name": "翔政会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "宇田卓志",
+        "山下正浩"
+      ],
+      "locator": {
+        "file": "aki_80861.pdf",
+        "page": 7
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "徳広洋子"
+      ],
+      "locator": {
+        "file": "aki_80861.pdf",
+        "page": 11
+      }
+    },
+    {
+      "name": "無所属（佐藤倫与）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "佐藤倫与"
+      ],
+      "locator": {
+        "file": "aki_80861.pdf",
+        "page": 14
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "41",
+    "billName": "令和８年度安芸市一般会計予算",
+    "sessionLabel": "令和８年第１回安芸市議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "aki_80861.pdf",
+      "page": 15
+    }
+  },
+  "rosterTitle": "市議会だより安芸 第109号（議案等の議決結果及び各議員の賛否の状況）",
+  "resultTitle": "市議会だより安芸 第109号（議案等の議決結果）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "市議会だより安芸 第109号（各議員の賛否の状況）",
+    "sourceFile": "aki_80861.pdf",
+    "columns": [
+      {
+        "label": "長野弘昌",
+        "faction": "こころざし自由の会",
+        "member": "長野弘昌",
+        "stance": "賛成"
+      },
+      {
+        "label": "徳広洋子",
+        "faction": "公明党",
+        "member": "徳広洋子",
+        "stance": "賛成"
+      },
+      {
+        "label": "宇田卓志",
+        "faction": "翔政会",
+        "member": "宇田卓志",
+        "stance": "賛成"
+      },
+      {
+        "label": "小松進也",
+        "faction": "こころざし自由の会",
+        "member": "小松進也",
+        "stance": "賛成"
+      },
+      {
+        "label": "藤田伸也",
+        "faction": "市民の風",
+        "member": "藤田伸也",
+        "stance": "賛成"
+      },
+      {
+        "label": "小松進",
+        "faction": "自由の会",
+        "member": "小松進",
+        "stance": "賛成"
+      },
+      {
+        "label": "徳久研二",
+        "faction": "自由の会",
+        "member": "徳久研二",
+        "stance": "賛成"
+      },
+      {
+        "label": "山下裕",
+        "faction": "市民の風",
+        "member": "山下裕",
+        "stance": "賛成"
+      },
+      {
+        "label": "川島憲彦",
+        "faction": "日本共産党",
+        "member": "川島憲彦",
+        "stance": "反対"
+      },
+      {
+        "label": "山下正浩",
+        "faction": "翔政会",
+        "member": "山下正浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "小松文人",
+        "faction": "こころざし自由の会",
+        "member": "小松文人",
+        "stance": "賛成"
+      },
+      {
+        "label": "尾原進一",
+        "faction": "自由の会",
+        "member": "尾原進一",
+        "stance": "賛成"
+      },
+      {
+        "label": "千光士伊勢男",
+        "faction": "日本共産党",
+        "member": "千光士伊勢男",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤倫与",
+        "faction": "無所属（佐藤倫与）",
+        "member": "佐藤倫与",
+        "stance": "議長"
+      }
+    ]
+  }
+}
