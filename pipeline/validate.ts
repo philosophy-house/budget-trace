@@ -591,10 +591,11 @@ if (doc.docType === "council-composition") {
   }
   // 会派の議席合計 = 定数（当市は現員=定数）。ズレは名簿とりこぼしの兆候
   const sum = doc.factions.reduce((s, f) => s + f.seats, 0);
-  if (sum !== doc.seats) {
+  const membersUnknown = doc.noFactions != null && doc.factions.length === 0; // 賛否表の無い、会派の無い議会（seats は定数）
+  if (sum !== doc.seats && !membersUnknown) {
     issues.push({ level: "error", message: `会派議席の和 ${sum} が定数 ${doc.seats} と一致しません` });
   }
-  if (doc.factions.length < 2) {
+  if (doc.factions.length < 2 && !doc.noFactions) {
     issues.push({ level: "warning", message: `会派数が少なすぎます（${doc.factions.length}）— 取りこぼしの可能性` });
   }
   // 議決の必須項目
