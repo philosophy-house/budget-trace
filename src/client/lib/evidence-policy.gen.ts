@@ -66800,8 +66800,8 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "target": "page"
   },
   "/sources/yamatsuri-yosansho-r5/1680064317_doc_10_0.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.yamatsuri.fukushima.jp/page/dir000056.html",
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20240515043555/https://www.town.yamatsuri.fukushima.jp/page/page000857.html",
     "license": "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として矢祭町に帰属しています。（中略）本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
     "target": "page"
   },

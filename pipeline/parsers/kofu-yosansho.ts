@@ -4380,6 +4380,14 @@ export function parseKofuYosansho(
                   : parseProjectPages(projFile.path, projFile.filename, opts.projectPages.from, opts.projectPages.to, opts.projectColumns, opts.projectRowBanding ?? "midpoint")
     : undefined;
 
+  // curBlankAsZero に書いた款が1つも当たらなければ止める（黙って素通りすると前年度 Σ の warning だけになる）
+  for (const [side, lines] of [["revenue", rev.lines], ["expenditure", exp.lines]] as const) {
+    for (const no of opts.curBlankAsZero?.[side] ?? []) {
+      if (!lines.some((l) => l.kanNo === no && l.amount === 0)) {
+        throw new Error(`${source.id}: curBlankAsZero に ${side} の款${no} を指定していますが、当年度が空欄の款${no} がありません`);
+      }
+    }
+  }
   return {
     docType: "budget-book",
     sourceId: source.id,

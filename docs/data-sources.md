@@ -25361,7 +25361,7 @@ R8・R7・R6 とも原案可決。広報ごのへ4月号の当初予算は万円
 
 #### 収録できなかったもの（unrecordable.ts）
 
-- **大島町（東京・R8〜R2・`parser-unsupported`・issue #551）**: 資料は揃っている。「東京都大島町予算資料」（財政状況の公表 https://www.town.oshima.tokyo.jp/soshiki/seisaku/yosan12.html 。R8 attachment/8390.pdf・R7 8391・R6 5910・R5 5159・R4 4560・R3 3277・R2 2456・H31 2031）p.2「２．一般会計歳入」・p.3「３．一般会計目的別歳出」（千円・合計ラベル `計`）。ただし列が「当年度総額／構成比／増減率／当年度一般財源（歳出は財源内訳も）…／前年度総額／前年度一般財源」の順で、**空欄のセルで整数が詰まり前年度の添字が行ごとに動く**。既定の推測は前年度に一般財源を読み、**R8 の歳入は Σ差0 のまま通る**。`amountIntIndex/prevIntIndex` は R7 で throw、`prevAfterBreakdown` も一般財源を掴む、`revenueAmountColumns` は文字が回転して描かれ `-tsv` の x と y が入れ替わるので帯が合わない。款名は `revenueHeaderExtra:"総額|一般財源|対前年"` で全年度クリーン（無いと「対前年対前年町税」）。年度ごとの事情: **R5 は骨格予算**（「令和5年度当初予算編成方針」attachment/5058.pdf「なお、令和 5 年度は首長の改選期に当たることから、骨格予算編成となり」。2026-12-10 に pdftotext で照合して skeleton-budgets.ts に書いた）、R6 歳出の前年度は R5 の独自款「土石流災害対策費」156,454 の行が無い（Σ −156,454）、R3 歳入の前年度の財産収入 10,890 は原典の誤植（R2 の当年度は 10,590）。リンク・著作権（/site/userguide/exclusion.html）「…無断で複製・転用することはできません。」（要許可）、リンクはトップページを「原則自由」とするだけ。
+- **大島町（東京・R8〜R2・`parser-unsupported`・issue #551）**: 資料は揃っている。「東京都大島町予算資料」（財政状況の公表 https://www.town.oshima.tokyo.jp/soshiki/seisaku/yosan12.html 。R8 attachment/8390.pdf・R7 8391・R6 5910・R5 5159・R4 4560・R3 3277・R2 2456・H31 2031）p.2「２．一般会計歳入」・p.3「３．一般会計目的別歳出」（千円・合計ラベル `計`）。ただし列が「当年度総額／構成比／増減率／当年度一般財源（歳出は財源内訳も）…／前年度総額／前年度一般財源」の順で、**空欄のセルで整数が詰まり前年度の添字が行ごとに動く**。既定の推測は前年度に一般財源を読み、**R8 の歳入は Σ差0 のまま通る**。`amountIntIndex/prevIntIndex` は R7 で throw、`prevAfterBreakdown` も一般財源を掴む、`revenueAmountColumns` は文字が回転して描かれ `-tsv` の x と y が入れ替わるので帯が合わない。款名は `revenueHeaderExtra:"総額|一般財源|対前年"` で全年度クリーン（無いと「対前年対前年町税」）。年度ごとの事情: **R5 は骨格予算**（「令和5年度当初予算編成方針」attachment/5058.pdf「なお、令和 5 年度は首長の改選期に当たることから、骨格予算編成となり」。2026-12-10 に pdftotext で照合して skeleton-budgets.ts に書いた）、R6 歳出の前年度は R5 の独自款「土石流災害対策費」156,454 の行が無い（Σ −156,454。⚠ 誤り。行はあり、番号の欄が「-」なので読めていなかった ⇒ §13-240）、R3 歳入の前年度の財産収入 10,890 は原典の誤植（R2 の当年度は 10,590）。リンク・著作権（/site/userguide/exclusion.html）「…無断で複製・転用することはできません。」（要許可）、リンクはトップページを「原則自由」とするだけ。
 - **南部町（山梨・R8〜R2）**: 予算書がウェブに無い。財政課「町の予算詳解」（https://www.town.nanbu.yamanashi.jp/kakuka/zaisei/yosansyokai.html 。R8 `files/Zaisei-2026YosanSyokai.pdf`〜R2 `R2Zaisei-Yosansyokai.pdf`）・議会だより・広報なんぶは円グラフ（万円・「その他」にまとめた款・款ごとの前年度額なし）。予算詳解・議会だよりの PDF は ToUnicode が無くテキスト層が化ける。著作権（/website/about-site.html）「…許可なく使用（複製、引用、改変、掲示、送信、頒布、販売等を含む）することを禁じます。」、リンクは原則トップページ。オープンデータ（CC BY 4.0）は施設など一覧のデータだけ。
 - **立科町（R8〜R2）**: 財政のページ（https://www.town.tateshina.nagano.jp/gyoseijoho/gyozaisei/index.html ）に予算書・概要が無い。款別は広報たてしなの予算特集（R8 `R8koho51.pdf`（文字の層なし）・R7 `202504all-tokubetsu.pdf`・R6 `202404_all.pdf`・R5 `202304_all.pdf`・R4 `202204_01.pdf`・R3 `2021_04_all.pdf`・R2 `2020_04_all.pdf`、いずれも `/material/files/group/3/`）だけで、億・万円の丸め（「端数調整を行っています」）・前年度額なし（増減額だけ）・歳入の交付金類はまとめた行。R5 は骨格予算（202304_all.pdf p.2「…骨格予算（必要最小限限度の経費のみの予算）として編成しました。」。pdftotext で照合して skeleton-budgets.ts に書いた）、R7 は議会修正（中学校卒業生への給付金 450万円の減額）。ライセンスはフッター「Copyright (c) 2023 TATESHINA TOWN.All Rights Reserved.」だけ。
 - **西伊豆町（R8〜R2）**: 財政の索引（https://www.town.nishiizu.shizuoka.jp/kakuka/soumu/gyouzai/zaisei.html ）は財政事情・財政状況資料集・健全化判断比率だけで、予算書・概要が無い（Wayback の CDX でも予算の PDF は過去に0件）。財政事情報告書（6月報告。例 r07zaisei_jijou02.pdf）は款別の当初予算額があるが前年度列が無い（郡上・阿久根と同じ型）。R8 上半期版は文字が図形。広報にしいず4月号 p.4〜5 は歳出が当年度だけ・歳入は円グラフ。著作権（/privacy/）「…無断で複製・転用することはできません。」、リンク（/link/）はトップページに限る依頼。
@@ -27918,8 +27918,9 @@ tokashiki-yosansho-r8, tokashiki-yosansho-r6, tokashiki-yosansho-r5, tokashiki-y
 | `abolishedKanNames` の拡張 | 番号の無い廃止款の負号がハイフン（#540） | 飯島町 R2 |
 | `*AmountColumns` の `rotated`・`skipRows`・`blankPrevious` と、番号の欄が「-」の廃止款 | 90度回して描かれた表・款と同じ列の内訳行・前年度が空欄の新設款（#551） | 大島町 |
 
+- ⚠ 番号の欄が「-」の廃止款（当年度0で款名が `-` から始まる行）を `○` にそろえる処理だけは指定が無く、`*AmountColumns` を使う全ソースに効く。
 - 佐久穂町と只見町 R2 は既にあった `leadingLabeledTotal`、宇佐市は既にあった `kanNoNumbers` で読めた。**見送りの記録が古くなっていた型**で、パーサに指定が増えたら parser-unsupported の記録を試し直すと開くものがある。
-- 新しい指定は、当たる行が無いときに throw する（版面が変わったときに黙って素通りしない）。ただし `joinCommaSpacedAmounts` は、連結する金額が無い年度では何もしない。
+- 新しい指定は、当たる行が無いときに throw する（版面が変わったときに黙って素通りしない）。ただし `joinCommaSpacedAmounts` と `abolishedKanNames` は、当たるものが無くても何もしないだけ。
 
 #### Σ差0 のまま通る壊れ方（目視と年度間の照合で見つけたもの）
 
@@ -27929,7 +27930,7 @@ tokashiki-yosansho-r8, tokashiki-yosansho-r6, tokashiki-yosansho-r5, tokashiki-y
 
 #### 原典の事情
 
-- **宇佐市の骨格予算**は R7・R3（概要の本文「４月に市長選挙が予定されていることから骨格…」）。翌年度の R8・R4 の前年度列は表紙に「※6 月補正肉付け後」とある。
+- **宇佐市の骨格予算**は R7・R3（概要の本文「４月に市長選挙が予定されていることから骨格…」）。翌年度の R8・R4 は、概要の本文の1ページ目（物理 p.3）の前年度の額に「※6 月補正肉付け後」の注記があり、款別の表の列見出しも「（肉付け後）」「（肉付後）」。
 - **佐久穂町 R2** の p.1 の総括表は一般会計を 9,606,459 と書くが、p.2・p.3 の合計、款の和、R3 の前年度列はどれも 9,306,456（使ったのは p.2・p.3）。歳出の款5 は欠番。歳入は「寄付金」。
 - **大島町 R3** の歳入の前年度は財産収入 10,890・合計 8,823,300（R2 の資料は 10,590・8,823,000。R3 の歳出の前年度合計も 8,823,000）。数値は原典のまま載せ、prevNote に書いた。R6 の歳出の「- 土石流災害対策費 0／156,454」は行として存在する（§13-194 の「行が無い」は誤り）。
 - **中之条町**の歳出の款12 は「諸支出費」（同じ資料の性質別の表は「諸支出金」）。
@@ -27939,7 +27940,7 @@ tokashiki-yosansho-r8, tokashiki-yosansho-r6, tokashiki-yosansho-r5, tokashiki-y
 
 - 大江町は 2026-10-14 に全年度の PDF が新しいファイル名で上がり直している。名前から年度は分からない。
 - 佐久穂町 R8 は一覧ページにリンクが無い（ファイルは 200）。只見町 R2 も掲載ページにリンクが無い（同）。
-- 中之条町 R3・R2 は発行元で 404 ⇒ WARP の写し。矢祭町 R5 は発行元で 404 ⇒ Wayback の写し。矢祭の収録時は Wayback につながらず、同じ URL から先に取っておいたファイルを `registerRawFile` に取得元つきで登録した。
+- 中之条町 R3・R2 は発行元で 404 ⇒ WARP の写し。矢祭町 R5 は発行元で 404 ⇒ Wayback の写し。landingPage は R5 の公表ページの Wayback の写し（現行の一覧に R5 は無い）。収録時は Wayback につながらず、同じ URL から先に取っておいたファイルを `registerRawFile` に取得元つきで登録した（あとで Wayback から取り直し、sha256 の一致を確かめた）。
 - 下川町 R7 は年度ページ（/gyousei/2025/03/post-22.html）が 404 で、PDF は 200。landingPage は Wayback の写し。
 
 #### ライセンス・リンク（確認日 2026-12-25）

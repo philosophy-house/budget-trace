@@ -27747,7 +27747,7 @@ export const SOURCES: SourceEntry[] = [
       expenditureHeaderExtra: "現在】|査定額",
     },
   } satisfies SourceEntry)),
-  // 宇佐市（大分県・442119）は見送り（docs §13-97）: 歳入のゴルフ場利用税交付金の折返し行で、金額行の先頭の数字が款番号に読まれる（パーサの改修が要る）。
+  // 宇佐市（大分県・442119）は第222巡のブロック（usa-yosan-gaiyou-*）。
   // 塩竈市（宮城県・団体コード 042030 ＝ 総務省 R6.json から実引き）。財政課「予算の概要」の年度ページの「一般会計当初予算 歳入対前年度比較表」「対前年度歳出目的別比較表」
   //   （各1ページの別ファイル・千円）。歳入22款（R2 は廃止款を含め23）・歳出14款。表に市名は無い（総額が同じページの概要・総括表と一致・備考の固有名で同定）。
   // ⚠⚠ 右端の「備考」列を CropX で切らないと、歳出は Σ 差0 のまま款名に事業名が連結する。増減率列まで落とさないと「相手側が1千円」の皆増・皆減の行
@@ -85504,7 +85504,8 @@ export const SOURCES: SourceEntry[] = [
     title: "令和5年度 矢祭町一般会計予算書（歳入歳出予算事項別明細書 総括）",
     publisher: "矢祭町",
     url: "https://web.archive.org/web/20230526053705id_/https://www.town.yamatsuri.fukushima.jp/data/doc/1680064317_doc_10_0.pdf",
-    landingPage: "https://www.town.yamatsuri.fukushima.jp/page/dir000056.html",
+    // R5 の公表ページも発行元で 404 ⇒ この PDF へのリンクが残る Wayback の写し（現行の一覧ページには R5 の予算書が無い）
+    landingPage: "https://web.archive.org/web/20240515043555/https://www.town.yamatsuri.fukushima.jp/page/page000857.html",
     noDeepLink: true,
     kind: "pdf", fiscalYear: "R5",
     scope: "矢祭町（一般会計・団体コード074829）",
