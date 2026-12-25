@@ -1,0 +1,109 @@
+{
+  "docType": "council-composition",
+  "sourceId": "komagane-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:18:24.258Z",
+  "fiscalYear": "R8",
+  "body": "駒ケ根市議会",
+  "seats": 15,
+  "asOf": "2025-05-14",
+  "teisu": 15,
+  "factions": [
+    {
+      "name": "至誠会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "小林敏夫",
+        "今堀雷三"
+      ],
+      "locator": {
+        "file": "5127_warp20260207.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "アルプス",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "竹村誉",
+        "池田幸代",
+        "竹上陽子"
+      ],
+      "locator": {
+        "file": "5127_warp20260207.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "改進の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "小原晃一",
+        "宮下稔",
+        "竹村知子"
+      ],
+      "locator": {
+        "file": "5127_warp20260207.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "創風すずらん",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "押田慶一",
+        "福澤美香",
+        "氣賀澤葉子"
+      ],
+      "locator": {
+        "file": "5127_warp20260207.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "三鏡会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "中山万宝",
+        "中島和彦"
+      ],
+      "locator": {
+        "file": "5127_warp20260207.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "小原茂幸",
+        "藤井邦彦"
+      ],
+      "locator": {
+        "file": "5127_warp20260207.html",
+        "row": 6
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１９号",
+    "billName": "令和８年度駒ヶ根市一般会計予算",
+    "sessionLabel": "令和８年第２回３月定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "shigikaidayori_No109.pdf",
+      "page": 6
+    }
+  },
+  "rosterTitle": "会派構成 会派一覧（令和7年5月14日現在）— 国立国会図書館 WARP の 2026-02-07 の収集",
+  "resultTitle": "こまがね市議会だより 109号（令和8年4月20日）おもな議案の審議結果"
+}

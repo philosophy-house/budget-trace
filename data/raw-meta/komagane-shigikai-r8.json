@@ -1,0 +1,33 @@
+{
+  "sourceId": "komagane-shigikai-r8",
+  "files": [
+    {
+      "filename": "5127_warp20260207.html",
+      "sha256": "8bd2d4338f1b2e4a52afdee455ad621d8be2bf82c2fda82965776e0aa137b5ab",
+      "bytes": 35524,
+      "fetchedAt": "2026-12-25T08:17:23.319Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260207/20260207031015id_/https://www.city.komagane.nagano.jp/gyosei/shiseijoho/shigikai/giinshokai/5127.html"
+    },
+    {
+      "filename": "shigikaidayori_No109.pdf",
+      "sha256": "3317691732dd01285e8ae1ff6e77fd8e6cb5e240035363b93f759a41d02bd146",
+      "bytes": 16046471,
+      "fetchedAt": "2026-12-25T08:17:23.799Z",
+      "fetchedFrom": "https://www.city.komagane.nagano.jp/material/files/group/20/shigikaidayori_No109.pdf"
+    },
+    {
+      "filename": "2026yosan1.pdf",
+      "sha256": "a5a67263420d269bbb8d3e359154657bd514ed91b9d54d26148064dd686084f4",
+      "bytes": 4031872,
+      "fetchedAt": "2026-12-25T08:17:25.063Z",
+      "fetchedFrom": "https://www.city.komagane.nagano.jp/material/files/group/4/2026yosan1.pdf"
+    },
+    {
+      "filename": "12150.html",
+      "sha256": "fed4d6ff3fa42889b5c188b24c52b95830c08f41b7eda8122f2d35ce8f05d81d",
+      "bytes": 37109,
+      "fetchedAt": "2026-12-25T08:17:25.519Z",
+      "fetchedFrom": "https://www.city.komagane.nagano.jp/gyosei/shiseijoho/shigikai/shigikainoshokai/12150.html"
+    }
+  ]
+}
