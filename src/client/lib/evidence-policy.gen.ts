@@ -68688,5 +68688,23 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.city.unzen.nagasaki.jp/kiji0031384/index.html",
     "license": "本ホームページの文書・画像等を無断で使用・転載することを禁止します。",
     "target": "page"
+  },
+  "/sources/soja-shigikai-r8/14232.html": {
+    "mode": "origin",
+    "href": "https://www.city.soja.okayama.jp/soshiki/40/14232.html",
+    "license": "「総社市ホームページ」に掲載されている情報は、著作権の対象となっています。また、「総社市ホームページ」自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/soja-shigikai-r8/21095.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.soja.okayama.jp/uploaded/attachment/21095.pdf",
+    "license": "「総社市ホームページ」に掲載されている情報は、著作権の対象となっています。また、「総社市ホームページ」自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "file"
+  },
+  "/sources/soja-shigikai-r8/16665.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf",
+    "license": "「総社市ホームページ」に掲載されている情報は、著作権の対象となっています。また、「総社市ホームページ」自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "file"
   }
 };

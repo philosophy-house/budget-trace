@@ -1,0 +1,216 @@
+{
+  "docType": "council-composition",
+  "sourceId": "soja-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-25T16:34:05.207Z",
+  "fiscalYear": "R8",
+  "body": "総社市議会",
+  "seats": 22,
+  "asOf": "2026-03-19",
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 22,
+      "isIndependent": true,
+      "members": [
+        "川鰭仁宣",
+        "竹下かなこ",
+        "柴田敏",
+        "大月真一",
+        "林恭一郎",
+        "山名正晃",
+        "太田善介",
+        "荒木将之介",
+        "小野耕作",
+        "山田雅徳",
+        "溝手宣良",
+        "三上周治",
+        "萱野哲也",
+        "岡崎亨一",
+        "深見昌宏",
+        "髙谷幸男",
+        "小西利一",
+        "津神謙太郎",
+        "村木理英",
+        "加藤保博",
+        "剣持堅吾",
+        "三宅啓介"
+      ],
+      "locator": {
+        "file": "21095.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "総社市議会 議員名簿（令和7年10月2日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "総社市議会だより 第86号（令和8年5月号）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "総社市議会基本条例（解説付）",
+        "url": "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第29号",
+    "billName": "令和８年度総社市一般会計予算",
+    "sessionLabel": "令和8年2月定例総社市議会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "14232.html"
+    }
+  },
+  "rosterTitle": "令和8年2月定例総社市議会で賛否の分かれた議案等に対する賛否状況",
+  "resultTitle": "令和8年2月定例総社市議会 上程議案及び議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年2月定例総社市議会で賛否の分かれた議案等に対する賛否状況",
+    "sourceFile": "21095.pdf",
+    "columns": [
+      {
+        "label": "川鰭仁宣",
+        "faction": "無会派",
+        "member": "川鰭仁宣",
+        "stance": "賛成"
+      },
+      {
+        "label": "竹下かなこ",
+        "faction": "無会派",
+        "member": "竹下かなこ",
+        "stance": "賛成"
+      },
+      {
+        "label": "柴田敏",
+        "faction": "無会派",
+        "member": "柴田敏",
+        "stance": "賛成でない"
+      },
+      {
+        "label": "大月真一",
+        "faction": "無会派",
+        "member": "大月真一",
+        "stance": "賛成"
+      },
+      {
+        "label": "林恭一郎",
+        "faction": "無会派",
+        "member": "林恭一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "山名正晃",
+        "faction": "無会派",
+        "member": "山名正晃",
+        "stance": "賛成"
+      },
+      {
+        "label": "太田善介",
+        "faction": "無会派",
+        "member": "太田善介",
+        "stance": "賛成"
+      },
+      {
+        "label": "荒木将之介",
+        "faction": "無会派",
+        "member": "荒木将之介",
+        "stance": "賛成"
+      },
+      {
+        "label": "小野耕作",
+        "faction": "無会派",
+        "member": "小野耕作",
+        "stance": "賛成"
+      },
+      {
+        "label": "山田雅徳",
+        "faction": "無会派",
+        "member": "山田雅徳",
+        "stance": "賛成"
+      },
+      {
+        "label": "溝手宣良",
+        "faction": "無会派",
+        "member": "溝手宣良",
+        "stance": "賛成"
+      },
+      {
+        "label": "三上周治",
+        "faction": "無会派",
+        "member": "三上周治",
+        "stance": "賛成"
+      },
+      {
+        "label": "萱野哲也",
+        "faction": "無会派",
+        "member": "萱野哲也",
+        "stance": "賛成でない"
+      },
+      {
+        "label": "岡崎亨一",
+        "faction": "無会派",
+        "member": "岡崎亨一",
+        "stance": "賛成"
+      },
+      {
+        "label": "深見昌宏",
+        "faction": "無会派",
+        "member": "深見昌宏",
+        "stance": "賛成"
+      },
+      {
+        "label": "髙谷幸男",
+        "faction": "無会派",
+        "member": "髙谷幸男",
+        "stance": "賛成"
+      },
+      {
+        "label": "小西利一",
+        "faction": "無会派",
+        "member": "小西利一",
+        "stance": "賛成でない"
+      },
+      {
+        "label": "津神謙太郎",
+        "faction": "無会派",
+        "member": "津神謙太郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "村木理英",
+        "faction": "無会派",
+        "member": "村木理英",
+        "stance": "賛成"
+      },
+      {
+        "label": "加藤保博",
+        "faction": "無会派",
+        "member": "加藤保博",
+        "stance": "賛成"
+      },
+      {
+        "label": "剣持堅吾",
+        "faction": "無会派",
+        "member": "剣持堅吾",
+        "stance": "賛成"
+      },
+      {
+        "label": "三宅啓介",
+        "faction": "無会派",
+        "member": "三宅啓介",
+        "stance": "議長"
+      }
+    ]
+  }
+}

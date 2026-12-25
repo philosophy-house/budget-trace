@@ -115,6 +115,11 @@ const votesSchema = z.object({
     legend: z.record(z.string().min(1), z.enum(["賛成", "反対", "賛成でない", "欠席", "退席", "棄権", "除斥", "議長", "不参加"])),
     /** 凡例の原文。凡例が2か所に分かれる原典（前橋「（○賛成、●反対）」と「議長は…「／」で表示」）は配列で */
     legendText: z.union([z.string().min(1), z.array(z.string().min(1)).min(1)]).optional(),
+    /**
+     * 凡例が raw に入れられない資料（市民の氏名がある議会だよりなど）にだけ印字されているとき、目視で確かめた資料・ページ・凡例の原文（0.9.0・総社）。
+     * パーサは意味を照合できないので、記号が ○＝賛成・×＝反対か賛成でない の表にだけ使える（取り違えは「可決なのに賛成が過半でない」で落ちる）
+     */
+    legendOutsideRaw: z.string().min(30).optional(),
     /** 記号が予算の行の頭（anchor）の**前**に来る原典（北杜の縦組み: -raw で「記号の並び＋可決＋件名」）は "before" */
     anchorSide: z.enum(["after", "before"]).optional(),
     /**
@@ -1072,9 +1077,11 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
     if (bad.length) missing.push(`anchor「${vo.anchor}」に凡例の記号（${bad.join("・")}）が含まれます`);
   }
   // 凡例の原文。凡例が印字されていない原典は、凡例の語がそのまま賛否の語である（セルが「賛成」「反対」）場合だけ認める
+  if (vo.legendOutsideRaw && vo.legendText != null) missing.push(`legendOutsideRaw は legendText が書けないときだけ使います`);
   if (vo.legendText == null) {
     const self = Object.entries(vo.legend).every(([k, v]) => norm(k).includes(v));
-    if (!self) missing.push(`凡例の原文（legendText）がありません — 記号（○×など）の意味は原典の凡例で確かめる`);
+    const plain = Object.entries(vo.legend).every(([k, v]) => (norm(k) === "○" && v === "賛成") || (norm(k) === "×" && (v === "反対" || v === "賛成でない")));
+    if (!self && !(vo.legendOutsideRaw && plain)) missing.push(`凡例の原文（legendText）がありません — 記号（○×など）の意味は原典の凡例で確かめる`);
   }
   for (const lt of vo.legendText == null ? [] : Array.isArray(vo.legendText) ? vo.legendText : [vo.legendText]) {
     if (!has(vdoc.views, lt)) missing.push(`${vf.filename}: 凡例の原文「${lt}」が見つかりません`);

@@ -1350,7 +1350,7 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
                   ? nf.allIndependent
                     ? `この議会の議員は、全員が無会派です（${nf.asOfLabel}現在の議会の公表）。`
                     : `この議会に会派はありません（${nf.asOfLabel}現在の議会の公表）。`
-                  : `会派の記載は、確認した資料（${kinds}）に見つかっていません。`,
+                  : `この議会の会派の記載は、確認した資料（${kinds}）に見つかっていません。`,
               chips: srcs
                 .filter((e, i) => !shownUrls.includes(e.localUrl) && srcs.findIndex((o) => o.localUrl === e.localUrl) === i)
                 .map((e) => ({

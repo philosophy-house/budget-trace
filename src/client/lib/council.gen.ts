@@ -58142,6 +58142,186 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "332089": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "総社市議会",
+      "seats": 22,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 22,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第29号",
+        "billName": "令和８年度総社市一般会計予算",
+        "sessionLabel": "令和8年2月定例総社市議会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 総社市議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "総社市議会 議員名簿（令和7年10月2日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "総社市議会だより 第86号（令和8年5月号）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "総社市議会基本条例（解説付）",
+            "source": {
+              "title": "総社市議会基本条例（解説付）",
+              "localUrl": "/sources/soja-shigikai-r8/16665.pdf",
+              "originUrl": "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf",
+              "archiveUrl": "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年2月定例総社市議会 上程議案及び議決結果",
+        "localUrl": "/sources/soja-shigikai-r8/14232.html",
+        "originUrl": "https://www.city.soja.okayama.jp/soshiki/40/14232.html",
+        "archiveUrl": "https://www.city.soja.okayama.jp/soshiki/40/14232.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "賛成でない",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 18,
+          "賛成でない": 3,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 18,
+              "賛成でない": 3,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "川鰭仁宣",
+                "stance": "賛成"
+              },
+              {
+                "name": "竹下かなこ",
+                "stance": "賛成"
+              },
+              {
+                "name": "柴田敏",
+                "stance": "賛成でない"
+              },
+              {
+                "name": "大月真一",
+                "stance": "賛成"
+              },
+              {
+                "name": "林恭一郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "山名正晃",
+                "stance": "賛成"
+              },
+              {
+                "name": "太田善介",
+                "stance": "賛成"
+              },
+              {
+                "name": "荒木将之介",
+                "stance": "賛成"
+              },
+              {
+                "name": "小野耕作",
+                "stance": "賛成"
+              },
+              {
+                "name": "山田雅徳",
+                "stance": "賛成"
+              },
+              {
+                "name": "溝手宣良",
+                "stance": "賛成"
+              },
+              {
+                "name": "三上周治",
+                "stance": "賛成"
+              },
+              {
+                "name": "萱野哲也",
+                "stance": "賛成でない"
+              },
+              {
+                "name": "岡崎亨一",
+                "stance": "賛成"
+              },
+              {
+                "name": "深見昌宏",
+                "stance": "賛成"
+              },
+              {
+                "name": "髙谷幸男",
+                "stance": "賛成"
+              },
+              {
+                "name": "小西利一",
+                "stance": "賛成でない"
+              },
+              {
+                "name": "津神謙太郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "村木理英",
+                "stance": "賛成"
+              },
+              {
+                "name": "加藤保博",
+                "stance": "賛成"
+              },
+              {
+                "name": "剣持堅吾",
+                "stance": "賛成"
+              },
+              {
+                "name": "三宅啓介",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和8年2月定例総社市議会で賛否の分かれた議案等に対する賛否状況",
+          "localUrl": "/sources/soja-shigikai-r8/21095.pdf",
+          "originUrl": "https://www.city.soja.okayama.jp/uploaded/attachment/21095.pdf",
+          "archiveUrl": "https://www.city.soja.okayama.jp/uploaded/attachment/21095.pdf"
+        }
+      }
+    }
+  ],
   "332143": [
     {
       "fy": "R8",
@@ -68597,7 +68777,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "resolution": {
         "billNo": "議案第25号",
         "billName": "令和８年度雲仙市一般会計予算案",
-        "sessionLabel": "令和8年第1回",
+        "sessionLabel": "令和8年第1回雲仙市議会定例会",
         "decidedDate": "2026-03-24",
         "decidedDateLabel": "令和8年3月24日",
         "result": "原案可決"
