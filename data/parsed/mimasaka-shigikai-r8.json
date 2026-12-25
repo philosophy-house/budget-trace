@@ -1,0 +1,301 @@
+{
+  "docType": "council-composition",
+  "sourceId": "mimasaka-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:19:49.573Z",
+  "fiscalYear": "R8",
+  "body": "美作市議会",
+  "seats": 16,
+  "asOf": "2025-12-05",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "美作躍動会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "山本真樹",
+        "西山正志"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "公明党美作市議団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "和田広宣",
+        "山本雅彦"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "勇智会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "うねめよりえ"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "美聞直道会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "神原一寿"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "美作をよくする会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "西村大司"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "会派に属さない議員（島いったつ）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "島いったつ"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "会派に属さない議員（中西竜太）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "中西竜太"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 7
+      }
+    },
+    {
+      "name": "会派に属さない議員（新免まさのり）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "新免まさのり"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 8
+      }
+    },
+    {
+      "name": "会派に属さない議員（角南良雄）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "角南良雄"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 9
+      }
+    },
+    {
+      "name": "会派に属さない議員（和田いさお）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "和田いさお"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 10
+      }
+    },
+    {
+      "name": "会派に属さない議員（青山慶）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "青山慶"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 11
+      }
+    },
+    {
+      "name": "会派に属さない議員（中山忠明）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "中山忠明"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 12
+      }
+    },
+    {
+      "name": "会派に属さない議員（鈴木悦子）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "鈴木悦子"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 13
+      }
+    },
+    {
+      "name": "会派に属さない議員（安藤功）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "安藤功"
+      ],
+      "locator": {
+        "file": "1450088758164_warp20251205.html",
+        "row": 14
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第22号",
+    "billName": "令和８年度美作市一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-02-27",
+    "decidedDateLabel": "令和8年2月27日",
+    "result": "原案可決",
+    "locator": {
+      "file": "803kekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "美作市議会 議員名簿（2025年12月5日 国立国会図書館 WARP 収集）",
+  "resultTitle": "令和8年第1回（3月）定例会 議会結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "美作市議会だより第18号 p.9「審議結果 3月定例会」",
+    "sourceFile": "gikaidayori-18.pdf",
+    "columns": [
+      {
+        "label": "うねめよりえ",
+        "faction": "勇智会",
+        "member": "うねめよりえ",
+        "stance": "賛成"
+      },
+      {
+        "label": "島いったつ",
+        "faction": "会派に属さない議員（島いったつ）",
+        "member": "島いったつ",
+        "stance": "賛成"
+      },
+      {
+        "label": "中西竜太",
+        "faction": "会派に属さない議員（中西竜太）",
+        "member": "中西竜太",
+        "stance": "賛成"
+      },
+      {
+        "label": "神原一寿",
+        "faction": "美聞直道会",
+        "member": "神原一寿",
+        "stance": "賛成"
+      },
+      {
+        "label": "山本真樹",
+        "faction": "美作躍動会",
+        "member": "山本真樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "新免まさのり",
+        "faction": "会派に属さない議員（新免まさのり）",
+        "member": "新免まさのり",
+        "stance": "賛成"
+      },
+      {
+        "label": "角南良雄",
+        "faction": "会派に属さない議員（角南良雄）",
+        "member": "角南良雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "西村大司",
+        "faction": "美作をよくする会",
+        "member": "西村大司",
+        "stance": "賛成"
+      },
+      {
+        "label": "和田いさお",
+        "faction": "会派に属さない議員（和田いさお）",
+        "member": "和田いさお",
+        "stance": "賛成"
+      },
+      {
+        "label": "青山慶",
+        "faction": "会派に属さない議員（青山慶）",
+        "member": "青山慶",
+        "stance": "賛成"
+      },
+      {
+        "label": "和田広宣",
+        "faction": "公明党美作市議団",
+        "member": "和田広宣",
+        "stance": "賛成"
+      },
+      {
+        "label": "中山忠明",
+        "faction": "会派に属さない議員（中山忠明）",
+        "member": "中山忠明",
+        "stance": "賛成"
+      },
+      {
+        "label": "山本雅彦",
+        "faction": "公明党美作市議団",
+        "member": "山本雅彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木悦子",
+        "faction": "会派に属さない議員（鈴木悦子）",
+        "member": "鈴木悦子",
+        "stance": "賛成"
+      },
+      {
+        "label": "西山正志",
+        "faction": "美作躍動会",
+        "member": "西山正志",
+        "stance": "賛成"
+      },
+      {
+        "label": "安藤功",
+        "faction": "会派に属さない議員（安藤功）",
+        "member": "安藤功",
+        "stance": "議長"
+      }
+    ]
+  }
+}
