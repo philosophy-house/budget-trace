@@ -3,7 +3,7 @@
   "sourceId": "unzen-shigikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.9.0",
-  "parsedAt": "2026-12-25T16:22:40.077Z",
+  "parsedAt": "2026-12-25T16:24:24.072Z",
   "fiscalYear": "R8",
   "body": "雲仙市議会",
   "seats": 17,
@@ -20,7 +20,7 @@
   "resolution": {
     "billNo": "議案第25号",
     "billName": "令和８年度雲仙市一般会計予算案",
-    "sessionLabel": "令和8年第1回",
+    "sessionLabel": "令和8年第1回雲仙市議会定例会",
     "decidedDate": "2026-03-24",
     "decidedDateLabel": "令和8年3月24日",
     "result": "原案可決",

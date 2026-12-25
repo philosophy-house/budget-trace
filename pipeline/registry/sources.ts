@@ -89835,7 +89835,7 @@ export const SOURCES: SourceEntry[] = [
       teisuText: "条例により17人と定めています",
       teisuUrl: "https://www.city.unzen.nagasaki.jp/kiji0031384/index.html",
       noFactions: {"status": "none", "url": "https://web.archive.org/web/20260420055622id_/https://www.city.unzen.nagasaki.jp/kiji003626/index.html", "title": "雲仙市議会 議席順名簿（2026年2月26日更新）", "text": "無会派", "everyMember": true, "asOf": "2026-02-26", "asOfText": "2026年2月26日"},
-      resolution: {"url": "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf", "title": "令和8年第1回定例会 上程案件及び処理結果", "billNo": "議案第25号", "billName": "令和８年度雲仙市一般会計予算案", "sessionLabel": "令和8年第1回", "decidedDate": "2026-03-24", "result": "原案可決"},
+      resolution: {"url": "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf", "title": "令和8年第1回定例会 上程案件及び処理結果", "billNo": "議案第25号", "billName": "令和８年度雲仙市一般会計予算案", "sessionLabel": "令和8年第1回雲仙市議会定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
     },
   },
   // ---- 第228巡ここまで ----
