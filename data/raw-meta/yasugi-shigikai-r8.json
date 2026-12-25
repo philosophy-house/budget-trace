@@ -1,0 +1,26 @@
+{
+  "sourceId": "yasugi-shigikai-r8",
+  "files": [
+    {
+      "filename": "giin-number.html",
+      "sha256": "976a5868f72ad3847b7843de543b0d2f30911de0a98715f46c1f5ebdbff3e524",
+      "bytes": 12895,
+      "fetchedAt": "2026-12-25T08:40:11.644Z",
+      "fetchedFrom": "https://web.archive.org/web/20260514133012id_/https://www.city.yasugi.shimane.jp/gikai/gikainitsuite/giin/giin-number.html"
+    },
+    {
+      "filename": "R08.03.24_giketukekkaitirann01.pdf",
+      "sha256": "92fc9c2b9a43c7114eb7ddece8a406ceff0f6dc74895699076d3d457c7330d60",
+      "bytes": 52194,
+      "fetchedAt": "2026-12-25T08:40:12.605Z",
+      "fetchedFrom": "https://www.city.yasugi.shimane.jp/gikai/kaigijoho/gian-giketsukekka/No104/no104-03.data/R08.03.24_giketukekkaitirann01.pdf"
+    },
+    {
+      "filename": "yasugishigikaidayori_No86_kai.pdf",
+      "sha256": "7e00427a931346d1025182d4e86e4d9c3df77216cf48a902f94254bbc6d47a71",
+      "bytes": 6044288,
+      "fetchedAt": "2026-12-25T08:40:14.248Z",
+      "fetchedFrom": "https://www.city.yasugi.shimane.jp/gikai/dayori/index.data/yasugishigikaidayori_No86_kai.pdf"
+    }
+  ]
+}

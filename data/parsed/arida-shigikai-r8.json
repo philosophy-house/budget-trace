@@ -1,0 +1,129 @@
+{
+  "docType": "council-composition",
+  "sourceId": "arida-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:40:33.868Z",
+  "fiscalYear": "R8",
+  "body": "有田市議会",
+  "seats": 14,
+  "asOf": "2026-03-19",
+  "factions": [
+    {
+      "name": "日本維新の会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "武田豊治"
+      ],
+      "locator": {
+        "file": "gikaidayori91.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "岡田行弘"
+      ],
+      "locator": {
+        "file": "gikaidayori91.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "政有会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "成川満",
+        "中西登志明"
+      ],
+      "locator": {
+        "file": "gikaidayori91.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "有志会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "川島強",
+        "花野仁志"
+      ],
+      "locator": {
+        "file": "gikaidayori91.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "未来共創",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "脇村隆生",
+        "嶋田英"
+      ],
+      "locator": {
+        "file": "gikaidayori91.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "仁政会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "一ノ瀬敦子",
+        "児嶋清秋"
+      ],
+      "locator": {
+        "file": "gikaidayori91.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "友和クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "福永広次",
+        "生駒三雄",
+        "堀川明"
+      ],
+      "locator": {
+        "file": "gikaidayori91.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "無所属（西口正助）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "西口正助"
+      ],
+      "locator": {
+        "file": "gikaidayori91.pdf",
+        "page": 3
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第21号",
+    "billName": "令和8年度有田市一般会計予算",
+    "sessionLabel": "令和８年有田市議会２月定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "gikaidayori93.pdf",
+      "page": 9
+    }
+  },
+  "rosterTitle": "ありだ市議会だより第91号（2025年12月）会派構成",
+  "resultTitle": "ありだ市議会だより第93号（2026年5月）2月定例会 議案審議結果表"
+}

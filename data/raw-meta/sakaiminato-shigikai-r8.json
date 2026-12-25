@@ -1,0 +1,32 @@
+{
+  "sourceId": "sakaiminato-shigikai-r8",
+  "files": [
+    {
+      "filename": "00114697-uCnuyn.pdf",
+      "sha256": "5fbb7d704c058934b54e415af938ff539dc8554cd1c064d3e53cfa9e0ef7c7a4",
+      "bytes": 262736,
+      "fetchedAt": "2026-12-25T08:39:49.602Z",
+      "fetchedFrom": "https://www.city.sakaiminato.lg.jp/upload/user/00114697-uCnuyn.pdf"
+    },
+    {
+      "filename": "index.php_view_119742.html",
+      "sha256": "3fdbb682a541bff03cf5cf5b3c5372e5744892844ab2e4256789ec2e7a693958",
+      "bytes": 34755,
+      "fetchedAt": "2026-12-25T08:39:49.694Z",
+      "fetchedFrom": "https://www.city.sakaiminato.lg.jp/index.php?view=119742",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "index.php_view_1203.html",
+      "sha256": "e49f6bd6ce1ced5af9050c1960a6b86fa6d097a105d586aa7da20b5f0223ac6c",
+      "bytes": 22037,
+      "fetchedAt": "2026-12-25T08:39:49.768Z",
+      "fetchedFrom": "https://www.city.sakaiminato.lg.jp/index.php?view=1203",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

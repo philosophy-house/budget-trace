@@ -1,0 +1,33 @@
+{
+  "sourceId": "gotsu-shigikai-r8",
+  "files": [
+    {
+      "filename": "21522.pdf",
+      "sha256": "1f2a83058d592ba05df6061f86a368897640817583e3a5d9c3f62b1b2cbeaa1a",
+      "bytes": 2641947,
+      "fetchedAt": "2026-12-25T08:40:16.117Z",
+      "fetchedFrom": "https://www.city.gotsu.lg.jp/uploaded/attachment/21522.pdf"
+    },
+    {
+      "filename": "20760.pdf",
+      "sha256": "36c0ab8a403987a8e6d14f5c05e1c3535287fa439d1f6d3a9c9f39456b6666da",
+      "bytes": 125017,
+      "fetchedAt": "2026-12-25T08:40:16.929Z",
+      "fetchedFrom": "https://www.city.gotsu.lg.jp/uploaded/attachment/20760.pdf"
+    },
+    {
+      "filename": "20991.pdf",
+      "sha256": "60435bf53960890523cf43e3fa3f4a6f60af5cb2098094d1fb7fc1a05b43ceda",
+      "bytes": 9256188,
+      "fetchedAt": "2026-12-25T08:40:18.723Z",
+      "fetchedFrom": "https://www.city.gotsu.lg.jp/uploaded/attachment/20991.pdf"
+    },
+    {
+      "filename": "19432.pdf",
+      "sha256": "0ae7173f9f4c45b898d6103c28b616c1a4cddefb77680e3ce7073d34df813777",
+      "bytes": 19602345,
+      "fetchedAt": "2026-12-25T08:40:22.153Z",
+      "fetchedFrom": "https://www.city.gotsu.lg.jp/uploaded/attachment/19432.pdf"
+    }
+  ]
+}

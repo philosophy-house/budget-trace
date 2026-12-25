@@ -1,0 +1,86 @@
+{
+  "docType": "council-composition",
+  "sourceId": "maibara-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:40:31.852Z",
+  "fiscalYear": "R8",
+  "body": "米原市議会",
+  "seats": 16,
+  "asOf": "2026-02-20",
+  "factions": [
+    {
+      "name": "天翔クラブ",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "矢野邦昭",
+        "鹿取和幸",
+        "須藤正明",
+        "鍔田明",
+        "山口敬二",
+        "山本泰裕"
+      ],
+      "locator": {
+        "file": "1918.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "政策研究会マイバラ",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "吉田周一郎",
+        "山本克巳",
+        "川北勝平",
+        "川部亮"
+      ],
+      "locator": {
+        "file": "1918.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "日本共産党米原市議団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "藤田正雄",
+        "山脇正孝"
+      ],
+      "locator": {
+        "file": "1918.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "会派に属さない議員",
+      "seats": 4,
+      "isIndependent": true,
+      "members": [
+        "川嶋眞一",
+        "藤本敦子",
+        "振角大祐",
+        "細野正行"
+      ],
+      "locator": {
+        "file": "1918.html",
+        "row": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第9号",
+    "billName": "令和8年度米原市一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "23227.html"
+    }
+  },
+  "rosterTitle": "会派構成（令和8年2月20日現在・2026-06-16 の魚拓）",
+  "resultTitle": "令和8年第1回定例会 議決結果"
+}

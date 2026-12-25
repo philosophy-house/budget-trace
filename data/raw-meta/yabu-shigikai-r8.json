@@ -1,0 +1,33 @@
+{
+  "sourceId": "yabu-shigikai-r8",
+  "files": [
+    {
+      "filename": "kaihameibo061108.pdf",
+      "sha256": "0fca6724187ff7cf091883d6333b1492c7736c13f173f7e8355212536a3addd5",
+      "bytes": 76263,
+      "fetchedAt": "2026-12-25T08:39:54.154Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260305/20260304120418id_/https://www.city.yabu.hyogo.jp/material/files/group/32/kaihameibo061108.pdf"
+    },
+    {
+      "filename": "13708.html",
+      "sha256": "d47b3d1b14bd095c7a7e7b7e933f37a0c754db4c059a22c4a2d52d9fd5d94f66",
+      "bytes": 77929,
+      "fetchedAt": "2026-12-25T08:39:55.031Z",
+      "fetchedFrom": "https://www.city.yabu.hyogo.jp/soshiki/gikai/3/6/dai130/13708.html"
+    },
+    {
+      "filename": "132_yosantokubetsu_R8tousho.pdf",
+      "sha256": "627cd4eefeed2f4e1b1eabd798acfc2ea38747b7662b9e9ccf3932ba14914721",
+      "bytes": 249894,
+      "fetchedAt": "2026-12-25T08:39:55.836Z",
+      "fetchedFrom": "https://www.city.yabu.hyogo.jp/material/files/group/32/132_yosantokubetsu_R8tousho.pdf"
+    },
+    {
+      "filename": "4093.html",
+      "sha256": "9371f93e42650033b9a3819d6333e932d83c9836b655297382202f2e9cc504dd",
+      "bytes": 66579,
+      "fetchedAt": "2026-12-25T08:39:56.430Z",
+      "fetchedFrom": "https://www.city.yabu.hyogo.jp/gyosei/gikai/gikainitsuite/4093.html"
+    }
+  ]
+}

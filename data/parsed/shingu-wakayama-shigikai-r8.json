@@ -1,0 +1,87 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shingu-wakayama-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:40:33.549Z",
+  "fiscalYear": "R8",
+  "body": "新宮市議会",
+  "seats": 15,
+  "asOf": "2023-05-18",
+  "teisu": 15,
+  "factions": [
+    {
+      "name": "新光政風会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "月輪匡克",
+        "福田讓"
+      ],
+      "locator": {
+        "file": "no63.pdf",
+        "page": 15
+      }
+    },
+    {
+      "name": "新輝会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "東原伸也",
+        "大坂一彦",
+        "三栗章史"
+      ],
+      "locator": {
+        "file": "no63.pdf",
+        "page": 15
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "榎本鉄也",
+        "榎本友子"
+      ],
+      "locator": {
+        "file": "no63.pdf",
+        "page": 15
+      }
+    },
+    {
+      "name": "会派に所属しない議員",
+      "seats": 8,
+      "isIndependent": true,
+      "members": [
+        "大西強",
+        "湊川大介",
+        "大石元則",
+        "濵田雅美",
+        "百村匡洋",
+        "𠮷良康利",
+        "竹内弥生",
+        "中山忠吏"
+      ],
+      "locator": {
+        "file": "no63.pdf",
+        "page": 15
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１号",
+    "billName": "令和８年度新宮市一般会計予算",
+    "sessionLabel": "令和８年３月新宮市議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "R80319.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "新宮市議会だより第63号（令和5年6月1日）会派構成",
+  "resultTitle": "令和8年3月定例会 議決結果の一覧"
+}

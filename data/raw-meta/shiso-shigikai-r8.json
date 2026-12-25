@@ -1,0 +1,46 @@
+{
+  "sourceId": "shiso-shigikai-r8",
+  "files": [
+    {
+      "filename": "1387248739658.html",
+      "sha256": "bbe2116b4bdefebcb6fe8e57bf3c23bc97aa0c4d891fedd3e22fef4bc6187d35",
+      "bytes": 42530,
+      "fetchedAt": "2026-12-25T08:38:54.619Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260305/20260304061231id_/https://www.city.shiso.lg.jp/soshiki/sonotabukyoku/gikaijimukyoku/tanntoujyouhou1/giinnituite/1387248739658.html"
+    },
+    {
+      "filename": "83shigikaidayori.pdf",
+      "sha256": "23c43f60dd6e4776f2676d31c71ecf2f0a6d7bcbc93642989a30ac17b71a1904",
+      "bytes": 6457479,
+      "fetchedAt": "2026-12-25T08:38:58.955Z",
+      "fetchedFrom": "https://www.city.shiso.lg.jp/material/files/group/46/83shigikaidayori.pdf"
+    },
+    {
+      "filename": "GetText3_R080327A_0.html",
+      "sha256": "a1983d7bb595381c33efb1326b33a2a7520b0fc23ae2d1d11ecb695575ab2694",
+      "bytes": 6677,
+      "fetchedAt": "2026-12-25T08:39:47.818Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/shiso/cgi-bin3/GetText3.exe?qa14qe4myj8svxwule/R080327A/0/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "GetText3_R080327A_22126.html",
+      "sha256": "272bad5dfa96bc6a8f7ebc835512ec4219979dc38d37fc9ccad1fd0dce66ab8b",
+      "bytes": 884,
+      "fetchedAt": "2026-12-25T08:39:48.227Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/shiso/cgi-bin3/GetText3.exe?qa14qe4myj8svxwule/R080327A/22126/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "1420699347099.html",
+      "sha256": "905d685e13187d425973646921d2e4707e203cd68ca37692d2c388b64febfedb",
+      "bytes": 48733,
+      "fetchedAt": "2026-12-25T08:39:48.291Z",
+      "fetchedFrom": "https://www.city.shiso.lg.jp/soshiki/sonotabukyoku/gikaijimukyoku/tanntoujyouhou1/giinnituite/1420699347099.html"
+    }
+  ]
+}

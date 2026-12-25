@@ -1,0 +1,123 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yasugi-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:40:34.658Z",
+  "fiscalYear": "R8",
+  "body": "安来市議会",
+  "seats": 18,
+  "asOf": "2026-03-24",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "誠和クラブ",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "遠藤亘",
+        "仲佐修一",
+        "清水保生",
+        "三島静夫",
+        "石倉刻夷"
+      ],
+      "locator": {
+        "file": "giin-number.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "政進クラブ",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "内田卓実",
+        "湯浅正志",
+        "福井加代子",
+        "飯橋由久",
+        "岩崎勉",
+        "永田巳好"
+      ],
+      "locator": {
+        "file": "giin-number.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "市民クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "小松原直樹",
+        "岡本早智雄",
+        "原瀬清正"
+      ],
+      "locator": {
+        "file": "giin-number.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "志成会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "植田真矢樹"
+      ],
+      "locator": {
+        "file": "giin-number.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "青雲クラブ",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "丸山征司"
+      ],
+      "locator": {
+        "file": "giin-number.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "向田聡"
+      ],
+      "locator": {
+        "file": "giin-number.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "佐々木厚子"
+      ],
+      "locator": {
+        "file": "giin-number.html",
+        "row": 7
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議第58号",
+    "billName": "令和８年度安来市一般会計予算",
+    "sessionLabel": "第１０４回安来市議会定例会３月定例会議",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R08.03.24_giketukekkaitirann01.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "議員紹介（議席番号順・会派の欄つき）",
+  "resultTitle": "第１０４回安来市議会定例会３月定例会議 議案等一覧表"
+}

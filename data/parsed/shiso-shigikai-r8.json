@@ -1,0 +1,180 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shiso-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:40:35.237Z",
+  "fiscalYear": "R8",
+  "body": "宍粟市議会",
+  "seats": 16,
+  "asOf": "2025-05-20",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "しそう結の会",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "垣口真也",
+        "神吉正男",
+        "浅田雅昭",
+        "大久保陽一",
+        "幸福定利",
+        "廣重希美",
+        "横山泰幸"
+      ],
+      "locator": {
+        "file": "1387248739658.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "公明市民の会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "八木雄治",
+        "田村純司"
+      ],
+      "locator": {
+        "file": "1387248739658.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "会派に属さない議員",
+      "seats": 7,
+      "isIndependent": true,
+      "members": [
+        "内海昌",
+        "緒方加奈",
+        "片山尚徳",
+        "小林俊子",
+        "新庄優子",
+        "野口裕紀子",
+        "船元良子"
+      ],
+      "locator": {
+        "file": "1387248739658.html",
+        "row": 3
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "14",
+    "billName": "令和８年度宍粟市一般会計予算",
+    "sessionLabel": "第127回宍粟市議会定例会",
+    "decidedDate": "2026-03-27",
+    "decidedDateLabel": "令和8年3月27日",
+    "result": "可決",
+    "locator": {
+      "file": "83shigikaidayori.pdf",
+      "page": 5
+    }
+  },
+  "rosterTitle": "市議会会派の紹介（令和7年5月20日現在・議決前 2026-03-04 の国立国会図書館 WARP の保存）",
+  "resultTitle": "宍粟市議会だより Vol.83（令和8年3月 第127回議案審査）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "宍粟市議会だより Vol.83 賛否が分かれた議案（令和8年3月 第127回議案審査）",
+    "sourceFile": "83shigikaidayori.pdf",
+    "columns": [
+      {
+        "label": "内海昌",
+        "faction": "会派に属さない議員",
+        "member": "内海昌",
+        "stance": "賛成"
+      },
+      {
+        "label": "片山尚徳",
+        "faction": "会派に属さない議員",
+        "member": "片山尚徳",
+        "stance": "反対"
+      },
+      {
+        "label": "新庄優子",
+        "faction": "会派に属さない議員",
+        "member": "新庄優子",
+        "stance": "反対"
+      },
+      {
+        "label": "野口裕紀子",
+        "faction": "会派に属さない議員",
+        "member": "野口裕紀子",
+        "stance": "賛成"
+      },
+      {
+        "label": "船元良子",
+        "faction": "会派に属さない議員",
+        "member": "船元良子",
+        "stance": "賛成"
+      },
+      {
+        "label": "緒方加奈",
+        "faction": "会派に属さない議員",
+        "member": "緒方加奈",
+        "stance": "賛成"
+      },
+      {
+        "label": "小林俊子",
+        "faction": "会派に属さない議員",
+        "member": "小林俊子",
+        "stance": "賛成"
+      },
+      {
+        "label": "廣重希美",
+        "faction": "しそう結の会",
+        "member": "廣重希美",
+        "stance": "賛成"
+      },
+      {
+        "label": "横山泰幸",
+        "faction": "しそう結の会",
+        "member": "横山泰幸",
+        "stance": "賛成"
+      },
+      {
+        "label": "神吉正男",
+        "faction": "しそう結の会",
+        "member": "神吉正男",
+        "stance": "賛成"
+      },
+      {
+        "label": "八木雄治",
+        "faction": "公明市民の会",
+        "member": "八木雄治",
+        "stance": "賛成"
+      },
+      {
+        "label": "田村純司",
+        "faction": "公明市民の会",
+        "member": "田村純司",
+        "stance": "賛成"
+      },
+      {
+        "label": "垣口真也",
+        "faction": "しそう結の会",
+        "member": "垣口真也",
+        "stance": "賛成"
+      },
+      {
+        "label": "幸福定利",
+        "faction": "しそう結の会",
+        "member": "幸福定利",
+        "stance": "賛成"
+      },
+      {
+        "label": "大久保陽一",
+        "faction": "しそう結の会",
+        "member": "大久保陽一",
+        "stance": "賛成"
+      },
+      {
+        "label": "浅田雅昭",
+        "faction": "しそう結の会",
+        "member": "浅田雅昭",
+        "stance": "議長"
+      }
+    ]
+  }
+}

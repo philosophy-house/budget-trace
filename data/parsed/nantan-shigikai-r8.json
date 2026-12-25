@@ -1,0 +1,114 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nantan-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:40:32.088Z",
+  "fiscalYear": "R8",
+  "body": "南丹市議会",
+  "seats": 20,
+  "asOf": "2026-01-23",
+  "teisu": 20,
+  "factions": [
+    {
+      "name": "つなぐ",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "谷尻宣雄",
+        "谷尻昌史",
+        "山下秋則",
+        "吉田尋子",
+        "小中昭"
+      ],
+      "locator": {
+        "file": "1021723_1_501_32.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "新誠会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "仲村学",
+        "樋口浩之",
+        "堤博明",
+        "西村好高",
+        "前田義明"
+      ],
+      "locator": {
+        "file": "1021723_1_501_32.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "活緑クラブ",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "八木信樹",
+        "下間康広",
+        "村山好明",
+        "若井睦巳"
+      ],
+      "locator": {
+        "file": "1021723_1_501_32.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "日本共産党議員団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "小林毅",
+        "河野啓介"
+      ],
+      "locator": {
+        "file": "1021723_1_501_32.pdf",
+        "page": 5
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "平田聖治",
+        "木戸徳吉"
+      ],
+      "locator": {
+        "file": "1021723_1_501_32.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "会派に所属しない議員",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "木村裕",
+        "塩貝孝之"
+      ],
+      "locator": {
+        "file": "1021723_1_501_32.pdf",
+        "page": 10
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案 第1号",
+    "billName": "令和8年度南丹市一般会計予算",
+    "sessionLabel": "令和８年第１回南丹市議会３月定例会",
+    "decidedDate": "2026-02-18",
+    "decidedDateLabel": "令和8年2月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "1021309_1_501_109.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "南丹市議会だより「かけはし」80号（2026.1.23）と会派ごとの名簿のページ（議決前 2026-02-08 の国立国会図書館 WARP の捕捉）",
+  "resultTitle": "令和８年第１回南丹市議会３月定例会会議結果"
+}

@@ -1,0 +1,43 @@
+{
+  "sourceId": "aioi-shigikai-r8",
+  "files": [
+    {
+      "filename": "meibo-kaihabetu.html",
+      "sha256": "8e6e648873638447139a8bda3373c20aeeaa5327ce481c160063a4c0d6e60266",
+      "bytes": 43254,
+      "fetchedAt": "2026-12-25T08:39:48.370Z",
+      "fetchedFrom": "https://web.archive.org/web/20250815184051id_/https://www.city.aioi.lg.jp/site/gikai/meibo-kaihabetu.html"
+    },
+    {
+      "filename": "giketukekka-r8-1.html",
+      "sha256": "0fac69070e4bd778b66522feb2efc799ef81e94606595551bebc2645df6a5f42",
+      "bytes": 63726,
+      "fetchedAt": "2026-12-25T08:39:48.433Z",
+      "fetchedFrom": "https://www.city.aioi.lg.jp/site/gikai/giketukekka-r8-1.html"
+    },
+    {
+      "filename": "GetText3_R080326A_0.html",
+      "sha256": "31914665dc3fd7d37746af249210292bfaaaa5ee32db83fbb75f837f5b65b267",
+      "bytes": 9731,
+      "fetchedAt": "2026-12-25T08:39:48.532Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/aioi-s/cgi-bin3/GetText3.exe?y9yi0yaqx4yobcyzfy/R080326A/0/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "24916.pdf",
+      "sha256": "1393756c48cba5b6ec441cd3c1c8b84734fe1c823a7259fe0c84f3d57c5336ae",
+      "bytes": 109129,
+      "fetchedAt": "2026-12-25T08:39:48.599Z",
+      "fetchedFrom": "https://www.city.aioi.lg.jp/uploaded/attachment/24916.pdf"
+    },
+    {
+      "filename": "page-sikumi.html",
+      "sha256": "2d1025d7ab36e12315247a1d50b84e8ed9547717600678efb96b4eff716eb150",
+      "bytes": 43116,
+      "fetchedAt": "2026-12-25T08:39:48.693Z",
+      "fetchedFrom": "https://www.city.aioi.lg.jp/site/gikai/page-sikumi.html"
+    }
+  ]
+}
