@@ -50497,24 +50497,6 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は養父市に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
     "target": "page"
   },
-  "/sources/arida-shigikai-r8/gikaidayori91.pdf": {
-    "mode": "origin",
-    "href": "https://www.city.arida.lg.jp/shigikai/1001787.html",
-    "license": "当ホームページに掲載されている文章や画像等の各ファイル及びその内容に関する諸権利は、原則として有田市またはコンテンツ提供者に帰属し、国際条約・法律等によって保護されています。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。",
-    "target": "page"
-  },
-  "/sources/arida-shigikai-r8/gikaidayori93.pdf": {
-    "mode": "origin",
-    "href": "https://www.city.arida.lg.jp/shigikai/1001787.html",
-    "license": "当ホームページに掲載されている文章や画像等の各ファイル及びその内容に関する諸権利は、原則として有田市またはコンテンツ提供者に帰属し、国際条約・法律等によって保護されています。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。",
-    "target": "page"
-  },
-  "/sources/arida-shigikai-r8/4_r08_02_giansingi.pdf": {
-    "mode": "origin",
-    "href": "https://www.city.arida.lg.jp/shigikai/1001787.html",
-    "license": "当ホームページに掲載されている文章や画像等の各ファイル及びその内容に関する諸権利は、原則として有田市またはコンテンツ提供者に帰属し、国際条約・法律等によって保護されています。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。",
-    "target": "page"
-  },
   "/sources/shingu-wakayama-shigikai-r8/no63.pdf": {
     "mode": "origin",
     "href": "https://www.city.shingu.lg.jp/div/gikai-1/pdf/gikaidayori/no63.pdf",
@@ -50566,18 +50548,6 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   "/sources/gotsu-shigikai-r8/20760.pdf": {
     "mode": "origin",
     "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/20760.pdf",
-    "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
-    "target": "file"
-  },
-  "/sources/gotsu-shigikai-r8/20991.pdf": {
-    "mode": "origin",
-    "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/20991.pdf",
-    "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
-    "target": "file"
-  },
-  "/sources/gotsu-shigikai-r8/19432.pdf": {
-    "mode": "origin",
-    "href": "https://www.city.gotsu.lg.jp/uploaded/attachment/19432.pdf",
     "license": "江津市公式ホームページに掲載されている記事、写真、イラストなど文字・画像等のコンテンツの著作権は、江津市またはコンテンツ提供者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で使用・転載等をすることはできません。",
     "target": "file"
   },
@@ -52481,6 +52451,114 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "mode": "origin",
     "href": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/seimukatudouR7.pdf",
     "license": "Copyright (c)2023 Aikawa town. All Rights Reserved.／愛川町議会ウェブサイト「情報公開に関する注意事項（著作権等）」（kouhou/17213.html）: 「私的使用のための複製」や「引用」など、著作権法で認められている場合を除き、無断での複製・転載・転用はできません。",
+    "target": "file"
+  },
+  "/sources/yuki-shigikai-r8/page000030.html": {
+    "mode": "origin",
+    "href": "https://www.city.yuki.lg.jp/assembly/giinmeibo/page000030.html",
+    "license": "© YUKI CITY.（結城市公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは市サイトに存在しない（サイトマップ・サイト内検索で該当なし。2026-11-12 確認）。",
+    "target": "page"
+  },
+  "/sources/yuki-shigikai-r8/1778116673_doc_154_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yuki.lg.jp/data/doc/1778116673_doc_154_0.pdf",
+    "license": "© YUKI CITY.（結城市公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは市サイトに存在しない（サイトマップ・サイト内検索で該当なし。2026-11-12 確認）。",
+    "target": "file"
+  },
+  "/sources/yuki-shigikai-r8/1773907190_doc_154_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yuki.lg.jp/data/doc/1773907190_doc_154_0.pdf",
+    "license": "© YUKI CITY.（結城市公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは市サイトに存在しない（サイトマップ・サイト内検索で該当なし。2026-11-12 確認）。",
+    "target": "file"
+  },
+  "/sources/yuki-shigikai-r8/page000122.html": {
+    "mode": "origin",
+    "href": "https://www.city.yuki.lg.jp/assembly/gaiyou/page000122.html",
+    "license": "© YUKI CITY.（結城市公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは市サイトに存在しない（サイトマップ・サイト内検索で該当なし。2026-11-12 確認）。",
+    "target": "page"
+  },
+  "/sources/yuki-shigikai-r8/page000119.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20260518100427id_/https://www.city.yuki.lg.jp/assembly/teireikai-rinjikai/page000119.html",
+    "license": "© YUKI CITY.（結城市公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは市サイトに存在しない（サイトマップ・サイト内検索で該当なし。2026-11-12 確認）。",
+    "target": "page"
+  },
+  "/sources/yuki-shigikai-r8/www.city.yuki.lg.jp__page000030.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260417/20260407144119id_/https://www.city.yuki.lg.jp/assembly/giinmeibo/page000030.html",
+    "license": "© YUKI CITY.（結城市公式ホームページ フッター）。著作権・利用条件・リンクに関する規約のページは市サイトに存在しない（サイトマップ・サイト内検索で該当なし。2026-11-12 確認）。",
+    "target": "page"
+  },
+  "/sources/sosa-shigikai-r8/1772772587_doc_203_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sosa.lg.jp/data/doc/1772772587_doc_203_0.pdf",
+    "license": "匝瑳市公式ホームページの各ページに掲載の写真、動画及び記事（文章）の無断転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/sosa-shigikai-r8/page006902.html": {
+    "mode": "origin",
+    "href": "https://www.city.sosa.lg.jp/page/page006902.html",
+    "license": "匝瑳市公式ホームページの各ページに掲載の写真、動画及び記事（文章）の無断転載を禁止します。",
+    "target": "page"
+  },
+  "/sources/myoko-shigikai-r8/会派別名簿（令和7年7月31日現在）.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.myoko.niigata.jp/docs/77924.html",
+    "license": "妙高市ホームページ（以下「当ホームページ」といいます。）で提供するすべてのコンテンツ（情報・文章・画像など)について、権利者の許可なく複製・転用・販売といった二次利用をすることをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/myoko-shigikai-r8/080401kaiha.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.myoko.niigata.jp/docs/77924.html",
+    "license": "妙高市ホームページ（以下「当ホームページ」といいます。）で提供するすべてのコンテンツ（情報・文章・画像など)について、権利者の許可なく複製・転用・販売といった二次利用をすることをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/myoko-shigikai-r8/令和８年第２回(３月)妙高市議会定例会における審議結果.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.myoko.niigata.jp/docs/77924.html",
+    "license": "妙高市ホームページ（以下「当ホームページ」といいます。）で提供するすべてのコンテンツ（情報・文章・画像など)について、権利者の許可なく複製・転用・販売といった二次利用をすることをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/myoko-shigikai-r8/652.html": {
+    "mode": "origin",
+    "href": "https://www.city.myoko.niigata.jp/docs/77924.html",
+    "license": "妙高市ホームページ（以下「当ホームページ」といいます。）で提供するすべてのコンテンツ（情報・文章・画像など)について、権利者の許可なく複製・転用・販売といった二次利用をすることをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamo-shigikai-r8/加茂市議会だよりNo.232.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamo.niigata.jp/fs/2/0/4/1/0/9/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.232.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、加茂市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/kamo-shigikai-r8/giketu.R8.3.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamo.niigata.jp/fs/2/0/6/6/4/7/_/giketu.R8.3.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、加茂市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/kamo-shigikai-r8/加茂市議会だよりNo.233.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamo.niigata.jp/fs/2/0/9/8/9/4/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.233.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、加茂市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/kamo-shigikai-r8/加茂市議会だよりNo.234.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamo.niigata.jp/fs/2/1/6/1/4/2/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.234.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、加茂市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/kamo-shigikai-r8/hatuann.R8.6-4.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamo.niigata.jp/fs/2/1/4/1/4/3/_/hatuann.R8.6-4.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、加茂市の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/kamo-shigikai-r8/令和8年加茂市議会1月臨時会会議録.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kamo.niigata.jp/fs/2/0/6/5/9/4/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A1%E6%9C%88%E8%87%A8%E6%99%82%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf",
+    "license": "これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、加茂市の許可なく無断で複製・転用することはできません。",
     "target": "file"
   },
   "/sources/tamura-yosan-gaiyou-r8/R8当初予算_市HP用 (1).pdf": {
