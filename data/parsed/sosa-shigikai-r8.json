@@ -1,0 +1,141 @@
+{
+  "docType": "council-composition",
+  "sourceId": "sosa-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:12:30.057Z",
+  "fiscalYear": "R8",
+  "body": "匝瑳市議会",
+  "seats": 16,
+  "asOf": "2026-02-27",
+  "factions": [
+    {
+      "name": "日本共産党匝瑳市議会議員団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "田村明美",
+        "椎名勝英"
+      ],
+      "locator": {
+        "file": "1772772587_doc_203_0.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "匝友クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "石田勝一",
+        "石田加代"
+      ],
+      "locator": {
+        "file": "1772772587_doc_203_0.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "武田光由"
+      ],
+      "locator": {
+        "file": "1772772587_doc_203_0.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "二十一世紀の会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "佐藤悟"
+      ],
+      "locator": {
+        "file": "1772772587_doc_203_0.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "市民クラブ",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "林明敏"
+      ],
+      "locator": {
+        "file": "1772772587_doc_203_0.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "匝る風",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "伊東一成",
+        "近藤魁人",
+        "増田清巳"
+      ],
+      "locator": {
+        "file": "1772772587_doc_203_0.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "Think globally, Act locally!",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "内山隼人"
+      ],
+      "locator": {
+        "file": "1772772587_doc_203_0.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "創匝の会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "平山政利"
+      ],
+      "locator": {
+        "file": "1772772587_doc_203_0.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "届出なし",
+      "seats": 4,
+      "isIndependent": true,
+      "members": [
+        "都祭広一",
+        "石橋春雄",
+        "行木光一",
+        "山﨑等"
+      ],
+      "locator": {
+        "file": "1772772587_doc_203_0.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第2号",
+    "billName": "令和8年度匝瑳市一般会計予算について",
+    "sessionLabel": "令和8年3月定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "page006902.html"
+    }
+  },
+  "rosterTitle": "会派一覧（令和8年2月27日現在）",
+  "resultTitle": "令和8年3月定例会の結果"
+}

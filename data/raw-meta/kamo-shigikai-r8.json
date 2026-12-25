@@ -1,0 +1,40 @@
+{
+  "sourceId": "kamo-shigikai-r8",
+  "files": [
+    {
+      "filename": "加茂市議会だよりNo.232.pdf",
+      "sha256": "18f03adbdd3769063c12588bcd91b5f3aa6969b246763ce6b3b3749ea5f4eed3",
+      "bytes": 1736166,
+      "fetchedAt": "2026-12-25T08:15:43.118Z",
+      "fetchedFrom": "https://www.city.kamo.niigata.jp/fs/2/0/4/1/0/9/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.232.pdf"
+    },
+    {
+      "filename": "giketu.R8.3.pdf",
+      "sha256": "77732254f0d114623fd4c11abc4340a23d65c8b3512f12d4ef24d5ae244827d2",
+      "bytes": 145167,
+      "fetchedAt": "2026-12-25T08:15:43.860Z",
+      "fetchedFrom": "https://www.city.kamo.niigata.jp/fs/2/0/6/6/4/7/_/giketu.R8.3.pdf"
+    },
+    {
+      "filename": "令和8年加茂市議会3月定例会会議録.pdf",
+      "sha256": "5cb0d1205282719d594b4e0888dd92ce212cb0073936e85ad1192c002cf17f88",
+      "bytes": 1400395,
+      "fetchedAt": "2026-12-25T08:15:44.367Z",
+      "fetchedFrom": "https://www.city.kamo.niigata.jp/fs/2/1/2/4/9/9/_/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2.pdf"
+    },
+    {
+      "filename": "加茂市議会だよりNo.234.pdf",
+      "sha256": "376ebef02d392311f30fdb574d0a3441695994981c7541c6fe33b4b20adcc462",
+      "bytes": 3701666,
+      "fetchedAt": "2026-12-25T08:15:45.194Z",
+      "fetchedFrom": "https://www.city.kamo.niigata.jp/fs/2/1/6/1/4/2/_/%E5%8A%A0%E8%8C%82%E5%B8%82%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8ANo.234.pdf"
+    },
+    {
+      "filename": "hatuann.R8.6-4.pdf",
+      "sha256": "f134052845e6f82fb24082e053c5109ce4e50ed3cdc7aa0d2cb015a5d6d7044a",
+      "bytes": 80271,
+      "fetchedAt": "2026-12-25T08:15:45.879Z",
+      "fetchedFrom": "https://www.city.kamo.niigata.jp/fs/2/1/4/1/4/3/_/hatuann.R8.6-4.pdf"
+    }
+  ]
+}
