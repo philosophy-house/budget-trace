@@ -1,0 +1,26 @@
+{
+  "sourceId": "tamura-shigikai-r8",
+  "files": [
+    {
+      "filename": "令和７年度政務活動費収支報告一覧.pdf",
+      "sha256": "38e49426db1e740d917af0ba212d636febb77c208abd207bf2dd02f1db5d15e4",
+      "bytes": 104087,
+      "fetchedAt": "2026-12-25T08:11:49.066Z",
+      "fetchedFrom": "https://www.city.tamura.lg.jp/soshiki/27/assets/%E4%BB%A4%E5%92%8C%EF%BC%97%E5%B9%B4%E5%BA%A6%E6%94%BF%E5%8B%99%E6%B4%BB%E5%8B%95%E8%B2%BB%E5%8F%8E%E6%94%AF%E5%A0%B1%E5%91%8A%E4%B8%80%E8%A6%A7.pdf"
+    },
+    {
+      "filename": "審議結果260310.pdf",
+      "sha256": "26ee72e5a8322aaf600318d6cfaa51b1706d245b292ad1f9a8182f5771237999",
+      "bytes": 145801,
+      "fetchedAt": "2026-12-25T08:11:49.778Z",
+      "fetchedFrom": "https://www.city.tamura.lg.jp/soshiki/27/assets/%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C260310.pdf"
+    },
+    {
+      "filename": "gikai-gaiyou.html",
+      "sha256": "33f6316daec1177924ef8cacd9b4c330747b1a7526544c97178a2bf034d25c86",
+      "bytes": 26947,
+      "fetchedAt": "2026-12-25T08:11:50.377Z",
+      "fetchedFrom": "https://www.city.tamura.lg.jp/site/gikai/gikai-gaiyou.html"
+    }
+  ]
+}

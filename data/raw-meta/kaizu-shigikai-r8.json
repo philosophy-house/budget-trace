@@ -1,0 +1,68 @@
+{
+  "sourceId": "kaizu-shigikai-r8",
+  "files": [
+    {
+      "filename": "kaiha_list_R7.5.13__warp20251107.pdf",
+      "sha256": "ddb37a2aaf9a41c555694a84636f8fd45e9a2533f350c3157dbea072b2235ecb",
+      "bytes": 77608,
+      "fetchedAt": "2026-12-25T08:17:28.209Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20251108/20251107162931id_/https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/707/kaiha_list(R7.5.13).pdf"
+    },
+    {
+      "filename": "0000000707_warp20251107.html",
+      "sha256": "76dfb53e18ff199b89d1489f6e246d852fefc40338a1500df44b0008023f0250",
+      "bytes": 28806,
+      "fetchedAt": "2026-12-25T08:17:28.283Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20251108/20251107131007id_/https://www.city.kaizu.lg.jp/shisei/0000000707.html"
+    },
+    {
+      "filename": "0000000707_warp20260510.html",
+      "sha256": "76dfb53e18ff199b89d1489f6e246d852fefc40338a1500df44b0008023f0250",
+      "bytes": 28806,
+      "fetchedAt": "2026-12-25T08:17:28.367Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260513/20260510055352id_/https://www.city.kaizu.lg.jp/shisei/0000000707.html"
+    },
+    {
+      "filename": "gikaidayori83.pdf",
+      "sha256": "105301d8575c2f9dd1969c9ff268bc4f14432f9b72141281b93b9988016d9a55",
+      "bytes": 3201293,
+      "fetchedAt": "2026-12-25T08:17:28.461Z",
+      "fetchedFrom": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori83.pdf"
+    },
+    {
+      "filename": "0704gikai_shikumi.pdf",
+      "sha256": "bf5ea8da04b4ab3a7a255ae791e68702251676c89995fd8279594bdbc5a8639d",
+      "bytes": 642405,
+      "fetchedAt": "2026-12-25T08:17:28.833Z",
+      "fetchedFrom": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/673/0704gikai_shikumi.pdf"
+    },
+    {
+      "filename": "0000000673.html",
+      "sha256": "20727c80f7d1180804840b8d8dad5d756cf7adb856046977a9edf00a62dd1d2e",
+      "bytes": 32126,
+      "fetchedAt": "2026-12-25T08:17:29.058Z",
+      "fetchedFrom": "https://www.city.kaizu.lg.jp/shisei/0000000673.html"
+    },
+    {
+      "filename": "R8.3-5.pdf",
+      "sha256": "85f52528db66cc810f0b887d6203a070b4f731c9318f4b8b6a28faa3774e78ae",
+      "bytes": 413156,
+      "fetchedAt": "2026-12-25T08:17:29.193Z",
+      "fetchedFrom": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4544/R8.3-5.pdf"
+    },
+    {
+      "filename": "shingikekka080323.pdf",
+      "sha256": "e022498fbe902e5c737e6880831300f83ccb6b5219c77c2dbcfe27e79a024559",
+      "bytes": 159529,
+      "fetchedAt": "2026-12-25T08:17:29.286Z",
+      "fetchedFrom": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka080323.pdf"
+    },
+    {
+      "filename": "kaihameiboichiran.R8.5.15.pdf",
+      "sha256": "5320dd69256538cb26160708a59b008107cf333495853a3da5fcd5010518276e",
+      "bytes": 60299,
+      "fetchedAt": "2026-12-25T08:17:29.373Z",
+      "fetchedFrom": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/707/kaihameiboichiran.R8.5.15.pdf"
+    }
+  ]
+}

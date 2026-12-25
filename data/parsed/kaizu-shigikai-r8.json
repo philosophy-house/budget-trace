@@ -1,0 +1,120 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kaizu-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:37.225Z",
+  "fiscalYear": "R8",
+  "body": "海津市議会",
+  "seats": 15,
+  "asOf": "2025-05-13",
+  "teisu": 15,
+  "factions": [
+    {
+      "name": "政和会・清流くらぶ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "橋本武夫",
+        "服部寿",
+        "水谷武博"
+      ],
+      "locator": {
+        "file": "kaiha_list_R7.5.13__warp20251107.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "海津市議会公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "浅井まゆみ"
+      ],
+      "locator": {
+        "file": "kaiha_list_R7.5.13__warp20251107.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "幸福実現党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "伊藤久恵"
+      ],
+      "locator": {
+        "file": "kaiha_list_R7.5.13__warp20251107.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "松岡唯史"
+      ],
+      "locator": {
+        "file": "kaiha_list_R7.5.13__warp20251107.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "民ノ風",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "六鹿正規"
+      ],
+      "locator": {
+        "file": "kaiha_list_R7.5.13__warp20251107.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "会派に属さない議員",
+      "seats": 7,
+      "isIndependent": true,
+      "members": [
+        "川瀬厚美",
+        "小粥努",
+        "北村富男",
+        "片野治樹",
+        "古川理沙",
+        "寺村典久",
+        "近澤美佳子"
+      ],
+      "locator": {
+        "file": "kaiha_list_R7.5.13__warp20251107.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "会派に属さない議員（里雄淳意）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "里雄淳意"
+      ],
+      "locator": {
+        "file": "kaiha_list_R7.5.13__warp20251107.pdf",
+        "page": 2
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第 ７号",
+    "billName": "令和８年度海津市一般会計予算",
+    "sessionLabel": "令和8年 第1回定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決（賛成多数）",
+    "locator": {
+      "file": "shingikekka080323.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "海津市議会会派一覧表（R7.5.13）— 国立国会図書館 WARP の 2025-11-07 の収集",
+  "resultTitle": "令和8年 第1回定例会（2月25日～3月23日）審議結果"
+}

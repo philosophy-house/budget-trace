@@ -408,6 +408,46 @@ interface Options {
    */
   leadingLabeledTotal?: boolean;
   /**
+   * **先頭の合計1行を歳入・歳出で共用する**様式（2026-12-25・中之条町 #539）。表の先頭に「予算総額」が1行だけあり、
+   * 歳入の款1〜22 と歳出の款1〜13 がその下に見出しも小計も無く続く（側ごとの合計行が無い）:
+   * ```
+   * 予  算  総  額   10,933,000  10,945,000 …
+   *     1町        税    2,098,039 …   ← 歳入の款1
+   *    …
+   *    22 町       債      454,400 …
+   *     1議   会   費      113,171 …   ← 歳出の款1（款番号1の再出現が側の境目）
+   * ```
+   * 合計行より上を捨て、款番号1の行で2区画に割って、その側の区画の後ろへ合計行を置いて通常の経路で読む。
+   * ⚠ 合計ラベルの行が1本・款番号1の行がその下にちょうど2本でないと throw する。両側の Σ が同じ合計と照合される。
+   */
+  sharedLeadingTotal?: boolean;
+  /**
+   * **カンマの後ろに空白が入って割れた金額を戻す**（2026-12-25・刈羽村・矢祭町 R5 #565）: `2, 919, 394` → `2,919,394`。
+   * 金額のトークンがカンマで終わることは無いので、「数字・カンマ・空白1つ・ちょうど3桁の数字」だけを連結する。
+   * ⚠ 空白は1つだけ（列の区切りは2つ以上）。既存の `totalRowJoinSpacedDigits` は合計行だけに効く別の型（字間の空白）。
+   */
+  joinCommaSpacedAmounts?: boolean;
+  /**
+   * **2桁の款番号が「十の位だけの行」と「一の位＋款名の行」に割れる**様式（2026-12-25・下川町 #591）。番号の2字が重なって
+   * 印字され、`-layout` が `1` / `0公   債   費  626,108 …` の2行に分ける。放置すると `0公債費` は款番号にならず落ち、`1給与費` が款1 になる。
+   * 数字1字だけの行の**直後の行**が「数字1字＋日本語」で始まるときだけ連結する。
+   * ⚠ 連結が1件も無ければ throw する（版面が変わったら指定を外す）。
+   */
+  joinSplitKanNo?: { revenue?: boolean; expenditure?: boolean };
+  /**
+   * **`kanIndentMax` の様式で、款の金額だけが深く字下げされた次の行に来る**（2026-12-25・大江町（山形）#553）:
+   * ```
+   * ５ 株式等譲渡所得割                                    ← 款番号＋上段（金額なし・浅い字下げ）
+   *                                  1        1       0   ← 金額だけの行（深い字下げ。項と同じ帯なので捨てられていた）
+   *   交   付  金                                          ← 下段（浅い字下げ）
+   * ```
+   * 金額の無い**款の行の直後の行**が日本語を含まない金額だけの行なら、款の行の末尾へ畳む（項の折返しは直前が款の行でないので当たらない）。
+   * 下段は `kanNameContinues` で待つ。側ごとに指定。⚠ 当たる行が無ければ throw する。
+   * 款番号の無い廃止款（大江町 R2 `自 動 車 取 得 税` / `0  7,000  △ 7,000  皆減` / `交 付 金`）は、`abolishedKanNames` に書いた款名に限り、
+   * 3行をつなぐと宣言した款名ちょうどになるときだけ1行に畳む。
+   */
+  kanAmountsOnNextLine?: { revenue?: boolean; expenditure?: boolean };
+  /**
    * **前年度セルが完全な空欄の款**（側ごとに款番号で明示・2026-07-27・富山県 R8）。
    *
    * 富山の歳入款2「利子割清算金」は R8 新設で、前年度セルに **`－` すら印字されず**「皆増」の語も無い:
@@ -428,6 +468,13 @@ interface Options {
    *   評価されないので、**併用は throw で禁止**している（黙って no-op にしない）。
    */
   prevBlankAsZero?: { revenue?: number[]; expenditure?: number[] };
+  /**
+   * **当年度セルが完全な空欄で、比較の金額列も無い款**（側ごとに款番号で明示・2026-12-25・三川町 R8 #554）。`prevBlankAsZero` の鏡像:
+   *   `8 自動車取得税交付金  [空欄]  1  0.0  △100.0`
+   * 整数が前年度の1個しか無く、どの分岐にも入らずに行ごと落ちていた（前年度 Σ −1 は warning 止まり）。当年度 0 を補う。
+   * ⚠ その款の整数がちょうど1個でなければ throw する（発行元が当年度を埋めたら指定が要らなくなる）。既定の列順の様式専用。
+   */
+  curBlankAsZero?: { revenue?: number[]; expenditure?: number[] };
   /**
    * **款行に項番号と項名が同居する様式**（2026-07-27・佐賀県）。`kanIndentMax` とセットで使う。
    *
@@ -524,6 +571,7 @@ interface Options {
    *   `自 動 車 取 得 税 交 付 金 依存財源      0    19,192    △ 19,192    △ 100.0`
    * AMOUNT_RE は空白を挟んだ負号を落とすので「当年度 0・比較 △前年度額」の算術（zeroCurAbolished）に当たらず、行ごと落ちていた
    * （前年度 Σ −19,192 は warning 止まり）。ここに書いた款名（空白を詰めた前方一致）の行だけ、離れた負号を字面で確かめて廃止款として読む。
+   * 負号を**ハイフン**で書く様式（2026-12-25・飯島町 R2 `自動車取得税交付金 0 9,000 -9,000`・#540）も、宣言した款名に限って同じ扱いにする。
    * ⚠ 一般化しない — 内数の行（`うち臨時財政対策債 0 262,000 △ 262,000`）や性質別の行も同じ字面になり、許すと11ソースで偽の廃止款が湧いた（実測）。
    */
   abolishedKanNames?: { revenue?: string[]; expenditure?: string[] };
@@ -1053,6 +1101,49 @@ function foldKanAmountBlockRows(text: string, where: string): string {
   return lines.join("\n");
 }
 
+/** Options.joinSplitKanNo の本体。 */
+function joinSplitKanNoLines(text: string, where: string): string {
+  const lines = text.split("\n");
+  let joined = 0;
+  for (let i = 0; i + 1 < lines.length; i++) {
+    const tens = toHalfDigits(lines[i]!).match(/^\s*([1-9])\s*$/);
+    if (!tens || !/^\s*[0-9０-９][\s　]*[぀-ヿ㐀-鿿々]/.test(lines[i + 1]!)) continue;
+    lines[i + 1] = lines[i + 1]!.replace(/^(\s*)/, `$1${tens[1]}`);
+    lines[i] = "";
+    joined++;
+  }
+  if (joined === 0) throw new Error(`${where}: joinSplitKanNo — 割れた款番号の行がありません（指定を外してください）`);
+  return lines.join("\n");
+}
+
+/** Options.kanAmountsOnNextLine の本体。 */
+function foldKanAmountsOnNextLine(text: string, indentMax: number | undefined, abolished: string[], where: string): string {
+  if (indentMax == null) throw new Error(`${where}: kanAmountsOnNextLine は kanIndentMax とセットで指定してください`);
+  const lines = text.split("\n");
+  let folded = 0;
+  for (let i = 0; i + 1 < lines.length; i++) {
+    const kan = toHalfDigits(lines[i]!);
+    // 款番号の無い廃止款（上段・金額・下段の3行で、つなぐと宣言した款名になる）
+    const joined = `${kan}${lines[i + 2] ?? ""}`.replace(/[\s　]/g, "");
+    if (kan.length - kan.trimStart().length <= indentMax && abolished.includes(joined) && /^[\s　]*0\s+[\d,]+\s.*皆減/.test(lines[i + 1]!)) {
+      lines.splice(i, 3, `  ${joined}   ${lines[i + 1]!.trim()}`);
+      folded++;
+      continue;
+    }
+    // 款の行: 浅い字下げ・款番号・日本語・その後ろに数字が無い
+    if (kan.length - kan.trimStart().length > indentMax || !/^\s*[1-9]\d?[\s　]*[぀-ヿ㐀-鿿々][^\d]*$/.test(kan)) continue;
+    const next = toHalfDigits(lines[i + 1]!);
+    const ints = (next.match(AMOUNT_RE) ?? []).filter((t) => !t.includes("."));
+    if (hasCJKChars(next) || ints.length < 2) continue;
+    lines[i] = `${lines[i]!.trimEnd()}   ${next.trim()}`;
+    // 空行にすると下段の折返し待ちが切れるので、行ごと取り除く
+    lines.splice(i + 1, 1);
+    folded++;
+  }
+  if (folded === 0) throw new Error(`${where}: kanAmountsOnNextLine — 款の次の行にある金額がありません（指定を外してください）`);
+  return lines.join("\n");
+}
+
 function parseKanPage(
   filePath: string,
   filename: string,
@@ -1174,6 +1265,15 @@ function parseKanPage(
   // — ダッシュの 0 化は「単独トークン」を見るので、折返しを戻す前後で結果は変わらないが、
   // 「原典の欠けを埋めてから読む」順のほうが以降の全処理が同じ前提で動く
   if (opts.joinWrappedAmounts) text = joinWrappedAmountLines(text, `${filename} ${pageLabel}`);
+  if (opts.joinCommaSpacedAmounts) text = text.replace(/(?<=\d), (?=\d{3}(?!\d))/g, ",");
+  if (side === "revenue" ? opts.joinSplitKanNo?.revenue : opts.joinSplitKanNo?.expenditure) {
+    text = joinSplitKanNoLines(text, `${filename} ${pageLabel}`);
+  }
+  if (side === "revenue" ? opts.kanAmountsOnNextLine?.revenue : opts.kanAmountsOnNextLine?.expenditure) {
+    text = foldKanAmountsOnNextLine(
+      text, opts.kanIndentMax, (side === "revenue" ? opts.abolishedKanNames?.revenue : opts.abolishedKanNames?.expenditure) ?? [], `${filename} ${pageLabel}`,
+    );
+  }
   // 空セルの － を 0 に（Options.dashAsZero 参照）。単独トークンだけ・款名中のハイフンには当たらない。
   // ⚠ 文字クラスはまとめて広い（U+002D ASCII / U+2010-2015 / U+2212 / U+FF0D）。1文字ずつ足すと
   //   同じ穴を何度も踏む（豊島=－ で作り、岡山で ― を、静岡で - を踏んだ）。
@@ -1334,6 +1434,20 @@ function parseKanPage(
     // 合計より上（表題・列見出し）は捨てる。帯で切った表題の断片（天龍 R4 の歳出側の `予算対比表`）が
     // 第1款の上段の折返しとして款名に混ざるため（Σ は差0 のまま `予算対比表議会費` になった）。
     text = [...all.slice(ti + 1), all[ti]!].join("\n");
+  }
+  if (opts.sharedLeadingTotal) {
+    // 先頭の合計1行を両側で共用する表（Options.sharedLeadingTotal 参照）。款番号1の再出現で側を分ける。
+    const all = text.split("\n");
+    const totals = all.flatMap((l, i) => (l.replace(/[\s　]/g, "").startsWith(totalLabel) ? [i] : []));
+    const firsts = all.flatMap((l, i) =>
+      i > (totals[0] ?? Infinity) && /^\s*0?1[\s　]*(?=[^\s　\d,.])/.test(toHalfDigits(l)) && hasCJKChars(l) ? [i] : []);
+    if (totals.length !== 1 || firsts.length !== 2) {
+      throw new Error(
+        `${filename} ${pageLabel}: sharedLeadingTotal 指定だが「${totalLabel}」行（${totals.length}件）とその下の款番号1の行（${firsts.length}件）を特定できません`,
+      );
+    }
+    const block = side === "revenue" ? all.slice(firsts[0]!, firsts[1]!) : all.slice(firsts[1]!);
+    text = [...block, all[totals[0]!]!].join("\n");
   }
   const locator = { file: filename, page };
 
@@ -1855,6 +1969,16 @@ function parseKanPage(
       /(?<!ほぼ)皆[増減]/.test(compact)
     )
       ints = [ints[0]!, ints[0]!];
+    // 当年度セルが空欄で比較の金額列も無い款（Options.curBlankAsZero 参照・三川町 R8）
+    const curBlanks = (side === "revenue" ? opts.curBlankAsZero?.revenue : opts.curBlankAsZero?.expenditure) ?? [];
+    if (lead && curBlanks.includes(Number(lead[1]))) {
+      if (ints.length !== 1) {
+        throw new Error(
+          `${filename} ${pageLabel}: curBlankAsZero に款${lead[1]} を指定していますが、整数が ${ints.length} 個あります（1個のはず）: ${raw.trim()}`,
+        );
+      }
+      ints = ["0", ints[0]!];
+    }
     // 款名の三点リーダを落とす（2026-07-16）。堺 R2 は折返しの上段末尾に `…` が入る
     // （`ゴ ル フ 場 利 用 税…` / `国有提供施設等所在…` / `交 通 安 全 対 策…`）が、
     // **同じ款・同じ折返しの R3 には無い**ので款名の一部ではなく R2 の組版の体裁記号。
@@ -1930,7 +2054,7 @@ function parseKanPage(
       //   一般に許すと `うち臨時財政対策債 0 262,000 △ 262,000` のような内数の行や性質別の行まで廃止款として湧く（11ソースで実測）。
       (/^[△▲]/.test(ints[2]!) ||
         (abolishedNames.some((n) => namePart.replace(/[\s　]/g, "").startsWith(n)) &&
-          new RegExp(`[△▲][\\s　]+${ints[2]!.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\d,])`).test(rest))) &&
+          new RegExp(`(?:[△▲][\\s　]+|[-‐‑−－][\\s　]*)${ints[2]!.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\d,])`).test(rest))) &&
       ints[2]!.replace(/[△▲,]/g, "") === ints[1]!.replace(/,/g, "") &&
       ints[1]!.replace(/,/g, "") !== "0";
     // **当年度セルが空欄**の同型（2026-09-28・糸島 R8・一関 R2・第49巡）:
@@ -4122,6 +4246,9 @@ export function parseKofuYosansho(
         `amountIntIndex / prevColumnFirst とは併用できません（併用すると黙って無視されるため禁止しています）。`,
     );
   }
+  if (opts.curBlankAsZero && (opts.amountIntIndex != null || opts.prevColumnFirst)) {
+    throw new Error(`${source.id}: curBlankAsZero は amountIntIndex / prevColumnFirst とは併用できません（既定の列順の様式専用）`);
+  }
   // `totalAmountIntIndex` / `totalPrevIntIndex` は**必ず2つセット**（Options 参照）。
   // 片方だけだと静かに `amountIntIndex` 側（または既定の推測）へ落ちるので禁止する。
   // 側ごとの形（`{ revenue: 0 }`）でも**側ごと**に2つセットを要求する。
@@ -4253,6 +4380,14 @@ export function parseKofuYosansho(
                   : parseProjectPages(projFile.path, projFile.filename, opts.projectPages.from, opts.projectPages.to, opts.projectColumns, opts.projectRowBanding ?? "midpoint")
     : undefined;
 
+  // curBlankAsZero に書いた款が1つも当たらなければ止める（黙って素通りすると前年度 Σ の warning だけになる）
+  for (const [side, lines] of [["revenue", rev.lines], ["expenditure", exp.lines]] as const) {
+    for (const no of opts.curBlankAsZero?.[side] ?? []) {
+      if (!lines.some((l) => l.kanNo === no && l.amount === 0)) {
+        throw new Error(`${source.id}: curBlankAsZero に ${side} の款${no} を指定していますが、当年度が空欄の款${no} がありません`);
+      }
+    }
+  }
   return {
     docType: "budget-book",
     sourceId: source.id,

@@ -1,0 +1,311 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shobara-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:45.572Z",
+  "fiscalYear": "R8",
+  "body": "庄原市議会",
+  "seats": 19,
+  "asOf": "2026-03-23",
+  "teisu": 19,
+  "factions": [
+    {
+      "name": "市民の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "堀井慎一朗",
+        "近藤久子",
+        "福山権二"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "ＮＥＸＴ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "國利知史",
+        "五島誠",
+        "徳永泰臣"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "未来のたね",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "前田智永",
+        "吉川遂也"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "清和会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "桜田亮太",
+        "桂藤和夫"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員（松森潤平）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "松森潤平"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員（青山学）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "青山学"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員（木山義仁）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "木山義仁"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員（堀内富夫）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "堀内富夫"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員（宇山茂之）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "宇山茂之"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員（岡野茂）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "岡野茂"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員（松本みのり）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "松本みのり"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員（横路政之）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "横路政之"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員（谷口隆明）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "谷口隆明"
+      ],
+      "locator": {
+        "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+        "page": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案 50",
+    "billName": "令和８年度庄原市一般会計予算",
+    "sessionLabel": "令和８年第２回庄原市議会定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "令和８年第２回庄原市議会定例会 議決結果一覧（表頭の議員名・会派名）",
+  "resultTitle": "令和８年第２回庄原市議会定例会 議決結果一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和８年第２回庄原市議会定例会 議決結果一覧",
+    "sourceFile": "c353b7a99a5fca4839560a0ff97605c6.pdf",
+    "columns": [
+      {
+        "label": "松森潤平",
+        "faction": "会派に所属しない議員（松森潤平）",
+        "member": "松森潤平",
+        "stance": "賛成"
+      },
+      {
+        "label": "青山学",
+        "faction": "会派に所属しない議員（青山学）",
+        "member": "青山学",
+        "stance": "賛成"
+      },
+      {
+        "label": "木山義仁",
+        "faction": "会派に所属しない議員（木山義仁）",
+        "member": "木山義仁",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀内富夫",
+        "faction": "会派に所属しない議員（堀内富夫）",
+        "member": "堀内富夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "宇山茂之",
+        "faction": "会派に所属しない議員（宇山茂之）",
+        "member": "宇山茂之",
+        "stance": "賛成"
+      },
+      {
+        "label": "岡野茂",
+        "faction": "会派に所属しない議員（岡野茂）",
+        "member": "岡野茂",
+        "stance": "賛成"
+      },
+      {
+        "label": "松本みのり",
+        "faction": "会派に所属しない議員（松本みのり）",
+        "member": "松本みのり",
+        "stance": "賛成"
+      },
+      {
+        "label": "國利知史",
+        "faction": "ＮＥＸＴ",
+        "member": "國利知史",
+        "stance": "賛成"
+      },
+      {
+        "label": "五島誠",
+        "faction": "ＮＥＸＴ",
+        "member": "五島誠",
+        "stance": "賛成"
+      },
+      {
+        "label": "徳永泰臣",
+        "faction": "ＮＥＸＴ",
+        "member": "徳永泰臣",
+        "stance": "賛成"
+      },
+      {
+        "label": "前田智永",
+        "faction": "未来のたね",
+        "member": "前田智永",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉川遂也",
+        "faction": "未来のたね",
+        "member": "吉川遂也",
+        "stance": "賛成"
+      },
+      {
+        "label": "桜田亮太",
+        "faction": "清和会",
+        "member": "桜田亮太",
+        "stance": "賛成"
+      },
+      {
+        "label": "桂藤和夫",
+        "faction": "清和会",
+        "member": "桂藤和夫",
+        "stance": "議長"
+      },
+      {
+        "label": "堀井慎一朗",
+        "faction": "市民の会",
+        "member": "堀井慎一朗",
+        "stance": "賛成"
+      },
+      {
+        "label": "近藤久子",
+        "faction": "市民の会",
+        "member": "近藤久子",
+        "stance": "賛成"
+      },
+      {
+        "label": "福山権二",
+        "faction": "市民の会",
+        "member": "福山権二",
+        "stance": "賛成"
+      },
+      {
+        "label": "横路政之",
+        "faction": "会派に所属しない議員（横路政之）",
+        "member": "横路政之",
+        "stance": "賛成"
+      },
+      {
+        "label": "谷口隆明",
+        "faction": "会派に所属しない議員（谷口隆明）",
+        "member": "谷口隆明",
+        "stance": "賛成"
+      }
+    ]
+  }
+}

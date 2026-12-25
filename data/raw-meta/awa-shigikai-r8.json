@@ -1,0 +1,39 @@
+{
+  "sourceId": "awa-shigikai-r8",
+  "files": [
+    {
+      "filename": "2025120100049_wb20260219.html",
+      "sha256": "1f35278a0e83c23a45b22834c1f4c89ef995996b55f7bdb0859b08ca188dd6ac",
+      "bytes": 14693,
+      "fetchedAt": "2026-12-25T08:17:31.400Z",
+      "fetchedFrom": "https://web.archive.org/web/20260219110624id_/https://www.city.awa.lg.jp/gikai/docs/2025120100049/",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "giketsuR8_1.pdf",
+      "sha256": "35ffc63ad42a6749432fa91427a7080a9c8b0a4ec6fecd8904a3c6dc5275748b",
+      "bytes": 79102,
+      "fetchedAt": "2026-12-25T08:17:31.532Z",
+      "fetchedFrom": "https://www.city.awa.lg.jp/gikai/docs/2026022500050/file_contents/giketsuR8_1.pdf"
+    },
+    {
+      "filename": "kaigiroku080213.pdf",
+      "sha256": "2262a4880fb192ac5bf49bce0bbd948ae02b75e18ab307e2f51abda40bc00641",
+      "bytes": 455125,
+      "fetchedAt": "2026-12-25T08:17:31.632Z",
+      "fetchedFrom": "https://www.city.awa.lg.jp/gikai/docs/2026052800014/file_contents/kaigiroku080213.pdf"
+    },
+    {
+      "filename": "2025120100049_wb20260305.html",
+      "sha256": "f2a84a043e2318b343906bb9d7d91db0b5c4a2379b918fe691b11b58d76bc5f3",
+      "bytes": 14632,
+      "fetchedAt": "2026-12-25T08:17:31.751Z",
+      "fetchedFrom": "https://web.archive.org/web/20260305112446id_/https://www.city.awa.lg.jp/gikai/docs/2025120100049/",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

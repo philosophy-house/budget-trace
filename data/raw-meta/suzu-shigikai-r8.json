@@ -1,0 +1,40 @@
+{
+  "sourceId": "suzu-shigikai-r8",
+  "files": [
+    {
+      "filename": "1415_wb20260118.html",
+      "sha256": "49e0d53c130d8d254071f71aa83ed62219b661092a0fd39adc73555fe6054410",
+      "bytes": 29776,
+      "fetchedAt": "2026-12-25T08:20:39.659Z",
+      "fetchedFrom": "https://web.archive.org/web/20260118234143id_/https://www.city.suzu.lg.jp/site/gikai/1415.html"
+    },
+    {
+      "filename": "1415_warp20260509.html",
+      "sha256": "c29be8ef9138cd7cdbd6716bfcbc599bd90e7d7b3da19829ddaa100aaacb26a1",
+      "bytes": 30409,
+      "fetchedAt": "2026-12-25T08:20:40.484Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260510/20260509122413id_/https://www.city.suzu.lg.jp/site/gikai/1415.html"
+    },
+    {
+      "filename": "25021.html",
+      "sha256": "244bd92d3314174b5448583ea03627187863009137a16906437dff68725d6fa0",
+      "bytes": 27623,
+      "fetchedAt": "2026-12-25T08:20:40.639Z",
+      "fetchedFrom": "https://www.city.suzu.lg.jp/site/gikai/25021.html"
+    },
+    {
+      "filename": "1219.html",
+      "sha256": "01393e11d4d00e88deac94a54fa8ed86d6297b2eae24d780facfbccf5333193b",
+      "bytes": 27905,
+      "fetchedAt": "2026-12-25T08:20:40.771Z",
+      "fetchedFrom": "https://www.city.suzu.lg.jp/site/gikai/1219.html"
+    },
+    {
+      "filename": "10134.pdf",
+      "sha256": "5aaccbd2ed7cd8523ad73d1a2d64bb86562c98e3e1ec1c3fdf7d20262adb11e3",
+      "bytes": 157900,
+      "fetchedAt": "2026-12-25T08:20:40.842Z",
+      "fetchedFrom": "https://www.city.suzu.lg.jp/uploaded/attachment/10134.pdf"
+    }
+  ]
+}

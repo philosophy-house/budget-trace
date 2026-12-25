@@ -1,0 +1,26 @@
+{
+  "sourceId": "atami-shigikai-r8",
+  "files": [
+    {
+      "filename": "1002426_warp20260510.html",
+      "sha256": "086f18f8595422984c37da67c9a74d1e1ad16046e5f29732363dfa669b8b4ca3",
+      "bytes": 14074,
+      "fetchedAt": "2026-12-25T08:17:29.491Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260514/20260510045213id_/https://www.city.atami.lg.jp/shigikai/giin/1002426.html"
+    },
+    {
+      "filename": "R8.2kekka.pdf",
+      "sha256": "45cbd247c37c1391f2c0ece5e13cd79484d958ccaf33a04959519d3329897052",
+      "bytes": 187244,
+      "fetchedAt": "2026-12-25T08:17:29.588Z",
+      "fetchedFrom": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/018/208/R8.2kekka.pdf"
+    },
+    {
+      "filename": "1018208.html",
+      "sha256": "ae866efaa73150b1b0936e344fa66dbe0a57a95f2dc8a693bdd043fdb0cc0863",
+      "bytes": 30111,
+      "fetchedAt": "2026-12-25T08:17:29.701Z",
+      "fetchedFrom": "https://www.city.atami.lg.jp/shigikai/kaigikekka/1002465/1018208.html"
+    }
+  ]
+}

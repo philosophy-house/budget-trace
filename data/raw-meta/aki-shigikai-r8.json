@@ -1,0 +1,25 @@
+{
+  "sourceId": "aki-shigikai-r8",
+  "files": [
+    {
+      "filename": "aki_80861.pdf",
+      "sha256": "54d535b6b381384a61112864c5395a6a4fb8cfc40faba2cbe768ac85319e2082",
+      "bytes": 2889713,
+      "fetchedAt": "2026-12-25T08:17:31.813Z",
+      "fetchedFrom": "https://www.city.aki.kochi.jp/download/?t=LD&id=3483&fid=80861",
+      "transform": [
+        "ext:.pdf"
+      ]
+    },
+    {
+      "filename": "aki_70897.pdf",
+      "sha256": "0b15b967554575e7c287d94992a794568f2c79d6caaaa0f131c4ee5882dcb1ae",
+      "bytes": 2536909,
+      "fetchedAt": "2026-12-25T08:17:32.085Z",
+      "fetchedFrom": "https://www.city.aki.kochi.jp/download/?t=LD&id=3483&fid=70897",
+      "transform": [
+        "ext:.pdf"
+      ]
+    }
+  ]
+}

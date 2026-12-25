@@ -1,0 +1,98 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kami-kochi-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.8.23",
+  "parsedAt": "2026-12-25T08:17:54.596Z",
+  "fiscalYear": "R8",
+  "body": "香美市議会",
+  "seats": 16,
+  "asOf": "2026-03-17",
+  "factions": [
+    {
+      "name": "自由民主クラブ",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "有光収三",
+        "公文直樹",
+        "中平麻衣",
+        "村田珠美",
+        "山本芳男"
+      ],
+      "locator": {
+        "file": "50655.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "舟谷千幸"
+      ],
+      "locator": {
+        "file": "50655.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "西山潤",
+        "森田雄介",
+        "笹岡優",
+        "濱田百合子",
+        "山﨑龍太郎"
+      ],
+      "locator": {
+        "file": "50655.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 4,
+      "isIndependent": true,
+      "members": [
+        "西村剛治",
+        "小松孝",
+        "山崎晃子",
+        "山﨑眞幹"
+      ],
+      "locator": {
+        "file": "50655.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "無会派（利根健二）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "利根健二"
+      ],
+      "locator": {
+        "file": "50655.pdf",
+        "page": 2
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第５号",
+    "billName": "令和８年度香美市一般会計予算",
+    "sessionLabel": "令和８年香美市議会定例会３月定例会議",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "51556.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "香美市議会だより第81号（賛否が分かれた議案等に対する各議員の賛否の状況）",
+  "resultTitle": "令和8年香美市議会定例会3月定例会議 会議録（議決結果の一覧）"
+}
