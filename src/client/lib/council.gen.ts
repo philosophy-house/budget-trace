@@ -1891,6 +1891,397 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "103454": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "吉岡町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第24号",
+        "billName": "令和８年度吉岡町一般会計予算",
+        "sessionLabel": "令和8年第1回吉岡町議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 吉岡町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "吉岡町議会 議員名簿（2026年5月25日更新）",
+            "source": null
+          },
+          {
+            "kind": "議員名簿",
+            "title": "吉岡町議会 委員会別名簿（令和7年6月2日現在）",
+            "source": {
+              "title": "吉岡町議会 委員会別名簿（令和7年6月2日現在）",
+              "localUrl": "/sources/yoshioka-gunma-chogikai-r8/iinkaimeibo_r70602.pdf",
+              "originUrl": "https://www.town.yoshioka.lg.jp/gikai/meibo/pdf/iinkaimeibo_r70602.pdf",
+              "archiveUrl": "https://www.town.yoshioka.lg.jp/gikai/meibo/pdf/iinkaimeibo_r70602.pdf"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "吉岡町議会 あなたのギカイだより 第151号（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "吉岡町議会基本条例（平成27年条例第18号）",
+            "source": {
+              "title": "吉岡町議会基本条例（平成27年条例第18号）",
+              "localUrl": "/sources/yoshioka-gunma-chogikai-r8/e230RG00000798.html",
+              "originUrl": "https://www1.g-reiki.net/yoshioka/reiki_honbun/e230RG00000798.html",
+              "archiveUrl": "https://www1.g-reiki.net/yoshioka/reiki_honbun/e230RG00000798.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回吉岡町議会定例会 議案審査結果表",
+        "localUrl": "/sources/yoshioka-gunma-chogikai-r8/8_kekkahyou .pdf",
+        "originUrl": "https://www.town.yoshioka.lg.jp/gikai/kaigi/pdf/8_kekkahyou%20.pdf",
+        "archiveUrl": "https://www.town.yoshioka.lg.jp/gikai/kaigi/pdf/8_kekkahyou%20.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "104213": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "中之条町議会",
+      "seats": 15,
+      "teisu": 15,
+      "asOf": "2026-03-25",
+      "asOfLabel": "2026年3月25日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第1号",
+        "billName": "令和８年度中之条町一般会計予算",
+        "sessionLabel": "令和8年第1回定例会3月定例会議",
+        "decidedDate": "2026-03-25",
+        "decidedDateLabel": "令和8年3月25日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 中之条町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "中之条町議会議員名簿（令和7年7月9日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "議会だより なかのじょう 第215号（令和8年5月15日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "中之条町議会基本条例（平成30年条例第17号）",
+            "source": {
+              "title": "中之条町議会基本条例（平成30年条例第17号）",
+              "localUrl": "/sources/nakanojo-chogikai-r8/H430901010017_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/nakanojo/d1w_reiki/H430901010017/H430901010017_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/nakanojo/d1w_reiki/H430901010017/H430901010017_j.html"
+            }
+          },
+          {
+            "kind": "会議録",
+            "title": "令和8年3月定例会議 会議録",
+            "source": {
+              "title": "令和8年3月定例会議 会議録",
+              "localUrl": "/sources/nakanojo-chogikai-r8/6279.pdf",
+              "originUrl": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/6279.pdf",
+              "archiveUrl": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/6279.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回中之条町議会定例会3月定例会議 会議録",
+        "localUrl": "/sources/nakanojo-chogikai-r8/6279.pdf",
+        "originUrl": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/6279.pdf",
+        "archiveUrl": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/6279.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "104434": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "片品村議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第２５号",
+        "billName": "令和８年度片品村一般会計予算",
+        "sessionLabel": "令和8年第1回片品村議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 片品村議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "片品村議会委員名簿（令和7年5月15日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "かたしな議会だより 第188号（2026年4月22日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "片品村議会基本条例（令和2年条例第13号）",
+            "source": {
+              "title": "片品村議会基本条例（令和2年条例第13号）",
+              "localUrl": "/sources/katashina-songikai-r8/H502901010013_j.html",
+              "originUrl": "http://www.vill.katashina.gunma.jp/reiki/H502901010013/H502901010013_j.html",
+              "archiveUrl": "http://www.vill.katashina.gunma.jp/reiki/H502901010013/H502901010013_j.html"
+            }
+          },
+          {
+            "kind": "会議録",
+            "title": "令和8年第1回片品村議会定例会会議録 第2号（3月13日）",
+            "source": {
+              "title": "令和8年第1回片品村議会定例会会議録 第2号（3月13日）",
+              "localUrl": "/sources/katashina-songikai-r8/20260313.pdf",
+              "originUrl": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/20260313.pdf",
+              "archiveUrl": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/20260313.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回片品村議会定例会会議録 第2号",
+        "localUrl": "/sources/katashina-songikai-r8/20260313.pdf",
+        "originUrl": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/20260313.pdf",
+        "archiveUrl": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/20260313.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "104485": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "昭和村議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-17",
+      "asOfLabel": "2026年3月17日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第16号",
+        "billName": "令和８年度昭和村一般会計予算",
+        "sessionLabel": "令和8年第1回昭和村議会定例会",
+        "decidedDate": "2026-03-17",
+        "decidedDateLabel": "令和8年3月17日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 昭和村議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "昭和村議会 議会議員名簿（令和6年12月10日〜）",
+            "source": {
+              "title": "昭和村議会 議会議員名簿（令和6年12月10日〜）",
+              "localUrl": "/sources/showa-gunma-songikai-r8/2017-0224-1116-29.html",
+              "originUrl": "https://web.archive.org/web/20250825204202id_/https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1116-29.html",
+              "archiveUrl": "https://web.archive.org/web/20250825204202id_/https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1116-29.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "昭和村議会だより 第122号（令和8年4月15日）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "昭和村議会基本条例（平成24年条例第18号）",
+            "source": {
+              "title": "昭和村議会基本条例（平成24年条例第18号）",
+              "localUrl": "/sources/showa-gunma-songikai-r8/e257RG00000574.html",
+              "originUrl": "https://www1.g-reiki.net/gunma-showa/reiki_honbun/e257RG00000574.html",
+              "archiveUrl": "https://www1.g-reiki.net/gunma-showa/reiki_honbun/e257RG00000574.html"
+            }
+          },
+          {
+            "kind": "会議録",
+            "title": "令和8年第1回昭和村議会定例会会議録（3月17日）",
+            "source": {
+              "title": "令和8年第1回昭和村議会定例会会議録（3月17日）",
+              "localUrl": "/sources/showa-gunma-songikai-r8/20260317_honbun.pdf",
+              "originUrl": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_honbun.pdf",
+              "archiveUrl": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_honbun.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回昭和村議会定例会会議録（第3号・3月17日）",
+        "localUrl": "/sources/showa-gunma-songikai-r8/20260317_honbun.pdf",
+        "originUrl": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_honbun.pdf",
+        "archiveUrl": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_honbun.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "105210": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "板倉町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第12号",
+        "billName": "令和8年度板倉町一般会計予算について",
+        "sessionLabel": "令和8年第1回板倉町議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 板倉町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "板倉町議会 議員名簿（2025年7月16日更新）",
+            "source": {
+              "title": "板倉町議会 議員名簿（2025年7月16日更新）",
+              "localUrl": "/sources/itakura-chogikai-r8/20210617085823-3.html",
+              "originUrl": "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20210617085823-3.html",
+              "archiveUrl": "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20210617085823-3.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "いたくら議会だより 第177号（令和8年5月1日）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "板倉町議会基本条例",
+            "source": {
+              "title": "板倉町議会基本条例",
+              "localUrl": "/sources/itakura-chogikai-r8/20130313165436.html",
+              "originUrl": "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20130313165436.html",
+              "archiveUrl": "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20130313165436.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会（3月）議決結果",
+        "localUrl": "/sources/itakura-chogikai-r8/20260306giketukekka.pdf",
+        "originUrl": "https://www.town.itakura.gunma.jp/cont/s034000/d034040/20260306giketukekka.pdf",
+        "archiveUrl": "https://www.town.itakura.gunma.jp/cont/s034000/d034040/20260306giketukekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "105252": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "邑楽町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-11",
+      "asOfLabel": "2026年3月11日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第15号",
+        "billName": "令和８年度邑楽町一般会計予算",
+        "sessionLabel": "令和８年第１回定例会",
+        "decidedDate": "2026-03-11",
+        "decidedDateLabel": "令和8年3月11日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 邑楽町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "邑楽町議会 議員名簿（2025年10月1日更新）",
+            "source": {
+              "title": "邑楽町議会 議員名簿（2025年10月1日更新）",
+              "localUrl": "/sources/ora-chogikai-r8/giinmeibo.html",
+              "originUrl": "https://www.town.ora.gunma.jp/s049/070/080/giinmeibo.html",
+              "archiveUrl": "https://www.town.ora.gunma.jp/s049/070/080/giinmeibo.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "おうらまち議会だより No.187（令和8年4月30日）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "邑楽町議会基本条例",
+            "source": {
+              "title": "邑楽町議会基本条例",
+              "localUrl": "/sources/ora-chogikai-r8/e271RG00000770.html",
+              "originUrl": "https://www.town.ora.gunma.jp/chosei/jorei/reiki_honbun/e271RG00000770.html",
+              "archiveUrl": "https://www.town.ora.gunma.jp/chosei/jorei/reiki_honbun/e271RG00000770.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会 議決結果",
+        "localUrl": "/sources/ora-chogikai-r8/giketukekka-r8-3.pdf",
+        "originUrl": "https://www.town.ora.gunma.jp/s049/070/120/080/giketukekka-r8-3.pdf",
+        "archiveUrl": "https://www.town.ora.gunma.jp/s049/070/120/080/giketukekka-r8-3.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "110001": [
     {
       "fy": "R8",

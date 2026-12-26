@@ -68706,5 +68706,131 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf",
     "license": "「総社市ホームページ」に掲載されている情報は、著作権の対象となっています。また、「総社市ホームページ」自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
     "target": "file"
+  },
+  "/sources/yoshioka-gunma-chogikai-r8/8_kekkahyou .pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshioka.lg.jp/gikai/kekka/",
+    "license": "本サイトに掲載している文書や画像等のファイル及びその内容に関する著作権は、原則として吉岡町にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。また、本サイトに掲載している文書・画像等の無断使用・転載を禁止します。",
+    "target": "page"
+  },
+  "/sources/yoshioka-gunma-chogikai-r8/e230RG00000798.html": {
+    "mode": "origin",
+    "href": "https://www.town.yoshioka.lg.jp/gikai/kekka/",
+    "license": "本サイトに掲載している文書や画像等のファイル及びその内容に関する著作権は、原則として吉岡町にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。また、本サイトに掲載している文書・画像等の無断使用・転載を禁止します。",
+    "target": "page"
+  },
+  "/sources/yoshioka-gunma-chogikai-r8/e230RG00000323.html": {
+    "mode": "origin",
+    "href": "https://www.town.yoshioka.lg.jp/gikai/kekka/",
+    "license": "本サイトに掲載している文書や画像等のファイル及びその内容に関する著作権は、原則として吉岡町にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。また、本サイトに掲載している文書・画像等の無断使用・転載を禁止します。",
+    "target": "page"
+  },
+  "/sources/yoshioka-gunma-chogikai-r8/iinkaimeibo_r70602.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshioka.lg.jp/gikai/kekka/",
+    "license": "本サイトに掲載している文書や画像等のファイル及びその内容に関する著作権は、原則として吉岡町にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。また、本サイトに掲載している文書・画像等の無断使用・転載を禁止します。",
+    "target": "page"
+  },
+  "/sources/nakanojo-chogikai-r8/6279.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nakanojo.gunma.jp/site/nakanojo-gikai/1097.html",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として中之条町に帰属し、国際条約・法律等によって保護されています。（ただし、一部の画像等の著作権は、原著作者が所有しています。）「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、中之条町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/nakanojo-chogikai-r8/H430901010017_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.nakanojo.gunma.jp/site/nakanojo-gikai/1097.html",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として中之条町に帰属し、国際条約・法律等によって保護されています。（ただし、一部の画像等の著作権は、原著作者が所有しています。）「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、中之条町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/katashina-songikai-r8/20260313.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/20260313.pdf",
+    "license": "Copyright © 片品村役場. All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/katashina-songikai-r8/r6-6-2.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/r6-6-2.pdf",
+    "license": "Copyright © 片品村役場. All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/katashina-songikai-r8/H502901010013_j.html": {
+    "mode": "origin",
+    "href": "http://www.vill.katashina.gunma.jp/reiki/H502901010013/H502901010013_j.html",
+    "license": "Copyright © 片品村役場. All rights Reserved.",
+    "target": "page"
+  },
+  "/sources/showa-gunma-songikai-r8/20260317_honbun.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_honbun.pdf",
+    "license": "copyright © Showa Village All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/showa-gunma-songikai-r8/20260317_meibo.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_meibo.pdf",
+    "license": "copyright © Showa Village All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/showa-gunma-songikai-r8/2017-0224-1116-29.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20250825204202id_/https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1116-29.html",
+    "license": "copyright © Showa Village All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/showa-gunma-songikai-r8/e257RG00000574.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/gunma-showa/reiki_honbun/e257RG00000574.html",
+    "license": "copyright © Showa Village All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/showa-gunma-songikai-r8/2017-0224-1109-29.html": {
+    "mode": "origin",
+    "href": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1109-29.html",
+    "license": "copyright © Showa Village All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/itakura-chogikai-r8/20260306giketukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.itakura.gunma.jp/cont/s034000/d034040/20260306giketukekka.pdf",
+    "license": "Copyright © Itakura town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/itakura-chogikai-r8/20210617085823-3.html": {
+    "mode": "origin",
+    "href": "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20210617085823-3.html",
+    "license": "Copyright © Itakura town All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/itakura-chogikai-r8/20130313165436.html": {
+    "mode": "origin",
+    "href": "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20130313165436.html",
+    "license": "Copyright © Itakura town All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/itakura-chogikai-r8/e267RG00000017.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.itakura.gunma/reiki_honbun/e267RG00000017.html",
+    "license": "Copyright © Itakura town All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ora-chogikai-r8/giketukekka-r8-3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ora.gunma.jp/s049/070/120/080/giketukekka-r8-3.pdf",
+    "license": "このホームページに掲載される記事、画像、データ類の著作権は、邑楽町役場、またはその情報提供者に帰属します。また、そのすべてについて、「私的利用のための複製」や「引用」など著作権法上認められた場合を除き、邑楽町役場の許可、承諾を得ないままほかの媒体へ転載することはできません。",
+    "target": "file"
+  },
+  "/sources/ora-chogikai-r8/giinmeibo.html": {
+    "mode": "origin",
+    "href": "https://www.town.ora.gunma.jp/s049/070/080/giinmeibo.html",
+    "license": "このホームページに掲載される記事、画像、データ類の著作権は、邑楽町役場、またはその情報提供者に帰属します。また、そのすべてについて、「私的利用のための複製」や「引用」など著作権法上認められた場合を除き、邑楽町役場の許可、承諾を得ないままほかの媒体へ転載することはできません。",
+    "target": "page"
+  },
+  "/sources/ora-chogikai-r8/e271RG00000770.html": {
+    "mode": "origin",
+    "href": "https://www.town.ora.gunma.jp/chosei/jorei/reiki_honbun/e271RG00000770.html",
+    "license": "このホームページに掲載される記事、画像、データ類の著作権は、邑楽町役場、またはその情報提供者に帰属します。また、そのすべてについて、「私的利用のための複製」や「引用」など著作権法上認められた場合を除き、邑楽町役場の許可、承諾を得ないままほかの媒体へ転載することはできません。",
+    "target": "page"
   }
 };
