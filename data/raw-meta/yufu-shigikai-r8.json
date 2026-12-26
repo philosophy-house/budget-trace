@@ -1,0 +1,33 @@
+{
+  "sourceId": "yufu-shigikai-r8",
+  "files": [
+    {
+      "filename": "teireikaigiketukekka.pdf",
+      "sha256": "4376db203e4209fbb2b0817a23dfc16aef0aced51e8760913b2901f517f547ab",
+      "bytes": 88585,
+      "fetchedAt": "2026-12-26T11:42:25.739Z",
+      "fetchedFrom": "https://www.city.yufu.oita.jp/uploads/files/2026/03/teireikaigiketukekka.pdf"
+    },
+    {
+      "filename": "r8-3-24.pdf",
+      "sha256": "bda2eabee12b5c9e31f96deb7b8d3b4c9756dee3326d5f6514f3fba5fc262b56",
+      "bytes": 872033,
+      "fetchedAt": "2026-12-26T11:42:26.349Z",
+      "fetchedFrom": "https://www.city.yufu.oita.jp/uploads/files/2026/06/r8-3-24.pdf"
+    },
+    {
+      "filename": "r222RG00000911.html",
+      "sha256": "7eb25d2b0ac1a1a83ba7fb0bdcba606e03333ebca7065a1a738fa0ccaf5ac106",
+      "bytes": 66122,
+      "fetchedAt": "2026-12-26T11:42:26.845Z",
+      "fetchedFrom": "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000911.html"
+    },
+    {
+      "filename": "r222RG00000746.html",
+      "sha256": "399948678f334b6cb6553068fe72dba7a1e9016f2f3a3a4744e4ae7f572fca10",
+      "bytes": 7227,
+      "fetchedAt": "2026-12-26T11:42:27.234Z",
+      "fetchedFrom": "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000746.html"
+    }
+  ]
+}

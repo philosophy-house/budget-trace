@@ -1,0 +1,33 @@
+{
+  "sourceId": "inashiki-shigikai-r8",
+  "files": [
+    {
+      "filename": "1774574292_doc_186_0.pdf",
+      "sha256": "b1f29f82f5a22b1a5b30c6e8c0a1b7698121a6be79c14abb6b2e0ec5297a66bb",
+      "bytes": 213237,
+      "fetchedAt": "2026-12-26T11:36:50.626Z",
+      "fetchedFrom": "https://www.city.inashiki.lg.jp/data/doc/1774574292_doc_186_0.pdf"
+    },
+    {
+      "filename": "1774245756_doc_186_0.pdf",
+      "sha256": "c131e907c11b7ca3b34cbb785fba5d67741ec48913ebb8d01a2a82408f4778e9",
+      "bytes": 94819,
+      "fetchedAt": "2026-12-26T11:36:51.322Z",
+      "fetchedFrom": "https://www.city.inashiki.lg.jp/data/doc/1774245756_doc_186_0.pdf"
+    },
+    {
+      "filename": "1653971828_doc_186_0.pdf",
+      "sha256": "445e355ccf7e3d83a278b2768ac4625b23ecbc6c28e0a5ff0bafd7a5afec95d2",
+      "bytes": 179284,
+      "fetchedAt": "2026-12-26T11:36:51.866Z",
+      "fetchedFrom": "https://www.city.inashiki.lg.jp/data/doc/1653971828_doc_186_0.pdf"
+    },
+    {
+      "filename": "r168RG00000604.html",
+      "sha256": "2bca13df9c8143e5c2c5a6f9e75a30d462058de228a1128a6a08ec4b20c7a39c",
+      "bytes": 7118,
+      "fetchedAt": "2026-12-26T11:36:52.321Z",
+      "fetchedFrom": "https://www.city.inashiki.lg.jp/reiki_int/reiki_honbun/r168RG00000604.html"
+    }
+  ]
+}

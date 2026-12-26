@@ -1,0 +1,26 @@
+{
+  "sourceId": "tarumizu-shigikai-r8",
+  "files": [
+    {
+      "filename": "r8_01_teirei_giketu.pdf",
+      "sha256": "ff3da4b21dc7c349a180ee84635d834686c67d739d5092d39bd6cbef1eb4b3f1",
+      "bytes": 113371,
+      "fetchedAt": "2026-12-26T11:49:21.983Z",
+      "fetchedFrom": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/shingi/documents/r8_01_teirei_giketu.pdf"
+    },
+    {
+      "filename": "sigikaidayori148.pdf",
+      "sha256": "9cdd92b332d388d56b6a5faa682e85581d34dd97466b0617550918ec03b4445e",
+      "bytes": 2571008,
+      "fetchedAt": "2026-12-26T11:49:23.149Z",
+      "fetchedFrom": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/tayori/documents/sigikaidayori148.pdf"
+    },
+    {
+      "filename": "q715RG00000011.html",
+      "sha256": "96b5fa65b715ad23d45b7e412ebc266be88d8fd706d571a111fad9a57059796c",
+      "bytes": 59612,
+      "fetchedAt": "2026-12-26T11:49:24.099Z",
+      "fetchedFrom": "https://www1.g-reiki.net/city.tarumizu/reiki_honbun/q715RG00000011.html"
+    }
+  ]
+}
