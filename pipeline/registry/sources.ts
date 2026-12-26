@@ -89912,6 +89912,7 @@ export const SOURCES: SourceEntry[] = [
     // 令和8年2月16日の議員定数等見直し特別委員会中間報告も「会派制の導入検討は、制度の調査研究を深めるため引き続き調査研究を行っていく。」（議決の約1か月前に会派制は導入前）
     // 議員ごとの賛否表は 0803_sinngikekkaichirann.pdf にある（第38号: ○16・●1〔荻野利明〕・－1〔神谷里枝＝議長〕・2026-12-26 目視）が、この PDF に凡例の印字が無く、パーサの legendOutsideRaw は ○ と × にしか使えないので、賛否は書いていない
     // 定数18の原文は議会基本条例の逐条解説 第23条の用語解説（文は物理 p.10〜11 にまたがり、「18 人」は p.11）。議決日の会議録（第6号）は「ただいまの出席議員は18名」で欠員なし。例規集の定数条例は令和8年6月12日の改正で16人になっているが、改正後に初めて告示される一般選挙から適用で、議決時の定数は18
+    // 議決の表は「提出月日 議決日 審議結果」の順に日付が2つ並び、件名の近くの月日だけを見ると提出月日（2月16日）でも通る。審議結果の直前の日付（3月19日 原案可決）を decidedDateText で指す
     id: "kosai-shigikai-r8",
     title: "令和8年度 湖西市議会の構成（会派の記載なし）と当初予算の議決",
     publisher: "湖西市議会",
@@ -89933,7 +89934,7 @@ export const SOURCES: SourceEntry[] = [
       teisuText: "「湖西市議会議員の定数を定める条例」において、18 人と定められて",
       teisuUrl: "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureikaisetuR0326.pdf",
       noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "湖西市議会 議員名簿（令和7年5月22日現在）", "outsideRaw": "住所・電話番号・メールアドレスつきの名簿なので raw に入れない。インターネットアーカイブの2025年12月20日の写しを2026-12-26に全文検索し「会派」0回（欄は所属政党・氏名・期数・所属委員会など）"}, {"kind": "議会だより", "title": "こさい議会だより ぎかいのひろば No.216（令和8年5月15日発行・3月定例会）", "outsideRaw": "自治会の会合に参加した市民の顔が分かる写真（物理p.2）があるので raw に入れない。2026-12-26 に全4ページを全文検索と目視で確かめ「会派」0回"}, {"kind": "議会基本条例", "title": "湖西市議会基本条例", "url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureiR0326.pdf"}]},
-      resolution: {"url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80319sinngikekka.pdf", "title": "令和8年3月定例会 審議結果（3月19日議決分）", "billNo": "第38号", "billName": "令和8年度湖西市一般会計予算", "sessionLabel": "令和８年３月定例会", "decidedDate": "2026-03-19", "result": "原案可決"},
+      resolution: {"url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80319sinngikekka.pdf", "title": "令和8年3月定例会 審議結果（3月19日議決分）", "billNo": "第38号", "billName": "令和8年度湖西市一般会計予算", "sessionLabel": "令和８年３月定例会", "decidedDate": "2026-03-19", "farOk": ["decidedDate"], "decidedDateText": "3月19日 原案可決", "result": "原案可決"},
     },
   },
   // ---- 第231巡ここまで ----
