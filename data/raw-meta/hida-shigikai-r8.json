@@ -1,0 +1,26 @@
+{
+  "sourceId": "hida-shigikai-r8",
+  "files": [
+    {
+      "filename": "80802.html",
+      "sha256": "d3f7f70c8ff923eef18edce6ac7e626379b9603fa76446b9c11b1baa8a73dd29",
+      "bytes": 58178,
+      "fetchedAt": "2026-12-25T16:22:34.934Z",
+      "fetchedFrom": "https://www.city.hida.gifu.jp/soshiki/25/80802.html"
+    },
+    {
+      "filename": "kaihameibo.html",
+      "sha256": "84ec821125aa2001b0aa2fdf019c50e2c2345109fcc6566b9f159cfeffcb661a",
+      "bytes": 20031,
+      "fetchedAt": "2026-12-25T16:22:35.554Z",
+      "fetchedFrom": "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html"
+    },
+    {
+      "filename": "59121.html",
+      "sha256": "766d0ba2f7c9a6c00dcd667422c4932d9ad9caacb7563eac1c9b117556ee5a94",
+      "bytes": 24228,
+      "fetchedAt": "2026-12-25T16:22:35.967Z",
+      "fetchedFrom": "https://www.city.hida.gifu.jp/site/gikai/59121.html"
+    }
+  ]
+}

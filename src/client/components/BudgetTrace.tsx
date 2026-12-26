@@ -309,7 +309,7 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
       ? (MUNI_COUNCIL_YEARS[muniCode]?.find((c) => c.fy === muniBudget.fy) ?? null)
       : null;
   // 賛否は採決ごとの並びに揃える（ふつうは1つ。修正可決で採決が分かれる議会は voteParts の数だけ）
-  const vparts: { part: string | null; basis: "member" | "faction"; unanimousText?: string; stances: string[]; tally: Record<string, number>; byFaction: { faction: string; counts: Record<string, number> }[]; source: D.Council["roster"] }[] =
+  const vparts: { part: string | null; basis: "member" | "faction"; unanimousText?: string; stances: string[]; tally: Record<string, number>; byFaction: { faction: string; counts: Record<string, number> }[]; source: D.Council["result"] }[] =
     !shownCouncil ? [] : shownCouncil.votes ? [{ part: null, ...shownCouncil.votes }] : (shownCouncil.voteParts ?? []);
   const projYear = KOFU_PROJECT_YEARS.find((y) => y.fy === budget.fy);
   const KOFU_PROJECTS = React.useMemo(() => projYear?.projects ?? [], [projYear]);
@@ -1300,7 +1300,9 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
                   : `採決ごとの賛否（議決の賛否表）。${vparts.map((vp) => `${vp.part}は${vp.basis === "member" ? "議員ごと" : "会派ごと"}`).join("、")}の記録です。`) +
                 (vparts.some((vp) => vp.basis === "faction") ? "会派の列は、その会派の議員（議長などを除く）を同じ賛否として数えています。" : "") +
                 (vparts.length > 1 ? "修正可決のため、採決ごとに分けて出しています。" : "")
-              : "会派・議員ごとの賛否は未収録です。",
+              : shownCouncil.noFactions
+                ? "議員ごとの賛否は未収録です。"
+                : "会派・議員ごとの賛否は未収録です。",
           // 賛否の集計（採決ごと）。賛成・反対を先に、欠席・議長などは括弧で
           voteTallies: vparts.map((vp) => {
             const t = vp.tally;
@@ -1321,6 +1323,42 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
                   archiveUrl: vparts[0]!.source.archiveUrl,
                 })
             : null,
+          // 会派の無い議会（council-transcribed 0.9.0）: 会派の帯の代わりに賛否の帯。「会派が無い」と書くのは原文で確かめた議会だけ
+          noFactions: (() => {
+            const nf = shownCouncil.noFactions;
+            if (!nf) return null;
+            const COLORS: Record<string, string> = { 賛成: "#1798D0", 反対: "#B3261E", 賛成でない: "#B3261E" };
+            const shownUrls = [shownCouncil.result.localUrl, vparts[0]?.source.localUrl];
+            const srcs = nf.status === "none" ? [nf.source] : nf.checked.flatMap((c) => (c.source ? [c.source] : []));
+            return {
+              bars: vparts.map((vp) => {
+                const total = Object.values(vp.tally).reduce((a, n) => a + n, 0);
+                return {
+                  rows: ["賛成", "反対", "賛成でない", ...vp.stances.filter((k) => !COLORS[k])]
+                    .filter((k) => vp.tally[k])
+                    .map((k, i) => {
+                      const n = vp.tally[k]!;
+                      const pct = ((n / total) * 100).toFixed(1);
+                      const sw = COLORS[k] ?? "#9AA8B2";
+                      return { name: k, countLabel: `${n}人`, w: pct, sw, tipMove: mkSegTip(k, `${n}人`, `${pct}%`, sw, { key: "council", idx: i }) };
+                    }),
+                };
+              }),
+              note:
+                nf.status === "none"
+                  ? nf.allIndependent
+                    ? `この議会の議員は、全員が無会派です（${nf.asOfLabel}現在の議会の公表）。`
+                    : `この議会に会派はありません（${nf.asOfLabel}現在の議会の公表）。`
+                  : `この議会の会派の記載は、確認した資料に見つかっていません。確認した資料は、${nf.checked.map((c) => c.title).join("、")}です。`,
+              chips: srcs
+                .filter((e, i) => !shownUrls.includes(e.localUrl) && srcs.findIndex((o) => o.localUrl === e.localUrl) === i)
+                .map((e) => ({
+                  title: e.title,
+                  action: evAction(e.localUrl),
+                  open: () => openViewer({ url: e.localUrl, title: e.title, sub: "会派の有無の確認", originUrl: e.originUrl, archiveUrl: e.archiveUrl }),
+                })),
+            };
+          })(),
           seats: shownCouncil.seats,
           asOfLabel: shownCouncil.asOfLabel,
           fyLabel: shownCouncil.fyLabel,
@@ -1357,16 +1395,16 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
           resolution: shownCouncil.resolution,
           sourceTitle: shownCouncil.sourceTitle,
           // 甲府は従来の固定ラベル（「会派別議員名簿」「○定例会 審議結果」）。他は原典の呼び名
-          rosterTitle: isFull ? "会派別議員名簿" : shownCouncil.roster.title,
+          rosterTitle: isFull ? "会派別議員名簿" : (shownCouncil.roster?.title ?? ""),
           resultTitle: isFull ? `${shownCouncil.resolution.sessionLabel} 審議結果` : shownCouncil.result.title,
-          rosterAction: evAction(shownCouncil.roster.localUrl),
+          rosterAction: shownCouncil.roster ? evAction(shownCouncil.roster.localUrl) : "",
           resultAction: evAction(shownCouncil.result.localUrl),
-          rosterOpen: () =>
-            openViewer({
-              url: shownCouncil.roster.localUrl, title: shownCouncil.roster.title,
-              sub: `${shownCouncil.asOfLabel}現在`, originUrl: shownCouncil.roster.originUrl,
-              archiveUrl: shownCouncil.roster.archiveUrl,
-            }),
+          rosterOpen: shownCouncil.roster
+            ? () => {
+                const r = shownCouncil.roster!;
+                openViewer({ url: r.localUrl, title: r.title, sub: `${shownCouncil.asOfLabel}現在`, originUrl: r.originUrl, archiveUrl: r.archiveUrl });
+              }
+            : null,
           resultOpen: () =>
             openViewer({
               url: shownCouncil.result.localUrl, title: shownCouncil.result.title,

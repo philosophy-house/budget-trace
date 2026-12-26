@@ -1,0 +1,26 @@
+{
+  "sourceId": "unzen-shigikai-r8",
+  "files": [
+    {
+      "filename": "3_4340_20476_up_t8baeoa7.pdf",
+      "sha256": "ab5ee72fd8358a91fd292c64f59db39eeb1a2128987d004e37b14fa1c631ae14",
+      "bytes": 73833,
+      "fetchedAt": "2026-12-25T16:22:37.234Z",
+      "fetchedFrom": "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf"
+    },
+    {
+      "filename": "index.html",
+      "sha256": "d8e067dbe61b4b0b29bc4697bf2ba7d4e966b07fccc1388175c50ba2252caa1a",
+      "bytes": 148186,
+      "fetchedAt": "2026-12-25T16:22:38.863Z",
+      "fetchedFrom": "https://web.archive.org/web/20260420055622id_/https://www.city.unzen.nagasaki.jp/kiji003626/index.html"
+    },
+    {
+      "filename": "kiji0031384__index.html",
+      "sha256": "a000e48c67fd2f24698d207bc0296fd2a72c241c3482594e69a826a5fb114736",
+      "bytes": 140215,
+      "fetchedAt": "2026-12-25T16:22:39.453Z",
+      "fetchedFrom": "https://www.city.unzen.nagasaki.jp/kiji0031384/index.html"
+    }
+  ]
+}

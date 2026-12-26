@@ -89783,6 +89783,89 @@ export const SOURCES: SourceEntry[] = [
       },
     },
   },
+  {
+    // 飛騨市議会（団体コード 212172）。会派の無い議会（noFactions・none）。議会基本条例 第5条は会派の結成を認めるが、会派名簿のページが「令和６年３月６日現在、会派はございません。」（2024-03-06 更新のまま掲載中・2026-12-26 確認）
+    // 議決と賛否は同じページ。「賛否が分かれた議案」の議案第34号の表（議員名の行と賛否の行の2行×13列）は件名が表の外にあるので、本文の並びで読む（anchor は列見出しの末尾「籠山 高原 賛否」、anchorEvidence で議案第34号の表に絞る）
+    // 原典の列見出しは姓だけ。議長の列のセルは「― 議長」で凡例に無いので ignoreChars で飛ばし、議長が澤であることは議会役員構成のページ（59121.html・2026-02-24 更新）で確かめる。役員構成のページの13人の姓と表の13列が一致する（目視）
+    // 定数の原文は議会サイトで見つかっていない（議会基本条例 第25条は定数条例を引くだけ）ので teisu は書かない。画面は「現員 13」
+    id: "hida-shigikai-r8",
+    title: "令和8年度 飛騨市議会の構成（会派なし・賛否）と当初予算の議決",
+    publisher: "飛騨市議会",
+    url: null,
+    urls: [
+      "https://www.city.hida.gifu.jp/soshiki/25/80802.html",
+      "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html",
+      "https://www.city.hida.gifu.jp/site/gikai/59121.html",
+    ],
+    landingPage: "https://www.city.hida.gifu.jp/soshiki/25/80802.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "飛騨市議会（団体コード212172）",
+    license: HIDA_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "飛騨市議会",
+      noFactions: {"status": "none", "url": "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html", "title": "飛騨市議会 会派名簿（令和6年3月6日現在）", "text": "会派はございません", "asOf": "2024-03-06", "asOfText": "令和６年３月６日現在"},
+      votes: {"url": "https://www.city.hida.gifu.jp/soshiki/25/80802.html", "title": "令和8年第2回定例会 上程・議決等結果（賛否の状況）", "basis": "member", "legend": {"○": "賛成", "×": "反対"}, "legendText": "○：賛成、×：反対", "anchor": "籠山 高原 賛否", "maxGap": 5, "ignoreChars": "―議長", "symbols": "○○○○○○○○○××○", "columns": [{"label": "佐藤"}, {"label": "中田"}, {"label": "小笠原"}, {"label": "水上"}, {"label": "上ケ吹"}, {"label": "森"}, {"label": "井端"}, {"label": "住田"}, {"label": "前川"}, {"label": "野村"}, {"label": "籠山"}, {"label": "高原"}], "blank": [{"label": "澤", "stance": "議長", "evidence": "議長 澤 史朗", "evidenceUrl": "https://www.city.hida.gifu.jp/site/gikai/59121.html"}], "headerWeakReason": "原典の列見出しが姓だけで、1字の姓「森」がある（同じ姓の議員はいない）", "anchorEvidence": {"text": "議案第34号　令和８年度飛騨市一般会計予算 賛否の状況（○：賛成、×：反対） 議員名 佐藤 中田 小笠原 水上 上ケ吹 森 井端 澤 住田 前川 野村 籠山 高原 賛否"}},
+      resolution: {"url": "https://www.city.hida.gifu.jp/soshiki/25/80802.html", "title": "令和8年第2回定例会 上程・議決等結果", "table": "row", "billNo": "議案第34号", "billName": "令和８年度飛騨市一般会計予算", "sessionLabel": "令和8年 第2回定例会", "decidedDate": "2026-03-17", "result": "原案可決", "farOk": ["billNo"]},
+    },
+  },
+  {
+    // 雲仙市議会（団体コード 422134）。会派の無い議会（noFactions・none・everyMember）。議席順名簿の会派欄が17人全員「無会派」（2026-02-26 更新・議決後の 2026-04-20 の魚拓でも同じ版）
+    // 「市議会の概要」（令和8年4月1日）の「会派別構成 無会派 17人」は議決日より後の日付なので使わない
+    // 議員ごとの賛否は公表資料が見つかっていない（賛否は未収録）。画面は帯を出さず、定数と議決だけ。名簿の氏名は書き写していない
+    id: "unzen-shigikai-r8",
+    title: "令和8年度 雲仙市議会の構成（会派なし）と当初予算の議決",
+    publisher: "雲仙市議会",
+    url: null,
+    urls: [
+      "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf",
+      "https://web.archive.org/web/20260420055622id_/https://www.city.unzen.nagasaki.jp/kiji003626/index.html",
+      "https://www.city.unzen.nagasaki.jp/kiji0031384/index.html",
+    ],
+    landingPage: "https://www.city.unzen.nagasaki.jp/kiji0034340/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "雲仙市議会（定数17・団体コード422134）",
+    license: UNZEN_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "雲仙市議会",
+      teisu: 17,
+      teisuText: "条例により17人と定めています",
+      teisuUrl: "https://www.city.unzen.nagasaki.jp/kiji0031384/index.html",
+      noFactions: {"status": "none", "url": "https://web.archive.org/web/20260420055622id_/https://www.city.unzen.nagasaki.jp/kiji003626/index.html", "title": "雲仙市議会 議席順名簿（2026年2月26日更新）", "text": "無会派", "everyMember": true, "asOf": "2026-02-26", "asOfText": "2026年2月26日"},
+      resolution: {"url": "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf", "title": "令和8年第1回定例会 上程案件及び処理結果", "billNo": "議案第25号", "billName": "令和８年度雲仙市一般会計予算案", "sessionLabel": "令和8年第1回雲仙市議会定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
+    },
+  },
+  {
+    // 総社市議会（団体コード 332089）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26）: 議員名簿（令和7年10月2日現在・22人。欄は党派・所属委員会などで会派の欄は無い）、議会だより第86号（令和8年5月号）、議会基本条例の解説付PDF。名簿は住所・電話つき、だよりは議員でない人の氏名があるので raw に入れず目視（outsideRaw）
+    // ⚠ 議会だより第86号には「会派」の語が2回あるが、どちらも堺市議会の視察報告の中の堺市議会の説明（物理 p.2）で、総社の会派ではない。政務活動費の条例は「議員の職にある者」に交付（議員個人）で会派の語が無い
+    // 賛否: 21095.pdf の21人の列と記号（賛成18・賛成でない3・議長 三宅啓介は列なし）。この PDF には凡例が無く、凡例は議会だより第86号 物理 p.4 の同じ表の「○：賛成　×：賛成でない　退：退席　欠：欠席」（目視）。×は「反対」ではなく原典の語の「賛成でない」。予算の行の記号はだよりの表と一致
+    // 定数22人の原文は例規集（別ドメイン）にある。賛否表21人＋議長1人＝22人で欠員なし。定数は書かず現員を出す
+    id: "soja-shigikai-r8",
+    title: "令和8年度 総社市議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "総社市議会",
+    url: null,
+    urls: [
+      "https://www.city.soja.okayama.jp/soshiki/40/14232.html",
+      "https://www.city.soja.okayama.jp/uploaded/attachment/21095.pdf",
+      "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf",
+    ],
+    landingPage: "https://www.city.soja.okayama.jp/soshiki/40/14232.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "総社市議会（団体コード332089）",
+    license: SOJA_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "総社市議会",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "総社市議会 議員名簿（令和7年10月2日現在）", "outsideRaw": "住所・電話番号つきの名簿なので raw に入れない。2026-12-26 に全文を検索し「会派」0回（欄は党派）"}, {"kind": "議会だより", "title": "総社市議会だより 第86号（令和8年5月号）", "outsideRaw": "議員でない人の氏名があるので raw に入れない。「会派」は堺市議会の視察報告に2回だけで、総社の会派の記載は無い（2026-12-26 目視）"}, {"kind": "議会基本条例", "title": "総社市議会基本条例（解説付）", "url": "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf"}]},
+      votes: {"url": "https://www.city.soja.okayama.jp/uploaded/attachment/21095.pdf", "title": "令和8年2月定例総社市議会で賛否の分かれた議案等に対する賛否状況", "basis": "member", "legend": {"○": "賛成", "×": "賛成でない"}, "anchor": "令和８年度総社市一般会計予算", "symbols": "○○×○○○○○○○○○×○○○×○○○○", "columns": [{"label": "川鰭仁宣"}, {"label": "竹下かなこ"}, {"label": "柴田敏"}, {"label": "大月真一"}, {"label": "林恭一郎"}, {"label": "山名正晃"}, {"label": "太田善介"}, {"label": "荒木将之介"}, {"label": "小野耕作"}, {"label": "山田雅徳"}, {"label": "溝手宣良"}, {"label": "三上周治"}, {"label": "萱野哲也"}, {"label": "岡崎亨一"}, {"label": "深見昌宏"}, {"label": "髙谷幸男"}, {"label": "小西利一"}, {"label": "津神謙太郎"}, {"label": "村木理英"}, {"label": "加藤保博"}, {"label": "剣持堅吾"}], "blank": [{"label": "三宅啓介", "stance": "議長", "evidence": "三宅　啓介　議員は、議長のため採決には加わりません"}], "headerUrl": "https://www.city.soja.okayama.jp/uploaded/attachment/21095.pdf", "legendOutsideRaw": "総社市議会だより第86号 物理p.4「〔凡例〕○：賛成　×：賛成でない　退：退席　欠：欠席」（同じ表・予算の行の記号も一致・2026-12-26 目視。市民の氏名があるので raw に入れない）"},
+      resolution: {"url": "https://www.city.soja.okayama.jp/soshiki/40/14232.html", "title": "令和8年2月定例総社市議会 上程議案及び議決結果", "table": "row", "billNo": "議案第29号", "billName": "令和８年度総社市一般会計予算", "sessionLabel": "令和8年2月定例総社市議会", "decidedDate": "2026-03-19", "result": "原案可決"},
+    },
+  },
   // ---- 第228巡ここまで ----
 ];
 

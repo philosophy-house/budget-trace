@@ -1036,6 +1036,7 @@ function buildCouncilVotes(
     if (!code) throw new Error(`${s.id}: scope に「団体コードNNNNNN」がありません（議会の構成の配信先が決まらない）`);
     return { srcId: s.id, muniCode: code };
   });
+  const jpDate = (iso: string) => iso.replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_m, y, mo, d) => `${y}年${Number(mo)}月${Number(d)}日`);
   const muniCouncils: Record<string, unknown[]> = {};
   for (const { srcId, muniCode } of COUNCIL_SOURCES) {
     const v = validationResultSchema.parse(readJson(validationPath(srcId)));
@@ -1094,7 +1095,17 @@ function buildCouncilVotes(
         result: doc.resolution.result,
       },
       sourceTitle: src.title,
-      roster: ev(opt.roster.url, doc.rosterTitle ?? "会派別議員名簿"),
+      // 会派の無い議会は名簿を持たない（議員は賛否表から）。会派が無いことの出典は noFactions が持つ
+      ...(doc.noFactions
+        ? {
+            membersKnown: doc.factions.length > 0,
+            noFactions:
+              doc.noFactions.status === "none"
+                ? { status: "none", asOfLabel: jpDate(doc.noFactions.asOf), allIndependent: doc.noFactions.allIndependent, source: ev(doc.noFactions.url, doc.noFactions.title) }
+                : { status: "not-found", checked: doc.noFactions.checked.map((c) => ({ kind: c.kind, title: c.title, source: c.url ? ev(c.url, c.title) : null })) },
+          }
+        : {}),
+      roster: doc.noFactions ? null : ev(opt.roster.url, doc.rosterTitle ?? "会派別議員名簿"),
       result: ev(opt.resolution.url, doc.resultTitle ?? `${doc.resolution.sessionLabel} 議決結果`),
       minutesUrl: null,
       newsletterUrl: null,
@@ -1170,7 +1181,17 @@ export interface Council {
     result: string;
   };
   sourceTitle: string;
-  roster: CouncilEvidence;
+  /**
+   * 会派の無い議会（council-transcribed 0.9.0）。画面は会派の帯の代わりに賛否の帯を出す。none＝会派が無いと原文で確かめた
+   * （allIndependent は、名簿の全員が無会派）。not-found＝確認した資料に「会派」の語が無い（「会派が無い」とは書かない）。
+   * このとき roster は null、factions は「無会派」1件か空、asOf は議決日
+   */
+  noFactions?:
+    | { status: "none"; asOfLabel: string; allIndependent: boolean; source: CouncilEvidence }
+    | { status: "not-found"; checked: { kind: string; title: string; source: CouncilEvidence | null }[] };
+  /** noFactions のとき: 賛否表から議員の数が分かっているか（false なら seats は定数で、現員ではない） */
+  membersKnown?: boolean;
+  roster: CouncilEvidence | null;
   result: CouncilEvidence;
   /**
    * 当初予算の議決での賛否（甲府以外・原典で公表している議会だけ）。basis は原典の賛否表の列の単位
@@ -8718,7 +8739,12 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
     const originUrl = cardLanding ?? sourceUrl;
     // 保存版を原典にした場合も、市指定の入口と原本の保存状況は独立している。
     const isArchiveOrigin = isArchiveUrl(sourceUrl);
-    const used = USED_BY_PARSER[s.parser];
+    // 会派の無い議会は会派別議席を持たないので、実際に載せているものを書く
+    const usedDoc = s.parser === "council-transcribed" ? anyParsedDocSchema.parse(readJson(parsedPath(s.id))) : null;
+    const used =
+      usedDoc?.docType === "council-composition" && usedDoc.noFactions
+        ? `議会の構成（${usedDoc.votes ? "賛否・" : ""}議決・会派の有無）`
+        : USED_BY_PARSER[s.parser];
     if (!used) {
       throw new Error(
         `${s.id}: パーサ "${s.parser}" が USED_BY_PARSER に未登録です。` +
@@ -8751,6 +8777,8 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
   const kessanRange = range([...DECISION_YEARS]);
 
   // 収録済み13団体の詳細（データセットごとの中身＋その団体の資料）
+  /** 議会の構成のうち、会派の無い（記載の見つからない）議会の団体コード。件数は summary に出す */
+  const councilNoFactionCodes = new Set<string>();
   const entityDetail: Record<string, {
     name: string; pref: string; tier: string; isPref: boolean;
     detail: Record<string, string>;
@@ -8821,7 +8849,11 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       // （画面は表示年度と同じ年度の構成だけを出すので、/coverage もそれに合わせる）
       {
         const cs = (MUNI_COUNCIL_YEARS[k.code] ?? []).filter((c) => ys.some((y) => y.fy === c.fy));
-        if (cs.length) d.council = `${range(cs.map((c) => c.fy))}・議決つき`;
+        if (cs.length) {
+          const nf = cs[0]!.noFactions;
+          d.council = `${range(cs.map((c) => c.fy))}・議決つき${nf ? (nf.status === "none" ? "・会派なし" : "・会派の記載なし") : ""}`;
+          if (nf) councilNoFactionCodes.add(k.code);
+        }
       }
     }
     entityDetail[k.code] = {
@@ -9071,6 +9103,8 @@ export const UNRECORDABLE_WHOLLY: Record<string, string[]> = ${JSON.stringify(wh
     budgetCount: Object.values(entityDetail).filter((e) => e.tier === "budget").length,
     // 議会の構成（予算議決時）を収録した団体。甲府（full）も含む。/coverage の「議会」列の ○ の数と同じ
     councilCount: Object.values(entityDetail).filter((e) => e.detail.council).length,
+    // そのうち、会派が無い・会派の記載が見つからない議会（最新年度で数える）
+    councilNoFactionCount: councilNoFactionCodes.size,
     // 収録している原本のうち、いちばん新しい取得日。フッターに「データ更新」として出す
     // （手書きの「v0.1 / 2026-07」が4か月そのままだった）
     latestFetchedAt: allCards.flatMap((c) => c.files.map((f) => f.fetchedAt)).sort().at(-1) ?? "",
@@ -9230,6 +9264,7 @@ export const CAVEATS: Record<string, Caveat[]> = ${JSON.stringify(byCode, null, 
     fullCount: summary.fullCount,
     budgetCount: summary.budgetCount,
     councilCount: summary.councilCount,
+    councilNoFactionCount: summary.councilNoFactionCount,
     latestFetchedAt: summary.latestFetchedAt,
     muniCount: summary.muniCount,
     prefCount: summary.prefCount,

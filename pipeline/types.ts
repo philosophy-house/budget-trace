@@ -619,8 +619,17 @@ export const councilCompositionDocSchema = z.object({
    */
   teisu: z.number().int().positive().optional(),
   factions: z.array(councilFactionFactSchema),
-  /** 会派制を採らない議会（町村議会に多い）。factions は「会派なし」1件＝全議員 */
-  noFactions: z.boolean().optional(),
+  /**
+   * 会派の無い議会（`council-transcribed` 0.9.0〜・町村議会に多い）。factions は「無会派」1件＝賛否表の全議員、賛否表が
+   * 無ければ空（seats は定数）。none＝会派が無いと原文で確かめた／not-found＝確認した資料に「会派」の語が無い（断定しない）。
+   * asOf は議決日を入れてある（会派が無いことの時点は noFactions.asOf）
+   */
+  noFactions: z
+    .discriminatedUnion("status", [
+      z.object({ status: z.literal("none"), title: z.string(), url: z.string(), asOf: z.string(), /** 全員が無会派と名簿にある（会派制が無いとまでは原文が言っていない） */ allIndependent: z.boolean() }),
+      z.object({ status: z.literal("not-found"), checked: z.array(z.object({ kind: z.string(), title: z.string(), url: z.string().optional() })) }),
+    ])
+    .optional(),
   /**
    * 名簿の基準日から議決までに議席を離れた議員（`council-transcribed` 0.8.23〜）。factions の members には居ない。
    * 原文（url の原典）で氏名・辞職などの語・日付を照合済み。画面は「（1月31日の辞職を除く）」と出す

@@ -1,0 +1,26 @@
+{
+  "sourceId": "soja-shigikai-r8",
+  "files": [
+    {
+      "filename": "14232.html",
+      "sha256": "35547e351411af0215c078cc8f1e8f0d59b2eae9f5fbf5b1b3a75e5a97d4f2a2",
+      "bytes": 77870,
+      "fetchedAt": "2026-12-25T16:34:03.092Z",
+      "fetchedFrom": "https://www.city.soja.okayama.jp/soshiki/40/14232.html"
+    },
+    {
+      "filename": "21095.pdf",
+      "sha256": "a0003f5ad5274ee84731348bcff8f301cf8f4443ecf6c0b6986a23241cd3d417",
+      "bytes": 90508,
+      "fetchedAt": "2026-12-25T16:34:03.872Z",
+      "fetchedFrom": "https://www.city.soja.okayama.jp/uploaded/attachment/21095.pdf"
+    },
+    {
+      "filename": "16665.pdf",
+      "sha256": "d49b594e30cb7d71b7c99ca09de19cbf63e152363b1202c0186e3548c2990cfa",
+      "bytes": 386921,
+      "fetchedAt": "2026-12-25T16:34:04.532Z",
+      "fetchedFrom": "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf"
+    }
+  ]
+}

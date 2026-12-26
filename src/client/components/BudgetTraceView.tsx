@@ -213,7 +213,7 @@ export default function BudgetTraceView({ v }: { v: any }) {
             {[
               { k: "詳細まで収録", v: `${v.rm.progress.fullCount}団体`, s: "予算→事業→成果→議会（甲府市）" },
               { k: "当初予算まで収録", v: `${(v.rm.progress.fullCount + v.rm.progress.budgetCount).toLocaleString()}団体`, s: "款別＋前年当初比（甲府市を含む）" },
-              { k: "議会の構成", v: `${v.rm.progress.councilCount.toLocaleString()}団体`, s: "予算を議決した時点の会派構成" },
+              { k: "議会の構成", v: `${v.rm.progress.councilCount.toLocaleString()}団体`, s: `予算の議決と会派・賛否（うち会派なし・記載なし ${v.rm.progress.councilNoFactionCount}）` },
               { k: "決算で閲覧可", v: `${v.rm.progress.muniCount.toLocaleString()}市町村`, s: `${v.rm.progress.prefCount}都道府県・${v.rm.progress.kessanRange}` },
               { k: "一次資料", v: `${v.rm.progress.sourceCount}件`, s: `原本${v.rm.progress.fileCount}ファイル・魚拓${v.rm.progress.archivedCount}` },
             ].map((c: any, i: number) => (
@@ -332,7 +332,7 @@ export default function BudgetTraceView({ v }: { v: any }) {
                 {[
                   { k: "詳細まで収録", v: `${v.cov.summary.fullCount}団体`, s: "予算→事業→成果→議会" },
                   { k: "当初予算まで収録", v: `${(v.cov.summary.fullCount + v.cov.summary.budgetCount).toLocaleString()}団体`, s: "款別＋前年当初比（甲府市を含む）" },
-                  { k: "議会の構成", v: `${v.cov.summary.councilCount.toLocaleString()}団体`, s: "予算を議決した時点の会派構成" },
+                  { k: "議会の構成", v: `${v.cov.summary.councilCount.toLocaleString()}団体`, s: `予算の議決と会派・賛否（うち会派なし・記載なし ${v.cov.summary.councilNoFactionCount}）` },
                   { k: "決算で閲覧可", v: `${v.cov.summary.muniCount.toLocaleString()}市町村`, s: `${v.cov.summary.prefCount}都道府県・${v.cov.summary.kessanRange}` },
                   { k: "一次資料", v: `${v.cov.summary.sourceCount}件`, s: `原本${v.cov.summary.fileCount}ファイル・魚拓${v.cov.summary.archivedCount}` },
                   // 「まだ調べていない」と「調べたが収録できない」は意味が違う。件数は derive が算出する
@@ -815,14 +815,37 @@ export default function BudgetTraceView({ v }: { v: any }) {
                 )}
 
                 {/* 議会の構成（予算議決時）— 甲府（full）＋議決時点の構成を確かめた budget 階層の議会。
-                    会派別議席数＋当初予算の議決＋賛否（収録済みの団体）。甲府の賛否は未収録。 */}
+                    会派別議席数＋当初予算の議決＋賛否（収録済みの団体）。会派の無い議会は賛否の帯。 */}
                 {v.council && (
                 <section style={S("background:#FFFFFF; border:1px solid #DFE7EC; border-radius:16px; padding:22px 24px; margin:26px 0;")}>
                   <div style={S("display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:16px;")}>
                     <h2 style={S("margin:0; font-size:16px; font-weight:700;")}>議会の構成（予算議決時）</h2>
-                    <span style={S("font-size:12.5px; color:#5C6B77;")}>{v.council.body} ・ {v.council.seatsLabel} <span style={S("font-family:'IBM Plex Mono',monospace; color:#14181C;")}>{v.council.seatsShown}</span>{v.council.vacancyLabel && <> ・ {v.council.vacancyLabel}</>} ・ {v.council.asOfLabel}現在{v.council.departureLabel}</span>
+                    <span style={S("font-size:12.5px; color:#5C6B77;")}>{v.council.body} ・ {v.council.seatsLabel} <span style={S("font-family:'IBM Plex Mono',monospace; color:#14181C;")}>{v.council.seatsShown}</span>{v.council.vacancyLabel && <> ・ {v.council.vacancyLabel}</>} {!v.council.noFactions && <> ・ {v.council.asOfLabel}現在{v.council.departureLabel}</>}</span>
                   </div>
                   <div style={S("display:flex; gap:30px; flex-wrap:wrap;")}>
+                    {/* 会派の無い議会: 会派の議席の帯の代わりに、当初予算への賛否の帯。賛否が無ければ帯は出さず説明だけ */}
+                    {v.council.noFactions ? (
+                    <div style={S("flex:2 1 380px; min-width:300px;")}>
+                      {v.council.noFactions.bars.map((vb: any, k: number) => (
+                        <div key={k} style={S("margin-bottom:14px;")}>
+                          <div style={S("font-size:12.5px; font-weight:600; color:#14181C; margin-bottom:8px;")}>当初予算への賛否</div>
+                          <div style={S("display:flex; height:16px; border-radius:999px; overflow:hidden; margin-bottom:14px; background:#E3EBF0;")}>
+                            {vb.rows.map((r: any, i: number) => (
+                              <span key={i} data-anim="bar" onMouseMove={r.tipMove} onClick={r.tipMove} onMouseLeave={v.hideTip} style={S(`width:${r.w}%; background:${r.sw}; cursor:pointer;`)}></span>
+                            ))}
+                          </div>
+                          {vb.rows.map((r: any, i: number) => (
+                            <div key={i} data-mq="council" style={S("display:grid; grid-template-columns:14px minmax(140px,1fr) 70px; align-items:center; gap:10px; padding:7px 4px; border-bottom:1px solid #ECF2F6; font-size:13px;")}>
+                              <span style={S(`width:10px; height:10px; border-radius:3px; background:${r.sw};`)}></span>
+                              <span style={S("font-weight:600;")}>{r.name}</span>
+                              <span style={S("font-family:'IBM Plex Mono',monospace; text-align:right;")}>{r.countLabel}</span>
+                            </div>
+                          ))}
+                        </div>
+                      ))}
+                      <p style={S("margin:0; font-size:12.5px; color:#5C6B77; line-height:1.8;")}>{v.council.noFactions.note}</p>
+                    </div>
+                    ) : (
                     <div style={S("flex:2 1 380px; min-width:300px;")}>
                       <div style={S("display:flex; height:16px; border-radius:999px; overflow:hidden; margin-bottom:14px; background:#E3EBF0;")}>
                         {v.council.factions.map((cp: any, i: number) => (
@@ -844,6 +867,7 @@ export default function BudgetTraceView({ v }: { v: any }) {
                         ))}
                       </div>
                     </div>
+                    )}
                     <div style={S("flex:1 1 240px; min-width:220px;")}>
                       <div style={S("background:#F1F6F9; border-radius:12px; padding:16px 18px; margin-bottom:12px;")}>
                         <div style={S("display:flex; align-items:center; gap:8px; margin-bottom:10px; flex-wrap:wrap;")}>
@@ -857,7 +881,8 @@ export default function BudgetTraceView({ v }: { v: any }) {
                         <p style={S("margin:10px 0 0; font-size:11px; color:#8494A0; line-height:1.7;")}>{v.council.voteNote}</p>
                       </div>
                       <div style={S("display:flex; gap:6px; flex-wrap:wrap; font-size:11.5px;")}>
-                        <HoverBox as="button" onClick={v.council.rosterOpen} style={S("border:1px solid #C6D2DA; background:#FFFFFF; color:#5C6B77; border-radius:999px; padding:3px 11px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif; font-size:11.5px;")} hoverStyle={S("border-color:#1798D0; color:#1798D0;")}>出典：{v.council.rosterTitle}（{v.council.rosterAction}）</HoverBox>
+                        {v.council.rosterOpen && <HoverBox as="button" onClick={v.council.rosterOpen} style={S("border:1px solid #C6D2DA; background:#FFFFFF; color:#5C6B77; border-radius:999px; padding:3px 11px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif; font-size:11.5px;")} hoverStyle={S("border-color:#1798D0; color:#1798D0;")}>出典：{v.council.rosterTitle}（{v.council.rosterAction}）</HoverBox>}
+                        {v.council.noFactions?.chips.map((ec: any, k: number) => <HoverBox key={k} as="button" onClick={ec.open} style={S("border:1px solid #C6D2DA; background:#FFFFFF; color:#5C6B77; border-radius:999px; padding:3px 11px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif; font-size:11.5px;")} hoverStyle={S("border-color:#1798D0; color:#1798D0;")}>出典：{ec.title}（{ec.action}）</HoverBox>)}
                         <HoverBox as="button" onClick={v.council.resultOpen} style={S("border:1px solid #C6D2DA; background:#FFFFFF; color:#5C6B77; border-radius:999px; padding:3px 11px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif; font-size:11.5px;")} hoverStyle={S("border-color:#1798D0; color:#1798D0;")}>出典：{v.council.resultTitle}（{v.council.resultAction}）</HoverBox>
                         {v.council.departureChips.map((dc: any, k: number) => <HoverBox key={k} as="button" onClick={dc.open} style={S("border:1px solid #C6D2DA; background:#FFFFFF; color:#5C6B77; border-radius:999px; padding:3px 11px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif; font-size:11.5px;")} hoverStyle={S("border-color:#1798D0; color:#1798D0;")}>出典：{dc.title}（{dc.action}）</HoverBox>)}
                         {v.council.voteOpen && <HoverBox as="button" onClick={v.council.voteOpen} style={S("border:1px solid #C6D2DA; background:#FFFFFF; color:#5C6B77; border-radius:999px; padding:3px 11px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif; font-size:11.5px;")} hoverStyle={S("border-color:#1798D0; color:#1798D0;")}>出典：{v.council.voteSourceTitle}（{v.council.voteAction}）</HoverBox>}
