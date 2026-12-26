@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ainan-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:50.155Z",
+  "fiscalYear": "R8",
+  "body": "愛南町議会",
+  "seats": 14,
+  "asOf": "2026-03-19",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "愛南町議会 議会議員の紹介（令和8年3月6日現在）",
+        "url": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/giinshokai/giinshokai.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "あいなん議会だより第6号（令和8年5月29日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "愛南町議会基本条例（逐条解説）",
+        "url": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/files/20220901-tikujokaisetsu.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "第26号議案",
+    "billName": "令和８年度愛南町一般会計予算",
+    "sessionLabel": "令和8年第1回愛南町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "GetText3_R080319A_171851.html"
+    }
+  },
+  "rosterTitle": "愛南町議会 会議録 令和8年第1回定例会（第2日 3月19日）第26号議案の採決",
+  "resultTitle": "愛南町議会 会議録 令和8年第1回定例会（第2日 3月19日）第26号議案の採決"
+}

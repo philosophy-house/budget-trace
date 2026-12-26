@@ -47923,6 +47923,72 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "本サイトに掲載の文章、画像などの著作権は、四国中央市または原著作者に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイトに掲載の文章、画像などについて無断で複製・転用することを禁止します。",
     "target": "page"
   },
+  "/sources/uchiko-shigikai-r8/145845_336650_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/life/145845_336650_misc.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-shigikai-r8/GetHTML_R080318TEIREI_0.html": {
+    "mode": "origin",
+    "href": "https://www.kensakusystem.jp/uchiko-vod/cgi-bin4/GetHTML.exe?hvmwxco1towvmwpukl/R080318TEIREI.html/0/10/1/0/0",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-shigikai-r8/143617_312962_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/life/143617_312962_misc.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-shigikai-r8/143617_335733_misc.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchiko.ehime.jp/uploaded/life/143617_335733_misc.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/uchiko-shigikai-r8/r062RG00001098.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00001098.html",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "page"
+  },
+  "/sources/uchiko-shigikai-r8/r062RG00000698.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00000698.html",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "page"
+  },
+  "/sources/ainan-shigikai-r8/GetText3_R080319A_171851.html": {
+    "mode": "origin",
+    "href": "https://www.kensakusystem.jp/ainan/cgi-bin3/GetText3.exe?y3ml1uj5hddo11mo3e/R080319A/171851/10/1//0/0",
+    "license": "「愛南町公式ホームページ」に掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町または情報提供者に帰属します。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、愛南町の許可・承諾を得ないままほかのメディアへ引用・転載することはお断りします。",
+    "target": "file"
+  },
+  "/sources/ainan-shigikai-r8/GetText3_R080319A_0.html": {
+    "mode": "origin",
+    "href": "https://www.kensakusystem.jp/ainan/cgi-bin3/GetText3.exe?y3ml1uj5hddo11mo3e/R080319A/0/10/1//0/0",
+    "license": "「愛南町公式ホームページ」に掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町または情報提供者に帰属します。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、愛南町の許可・承諾を得ないままほかのメディアへ引用・転載することはお断りします。",
+    "target": "file"
+  },
+  "/sources/ainan-shigikai-r8/20220901-tikujokaisetsu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/files/20220901-tikujokaisetsu.pdf",
+    "license": "「愛南町公式ホームページ」に掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町または情報提供者に帰属します。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、愛南町の許可・承諾を得ないままほかのメディアへ引用・転載することはお断りします。",
+    "target": "file"
+  },
+  "/sources/ainan-shigikai-r8/gaiyo_2021.html": {
+    "mode": "origin",
+    "href": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/gaiyo_2021.html",
+    "license": "「愛南町公式ホームページ」に掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町または情報提供者に帰属します。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、愛南町の許可・承諾を得ないままほかのメディアへ引用・転載することはお断りします。",
+    "target": "page"
+  },
+  "/sources/ainan-shigikai-r8/giinshokai.html": {
+    "mode": "origin",
+    "href": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/giinshokai/giinshokai.html",
+    "license": "「愛南町公式ホームページ」に掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町または情報提供者に帰属します。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、愛南町の許可・承諾を得ないままほかのメディアへ引用・転載することはお断りします。",
+    "target": "page"
+  },
   "/sources/saga-ken-gikai-r8/giin-ichiran_20250707.html": {
     "mode": "origin",
     "href": "https://www.pref.saga.lg.jp/gikai/kiji00366725/index.html",

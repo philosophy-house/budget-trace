@@ -1,0 +1,156 @@
+{
+  "docType": "council-composition",
+  "sourceId": "uchiko-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:49.889Z",
+  "fiscalYear": "R8",
+  "body": "内子町議会",
+  "seats": 13,
+  "asOf": "2026-03-18",
+  "teisu": 13,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 13,
+      "isIndependent": true,
+      "members": [
+        "酒井勝也",
+        "松田修",
+        "西口邦彦",
+        "城戸司",
+        "向井一富",
+        "久保美博",
+        "森永和夫",
+        "菊地幸雄",
+        "大木雄",
+        "山本徹",
+        "下野安彦",
+        "山崎正史",
+        "泉浩壽"
+      ],
+      "locator": {
+        "file": "145845_336650_misc.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "内子町議会 議員紹介（2026年6月3日更新）",
+        "url": "https://www.town.uchiko.ehime.jp/uploaded/life/143617_335733_misc.pdf"
+      },
+      {
+        "kind": "議会だより",
+        "title": "内子町議会だより 第57号（令和8年5月発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "内子町議会基本条例",
+        "url": "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00001098.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "30",
+    "billName": "令和８年度内子町一般会計予算について",
+    "sessionLabel": "第154回定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "145845_336650_misc.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "第154回定例会 付議事件名及び議決結果一覧表",
+  "resultTitle": "第154回定例会 付議事件名及び議決結果一覧表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "第154回定例会 付議事件名及び議決結果一覧表",
+    "sourceFile": "145845_336650_misc.pdf",
+    "columns": [
+      {
+        "label": "酒井勝也",
+        "faction": "無会派",
+        "member": "酒井勝也",
+        "stance": "賛成"
+      },
+      {
+        "label": "松田修",
+        "faction": "無会派",
+        "member": "松田修",
+        "stance": "賛成"
+      },
+      {
+        "label": "西口邦彦",
+        "faction": "無会派",
+        "member": "西口邦彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "城戸司",
+        "faction": "無会派",
+        "member": "城戸司",
+        "stance": "賛成"
+      },
+      {
+        "label": "向井一富",
+        "faction": "無会派",
+        "member": "向井一富",
+        "stance": "賛成"
+      },
+      {
+        "label": "久保美博",
+        "faction": "無会派",
+        "member": "久保美博",
+        "stance": "賛成"
+      },
+      {
+        "label": "森永和夫",
+        "faction": "無会派",
+        "member": "森永和夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "菊地幸雄",
+        "faction": "無会派",
+        "member": "菊地幸雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "大木雄",
+        "faction": "無会派",
+        "member": "大木雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "山本徹",
+        "faction": "無会派",
+        "member": "山本徹",
+        "stance": "賛成"
+      },
+      {
+        "label": "下野安彦",
+        "faction": "無会派",
+        "member": "下野安彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "山崎正史",
+        "faction": "無会派",
+        "member": "山崎正史",
+        "stance": "賛成"
+      },
+      {
+        "label": "泉浩壽",
+        "faction": "無会派",
+        "member": "泉浩壽",
+        "stance": "議長"
+      }
+    ]
+  }
+}

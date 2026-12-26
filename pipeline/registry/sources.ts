@@ -61201,6 +61201,77 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url":"https://www.city.shikokuchuo.ehime.jp/uploaded/attachment/32449.pdf","title":"広報四国中央 令和8年5月号 議会だより（P31-40）議案等の賛否（令和8年第1回定例会）","alsoUrls":["https://web.archive.org/web/20260314224055id_/https://www.city.shikokuchuo.ehime.jp/site/gikai/49754.html"],"farOk":["decidedDate"],"decidedDateText":"3月26日 木曜日 午前10時 本会議（委員長報告、表決、閉会）","billNo":"議案 22","billName":"一般会計予算","sessionLabel":"令和8年第1回定例会","decidedDate":"2026-03-26","result":"可決"},
     },
   },
+  // ---- 第239巡（議会の構成・四国の町。docs §6-51）----
+  {
+    // 内子町議会（愛媛県喜多郡・団体コード 384224）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26）: 議員紹介の PDF（13人・当選回数・所属政党・委員会の欄だけで会派の欄は無い）、議会だより第57号、議会基本条例。どれも「会派」0回。だより第53・55・56・58・59号（第54号は未確認）と、会議録（令和7年12月・令和8年1月・3月・6月）も本文の検索で0回。例規集の第2編に政務活動費の条例は無い
+    // ⚠ 議員紹介は 2026-06-03 更新の版（議決より後）。所属政党の欄（自由民主党・公明党・無所属）は会派ではない
+    // 賛否: 議決結果一覧表（物理 p.2）の12人の列と記号（賛成12）。議長 泉浩壽の列は斜線で、同じ表に「泉議員は議長のため、採決に加わりません。」。議長の氏名は議員人事一覧（令和7年5月1日改選）で確かめる。列見出しは縦書きなので座標で照合する（headerBbox）
+    // ⚠ 議決日は一覧表に無い。議会のインターネット配信（kensakusystem.jp・GetHTML.exe の GET の固定 URL・Shift_JIS）の「令和 8年 3月定例会（第3日 3月18日）」の目次に「日程第３１ 議案第３０号 令和８年度内子町一般会計予算について」がある（呉と同じ型）。会議録（147119_336952_misc.pdf）も3月18日に「議案第３０号」を起立全員で可決。議会だより第57号 p.2 の日程の欄は議決を「19日」と書くが、同じページの会期は「３月３日から18日まで」で、会議録・配信とも18日なので18日を採った
+    // 会議録と議会だよりは raw に入れない（人事案件の候補者・町民の氏名がある）
+    // 議案番号は一覧表の「議案番号」の欄の字のまま（30）
+    // ライセンス: 予算の行と同じ町サイトの原文。例規集（g-reiki.net）と配信（kensakusystem.jp）は事業者のサイト
+    id: "uchiko-shigikai-r8",
+    title: "令和8年度 内子町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "内子町議会",
+    url: null,
+    urls: [
+      "https://www.town.uchiko.ehime.jp/uploaded/life/145845_336650_misc.pdf",
+      "https://www.kensakusystem.jp/uchiko-vod/cgi-bin4/GetHTML.exe?hvmwxco1towvmwpukl/R080318TEIREI.html/0/10/1/0/0",
+      "https://www.town.uchiko.ehime.jp/uploaded/life/143617_312962_misc.pdf",
+      "https://www.town.uchiko.ehime.jp/uploaded/life/143617_335733_misc.pdf",
+      "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00001098.html",
+      "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00000698.html",
+    ],
+    landingPage: "https://www.town.uchiko.ehime.jp/site/giansingikekka/145845.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "内子町議会（定数13・団体コード384224）",
+    license: "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として内子町に帰属します。私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "内子町議会",
+      teisu: 13,
+      teisuText: "内子町議会議員の定数は、13人とする",
+      teisuUrl: "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00000698.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "内子町議会 議員紹介（2026年6月3日更新）", "url": "https://www.town.uchiko.ehime.jp/uploaded/life/143617_335733_misc.pdf"}, {"kind": "議会だより", "title": "内子町議会だより 第57号（令和8年5月発行）", "outsideRaw": "町民の氏名・顔写真・年齢があるので raw に入れない。2026-12-26 に全11ページ（印字20ページ）を目視し、本文も検索して「会派」0回"}, {"kind": "議会基本条例", "title": "内子町議会基本条例", "url": "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00001098.html"}]},
+      votes: {"url": "https://www.town.uchiko.ehime.jp/uploaded/life/145845_336650_misc.pdf", "title": "第154回定例会 付議事件名及び議決結果一覧表", "basis": "member", "legend": {"○": "賛成", "×": "反対"}, "legendText": ["〇・・・賛成", "×・・・反対"], "anchor": "令和８年度内子町一般会計予算について", "symbols": "○○○○○○○○○○○○", "headerBbox": true, "columns": [{"label": "酒井勝也"}, {"label": "松田修"}, {"label": "西口邦彦"}, {"label": "城戸司"}, {"label": "向井一富"}, {"label": "久保美博"}, {"label": "森永和夫"}, {"label": "菊地幸雄"}, {"label": "大木雄"}, {"label": "山本徹"}, {"label": "下野安彦"}, {"label": "山崎正史"}], "blank": [{"label": "泉浩壽", "stance": "議長", "evidence": "議 長 泉 浩壽", "evidenceUrl": "https://www.town.uchiko.ehime.jp/uploaded/life/143617_312962_misc.pdf"}]},
+      resolution: {"url": "https://www.town.uchiko.ehime.jp/uploaded/life/145845_336650_misc.pdf", "title": "第154回定例会 付議事件名及び議決結果一覧表", "alsoUrls": ["https://www.kensakusystem.jp/uchiko-vod/cgi-bin4/GetHTML.exe?hvmwxco1towvmwpukl/R080318TEIREI.html/0/10/1/0/0"], "billNo": "30", "billName": "令和８年度内子町一般会計予算について", "sessionLabel": "第154回定例会", "decidedDate": "2026-03-18", "farOk": ["decidedDate"], "decidedDateText": "令和 8年 3月定例会（第3日 3月18日）", "result": "原案可決"},
+    },
+  },
+  {
+    // 愛南町議会（団体コード 385069）。会派の記載が見つからない議会（noFactions・not-found）。確認した資料（2026-12-26）: 議員の紹介のページ（令和8年3月6日現在・14人。欄は当選回数・所属政党・委員会）、議会だより第6号、議会基本条例の逐条解説。どれも「会派」0回
+    // ⚠ 会派が無いことに触れた発言は2件ある（議員全員協議会会議録 20251014-zenkyo.pdf の議員1人の発言「愛南町議会には会派ないので」、議会運営委員会会議録 20260128-giun.pdf「うちは会派でないですけど」）。議会としての公表ではなく議員の発言なので none の根拠にせず、raw にも入れない（docs §6-51）
+    // 議決: 会議録検索システム（kensakusystem.jp・GET の固定 URL・Shift_JIS・拡張子なし ⇒ .html を付けて持つ）の第1回定例会 第2日の議長の発言。議決日はページの見出し「（第2日 3月19日）」で件名の前にあるので farOk。会議録の一般質問などの頁は raw に入れていない
+    // 賛否は入れていない: 議員ごとの表が無い（議長の発言は「全員起立」。出席13人・欠席1人＝12番 濱本元通）。定数14・現員14（議員の紹介のページの14人）
+    // ライセンス: 予算の行と同じ町の公式サイトの原文（要許可）。kensakusystem.jp は事業者のサイトで、独自の利用条件は未確認
+    id: "ainan-shigikai-r8",
+    title: "令和8年度 愛南町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "愛南町議会",
+    url: null,
+    urls: [
+      "https://www.kensakusystem.jp/ainan/cgi-bin3/GetText3.exe?y3ml1uj5hddo11mo3e/R080319A/171851/10/1//0/0",
+      "https://www.kensakusystem.jp/ainan/cgi-bin3/GetText3.exe?y3ml1uj5hddo11mo3e/R080319A/0/10/1//0/0",
+      "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/files/20220901-tikujokaisetsu.pdf",
+      "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/gaiyo_2021.html",
+      "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/giinshokai/giinshokai.html",
+    ],
+    landingPage: "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaikose/gikaikousei.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "愛南町議会（定数14・団体コード385069）",
+    license: AINAN_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "愛南町議会",
+      teisu: 14,
+      teisuText: "愛南町の議員定数は14人としています",
+      teisuUrl: "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/gaiyo_2021.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "愛南町議会 議会議員の紹介（令和8年3月6日現在）", "url": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/giinshokai/giinshokai.html"}, {"kind": "議会だより", "title": "あいなん議会だより第6号（令和8年5月29日発行）", "outsideRaw": "市民の氏名と顔写真があるので raw に入れない。2026-12-26 に全8ページを目視し、本文も検索して「会派」0回"}, {"kind": "議会基本条例", "title": "愛南町議会基本条例（逐条解説）", "url": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/files/20220901-tikujokaisetsu.pdf"}]},
+      resolution: {"url": "https://www.kensakusystem.jp/ainan/cgi-bin3/GetText3.exe?y3ml1uj5hddo11mo3e/R080319A/171851/10/1//0/0", "title": "愛南町議会 会議録 令和8年第1回定例会（第2日 3月19日）第26号議案の採決", "alsoUrls": ["https://www.kensakusystem.jp/ainan/cgi-bin3/GetText3.exe?y3ml1uj5hddo11mo3e/R080319A/0/10/1//0/0"], "billNo": "第26号議案", "billName": "令和８年度愛南町一般会計予算", "sessionLabel": "令和8年第1回愛南町議会定例会", "decidedDate": "2026-03-19", "farOk": ["decidedDate"], "decidedDateText": "（第2日 3月19日）", "result": "原案のとおり可決"},
+    },
+  },
+  // ---- 第239巡ここまで ----
   {
     // 佐賀県議会（団体コード 410004。⚠ 佐賀市議会 412015 とは別団体）。名簿は「議員一覧」（kiji00366725・最終更新日 2025年4月1日・本文「（ ）は所属会派名 期数は当選回数 令和7年4月1日現在」）の議決前の魚拓 20250707064621。選挙区ごとに並び、議員ごとに氏名の直後に会派名を括弧で印字する様式なので label 方式（labelSuffix「)」）で照合した
     // 議決時点の構成【推定】: 議決前の魚拓（2025-07-07）・議決後の魚拓（2026-05-17）・現行（2026-10-31 取得）の本文が同じ（最終更新日 2025年4月1日のまま）。議決当日の議員ごとの採決結果（下）の列は自由民主党17・自由民主党ネクストさが11・県民ネットワーク6・公明党2・日本共産党1 の会派順に並び、名簿の会派と全員一致する（列の順と会派の対応は目視・表に会派の見出しは無い）

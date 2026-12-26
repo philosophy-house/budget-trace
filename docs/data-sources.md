@@ -3173,6 +3173,58 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
 **照合の残った弱さ**: `not-found` の `title` と資料の中身は結び付かない（別のページを議会基本条例と書いても通る）。`outsideRaw` と `legendOutsideRaw` は人の目視だけ。飛騨の議長は列の位置を照合していない（氏名と「議長」の原文だけ）。基準日の原文（`asOfText`）は会派の原文と離れた、ページ内の別の日付でも通る。`none` の原文が議員1人についての記載か議会全体の記載かは、直前の「所属」しか見分けない（「佐藤 会派はありません」は通る）。`everyMember` は出現数だけを見るので、注記の「無会派」が混ざると1人分ずれる。**`none` は名簿の全体を目視する**。
 改ざんの確認は15通り（原文・基準日・記号・列の並び・議長・定数・凡例・確認資料の種類）で、資料の取り違え1通りだけが通った。レビューで見つかった抜け道（会派欄の「会派なし」や「会派がない議員は…」の断片・「12月3日」を2月3日と読む・会派ありの議会での legendOutsideRaw・議長の書き落とし）は塞いだ。既存の議会13件を読み直し、版番号と時刻のほかに差が無いことを確かめた。
 
+#### 6-51. 四国の14町へ広げた（2026-12-26・第239巡・council-transcribed 0.9.0）
+
+会派の無い議会の書き方（§6-42）を使い、愛媛8町・香川4町・徳島2町を4体の並列の作業者で偵察した。着手前に `pipeline:inflight` で照合し（重なりなし）、#624 の draft で宣言した。
+**内子町・愛南町の2町を収録**し、12町を見送った。14町とも会派の名前は見つかっておらず、「会派は無い」と議会が公表した原文も無い。パーサは変えていない。
+見送りの内訳は、**条例なし8町**（久万高原・砥部・松野・鬼北・小豆島・三木・琴平・勝浦）、**議決の原文が個人の情報の載った資料にしか無い3町**（松前・伊方・綾川）、**パーサ待ち1町**（北島）。
+条例なしの8町は、名簿とだよりの「会派」がすべて0件。確認日はすべて 2026-12-26。「0件」は、断りのない限り、テキスト層を空白抜きで検索した結果。
+
+**収録した2町**（どちらも not-found。license は予算の行と同じ原文で要許可）:
+- **内子町**（384224・`uchiko-shigikai-r8`）: 賛成12・議長1（泉浩壽・議長の列は斜線）。定数13
+  - 議員紹介の PDF・議会だより第57号（町民の氏名・顔写真・年齢があるので raw の外で目視）・議会基本条例のどれにも「会派」は無い。議員紹介は 2026-06-03 更新で議決より後の版なので、議決時の13人は賛否表の列で確かめた
+  - **議決日は間接の照合**: 議決結果一覧表に日付が無く、議会の録画配信（kensakusystem.jp）の目次「令和 8年 3月定例会（第3日 3月18日）」にある「議案第３０号」で確かめた。会議録 `https://www.town.uchiko.ehime.jp/uploaded/life/147119_336952_misc.pdf` も3月18日の可決（人事案件の候補者の氏名があり raw に入れない）。⚠ だより第57号 p.2 の日程の欄だけは議決を「19日」と書くが、同じページの会期は18日まで
+- **愛南町**（385069・`ainan-shigikai-r8`）: 賛否なし（議長の発言は「全員起立」で、議員ごとの表が無い。出席13・欠席1）。定数14
+  - 議員の紹介のページ・議会基本条例の逐条解説は raw にあり、「会派」が無いことをパーサが見る。議会だより第6号（市民の氏名・顔写真）は raw の外で目視
+  - ⚠ **会派が無いことに触れた議員の発言が2件ある**: 議員全員協議会会議録（令和7年10月14日）「まあ愛南町議会には会派ないので」 `https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/kaigiroku/files/20251014-zenkyo.pdf`、議会運営委員会会議録（令和8年1月28日）「うちは会派でないですけど」 `…/kaigiroku/files/20260128-giun.pdf`。
+    `none` にすると画面に「議会の公表」と出るが、これは議員の発言なので使わなかった。全員協議会の会議録には特定の議員への疑いを言い合う部分もあり、raw に入れていない。`none` で載せ直すかは人の判断
+  - 議決は会議録検索システムの GET の固定 URL（採決の発言と議事日程の2頁だけ。一般質問などの頁は入れていない）
+
+**見送り — 条例なし（議会基本条例が無く、3種がそろわない）**。例規集の議会の章の一覧で確かめた:
+- **久万高原町**（383864）: 例規集 `https://www1.g-reiki.net/kumakogen/reiki_taikei/r_taikei_02.html`。名簿 `https://www.kumakogen.jp/site/gikai/1253.html` 0件、だより第49号 `https://www.kumakogen.jp/uploaded/attachment/15166.pdf` 0件、会議録（R7年5月・12月、R8年1月・3月・6月）0件。
+  議決は `https://www.kumakogen.jp/uploaded/life/25958_49363_misc.pdf`「議案第28号 令和８年度久万高原町一般会計予算」令和8年3月13日・原案のとおり可決。会議録では異議なしの採決で議員ごとの賛否は無い。定数11 `https://www1.g-reiki.net/kumakogen/reiki_honbun/r032RG00000691.html`（議決日は11人在職・今の名簿は欠員1）
+- **砥部町**（384020）: 例規集 `https://www.town.tobe.ehime.jp/section/reiki/reiki_taikei/r_taikei_02.html`。名簿 `https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/3/2282.html` 0件、だより第85号 `https://www.town.tobe.ehime.jp/material/files/group/17/227.pdf` 0件。⚠ 同じフォルダの 237.pdf・242.pdf p.15 の「会派制をとっていない」は**視察先の宇多津町議会**のこと。
+  議決は `…/group/17/226.pdf`「議案第18号 令和８年度砥部町一般会計予算」R8.3.13・可決（会議録 225.pdf で議案18〜24号を一括、全員起立）。定数15 `https://www.town.tobe.ehime.jp/section/reiki/reiki_honbun/r061RG00000557.html`（議決時の欠員は未確認）
+- **松野町**（384844）: 例規集 `https://www1.g-reiki.net/town.matsuno.ehime/reiki_taikei/r_taikei_02.html`。名簿 `https://www.town.matsuno.ehime.jp/site/gikai/11052.html` 0件（党派は全員「無所属」。「無会派」ではない）、だより第10号・第11号（`/uploaded/attachment/7134.pdf`・`7270.pdf`）0件。
+  議決は `/uploaded/attachment/7014.pdf`「議案第33号 令和８年度松野町一般会計予算【原案可決】」2026-03-13（会議録では起立全員）。定数7 `https://www1.g-reiki.net/town.matsuno.ehime/reiki_honbun/o264RG00000025.html`
+- **鬼北町**（384887）: 例規集 `https://www.town.kihoku.ehime.jp/reiki_int/reiki_taikei/r_taikei_02.html`。名簿 `/site/gikai/964.html` 0件、だより第10号 `/uploaded/life/35088_67601_misc.pdf` 0件（画像だけなので目視）、R7・R8 の会議録24本 0件。
+  議決は会議録 `/uploaded/life/37101_71498_misc.pdf`「議案第41号 令和８年度鬼北町一般会計予算について」2026-03-18・起立多数で可決（議員ごとの賛否なし。監査委員の選任の氏名が載っている見込みで、使う前に全文の確認が要る）。定数12 `/reiki_int/reiki_honbun/r060RG00000604.html`
+- **小豆島町**（373249）: 例規集 `https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html`。名簿（年齢つき）0件、だより80号 `https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf` 0件、R4〜R8 の会議録 0件。
+  議決は会議録 `https://www.town.shodoshima.lg.jp/material/files/group/20/kaigiroku_260313.pdf`「議案第７号令和８年度小豆島町一般会計予算は委員長報告のとおり可決されました」2026-03-13・起立多数（人数と議員ごとの賛否は無い。22ページの通読はまだ）。定数14 `https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_honbun/r262RG00000522.html`
+- **三木町**（373419）: 例規集 `https://www.town.miki.lg.jp/reiki_int/reiki_taikei/r_taikei_02_01.html`。名簿 `https://www.town.miki.lg.jp/life/dtl.php?hdnKey=4621`（住所・職業つき）0件、だより No.195 `https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089` 0件。
+  議決と賛否はだより No.195 p.9「議案第16号 令和8年度三木町一般会計予算 可決」（賛成13・反対1 渡辺達実・議長1 市原信夫。凡例「○ 賛成　● 反対　－ 議長」）。議決日は 3/19 と【推定】。p.8 に農業委員の氏名・大字・年齢、p.16 に住民の氏名があり raw に入れられない ⇒ **条例なしを認めても、議決の別の資料が要る**。定数16 `https://www.town.miki.lg.jp/reiki_int/reiki_honbun/o118RG00000008.html`（賛否表は15人）
+- **琴平町**（374032）: 例規集 `https://ops-jg.d1-law.com/opensearch/?jctcd=8A8BC64815`。名簿 `https://www.town.kotohira.kagawa.jp/site/gikai/1259.html`（生年月日・職業つき）0件、だより第62号 `https://www.town.kotohira.kagawa.jp/uploaded/attachment/6121.pdf` 0件（画像だけなので目視）、会議録検索でも町の会派の記載は無い。町議会の概要 `/site/gikai/1654.html` は「政務活動費 なし」。
+  議決と賛否はだより p.9（議案第２号・賛成7・反対2 眞鍋・山神・議長1 渡辺）、議決日 2026-03-23。⚠ 同じページの「全会一致で可決した議案」の一覧にも議案第2号があり、表と食い違う。だよりは人権擁護委員候補の氏名と生徒の写真があり raw に入れられない。代わりは会議録検索 `http://www.kensakusystem.jp/kotohira/` の固定 URL（採決の部分は未読）
+- **勝浦町**（徳島・363014）: 例規集 `https://en3-jg.d1-law.com/katsuura/d1w_reiki/bunya_00200000010000.html`。名簿 `https://www.town.katsuura.lg.jp/gikai/gikaigiin/giin.html`（住所つき）0件、だより第104号・第105号 0件、3月の会議録7本 0件。
+  議決は会議録 `https://www.town.katsuura.lg.jp/_files/00661072/r8_3-7.pdf` p.36〜37「議案第15号」2026-03-23・起立多数・原案のとおり可決。同じ会議録に人権擁護委員候補の住所・氏名・生年月日があり raw に入れられない ⇒ **条例なしを認めても、議決の別の資料が要る**
+
+**見送り — 議決の原文が、個人の情報の載った資料にしか無い**（3種はそろい、どれも「会派」0件。議決の資料さえあれば not-found で載せられる）:
+- **松前町**（愛媛・384011）: 議会基本条例 `https://www.town.masaki.ehime.jp/reiki_int/reiki_honbun/o242RG00000596.html`、名簿 `/site/gikai/26096.html`（生年月日つき）、だより No.129 `/uploaded/attachment/24550.pdf`（町民の投稿・教育委員の氏名と写真）。
+  議決は会議録 `/uploaded/attachment/24549.pdf`「議案第22号」3月18日・異議なし・委員長の報告どおり可決（教育委員会委員の候補者の氏名あり）。定数14 `/reiki_int/reiki_honbun/o242RG00000013.html`
+- **伊方町**（384429）: 議会基本条例 `https://www.town.ikata.ehime.jp/reiki_int/reiki_honbun/r099RG00001087.html`、名簿 `/uploaded/attachment/15992.pdf`（生年月日つき）、だより第84号 `/uploaded/attachment/17594.pdf`（任命者の氏名と地区名・児童の写真）。
+  議決は会議録 `/uploaded/attachment/17520.pdf`「議案第25号 令和8年度伊方町一般会計予算」2026-03-13・原案のとおり可決（議案25〜30号を一括・異議なし。教育長・監査委員などの候補者の氏名と経歴あり）。定数14 `/reiki_int/reiki_honbun/r099RG00000582.html`
+- **綾川町**（373877）: 議会サイトは別ドメイン `https://ayagawa-gikai.jp/`。議会基本条例 `https://www1.g-reiki.net/town.ayakawa/reiki_honbun/r263RG00000732.html`、議決前の名簿の魚拓 `https://web.archive.org/web/20260309203345id_/https://ayagawa-gikai.jp/profile1.html`（16人・個人の情報なし。今のページは改選後）、だより No.80 `https://ayagawa-gikai.jp/img/gikaidayori80-1.pdf`。
+  議決は会議録 `https://ayagawa-gikai.jp/img/kaigiroku0803-2B.pdf`「議案第12号」2026-03-19・原案のとおり可決（任命同意の対象者の住所・生年月日あり）、賛否はだより No.80 p.5（賛成13・反対1 三好和幸・欠席1 福家功・議長1 河野雅廣。p.3 に同じ対象者の氏名・顔写真）。
+  ⚠ 定数条例の14人は次の一般選挙からの適用で、議決時の定数ではない。⚠ 予算の行（`ayagawa-yosansho-r8`）のコメントと §13-143 は「附帯決議つき」と書くが、だより No.80 p.5 では附帯決議（発議第6号）は**原案否決（賛 3、反 11）**。直すのは別の票
+
+**パーサ待ち — 北島町**（364029）: not-found の3種はそろう（議会基本条例 `https://www.town.kitajima.lg.jp/reiki/reiki_honbun/o025RG00000007.html`・住所つきの名簿 `/docs/217784.html`・だより第45号。どれも0件。だよりの4〜9・11ページはテキストの検索だけ）。
+- 議決は会議録 `https://www.town.kitajima.lg.jp/fs/6/1/9/9/5/8/_/%E4%BC%9A%E8%AD%B0%E9%8C%B2HP%E7%94%A8R08-1.pdf`「議案第２１号 令和８年度北島町一般会計予算 … 原案可決」（3月18日閉会）。件名と「原案可決」の間に約530字の説明文が入り、`afterWindow` の上限200字で届かない。1ページ目の「いずれも原案のとおり可決されました」を `resultBlock` に書いても、件名と別のページなので通らない（try-council で確認）
+- **要る変更**: 件名から次の「議案第○号」の手前までを、ページをまたいで1つの区間とし、その中の結果語がただ1つで書き写しと同じことを見る。字数の上限を広げるだけだと隣の議案の結果に当たる。定数13 `/reiki/reiki_honbun/o025RG00000384.html`。⚠ 議案第29号「…一般会計予算に対する附帯決議」は別の議案
+
+**人の判断が要ること**: 条例なしの議会を、名簿とだよりの0件だけで載せるか（認めれば、久万高原・砥部・松野・小豆島は議決と定数の原文がすぐ使える見込み。鬼北・琴平は議決の資料の確認が先、三木・勝浦は別の資料が要る）／議決の照合にも raw の外の目視を認めるか（松前・伊方・綾川・三木・勝浦）／愛南町の扱い（上）。
+
+**魚拓は未登録**（親セッションがまとめて行う）。上書きされそうなもの: 内子町の議員紹介と人事一覧（議員の異動で差し替わる）・録画配信の目次（掲載期限は未確認）、愛南町の議員の紹介と議会の概要（`gaiyo_2021.html`）。kensakusystem.jp の頁が Wayback に取れるかは未確認。
+
 ### 7. 甲府市 事務事業評価 詳細票（事業報告・成果）（kofu-jigyou-houkoku-r6/r7）
 
 ダッシュボードの「事業報告（成果）」の原典。**予算→執行→成果を1事業で通して見られる**唯一の一次資料。

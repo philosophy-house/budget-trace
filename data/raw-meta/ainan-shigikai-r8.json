@@ -1,0 +1,46 @@
+{
+  "sourceId": "ainan-shigikai-r8",
+  "files": [
+    {
+      "filename": "GetText3_R080319A_171851.html",
+      "sha256": "deba77d219ef187bd161c76a692ced45a7bf6ba3b9cd37ad088b926ea6b6d7c5",
+      "bytes": 857,
+      "fetchedAt": "2026-12-26T11:37:45.835Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/ainan/cgi-bin3/GetText3.exe?y3ml1uj5hddo11mo3e/R080319A/171851/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "GetText3_R080319A_0.html",
+      "sha256": "47c5a525dc329098c36e6fc8dc82d78d2d02e1c7a148f54f2603837fea444619",
+      "bytes": 4662,
+      "fetchedAt": "2026-12-26T11:37:46.552Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/ainan/cgi-bin3/GetText3.exe?y3ml1uj5hddo11mo3e/R080319A/0/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "20220901-tikujokaisetsu.pdf",
+      "sha256": "e034caf0a3defae158743dc35fadde941662b4c56a4ba4c0cf0cc2d2e89b1098",
+      "bytes": 396012,
+      "fetchedAt": "2026-12-26T11:37:47.519Z",
+      "fetchedFrom": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/files/20220901-tikujokaisetsu.pdf"
+    },
+    {
+      "filename": "gaiyo_2021.html",
+      "sha256": "022b7df8b293cc726265d17f2dbb210f0c2ee33b526744bee9bfd4a4a91903e2",
+      "bytes": 31449,
+      "fetchedAt": "2026-12-26T11:37:48.258Z",
+      "fetchedFrom": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/gaiyo_2021.html"
+    },
+    {
+      "filename": "giinshokai.html",
+      "sha256": "ab1116c22c69ae728a9146f144b25737a6dcbe62dd571f1b1e7949a193e069bc",
+      "bytes": 38287,
+      "fetchedAt": "2026-12-26T11:37:48.998Z",
+      "fetchedFrom": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/giinshokai/giinshokai.html"
+    }
+  ]
+}
