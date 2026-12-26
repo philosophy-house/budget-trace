@@ -1,0 +1,36 @@
+{
+  "sourceId": "daisen-tottori-chogikai-r8",
+  "files": [
+    {
+      "filename": "dai-2-kai-teireikai-3-gatu-24-niti-giketu-fun.pdf",
+      "sha256": "183726a60ed42903e97f616acf66736c09d5dc42b44a34e8e01ae2feb0db62d8",
+      "bytes": 175585,
+      "fetchedAt": "2026-12-26T11:41:28.116Z",
+      "fetchedFrom": "https://www.daisen.jp/user/filer_public/b6/1d/b61df48f-44a0-41c4-b121-1c4bb45a7366/dai-2-kai-teireikai-3-gatu-24-niti-giketu-fun.pdf"
+    },
+    {
+      "filename": "u119.html",
+      "sha256": "3e6bb9a3983f9ea6c3caee6dbdc65a1bb5233bbac301f9b2cd8891ba356818e4",
+      "bytes": 17194,
+      "fetchedAt": "2026-12-26T11:41:29.060Z",
+      "fetchedFrom": "https://www.daisen.jp/gikai/2/u119/",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "r148RG00000578.html",
+      "sha256": "717cca88b39392e711d9d9486dac21cb1e3c7426d3da403ae4b7ba7f4d8aedaa",
+      "bytes": 10544,
+      "fetchedAt": "2026-12-26T11:41:29.510Z",
+      "fetchedFrom": "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000578.html"
+    },
+    {
+      "filename": "r148RG00000767.html",
+      "sha256": "11c20e5c728df5016f43326337a9f5b651d5b0e7f86a3857d72151f19eca2cd5",
+      "bytes": 53512,
+      "fetchedAt": "2026-12-26T11:41:29.958Z",
+      "fetchedFrom": "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000767.html"
+    }
+  ]
+}

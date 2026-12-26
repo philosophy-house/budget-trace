@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "aso-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:49:25.008Z",
+  "fiscalYear": "R8",
+  "body": "阿蘇市議会",
+  "seats": 18,
+  "asOf": "2026-03-16",
+  "teisu": 18,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "阿蘇市議会 議員名簿（2026年12月26日確認）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "阿蘇市議会だより「かるでら」第79号（2026年5月）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "阿蘇市議会基本条例",
+        "url": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H503901010027"
+      },
+      {
+        "kind": "会議録",
+        "title": "令和8年第1回定例会 会議録（3月16日・委員長報告から採決まで）",
+        "url": "https://www.city.aso.kumamoto.jp/files/uploads/2026/08/R8_vol1_teirei_question_report.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第21号",
+    "billName": "令和８年度阿蘇市一般会計予算について",
+    "sessionLabel": "令和8年第1回阿蘇市議会定例会",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R8_vol1_teirei_deliberation_result.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第1回阿蘇市議会定例会 審議結果",
+  "resultTitle": "令和8年第1回阿蘇市議会定例会 審議結果"
+}

@@ -1,0 +1,40 @@
+{
+  "sourceId": "hoki-chogikai-r8",
+  "files": [
+    {
+      "filename": "tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf",
+      "sha256": "df37a74e0750f6b030c8a5f3f114ec4fcea09e70a333852ea4a1b70bbb447316",
+      "bytes": 142242,
+      "fetchedAt": "2026-12-26T11:41:31.535Z",
+      "fetchedFrom": "https://www.houki-town.jp/user/filer_public/a3/7e/a37e6508-7d51-4f5d-909b-6c91a9d7eb30/tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf"
+    },
+    {
+      "filename": "yi-an-nidui-suruyi-yuan-nozan-fou.pdf",
+      "sha256": "5c088115f94700bb90e092118ed9fe877798a986122327d055a02e5fc64560ac",
+      "bytes": 148684,
+      "fetchedAt": "2026-12-26T11:41:32.514Z",
+      "fetchedFrom": "https://www.houki-town.jp/user/filer_public/dc/d9/dcd938a2-a02a-4c51-9b32-0074ea4a5639/yi-an-nidui-suruyi-yuan-nozan-fou.pdf"
+    },
+    {
+      "filename": "hpgong-biao-yong-bo-qi-ting-yi-hui-gou-cheng-yuan-ming-bo-r81218.pdf",
+      "sha256": "ecda1dc5a314852c51897864ded3532e6ad105ab35bb37b4ca5fa0a3423e0c02",
+      "bytes": 83477,
+      "fetchedAt": "2026-12-26T11:41:33.214Z",
+      "fetchedFrom": "https://www.houki-town.jp/user/filer_public/7f/0d/7f0d6dd1-ce37-4808-bebd-47621b148e73/hpgong-biao-yong-bo-qi-ting-yi-hui-gou-cheng-yuan-ming-bo-r81218.pdf"
+    },
+    {
+      "filename": "r087RG00000619.html",
+      "sha256": "7a0534cff946a1277ee733bf68a921132ff82e1074c9090b129e765d09a18765",
+      "bytes": 6008,
+      "fetchedAt": "2026-12-26T11:41:33.644Z",
+      "fetchedFrom": "https://www1.g-reiki.net/houki/reiki_honbun/r087RG00000619.html"
+    },
+    {
+      "filename": "r087RG00000907.html",
+      "sha256": "b25b8f8fb276f6da10f5c832d7b667f6c4db372adaa8a61ed58ea76400e3e15f",
+      "bytes": 46424,
+      "fetchedAt": "2026-12-26T11:41:34.055Z",
+      "fetchedFrom": "https://www1.g-reiki.net/houki/reiki_honbun/r087RG00000907.html"
+    }
+  ]
+}

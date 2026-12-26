@@ -1,0 +1,33 @@
+{
+  "sourceId": "odai-chogikai-r8",
+  "files": [
+    {
+      "filename": "r8dai1kaiteireikaikaiginokekkanituite.pdf",
+      "sha256": "dbc8b85f057453381be934c7536c83a89d283e510c3943a6173e5c650dc737ea",
+      "bytes": 145650,
+      "fetchedAt": "2026-12-26T11:37:21.009Z",
+      "fetchedFrom": "https://www.odaitown.jp/material/files/group/11/r8dai1kaiteireikaikaiginokekkanituite.pdf"
+    },
+    {
+      "filename": "H425901010036_j.html",
+      "sha256": "b4cf0a0941a6228e5470ca590692ad3336a50405e7d52ae48335659f31ad5278",
+      "bytes": 40950,
+      "fetchedAt": "2026-12-26T11:37:21.074Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/oodai/d1w_reiki/H425901010036/H425901010036_j.html"
+    },
+    {
+      "filename": "H420901010031_j.html",
+      "sha256": "353278ec41052b1419d7b24ca7970412012434319b7a19ad98bca1166c69f26c",
+      "bytes": 12497,
+      "fetchedAt": "2026-12-26T11:37:21.129Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/oodai/d1w_reiki/H420901010031/H420901010031_j.html"
+    },
+    {
+      "filename": "3134.html",
+      "sha256": "ac05401b8ebc9ff3d533615d02f9bb4000a4b6df7f9a5bb40218aa6beaab15c9",
+      "bytes": 52996,
+      "fetchedAt": "2026-12-26T11:37:21.196Z",
+      "fetchedFrom": "https://www.odaitown.jp/soshiki/yakuba/3/4/1/3134.html"
+    }
+  ]
+}

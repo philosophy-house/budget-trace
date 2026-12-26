@@ -1,0 +1,29 @@
+{
+  "sourceId": "kotoura-chogikai-r8",
+  "files": [
+    {
+      "filename": "choucyouteiannichirann0803.pdf",
+      "sha256": "a87b514fc50527bf04a8986d90219973a3aa4dfc512a03d84a31afd6f40d3742",
+      "bytes": 112223,
+      "fetchedAt": "2026-12-26T11:41:22.381Z",
+      "fetchedFrom": "https://www.town.kotoura.tottori.jp/docs/2026032400012/file_contents/choucyouteiannichirann0803.pdf"
+    },
+    {
+      "filename": "meibo-20260220.html",
+      "sha256": "ae53beab199a96ba3fff23e86685fc18a5de37692d1b46c3e9ed8af003875144",
+      "bytes": 45571,
+      "fetchedAt": "2026-12-26T11:41:23.560Z",
+      "fetchedFrom": "https://web.archive.org/web/20260808104949id_/https://www.town.kotoura.tottori.jp/docs/2026020400024/",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "r040RG00000894.html",
+      "sha256": "fccbcce8b7c4aaa2d91733d87bfd32c94a1dd850f31236f92299603cac03d604",
+      "bytes": 58956,
+      "fetchedAt": "2026-12-26T11:41:24.020Z",
+      "fetchedFrom": "https://www1.g-reiki.net/kotoura/reiki_honbun/r040RG00000894.html"
+    }
+  ]
+}

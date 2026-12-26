@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kotoura-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:42:01.172Z",
+  "fiscalYear": "R8",
+  "body": "琴浦町議会",
+  "seats": 16,
+  "asOf": "2026-03-25",
+  "teisu": 16,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "琴浦町議会議員名簿（令和8年2月20日現在）",
+        "url": "https://web.archive.org/web/20260808104949id_/https://www.town.kotoura.tottori.jp/docs/2026020400024/"
+      },
+      {
+        "kind": "議会だより",
+        "title": "ことうら議会だより 第88号（2026年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "琴浦町議会基本条例（平成24年条例第42号）",
+        "url": "https://www1.g-reiki.net/kotoura/reiki_honbun/r040RG00000894.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第27号",
+    "billName": "令和8年度琴浦町一般会計予算",
+    "sessionLabel": "令和8年第3回琴浦町議会(3月)定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "choucyouteiannichirann0803.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第3回琴浦町議会（3月）定例会 付議議案議決結果一覧",
+  "resultTitle": "令和8年第3回琴浦町議会（3月）定例会 付議議案議決結果一覧"
+}

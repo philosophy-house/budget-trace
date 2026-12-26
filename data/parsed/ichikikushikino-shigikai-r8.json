@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ichikikushikino-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:49:24.935Z",
+  "fiscalYear": "R8",
+  "body": "いちき串木野市議会",
+  "seats": 14,
+  "asOf": "2026-03-27",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "いちき串木野市議会議員名簿（令和8年11月4日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "市議会だより いちき串木野 第106号（2026年2月5日）・第107号（2026年5月7日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "いちき串木野市議会基本条例（令和3年4月1日改正）",
+        "url": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/gikaikihonjourei.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "予算議案第1号",
+    "billName": "令和8年度いちき串木野市一般会計予算",
+    "sessionLabel": "令和８年第１回いちき串木野市議会定例会",
+    "decidedDate": "2026-03-27",
+    "decidedDateLabel": "令和8年3月27日",
+    "result": "原案可決",
+    "locator": {
+      "file": "r803giketsu.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回いちき串木野市議会定例会 議決結果",
+  "resultTitle": "令和8年第1回いちき串木野市議会定例会 議決結果"
+}

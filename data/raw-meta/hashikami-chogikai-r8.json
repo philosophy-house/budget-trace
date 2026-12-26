@@ -1,0 +1,26 @@
+{
+  "sourceId": "hashikami-chogikai-r8",
+  "files": [
+    {
+      "filename": "20260312-212758.pdf",
+      "sha256": "f792306d1d49a7af753dde2d23aaf18935b29c11a42c0e0f1e4e6bd5738d7560",
+      "bytes": 153965,
+      "fetchedAt": "2026-12-26T11:37:52.751Z",
+      "fetchedFrom": "https://www.town.hashikami.lg.jp/index.cfm/9,1352,c,html/1352/20260312-212758.pdf"
+    },
+    {
+      "filename": "c064RG00000941.html",
+      "sha256": "ca48d6efa327b5937df0927c02a3a99b30d8800dc83009a066d5e719f45f0938",
+      "bytes": 60416,
+      "fetchedAt": "2026-12-26T11:37:53.513Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.hashikami/reiki_honbun/c064RG00000941.html"
+    },
+    {
+      "filename": "c064RG00000022.html",
+      "sha256": "06e4d3c516053b754c70ec919d80e9c4bddbcddadbc8cc25350cf5f506d01849",
+      "bytes": 7326,
+      "fetchedAt": "2026-12-26T11:37:53.950Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.hashikami/reiki_honbun/c064RG00000022.html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "sourceId": "meiwa-mie-chogikai-r8",
+  "files": [
+    {
+      "filename": "R80319T11meiwateireikai.pdf",
+      "sha256": "4d45037a1c2cec1ad927215570e8b5b0407cf88c5448ddd0a644456c89f7f82e",
+      "bytes": 553239,
+      "fetchedAt": "2026-12-26T11:37:20.757Z",
+      "fetchedFrom": "https://www.town.meiwa.mie.jp/material/files/group/32/R80319T11meiwateireikai.pdf"
+    },
+    {
+      "filename": "H507901010039_j.html",
+      "sha256": "bc2a051c25c6f50157dba6802b95da381f1c178c70b07451f1375e45bc9f5576",
+      "bytes": 37071,
+      "fetchedAt": "2026-12-26T11:37:20.860Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/meiwa/d1w_reiki/H507901010039/H507901010039_j.html"
+    },
+    {
+      "filename": "houkokusyo.pdf",
+      "sha256": "c5436872b05f256a82301af31bdff92ca2755fea0528288c74ab41172ff1a346",
+      "bytes": 187244,
+      "fetchedAt": "2026-12-26T11:37:20.939Z",
+      "fetchedFrom": "https://www.town.meiwa.mie.jp/material/files/group/32/houkokusyo.pdf"
+    }
+  ]
+}

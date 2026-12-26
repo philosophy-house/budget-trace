@@ -1,0 +1,33 @@
+{
+  "sourceId": "ichikikushikino-shigikai-r8",
+  "files": [
+    {
+      "filename": "r803giketsu.pdf",
+      "sha256": "399fa30148cb9d745e15306a3f8d533a65f7fd2075fdfc1d9066dcbbe0a0296b",
+      "bytes": 87948,
+      "fetchedAt": "2026-12-26T11:49:21.969Z",
+      "fetchedFrom": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/r803giketsu.pdf"
+    },
+    {
+      "filename": "r0803mokuji.pdf",
+      "sha256": "5a5144bf885f21579792f37f33c6a30f7c3b2f04f6d30a171bfe22374c10d061",
+      "bytes": 274513,
+      "fetchedAt": "2026-12-26T11:49:22.679Z",
+      "fetchedFrom": "https://www.city.ichikikushikino.lg.jp/gikai1/documents/r0803mokuji.pdf"
+    },
+    {
+      "filename": "gikaikihonjourei.pdf",
+      "sha256": "9d3ddbb60be586d0cc9b01f664c78bfc026213173738eae49c6a6f4337c4d856",
+      "bytes": 220804,
+      "fetchedAt": "2026-12-26T11:49:23.246Z",
+      "fetchedFrom": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/gikaikihonjourei.pdf"
+    },
+    {
+      "filename": "r412RG00000019.html",
+      "sha256": "3483c65a0233f50ec9cf2fa1a2b83b4ffefe1a85b2042dcd2b270fbea1a3bd2f",
+      "bytes": 9431,
+      "fetchedAt": "2026-12-26T11:49:23.843Z",
+      "fetchedFrom": "https://www1.g-reiki.net/city.ichikikushikino/reiki_honbun/r412RG00000019.html"
+    }
+  ]
+}

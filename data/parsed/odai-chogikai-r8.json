@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "odai-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:22.844Z",
+  "fiscalYear": "R8",
+  "body": "大台町議会",
+  "seats": 11,
+  "asOf": "2026-03-25",
+  "teisu": 11,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "大台町議会議員名簿（令和8年12月7日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "広報おおだい 令和8年3月号・5月号の「議会だより」"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "大台町議会基本条例（平成25年条例第36号）",
+        "url": "https://en3-jg.d1-law.com/oodai/d1w_reiki/H425901010036/H425901010036_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２３号",
+    "billName": "令和８年度大台町一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "r8dai1kaiteireikaikaiginokekkanituite.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会 議決の結果",
+  "resultTitle": "令和8年第1回定例会 議決の結果"
+}

@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "taki-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:38:59.852Z",
+  "fiscalYear": "R8",
+  "body": "多気町議会",
+  "seats": 11,
+  "asOf": "2026-03-16",
+  "teisu": 11,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "多気町議会議員名簿（令和6年8月1日現在・議員任期 令和4年8月1日～令和8年7月31日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "広報たき 令和8年5月号（Vol.245）の議会のページ"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "多気町議会基本条例",
+        "url": "https://www.town.taki.mie.jp/material/files/group/14/kihonjyorei.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第28号",
+    "billName": "令和８年度多気町一般会計予算",
+    "sessionLabel": "令和８年第１回多気町議会定例会",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "可決",
+    "locator": {
+      "file": "HPR83.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和８年第１回多気町議会定例会報告",
+  "resultTitle": "令和８年第１回多気町議会定例会報告"
+}
