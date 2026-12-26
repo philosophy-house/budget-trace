@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kosai-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:36:55.911Z",
+  "fiscalYear": "R8",
+  "body": "湖西市議会",
+  "seats": 18,
+  "asOf": "2026-03-19",
+  "teisu": 18,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "湖西市議会 議員名簿（令和7年5月22日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "こさい議会だより ぎかいのひろば No.216（令和8年5月15日発行・3月定例会）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "湖西市議会基本条例",
+        "url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureiR0326.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "第38号",
+    "billName": "令和8年度湖西市一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R80319sinngikekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年3月定例会 審議結果（3月19日議決分）",
+  "resultTitle": "令和8年3月定例会 審議結果（3月19日議決分）"
+}
