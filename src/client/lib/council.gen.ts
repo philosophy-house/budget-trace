@@ -36073,6 +36073,62 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "222216": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "湖西市議会",
+      "seats": 18,
+      "teisu": 18,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第38号",
+        "billName": "令和8年度湖西市一般会計予算",
+        "sessionLabel": "令和８年３月定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 湖西市議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "湖西市議会 議員名簿（令和7年5月22日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "こさい議会だより ぎかいのひろば No.216（令和8年5月15日発行・3月定例会）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "湖西市議会基本条例",
+            "source": {
+              "title": "湖西市議会基本条例",
+              "localUrl": "/sources/kosai-shigikai-r8/kihonjyoureiR0326.pdf",
+              "originUrl": "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureiR0326.pdf",
+              "archiveUrl": "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureiR0326.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年3月定例会 審議結果（3月19日議決分）",
+        "localUrl": "/sources/kosai-shigikai-r8/R80319sinngikekka.pdf",
+        "originUrl": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80319sinngikekka.pdf",
+        "archiveUrl": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80319sinngikekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "222259": [
     {
       "fy": "R8",
@@ -89178,6 +89234,171 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "localUrl": "/sources/yuki-shigikai-r8/page000119.html",
           "originUrl": "https://web.archive.org/web/20260518100427id_/https://www.city.yuki.lg.jp/assembly/teireikai-rinjikai/page000119.html",
           "archiveUrl": "https://web.archive.org/web/20260518100427id_/https://www.city.yuki.lg.jp/assembly/teireikai-rinjikai/page000119.html"
+        }
+      }
+    }
+  ],
+  "082295": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "稲敷市議会",
+      "seats": 18,
+      "teisu": 18,
+      "asOf": "2026-03-23",
+      "asOfLabel": "2026年3月23日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 18,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第４２号",
+        "billName": "令和８年度稲敷市一般会計予算",
+        "sessionLabel": "令和8年第1回稲敷市議会定例会",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 稲敷市議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "稲敷市議会 議員名簿（2025年3月20日更新・2026年4月17日の魚拓）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "稲敷市議会だより 第84号（令和8年5月1日）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "稲敷市議会基本条例（令和4年7月1日施行）",
+            "source": {
+              "title": "稲敷市議会基本条例（令和4年7月1日施行）",
+              "localUrl": "/sources/inashiki-shigikai-r8/1653971828_doc_186_0.pdf",
+              "originUrl": "https://www.city.inashiki.lg.jp/data/doc/1653971828_doc_186_0.pdf",
+              "archiveUrl": "https://www.city.inashiki.lg.jp/data/doc/1653971828_doc_186_0.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回稲敷市議会定例会 議案一覧及び審議結果",
+        "localUrl": "/sources/inashiki-shigikai-r8/1774574292_doc_186_0.pdf",
+        "originUrl": "https://www.city.inashiki.lg.jp/data/doc/1774574292_doc_186_0.pdf",
+        "archiveUrl": "https://www.city.inashiki.lg.jp/data/doc/1774574292_doc_186_0.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "反対": 4,
+          "賛成": 13,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "反対": 4,
+              "賛成": 13,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "無藤智恵美",
+                "stance": "反対"
+              },
+              {
+                "name": "染谷久仁桂",
+                "stance": "反対"
+              },
+              {
+                "name": "髙山久",
+                "stance": "反対"
+              },
+              {
+                "name": "鈴木正志",
+                "stance": "賛成"
+              },
+              {
+                "name": "寺﨑久美子",
+                "stance": "賛成"
+              },
+              {
+                "name": "椎野隆",
+                "stance": "賛成"
+              },
+              {
+                "name": "中沢仁",
+                "stance": "賛成"
+              },
+              {
+                "name": "黒田茂勝",
+                "stance": "賛成"
+              },
+              {
+                "name": "根本浩",
+                "stance": "賛成"
+              },
+              {
+                "name": "山本彰治",
+                "stance": "賛成"
+              },
+              {
+                "name": "岡沢亮一",
+                "stance": "賛成"
+              },
+              {
+                "name": "篠田純一",
+                "stance": "反対"
+              },
+              {
+                "name": "根本光治",
+                "stance": "賛成"
+              },
+              {
+                "name": "中村三郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "伊藤均",
+                "stance": "賛成"
+              },
+              {
+                "name": "髙野貴世志",
+                "stance": "賛成"
+              },
+              {
+                "name": "浅野信行",
+                "stance": "賛成"
+              },
+              {
+                "name": "松戸千秋",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和8年第1回稲敷市議会定例会 議決賛否一覧",
+          "localUrl": "/sources/inashiki-shigikai-r8/1774245756_doc_186_0.pdf",
+          "originUrl": "https://www.city.inashiki.lg.jp/data/doc/1774245756_doc_186_0.pdf",
+          "archiveUrl": "https://www.city.inashiki.lg.jp/data/doc/1774245756_doc_186_0.pdf"
         }
       }
     }
