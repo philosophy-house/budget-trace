@@ -89870,7 +89870,8 @@ export const SOURCES: SourceEntry[] = [
   // ---- 第233巡（会派の無い議会・南九州） ----
   {
     // 南九州市議会（団体コード 462233）。会派の記載が見つからない議会（not-found）。確認した資料は、議員名簿（更新日 2025-12-26・改選後の18人・欄は議席番号と氏名だけ）、議会だより第73号・第74号、議会基本条例（例規集・平成26年1月1日施行）
-    // 例規集の議会の編（24件）に政務活動費の条例は無い。定数条例・委員会条例・会議規則・全員協議会規程にも「会派」0回。会議録検索（ssp.kaigiroku.net）は未確認
+    // 市は「南九州市では、政務活動費はありません。」と書く（よくある質問）。例規集の議会の編（24件）にも政務活動費の条例は無い。定数条例・委員会条例・会議規則・全員協議会規程にも「会派」0回。会議録検索（ssp.kaigiroku.net）は未確認
+    // 定数は例規集の条例による。市議会のページ 4290.html（更新 2024-01-04）は、著作権のページの更新（2025-03-06）より前の掲載で、R7・R6 の予算書を要許可に倒したのと同じ条件なので使わない
     // 予算は全会一致（議会だより第74号 物理 p.5「全会一致の審議結果」の「令和８年度南九州市一般会計予算 原案可決」）で、議員ごとの表には行が無い。議会だよりは人権擁護委員候補者の氏名・顔写真・居住地区があるので raw に入れない
     id: "minamikyushu-shigikai-r8",
     title: "令和8年度 南九州市議会の構成（会派の記載なし）と当初予算の議決",
@@ -89878,7 +89879,7 @@ export const SOURCES: SourceEntry[] = [
     url: null,
     urls: [
       "https://www.city.minamikyushu.lg.jp/material/files/group/13/82kekka.pdf",
-      "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/1/4290.html",
+      "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000751.html",
       "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/3/3051.html",
       "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000884.html",
     ],
@@ -89892,8 +89893,8 @@ export const SOURCES: SourceEntry[] = [
     parserOptions: {
       body: "南九州市議会",
       teisu: 18,
-      teisuText: "南九州市の議員の定数は、18人です。",
-      teisuUrl: "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/1/4290.html",
+      teisuText: "南九州市議会議員の定数は、地方自治法(昭和22年法律第67号)第91条第1項の規定により、18人とする。",
+      teisuUrl: "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000751.html",
       noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "南九州市議会 議員名簿（2025年12月26日更新）", "url": "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/3/3051.html"}, {"kind": "議会だより", "title": "南九州市議会だより 第73号（令和8年2月5日）・第74号（令和8年5月7日）", "outsideRaw": "議員でない人（固定資産評価審査委員・教育委員・人権擁護委員候補者）の氏名と居住地区があるので raw に入れない。全16頁と全10頁を検索し「会派」0回（2026-12-26 目視）"}, {"kind": "議会基本条例", "title": "南九州市議会基本条例（平成26年1月1日施行）", "url": "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000884.html"}]},
       resolution: {"url": "https://www.city.minamikyushu.lg.jp/material/files/group/13/82kekka.pdf", "title": "令和8年 第2回定例会 会議の結果報告表", "billNo": "議案第31号", "billName": "令和８年度南九州市一般会計予算", "sessionLabel": "令和８年 第２回定例会", "decidedDate": "2026-03-25", "result": "原案可決"},
     },
