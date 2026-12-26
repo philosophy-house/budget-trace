@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "uchinada-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:38:40.538Z",
+  "fiscalYear": "R8",
+  "body": "内灘町議会",
+  "seats": 13,
+  "asOf": "2026-03-17",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "内灘町議会議員名簿（令和8年11月2日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "うちなだ議会だより 第165号（令和8年5月7日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "内灘町議会基本条例（令和7年条例第14号）",
+        "url": "https://www1.g-reiki.net/uchinada/reiki_honbun/i127RG00001020.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第11号",
+    "billName": "令和８年度内灘町一般会計予算",
+    "sessionLabel": "令和８年内灘町議会３月会議",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "11554.pdf",
+      "page": 3
+    }
+  },
+  "rosterTitle": "令和8年内灘町議会3月会議 会議録（3月17日 委員長報告・採決）",
+  "resultTitle": "令和8年内灘町議会3月会議 会議録（3月17日 委員長報告・採決）"
+}

@@ -28906,6 +28906,62 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "173657": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "内灘町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-17",
+      "asOfLabel": "2026年3月17日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第11号",
+        "billName": "令和８年度内灘町一般会計予算",
+        "sessionLabel": "令和８年内灘町議会３月会議",
+        "decidedDate": "2026-03-17",
+        "decidedDateLabel": "令和8年3月17日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 内灘町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "内灘町議会議員名簿（令和8年11月2日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "うちなだ議会だより 第165号（令和8年5月7日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "内灘町議会基本条例（令和7年条例第14号）",
+            "source": {
+              "title": "内灘町議会基本条例（令和7年条例第14号）",
+              "localUrl": "/sources/uchinada-chogikai-r8/i127RG00001020.html",
+              "originUrl": "https://www1.g-reiki.net/uchinada/reiki_honbun/i127RG00001020.html",
+              "archiveUrl": "https://www1.g-reiki.net/uchinada/reiki_honbun/i127RG00001020.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年内灘町議会3月会議 会議録（3月17日 委員長報告・採決）",
+        "localUrl": "/sources/uchinada-chogikai-r8/11554.pdf",
+        "originUrl": "https://www.town.uchinada.lg.jp/uploaded/attachment/11554.pdf",
+        "archiveUrl": "https://www.town.uchinada.lg.jp/uploaded/attachment/11554.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "180009": [
     {
       "fy": "R8",
@@ -36710,6 +36766,194 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "archiveUrl": "https://web.archive.org/web/20261029130026/https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/80_p10-12.pdf"
         }
       }
+    }
+  ],
+  "223042": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "南伊豆町議会",
+      "seats": 11,
+      "teisu": 11,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議第29号",
+        "billName": "令和８年度南伊豆町一般会計予算",
+        "sessionLabel": "令和８年３月定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 南伊豆町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "南伊豆町議会 議員名簿・議会構成（2026年4月1日公開）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "みなみいず町議会だより No.105（2026年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "南伊豆町議会基本条例（令和7年条例第24号）",
+            "source": {
+              "title": "南伊豆町議会基本条例（令和7年条例第24号）",
+              "localUrl": "/sources/minamiizu-chogikai-r8/init",
+              "originUrl": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A8573EED2&houcd=H507901010024",
+              "archiveUrl": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A8573EED2&houcd=H507901010024"
+            }
+          },
+          {
+            "kind": "その他",
+            "title": "南伊豆町議会「議会のあらまし」",
+            "source": {
+              "title": "南伊豆町議会「議会のあらまし」",
+              "localUrl": "/sources/minamiizu-chogikai-r8/2013031301037",
+              "originUrl": "https://www.town.minamiizu.shizuoka.jp/docs/2013031301037/",
+              "archiveUrl": "https://www.town.minamiizu.shizuoka.jp/docs/2013031301037/"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年３月定例会審議結果",
+        "localUrl": "/sources/minamiizu-chogikai-r8/sinngikekkaR0803.pdf",
+        "originUrl": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikekkaR0803.pdf",
+        "archiveUrl": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikekkaR0803.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "224243": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "吉田町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第16号議案",
+        "billName": "令和８年度吉田町一般会計予算について",
+        "sessionLabel": "令和8年第1回定例会（3月）",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 吉田町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "吉田町議会 議員名簿（2026年1月14日・5月19日時点の保存ページ）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "よしだ議会だより 第121号（令和8年4月発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "吉田町議会基本条例（令和4年3月24日改正）",
+            "source": {
+              "title": "吉田町議会基本条例（令和4年3月24日改正）",
+              "localUrl": "/sources/yoshida-chogikai-r8/吉田町議会基本条例【本文】.pdf",
+              "originUrl": "https://www.town.yoshida.shizuoka.jp/secure/11014/%E5%90%89%E7%94%B0%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B%E3%80%90%E6%9C%AC%E6%96%87%E3%80%91.pdf",
+              "archiveUrl": "https://www.town.yoshida.shizuoka.jp/secure/11014/%E5%90%89%E7%94%B0%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B%E3%80%90%E6%9C%AC%E6%96%87%E3%80%91.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会（3月） 提出議案審議結果",
+        "localUrl": "/sources/yoshida-chogikai-r8/202603kaigkekka.pdf",
+        "originUrl": "https://www.town.yoshida.shizuoka.jp/secure/13646/202603kaigkekka.pdf",
+        "archiveUrl": "https://www.town.yoshida.shizuoka.jp/secure/13646/202603kaigkekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "224294": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "川根本町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第22号",
+        "billName": "令和８年度川根本町一般会計予算",
+        "sessionLabel": "令和８年第１回川根本町議会定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 川根本町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "川根本町議会 町議会構成名簿（2025年10月23日現在）",
+            "source": {
+              "title": "川根本町議会 町議会構成名簿（2025年10月23日現在）",
+              "localUrl": "/sources/kawanehon-chogikai-r8/6274.html",
+              "originUrl": "https://www.town.kawanehon.shizuoka.jp/soshiki/gikai/1/3/6274.html",
+              "archiveUrl": "https://www.town.kawanehon.shizuoka.jp/soshiki/gikai/1/3/6274.html"
+            }
+          },
+          {
+            "kind": "議員名簿",
+            "title": "川根本町議会 町議会議員の紹介（2025年10月24日更新）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "かわねほんちょう議会だより 第82号（令和8年5月発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "川根本町議会基本条例（平成25年条例第17号）",
+            "source": {
+              "title": "川根本町議会基本条例（平成25年条例第17号）",
+              "localUrl": "/sources/kawanehon-chogikai-r8/kihonnjourei.pdf",
+              "originUrl": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/kihonnjourei.pdf",
+              "archiveUrl": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/kihonnjourei.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回(3月)定例会議決一覧",
+        "localUrl": "/sources/kawanehon-chogikai-r8/202603teireikai.pdf",
+        "originUrl": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202603teireikai.pdf",
+        "archiveUrl": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202603teireikai.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
     }
   ],
   "231002": [

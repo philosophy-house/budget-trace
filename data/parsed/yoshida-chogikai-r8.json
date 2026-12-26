@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yoshida-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:38:32.533Z",
+  "fiscalYear": "R8",
+  "body": "吉田町議会",
+  "seats": 13,
+  "asOf": "2026-03-24",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "吉田町議会 議員名簿（2026年1月14日・5月19日時点の保存ページ）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "よしだ議会だより 第121号（令和8年4月発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "吉田町議会基本条例（令和4年3月24日改正）",
+        "url": "https://www.town.yoshida.shizuoka.jp/secure/11014/%E5%90%89%E7%94%B0%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B%E3%80%90%E6%9C%AC%E6%96%87%E3%80%91.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "第16号議案",
+    "billName": "令和８年度吉田町一般会計予算について",
+    "sessionLabel": "令和8年第1回定例会（3月）",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "202603kaigkekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会（3月） 提出議案審議結果",
+  "resultTitle": "令和8年第1回定例会（3月） 提出議案審議結果"
+}
