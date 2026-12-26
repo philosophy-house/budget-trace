@@ -89946,7 +89946,7 @@ export const SOURCES: SourceEntry[] = [
       "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000578.html",
       "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000767.html",
     ],
-    landingPage: "https://www.daisen.jp/gikai/2/u119/",
+    landingPage: "https://www.daisen.jp/gikai/4/1/5/y149/",
     kind: "page",
     fiscalYear: "R8",
     scope: "大山町議会（定数16・団体コード313866）",

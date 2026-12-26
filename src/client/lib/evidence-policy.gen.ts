@@ -68757,25 +68757,25 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/daisen-tottori-chogikai-r8/dai-2-kai-teireikai-3-gatu-24-niti-giketu-fun.pdf": {
     "mode": "origin",
-    "href": "https://www.daisen.jp/gikai/2/u119/",
+    "href": "https://www.daisen.jp/gikai/4/1/5/y149/",
     "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
   "/sources/daisen-tottori-chogikai-r8/u119.html": {
     "mode": "origin",
-    "href": "https://www.daisen.jp/gikai/2/u119/",
+    "href": "https://www.daisen.jp/gikai/4/1/5/y149/",
     "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
   "/sources/daisen-tottori-chogikai-r8/r148RG00000578.html": {
     "mode": "origin",
-    "href": "https://www.daisen.jp/gikai/2/u119/",
+    "href": "https://www.daisen.jp/gikai/4/1/5/y149/",
     "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
   "/sources/daisen-tottori-chogikai-r8/r148RG00000767.html": {
     "mode": "origin",
-    "href": "https://www.daisen.jp/gikai/2/u119/",
+    "href": "https://www.daisen.jp/gikai/4/1/5/y149/",
     "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
