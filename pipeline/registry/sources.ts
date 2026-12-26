@@ -89958,7 +89958,7 @@ export const SOURCES: SourceEntry[] = [
       teisu: 14,
       teisuText: "４人削減し１４人となり、現在に至っている",
       teisuUrl: "https://www.town.meiwa.mie.jp/material/files/group/32/houkokusyo.pdf",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "明和町議会議員名簿（任期 令和4年11月28日～令和8年11月27日）", "outsideRaw": "議決時点の名簿は魚拓（2025-10-13 と 2026-06-18 捕捉）だけで、議員のメールアドレスへのリンクがあるので raw に入れない。2026-12-26 に全文を検索・目視し「会派」0回（欄は所属政党）"}, {"kind": "議会だより", "title": "めいわ議会だより No.200（令和8年5月1日発行）", "outsideRaw": "議員でない人（人権擁護委員候補者2人）の氏名と町民の集合写真があるので raw に入れない。2026-12-26 に全10ページをテキストで検索・画像で目視し「会派」0回"}, {"kind": "議会基本条例", "title": "明和町議会基本条例（令和7年12月19日条例第39号・令和8年4月1日施行）", "url": "https://en3-jg.d1-law.com/meiwa/d1w_reiki/H507901010039/H507901010039_j.html"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "明和町議会議員名簿（任期 令和4年11月28日～令和8年11月27日）", "outsideRaw": "議決時点の名簿は魚拓（2025-10-13 と 2026-06-18 捕捉）だけで、議員のメールアドレスへのリンクがあるので raw に入れない。2026-12-26 に全文を検索・目視し「会派」0回（欄は所属政党）"}, {"kind": "議会だより", "title": "めいわ議会だより No.200（令和8年5月1日発行）", "outsideRaw": "議員でない人（人権擁護委員候補者3人）の氏名と町民の集合写真があるので raw に入れない。2026-12-26 に全10ページをテキストで検索・画像で目視し「会派」0回"}, {"kind": "議会基本条例", "title": "明和町議会基本条例（令和7年12月19日条例第39号・令和8年4月1日施行）", "url": "https://en3-jg.d1-law.com/meiwa/d1w_reiki/H507901010039/H507901010039_j.html"}]},
       resolution: {"url": "https://www.town.meiwa.mie.jp/material/files/group/32/R80319T11meiwateireikai.pdf", "title": "会議録 令和８年３月１９日 第１回定例会（最終日）", "billNo": "議案第27号", "billName": "令和８年度明和町一般会計予算", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-19", "result": "可決", "farOk": ["decidedDate"], "decidedDateText": "令和８年３月１９日第１回定例会"},
     },
   },
