@@ -3199,7 +3199,8 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
 - **長与町**: 以前の見送り（会派制が無い）を `not-found` で収録した。議会基本条例（平成25年条例第30号）はある。定数条例は16人だが議決時は14人（議席番号3・9が欠番）で、欠員の原文が raw に入れられる資料に無いので `teisu` は書かない。議長の列は「※」。legend に入れると直後の凡例「(○賛成」まで記号と読まれるので、`blank` に書いて議長・副議長のページで照合した
 - **時津町**: 定数条例の現在の本文は「14人」だが、令和6年条例第14号の附則で次の一般選挙から適用。議決時は16（名簿のページ「議員数14名（定数16名）」）。確認した名簿 PDF は 2026-06-25 作成の版で、議決日より後
 - **吉野ヶ里町**: 3/4 の会議録の本文全体（DocumentID=1537）は人権擁護委員候補者の氏名・経歴があるので、**採決の発言だけを返す URL**（`VoiceType=select&VoiceID=57918`）を原典にした。拡張子が無いので raw-meta に `transform: ["ext:.html"]`。名簿は4月の改選後に上書きされているので 2026-02-16 の魚拓を使った
-- **基山町**: 会議の結果のページの議決日「R8・3・19」（中点つき）はパーサが読めないので、同じ日の会議録の「散会 令和８年３月19日」で照合した（`farOk`）
+- **基山町**: 会議の結果のページの議決日「R8・3・19」（中点つき）はパーサが読めないので、同じ日の会議録の「散会 令和８年３月19日」で照合した（`farOk`）。例規集の「第１章 議会」19件の本文にも「会派」「政務活動費」は0件
+- **太良町**: `noDeepLink` なので、出典チップはどれも議案のページ（`…/_1194/_7501.html`）へ飛ぶ。議案結果はそこにあるが、議会基本条例（解説付）はそのページに載っていない（資料ごとに掲載ページを持てない仕組みの限界）
 - **川棚町・波佐見町**: 確認した名簿はどちらも議決日より後の版（令和8年9月2日・12月14日現在）。波佐見の基本条例は例規集（en3-jg.d1-law.com・別ドメイン）の HTML
 
 **見送った7町**:
@@ -3211,7 +3212,7 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
 
 - **みやき町**（413461）: 例規集の議会の編 `https://www1.g-reiki.net/town.miyaki/reiki_taikei/r_taikei_02.html` の19件に議会基本条例が無い。名簿（令和8年3月2日現在・16人）`https://www.town.miyaki.lg.jp/var/rev0/0028/7496/1263614134.pdf`、だより No.74 `https://www.town.miyaki.lg.jp/var/rev0/0031/6071/12651395133.pdf`（人権擁護委員候補者の氏名あり）。
   議決は `https://www.town.miyaki.lg.jp/var/rev0/0029/9054/126519145055.pdf`「議案第20号 令和８年度みやき町一般会計予算について R8.3.26 原案可決」で、**画像だけの PDF**（目視）。定数16は `https://www1.g-reiki.net/town.miyaki/reiki_honbun/r109RG00000024.html`。再開には文字で取れる議決の原文も要る（会議録 `https://www.town.miyaki.lg.jp/chosei/gikai/_1432.html` は未確認）
-- **有田町**（414018）: 例規集の体系目次 `https://www.town.arita.lg.jp/reiki_int/reiki_taikei/r_taikei_04.html` と五十音目次に議会基本条例が無い。議決は `https://www.town.arita.lg.jp/gikai/kiji0032572/3_2572_5761_up_l6ttu7vz.pdf`「議案第１８号 令和８年度有田町一般会計予算について 令和８年３月１３日 可決」。
+- **有田町**（414018）: 例規集（令和7年12月31日現在）の体系目次「第2編 議会」`https://www.town.arita.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html` と五十音目次に議会基本条例が無い（2026年1月以降の制定はこの版では分からない）。議決は `https://www.town.arita.lg.jp/gikai/kiji0032572/3_2572_5761_up_l6ttu7vz.pdf`「議案第１８号 令和８年度有田町一般会計予算について 令和８年３月１３日 可決」。
   名簿 `https://www.town.arita.lg.jp/gikai/kiji0031192/index.html` は4月の改選後の15人（生年月日つき）で、だより No.75〜77 に3月議会の号は無い。⚠ 定数条例の「15人」も改選から適用で、**議決時の定数は未確認**（15と書かない）
 - **東彼杵町**（423211）: 例規集の議会の章 `https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02_01.html` の15件に議会基本条例が無い。議決は 3/19 の会議録 `https://www.town.higashisonogi.lg.jp/material/files/group/44/reiwa8nenndai1kaiteireikai3gatu19niti.pdf`（議案第18号「委員長の報告のとおり可決」。R7 と違って修正なし。全ページの目視はしていない）。
   賛否はだより194号 p.2 `https://www.town.higashisonogi.lg.jp/material/files/group/44/gikaidayoridaihyakukyuujuuyonngou.pdf`（賛成6・反対1＝大石。町民の氏名と顔写真あり）。定数8
