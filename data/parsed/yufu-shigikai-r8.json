@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yufu-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:42:28.061Z",
+  "fiscalYear": "R8",
+  "body": "由布市議会",
+  "seats": 18,
+  "asOf": "2026-03-24",
+  "teisu": 18,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "由布市議会 市議会議員名簿（2026年12月26日確認）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "由布市議会だより 第82号（令和8年5月発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "由布市議会基本条例（令和7年10月1日施行）",
+        "url": "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000911.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第33号",
+    "billName": "令和８年度由布市一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "teireikaigiketukekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会 議決結果一覧表",
+  "resultTitle": "令和8年第1回定例会 議決結果一覧表"
+}

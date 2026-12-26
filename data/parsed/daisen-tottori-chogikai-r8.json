@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "daisen-tottori-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:42:01.144Z",
+  "fiscalYear": "R8",
+  "body": "大山町議会",
+  "seats": 16,
+  "asOf": "2026-03-24",
+  "teisu": 16,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "議員の紹介（令和8年1月29日現在）",
+        "url": "https://www.daisen.jp/gikai/2/u119/"
+      },
+      {
+        "kind": "議会だより",
+        "title": "議会だよりだいせん 84号（令和8年4月28日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "大山町議会基本条例",
+        "url": "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000767.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "第23号",
+    "billName": "令和８年度大山町一般会計予算",
+    "sessionLabel": "令和8年第2回大山町議会定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "可決",
+    "locator": {
+      "file": "dai-2-kai-teireikai-3-gatu-24-niti-giketu-fun.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和８年第２回大山町議会定例会 審議結果（３月２４日議決分）",
+  "resultTitle": "令和８年第２回大山町議会定例会 審議結果（３月２４日議決分）"
+}

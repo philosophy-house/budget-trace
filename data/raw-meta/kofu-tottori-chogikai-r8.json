@@ -1,0 +1,36 @@
+{
+  "sourceId": "kofu-tottori-chogikai-r8",
+  "files": [
+    {
+      "filename": "r8323shen-cha-jie-guo-nobao-gao-hp_.pdf",
+      "sha256": "933c11f1cfe18d937b4bb7ebf935353f64ebce339b8d4d156de94c3de86e6185",
+      "bytes": 97610,
+      "fetchedAt": "2026-12-26T11:41:35.547Z",
+      "fetchedFrom": "https://www.town-kofu.jp/user/filer_public/9d/59/9d59f820-efa1-4f30-bdcc-a838787658a8/r8323shen-cha-jie-guo-nobao-gao-hp_.pdf"
+    },
+    {
+      "filename": "m039RG00000511.html",
+      "sha256": "52d51eda92599a427639b0192b7ad3f1ce040e8601913f2efc1130ec4ef94bb1",
+      "bytes": 40708,
+      "fetchedAt": "2026-12-26T11:41:36.185Z",
+      "fetchedFrom": "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000511.html"
+    },
+    {
+      "filename": "m039RG00000007.html",
+      "sha256": "a3942125c85e7261eca7021252ac9399be51c5c17e596b20dc52e56ec77b2530",
+      "bytes": 9364,
+      "fetchedAt": "2026-12-26T11:41:36.603Z",
+      "fetchedFrom": "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000007.html"
+    },
+    {
+      "filename": "e852.html",
+      "sha256": "c83a43e0599848c881908a453a07e6ee0dce858905f0092c434360597773d38b",
+      "bytes": 25274,
+      "fetchedAt": "2026-12-26T11:41:37.487Z",
+      "fetchedFrom": "https://www.town-kofu.jp/2/1/10/3/e852/",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hoki-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:41:34.824Z",
+  "fiscalYear": "R8",
+  "body": "伯耆町議会",
+  "seats": 13,
+  "asOf": "2026-03-19",
+  "teisu": 13,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 13,
+      "isIndependent": true,
+      "members": [
+        "﨏田信二",
+        "其山守美",
+        "杉田真也",
+        "大床桂介",
+        "上田博文",
+        "森下克彦",
+        "長谷川満",
+        "杉本大介",
+        "乾裕",
+        "渡部勇",
+        "大森英一",
+        "永井欣也",
+        "勝部俊德"
+      ],
+      "locator": {
+        "file": "yi-an-nidui-suruyi-yuan-nozan-fou.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "伯耆町議会（第7期）議員名簿（令和8年12月18日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "ほうき議会だより 第85号（2026年5月発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "伯耆町議会基本条例",
+        "url": "https://www1.g-reiki.net/houki/reiki_honbun/r087RG00000907.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "23",
+    "billName": "令和８年度伯耆町一般会計予算",
+    "sessionLabel": "令和8年第1回伯耆町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "議案等に対する各議員の賛否（令和8年3月定例会）",
+  "resultTitle": "令和8年第１回伯耆町議会定例会審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "議案等に対する各議員の賛否（令和8年3月定例会）",
+    "sourceFile": "yi-an-nidui-suruyi-yuan-nozan-fou.pdf",
+    "columns": [
+      {
+        "label": "﨏田信二",
+        "faction": "無会派",
+        "member": "﨏田信二",
+        "stance": "賛成"
+      },
+      {
+        "label": "其山守美",
+        "faction": "無会派",
+        "member": "其山守美",
+        "stance": "賛成"
+      },
+      {
+        "label": "杉田真也",
+        "faction": "無会派",
+        "member": "杉田真也",
+        "stance": "賛成"
+      },
+      {
+        "label": "大床桂介",
+        "faction": "無会派",
+        "member": "大床桂介",
+        "stance": "賛成"
+      },
+      {
+        "label": "上田博文",
+        "faction": "無会派",
+        "member": "上田博文",
+        "stance": "賛成"
+      },
+      {
+        "label": "森下克彦",
+        "faction": "無会派",
+        "member": "森下克彦",
+        "stance": "反対"
+      },
+      {
+        "label": "長谷川満",
+        "faction": "無会派",
+        "member": "長谷川満",
+        "stance": "賛成"
+      },
+      {
+        "label": "杉本大介",
+        "faction": "無会派",
+        "member": "杉本大介",
+        "stance": "賛成"
+      },
+      {
+        "label": "乾裕",
+        "faction": "無会派",
+        "member": "乾裕",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡部勇",
+        "faction": "無会派",
+        "member": "渡部勇",
+        "stance": "賛成"
+      },
+      {
+        "label": "大森英一",
+        "faction": "無会派",
+        "member": "大森英一",
+        "stance": "賛成"
+      },
+      {
+        "label": "永井欣也",
+        "faction": "無会派",
+        "member": "永井欣也",
+        "stance": "賛成"
+      },
+      {
+        "label": "勝部俊德",
+        "faction": "無会派",
+        "member": "勝部俊德",
+        "stance": "議長"
+      }
+    ]
+  }
+}

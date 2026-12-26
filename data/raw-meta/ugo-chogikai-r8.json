@@ -1,0 +1,26 @@
+{
+  "sourceId": "ugo-chogikai-r8",
+  "files": [
+    {
+      "filename": "令和８年３月定例会会議録（第５日）.pdf",
+      "sha256": "b7abcc9daf5acb446dee079eddd360dac6b1a8bd2fd9a010ee9cef9ad128d727",
+      "bytes": 582984,
+      "fetchedAt": "2026-12-26T11:35:15.412Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/uploads/user/gikaijimu/File/%EF%BC%B28/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%93%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2%EF%BC%88%E7%AC%AC%EF%BC%95%E6%97%A5%EF%BC%89.pdf"
+    },
+    {
+      "filename": "c368RG00000602.html",
+      "sha256": "3cbb4bcd038d0c5cdfb4526236214bbd4af4745030695f9026c826fcc02b01b7",
+      "bytes": 42079,
+      "fetchedAt": "2026-12-26T11:35:16.029Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/reiki/reiki_honbun/c368RG00000602.html"
+    },
+    {
+      "filename": "detail.html",
+      "sha256": "3c5cbf9867ba678897bd14039ec50c22d888897ac305f820688589510a8c435b",
+      "bytes": 21600,
+      "fetchedAt": "2026-12-26T11:35:16.506Z",
+      "fetchedFrom": "https://www.town.ugo.lg.jp/administration/detail.html?id=1402&category_id=51"
+    }
+  ]
+}

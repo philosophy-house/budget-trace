@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "showa-gunma-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:38:51.648Z",
+  "fiscalYear": "R8",
+  "body": "昭和村議会",
+  "seats": 12,
+  "asOf": "2026-03-17",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "昭和村議会 議会議員名簿（令和6年12月10日〜）",
+        "url": "https://web.archive.org/web/20250825204202id_/https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1116-29.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "昭和村議会だより 第122号（令和8年4月15日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "昭和村議会基本条例（平成24年条例第18号）",
+        "url": "https://www1.g-reiki.net/gunma-showa/reiki_honbun/e257RG00000574.html"
+      },
+      {
+        "kind": "会議録",
+        "title": "令和8年第1回昭和村議会定例会会議録（3月17日）",
+        "url": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_honbun.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第16号",
+    "billName": "令和８年度昭和村一般会計予算",
+    "sessionLabel": "令和8年第1回昭和村議会定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "20260317_honbun.pdf",
+      "page": 13
+    }
+  },
+  "rosterTitle": "令和8年第1回昭和村議会定例会会議録（第3号・3月17日）",
+  "resultTitle": "令和8年第1回昭和村議会定例会会議録（第3号・3月17日）"
+}

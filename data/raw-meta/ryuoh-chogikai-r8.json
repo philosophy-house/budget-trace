@@ -1,0 +1,29 @@
+{
+  "sourceId": "ryuoh-chogikai-r8",
+  "files": [
+    {
+      "filename": "r08teirei_1.pdf",
+      "sha256": "cfe531ca1da8b7f6b6754fb8aaec5de97cfdf0e1c7d92206b1bfd26d3ea7cd90",
+      "bytes": 124924,
+      "fetchedAt": "2026-12-26T11:37:21.267Z",
+      "fetchedFrom": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r08teirei_1.pdf"
+    },
+    {
+      "filename": "kousei.html",
+      "sha256": "3108300cc5b8ad309912d5f2d75730810a92df4e05ff496665895e8d7cac5209",
+      "bytes": 13561,
+      "fetchedAt": "2026-12-26T11:37:21.334Z",
+      "fetchedFrom": "https://www.town.ryuoh.shiga.jp/parliament/kousei/kousei.html"
+    },
+    {
+      "filename": "H423901010020.html",
+      "sha256": "dedde72e53694173a5102f79b7d0570927597f1014f92b48028ebf5120aab86c",
+      "bytes": 171467,
+      "fetchedAt": "2026-12-26T11:37:21.414Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85A22DE0&houcd=H423901010020",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

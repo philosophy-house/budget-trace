@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kofu-tottori-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:42:01.146Z",
+  "fiscalYear": "R8",
+  "body": "江府町議会",
+  "seats": 9,
+  "asOf": "2026-03-23",
+  "teisu": 9,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "江府町議会議員名簿（任期 令和7年7月5日～・令和7年7月7日からの委員会構成）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "江府町議会だより 第213号（令和8年5月）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "江府町議会基本条例",
+        "url": "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000511.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第29号",
+    "billName": "令和８年度鳥取県日野郡江府町一般会計予算",
+    "sessionLabel": "3月定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "r8323shen-cha-jie-guo-nobao-gao-hp_.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年3月定例会 審議結果",
+  "resultTitle": "令和8年3月定例会 審議結果"
+}

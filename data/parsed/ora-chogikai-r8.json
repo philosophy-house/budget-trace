@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ora-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:36:05.687Z",
+  "fiscalYear": "R8",
+  "body": "邑楽町議会",
+  "seats": 14,
+  "asOf": "2026-03-11",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "邑楽町議会 議員名簿（2025年10月1日更新）",
+        "url": "https://www.town.ora.gunma.jp/s049/070/080/giinmeibo.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "おうらまち議会だより No.187（令和8年4月30日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "邑楽町議会基本条例",
+        "url": "https://www.town.ora.gunma.jp/chosei/jorei/reiki_honbun/e271RG00000770.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第15号",
+    "billName": "令和８年度邑楽町一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-11",
+    "decidedDateLabel": "令和8年3月11日",
+    "result": "原案可決",
+    "locator": {
+      "file": "giketukekka-r8-3.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会 議決結果",
+  "resultTitle": "令和8年第1回定例会 議決結果"
+}

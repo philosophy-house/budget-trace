@@ -1,0 +1,19 @@
+{
+  "sourceId": "nakanojo-chogikai-r8",
+  "files": [
+    {
+      "filename": "6279.pdf",
+      "sha256": "7594ea17959092c0330b6f80bbd1749578639d6d74c11bd54a438e9b775a133c",
+      "bytes": 3813175,
+      "fetchedAt": "2026-12-26T11:35:57.484Z",
+      "fetchedFrom": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/6279.pdf"
+    },
+    {
+      "filename": "H430901010017_j.html",
+      "sha256": "fd4c0d1936477ada073ebcbf2e451c47f48821796efd09e25e28bd5ea37842be",
+      "bytes": 33130,
+      "fetchedAt": "2026-12-26T11:35:58.827Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/nakanojo/d1w_reiki/H430901010017/H430901010017_j.html"
+    }
+  ]
+}

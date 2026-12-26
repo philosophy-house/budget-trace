@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "itakura-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:36:05.675Z",
+  "fiscalYear": "R8",
+  "body": "板倉町議会",
+  "seats": 12,
+  "asOf": "2026-03-19",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "板倉町議会 議員名簿（2025年7月16日更新）",
+        "url": "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20210617085823-3.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "いたくら議会だより 第177号（令和8年5月1日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "板倉町議会基本条例",
+        "url": "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20130313165436.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第12号",
+    "billName": "令和8年度板倉町一般会計予算について",
+    "sessionLabel": "令和8年第1回板倉町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "20260306giketukekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会（3月）議決結果",
+  "resultTitle": "令和8年第1回定例会（3月）議決結果"
+}

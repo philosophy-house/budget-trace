@@ -1,0 +1,50 @@
+{
+  "sourceId": "uchiko-shigikai-r8",
+  "files": [
+    {
+      "filename": "145845_336650_misc.pdf",
+      "sha256": "6d4afcb9ac765170eb295d30690a2552a3ef5046983de68a1f4258dce78b3de4",
+      "bytes": 118588,
+      "fetchedAt": "2026-12-26T11:37:39.858Z",
+      "fetchedFrom": "https://www.town.uchiko.ehime.jp/uploaded/life/145845_336650_misc.pdf"
+    },
+    {
+      "filename": "GetHTML_R080318TEIREI_0.html",
+      "sha256": "6ee8ff71dbbdfad3b2baad677fb28e4d7c1353a32fc6517176958dcbb6763f13",
+      "bytes": 10636,
+      "fetchedAt": "2026-12-26T11:37:40.766Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/uchiko-vod/cgi-bin4/GetHTML.exe?hvmwxco1towvmwpukl/R080318TEIREI.html/0/10/1/0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "143617_312962_misc.pdf",
+      "sha256": "5e1e76833157e0d788db4f4e893e20f091c8b4455db1a570b3c46f157191be16",
+      "bytes": 70229,
+      "fetchedAt": "2026-12-26T11:37:41.877Z",
+      "fetchedFrom": "https://www.town.uchiko.ehime.jp/uploaded/life/143617_312962_misc.pdf"
+    },
+    {
+      "filename": "143617_335733_misc.pdf",
+      "sha256": "952430fa67b71d35aeecd6430782e4c8f0a61ca6d757dceee5d8c3f53e5d1980",
+      "bytes": 642224,
+      "fetchedAt": "2026-12-26T11:37:42.687Z",
+      "fetchedFrom": "https://www.town.uchiko.ehime.jp/uploaded/life/143617_335733_misc.pdf"
+    },
+    {
+      "filename": "r062RG00001098.html",
+      "sha256": "408f2aef86fb117542395b598719aeee14b120ad54a01d919796c2a4421246b4",
+      "bytes": 52920,
+      "fetchedAt": "2026-12-26T11:37:44.380Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00001098.html"
+    },
+    {
+      "filename": "r062RG00000698.html",
+      "sha256": "11f60308938458e0f71b74c9a8609c1540ac5a9c2258b1a3fa0bd1c7b58dc637",
+      "bytes": 7159,
+      "fetchedAt": "2026-12-26T11:37:45.069Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00000698.html"
+    }
+  ]
+}
