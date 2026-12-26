@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hashikami-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:38:02.953Z",
+  "fiscalYear": "R8",
+  "body": "階上町議会",
+  "seats": 14,
+  "asOf": "2026-03-13",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "階上町議会議員名簿（令和7年12月25日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "はしかみ議会だより No.65（令和8年5月号）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "階上町議会基本条例",
+        "url": "https://www1.g-reiki.net/town.hashikami/reiki_honbun/c064RG00000941.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第20号",
+    "billName": "令和８年度階上町一般会計予算",
+    "sessionLabel": "令和８年 第１回階上町議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "20260312-212758.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年 第1回階上町議会定例会 議案審議結果",
+  "resultTitle": "令和8年 第1回階上町議会定例会 議案審議結果"
+}
