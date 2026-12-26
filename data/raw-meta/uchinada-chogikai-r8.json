@@ -1,0 +1,26 @@
+{
+  "sourceId": "uchinada-chogikai-r8",
+  "files": [
+    {
+      "filename": "11554.pdf",
+      "sha256": "f956770d065b297f66c3988e851cc0bfc11a593f094c92c247b4a3bc8d844ba3",
+      "bytes": 303820,
+      "fetchedAt": "2026-12-26T11:38:38.216Z",
+      "fetchedFrom": "https://www.town.uchinada.lg.jp/uploaded/attachment/11554.pdf"
+    },
+    {
+      "filename": "5307.html",
+      "sha256": "152ee59fc31d674f7e03f6a8bb85053ea51ee753d9f13eb44e4e19e8ded1122b",
+      "bytes": 24464,
+      "fetchedAt": "2026-12-26T11:38:39.380Z",
+      "fetchedFrom": "https://web.archive.org/web/20251117193918id_/https://www.town.uchinada.lg.jp/site/gikai/5307.html"
+    },
+    {
+      "filename": "i127RG00001020.html",
+      "sha256": "9d2d85227c064db225ed2070d10a2d7434411e52b6fc91c620555b8b622a8d13",
+      "bytes": 59522,
+      "fetchedAt": "2026-12-26T11:38:39.867Z",
+      "fetchedFrom": "https://www1.g-reiki.net/uchinada/reiki_honbun/i127RG00001020.html"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "sourceId": "yoshida-chogikai-r8",
+  "files": [
+    {
+      "filename": "202603kaigkekka.pdf",
+      "sha256": "b1510177b2d043d3542b6cbc4f9761ce173b3181cd396de777d7965b49893184",
+      "bytes": 126063,
+      "fetchedAt": "2026-12-26T11:38:30.160Z",
+      "fetchedFrom": "https://www.town.yoshida.shizuoka.jp/secure/13646/202603kaigkekka.pdf"
+    },
+    {
+      "filename": "2487.htm",
+      "sha256": "02092dd290865d3f8308167b9e4f39ed66450d28028691f7f4d725080988c2f0",
+      "bytes": 68747,
+      "fetchedAt": "2026-12-26T11:38:30.838Z",
+      "fetchedFrom": "https://www.town.yoshida.shizuoka.jp/2487.htm"
+    },
+    {
+      "filename": "9645.htm",
+      "sha256": "35e0846597a7f9b4a0635a0445756939cecc34009388cfd6848c250435c81c19",
+      "bytes": 67622,
+      "fetchedAt": "2026-12-26T11:38:31.338Z",
+      "fetchedFrom": "https://www.town.yoshida.shizuoka.jp/9645.htm"
+    },
+    {
+      "filename": "吉田町議会基本条例【本文】.pdf",
+      "sha256": "fb631906cfff7bc34682f031fa3abb2f4728c3220469bb354cb9ba0be9615e39",
+      "bytes": 175602,
+      "fetchedAt": "2026-12-26T11:38:31.841Z",
+      "fetchedFrom": "https://www.town.yoshida.shizuoka.jp/secure/11014/%E5%90%89%E7%94%B0%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B%E3%80%90%E6%9C%AC%E6%96%87%E3%80%91.pdf"
+    }
+  ]
+}

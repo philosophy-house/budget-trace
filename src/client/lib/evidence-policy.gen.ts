@@ -51673,6 +51673,90 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当サイトの全体、並びに当サイトに掲載されている個々の情報（文字、写真、イラスト等）は著作権の対象となっています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用、転載、複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。当サイトの内容の全部または一部について、勝山市に無断で改変を行うことはできません。",
     "target": "page"
   },
+  "/sources/yoshida-chogikai-r8/202603kaigkekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshida.shizuoka.jp/secure/13646/202603kaigkekka.pdf",
+    "license": "本Webサイトで掲載している、情報・文章・画像などの全てのコンテンツデータについては、「私的使用のための複製」や「引用」といった、著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    "target": "file"
+  },
+  "/sources/yoshida-chogikai-r8/2487.htm": {
+    "mode": "origin",
+    "href": "https://www.town.yoshida.shizuoka.jp/2487.htm",
+    "license": "本Webサイトで掲載している、情報・文章・画像などの全てのコンテンツデータについては、「私的使用のための複製」や「引用」といった、著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/yoshida-chogikai-r8/9645.htm": {
+    "mode": "origin",
+    "href": "https://www.town.yoshida.shizuoka.jp/9645.htm",
+    "license": "本Webサイトで掲載している、情報・文章・画像などの全てのコンテンツデータについては、「私的使用のための複製」や「引用」といった、著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/yoshida-chogikai-r8/吉田町議会基本条例【本文】.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoshida.shizuoka.jp/secure/11014/%E5%90%89%E7%94%B0%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B%E3%80%90%E6%9C%AC%E6%96%87%E3%80%91.pdf",
+    "license": "本Webサイトで掲載している、情報・文章・画像などの全てのコンテンツデータについては、「私的使用のための複製」や「引用」といった、著作権法上認められた場合を除き、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    "target": "file"
+  },
+  "/sources/kawanehon-chogikai-r8/202603teireikai.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/202603teireikai.pdf",
+    "license": "本サイトに掲載されているすべての著作物（文章・写真・画像・プログラム等）に関する著作権その他の権利は、川根本町または川根本町に使用を認めた権利者に帰属しますので、私的使用など法律によって認められる範囲を超えて、無断で使用（複製、改ざん、頒布などを含む。）することはできません。",
+    "target": "file"
+  },
+  "/sources/kawanehon-chogikai-r8/r225RG00000007.html": {
+    "mode": "origin",
+    "href": "https://www.town.kawanehon.shizuoka.jp/section/reiki_int/reiki_honbun/r225RG00000007.html",
+    "license": "本サイトに掲載されているすべての著作物（文章・写真・画像・プログラム等）に関する著作権その他の権利は、川根本町または川根本町に使用を認めた権利者に帰属しますので、私的使用など法律によって認められる範囲を超えて、無断で使用（複製、改ざん、頒布などを含む。）することはできません。",
+    "target": "page"
+  },
+  "/sources/kawanehon-chogikai-r8/6274.html": {
+    "mode": "origin",
+    "href": "https://www.town.kawanehon.shizuoka.jp/soshiki/gikai/1/3/6274.html",
+    "license": "本サイトに掲載されているすべての著作物（文章・写真・画像・プログラム等）に関する著作権その他の権利は、川根本町または川根本町に使用を認めた権利者に帰属しますので、私的使用など法律によって認められる範囲を超えて、無断で使用（複製、改ざん、頒布などを含む。）することはできません。",
+    "target": "page"
+  },
+  "/sources/kawanehon-chogikai-r8/kihonnjourei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawanehon.shizuoka.jp/material/files/group/2/kihonnjourei.pdf",
+    "license": "本サイトに掲載されているすべての著作物（文章・写真・画像・プログラム等）に関する著作権その他の権利は、川根本町または川根本町に使用を認めた権利者に帰属しますので、私的使用など法律によって認められる範囲を超えて、無断で使用（複製、改ざん、頒布などを含む。）することはできません。",
+    "target": "file"
+  },
+  "/sources/minamiizu-chogikai-r8/sinngikekkaR0803.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/",
+    "license": "南伊豆町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、南伊豆町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/minamiizu-chogikai-r8/2013031301037": {
+    "mode": "origin",
+    "href": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/",
+    "license": "南伊豆町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、南伊豆町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/minamiizu-chogikai-r8/init": {
+    "mode": "origin",
+    "href": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/",
+    "license": "南伊豆町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、南伊豆町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/uchinada-chogikai-r8/11554.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.uchinada.lg.jp/uploaded/attachment/11554.pdf",
+    "license": "内灘町ホームページに掲載されている情報（文章、写真、イラスト、画像、プログラムなどをいいます。ただし、著作権法に規定された「権利の目的とならない著作物」を除きます。）は、著作権の対象であり、法律によって保護されています。また、「内灘町ホームページ」の全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、内灘町の許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/uchinada-chogikai-r8/5307.html": {
+    "mode": "archive",
+    "href": "https://web.archive.org/web/20251117193918id_/https://www.town.uchinada.lg.jp/site/gikai/5307.html",
+    "license": "内灘町ホームページに掲載されている情報（文章、写真、イラスト、画像、プログラムなどをいいます。ただし、著作権法に規定された「権利の目的とならない著作物」を除きます。）は、著作権の対象であり、法律によって保護されています。また、「内灘町ホームページ」の全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、内灘町の許可なく無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/uchinada-chogikai-r8/i127RG00001020.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/uchinada/reiki_honbun/i127RG00001020.html",
+    "license": "内灘町ホームページに掲載されている情報（文章、写真、イラスト、画像、プログラムなどをいいます。ただし、著作権法に規定された「権利の目的とならない著作物」を除きます。）は、著作権の対象であり、法律によって保護されています。また、「内灘町ホームページ」の全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されています。これらの情報については、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、内灘町の許可なく無断で複製・転用することはできません。",
+    "target": "page"
+  },
   "/sources/shizuoka-ken-gikai-r8/sz_1079434.html": {
     "mode": "origin",
     "href": "https://www.pref.shizuoka.jp/kensei/kengikai/index.html",

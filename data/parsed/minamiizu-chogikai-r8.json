@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "minamiizu-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:38:37.523Z",
+  "fiscalYear": "R8",
+  "body": "南伊豆町議会",
+  "seats": 11,
+  "asOf": "2026-03-18",
+  "teisu": 11,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "南伊豆町議会 議員名簿・議会構成（2026年4月1日公開）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "みなみいず町議会だより No.105（2026年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "南伊豆町議会基本条例（令和7年条例第24号）",
+        "url": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A8573EED2&houcd=H507901010024"
+      },
+      {
+        "kind": "その他",
+        "title": "南伊豆町議会「議会のあらまし」",
+        "url": "https://www.town.minamiizu.shizuoka.jp/docs/2013031301037/"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議第29号",
+    "billName": "令和８年度南伊豆町一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "sinngikekkaR0803.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和８年３月定例会審議結果",
+  "resultTitle": "令和８年３月定例会審議結果"
+}

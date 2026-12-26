@@ -1,0 +1,26 @@
+{
+  "sourceId": "minamiizu-chogikai-r8",
+  "files": [
+    {
+      "filename": "sinngikekkaR0803.pdf",
+      "sha256": "bd6a80c1f7875e4b122a3ebc8abc274cc4a694d626fffaf61763fe9dbc6c8e49",
+      "bytes": 159982,
+      "fetchedAt": "2026-12-26T11:38:35.685Z",
+      "fetchedFrom": "https://www.town.minamiizu.shizuoka.jp/docs/2022031700016/file_contents/sinngikekkaR0803.pdf"
+    },
+    {
+      "filename": "2013031301037",
+      "sha256": "e1e16181ecedefb2a93626a1fd5fbce3642d7a3fd5b5634c4661d1de4f432ae0",
+      "bytes": 12776,
+      "fetchedAt": "2026-12-26T11:38:36.239Z",
+      "fetchedFrom": "https://www.town.minamiizu.shizuoka.jp/docs/2013031301037/"
+    },
+    {
+      "filename": "init",
+      "sha256": "a43879537afbc538aefea2d26c1c28938822e785479e412c993b774228c04e0d",
+      "bytes": 170370,
+      "fetchedAt": "2026-12-26T11:38:36.866Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A8573EED2&houcd=H507901010024"
+    }
+  ]
+}
