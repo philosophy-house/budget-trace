@@ -1,0 +1,33 @@
+{
+  "sourceId": "aso-shigikai-r8",
+  "files": [
+    {
+      "filename": "R8_vol1_teirei_deliberation_result.pdf",
+      "sha256": "00afdb269a1c1e16b7899697d4c3df0881fbaaa3dc09aa45464c401a2c7626ab",
+      "bytes": 145228,
+      "fetchedAt": "2026-12-26T11:49:21.621Z",
+      "fetchedFrom": "https://www.city.aso.kumamoto.jp/files/uploads/2026/03/R8_vol1_teirei_deliberation_result.pdf"
+    },
+    {
+      "filename": "R8_vol1_teirei_question_report.pdf",
+      "sha256": "76c8e7209dbfce57c241294a5ddef0c1ae33dea019d1ec9809840ebf3cbf5d71",
+      "bytes": 541158,
+      "fetchedAt": "2026-12-26T11:49:22.086Z",
+      "fetchedFrom": "https://www.city.aso.kumamoto.jp/files/uploads/2026/08/R8_vol1_teirei_question_report.pdf"
+    },
+    {
+      "filename": "reiki_H503901010027.html",
+      "sha256": "a2e4f448b11aae945c15cbfa6e1c63a4362540922004ae0554ced44967e2dec1",
+      "bytes": 181177,
+      "fetchedAt": "2026-12-26T11:49:22.480Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H503901010027"
+    },
+    {
+      "filename": "reiki_H417901010074.html",
+      "sha256": "1b4bd4f8f628fd66a47ba1dcecabc223e6028740d7949478a3824be501b6ff3b",
+      "bytes": 134896,
+      "fetchedAt": "2026-12-26T11:49:22.650Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H417901010074"
+    }
+  ]
+}

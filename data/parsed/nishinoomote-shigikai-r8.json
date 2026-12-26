@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nishinoomote-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:49:24.928Z",
+  "fiscalYear": "R8",
+  "body": "西之表市議会",
+  "seats": 14,
+  "asOf": "2026-03-25",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "西之表市議会議員名簿（議席順・任期 令和7年2月19日〜）",
+        "url": "https://www.city.nishinoomote.lg.jp/material/files/group/46/giin_gisekijun202602.pdf"
+      },
+      {
+        "kind": "議会だより",
+        "title": "西之表市議会だより 第148号（令和8年5月11日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "西之表市議会基本条例",
+        "url": "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000018.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第19号",
+    "billName": "令和８年度西之表市一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R81Hkekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会 議案整理簿",
+  "resultTitle": "令和8年第1回定例会 議案整理簿"
+}

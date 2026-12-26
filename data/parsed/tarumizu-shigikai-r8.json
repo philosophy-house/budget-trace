@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tarumizu-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:49:25.261Z",
+  "fiscalYear": "R8",
+  "body": "垂水市議会",
+  "seats": 14,
+  "asOf": "2026-03-16",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "垂水市議会 議員名簿（令和8年12月1日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "垂水市議会だより 第147号（令和8年5月16日発行）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "垂水市議会だより 第148号（令和8年8月16日発行）",
+        "url": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/tayori/documents/sigikaidayori148.pdf"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "垂水市議会基本条例",
+        "url": "https://www1.g-reiki.net/city.tarumizu/reiki_honbun/q715RG00000011.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "第28号",
+    "billName": "令和８年度垂水市一般会計予算　案",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "原案可決",
+    "locator": {
+      "file": "r8_01_teirei_giketu.pdf",
+      "page": 3
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会の結果報告について",
+  "resultTitle": "令和8年第1回定例会の結果報告について"
+}

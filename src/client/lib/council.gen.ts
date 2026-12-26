@@ -69896,6 +69896,62 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "432105": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "菊池市議会",
+      "seats": 20,
+      "teisu": 20,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第26号",
+        "billName": "令和８年度菊池市一般会計予算",
+        "sessionLabel": "令和８年定例会・臨時会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 菊池市議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "菊池市議会 議員名簿（令和7年9月25日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "菊池市議会だより Vol.85（令和8年6月1日号）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "菊池市議会基本条例（平成26年条例第18号）",
+            "source": {
+              "title": "菊池市議会基本条例（平成26年条例第18号）",
+              "localUrl": "/sources/kikuchi-shigikai-r8/r190RG00000020.html",
+              "originUrl": "https://www1.g-reiki.net/city.kikuchi/reiki_honbun/r190RG00000020.html",
+              "archiveUrl": "https://www1.g-reiki.net/city.kikuchi/reiki_honbun/r190RG00000020.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年定例会・臨時会付議事件一覧及び審議結果表",
+        "localUrl": "/sources/kikuchi-shigikai-r8/3a4aa97aa8669de6f050552bd8e80486.pdf",
+        "originUrl": "https://www.city.kikuchi.lg.jp/dl/3a4aa97aa8669de6f050552bd8e80486.pdf",
+        "archiveUrl": "https://www.city.kikuchi.lg.jp/dl/3a4aa97aa8669de6f050552bd8e80486.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "432130": [
     {
       "fy": "R8",
@@ -70107,6 +70163,72 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "archiveUrl": "https://www.city.uki.kumamoto.jp/resource.php?e=d0b5e936f468a198e23ee8cbc52e4e1c16304aa2c05877439188ac3fec161dedf1bcb0e59af89cea77f5699ca1540f0d"
         }
       }
+    }
+  ],
+  "432148": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "阿蘇市議会",
+      "seats": 18,
+      "teisu": 18,
+      "asOf": "2026-03-16",
+      "asOfLabel": "2026年3月16日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第21号",
+        "billName": "令和８年度阿蘇市一般会計予算について",
+        "sessionLabel": "令和8年第1回阿蘇市議会定例会",
+        "decidedDate": "2026-03-16",
+        "decidedDateLabel": "令和8年3月16日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 阿蘇市議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "阿蘇市議会 議員名簿（2026年12月26日確認）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "阿蘇市議会だより「かるでら」第79号（2026年5月）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "阿蘇市議会基本条例",
+            "source": {
+              "title": "阿蘇市議会基本条例",
+              "localUrl": "/sources/aso-shigikai-r8/reiki_H503901010027.html",
+              "originUrl": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H503901010027",
+              "archiveUrl": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H503901010027"
+            }
+          },
+          {
+            "kind": "会議録",
+            "title": "令和8年第1回定例会 会議録（3月16日・委員長報告から採決まで）",
+            "source": {
+              "title": "令和8年第1回定例会 会議録（3月16日・委員長報告から採決まで）",
+              "localUrl": "/sources/aso-shigikai-r8/R8_vol1_teirei_question_report.pdf",
+              "originUrl": "https://www.city.aso.kumamoto.jp/files/uploads/2026/08/R8_vol1_teirei_question_report.pdf",
+              "archiveUrl": "https://www.city.aso.kumamoto.jp/files/uploads/2026/08/R8_vol1_teirei_question_report.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回阿蘇市議会定例会 審議結果",
+        "localUrl": "/sources/aso-shigikai-r8/R8_vol1_teirei_deliberation_result.pdf",
+        "originUrl": "https://www.city.aso.kumamoto.jp/files/uploads/2026/03/R8_vol1_teirei_deliberation_result.pdf",
+        "archiveUrl": "https://www.city.aso.kumamoto.jp/files/uploads/2026/03/R8_vol1_teirei_deliberation_result.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
     }
   ],
   "440001": [
@@ -72538,6 +72660,133 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "462136": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "西之表市議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-25",
+      "asOfLabel": "2026年3月25日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第19号",
+        "billName": "令和８年度西之表市一般会計予算",
+        "sessionLabel": "令和8年第1回定例会",
+        "decidedDate": "2026-03-25",
+        "decidedDateLabel": "令和8年3月25日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 西之表市議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "西之表市議会議員名簿（議席順・任期 令和7年2月19日〜）",
+            "source": {
+              "title": "西之表市議会議員名簿（議席順・任期 令和7年2月19日〜）",
+              "localUrl": "/sources/nishinoomote-shigikai-r8/giin_gisekijun202602.pdf",
+              "originUrl": "https://www.city.nishinoomote.lg.jp/material/files/group/46/giin_gisekijun202602.pdf",
+              "archiveUrl": "https://www.city.nishinoomote.lg.jp/material/files/group/46/giin_gisekijun202602.pdf"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "西之表市議会だより 第148号（令和8年5月11日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "西之表市議会基本条例",
+            "source": {
+              "title": "西之表市議会基本条例",
+              "localUrl": "/sources/nishinoomote-shigikai-r8/q714RG00000018.html",
+              "originUrl": "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000018.html",
+              "archiveUrl": "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000018.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会 議案整理簿",
+        "localUrl": "/sources/nishinoomote-shigikai-r8/R81Hkekka.pdf",
+        "originUrl": "https://www.city.nishinoomote.lg.jp/material/files/group/46/R81Hkekka.pdf",
+        "archiveUrl": "https://www.city.nishinoomote.lg.jp/material/files/group/46/R81Hkekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "462144": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "垂水市議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-16",
+      "asOfLabel": "2026年3月16日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第28号",
+        "billName": "令和８年度垂水市一般会計予算　案",
+        "sessionLabel": "令和8年第1回定例会",
+        "decidedDate": "2026-03-16",
+        "decidedDateLabel": "令和8年3月16日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 垂水市議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "垂水市議会 議員名簿（令和8年12月1日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "垂水市議会だより 第147号（令和8年5月16日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "垂水市議会だより 第148号（令和8年8月16日発行）",
+            "source": {
+              "title": "垂水市議会だより 第148号（令和8年8月16日発行）",
+              "localUrl": "/sources/tarumizu-shigikai-r8/sigikaidayori148.pdf",
+              "originUrl": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/tayori/documents/sigikaidayori148.pdf",
+              "archiveUrl": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/tayori/documents/sigikaidayori148.pdf"
+            }
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "垂水市議会基本条例",
+            "source": {
+              "title": "垂水市議会基本条例",
+              "localUrl": "/sources/tarumizu-shigikai-r8/q715RG00000011.html",
+              "originUrl": "https://www1.g-reiki.net/city.tarumizu/reiki_honbun/q715RG00000011.html",
+              "archiveUrl": "https://www1.g-reiki.net/city.tarumizu/reiki_honbun/q715RG00000011.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会の結果報告について",
+        "localUrl": "/sources/tarumizu-shigikai-r8/r8_01_teirei_giketu.pdf",
+        "originUrl": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/shingi/documents/r8_01_teirei_giketu.pdf",
+        "archiveUrl": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/shingi/documents/r8_01_teirei_giketu.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "462152": [
     {
       "fy": "R8",
@@ -72709,6 +72958,123 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/kirishima-shigikai-r8/r08-01.html",
         "originUrl": "https://www.city-kirishima.jp/hisyokouhou/shise/shigikai/honkaigi/shingikekka/r08/r08-01.html",
         "archiveUrl": "https://web.archive.org/web/20261031042439/https://www.city-kirishima.jp/hisyokouhou/shise/shigikai/honkaigi/shingikekka/r08/r08-01.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "462195": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "いちき串木野市議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-27",
+      "asOfLabel": "2026年3月27日",
+      "factions": [],
+      "resolution": {
+        "billNo": "予算議案第1号",
+        "billName": "令和8年度いちき串木野市一般会計予算",
+        "sessionLabel": "令和８年第１回いちき串木野市議会定例会",
+        "decidedDate": "2026-03-27",
+        "decidedDateLabel": "令和8年3月27日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 いちき串木野市議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "いちき串木野市議会議員名簿（令和8年11月4日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "市議会だより いちき串木野 第106号（2026年2月5日）・第107号（2026年5月7日）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "いちき串木野市議会基本条例（令和3年4月1日改正）",
+            "source": {
+              "title": "いちき串木野市議会基本条例（令和3年4月1日改正）",
+              "localUrl": "/sources/ichikikushikino-shigikai-r8/gikaikihonjourei.pdf",
+              "originUrl": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/gikaikihonjourei.pdf",
+              "archiveUrl": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/gikaikihonjourei.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回いちき串木野市議会定例会 議決結果",
+        "localUrl": "/sources/ichikikushikino-shigikai-r8/r803giketsu.pdf",
+        "originUrl": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/r803giketsu.pdf",
+        "archiveUrl": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/r803giketsu.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "462233": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "南九州市議会",
+      "seats": 18,
+      "teisu": 18,
+      "asOf": "2026-03-25",
+      "asOfLabel": "2026年3月25日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第31号",
+        "billName": "令和８年度南九州市一般会計予算",
+        "sessionLabel": "令和８年 第２回定例会",
+        "decidedDate": "2026-03-25",
+        "decidedDateLabel": "令和8年3月25日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 南九州市議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "南九州市議会 議員名簿（2025年12月26日更新）",
+            "source": {
+              "title": "南九州市議会 議員名簿（2025年12月26日更新）",
+              "localUrl": "/sources/minamikyushu-shigikai-r8/3051.html",
+              "originUrl": "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/3/3051.html",
+              "archiveUrl": "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/3/3051.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "南九州市議会だより 第73号（令和8年2月5日）・第74号（令和8年5月7日）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "南九州市議会基本条例（平成26年1月1日施行）",
+            "source": {
+              "title": "南九州市議会基本条例（平成26年1月1日施行）",
+              "localUrl": "/sources/minamikyushu-shigikai-r8/r378RG00000884.html",
+              "originUrl": "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000884.html",
+              "archiveUrl": "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000884.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年 第2回定例会 会議の結果報告表",
+        "localUrl": "/sources/minamikyushu-shigikai-r8/82kekka.pdf",
+        "originUrl": "https://www.city.minamikyushu.lg.jp/material/files/group/13/82kekka.pdf",
+        "archiveUrl": "https://www.city.minamikyushu.lg.jp/material/files/group/13/82kekka.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
