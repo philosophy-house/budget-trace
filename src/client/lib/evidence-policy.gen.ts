@@ -69276,5 +69276,131 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.kouratown.jp/cyonososhiki/gikaijimukyoku/gijikakari/chogikai/kaigiroku/2849.html",
     "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
     "target": "page"
+  },
+  "/sources/kotoura-chogikai-r8/choucyouteiannichirann0803.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/docs/2026032400012/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-chogikai-r8/meibo-20260220.html": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/docs/2026032400012/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/kotoura-chogikai-r8/r040RG00000894.html": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/docs/2026032400012/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
+  "/sources/hokuei-chogikai-r8/6707.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-hokuei.net/site/gikai/2202.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/hokuei-chogikai-r8/6701.pdf": {
+    "mode": "origin",
+    "href": "https://www.e-hokuei.net/site/gikai/2202.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/hokuei-chogikai-r8/2191.html": {
+    "mode": "origin",
+    "href": "https://www.e-hokuei.net/site/gikai/2202.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/hokuei-chogikai-r8/r246RG00000573.html": {
+    "mode": "origin",
+    "href": "https://www.e-hokuei.net/site/gikai/2202.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/hokuei-chogikai-r8/r246RG00000574.html": {
+    "mode": "origin",
+    "href": "https://www.e-hokuei.net/site/gikai/2202.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-chogikai-r8/dai-2-kai-teireikai-3-gatu-24-niti-giketu-fun.pdf": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/gikai/4/1/5/y149/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-chogikai-r8/u119.html": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/gikai/4/1/5/y149/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-chogikai-r8/r148RG00000578.html": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/gikai/4/1/5/y149/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/daisen-tottori-chogikai-r8/r148RG00000767.html": {
+    "mode": "origin",
+    "href": "https://www.daisen.jp/gikai/4/1/5/y149/",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/hoki-chogikai-r8/tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf": {
+    "mode": "origin",
+    "href": "https://www.houki-town.jp/new1/10/28/z153c934z900n044s1/",
+    "license": "当サイト内の文章や画像は、伯耆町役場に既存しますので無断利用は禁止いたします。また、掲載箇所により各関係機関からお借りしているものも多数掲載しておりますので、サイト内の文章や画像を再利用されます場合は必ず当方まで連絡お願いいたします。",
+    "target": "page"
+  },
+  "/sources/hoki-chogikai-r8/yi-an-nidui-suruyi-yuan-nozan-fou.pdf": {
+    "mode": "origin",
+    "href": "https://www.houki-town.jp/new1/10/28/z153c934z900n044s1/",
+    "license": "当サイト内の文章や画像は、伯耆町役場に既存しますので無断利用は禁止いたします。また、掲載箇所により各関係機関からお借りしているものも多数掲載しておりますので、サイト内の文章や画像を再利用されます場合は必ず当方まで連絡お願いいたします。",
+    "target": "page"
+  },
+  "/sources/hoki-chogikai-r8/hpgong-biao-yong-bo-qi-ting-yi-hui-gou-cheng-yuan-ming-bo-r81218.pdf": {
+    "mode": "origin",
+    "href": "https://www.houki-town.jp/new1/10/28/z153c934z900n044s1/",
+    "license": "当サイト内の文章や画像は、伯耆町役場に既存しますので無断利用は禁止いたします。また、掲載箇所により各関係機関からお借りしているものも多数掲載しておりますので、サイト内の文章や画像を再利用されます場合は必ず当方まで連絡お願いいたします。",
+    "target": "page"
+  },
+  "/sources/hoki-chogikai-r8/r087RG00000619.html": {
+    "mode": "origin",
+    "href": "https://www.houki-town.jp/new1/10/28/z153c934z900n044s1/",
+    "license": "当サイト内の文章や画像は、伯耆町役場に既存しますので無断利用は禁止いたします。また、掲載箇所により各関係機関からお借りしているものも多数掲載しておりますので、サイト内の文章や画像を再利用されます場合は必ず当方まで連絡お願いいたします。",
+    "target": "page"
+  },
+  "/sources/hoki-chogikai-r8/r087RG00000907.html": {
+    "mode": "origin",
+    "href": "https://www.houki-town.jp/new1/10/28/z153c934z900n044s1/",
+    "license": "当サイト内の文章や画像は、伯耆町役場に既存しますので無断利用は禁止いたします。また、掲載箇所により各関係機関からお借りしているものも多数掲載しておりますので、サイト内の文章や画像を再利用されます場合は必ず当方まで連絡お願いいたします。",
+    "target": "page"
+  },
+  "/sources/kofu-tottori-chogikai-r8/r8323shen-cha-jie-guo-nobao-gao-hp_.pdf": {
+    "mode": "origin",
+    "href": "https://www.town-kofu.jp/2/1/10/3/e852/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/kofu-tottori-chogikai-r8/m039RG00000511.html": {
+    "mode": "origin",
+    "href": "https://www.town-kofu.jp/2/1/10/3/e852/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/kofu-tottori-chogikai-r8/m039RG00000007.html": {
+    "mode": "origin",
+    "href": "https://www.town-kofu.jp/2/1/10/3/e852/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
+  },
+  "/sources/kofu-tottori-chogikai-r8/e852.html": {
+    "mode": "origin",
+    "href": "https://www.town-kofu.jp/2/1/10/3/e852/",
+    "license": "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    "target": "page"
   }
 };
