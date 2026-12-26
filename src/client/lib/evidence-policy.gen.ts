@@ -68706,5 +68706,131 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf",
     "license": "「総社市ホームページ」に掲載されている情報は、著作権の対象となっています。また、「総社市ホームページ」自体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転用・引用することはできません。",
     "target": "file"
+  },
+  "/sources/toin-chogikai-r8/GetText3_R080323A_25322.html": {
+    "mode": "origin",
+    "href": "https://www.kensakusystem.jp/toin/cgi-bin3/GetText3.exe?c5ek9o9sgnujg9n1yd/R080323A/25322/10/1//0/0",
+    "license": "本ホームページに掲載しているデータ（文章・写真・画像など）にかかる著作権については、東員町もしくはデータの提供元に帰属します。本ホームページに掲載しているデータ（文章・写真・画像など）は、法律によって保護されています。また、これらの情報について、法律で認められた場合を除き、東員町の許可なく複製・転用・販売することを固く禁じます。",
+    "target": "file"
+  },
+  "/sources/toin-chogikai-r8/GetText3_R080323A_25622.html": {
+    "mode": "origin",
+    "href": "https://www.kensakusystem.jp/toin/cgi-bin3/GetText3.exe?c5ek9o9sgnujg9n1yd/R080323A/25622/10/1//0/0",
+    "license": "本ホームページに掲載しているデータ（文章・写真・画像など）にかかる著作権については、東員町もしくはデータの提供元に帰属します。本ホームページに掲載しているデータ（文章・写真・画像など）は、法律によって保護されています。また、これらの情報について、法律で認められた場合を除き、東員町の許可なく複製・転用・販売することを固く禁じます。",
+    "target": "file"
+  },
+  "/sources/toin-chogikai-r8/84576785.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.toin.lg.jp/material/files/group/2/84576785.pdf",
+    "license": "本ホームページに掲載しているデータ（文章・写真・画像など）にかかる著作権については、東員町もしくはデータの提供元に帰属します。本ホームページに掲載しているデータ（文章・写真・画像など）は、法律によって保護されています。また、これらの情報について、法律で認められた場合を除き、東員町の許可なく複製・転用・販売することを固く禁じます。",
+    "target": "file"
+  },
+  "/sources/toin-chogikai-r8/i621RG00000017.html": {
+    "mode": "origin",
+    "href": "https://www.town.toin.lg.jp/section/reiki/reiki_honbun/i621RG00000017.html",
+    "license": "本ホームページに掲載しているデータ（文章・写真・画像など）にかかる著作権については、東員町もしくはデータの提供元に帰属します。本ホームページに掲載しているデータ（文章・写真・画像など）は、法律によって保護されています。また、これらの情報について、法律で認められた場合を除き、東員町の許可なく複製・転用・販売することを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/taki-chogikai-r8/HPR83.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taki.mie.jp/material/files/group/14/HPR83.pdf",
+    "license": "「多気町ホームページ」に掲載されている情報（文章、写真、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、多気町の許可なく複製、転用等する事は法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/taki-chogikai-r8/kihonjyorei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taki.mie.jp/material/files/group/14/kihonjyorei.pdf",
+    "license": "「多気町ホームページ」に掲載されている情報（文章、写真、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、多気町の許可なく複製、転用等する事は法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/taki-chogikai-r8/r362RG00000521.html": {
+    "mode": "origin",
+    "href": "https://www.town.taki.mie.jp/section/reiki_int/reiki_honbun/r362RG00000521.html",
+    "license": "「多気町ホームページ」に掲載されている情報（文章、写真、画像、プログラムなど）は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、多気町の許可なく複製、転用等する事は法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/meiwa-mie-chogikai-r8/R80319T11meiwateireikai.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.meiwa.mie.jp/material/files/group/32/R80319T11meiwateireikai.pdf",
+    "license": "当ホームページに掲載している文章や画像などの著作権は、明和町または原著作者に帰属します。著作権法上認められている行為を除き、無断使用、転載等はできません。引用を希望される場合は、下記お問い合わせまでご相談ください。",
+    "target": "file"
+  },
+  "/sources/meiwa-mie-chogikai-r8/H507901010039_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/meiwa/d1w_reiki/H507901010039/H507901010039_j.html",
+    "license": "当ホームページに掲載している文章や画像などの著作権は、明和町または原著作者に帰属します。著作権法上認められている行為を除き、無断使用、転載等はできません。引用を希望される場合は、下記お問い合わせまでご相談ください。",
+    "target": "page"
+  },
+  "/sources/meiwa-mie-chogikai-r8/houkokusyo.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.meiwa.mie.jp/material/files/group/32/houkokusyo.pdf",
+    "license": "当ホームページに掲載している文章や画像などの著作権は、明和町または原著作者に帰属します。著作権法上認められている行為を除き、無断使用、転載等はできません。引用を希望される場合は、下記お問い合わせまでご相談ください。",
+    "target": "file"
+  },
+  "/sources/odai-chogikai-r8/r8dai1kaiteireikaikaiginokekkanituite.pdf": {
+    "mode": "origin",
+    "href": "https://www.odaitown.jp/material/files/group/11/r8dai1kaiteireikaikaiginokekkanituite.pdf",
+    "license": "Copyright (c) 2021 Odai Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/odai-chogikai-r8/H425901010036_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/oodai/d1w_reiki/H425901010036/H425901010036_j.html",
+    "license": "Copyright (c) 2021 Odai Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/odai-chogikai-r8/H420901010031_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/oodai/d1w_reiki/H420901010031/H420901010031_j.html",
+    "license": "Copyright (c) 2021 Odai Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/odai-chogikai-r8/3134.html": {
+    "mode": "origin",
+    "href": "https://www.odaitown.jp/soshiki/yakuba/3/4/1/3134.html",
+    "license": "Copyright (c) 2021 Odai Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/ryuoh-chogikai-r8/r08teirei_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r08teirei_1.pdf",
+    "license": "本サイト上の文書・画像などの無断使用・転載、二次利用を禁止します。",
+    "target": "file"
+  },
+  "/sources/ryuoh-chogikai-r8/kousei.html": {
+    "mode": "origin",
+    "href": "https://www.town.ryuoh.shiga.jp/parliament/kousei/kousei.html",
+    "license": "本サイト上の文書・画像などの無断使用・転載、二次利用を禁止します。",
+    "target": "page"
+  },
+  "/sources/ryuoh-chogikai-r8/H423901010020.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85A22DE0&houcd=H423901010020",
+    "license": "本サイト上の文書・画像などの無断使用・転載、二次利用を禁止します。",
+    "target": "file"
+  },
+  "/sources/kora-chogikai-r8/giketukekka20260323.pdf": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/cyonososhiki/gikaijimukyoku/gijikakari/chogikai/kaigiroku/2849.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kora-chogikai-r8/reiwa8nenn2gatu5kagiinnyakusyokumeibo.pdf": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/cyonososhiki/gikaijimukyoku/gijikakari/chogikai/kaigiroku/2849.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kora-chogikai-r8/k032RG00001128.html": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/cyonososhiki/gikaijimukyoku/gijikakari/chogikai/kaigiroku/2849.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kora-chogikai-r8/k032RG00000007.html": {
+    "mode": "origin",
+    "href": "https://www.kouratown.jp/cyonososhiki/gikaijimukyoku/gijikakari/chogikai/kaigiroku/2849.html",
+    "license": "甲良町ホームページに掲載している著作物（文章、写真、イラストなど）にかかる著作権は、甲良町もしくは、甲良町に情報提供していただいた提供元に帰属します。権利者の許可なく使用・転載することを禁止します。",
+    "target": "page"
   }
 };
