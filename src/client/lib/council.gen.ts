@@ -33533,7 +33533,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "title": "飛騨市議会 会派名簿（令和6年3月6日現在）",
           "localUrl": "/sources/hida-shigikai-r8/kaihameibo.html",
           "originUrl": "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html",
-          "archiveUrl": "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html"
+          "archiveUrl": "https://web.archive.org/web/20261226051840/https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html"
         }
       },
       "roster": null,
@@ -33541,7 +33541,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第2回定例会 上程・議決等結果",
         "localUrl": "/sources/hida-shigikai-r8/80802.html",
         "originUrl": "https://www.city.hida.gifu.jp/soshiki/25/80802.html",
-        "archiveUrl": "https://www.city.hida.gifu.jp/soshiki/25/80802.html"
+        "archiveUrl": "https://web.archive.org/web/20261226051848/https://www.city.hida.gifu.jp/soshiki/25/80802.html"
       },
       "minutesUrl": null,
       "newsletterUrl": null,
@@ -33625,7 +33625,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "title": "令和8年第2回定例会 上程・議決等結果（賛否の状況）",
           "localUrl": "/sources/hida-shigikai-r8/80802.html",
           "originUrl": "https://www.city.hida.gifu.jp/soshiki/25/80802.html",
-          "archiveUrl": "https://www.city.hida.gifu.jp/soshiki/25/80802.html"
+          "archiveUrl": "https://web.archive.org/web/20261226051848/https://www.city.hida.gifu.jp/soshiki/25/80802.html"
         }
       }
     }
@@ -58187,7 +58187,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "総社市議会基本条例（解説付）",
               "localUrl": "/sources/soja-shigikai-r8/16665.pdf",
               "originUrl": "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf",
-              "archiveUrl": "https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf"
+              "archiveUrl": "https://web.archive.org/web/20261226052009/https://www.city.soja.okayama.jp/uploaded/attachment/16665.pdf"
             }
           }
         ]
@@ -58197,7 +58197,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年2月定例総社市議会 上程議案及び議決結果",
         "localUrl": "/sources/soja-shigikai-r8/14232.html",
         "originUrl": "https://www.city.soja.okayama.jp/soshiki/40/14232.html",
-        "archiveUrl": "https://www.city.soja.okayama.jp/soshiki/40/14232.html"
+        "archiveUrl": "https://web.archive.org/web/20261226051956/https://www.city.soja.okayama.jp/soshiki/40/14232.html"
       },
       "minutesUrl": null,
       "newsletterUrl": null,
@@ -58317,7 +58317,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "title": "令和8年2月定例総社市議会で賛否の分かれた議案等に対する賛否状況",
           "localUrl": "/sources/soja-shigikai-r8/21095.pdf",
           "originUrl": "https://www.city.soja.okayama.jp/uploaded/attachment/21095.pdf",
-          "archiveUrl": "https://www.city.soja.okayama.jp/uploaded/attachment/21095.pdf"
+          "archiveUrl": "https://web.archive.org/web/20261226051959/https://www.city.soja.okayama.jp/uploaded/attachment/21095.pdf"
         }
       }
     }
@@ -68800,7 +68800,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第1回定例会 上程案件及び処理結果",
         "localUrl": "/sources/unzen-shigikai-r8/3_4340_20476_up_t8baeoa7.pdf",
         "originUrl": "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf",
-        "archiveUrl": "https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261226062039/https://www.city.unzen.nagasaki.jp/kiji0034340/3_4340_20476_up_t8baeoa7.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
