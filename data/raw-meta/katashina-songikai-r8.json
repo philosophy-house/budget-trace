@@ -1,0 +1,26 @@
+{
+  "sourceId": "katashina-songikai-r8",
+  "files": [
+    {
+      "filename": "20260313.pdf",
+      "sha256": "378351da9c024390db85239334250dc2a5af8b532b0060c70123c0a347ef22dd",
+      "bytes": 300990,
+      "fetchedAt": "2026-12-26T11:35:56.994Z",
+      "fetchedFrom": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/20260313.pdf"
+    },
+    {
+      "filename": "r6-6-2.pdf",
+      "sha256": "d717526852e1ce368953f1517cd2691a5b49a1c4e3df1d9be0136b71c22b56f1",
+      "bytes": 567141,
+      "fetchedAt": "2026-12-26T11:35:57.933Z",
+      "fetchedFrom": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/r6-6-2.pdf"
+    },
+    {
+      "filename": "H502901010013_j.html",
+      "sha256": "221ceeff516a15e2ad95d840fb1355aeb7fc2c47f31245ab4aa35b06ec7e77fd",
+      "bytes": 30290,
+      "fetchedAt": "2026-12-26T11:35:58.593Z",
+      "fetchedFrom": "http://www.vill.katashina.gunma.jp/reiki/H502901010013/H502901010013_j.html"
+    }
+  ]
+}

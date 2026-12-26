@@ -1,0 +1,40 @@
+{
+  "sourceId": "showa-gunma-songikai-r8",
+  "files": [
+    {
+      "filename": "20260317_honbun.pdf",
+      "sha256": "81138d2713539b57c1ef332aa0948455a16ea93df96faab854ef4044fbdddc37",
+      "bytes": 415727,
+      "fetchedAt": "2026-12-26T11:38:39.411Z",
+      "fetchedFrom": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_honbun.pdf"
+    },
+    {
+      "filename": "20260317_meibo.pdf",
+      "sha256": "e4617a034d761f9dd1832db53eec02ba036e3314818469be4182a314ee2ec1f8",
+      "bytes": 133417,
+      "fetchedAt": "2026-12-26T11:38:40.336Z",
+      "fetchedFrom": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_meibo.pdf"
+    },
+    {
+      "filename": "2017-0224-1116-29.html",
+      "sha256": "4b68a05d08e264252aaf4ba5db633cffddf96ae9e0f9f63601e44f957e3682a2",
+      "bytes": 16200,
+      "fetchedAt": "2026-12-26T11:38:41.628Z",
+      "fetchedFrom": "https://web.archive.org/web/20250825204202id_/https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1116-29.html"
+    },
+    {
+      "filename": "e257RG00000574.html",
+      "sha256": "bd9b9a8a0029f9f1d4b7c0f941cf6836f5eca8017dfbae021b68ea906152532e",
+      "bytes": 24497,
+      "fetchedAt": "2026-12-26T11:38:42.267Z",
+      "fetchedFrom": "https://www1.g-reiki.net/gunma-showa/reiki_honbun/e257RG00000574.html"
+    },
+    {
+      "filename": "2017-0224-1109-29.html",
+      "sha256": "cca2ee8b2b1e611526d57816b76f356928f5890d5556e82d47ce301db69b1e5f",
+      "bytes": 16272,
+      "fetchedAt": "2026-12-26T11:38:42.744Z",
+      "fetchedFrom": "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1109-29.html"
+    }
+  ]
+}
