@@ -3175,6 +3175,7 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
 
 #### 6-51. 四国の14町へ広げた（2026-12-26・第239巡・council-transcribed 0.9.0）
 
+町村への展開は、本番の3市の画面を見たうえで 2026-12-26 にユーザーが了承した（§6-42 の「仕上がりを見てもらってから」はこれで済んだ）。
 会派の無い議会の書き方（§6-42）を使い、愛媛8町・香川4町・徳島2町を4体の並列の作業者で偵察した。着手前に `pipeline:inflight` で照合し（重なりなし）、#624 の draft で宣言した。
 **内子町・愛南町の2町を収録**し、12町を見送った。14町とも会派の名前は見つかっておらず、「会派は無い」と議会が公表した原文も無い。パーサは変えていない。
 見送りの内訳は、**条例なし8町**（久万高原・砥部・松野・鬼北・小豆島・三木・琴平・勝浦）、**議決の原文が個人の情報の載った資料にしか無い3町**（松前・伊方・綾川）、**パーサ待ち1町**（北島）。
@@ -3202,7 +3203,7 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
 - **小豆島町**（373249）: 例規集 `https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html`。名簿（年齢つき）0件、だより80号 `https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf` 0件、R4〜R8 の会議録 0件。
   議決は会議録 `https://www.town.shodoshima.lg.jp/material/files/group/20/kaigiroku_260313.pdf`「議案第７号令和８年度小豆島町一般会計予算は委員長報告のとおり可決されました」2026-03-13・起立多数（人数と議員ごとの賛否は無い。22ページの通読はまだ）。定数14 `https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_honbun/r262RG00000522.html`
 - **三木町**（373419）: 例規集 `https://www.town.miki.lg.jp/reiki_int/reiki_taikei/r_taikei_02_01.html`。名簿 `https://www.town.miki.lg.jp/life/dtl.php?hdnKey=4621`（住所・職業つき）0件、だより No.195 `https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089` 0件。
-  議決と賛否はだより No.195 p.9「議案第16号 令和8年度三木町一般会計予算 可決」（賛成13・反対1 渡辺達実・議長1 市原信夫。凡例「○ 賛成　● 反対　－ 議長」）。議決日は 3/19 と【推定】。p.8 に農業委員の氏名・大字・年齢、p.16 に住民の氏名があり raw に入れられない ⇒ **条例なしを認めても、議決の別の資料が要る**。定数16 `https://www.town.miki.lg.jp/reiki_int/reiki_honbun/o118RG00000008.html`（賛否表は15人）
+  議決と賛否はだより No.195 p.9「議案第16号 令和8年度三木町一般会計予算 可決」（賛成13・反対1 渡辺達実・議長1 市原信夫。凡例「○ 賛成　● 反対　－ 議長」）。議決日は 3/19 と【推定】。p.8 に農業委員の氏名・大字・年齢、p.16 に住民の氏名があり raw に入れられない ⇒ **条例なしを認めても、議決の別の資料が要る**。定数16 `https://www.town.miki.lg.jp/reiki_int/reiki_honbun/o118RG00000008.html`（賛否表は15人）。政務活動費の条例の交付先は議員個人（第3条「議員の職にある者」）で「会派」0件
 - **琴平町**（374032）: 例規集 `https://ops-jg.d1-law.com/opensearch/?jctcd=8A8BC64815`。名簿 `https://www.town.kotohira.kagawa.jp/site/gikai/1259.html`（生年月日・職業つき）0件、だより第62号 `https://www.town.kotohira.kagawa.jp/uploaded/attachment/6121.pdf` 0件（画像だけなので目視）、会議録検索でも町の会派の記載は無い。町議会の概要 `/site/gikai/1654.html` は「政務活動費 なし」。
   議決と賛否はだより p.9（議案第２号・賛成7・反対2 眞鍋・山神・議長1 渡辺）、議決日 2026-03-23。⚠ 同じページの「全会一致で可決した議案」の一覧にも議案第2号があり、表と食い違う。だよりは人権擁護委員候補の氏名と生徒の写真があり raw に入れられない。代わりは会議録検索 `http://www.kensakusystem.jp/kotohira/` の固定 URL（採決の部分は未読）
 - **勝浦町**（徳島・363014）: 例規集 `https://en3-jg.d1-law.com/katsuura/d1w_reiki/bunya_00200000010000.html`。名簿 `https://www.town.katsuura.lg.jp/gikai/gikaigiin/giin.html`（住所つき）0件、だより第104号・第105号 0件、3月の会議録7本 0件。
@@ -3215,7 +3216,7 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
   議決は会議録 `/uploaded/attachment/17520.pdf`「議案第25号 令和8年度伊方町一般会計予算」2026-03-13・原案のとおり可決（議案25〜30号を一括・異議なし。教育長・監査委員などの候補者の氏名と経歴あり）。定数14 `/reiki_int/reiki_honbun/r099RG00000582.html`
 - **綾川町**（373877）: 議会サイトは別ドメイン `https://ayagawa-gikai.jp/`。議会基本条例 `https://www1.g-reiki.net/town.ayakawa/reiki_honbun/r263RG00000732.html`、議決前の名簿の魚拓 `https://web.archive.org/web/20260309203345id_/https://ayagawa-gikai.jp/profile1.html`（16人・個人の情報なし。今のページは改選後）、だより No.80 `https://ayagawa-gikai.jp/img/gikaidayori80-1.pdf`。
   議決は会議録 `https://ayagawa-gikai.jp/img/kaigiroku0803-2B.pdf`「議案第12号」2026-03-19・原案のとおり可決（任命同意の対象者の住所・生年月日あり）、賛否はだより No.80 p.5（賛成13・反対1 三好和幸・欠席1 福家功・議長1 河野雅廣。p.3 に同じ対象者の氏名・顔写真）。
-  ⚠ 定数条例の14人は次の一般選挙からの適用で、議決時の定数ではない。⚠ 予算の行（`ayagawa-yosansho-r8`）のコメントと §13-143 は「附帯決議つき」と書くが、だより No.80 p.5 では附帯決議（発議第6号）は**原案否決（賛 3、反 11）**。直すのは別の票
+  ⚠ 定数条例の14人は次の一般選挙からの適用で、議決時の定数ではない。政務活動費の条例の交付先は議員個人（第3条「綾川町議会議員の職にある者」）で「会派」0件。⚠ 予算の行（`ayagawa-yosansho-r8`）のコメントと §13-143 は「附帯決議つき」と書くが、だより No.80 p.5 では附帯決議（発議第6号）は**原案否決（賛 3、反 11）**（会議録も起立3名で少数）。この巡では直していない（親セッションに報告）
 
 **パーサ待ち — 北島町**（364029）: not-found の3種はそろう（議会基本条例 `https://www.town.kitajima.lg.jp/reiki/reiki_honbun/o025RG00000007.html`・住所つきの名簿 `/docs/217784.html`・だより第45号。どれも0件。だよりの4〜9・11ページはテキストの検索だけ）。
 - 議決は会議録 `https://www.town.kitajima.lg.jp/fs/6/1/9/9/5/8/_/%E4%BC%9A%E8%AD%B0%E9%8C%B2HP%E7%94%A8R08-1.pdf`「議案第２１号 令和８年度北島町一般会計予算 … 原案可決」（3月18日閉会）。件名と「原案可決」の間に約530字の説明文が入り、`afterWindow` の上限200字で届かない。1ページ目の「いずれも原案のとおり可決されました」を `resultBlock` に書いても、件名と別のページなので通らない（try-council で確認）
