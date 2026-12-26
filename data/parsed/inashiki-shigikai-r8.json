@@ -1,0 +1,190 @@
+{
+  "docType": "council-composition",
+  "sourceId": "inashiki-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:36:52.983Z",
+  "fiscalYear": "R8",
+  "body": "稲敷市議会",
+  "seats": 18,
+  "asOf": "2026-03-23",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 18,
+      "isIndependent": true,
+      "members": [
+        "無藤智恵美",
+        "染谷久仁桂",
+        "髙山久",
+        "鈴木正志",
+        "寺﨑久美子",
+        "椎野隆",
+        "中沢仁",
+        "黒田茂勝",
+        "根本浩",
+        "山本彰治",
+        "岡沢亮一",
+        "篠田純一",
+        "根本光治",
+        "中村三郎",
+        "伊藤均",
+        "髙野貴世志",
+        "浅野信行",
+        "松戸千秋"
+      ],
+      "locator": {
+        "file": "1774245756_doc_186_0.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "稲敷市議会 議員名簿（2025年3月20日更新・2026年4月17日の魚拓）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "稲敷市議会だより 第84号（令和8年5月1日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "稲敷市議会基本条例（令和4年7月1日施行）",
+        "url": "https://www.city.inashiki.lg.jp/data/doc/1653971828_doc_186_0.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第４２号",
+    "billName": "令和８年度稲敷市一般会計予算",
+    "sessionLabel": "令和8年第1回稲敷市議会定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "1774574292_doc_186_0.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回稲敷市議会定例会 議決賛否一覧",
+  "resultTitle": "令和8年第1回稲敷市議会定例会 議案一覧及び審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年第1回稲敷市議会定例会 議決賛否一覧",
+    "sourceFile": "1774245756_doc_186_0.pdf",
+    "columns": [
+      {
+        "label": "無藤智恵美",
+        "faction": "無会派",
+        "member": "無藤智恵美",
+        "stance": "反対"
+      },
+      {
+        "label": "染谷久仁桂",
+        "faction": "無会派",
+        "member": "染谷久仁桂",
+        "stance": "反対"
+      },
+      {
+        "label": "髙山久",
+        "faction": "無会派",
+        "member": "髙山久",
+        "stance": "反対"
+      },
+      {
+        "label": "鈴木正志",
+        "faction": "無会派",
+        "member": "鈴木正志",
+        "stance": "賛成"
+      },
+      {
+        "label": "寺﨑久美子",
+        "faction": "無会派",
+        "member": "寺﨑久美子",
+        "stance": "賛成"
+      },
+      {
+        "label": "椎野隆",
+        "faction": "無会派",
+        "member": "椎野隆",
+        "stance": "賛成"
+      },
+      {
+        "label": "中沢仁",
+        "faction": "無会派",
+        "member": "中沢仁",
+        "stance": "賛成"
+      },
+      {
+        "label": "黒田茂勝",
+        "faction": "無会派",
+        "member": "黒田茂勝",
+        "stance": "賛成"
+      },
+      {
+        "label": "根本浩",
+        "faction": "無会派",
+        "member": "根本浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "山本彰治",
+        "faction": "無会派",
+        "member": "山本彰治",
+        "stance": "賛成"
+      },
+      {
+        "label": "岡沢亮一",
+        "faction": "無会派",
+        "member": "岡沢亮一",
+        "stance": "賛成"
+      },
+      {
+        "label": "篠田純一",
+        "faction": "無会派",
+        "member": "篠田純一",
+        "stance": "反対"
+      },
+      {
+        "label": "根本光治",
+        "faction": "無会派",
+        "member": "根本光治",
+        "stance": "賛成"
+      },
+      {
+        "label": "中村三郎",
+        "faction": "無会派",
+        "member": "中村三郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "伊藤均",
+        "faction": "無会派",
+        "member": "伊藤均",
+        "stance": "賛成"
+      },
+      {
+        "label": "髙野貴世志",
+        "faction": "無会派",
+        "member": "髙野貴世志",
+        "stance": "賛成"
+      },
+      {
+        "label": "浅野信行",
+        "faction": "無会派",
+        "member": "浅野信行",
+        "stance": "賛成"
+      },
+      {
+        "label": "松戸千秋",
+        "faction": "無会派",
+        "member": "松戸千秋",
+        "stance": "議長"
+      }
+    ]
+  }
+}

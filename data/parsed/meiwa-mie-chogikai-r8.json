@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "meiwa-mie-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:48:18.704Z",
+  "fiscalYear": "R8",
+  "body": "明和町議会",
+  "seats": 14,
+  "asOf": "2026-03-19",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "明和町議会議員名簿（任期 令和4年11月28日～令和8年11月27日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "めいわ議会だより No.200（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "明和町議会基本条例（令和7年12月19日条例第39号・令和8年4月1日施行）",
+        "url": "https://en3-jg.d1-law.com/meiwa/d1w_reiki/H507901010039/H507901010039_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第27号",
+    "billName": "令和８年度明和町一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "R80319T11meiwateireikai.pdf",
+      "page": 3
+    }
+  },
+  "rosterTitle": "会議録 令和８年３月１９日 第１回定例会（最終日）",
+  "resultTitle": "会議録 令和８年３月１９日 第１回定例会（最終日）"
+}

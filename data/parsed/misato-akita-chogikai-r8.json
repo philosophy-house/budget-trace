@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "misato-akita-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:38:26.175Z",
+  "fiscalYear": "R8",
+  "body": "美郷町議会",
+  "seats": 14,
+  "asOf": "2026-03-11",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "美郷町議会 議会議員名簿（議員任期 令和7年10月1日〜令和11年9月30日）",
+        "url": "https://www.town.misato.akita.jp/archive/contents-3280"
+      },
+      {
+        "kind": "議会だより",
+        "title": "みさと議会だより 第90号（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "みさと議会だより 第89号（令和8年2月27日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "美郷町議会基本条例（令和6年条例第20号）",
+        "url": "https://www1.g-reiki.net/town.misato.akita/reiki_honbun/r409RG00000021.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第24号",
+    "billName": "令和８年度美郷町一般会計予算",
+    "sessionLabel": "令和８年第２回美郷町議会定例会",
+    "decidedDate": "2026-03-11",
+    "decidedDateLabel": "令和8年3月11日",
+    "result": "可決",
+    "locator": {
+      "file": "r08-02t-05-0311.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第2回美郷町議会定例会 会議録（3月11日）",
+  "resultTitle": "令和8年第2回美郷町議会定例会 会議録（3月11日）"
+}

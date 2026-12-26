@@ -1,0 +1,39 @@
+{
+  "sourceId": "toin-chogikai-r8",
+  "files": [
+    {
+      "filename": "GetText3_R080323A_25322.html",
+      "sha256": "707752098df4cdc13076568feef4614b17e802c67d6e4327a39528b2dd001556",
+      "bytes": 772,
+      "fetchedAt": "2026-12-26T11:37:19.845Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/toin/cgi-bin3/GetText3.exe?c5ek9o9sgnujg9n1yd/R080323A/25322/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "GetText3_R080323A_25622.html",
+      "sha256": "0e35b88f0ffe1deb614ca830a98c857c9aa25bccb12b6998e54c367ba1ec10a9",
+      "bytes": 1010,
+      "fetchedAt": "2026-12-26T11:37:20.322Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/toin/cgi-bin3/GetText3.exe?c5ek9o9sgnujg9n1yd/R080323A/25622/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "84576785.pdf",
+      "sha256": "11572d1b4c3c3b5450b406689367565934a340bb8eacdf91d5925709611a3444",
+      "bytes": 262040,
+      "fetchedAt": "2026-12-26T11:37:20.392Z",
+      "fetchedFrom": "https://www.town.toin.lg.jp/material/files/group/2/84576785.pdf"
+    },
+    {
+      "filename": "i621RG00000017.html",
+      "sha256": "cc5a80378a7387ef6a3f632c2998d51c611685e29f3eeb55fb577aec6c2cc7b5",
+      "bytes": 10867,
+      "fetchedAt": "2026-12-26T11:37:20.643Z",
+      "fetchedFrom": "https://www.town.toin.lg.jp/section/reiki/reiki_honbun/i621RG00000017.html"
+    }
+  ]
+}

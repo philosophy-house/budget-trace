@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yoshioka-gunma-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:40:24.539Z",
+  "fiscalYear": "R8",
+  "body": "吉岡町議会",
+  "seats": 14,
+  "asOf": "2026-03-19",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "吉岡町議会 議員名簿（2026年5月25日更新）"
+      },
+      {
+        "kind": "議員名簿",
+        "title": "吉岡町議会 委員会別名簿（令和7年6月2日現在）",
+        "url": "https://www.town.yoshioka.lg.jp/gikai/meibo/pdf/iinkaimeibo_r70602.pdf"
+      },
+      {
+        "kind": "議会だより",
+        "title": "吉岡町議会 あなたのギカイだより 第151号（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "吉岡町議会基本条例（平成27年条例第18号）",
+        "url": "https://www1.g-reiki.net/yoshioka/reiki_honbun/e230RG00000798.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第24号",
+    "billName": "令和８年度吉岡町一般会計予算",
+    "sessionLabel": "令和8年第1回吉岡町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "8_kekkahyou .pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第1回吉岡町議会定例会 議案審査結果表",
+  "resultTitle": "令和8年第1回吉岡町議会定例会 議案審査結果表"
+}

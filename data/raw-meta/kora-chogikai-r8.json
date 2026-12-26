@@ -1,0 +1,33 @@
+{
+  "sourceId": "kora-chogikai-r8",
+  "files": [
+    {
+      "filename": "giketukekka20260323.pdf",
+      "sha256": "b582c39c916d83b782975e2f3e31725064b4320298c4cd3a5ad1ab2bf8ebb762",
+      "bytes": 114140,
+      "fetchedAt": "2026-12-26T11:37:21.485Z",
+      "fetchedFrom": "https://www.kouratown.jp/material/files/group/17/giketukekka20260323.pdf"
+    },
+    {
+      "filename": "reiwa8nenn2gatu5kagiinnyakusyokumeibo.pdf",
+      "sha256": "27c2a7946d141457ac6bccd0aa1d869e8eb248ad98105338fc50db84c42895e3",
+      "bytes": 76735,
+      "fetchedAt": "2026-12-26T11:37:21.560Z",
+      "fetchedFrom": "https://www.kouratown.jp/material/files/group/17/reiwa8nenn2gatu5kagiinnyakusyokumeibo.pdf"
+    },
+    {
+      "filename": "k032RG00001128.html",
+      "sha256": "ef6cbbcb6aa5651312386c578b9f9ed464493d4055f143f64fa881e60bb00ca4",
+      "bytes": 47010,
+      "fetchedAt": "2026-12-26T11:37:21.639Z",
+      "fetchedFrom": "https://www.kouratown.jp/section/reiki_int/reiki_honbun/k032RG00001128.html"
+    },
+    {
+      "filename": "k032RG00000007.html",
+      "sha256": "e36e01ba8605e8a188929ee50eb01f2da3dd32d619a14b11bf72f0a51e5caabc",
+      "bytes": 8140,
+      "fetchedAt": "2026-12-26T11:37:21.721Z",
+      "fetchedFrom": "https://www.kouratown.jp/section/reiki_int/reiki_honbun/k032RG00000007.html"
+    }
+  ]
+}
