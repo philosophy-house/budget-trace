@@ -65261,6 +65261,214 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "384224": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "内子町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 13,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "30",
+        "billName": "令和８年度内子町一般会計予算について",
+        "sessionLabel": "第154回定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 内子町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "内子町議会 議員紹介（2026年6月3日更新）",
+            "source": {
+              "title": "内子町議会 議員紹介（2026年6月3日更新）",
+              "localUrl": "/sources/uchiko-shigikai-r8/143617_335733_misc.pdf",
+              "originUrl": "https://www.town.uchiko.ehime.jp/uploaded/life/143617_335733_misc.pdf",
+              "archiveUrl": "https://www.town.uchiko.ehime.jp/uploaded/life/143617_335733_misc.pdf"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "内子町議会だより 第57号（令和8年5月発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "内子町議会基本条例",
+            "source": {
+              "title": "内子町議会基本条例",
+              "localUrl": "/sources/uchiko-shigikai-r8/r062RG00001098.html",
+              "originUrl": "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00001098.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.uchiko/reiki_honbun/r062RG00001098.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "第154回定例会 付議事件名及び議決結果一覧表",
+        "localUrl": "/sources/uchiko-shigikai-r8/145845_336650_misc.pdf",
+        "originUrl": "https://www.town.uchiko.ehime.jp/uploaded/life/145845_336650_misc.pdf",
+        "archiveUrl": "https://www.town.uchiko.ehime.jp/uploaded/life/145845_336650_misc.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 12,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "酒井勝也",
+                "stance": "賛成"
+              },
+              {
+                "name": "松田修",
+                "stance": "賛成"
+              },
+              {
+                "name": "西口邦彦",
+                "stance": "賛成"
+              },
+              {
+                "name": "城戸司",
+                "stance": "賛成"
+              },
+              {
+                "name": "向井一富",
+                "stance": "賛成"
+              },
+              {
+                "name": "久保美博",
+                "stance": "賛成"
+              },
+              {
+                "name": "森永和夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "菊地幸雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "大木雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "山本徹",
+                "stance": "賛成"
+              },
+              {
+                "name": "下野安彦",
+                "stance": "賛成"
+              },
+              {
+                "name": "山崎正史",
+                "stance": "賛成"
+              },
+              {
+                "name": "泉浩壽",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "第154回定例会 付議事件名及び議決結果一覧表",
+          "localUrl": "/sources/uchiko-shigikai-r8/145845_336650_misc.pdf",
+          "originUrl": "https://www.town.uchiko.ehime.jp/uploaded/life/145845_336650_misc.pdf",
+          "archiveUrl": "https://www.town.uchiko.ehime.jp/uploaded/life/145845_336650_misc.pdf"
+        }
+      }
+    }
+  ],
+  "385069": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "愛南町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第26号議案",
+        "billName": "令和８年度愛南町一般会計予算",
+        "sessionLabel": "令和8年第1回愛南町議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 愛南町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "愛南町議会 議会議員の紹介（令和8年3月6日現在）",
+            "source": {
+              "title": "愛南町議会 議会議員の紹介（令和8年3月6日現在）",
+              "localUrl": "/sources/ainan-shigikai-r8/giinshokai.html",
+              "originUrl": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/giinshokai/giinshokai.html",
+              "archiveUrl": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/giinshokai/giinshokai.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "あいなん議会だより第6号（令和8年5月29日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "愛南町議会基本条例（逐条解説）",
+            "source": {
+              "title": "愛南町議会基本条例（逐条解説）",
+              "localUrl": "/sources/ainan-shigikai-r8/20220901-tikujokaisetsu.pdf",
+              "originUrl": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/files/20220901-tikujokaisetsu.pdf",
+              "archiveUrl": "https://www.town.ainan.ehime.jp/kurashi/chosei/chogikai/gikaigaiyo/files/20220901-tikujokaisetsu.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "愛南町議会 会議録 令和8年第1回定例会（第2日 3月19日）第26号議案の採決",
+        "localUrl": "/sources/ainan-shigikai-r8/GetText3_R080319A_171851.html",
+        "originUrl": "https://www.kensakusystem.jp/ainan/cgi-bin3/GetText3.exe?y3ml1uj5hddo11mo3e/R080319A/171851/10/1//0/0",
+        "archiveUrl": "https://www.kensakusystem.jp/ainan/cgi-bin3/GetText3.exe?y3ml1uj5hddo11mo3e/R080319A/171851/10/1//0/0"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "390003": [
     {
       "fy": "R8",
