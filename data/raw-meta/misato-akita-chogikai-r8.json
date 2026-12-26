@@ -1,0 +1,36 @@
+{
+  "sourceId": "misato-akita-chogikai-r8",
+  "files": [
+    {
+      "filename": "r08-02t-05-0311.pdf",
+      "sha256": "f6cb0c15f5937780b9ebc1786683e15efb2d2d336540ad34c9e9dcbe4b5d5720",
+      "bytes": 323883,
+      "fetchedAt": "2026-12-26T11:37:59.989Z",
+      "fetchedFrom": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A/r08-02t-05-0311.pdf"
+    },
+    {
+      "filename": "r409RG00000021.html",
+      "sha256": "45358f0de0ee2c7e2e82d5738f353f4b16361db609460ad7cce22a7768cd7ce1",
+      "bytes": 38211,
+      "fetchedAt": "2026-12-26T11:38:01.685Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.misato.akita/reiki_honbun/r409RG00000021.html"
+    },
+    {
+      "filename": "r409RG00000016.html",
+      "sha256": "567a8da4a7cb7a6719b5a0fef9cac3aea1963273f231ae248ba13a2aab319072",
+      "bytes": 7146,
+      "fetchedAt": "2026-12-26T11:38:02.101Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.misato.akita/reiki_honbun/r409RG00000016.html"
+    },
+    {
+      "filename": "contents-3280.html",
+      "sha256": "7f5d7f68707700168c5b5f0a1317ca9e75379d9404b5574e65c128405afefa33",
+      "bytes": 268511,
+      "fetchedAt": "2026-12-26T11:38:25.661Z",
+      "fetchedFrom": "https://www.town.misato.akita.jp/archive/contents-3280",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

@@ -68880,5 +68880,65 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H417901010074",
     "license": "当ホームページに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として阿蘇市に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、阿蘇市の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "file"
+  },
+  "/sources/hashikami-chogikai-r8/20260312-212758.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hashikami.lg.jp/index.cfm/9,1352,c,html/1352/20260312-212758.pdf",
+    "license": "当サイトに掲載している文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として階上町または情報提供者に帰属します。 著作権法上認められた場合を除き、階上町の許可なく当サイト上に掲載されている文書や画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/hashikami-chogikai-r8/c064RG00000941.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.hashikami/reiki_honbun/c064RG00000941.html",
+    "license": "当サイトに掲載している文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として階上町または情報提供者に帰属します。 著作権法上認められた場合を除き、階上町の許可なく当サイト上に掲載されている文書や画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/hashikami-chogikai-r8/c064RG00000022.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.hashikami/reiki_honbun/c064RG00000022.html",
+    "license": "当サイトに掲載している文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として階上町または情報提供者に帰属します。 著作権法上認められた場合を除き、階上町の許可なく当サイト上に掲載されている文書や画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/misato-akita-chogikai-r8/r08-02t-05-0311.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A/r08-02t-05-0311.pdf",
+    "license": "秋田県美郷町ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、秋田県美郷町ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/misato-akita-chogikai-r8/r409RG00000021.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.misato.akita/reiki_honbun/r409RG00000021.html",
+    "license": "秋田県美郷町ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、秋田県美郷町ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/misato-akita-chogikai-r8/r409RG00000016.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.misato.akita/reiki_honbun/r409RG00000016.html",
+    "license": "秋田県美郷町ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、秋田県美郷町ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/misato-akita-chogikai-r8/contents-3280.html": {
+    "mode": "origin",
+    "href": "https://www.town.misato.akita.jp/archive/contents-3280",
+    "license": "秋田県美郷町ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、秋田県美郷町ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ugo-chogikai-r8/令和８年３月定例会会議録（第５日）.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/uploads/user/gikaijimu/File/%EF%BC%B28/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%93%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2%EF%BC%88%E7%AC%AC%EF%BC%95%E6%97%A5%EF%BC%89.pdf",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/ugo-chogikai-r8/c368RG00000602.html": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/reiki/reiki_honbun/c368RG00000602.html",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "page"
+  },
+  "/sources/ugo-chogikai-r8/detail.html": {
+    "mode": "origin",
+    "href": "https://www.town.ugo.lg.jp/administration/detail.html?id=1402&category_id=51",
+    "license": "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "page"
   }
 };

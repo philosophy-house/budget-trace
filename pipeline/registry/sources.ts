@@ -90187,6 +90187,102 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第233巡ここまで ----
+  // ---- 第234巡（青森・秋田の町村・docs §6-46）----
+  {
+    // 階上町議会（団体コード 024465）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26・「会派」の出現数）: 議員名簿（令和7年12月25日現在・14人。年齢つきなので raw に入れない。欄は氏名・年齢・職業・所属委員会・党派・当選回数・摘要で会派の欄は無く、党派は全員「無所属」）0回、はしかみ議会だより No.65（令和8年5月8日発行）0回・No.64（令和8年2月号）0回、階上町議会基本条例（令和7年3月7日・施行中）0回、会議規則 0回、「階上町議会の概要」（年齢つきの名簿の画像があるので raw に入れない）0回
+    // 令和8年第1回定例会の会議録の「会派」1回は、国民会議の説明の中の「党会派を超えた超党派の議員」（町長の答弁）で、階上町議会の会派ではない
+    // 党派別議員数「無所属 14人」は党派の記載なので、「全員が無会派」（everyMember）には使わない
+    // 議決: 議案審議結果 p.2 の議案第20号。議員ごとの賛否は公表資料に見つかっていない（会議録 p.151 は起立採決で、修正案 4名の起立少数で否決・原案 9名の起立多数で可決。だより No.65 p.16 も人数と討論者だけ）
+    // 現員14・欠員0（令和7年12月9日に小松雅彦議員が自動失職、12月14日に磯島富盛氏が繰上補充で当選。議会の概要のページ）
+    // 議案審議結果の PDF は作成が議決前日の 2026-03-12。会議録（https://www.town.hashikami.lg.jp/index.cfm/9,11528,c,html/11528/20260508-144029.pdf ）物理 p.160 で 3月13日の可決を確かめた。議会基本条例は 2026-04-01 施行の版（議決時の版との違いは反問の規定の施行だけ・附則）
+    id: "hashikami-chogikai-r8",
+    title: "令和8年度 階上町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "階上町議会",
+    url: null,
+    urls: [
+      "https://www.town.hashikami.lg.jp/index.cfm/9,1352,c,html/1352/20260312-212758.pdf",
+      "https://www1.g-reiki.net/town.hashikami/reiki_honbun/c064RG00000941.html",
+      "https://www1.g-reiki.net/town.hashikami/reiki_honbun/c064RG00000022.html",
+    ],
+    landingPage: "https://www.town.hashikami.lg.jp/index.cfm/9,1352,46,437,html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "階上町議会（定数14・団体コード024465）",
+    license: HASHIKAMI_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "階上町議会",
+      teisu: 14,
+      teisuText: "階上町議会の議員の定数は、14人とする",
+      teisuUrl: "https://www1.g-reiki.net/town.hashikami/reiki_honbun/c064RG00000022.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "階上町議会議員名簿（令和7年12月25日現在）", "outsideRaw": "年齢つきの名簿なので raw に入れない。2026-12-26 に全文を検索・目視し「会派」0回（会派の欄は無い）"}, {"kind": "議会だより", "title": "はしかみ議会だより No.65（令和8年5月号）", "outsideRaw": "表紙に消防団員の集合写真があるので raw に入れない。2026-12-26 にテキスト層の全文を検索し、全20ページを目視して「会派」0回"}, {"kind": "議会基本条例", "title": "階上町議会基本条例", "url": "https://www1.g-reiki.net/town.hashikami/reiki_honbun/c064RG00000941.html"}]},
+      resolution: {"url": "https://www.town.hashikami.lg.jp/index.cfm/9,1352,c,html/1352/20260312-212758.pdf", "title": "令和8年 第1回階上町議会定例会 議案審議結果", "billNo": "議案第20号", "billName": "令和８年度階上町一般会計予算", "sessionLabel": "令和８年 第１回階上町議会定例会", "decidedDate": "2026-03-13", "result": "原案可決"},
+    },
+  },
+  {
+    // 秋田県美郷町議会（団体コード 054348。島根 324485・宮崎 454311 の美郷町とは別）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26・「会派」はすべて0回）: 議員名簿のページ（13人・会派の欄なし）、議会だより第88号（2026-01-30）・第89号（02-27）・第90号（05-01・3月定例会の号）・第91号（06-01）、議会基本条例。ほかに会議規則・議会の運営に関する基準・第2回定例会の会議録5日分も0回。だよりは町民の氏名があるので raw に入れない
+    // 議決: 会議録 令和8年3月11日 p.145〜147。委員長報告のとおり可決（簡易採決「異議なし」）なので議員ごとの賛否は無い。予算特別委員会は起立採決で「賛成多数」だが、反対者の氏名は記録に無い
+    // 定数14（定数条例）。議決日の出席議員は13人・欠席なし（会議録 p.144）、議会だより第89号に「現議員数 １３人」「欠員１人」。賛否表の無い noFactions では vacancies を書けないので、欠員はコメントだけに残す
+    // raw: 議員名簿のページは URL に拡張子が無いので .html を付けて持つ（transform ext:.html・先頭は <!DOCTYPE で gzip ではない）
+    id: "misato-akita-chogikai-r8",
+    title: "令和8年度 美郷町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "美郷町議会",
+    url: null,
+    urls: [
+      "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A/r08-02t-05-0311.pdf",
+      "https://www.town.misato.akita.jp/archive/contents-3280",
+      "https://www1.g-reiki.net/town.misato.akita/reiki_honbun/r409RG00000021.html",
+      "https://www1.g-reiki.net/town.misato.akita/reiki_honbun/r409RG00000016.html",
+    ],
+    landingPage: "https://www.town.misato.akita.jp/archive/p20260319102059",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "美郷町議会（定数14・団体コード054348）",
+    license: MISATO_AKITA_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "美郷町議会",
+      teisu: 14,
+      teisuText: "美郷町議会議員の定数は、14人とする。",
+      teisuUrl: "https://www1.g-reiki.net/town.misato.akita/reiki_honbun/r409RG00000016.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "美郷町議会 議会議員名簿（議員任期 令和7年10月1日〜令和11年9月30日）", "url": "https://www.town.misato.akita.jp/archive/contents-3280"}, {"kind": "議会だより", "title": "みさと議会だより 第90号（令和8年5月1日発行）", "outsideRaw": "町民の氏名があるので raw に入れない。2026-12-26 にテキスト層の全文を検索し「会派」0回"}, {"kind": "議会だより", "title": "みさと議会だより 第89号（令和8年2月27日発行）", "outsideRaw": "第90号と同じ扱いで raw に入れない。2026-12-26 にテキスト層の全文を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "美郷町議会基本条例（令和6年条例第20号）", "url": "https://www1.g-reiki.net/town.misato.akita/reiki_honbun/r409RG00000021.html"}]},
+      resolution: {"url": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A/r08-02t-05-0311.pdf", "title": "令和8年第2回美郷町議会定例会 会議録（3月11日）", "billNo": "議案第24号", "billName": "令和８年度美郷町一般会計予算", "sessionLabel": "令和８年第２回美郷町議会定例会", "decidedDate": "2026-03-11", "result": "可決", "farOk": ["decidedDate"], "decidedDateText": "令和８年３月１１日（水曜日）午前１０時開議"},
+    },
+  },
+  {
+    // 羽後町議会（団体コード 054631）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無い（2026-12-26 確認）
+    // 確認した資料の「会派」の出現数はすべて0: 令和８年度議員名簿（PDF の作成 2026-03-26・行政集落つき）、うご町議会だより 第174号（3月定例会）・第173号（12月定例会）、羽後町議会基本条例（令和七年六月十三日公布・七月一日施行）。会議規則・委員会条例・政治倫理条例も0。令和8年3月定例会の会議録7本のうち予算特別委員会第2日の1回は「児童生徒体育大会派遣費」の一部
+    // ⚠ 名簿の「所属党派」欄は12人とも「無所属」だが、党派の欄で会派の記載ではないので none にしない
+    // 議決: 会議録（第5日）p.3〜4。委員長報告への採決のあと「議案第４号は委員長の報告のとおり可決されました」（2026-03-18・「異議なし」の簡易採決）。結果の語は「可決」。件名の直後に討論と採決の発言が続くので afterWindow を広げる（最初に当たる「可決」は議長の「委員長の報告は可決です」で、本会議の「可決されました」はその後ろ。目視で確かめた）。会議を開いた日は p.1
+    // 賛否: 議員ごとの賛否は無い（だより第174号 p.11 は「すべて全会一致で、可決されました」）。画面は帯を出さず、定数と議決だけ
+    // 定数12: 条例（https://www.town.ugo.lg.jp/reiki/reiki_honbun/c368RG00000365.html）の原文は「羽後町議会の議員の定数は、十二人とする」。漢数字をパーサが読めないので、照合は「羽後町議会の概要」のページの「議員数12名で構成され」で行う（このページは「定数」の語を使わない）。会議録（第5日）の出席議員は12人・欠席なし＝欠員なし
+    id: "ugo-chogikai-r8",
+    title: "令和8年度 羽後町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "羽後町議会",
+    url: null,
+    urls: [
+      "https://www.town.ugo.lg.jp/uploads/user/gikaijimu/File/%EF%BC%B28/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%93%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2%EF%BC%88%E7%AC%AC%EF%BC%95%E6%97%A5%EF%BC%89.pdf",
+      "https://www.town.ugo.lg.jp/reiki/reiki_honbun/c368RG00000602.html",
+      "https://www.town.ugo.lg.jp/administration/detail.html?id=1402&category_id=51",
+    ],
+    landingPage: "https://www.town.ugo.lg.jp/administration/detail.html?id=1247&category_id=51",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "羽後町議会（定数12・団体コード054631）",
+    license: "本サイトの文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として羽後町に 帰属します。また一部の画像等の著作権は原著作者が所有しています。また、 本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "羽後町議会",
+      teisu: 12,
+      teisuText: "羽後町議会は、議員数12名で構成され",
+      teisuUrl: "https://www.town.ugo.lg.jp/administration/detail.html?id=1402&category_id=51",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "羽後町議会 令和８年度議員名簿", "outsideRaw": "議員の行政集落（住んでいる地区の名前）が載っているので raw に入れない。2026-12-26 に全文を確認し「会派」0回（欄は役職・当選回数・職業・氏名・行政集落・所属党派。12人とも「無所属」）"}, {"kind": "議会だより", "title": "うご町議会だより 第174号（令和8年4月24日発行）", "outsideRaw": "中学生の顔写真（p.1・p.20）と議員・職員でない人の氏名があるので raw に入れない。2026-12-26 に全文を検索し「会派」0回"}, {"kind": "議会だより", "title": "うご町議会だより 第173号（令和8年1月26日発行）", "outsideRaw": "高校生の写真（p.1・p.20）と校長の氏名があるので raw に入れない。2026-12-26 に全文を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "羽後町議会基本条例", "url": "https://www.town.ugo.lg.jp/reiki/reiki_honbun/c368RG00000602.html"}]},
+      resolution: {"url": "https://www.town.ugo.lg.jp/uploads/user/gikaijimu/File/%EF%BC%B28/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%93%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2%EF%BC%88%E7%AC%AC%EF%BC%95%E6%97%A5%EF%BC%89.pdf", "title": "令和8年3月羽後町議会定例会会議録（第5日）", "billNo": "議案第４号", "billName": "令和８年度羽後町一般会計予算", "sessionLabel": "令和8年3月羽後町議会定例会", "decidedDate": "2026-03-18", "result": "可決", "farOk": ["decidedDate"], "decidedDateText": "令和８年３月１８日羽後町役場議場で会議を開いた", "afterWindow": 200},
+    },
+  },
+  // ---- 第234巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
