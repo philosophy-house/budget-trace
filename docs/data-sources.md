@@ -3176,6 +3176,7 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
 #### 6-46. 青森・秋田の町村へ広げた（2026-12-26・第234巡・council-transcribed 0.9.0）
 
 予算は収録済みで議会の構成が無い青森11町・秋田4町村を5体の並列の作業者で偵察し、**階上町・美郷町（秋田）・羽後町の3町**を収録した（3町とも not-found・賛否は未収録・定数と議決だけ）。
+§6-42 の「町村へ広げるのは仕上がりを見てもらってから」は、2026-12-26 に本番の3市の画面をユーザーに示して了承を得た。
 着手前に `pipeline:inflight` で照合し（重なりなし）、#626 の draft で宣言した。パーサ・画面は変えていない。確認日はすべて 2026-12-26。
 見送った12町村の内訳は、**条例なし5**（五戸・南部・七戸・八峰・おいらせ）、**パーサ待ち2**（藤崎・野辺地）、**個人情報の資料にしか無い4**（三戸・大潟・大鰐・中泊。中泊と大潟はパーサの変更も要る）、**会派あり・所属が確かめられない1**（横浜町）。
 
@@ -3197,11 +3198,11 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
 | 五戸（024422） | 名簿0（年齢つき）・だより58〜61号0 | 議案第31号・3/16・原案可決 `https://www.town.gonohe.aomori.jp/chosei/gikai/no17_R8.3.16_shingikekka.pdf` | 14（欠員2）`https://en3-jg.d1-law.com/gonohe/d1w_reiki/H413901010023/H413901010023_j.html` |
 | 南部（024457） | 名簿0・広報内の議会だより83・84号0（高校生の氏名あり） | 議案第２号・3/13・原案可決 `https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7337.pdf` p.2 | 16 `https://www.town.aomori-nanbu.lg.jp/site/gikai/1224.html` |
 | 七戸（024023） | 名簿0・だより83〜86号0 | 議案第８号・3/10・「原案のとおり可決」`https://www.town.shichinohe.lg.jp/gyosei/e79840fcb943d3938c93d48f470cfe87_1.pdf` 印字 p.27〜28 | 16 `https://www.town.shichinohe.lg.jp/kouhou/reiki/reiki_int/reiki_honbun/r111RG00000543.html` |
-| 八峰（053490） | 名簿0・だより79・80号0 | 議案第23号・3/13・5対5で議長が可決と裁決 `https://www.town.happo.lg.jp/uploads/public/archive_0000001994_00/03%E3%80%80R8.3_%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%81%AE%E6%A6%82%E8%A6%81%EF%BC%92.pdf` p.3 | 12 `https://www1.g-reiki.net/town.happou/reiki_honbun/r399RG00000008.html` |
+| 八峰（053490） | 名簿0・だより79・80号0 | 議案第23号・3/13・5対5で議長が可決と裁決 `https://www.town.happo.lg.jp/uploads/public/archive_0000001994_00/03%E3%80%80R8.3_%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%81%AE%E6%A6%82%E8%A6%81%EF%BC%92.pdf` p.2 | 12 `https://www1.g-reiki.net/town.happou/reiki_honbun/r399RG00000008.html` |
 | おいらせ（024121） | 名簿0・**だよりは本文を確認できず**（一覧が空・PDF も取れない） | 議案第１４号・3/11・原案可決 `https://www.town.oirase.aomori.jp/uploaded/attachment/26476.pdf` | 16 `https://www.town.oirase.aomori.jp/uploaded/attachment/27838.pdf` |
 
 - 五戸: 政務活動費の運用規程に1回、手引きに6回「会派」が出る（制度の一般的な説明で、町議会の会派ではない）。not-found で載せるならこの記載の扱いも決める
-- 七戸: 議会基本条例の**案**を意見募集中（2026-12-21〜2027-01-22・`https://www.town.shichinohe.lg.jp/gyosei/gikai/post-457.html`）。制定後の条例を、R8 予算の議決時点の3種に数えてよいかは別の判断
+- 七戸: 議会基本条例の**案**を意見募集中（2026-12-21〜2027-01-22・`https://www.town.shichinohe.lg.jp/gyosei/gikai/post-457.html`）。案の逐条解説に「会派や立場を超え、本会議や委員会において…」が1回ある（条文ではなく一般的な言い方）。制定後の条例を、R8 予算の議決時点の3種に数えてよいかは別の判断
 - 八峰: だより第80号 印字 p.9 に議員ごとの賛否（賛成5・反対5・欠席1・議長1）があるが、同じ頁に教育委員などの氏名と地区がある。可否同数の議長裁決はパーサの変更も要る（魚津・四條畷の型）。議決後に議員と議長が替わっている
 
 **パーサ待ち**（書き写しは残してあり、変更が入れば使える）:
