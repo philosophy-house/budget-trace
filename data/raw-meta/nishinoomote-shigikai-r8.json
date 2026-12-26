@@ -1,0 +1,33 @@
+{
+  "sourceId": "nishinoomote-shigikai-r8",
+  "files": [
+    {
+      "filename": "R81Hkekka.pdf",
+      "sha256": "0ab00926c0f3ea50793ee387dc02d52bdcdd8bd43538ee5ffe0cee629cd80709",
+      "bytes": 90206,
+      "fetchedAt": "2026-12-26T11:49:21.969Z",
+      "fetchedFrom": "https://www.city.nishinoomote.lg.jp/material/files/group/46/R81Hkekka.pdf"
+    },
+    {
+      "filename": "giin_gisekijun202602.pdf",
+      "sha256": "85e8f928b0976b8af2ec67910600515eefe1baa6e041f828855880996303df75",
+      "bytes": 365655,
+      "fetchedAt": "2026-12-26T11:49:22.890Z",
+      "fetchedFrom": "https://www.city.nishinoomote.lg.jp/material/files/group/46/giin_gisekijun202602.pdf"
+    },
+    {
+      "filename": "q714RG00000018.html",
+      "sha256": "a7a0a7ab7e0e634a232b306cb377b4740e0e400b4285a419b73f06089dec565d",
+      "bytes": 63112,
+      "fetchedAt": "2026-12-26T11:49:23.561Z",
+      "fetchedFrom": "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000018.html"
+    },
+    {
+      "filename": "q714RG00000017.html",
+      "sha256": "ce034d778096e078295e2ede001e3c7555879de162c4f236be1e3c1084faaa20",
+      "bytes": 9109,
+      "fetchedAt": "2026-12-26T11:49:24.075Z",
+      "fetchedFrom": "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000017.html"
+    }
+  ]
+}

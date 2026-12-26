@@ -1,0 +1,26 @@
+{
+  "sourceId": "kosai-shigikai-r8",
+  "files": [
+    {
+      "filename": "R80319sinngikekka.pdf",
+      "sha256": "3af57ec62241780d44477ec110bb6617e452b2a878d92539da82b3fd6f3419ac",
+      "bytes": 27720,
+      "fetchedAt": "2026-12-26T11:36:53.473Z",
+      "fetchedFrom": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80319sinngikekka.pdf"
+    },
+    {
+      "filename": "kihonjyoureiR0326.pdf",
+      "sha256": "5b642b00ef988371f6ffc95053d2b4c85d37cdab58c7ec661a5b57a51184ae8e",
+      "bytes": 212671,
+      "fetchedAt": "2026-12-26T11:36:54.310Z",
+      "fetchedFrom": "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureiR0326.pdf"
+    },
+    {
+      "filename": "kihonjyoureikaisetuR0326.pdf",
+      "sha256": "f78412d075d650dc9df027920a39abdfa68889c230e7862d3fda1d96ee1077f3",
+      "bytes": 520035,
+      "fetchedAt": "2026-12-26T11:36:55.141Z",
+      "fetchedFrom": "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureikaisetuR0326.pdf"
+    }
+  ]
+}

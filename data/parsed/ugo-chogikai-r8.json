@@ -1,0 +1,49 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ugo-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:35:17.239Z",
+  "fiscalYear": "R8",
+  "body": "羽後町議会",
+  "seats": 12,
+  "asOf": "2026-03-18",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "羽後町議会 令和８年度議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "うご町議会だより 第174号（令和8年4月24日発行）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "うご町議会だより 第173号（令和8年1月26日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "羽後町議会基本条例",
+        "url": "https://www.town.ugo.lg.jp/reiki/reiki_honbun/c368RG00000602.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第４号",
+    "billName": "令和８年度羽後町一般会計予算",
+    "sessionLabel": "令和8年3月羽後町議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "可決",
+    "locator": {
+      "file": "令和８年３月定例会会議録（第５日）.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年3月羽後町議会定例会会議録（第5日）",
+  "resultTitle": "令和8年3月羽後町議会定例会会議録（第5日）"
+}

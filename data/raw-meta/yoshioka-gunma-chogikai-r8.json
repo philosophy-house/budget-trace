@@ -1,0 +1,33 @@
+{
+  "sourceId": "yoshioka-gunma-chogikai-r8",
+  "files": [
+    {
+      "filename": "8_kekkahyou .pdf",
+      "sha256": "07f59445ebbb687cc63fa5c17f0fd819076284eb4a3b3d97c0750579b1b21244",
+      "bytes": 228809,
+      "fetchedAt": "2026-12-26T11:35:57.071Z",
+      "fetchedFrom": "https://www.town.yoshioka.lg.jp/gikai/kaigi/pdf/8_kekkahyou%20.pdf"
+    },
+    {
+      "filename": "e230RG00000798.html",
+      "sha256": "71b37b746692434e1232ffec9b8952712934866f28e443f3f5dc03c1363efe68",
+      "bytes": 57145,
+      "fetchedAt": "2026-12-26T11:35:57.864Z",
+      "fetchedFrom": "https://www1.g-reiki.net/yoshioka/reiki_honbun/e230RG00000798.html"
+    },
+    {
+      "filename": "e230RG00000323.html",
+      "sha256": "ab42e7242b165e57b8e9ae954005954a1f16466e163660c8fdb8130d6a9aa241",
+      "bytes": 7975,
+      "fetchedAt": "2026-12-26T11:35:58.340Z",
+      "fetchedFrom": "https://www1.g-reiki.net/yoshioka/reiki_honbun/e230RG00000323.html"
+    },
+    {
+      "filename": "iinkaimeibo_r70602.pdf",
+      "sha256": "9459ea03183affbe0f672d24e9e9b6750cd645e640c8b640b69be627c8e71074",
+      "bytes": 61019,
+      "fetchedAt": "2026-12-26T11:35:58.806Z",
+      "fetchedFrom": "https://www.town.yoshioka.lg.jp/gikai/meibo/pdf/iinkaimeibo_r70602.pdf"
+    }
+  ]
+}
