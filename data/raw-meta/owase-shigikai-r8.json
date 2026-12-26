@@ -1,0 +1,26 @@
+{
+  "sourceId": "owase-shigikai-r8",
+  "files": [
+    {
+      "filename": "R8T1kekka.pdf",
+      "sha256": "d60fa29cb77d8f73eb4a155e6fb0b71500ba7fcc629393979d4dd9e7f80ac9b1",
+      "bytes": 52025,
+      "fetchedAt": "2026-12-26T11:42:22.965Z",
+      "fetchedFrom": "https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23701/R8T1kekka.pdf"
+    },
+    {
+      "filename": "R8.3.17T1Kaigiroku.pdf",
+      "sha256": "bcc34d4d09195423cadb98cc20d0b648d27dee8dce23622d934fb2332b9212ce",
+      "bytes": 164023,
+      "fetchedAt": "2026-12-26T11:42:23.554Z",
+      "fetchedFrom": "https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23701/R8.3.17T1Kaigiroku.pdf"
+    },
+    {
+      "filename": "0000000792.html",
+      "sha256": "83d04a9d212352d4bcd82b52002fc08bb8dc77e5d23abb387bec0952c516ad27",
+      "bytes": 28903,
+      "fetchedAt": "2026-12-26T11:42:24.619Z",
+      "fetchedFrom": "https://web.archive.org/web/20260312010030id_/https://www.city.owase.lg.jp/0000000792.html"
+    }
+  ]
+}
