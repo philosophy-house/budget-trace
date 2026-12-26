@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nakanojo-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:36:06.308Z",
+  "fiscalYear": "R8",
+  "body": "中之条町議会",
+  "seats": 15,
+  "asOf": "2026-03-25",
+  "teisu": 15,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "中之条町議会議員名簿（令和7年7月9日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "議会だより なかのじょう 第215号（令和8年5月15日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "中之条町議会基本条例（平成30年条例第17号）",
+        "url": "https://en3-jg.d1-law.com/nakanojo/d1w_reiki/H430901010017/H430901010017_j.html"
+      },
+      {
+        "kind": "会議録",
+        "title": "令和8年3月定例会議 会議録",
+        "url": "https://www.town.nakanojo.gunma.jp/uploaded/attachment/6279.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第1号",
+    "billName": "令和８年度中之条町一般会計予算",
+    "sessionLabel": "令和8年第1回定例会3月定例会議",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "6279.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "令和8年第1回中之条町議会定例会3月定例会議 会議録",
+  "resultTitle": "令和8年第1回中之条町議会定例会3月定例会議 会議録"
+}

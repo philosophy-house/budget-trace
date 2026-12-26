@@ -1,0 +1,33 @@
+{
+  "sourceId": "itakura-chogikai-r8",
+  "files": [
+    {
+      "filename": "20260306giketukekka.pdf",
+      "sha256": "d9bbcccec42e0c0aee7654027ab7e59b98b7ea80d66d6fd90298c16e76db64ca",
+      "bytes": 37314,
+      "fetchedAt": "2026-12-26T11:35:57.049Z",
+      "fetchedFrom": "https://www.town.itakura.gunma.jp/cont/s034000/d034040/20260306giketukekka.pdf"
+    },
+    {
+      "filename": "20210617085823-3.html",
+      "sha256": "d1eb924ee7f95b4c81d05ab002a001112e34ee2bb47cc3ce798c10221078c74a",
+      "bytes": 18678,
+      "fetchedAt": "2026-12-26T11:35:57.731Z",
+      "fetchedFrom": "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20210617085823-3.html"
+    },
+    {
+      "filename": "20130313165436.html",
+      "sha256": "bffc35a831708dfbad1408dba2b1c9d85d10ed079d32c45065bcbc2ad915a887",
+      "bytes": 22793,
+      "fetchedAt": "2026-12-26T11:35:58.340Z",
+      "fetchedFrom": "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20130313165436.html"
+    },
+    {
+      "filename": "e267RG00000017.html",
+      "sha256": "e2d3b370bc913e5642bf2d31237c1289569ab6ff99e825af97c369ce1c69b1ed",
+      "bytes": 8306,
+      "fetchedAt": "2026-12-26T11:35:58.876Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.itakura.gunma/reiki_honbun/e267RG00000017.html"
+    }
+  ]
+}
