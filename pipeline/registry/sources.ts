@@ -89867,6 +89867,143 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第228巡ここまで ----
+  // ---- 第231巡（2026-12-26・docs/data-sources.md §6-43）会派の無い議会 ----
+  {
+    // 稲敷市議会（団体コード 082295）。会派の記載が見つからない議会（noFactions・not-found）。議決時の議会について「会派が無い」と議会が言い切った原文は無いので、画面は断定しない
+    // 会議録検索（inashiki.gijiroku.com・2026-12-26）: 令和2年2月25日に「会派制は導入せず、従来どおりの運営とすることに決定」（前の任期）、令和7年10月30日に委員の発言「うちの会派はないのですけれども」。会派の名前・結成の記載は無い
+    // 確認した資料（2026-12-26）: 議員名簿（連絡所・電話つき）、議会だより第84号（請願者の氏名あり）、議会基本条例（PDF・5ページ・「会派」0回）。名簿とだよりは raw の外で確認（outsideRaw）
+    // ⚠ 一つ前の議会だより第83号（令和7年第4回定例会）p.15 の議会改革調査特別委員会の中間報告に「会派制の検討」が1回出る。委員から寄せられた今後の調査項目の提案（「政務調査費の導入」「会派制の検討」「議員費用弁償の在り方」）で、会派の名前や所属の記載ではない。会派が無いと言い切った文でもないので none にはしない
+    // 会議規則・委員会条例・議会基本条例に「会派」は0回。例規集の議会の編に政務活動費の条例・会派の規程は無い
+    // ⚠ 議案第28号（同じ件名の当初案）は令和8年2月27日に撤回され、修正して出し直した議案第42号が可決された。原典の末尾の注記「※議案第28号令和８年度稲敷市一般会計予算は令和8年2月27日に撤回されました。」の件名と取り違えない
+    // 賛否: 議決賛否一覧の18列（目視）。賛成13・反対4（無藤・染谷・髙山・篠田）・議長 松戸千秋は「―」（凡例に無いので ignoreChars で飛ばす）。原典の「13：4」と一致。議案第42号の行に件名は無く、件名と番号の対応は審議結果の PDF で確かめる
+    // ⚠ 賛否表の anchor は「４２号」＋anchorEvidence「賛成多数 議案第４２号」。結果の欄が2段（賛成多数／原案可決）で、-layout の本文では上段の「賛成多数」が議案番号の直前に来るため、anchor「議案第４２号」だと直前が漢字の出現として読まれない（議員提出議案の行を避けるための検査）。「４２号」はこの PDF に1回だけで、行は議案第42号と請願第1号の2つだけ（目視）。列見出しは縦書きの氏名なので headerBbox で照合する
+    // 定数18人は例規集の定数条例。賛否表17人＋議長1人＝18人で欠員なし
+    // 任期は令和8年12月21日まで。議員名簿のページ（page005729）は 2026-12-26 に 404 で、名簿は魚拓で確認した
+    id: "inashiki-shigikai-r8",
+    title: "令和8年度 稲敷市議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "稲敷市議会",
+    url: null,
+    urls: [
+      "https://www.city.inashiki.lg.jp/data/doc/1774574292_doc_186_0.pdf",
+      "https://www.city.inashiki.lg.jp/data/doc/1774245756_doc_186_0.pdf",
+      "https://www.city.inashiki.lg.jp/data/doc/1653971828_doc_186_0.pdf",
+      "https://www.city.inashiki.lg.jp/reiki_int/reiki_honbun/r168RG00000604.html",
+    ],
+    landingPage: "https://www.city.inashiki.lg.jp/page/page011059.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "稲敷市議会（定数18・団体コード082295）",
+    license: INASHIKI_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "稲敷市議会",
+      teisu: 18,
+      teisuText: "稲敷市議会議員の定数を18人と定める",
+      teisuUrl: "https://www.city.inashiki.lg.jp/reiki_int/reiki_honbun/r168RG00000604.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "稲敷市議会 議員名簿（2025年3月20日更新・2026年4月17日の魚拓）", "outsideRaw": "連絡所の所番地と電話番号つきの名簿なので raw に入れない。2026-12-26 に全文を検索し「会派」0回（欄は氏名・連絡所・電話番号・所属委員会・一部事務組合）"}, {"kind": "議会だより", "title": "稲敷市議会だより 第84号（令和8年5月1日）", "outsideRaw": "請願者の氏名があるので raw に入れない。2026-12-26 に全20ページを検索・目視し「会派」0回（賛否表の区分は「党派名」）"}, {"kind": "議会基本条例", "title": "稲敷市議会基本条例（令和4年7月1日施行）", "url": "https://www.city.inashiki.lg.jp/data/doc/1653971828_doc_186_0.pdf"}]},
+      votes: {"url": "https://www.city.inashiki.lg.jp/data/doc/1774245756_doc_186_0.pdf", "title": "令和8年第1回稲敷市議会定例会 議決賛否一覧", "basis": "member", "legend": {"○": "賛成", "×": "反対"}, "legendText": "○は賛成 ×は反対", "anchor": "４２号", "anchorEvidence": {"text": "賛成多数 議案第４２号"}, "headerBbox": true, "ignoreChars": "―", "symbols": "×××○○○○○○○○×○○○○○", "columns": [{"label": "無藤智恵美"}, {"label": "染谷久仁桂"}, {"label": "髙山久"}, {"label": "鈴木正志"}, {"label": "寺﨑久美子"}, {"label": "椎野隆"}, {"label": "中沢仁"}, {"label": "黒田茂勝"}, {"label": "根本浩"}, {"label": "山本彰治"}, {"label": "岡沢亮一"}, {"label": "篠田純一"}, {"label": "根本光治"}, {"label": "中村三郎"}, {"label": "伊藤均"}, {"label": "髙野貴世志"}, {"label": "浅野信行"}], "blank": [{"label": "松戸千秋", "stance": "議長", "evidence": "議長 （松戸 千秋）は採決に加わりません。"}]},
+      resolution: {"url": "https://www.city.inashiki.lg.jp/data/doc/1774574292_doc_186_0.pdf", "title": "令和8年第1回稲敷市議会定例会 議案一覧及び審議結果", "billNo": "議案第４２号", "billName": "令和８年度稲敷市一般会計予算", "sessionLabel": "令和8年第1回稲敷市議会定例会", "decidedDate": "2026-03-23", "result": "原案可決"},
+    },
+  },
+  {
+    // 湖西市議会（団体コード 222216）。会派の記載が見つからない議会（noFactions・not-found）。議員名簿（令和7年5月22日現在）・議会だよりNo.216（令和8年5月15日発行）・議会基本条例（本文 PDF）を 2026-12-26 に全文検索し、いずれも「会派」0件
+    // 議会基本条例の逐条解説の「会派」1件は、地方自治法の政務活動費の説明「会派又は議員に交付される費用」で、湖西市議会の会派の記載ではない。逐条解説は定数の原文としてだけ使う
+    // 政務活動費の交付に関する条例 第2条は「政務活動費は、議員に対して交付する。」。例規集の第2編 議会の全例規（2026-12-26）に「会派」0件
+    // 議会が会派は無いと書いた原文はある: 令和5年度 議会報告会実施報告書（R5gikaihoukkukai.pdf）物理 p.12「現在まで会派はない。会派はないが、その代わりに常任委員会や特別委員会で討論、議論をしており、その役割を果たしている。」。報告書に年月日のそろった基準日の印字が無いので none にしない。同じ文は令和7年2月20日報告の広聴特別委員会調査報告書にもあるが、高校生の集合写真があるので raw に入れない
+    // 令和8年2月16日の議員定数等見直し特別委員会中間報告も「会派制の導入検討は、制度の調査研究を深めるため引き続き調査研究を行っていく。」（議決の約1か月前に会派制は導入前）
+    // 令和7年度の政務活動費の収支報告書（スキャン・OCR で検索）に「自由民主党静岡県連 湖西・新居支部湖西市議団」（7人）が出るが、党の支部の議員の集まりで、議会の会派と書いた箇所は無いので会派と数えない（docs §6-43）
+    // 議員ごとの賛否表は 0803_sinngikekkaichirann.pdf にある（第38号: ○16・●1〔荻野利明〕・－1〔神谷里枝＝議長〕・2026-12-26 目視）が、この PDF に凡例の印字が無く、パーサの legendOutsideRaw は ○ と × にしか使えないので、賛否は書いていない
+    // 定数18の原文は議会基本条例の逐条解説 第23条の用語解説（文は物理 p.10〜11 にまたがり、「18 人」は p.11）。議決日の会議録（第6号）は「ただいまの出席議員は18名」で欠員なし。例規集の定数条例は令和8年6月12日の改正で16人になっているが、改正後に初めて告示される一般選挙から適用で、議決時の定数は18
+    // 議決の表は「提出月日 議決日 審議結果」の順に日付が2つ並び、件名の近くの月日だけを見ると提出月日（2月16日）でも通る。審議結果の直前の日付（3月19日 原案可決）を decidedDateText で指す
+    id: "kosai-shigikai-r8",
+    title: "令和8年度 湖西市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "湖西市議会",
+    url: null,
+    urls: [
+      "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80319sinngikekka.pdf",
+      "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureiR0326.pdf",
+      "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureikaisetuR0326.pdf",
+    ],
+    landingPage: "https://www.city.kosai.shizuoka.jp/soshikiichiran/gikaijimukyoku/gyomuannai/6/63_7/18275.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "湖西市議会（定数18・団体コード222216）",
+    license: "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は湖西市に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "湖西市議会",
+      teisu: 18,
+      teisuText: "「湖西市議会議員の定数を定める条例」において、18 人と定められて",
+      teisuUrl: "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureikaisetuR0326.pdf",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "湖西市議会 議員名簿（令和7年5月22日現在）", "outsideRaw": "住所・電話番号・メールアドレスつきの名簿なので raw に入れない。インターネットアーカイブの2025年12月20日の写しを2026-12-26に全文検索し「会派」0回（欄は所属政党・氏名・期数・所属委員会など）"}, {"kind": "議会だより", "title": "こさい議会だより ぎかいのひろば No.216（令和8年5月15日発行・3月定例会）", "outsideRaw": "自治会の会合に参加した市民の顔が分かる写真（物理p.2）があるので raw に入れない。2026-12-26 に全4ページを全文検索と目視で確かめ「会派」0回"}, {"kind": "議会基本条例", "title": "湖西市議会基本条例", "url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/kihonjyoureiR0326.pdf"}]},
+      resolution: {"url": "https://www.city.kosai.shizuoka.jp/material/files/group/36/R80319sinngikekka.pdf", "title": "令和8年3月定例会 審議結果（3月19日議決分）", "billNo": "第38号", "billName": "令和8年度湖西市一般会計予算", "sessionLabel": "令和８年３月定例会", "decidedDate": "2026-03-19", "farOk": ["decidedDate"], "decidedDateText": "3月19日 原案可決", "result": "原案可決"},
+    },
+  },
+  // ---- 第231巡ここまで ----
+  // ---- 第232巡（会派の無い議会・尾鷲・由布） ----
+  {
+    // 尾鷲市議会（団体コード 242098）。会派の無い議会（noFactions・none）。「市議会の構成」のページの「会派」の項に「令和７年６月２０日現在におきまして、本市議会に会派はありません。」（2025-07-02 更新）
+    // 発行元の現行版は「令和８年６月８日現在」（議決日より後）に書き換わっているので、議決の5日前の魚拓（2026-03-12 捕捉）を使う。前後の版（2025-06-24・2025-11-13・2026-07-15 の魚拓）も同じ文で、会派は無い
+    // 平成28〜29年度の政務活動費の表にある「政進クラブ」は過去の会派
+    // 議決は議決結果一覧（R8T1kekka.pdf p.1「〇 可決」＝賛成多数。結果が件名の前に来るので resultSide: before）。この PDF に議決日の印字は無く、日付と議案番号は 3/17 の会議録（alsoUrls・「議案第14号は原案のとおり可決されました」・起立多数）で確かめる
+    // 議員ごとの賛否は R8T1kekka.pdf p.3 にある（賛成8・反対1 西川守哉・議長 小川公明）が、議案番号が縦書きで、テキスト層では番号が記号で割れるか行が途中で切れ、パーサの anchor にできない。賛否は未収録
+    // 定数10の原文は「市議会の構成」のページ。議決日の出席議員は10人（会議録）
+    id: "owase-shigikai-r8",
+    title: "令和8年度 尾鷲市議会の構成（会派なし）と当初予算の議決",
+    publisher: "尾鷲市議会",
+    url: null,
+    urls: [
+      "https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23701/R8T1kekka.pdf",
+      "https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23701/R8.3.17T1Kaigiroku.pdf",
+      "https://web.archive.org/web/20260312010030id_/https://www.city.owase.lg.jp/0000000792.html",
+    ],
+    landingPage: "https://www.city.owase.lg.jp/0000023701.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "尾鷲市議会（定数10・団体コード242098）",
+    license: "「尾鷲市ホームページ」に掲載されている文章・写真など、個々の情報の著作権は、尾鷲市またはコンテンツ提供者の方にあります。よって、「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、管理者の許可なく無断で当サイトの記事や写真を転用・引用することはできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "尾鷲市議会",
+      teisu: 10,
+      teisuText: "尾鷲市議会議員定数条例において１０人としています",
+      teisuUrl: "https://web.archive.org/web/20260312010030id_/https://www.city.owase.lg.jp/0000000792.html",
+      noFactions: {"status": "none", "url": "https://web.archive.org/web/20260312010030id_/https://www.city.owase.lg.jp/0000000792.html", "title": "尾鷲市議会 市議会の構成（令和7年6月20日現在）", "text": "本市議会に会派はありません", "asOf": "2025-06-20", "asOfText": "令和７年６月２０日現在"},
+      resolution: {"url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23701/R8T1kekka.pdf", "alsoUrls": ["https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23701/R8.3.17T1Kaigiroku.pdf"], "title": "令和8年第1回定例会 議決結果一覧表", "billNo": "議案第１４号", "billName": "令和８年度尾鷲市一般会計予算の議決について", "sessionLabel": "令和8年第1回尾鷲市議会定例会", "decidedDate": "2026-03-17", "decidedDateText": "令和８年３月１７日（火）午前１０時開議", "result": "可決", "resultSide": "before", "farOk": ["decidedDate"]},
+    },
+  },
+  {
+    // 由布市議会（団体コード 442135）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 議員名簿には「会派名」の欄があるが、18人とも空欄（2026-12-26 確認）。空欄は「無会派」と書いた原文ではないので none・everyMember にしない。名簿は住所の町名・一部に電話とメールがあるので raw に入れず目視（outsideRaw）
+    // 議会基本条例（平成26年条例第21号・令和7年10月1日施行の版）に会派の規定は無い。議会編のほかの条例・規則・規程12本にも「会派」0回。議会だより第80〜83号と号外（令和7年12月）、会議録59本（令和6年〜令和8年9月）の本文でも「会派」0回。政務活動費は「現在、由布市議会では政務活動費の交付は行っていません。」（市議会の構成のページ）
+    // 議会だより第82号 p.16 の賛否一覧表は賛否の割れた4議案だけで、予算の行は無い。表の注記は「その他の上程された議案等については、除斥・欠席者を除き、全員一致で承認・同意・可決した。」。3月24日の会議録は予算の採決を「議員16名中起立16名」、欠席1人（長谷川建策）と記す。議員ごとの記号の無い賛否なので votes は書かない
+    // 議決: 議決結果一覧表の行は「議案第33号 2.25 令和８年度由布市一般会計予算 3.24 原案可決」。議案番号と件名の間に提出日（2.25）が挟まり、番号の近接の照合が掛からない。番号は同じ日の会議録の議事日程「日程第28 議案第33号 令和８年度由布市一般会計予算」（alsoUrls）で照合し、議決日も会議録の「令和８年３月24日　午前10時00分開議」で照合する（farOk）。一覧表の議決日の欄「3.24」は目視で一致
+    // 定数18は由布市議会議員定数条例の原文（「市議会の構成」のページにも、令和3年の改正で次の一般選挙から18名とある）。議決当日の会議録は「出席議員（17名）」「欠席議員（１名）」「欠員（なし）」で、計18人
+    id: "yufu-shigikai-r8",
+    title: "令和8年度 由布市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "由布市議会",
+    url: null,
+    urls: [
+      "https://www.city.yufu.oita.jp/uploads/files/2026/03/teireikaigiketukekka.pdf",
+      "https://www.city.yufu.oita.jp/uploads/files/2026/06/r8-3-24.pdf",
+      "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000911.html",
+      "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000746.html",
+    ],
+    landingPage: "https://www.city.yufu.oita.jp/city_council/shigikai/shigikai_cate5/giketukekka",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "由布市議会（定数18・団体コード442135）",
+    license: YUFU_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "由布市議会",
+      teisu: 18,
+      teisuText: "第91条第1項の規定により、18人とする",
+      teisuUrl: "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000746.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "由布市議会 市議会議員名簿（2026年12月26日確認）", "outsideRaw": "住所の町名・電話・メールつきの名簿なので raw に入れない。2026-12-26 に全文を目視。「会派名」の欄はあるが18人とも空欄で、会派の名前は1つも無い"}, {"kind": "議会だより", "title": "由布市議会だより 第82号（令和8年5月発行）", "outsideRaw": "請願・陳情の代表者など議員でない人の氏名があるので raw に入れない。2026-12-26 に全16ページの本文を検索し「会派」0回（第80・81・83号と令和7年12月の号外も0回）"}, {"kind": "議会基本条例", "title": "由布市議会基本条例（令和7年10月1日施行）", "url": "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000911.html"}]},
+      resolution: {"url": "https://www.city.yufu.oita.jp/uploads/files/2026/03/teireikaigiketukekka.pdf", "title": "令和8年第1回定例会 議決結果一覧表", "billNo": "議案第33号", "billName": "令和８年度由布市一般会計予算", "sessionLabel": "令和８年第１回定例会", "decidedDate": "2026-03-24", "result": "原案可決", "alsoUrls": ["https://www.city.yufu.oita.jp/uploads/files/2026/06/r8-3-24.pdf"], "farOk": ["decidedDate"], "decidedDateText": "令和８年３月24日　午前10時00分開議"},
+    },
+  },
   // ---- 第233巡（会派の無い議会・南九州） ----
   {
     // 南九州市議会（団体コード 462233）。会派の記載が見つからない議会（not-found）。確認した資料は、議員名簿（更新日 2025-12-26・改選後の18人・欄は議席番号と氏名だけ）、議会だより第73号・第74号、議会基本条例（例規集・平成26年1月1日施行）
