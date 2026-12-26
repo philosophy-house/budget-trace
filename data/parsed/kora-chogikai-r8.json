@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kora-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:23.531Z",
+  "fiscalYear": "R8",
+  "body": "甲良町議会",
+  "seats": 10,
+  "asOf": "2026-03-23",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "甲良町議会 議員名簿（任期 令和6年2月5日〜令和10年2月4日）"
+      },
+      {
+        "kind": "議員名簿",
+        "title": "甲良町議会議員役職名簿（令和8年2月5日現在）",
+        "url": "https://www.kouratown.jp/material/files/group/17/reiwa8nenn2gatu5kagiinnyakusyokumeibo.pdf"
+      },
+      {
+        "kind": "議会だより",
+        "title": "こうら議会だより 第114号（2026年5月）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "甲良町議会基本条例（令和5年条例第31号）",
+        "url": "https://www.kouratown.jp/section/reiki_int/reiki_honbun/k032RG00001128.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第14号",
+    "billName": "令和８年度 甲良町一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "可決",
+    "locator": {
+      "file": "giketukekka20260323.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年3月定例会 議案等（議決結果）",
+  "resultTitle": "令和8年3月定例会 議案等（議決結果）"
+}

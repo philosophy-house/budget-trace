@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ryuoh-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:23.227Z",
+  "fiscalYear": "R8",
+  "body": "竜王町議会",
+  "seats": 12,
+  "asOf": "2026-03-26",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "竜王町議会 議員紹介（第18期・任期 令和5年10月1日〜令和9年9月30日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "竜王町議会だより No.215（2026年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "竜王町議会基本条例（平成23年条例第20号）",
+        "url": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85A22DE0&houcd=H423901010020"
+      },
+      {
+        "kind": "その他",
+        "title": "竜王町議会 議会の構成",
+        "url": "https://www.town.ryuoh.shiga.jp/parliament/kousei/kousei.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議第23号",
+    "billName": "令和８年度竜王町一般会計予算",
+    "sessionLabel": "令和８年第１回（３月）定例会",
+    "decidedDate": "2026-03-26",
+    "decidedDateLabel": "令和8年3月26日",
+    "result": "可決",
+    "locator": {
+      "file": "r08teirei_1.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回（3月）定例会 議決結果",
+  "resultTitle": "令和8年第1回（3月）定例会 議決結果"
+}

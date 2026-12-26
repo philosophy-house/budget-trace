@@ -1,0 +1,44 @@
+{
+  "docType": "council-composition",
+  "sourceId": "toin-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:22.035Z",
+  "fiscalYear": "R8",
+  "body": "東員町議会",
+  "seats": 14,
+  "asOf": "2026-03-23",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "東員町議会 議員名簿（令和8年3月2日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "とういん議会だより 第167号（令和8年4月3日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "東員町議会基本条例（解説付・令和3年12月14日一部改正後）",
+        "url": "https://www.town.toin.lg.jp/material/files/group/2/84576785.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第28号",
+    "billName": "令和８年度東員町一般会計予算",
+    "sessionLabel": "令和8年第2回定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "可決",
+    "locator": {
+      "file": "GetText3_R080323A_25322.html"
+    }
+  },
+  "rosterTitle": "令和8年第2回定例会 会議録（第5日 3月23日）",
+  "resultTitle": "令和8年第2回定例会 会議録（第5日 3月23日）"
+}

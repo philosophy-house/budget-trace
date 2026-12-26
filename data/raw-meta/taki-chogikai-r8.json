@@ -1,0 +1,26 @@
+{
+  "sourceId": "taki-chogikai-r8",
+  "files": [
+    {
+      "filename": "HPR83.pdf",
+      "sha256": "f182e00882c3c6a61e99ba011b7e1e9e7f6710a2d4eb2e44fbe31b3dcab09ebd",
+      "bytes": 146414,
+      "fetchedAt": "2026-12-26T11:38:58.995Z",
+      "fetchedFrom": "https://www.town.taki.mie.jp/material/files/group/14/HPR83.pdf"
+    },
+    {
+      "filename": "kihonjyorei.pdf",
+      "sha256": "c36f556f64e8cbe538d42ac37b21245f2d89634d6c76be4674d8c9d603e6e368",
+      "bytes": 179743,
+      "fetchedAt": "2026-12-26T11:38:59.290Z",
+      "fetchedFrom": "https://www.town.taki.mie.jp/material/files/group/14/kihonjyorei.pdf"
+    },
+    {
+      "filename": "r362RG00000521.html",
+      "sha256": "a6fc81918e0a164a65537cde8ffa10785369804b97b90b9380906bcb14312cd3",
+      "bytes": 8259,
+      "fetchedAt": "2026-12-26T11:38:59.357Z",
+      "fetchedFrom": "https://www.town.taki.mie.jp/section/reiki_int/reiki_honbun/r362RG00000521.html"
+    }
+  ]
+}
