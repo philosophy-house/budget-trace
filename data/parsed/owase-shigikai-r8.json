@@ -1,0 +1,34 @@
+{
+  "docType": "council-composition",
+  "sourceId": "owase-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:42:25.317Z",
+  "fiscalYear": "R8",
+  "body": "尾鷲市議会",
+  "seats": 10,
+  "asOf": "2026-03-17",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "none",
+    "title": "尾鷲市議会 市議会の構成（令和7年6月20日現在）",
+    "url": "https://web.archive.org/web/20260312010030id_/https://www.city.owase.lg.jp/0000000792.html",
+    "asOf": "2025-06-20",
+    "allIndependent": false
+  },
+  "resolution": {
+    "billNo": "議案第１４号",
+    "billName": "令和８年度尾鷲市一般会計予算の議決について",
+    "sessionLabel": "令和8年第1回尾鷲市議会定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "可決",
+    "locator": {
+      "file": "R8T1kekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会 議決結果一覧表",
+  "resultTitle": "令和8年第1回定例会 議決結果一覧表"
+}

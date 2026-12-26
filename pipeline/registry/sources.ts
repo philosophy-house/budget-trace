@@ -89867,6 +89867,70 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第228巡ここまで ----
+  // ---- 第232巡（会派の無い議会・尾鷲・由布） ----
+  {
+    // 尾鷲市議会（団体コード 242098）。会派の無い議会（noFactions・none）。「市議会の構成」のページの「会派」の項に「令和７年６月２０日現在におきまして、本市議会に会派はありません。」（2025-07-02 更新）
+    // 発行元の現行版は「令和８年６月８日現在」（議決日より後）に書き換わっているので、議決の5日前の魚拓（2026-03-12 捕捉）を使う。前後の版（2025-06-24・2025-11-13・2026-07-15 の魚拓）も同じ文で、会派は無い
+    // 平成28〜29年度の政務活動費の表にある「政進クラブ」は過去の会派
+    // 議決は議決結果一覧（R8T1kekka.pdf p.1「〇 可決」＝賛成多数。結果が件名の前に来るので resultSide: before）。この PDF に議決日の印字は無く、日付と議案番号は 3/17 の会議録（alsoUrls・「議案第14号は原案のとおり可決されました」・起立多数）で確かめる
+    // 議員ごとの賛否は R8T1kekka.pdf p.3 にある（賛成8・反対1 西川守哉・議長 小川公明）が、議案番号が縦書きで、テキスト層では番号が記号で割れるか行が途中で切れ、パーサの anchor にできない。賛否は未収録
+    // 定数10の原文は「市議会の構成」のページ。議決日の出席議員は10人（会議録）
+    id: "owase-shigikai-r8",
+    title: "令和8年度 尾鷲市議会の構成（会派なし）と当初予算の議決",
+    publisher: "尾鷲市議会",
+    url: null,
+    urls: [
+      "https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23701/R8T1kekka.pdf",
+      "https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23701/R8.3.17T1Kaigiroku.pdf",
+      "https://web.archive.org/web/20260312010030id_/https://www.city.owase.lg.jp/0000000792.html",
+    ],
+    landingPage: "https://www.city.owase.lg.jp/0000023701.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "尾鷲市議会（定数10・団体コード242098）",
+    license: "「尾鷲市ホームページ」に掲載されている文章・写真など、個々の情報の著作権は、尾鷲市またはコンテンツ提供者の方にあります。よって、「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、管理者の許可なく無断で当サイトの記事や写真を転用・引用することはできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "尾鷲市議会",
+      teisu: 10,
+      teisuText: "尾鷲市議会議員定数条例において１０人としています",
+      teisuUrl: "https://web.archive.org/web/20260312010030id_/https://www.city.owase.lg.jp/0000000792.html",
+      noFactions: {"status": "none", "url": "https://web.archive.org/web/20260312010030id_/https://www.city.owase.lg.jp/0000000792.html", "title": "尾鷲市議会 市議会の構成（令和7年6月20日現在）", "text": "本市議会に会派はありません", "asOf": "2025-06-20", "asOfText": "令和７年６月２０日現在"},
+      resolution: {"url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23701/R8T1kekka.pdf", "alsoUrls": ["https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23701/R8.3.17T1Kaigiroku.pdf"], "title": "令和8年第1回定例会 議決結果一覧表", "billNo": "議案第１４号", "billName": "令和８年度尾鷲市一般会計予算の議決について", "sessionLabel": "令和8年第1回尾鷲市議会定例会", "decidedDate": "2026-03-17", "decidedDateText": "令和８年３月１７日（火）午前１０時開議", "result": "可決", "resultSide": "before", "farOk": ["decidedDate"]},
+    },
+  },
+  {
+    // 由布市議会（団体コード 442135）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 議員名簿には「会派名」の欄があるが、18人とも空欄（2026-12-26 確認）。空欄は「無会派」と書いた原文ではないので none・everyMember にしない。名簿は住所の町名・一部に電話とメールがあるので raw に入れず目視（outsideRaw）
+    // 議会基本条例（平成26年条例第21号・令和7年10月1日施行の版）に会派の規定は無い。議会編のほかの条例・規則・規程12本にも「会派」0回。議会だより第80〜83号と号外（令和7年12月）、会議録59本（令和6年〜令和8年9月）の本文でも「会派」0回。政務活動費は「現在、由布市議会では政務活動費の交付は行っていません。」（市議会の構成のページ）
+    // 議会だより第82号 p.16 の賛否一覧表は賛否の割れた4議案だけで、予算の行は無い。表の注記は「その他の上程された議案等については、除斥・欠席者を除き、全員一致で承認・同意・可決した。」。3月24日の会議録は予算の採決を「議員16名中起立16名」、欠席1人（長谷川建策）と記す。議員ごとの記号の無い賛否なので votes は書かない
+    // 議決: 議決結果一覧表の行は「議案第33号 2.25 令和８年度由布市一般会計予算 3.24 原案可決」。議案番号と件名の間に提出日（2.25）が挟まり、番号の近接の照合が掛からない。番号は同じ日の会議録の議事日程「日程第28 議案第33号 令和８年度由布市一般会計予算」（alsoUrls）で照合し、議決日も会議録の「令和８年３月24日　午前10時00分開議」で照合する（farOk）。一覧表の議決日の欄「3.24」は目視で一致
+    // 定数18は由布市議会議員定数条例の原文（「市議会の構成」のページにも、令和3年の改正で次の一般選挙から18名とある）。議決当日の会議録は「出席議員（17名）」「欠席議員（１名）」「欠員（なし）」で、計18人
+    id: "yufu-shigikai-r8",
+    title: "令和8年度 由布市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "由布市議会",
+    url: null,
+    urls: [
+      "https://www.city.yufu.oita.jp/uploads/files/2026/03/teireikaigiketukekka.pdf",
+      "https://www.city.yufu.oita.jp/uploads/files/2026/06/r8-3-24.pdf",
+      "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000911.html",
+      "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000746.html",
+    ],
+    landingPage: "https://www.city.yufu.oita.jp/city_council/shigikai/shigikai_cate5/giketukekka",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "由布市議会（定数18・団体コード442135）",
+    license: YUFU_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "由布市議会",
+      teisu: 18,
+      teisuText: "第91条第1項の規定により、18人とする",
+      teisuUrl: "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000746.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "由布市議会 市議会議員名簿（2026年12月26日確認）", "outsideRaw": "住所の町名・電話・メールつきの名簿なので raw に入れない。2026-12-26 に全文を目視。「会派名」の欄はあるが18人とも空欄で、会派の名前は1つも無い"}, {"kind": "議会だより", "title": "由布市議会だより 第82号（令和8年5月発行）", "outsideRaw": "請願・陳情の代表者など議員でない人の氏名があるので raw に入れない。2026-12-26 に全16ページの本文を検索し「会派」0回（第80・81・83号と令和7年12月の号外も0回）"}, {"kind": "議会基本条例", "title": "由布市議会基本条例（令和7年10月1日施行）", "url": "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000911.html"}]},
+      resolution: {"url": "https://www.city.yufu.oita.jp/uploads/files/2026/03/teireikaigiketukekka.pdf", "title": "令和8年第1回定例会 議決結果一覧表", "billNo": "議案第33号", "billName": "令和８年度由布市一般会計予算", "sessionLabel": "令和８年第１回定例会", "decidedDate": "2026-03-24", "result": "原案可決", "alsoUrls": ["https://www.city.yufu.oita.jp/uploads/files/2026/06/r8-3-24.pdf"], "farOk": ["decidedDate"], "decidedDateText": "令和８年３月24日　午前10時00分開議"},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
