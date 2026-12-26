@@ -1,0 +1,26 @@
+{
+  "sourceId": "kawatana-chogikai-r8",
+  "files": [
+    {
+      "filename": "f9ab2e9a07c31c9e59dafd42f4bad233_4.pdf",
+      "sha256": "891a3091e92aa9971450263b32059c7a4cce2dd250741373556dd98bd31f0ede",
+      "bytes": 83688,
+      "fetchedAt": "2026-12-26T11:37:41.843Z",
+      "fetchedFrom": "https://www.kawatana.jp/item/f9ab2e9a07c31c9e59dafd42f4bad233_4.pdf"
+    },
+    {
+      "filename": "bbf86356625eb9d51d8e781d42cb0d53_2.pdf",
+      "sha256": "5346c46a616f963c13f43f086727af19d026f7ff769d25f6e0e55e80564deb62",
+      "bytes": 309017,
+      "fetchedAt": "2026-12-26T11:37:42.521Z",
+      "fetchedFrom": "https://www.kawatana.jp/item/bbf86356625eb9d51d8e781d42cb0d53_2.pdf"
+    },
+    {
+      "filename": "index.html",
+      "sha256": "7381fa7fe125aec45594ba343fdf998218a25a56f44f35e41db506fe20b16c58",
+      "bytes": 26132,
+      "fetchedAt": "2026-12-26T11:37:43.117Z",
+      "fetchedFrom": "https://www.kawatana.jp/cat05/c5-11/post_434/index.html"
+    }
+  ]
+}

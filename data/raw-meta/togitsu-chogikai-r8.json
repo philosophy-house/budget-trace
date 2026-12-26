@@ -1,0 +1,33 @@
+{
+  "sourceId": "togitsu-chogikai-r8",
+  "files": [
+    {
+      "filename": "9687.html",
+      "sha256": "334e26279245e7a887ebcb345aceff837a5b5f67ebdcafe4e558bf446989ecc0",
+      "bytes": 37589,
+      "fetchedAt": "2026-12-26T11:37:39.395Z",
+      "fetchedFrom": "https://www.town.togitsu.nagasaki.jp/gyoseijoho/chogikai/shingikekka/reiwa_8/9687.html"
+    },
+    {
+      "filename": "3546.html",
+      "sha256": "1f309eb5039885d7865e45acbaba56e9eb8f5220e4b5b888904ba17f8cb8a34e",
+      "bytes": 26227,
+      "fetchedAt": "2026-12-26T11:37:39.938Z",
+      "fetchedFrom": "https://www.town.togitsu.nagasaki.jp/gyoseijoho/chogikai/giimmeibo/3546.html"
+    },
+    {
+      "filename": "q317RG00000684.html",
+      "sha256": "5cdc6ee41a8ad463f5040463686d2f9df0525a6d083c046558f49ff34279ea40",
+      "bytes": 48989,
+      "fetchedAt": "2026-12-26T11:37:40.394Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.togitsu/reiki_honbun/q317RG00000684.html"
+    },
+    {
+      "filename": "iinnkaimeibo20250509.pdf",
+      "sha256": "0813cdc95998b120a9566671151f1749e334cb650c7d6d5bedaa8c879159303e",
+      "bytes": 83072,
+      "fetchedAt": "2026-12-26T11:37:40.908Z",
+      "fetchedFrom": "https://www.town.togitsu.nagasaki.jp/material/files/group/16/iinnkaimeibo20250509.pdf"
+    }
+  ]
+}

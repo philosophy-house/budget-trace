@@ -1,0 +1,46 @@
+{
+  "sourceId": "yoshinogari-chogikai-r8",
+  "files": [
+    {
+      "filename": "2946343_Template_doc_printwindow_VoiceType_select_DocumentID_1537_VoiceID_57918.html",
+      "sha256": "01903a4989c81bc24ba6b3e0eaa2bb2630b879fd68838e512407e8094b130a25",
+      "bytes": 1411,
+      "fetchedAt": "2026-12-26T11:45:21.459Z",
+      "fetchedFrom": "https://www.town.yoshinogari.saga.dbsr.jp/index.php/2946343?Template=doc-printwindow&VoiceType=select&DocumentID=1537&VoiceID=57918",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "2946343_Template_doc_printwindow_VoiceType_all_DocumentID_1536.html",
+      "sha256": "eb401f9eaa4f1e3eab1819ace66c2dfec52cd66c8658a197da2fa85b700b0cbc",
+      "bytes": 3511,
+      "fetchedAt": "2026-12-26T11:45:21.460Z",
+      "fetchedFrom": "https://www.town.yoshinogari.saga.dbsr.jp/index.php/2946343?Template=doc-printwindow&VoiceType=all&DocumentID=1536",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "557.html",
+      "sha256": "bde6fddbc35207252b687da26de6736e385fb63a0fdc5808c0e1eab98e825e51",
+      "bytes": 46172,
+      "fetchedAt": "2026-12-26T11:45:21.460Z",
+      "fetchedFrom": "https://web.archive.org/web/20260216173714id_/https://www.town.yoshinogari.lg.jp/lifeinfo/soshiki/gikai/1/1/557.html"
+    },
+    {
+      "filename": "r307RG00000498.html",
+      "sha256": "92d6b8508ebe5ec0e2ef5bc9f6189ff935b313a4ae87e2edd50a03899fb8a6b2",
+      "bytes": 56631,
+      "fetchedAt": "2026-12-26T11:45:21.461Z",
+      "fetchedFrom": "https://www.town.yoshinogari.lg.jp/section/reiki_int/reiki_honbun/r307RG00000498.html"
+    },
+    {
+      "filename": "r307RG00000486.html",
+      "sha256": "3e0dbaf66e4415b2ab3cf320060cca9f0334d9a69a8e4aed5e054b57931892a8",
+      "bytes": 4877,
+      "fetchedAt": "2026-12-26T11:45:21.461Z",
+      "fetchedFrom": "https://www.town.yoshinogari.lg.jp/section/reiki_int/reiki_honbun/r307RG00000486.html"
+    }
+  ]
+}

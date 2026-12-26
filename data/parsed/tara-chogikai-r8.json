@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tara-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:35.870Z",
+  "fiscalYear": "R8",
+  "body": "太良町議会",
+  "seats": 11,
+  "asOf": "2026-03-17",
+  "teisu": 11,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "太良町議会 議員名簿（任期 令和5年8月11日〜令和9年8月10日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "太良町議会だより No.180（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "太良町議会基本条例（解説付）",
+        "url": "https://www.town.tara.lg.jp/var/rev0/0001/4429/2015616112934.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第20号",
+    "billName": "令和８年度太良町一般会計予算について",
+    "sessionLabel": "令和８年太良町議会３月定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "126324153351.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年太良町議会3月定例会議案結果",
+  "resultTitle": "令和8年太良町議会3月定例会議案結果"
+}

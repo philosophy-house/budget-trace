@@ -1,0 +1,26 @@
+{
+  "sourceId": "tara-chogikai-r8",
+  "files": [
+    {
+      "filename": "126324153351.pdf",
+      "sha256": "ccbd2874c778f48a111c3417d18885aabce29cce823fd2062be3c37c59d0ef41",
+      "bytes": 115232,
+      "fetchedAt": "2026-12-26T11:37:33.940Z",
+      "fetchedFrom": "https://www.town.tara.lg.jp/var/rev0/0024/4831/126324153351.pdf"
+    },
+    {
+      "filename": "2015616112934.pdf",
+      "sha256": "3b29f429f41978663d7f0689ca0fbbae01539acc73d5df8827cabd03a68c315b",
+      "bytes": 225199,
+      "fetchedAt": "2026-12-26T11:37:34.811Z",
+      "fetchedFrom": "https://www.town.tara.lg.jp/var/rev0/0001/4429/2015616112934.pdf"
+    },
+    {
+      "filename": "q248RG00000008.html",
+      "sha256": "d0ae836d17491673ad88e73c24bafc8d9c51906dfa69addbdc680e3e45b81617",
+      "bytes": 9332,
+      "fetchedAt": "2026-12-26T11:37:35.251Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.tara/reiki_honbun/q248RG00000008.html"
+    }
+  ]
+}

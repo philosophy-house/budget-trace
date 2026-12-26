@@ -1,0 +1,40 @@
+{
+  "sourceId": "nagayo-chogikai-r8",
+  "files": [
+    {
+      "filename": "3_6133_35875_up_hw442zw0.pdf",
+      "sha256": "fb3d458473fec226ddb84ff5802cf9eba1b604c546a5d89657c81cb3966bac92",
+      "bytes": 56232,
+      "fetchedAt": "2026-12-26T11:37:36.207Z",
+      "fetchedFrom": "https://webtown.nagayo.jp/gikai/kiji0036133/3_6133_35875_up_hw442zw0.pdf"
+    },
+    {
+      "filename": "3_6134_35936_up_n04gi2rk.pdf",
+      "sha256": "00addb0f71daff35109dfbc95e730b0e3878a8dec9aeabd5d0fc0a048b2e4c43",
+      "bytes": 188280,
+      "fetchedAt": "2026-12-26T11:37:36.783Z",
+      "fetchedFrom": "https://webtown.nagayo.jp/gikai/kiji0036134/3_6134_35936_up_n04gi2rk.pdf"
+    },
+    {
+      "filename": "q316RG00000678.html",
+      "sha256": "563df1673322673bfd2a342b42082a2eb6ee441520c61f8654b5691d08b06190",
+      "bytes": 57760,
+      "fetchedAt": "2026-12-26T11:37:37.309Z",
+      "fetchedFrom": "https://webtown.nagayo.jp/reiki/reiki_honbun/q316RG00000678.html"
+    },
+    {
+      "filename": "index.html",
+      "sha256": "f2b3233883c511d519a3d479eac8621e698d730a0297cd07f7cea02e0d962ffe",
+      "bytes": 43927,
+      "fetchedAt": "2026-12-26T11:37:37.805Z",
+      "fetchedFrom": "https://webtown.nagayo.jp/gikai/kiji003910/index.html"
+    },
+    {
+      "filename": "kiji003912__index.html",
+      "sha256": "133a5eba26ff812f3d806f27d57beeaa270ba117003fd0abb74a53022415494e",
+      "bytes": 44210,
+      "fetchedAt": "2026-12-26T11:37:38.324Z",
+      "fetchedFrom": "https://webtown.nagayo.jp/gikai/kiji003912/index.html"
+    }
+  ]
+}

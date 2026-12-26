@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kiyama-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:45:22.481Z",
+  "fiscalYear": "R8",
+  "body": "基山町議会",
+  "seats": 13,
+  "asOf": "2026-03-19",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "基山町議会 議員名簿（令和7年4月23日現在）",
+        "url": "https://www.town.kiyama.lg.jp/gikai/kiji0034697/3_4697_29029_up_k0yr7rhz.pdf"
+      },
+      {
+        "kind": "議会だより",
+        "title": "きやま議会だより Vol.97（2026年5月号）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "基山町議会基本条例",
+        "url": "https://www.town.kiyama.lg.jp/static/reiki/H430901010023/H430901010023_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第20号",
+    "billName": "令和8年度基山町一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "index.html"
+    }
+  },
+  "rosterTitle": "会議の結果（令和8年3月議会定例会）",
+  "resultTitle": "会議の結果（令和8年3月議会定例会）"
+}

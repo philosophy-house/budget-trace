@@ -1,0 +1,33 @@
+{
+  "sourceId": "hasami-chogikai-r8",
+  "files": [
+    {
+      "filename": "3_872_2589_up_j82czd5q.pdf",
+      "sha256": "c5805640db68eef234f1ffb2780bb566c32fa2f2f66c36c82baaaf3c98a2e354",
+      "bytes": 376728,
+      "fetchedAt": "2026-12-26T11:37:44.199Z",
+      "fetchedFrom": "https://www.town.hasami.lg.jp/kiji003872/3_872_2589_up_j82czd5q.pdf"
+    },
+    {
+      "filename": "index.html",
+      "sha256": "f2fa1bd2b6712d400e9ad3a48da03d3feb718c0d8c5587455db2262c7cec9d02",
+      "bytes": 138445,
+      "fetchedAt": "2026-12-26T11:37:44.970Z",
+      "fetchedFrom": "https://www.town.hasami.lg.jp/kiji0032328/index.html"
+    },
+    {
+      "filename": "H504901010033_j.html",
+      "sha256": "61a060e3084ef8ad4d15c6f931a4f357b5b1d6a5fd3bf3ae99b797a7745f3856",
+      "bytes": 37590,
+      "fetchedAt": "2026-12-26T11:37:45.497Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/hasami/d1w_reiki/H504901010033/H504901010033_j.html"
+    },
+    {
+      "filename": "kiji003859__index.html",
+      "sha256": "252ea6ae202d0a4326ae043994b815efdf6f81c3d356835eae0175b1feeaa598",
+      "bytes": 130680,
+      "fetchedAt": "2026-12-26T11:37:45.992Z",
+      "fetchedFrom": "https://www.town.hasami.lg.jp/kiji003859/index.html"
+    }
+  ]
+}

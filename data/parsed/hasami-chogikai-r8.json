@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hasami-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:46.602Z",
+  "fiscalYear": "R8",
+  "body": "波佐見町議会",
+  "seats": 12,
+  "asOf": "2026-03-19",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "波佐見町議会 議員名簿（令和8年12月14日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "はさみ議会だより 第175号（令和8年5月号）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "波佐見町議会基本条例（令和4年条例第33号）",
+        "url": "https://en3-jg.d1-law.com/hasami/d1w_reiki/H504901010033/H504901010033_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第9号",
+    "billName": "令和８年度波佐見町一般会計予算",
+    "sessionLabel": "令和8年第1回（3月）定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "3_872_2589_up_j82czd5q.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年 波佐見町議会 議決結果等一覧",
+  "resultTitle": "令和8年 波佐見町議会 議決結果等一覧"
+}
