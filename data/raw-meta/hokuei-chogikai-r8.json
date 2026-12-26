@@ -1,0 +1,40 @@
+{
+  "sourceId": "hokuei-chogikai-r8",
+  "files": [
+    {
+      "filename": "6707.pdf",
+      "sha256": "52c3e3ce3009cdc75e3d9231781b6d9298bbf2635e3e9c3eb19a040c01ab926b",
+      "bytes": 273216,
+      "fetchedAt": "2026-12-26T11:41:25.145Z",
+      "fetchedFrom": "https://www.e-hokuei.net/uploaded/attachment/6707.pdf"
+    },
+    {
+      "filename": "6701.pdf",
+      "sha256": "d74ea8a7dab20167fb1ae0753e999abf97582baea2ef485931897a96620886fc",
+      "bytes": 195062,
+      "fetchedAt": "2026-12-26T11:41:25.741Z",
+      "fetchedFrom": "https://www.e-hokuei.net/uploaded/attachment/6701.pdf"
+    },
+    {
+      "filename": "2191.html",
+      "sha256": "7cd6002b6cdded009900bde165b9510ccd50288f27584a11a0eb24df06cf2bdf",
+      "bytes": 52568,
+      "fetchedAt": "2026-12-26T11:41:26.131Z",
+      "fetchedFrom": "https://www.e-hokuei.net/site/gikai/2191.html"
+    },
+    {
+      "filename": "r246RG00000573.html",
+      "sha256": "d3537aa0998a0c0f15681808e1f7bf8a8012673220ff89faa357e3bb29299374",
+      "bytes": 61266,
+      "fetchedAt": "2026-12-26T11:41:26.532Z",
+      "fetchedFrom": "https://www.e-hokuei.net/chosei/reiki/reiki_honbun/r246RG00000573.html"
+    },
+    {
+      "filename": "r246RG00000574.html",
+      "sha256": "dc74b2193a617f160ab3b83a86e78c17b05c9701bda2e87eecc8a9ee2d8c269b",
+      "bytes": 7257,
+      "fetchedAt": "2026-12-26T11:41:26.922Z",
+      "fetchedFrom": "https://www.e-hokuei.net/chosei/reiki/reiki_honbun/r246RG00000574.html"
+    }
+  ]
+}

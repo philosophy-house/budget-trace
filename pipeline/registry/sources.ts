@@ -89867,6 +89867,167 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第228巡ここまで ----
+  // ---- 第238巡（2026-12-26）: 会派の記載の無い議会を鳥取・島根の町へ（docs §6-50） ----
+  {
+    // 琴浦町議会（団体コード 313718）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26）: 議員名簿（令和8年2月20日現在・16人。氏名だけで会派・住所の欄なし。いまのページは令和8年10月5日現在で議席15が欠員に書き換わっているので、議決時の構成の魚拓 20260808104949 を使う）、議会だより第88号（2026年5月1日発行）、議会基本条例（平成24年条例第42号・例規集）。どれも「会派」0回
+    // ⚠ 議会のトップページ（/docs/2026061100020/）の案内文に「議員・会派等別・委員会の議員を紹介しています。」とあるが、リンク先は議員名簿と議員構成一覧の2つだけで、どちらにも会派の名前も欄も無い
+    // 議員ごとの賛否は議会だより第88号 p.5 の表にある（賛成8・反対7・議長1）が、この号は議員の年齢と町民の氏名を載せていて raw に入れられないので未収録。修正案は賛成3・反対12で否決され、原案可決
+    // farOk の billNo: 一覧の行は「議案第27号｜3月4日（提出月日）｜令和8年度琴浦町一般会計予算｜町長｜令和8年3月25日｜原案可決」で、議案番号と件名の間に提出月日が挟まるため（p.2 を目視）。⚠ 同じ一覧にある別の議案番号に書き換えても通る
+    id: "kotoura-chogikai-r8",
+    title: "令和8年度 琴浦町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "琴浦町議会",
+    url: null,
+    urls: [
+      "https://www.town.kotoura.tottori.jp/docs/2026032400012/file_contents/choucyouteiannichirann0803.pdf",
+      "https://web.archive.org/web/20260808104949id_/https://www.town.kotoura.tottori.jp/docs/2026020400024/",
+      "https://www1.g-reiki.net/kotoura/reiki_honbun/r040RG00000894.html",
+    ],
+    landingPage: "https://www.town.kotoura.tottori.jp/docs/2026032400012/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "琴浦町議会（定数16・団体コード313718）",
+    license: "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "琴浦町議会",
+      teisu: 16,
+      teisuText: "議員定数１６名",
+      teisuUrl: "https://web.archive.org/web/20260808104949id_/https://www.town.kotoura.tottori.jp/docs/2026020400024/",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "琴浦町議会議員名簿（令和8年2月20日現在）", "url": "https://web.archive.org/web/20260808104949id_/https://www.town.kotoura.tottori.jp/docs/2026020400024/"}, {"kind": "議会だより", "title": "ことうら議会だより 第88号（2026年5月1日発行）", "outsideRaw": "p.18〜19 に議員の年齢、p.20 に町民の氏名と顔写真があるので raw に入れない。2026-12-26 に全20ページの文字を検索して「会派」0回、全ページを目視"}, {"kind": "議会基本条例", "title": "琴浦町議会基本条例（平成24年条例第42号）", "url": "https://www1.g-reiki.net/kotoura/reiki_honbun/r040RG00000894.html"}]},
+      resolution: {"url": "https://www.town.kotoura.tottori.jp/docs/2026032400012/file_contents/choucyouteiannichirann0803.pdf", "title": "令和8年第3回琴浦町議会（3月）定例会 付議議案議決結果一覧", "billNo": "議案第27号", "billName": "令和8年度琴浦町一般会計予算", "sessionLabel": "令和8年第3回琴浦町議会(3月)定例会", "farOk": ["billNo"], "decidedDate": "2026-03-25", "result": "原案可決"},
+    },
+  },
+  {
+    // 北栄町議会（団体コード 313726）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26）: 議員紹介のページ（2026-01-06 更新・13人。欄は氏名・委員会だけ）、議会だより第78号（令和8年5月28日発行）、議会基本条例（例規集）。どれも「会派」0回
+    // 議員ごとの賛否は 6707.pdf p.1 にある（○10・空欄2＝蓑原・長谷川・議長1＝前田）が、凡例は「○：賛成者」「欠：欠席」「議：議長」だけで空欄の意味を書いていない。いまのパーサでは空欄の議員を書けないので未収録
+    // 6707.pdf に会期の名前が無いので、同じ議案の審議結果の一覧 6701.pdf（「第3回 定例会 第17号 3月3日 令和8年度北栄町一般会計予算 町長 3月24日 原案可決」）を補助の原典にする
+    id: "hokuei-chogikai-r8",
+    title: "令和8年度 北栄町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "北栄町議会",
+    url: null,
+    urls: [
+      "https://www.e-hokuei.net/uploaded/attachment/6707.pdf",
+      "https://www.e-hokuei.net/uploaded/attachment/6701.pdf",
+      "https://www.e-hokuei.net/site/gikai/2191.html",
+      "https://www.e-hokuei.net/chosei/reiki/reiki_honbun/r246RG00000573.html",
+      "https://www.e-hokuei.net/chosei/reiki/reiki_honbun/r246RG00000574.html",
+    ],
+    landingPage: "https://www.e-hokuei.net/site/gikai/2202.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "北栄町議会（定数13・団体コード313726）",
+    license: "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は北栄町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "北栄町議会",
+      teisu: 13,
+      teisuText: "北栄町議会の議員の定数は、13人とする",
+      teisuUrl: "https://www.e-hokuei.net/chosei/reiki/reiki_honbun/r246RG00000574.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "北栄町議会 議員紹介（2026年1月6日更新）", "url": "https://www.e-hokuei.net/site/gikai/2191.html"}, {"kind": "議会だより", "title": "議会だより北栄 第78号（令和8年5月28日発行）", "outsideRaw": "裏表紙に小中学校の卒業生の氏名・顔写真・地区名、表紙に児童の顔写真があるので raw に入れない。2026-12-26 に全9ページ（見開き）の文字を検索して「会派」0回、全ページを目視"}, {"kind": "議会基本条例", "title": "北栄町議会基本条例", "url": "https://www.e-hokuei.net/chosei/reiki/reiki_honbun/r246RG00000573.html"}]},
+      resolution: {"url": "https://www.e-hokuei.net/uploaded/attachment/6707.pdf", "alsoUrls": ["https://www.e-hokuei.net/uploaded/attachment/6701.pdf"], "title": "令和8年第3回北栄町議会定例会 審議結果（賛否）", "billNo": "議案第17号", "billName": "令和8年度北栄町一般会計予算", "sessionLabel": "第3回定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
+    },
+  },
+  {
+    // 大山町議会（鳥取県・団体コード 313866）。会派の記載が見つからない議会（noFactions・not-found）。「会派は無い」と言い切った原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26）: 議員の紹介（令和8年1月29日現在。欄は党派・期数・役職で、住所なし）、議会だより84号・83号、議会基本条例。どれも「会派」0回。令和7・8年の会議録41ファイルも0回
+    // ⚠ 議員ごとの賛否は議決の PDF にあるが（○13・×1＝大森正治・議長 吉原美智恵）、凡例が「○は賛成、×は反対あるいは保留」で、いまのパーサの語（反対・賛成でない）に当てはまらないので未収録。×を「反対」とは書かない
+    // 欠員1（議席6番・令和8年1月26日辞職）で、議決時の現員は15人。賛否表が無いと現員を出せないので、画面は定数16だけ
+    id: "daisen-tottori-chogikai-r8",
+    title: "令和8年度 大山町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "大山町議会",
+    url: null,
+    urls: [
+      "https://www.daisen.jp/user/filer_public/b6/1d/b61df48f-44a0-41c4-b121-1c4bb45a7366/dai-2-kai-teireikai-3-gatu-24-niti-giketu-fun.pdf",
+      "https://www.daisen.jp/gikai/2/u119/",
+      "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000578.html",
+      "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000767.html",
+    ],
+    landingPage: "https://www.daisen.jp/gikai/2/u119/",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "大山町議会（定数16・団体コード313866）",
+    license: "「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "大山町議会",
+      teisu: 16,
+      teisuText: "大山町議会議員の定数は、16人とする。",
+      teisuUrl: "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000578.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "議員の紹介（令和8年1月29日現在）", "url": "https://www.daisen.jp/gikai/2/u119/"}, {"kind": "議会だより", "title": "議会だよりだいせん 84号（令和8年4月28日発行）", "outsideRaw": "表紙に園児の写真、請願・陳情の欄に提出者の氏名があるので raw に入れない。全文を検索し「会派」0回、全ページを目視した（2026-12-26）"}, {"kind": "議会基本条例", "title": "大山町議会基本条例", "url": "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000767.html"}]},
+      resolution: {"url": "https://www.daisen.jp/user/filer_public/b6/1d/b61df48f-44a0-41c4-b121-1c4bb45a7366/dai-2-kai-teireikai-3-gatu-24-niti-giketu-fun.pdf", "title": "令和８年第２回大山町議会定例会 審議結果（３月２４日議決分）", "billNo": "第23号", "billName": "令和８年度大山町一般会計予算", "sessionLabel": "令和8年第2回大山町議会定例会", "decidedDate": "2026-03-24", "decidedDateText": "審議結果（３月２４日議決分）", "farOk": ["decidedDate"], "result": "可決"},
+    },
+  },
+  {
+    // 伯耆町議会（鳥取県・団体コード 313904）。会派の記載が見つからない議会（noFactions・not-found）。「会派は無い」と言い切った原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26）: 議員名簿（令和8年12月18日・住所つき）、議会だより85号・84号、議会基本条例。どれも「会派」0回。令和5年3月〜令和8年10月の本会議録の検索も0件。⚠ 名簿は議決の後の版（任期は同じ）で、議決前の版は見つかっていない
+    // 賛否表の PDF に凡例の印字は無い。凡例は議会だより85号 7ページの同じ表の注記による（legendOutsideRaw）
+    // 議長の氏名と「議長」を結ぶ原文は令和8年12月18日改選の構成員名簿（議決の後）。議決時も議長だったことは、賛否表の「－」の列と議会だより85号の「※勝部議長は採決に加わりません」で確かめた（目視）
+    // 議案番号は原典の表記が「23」だけ
+    id: "hoki-chogikai-r8",
+    title: "令和8年度 伯耆町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "伯耆町議会",
+    url: null,
+    urls: [
+      "https://www.houki-town.jp/user/filer_public/a3/7e/a37e6508-7d51-4f5d-909b-6c91a9d7eb30/tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf",
+      "https://www.houki-town.jp/user/filer_public/dc/d9/dcd938a2-a02a-4c51-9b32-0074ea4a5639/yi-an-nidui-suruyi-yuan-nozan-fou.pdf",
+      "https://www.houki-town.jp/user/filer_public/7f/0d/7f0d6dd1-ce37-4808-bebd-47621b148e73/hpgong-biao-yong-bo-qi-ting-yi-hui-gou-cheng-yuan-ming-bo-r81218.pdf",
+      "https://www1.g-reiki.net/houki/reiki_honbun/r087RG00000619.html",
+      "https://www1.g-reiki.net/houki/reiki_honbun/r087RG00000907.html",
+    ],
+    landingPage: "https://www.houki-town.jp/new1/10/28/z153c934z900n044s1/",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "伯耆町議会（定数13・団体コード313904）",
+    license: "当サイト内の文章や画像は、伯耆町役場に既存しますので無断利用は禁止いたします。また、掲載箇所により各関係機関からお借りしているものも多数掲載しておりますので、サイト内の文章や画像を再利用されます場合は必ず当方まで連絡お願いいたします。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "伯耆町議会",
+      teisu: 13,
+      teisuText: "伯耆町議会の議員の定数は、13人とする。",
+      teisuUrl: "https://www1.g-reiki.net/houki/reiki_honbun/r087RG00000619.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "伯耆町議会（第7期）議員名簿（令和8年12月18日）", "outsideRaw": "議員の住所（大字）つきなので raw に入れない。全文を検索し「会派」0回（欄は党派・2026-12-26）"}, {"kind": "議会だより", "title": "ほうき議会だより 第85号（2026年5月発行）", "outsideRaw": "表紙の作品の作者や取材記事に町民の氏名があるので raw に入れない。全文を検索し「会派」0回、全ページを目視した（2026-12-26）"}, {"kind": "議会基本条例", "title": "伯耆町議会基本条例", "url": "https://www1.g-reiki.net/houki/reiki_honbun/r087RG00000907.html"}]},
+      votes: {"url": "https://www.houki-town.jp/user/filer_public/dc/d9/dcd938a2-a02a-4c51-9b32-0074ea4a5639/yi-an-nidui-suruyi-yuan-nozan-fou.pdf", "title": "議案等に対する各議員の賛否（令和8年3月定例会）", "basis": "member", "legend": {"○": "賛成", "×": "反対"}, "legendOutsideRaw": "「〇…賛成、×…反対」（ほうき議会だより第85号 7ページの同じ表の注記。続けて「※勝部議長は採決に加わりません」）。記号の読みは ○：賛成、×：反対。町民の氏名があるので raw に入れない（2026-12-26 目視）", "anchor": "令和８年度伯耆町一般会計予算", "symbols": "○○○○○×○○○○○○", "headerBbox": true, "columns": [{"label": "﨏田信二"}, {"label": "其山守美"}, {"label": "杉田真也"}, {"label": "大床桂介"}, {"label": "上田博文"}, {"label": "森下克彦"}, {"label": "長谷川満"}, {"label": "杉本大介"}, {"label": "乾裕"}, {"label": "渡部勇"}, {"label": "大森英一"}, {"label": "永井欣也"}], "blank": [{"label": "勝部俊德", "stance": "議長", "evidence": "議 長 勝 部 俊 德", "evidenceUrl": "https://www.houki-town.jp/user/filer_public/7f/0d/7f0d6dd1-ce37-4808-bebd-47621b148e73/hpgong-biao-yong-bo-qi-ting-yi-hui-gou-cheng-yuan-ming-bo-r81218.pdf"}]},
+      resolution: {"url": "https://www.houki-town.jp/user/filer_public/a3/7e/a37e6508-7d51-4f5d-909b-6c91a9d7eb30/tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf", "title": "令和8年第１回伯耆町議会定例会審議結果", "billNo": "23", "billName": "令和８年度伯耆町一般会計予算", "sessionLabel": "令和8年第1回伯耆町議会定例会", "decidedDate": "2026-03-19", "result": "原案可決"},
+    },
+  },
+  {
+    // 江府町議会（鳥取県・団体コード314030）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と言い切った原文は無い
+    // 確認した資料: 議員名簿（任期 令和7年7月5日～・議席/委員会/氏名だけで住所なし）、議会だより第213号（2026年5月・20ページ。文字が画像なので目視と文字認識。町民・校長・会社の人の氏名があるので raw に入れない）、議会基本条例。議会だより第209・211・212号はテキスト層で「会派」0回
+    // 議決: 審議結果 p.2「議案第29号 令和８年度鳥取県日野郡江府町一般会計予算 令和8年3月23日 原案可決」。議員ごとの賛否は公表資料が見つからない（3月23日の会議録は「異議なし」の簡易採決）
+    // 会期「3月定例会」は審議結果の PDF に無く、町の審議結果の一覧ページ（令和8年）の「3月定例会　審議結果」で照合する（alsoUrls）
+    id: "kofu-tottori-chogikai-r8",
+    title: "令和8年度 江府町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "江府町議会",
+    url: null,
+    urls: [
+      "https://www.town-kofu.jp/user/filer_public/9d/59/9d59f820-efa1-4f30-bdcc-a838787658a8/r8323shen-cha-jie-guo-nobao-gao-hp_.pdf",
+      "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000511.html",
+      "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000007.html",
+      "https://www.town-kofu.jp/2/1/10/3/e852/",
+    ],
+    landingPage: "https://www.town-kofu.jp/2/1/10/3/e852/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "江府町議会（定数9・団体コード314030）",
+    license: "江府町のホームページに掲載されている内容（テキスト・画像・図表・PDF等）は、特に明示がない限り著作権は江府町に帰属します。また、一部画像などの著作権は原著作者が所有したり、江府町が使用する場合に限り認められたものがあります。よって、本サイトの内容を無断で使用・転載することはできません。本サイトの引用・転載をご希望の場合は、江府町役場総務課までご連絡ください。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "江府町議会",
+      teisu: 9,
+      teisuText: "江府町議会の議員の定数は、9人とする",
+      teisuUrl: "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000007.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "江府町議会議員名簿（任期 令和7年7月5日～・令和7年7月7日からの委員会構成）", "outsideRaw": "1ページの表で本文が215字と短く、機械では「無い」ことを確かめられない。目視とテキスト層で確かめ、会派の欄も「会派」の語も無い（2026-12-26）。https://www.town-kofu.jp/user/filer_public/70/9a/709a313e-5cd6-478d-903b-e97d12468238/hpyong-ming-bo-gai-xuan-_0707.pdf"}, {"kind": "議会だより", "title": "江府町議会だより 第213号（令和8年5月）", "outsideRaw": "議員でない人の氏名があるので raw に入れない。文字が画像の20ページを目視と文字認識で確かめ、「会派」の語は無い（2026-12-26）"}, {"kind": "議会基本条例", "title": "江府町議会基本条例", "url": "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000511.html"}]},
+      resolution: {"url": "https://www.town-kofu.jp/user/filer_public/9d/59/9d59f820-efa1-4f30-bdcc-a838787658a8/r8323shen-cha-jie-guo-nobao-gao-hp_.pdf", "title": "令和8年3月定例会 審議結果", "billNo": "議案第29号", "billName": "令和８年度鳥取県日野郡江府町一般会計予算", "sessionLabel": "3月定例会", "decidedDate": "2026-03-23", "result": "原案可決", "alsoUrls": ["https://www.town-kofu.jp/2/1/10/3/e852/"]},
+    },
+  },
+  // ---- 第238巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

@@ -56302,6 +56302,390 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "313718": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "琴浦町議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2026-03-25",
+      "asOfLabel": "2026年3月25日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第27号",
+        "billName": "令和8年度琴浦町一般会計予算",
+        "sessionLabel": "令和8年第3回琴浦町議会(3月)定例会",
+        "decidedDate": "2026-03-25",
+        "decidedDateLabel": "令和8年3月25日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 琴浦町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "琴浦町議会議員名簿（令和8年2月20日現在）",
+            "source": {
+              "title": "琴浦町議会議員名簿（令和8年2月20日現在）",
+              "localUrl": "/sources/kotoura-chogikai-r8/meibo-20260220.html",
+              "originUrl": "https://web.archive.org/web/20260808104949id_/https://www.town.kotoura.tottori.jp/docs/2026020400024/",
+              "archiveUrl": "https://web.archive.org/web/20260808104949id_/https://www.town.kotoura.tottori.jp/docs/2026020400024/"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "ことうら議会だより 第88号（2026年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "琴浦町議会基本条例（平成24年条例第42号）",
+            "source": {
+              "title": "琴浦町議会基本条例（平成24年条例第42号）",
+              "localUrl": "/sources/kotoura-chogikai-r8/r040RG00000894.html",
+              "originUrl": "https://www1.g-reiki.net/kotoura/reiki_honbun/r040RG00000894.html",
+              "archiveUrl": "https://www1.g-reiki.net/kotoura/reiki_honbun/r040RG00000894.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第3回琴浦町議会（3月）定例会 付議議案議決結果一覧",
+        "localUrl": "/sources/kotoura-chogikai-r8/choucyouteiannichirann0803.pdf",
+        "originUrl": "https://www.town.kotoura.tottori.jp/docs/2026032400012/file_contents/choucyouteiannichirann0803.pdf",
+        "archiveUrl": "https://www.town.kotoura.tottori.jp/docs/2026032400012/file_contents/choucyouteiannichirann0803.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "313726": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "北栄町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第17号",
+        "billName": "令和8年度北栄町一般会計予算",
+        "sessionLabel": "第3回定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 北栄町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "北栄町議会 議員紹介（2026年1月6日更新）",
+            "source": {
+              "title": "北栄町議会 議員紹介（2026年1月6日更新）",
+              "localUrl": "/sources/hokuei-chogikai-r8/2191.html",
+              "originUrl": "https://www.e-hokuei.net/site/gikai/2191.html",
+              "archiveUrl": "https://www.e-hokuei.net/site/gikai/2191.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "議会だより北栄 第78号（令和8年5月28日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "北栄町議会基本条例",
+            "source": {
+              "title": "北栄町議会基本条例",
+              "localUrl": "/sources/hokuei-chogikai-r8/r246RG00000573.html",
+              "originUrl": "https://www.e-hokuei.net/chosei/reiki/reiki_honbun/r246RG00000573.html",
+              "archiveUrl": "https://www.e-hokuei.net/chosei/reiki/reiki_honbun/r246RG00000573.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第3回北栄町議会定例会 審議結果（賛否）",
+        "localUrl": "/sources/hokuei-chogikai-r8/6707.pdf",
+        "originUrl": "https://www.e-hokuei.net/uploaded/attachment/6707.pdf",
+        "archiveUrl": "https://www.e-hokuei.net/uploaded/attachment/6707.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "313866": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "大山町議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第23号",
+        "billName": "令和８年度大山町一般会計予算",
+        "sessionLabel": "令和8年第2回大山町議会定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 大山町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "議員の紹介（令和8年1月29日現在）",
+            "source": {
+              "title": "議員の紹介（令和8年1月29日現在）",
+              "localUrl": "/sources/daisen-tottori-chogikai-r8/u119.html",
+              "originUrl": "https://www.daisen.jp/gikai/2/u119/",
+              "archiveUrl": "https://www.daisen.jp/gikai/2/u119/"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "議会だよりだいせん 84号（令和8年4月28日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "大山町議会基本条例",
+            "source": {
+              "title": "大山町議会基本条例",
+              "localUrl": "/sources/daisen-tottori-chogikai-r8/r148RG00000767.html",
+              "originUrl": "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000767.html",
+              "archiveUrl": "https://www.daisen.jp/reiki/reiki_honbun/r148RG00000767.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第２回大山町議会定例会 審議結果（３月２４日議決分）",
+        "localUrl": "/sources/daisen-tottori-chogikai-r8/dai-2-kai-teireikai-3-gatu-24-niti-giketu-fun.pdf",
+        "originUrl": "https://www.daisen.jp/user/filer_public/b6/1d/b61df48f-44a0-41c4-b121-1c4bb45a7366/dai-2-kai-teireikai-3-gatu-24-niti-giketu-fun.pdf",
+        "archiveUrl": "https://www.daisen.jp/user/filer_public/b6/1d/b61df48f-44a0-41c4-b121-1c4bb45a7366/dai-2-kai-teireikai-3-gatu-24-niti-giketu-fun.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "313904": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "伯耆町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 13,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "23",
+        "billName": "令和８年度伯耆町一般会計予算",
+        "sessionLabel": "令和8年第1回伯耆町議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 伯耆町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "伯耆町議会（第7期）議員名簿（令和8年12月18日）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "ほうき議会だより 第85号（2026年5月発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "伯耆町議会基本条例",
+            "source": {
+              "title": "伯耆町議会基本条例",
+              "localUrl": "/sources/hoki-chogikai-r8/r087RG00000907.html",
+              "originUrl": "https://www1.g-reiki.net/houki/reiki_honbun/r087RG00000907.html",
+              "archiveUrl": "https://www1.g-reiki.net/houki/reiki_honbun/r087RG00000907.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第１回伯耆町議会定例会審議結果",
+        "localUrl": "/sources/hoki-chogikai-r8/tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf",
+        "originUrl": "https://www.houki-town.jp/user/filer_public/a3/7e/a37e6508-7d51-4f5d-909b-6c91a9d7eb30/tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf",
+        "archiveUrl": "https://www.houki-town.jp/user/filer_public/a3/7e/a37e6508-7d51-4f5d-909b-6c91a9d7eb30/tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 11,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 11,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "﨏田信二",
+                "stance": "賛成"
+              },
+              {
+                "name": "其山守美",
+                "stance": "賛成"
+              },
+              {
+                "name": "杉田真也",
+                "stance": "賛成"
+              },
+              {
+                "name": "大床桂介",
+                "stance": "賛成"
+              },
+              {
+                "name": "上田博文",
+                "stance": "賛成"
+              },
+              {
+                "name": "森下克彦",
+                "stance": "反対"
+              },
+              {
+                "name": "長谷川満",
+                "stance": "賛成"
+              },
+              {
+                "name": "杉本大介",
+                "stance": "賛成"
+              },
+              {
+                "name": "乾裕",
+                "stance": "賛成"
+              },
+              {
+                "name": "渡部勇",
+                "stance": "賛成"
+              },
+              {
+                "name": "大森英一",
+                "stance": "賛成"
+              },
+              {
+                "name": "永井欣也",
+                "stance": "賛成"
+              },
+              {
+                "name": "勝部俊德",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "議案等に対する各議員の賛否（令和8年3月定例会）",
+          "localUrl": "/sources/hoki-chogikai-r8/yi-an-nidui-suruyi-yuan-nozan-fou.pdf",
+          "originUrl": "https://www.houki-town.jp/user/filer_public/dc/d9/dcd938a2-a02a-4c51-9b32-0074ea4a5639/yi-an-nidui-suruyi-yuan-nozan-fou.pdf",
+          "archiveUrl": "https://www.houki-town.jp/user/filer_public/dc/d9/dcd938a2-a02a-4c51-9b32-0074ea4a5639/yi-an-nidui-suruyi-yuan-nozan-fou.pdf"
+        }
+      }
+    }
+  ],
+  "314030": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "江府町議会",
+      "seats": 9,
+      "teisu": 9,
+      "asOf": "2026-03-23",
+      "asOfLabel": "2026年3月23日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第29号",
+        "billName": "令和８年度鳥取県日野郡江府町一般会計予算",
+        "sessionLabel": "3月定例会",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 江府町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "江府町議会議員名簿（任期 令和7年7月5日～・令和7年7月7日からの委員会構成）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "江府町議会だより 第213号（令和8年5月）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "江府町議会基本条例",
+            "source": {
+              "title": "江府町議会基本条例",
+              "localUrl": "/sources/kofu-tottori-chogikai-r8/m039RG00000511.html",
+              "originUrl": "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000511.html",
+              "archiveUrl": "https://www.town-kofu.jp/reiki/reiki_honbun/m039RG00000511.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年3月定例会 審議結果",
+        "localUrl": "/sources/kofu-tottori-chogikai-r8/r8323shen-cha-jie-guo-nobao-gao-hp_.pdf",
+        "originUrl": "https://www.town-kofu.jp/user/filer_public/9d/59/9d59f820-efa1-4f30-bdcc-a838787658a8/r8323shen-cha-jie-guo-nobao-gao-hp_.pdf",
+        "archiveUrl": "https://www.town-kofu.jp/user/filer_public/9d/59/9d59f820-efa1-4f30-bdcc-a838787658a8/r8323shen-cha-jie-guo-nobao-gao-hp_.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "320005": [
     {
       "fy": "R8",
