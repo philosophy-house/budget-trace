@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "katashina-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:36:05.799Z",
+  "fiscalYear": "R8",
+  "body": "片品村議会",
+  "seats": 12,
+  "asOf": "2026-03-13",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "片品村議会委員名簿（令和7年5月15日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "かたしな議会だより 第188号（2026年4月22日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "片品村議会基本条例（令和2年条例第13号）",
+        "url": "http://www.vill.katashina.gunma.jp/reiki/H502901010013/H502901010013_j.html"
+      },
+      {
+        "kind": "会議録",
+        "title": "令和8年第1回片品村議会定例会会議録 第2号（3月13日）",
+        "url": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/20260313.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２５号",
+    "billName": "令和８年度片品村一般会計予算",
+    "sessionLabel": "令和8年第1回片品村議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "20260313.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回片品村議会定例会会議録 第2号",
+  "resultTitle": "令和8年第1回片品村議会定例会会議録 第2号"
+}

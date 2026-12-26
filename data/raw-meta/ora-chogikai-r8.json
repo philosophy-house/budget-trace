@@ -1,0 +1,26 @@
+{
+  "sourceId": "ora-chogikai-r8",
+  "files": [
+    {
+      "filename": "giketukekka-r8-3.pdf",
+      "sha256": "04943c52dc6cc64cf555df1c7050cfb9f2ef6e6242d3ebe9d675456385473f6f",
+      "bytes": 132120,
+      "fetchedAt": "2026-12-26T11:35:58.238Z",
+      "fetchedFrom": "https://www.town.ora.gunma.jp/s049/070/120/080/giketukekka-r8-3.pdf"
+    },
+    {
+      "filename": "giinmeibo.html",
+      "sha256": "174079118f8c861a26384166b71ecd9d7b9fc7943c8eee84d7e5f6ba17bffaf0",
+      "bytes": 26708,
+      "fetchedAt": "2026-12-26T11:35:58.956Z",
+      "fetchedFrom": "https://www.town.ora.gunma.jp/s049/070/080/giinmeibo.html"
+    },
+    {
+      "filename": "e271RG00000770.html",
+      "sha256": "3478fa0310af8c84431e9fb1243a4c50cced73ebc4a6d8f1619541fee9b99fa8",
+      "bytes": 51832,
+      "fetchedAt": "2026-12-26T11:35:59.382Z",
+      "fetchedFrom": "https://www.town.ora.gunma.jp/chosei/jorei/reiki_honbun/e271RG00000770.html"
+    }
+  ]
+}

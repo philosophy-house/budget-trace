@@ -89867,6 +89867,193 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第228巡ここまで ----
+  // ---- 第235巡（議会の構成・群馬と山梨の町村） ----
+  {
+    // 吉岡町議会（団体コード 103454）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 会派: 会派の有無を言い切る原文は無い。議員名簿（住所・電話つきのため raw に入れない）・委員会別名簿・議会だより第150〜152号・議会基本条例・会議規則・委員会条例・令和8年第1回定例会の会議録（238ページ）を 2026-12-26 に検索し「会派」は0回。名簿の欄は「党派」（無所属13・公明党1）で、党派は会派として書かない。例規集の目次に政務活動費の条例は無い。
+    // 議決: 議案第24号は 2026-03-19（結果表の「R8.3.19」）に原案可決。会議録 p210〜211 で町長の申出による議案の訂正が承認され、訂正後の案が可決されている（議会の修正議決ではない）。
+    // 個人情報: 結果表（4ページ）・委員会別名簿（1ページ）・議会基本条例・定数条例の全文を読み、議員と町の機関のほかに個人の氏名・住所・電話が無いことを確かめた。
+    // 賛否は出していない: 原典（結果表 p4）には議員ごとの賛否（賛成9・反対4・議長1）があるが、10番「廣嶋隆」の「廣」が PDF のテキスト層で落ちており、列見出しの照合を通せない。議員別の賛否はパーサの対応後に足す。
+    id: "yoshioka-gunma-chogikai-r8",
+    title: "令和8年度 吉岡町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "吉岡町議会",
+    url: null,
+    urls: [
+      "https://www.town.yoshioka.lg.jp/gikai/kaigi/pdf/8_kekkahyou%20.pdf",
+      "https://www1.g-reiki.net/yoshioka/reiki_honbun/e230RG00000798.html",
+      "https://www1.g-reiki.net/yoshioka/reiki_honbun/e230RG00000323.html",
+      "https://www.town.yoshioka.lg.jp/gikai/meibo/pdf/iinkaimeibo_r70602.pdf",
+    ],
+    landingPage: "https://www.town.yoshioka.lg.jp/gikai/kekka/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "吉岡町議会（定数14・団体コード103454）",
+    license: "本サイトに掲載している文書や画像等のファイル及びその内容に関する著作権は、原則として吉岡町にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。また、本サイトに掲載している文書・画像等の無断使用・転載を禁止します。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "吉岡町議会",
+      teisu: 14,
+      teisuText: "吉岡町議会議員の定数を14人とする",
+      teisuUrl: "https://www1.g-reiki.net/yoshioka/reiki_honbun/e230RG00000323.html",
+      noFactions: {"status":"not-found","checked":[{"kind":"議員名簿","title":"吉岡町議会 町議会議員名簿（2026年5月25日更新）","outsideRaw":"議員の住所・電話番号つきの名簿なので raw に入れない。2026-12-26 に全文を検索し「会派」0回（欄は党派・期数・所属委員会・連絡先）"},{"kind":"議員名簿","title":"吉岡町議会 委員会別名簿（令和7年6月2日現在）","url":"https://www.town.yoshioka.lg.jp/gikai/meibo/pdf/iinkaimeibo_r70602.pdf"},{"kind":"議会だより","title":"吉岡町議会 あなたのギカイだより 第151号（令和8年5月1日発行）","outsideRaw":"議員でない人への取材記事（氏名・顔写真）があるので raw に入れない。2026-12-26 に全16ページの文字を検索し「会派」0回（前後の第150号・第152号も0回）"},{"kind":"議会基本条例","title":"吉岡町議会基本条例（平成27年条例第18号）","url":"https://www1.g-reiki.net/yoshioka/reiki_honbun/e230RG00000798.html"}]},
+      resolution: {"url":"https://www.town.yoshioka.lg.jp/gikai/kaigi/pdf/8_kekkahyou%20.pdf","title":"令和8年第1回吉岡町議会定例会 議案審査結果表","billNo":"議案第24号","billName":"令和８年度吉岡町一般会計予算","sessionLabel":"令和8年第1回吉岡町議会定例会","decidedDate":"2026-03-19","result":"原案可決"},
+    },
+  },
+  {
+    // 中之条町議会（団体コード 104213）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 会派: 会派の有無を言い切る原文は無い。議員名簿（令和7年7月9日現在）・議会だより第214〜216号・議会基本条例・会議規則・委員会条例・令和8年3月定例会議の会議録（170ページ）を 2026-12-26 に検索し「会派」は0回。名簿の欄は「党派」（無所属12・共産党2・公明党1）で、党派は会派として書かない。例規集に政務活動費の条例は無い。
+    // 定数: 議決時は15人。定数条例は令和8年6月24日条例第31号で「12人」に改正され（次の一般選挙から）、例規集の現行版は12人と読めるので定数の原典にしない。名簿 PDF（5452.pdf）の「定数:15人」は地区名の欄がある資料なので使わず、同じ会議録の冒頭の議員の挨拶「また、３期目は定数が15で、16ということで、１名が落選」（3期目＝令和5年の選挙・議決時の任期）を原文にした。3月25日は出席15人で欠員なし
+    // 賛否: 会議録（p148）は「起立全員」で可決（出席15人。議長は採決を宣する側）。議員ごとの記号の表は無い（議会だより第215号 p8 の審議結果は全会一致以外の議案だけを載せ、議案第1号は無い）ので、議員別の賛否は出さない。
+    // 個人情報: 会議録170ページは全文を通読し、議員・町の職員・公職者のほかに個人の氏名・住所・連絡先が無いことを確かめた。議会基本条例も全文を読んだ
+    id: "nakanojo-chogikai-r8",
+    title: "令和8年度 中之条町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "中之条町議会",
+    url: null,
+    urls: [
+      "https://www.town.nakanojo.gunma.jp/uploaded/attachment/6279.pdf",
+      "https://en3-jg.d1-law.com/nakanojo/d1w_reiki/H430901010017/H430901010017_j.html",
+    ],
+    landingPage: "https://www.town.nakanojo.gunma.jp/site/nakanojo-gikai/1097.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "中之条町議会（定数15・団体コード104213）",
+    license: "当サイトに掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として中之条町に帰属し、国際条約・法律等によって保護されています。（ただし、一部の画像等の著作権は、原著作者が所有しています。）「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、中之条町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することはできません。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "中之条町議会",
+      teisu: 15,
+      teisuText: "３期目は定数が15で",
+      teisuUrl: "https://www.town.nakanojo.gunma.jp/uploaded/attachment/6279.pdf",
+      noFactions: {"status":"not-found","checked":[{"kind":"議員名簿","title":"中之条町議会議員名簿（令和7年7月9日現在）","outsideRaw":"議員ごとの地区名（住んでいる地域）の欄があるので raw に入れない。2026-12-26 に1ページの全文を目視し「会派」0回（欄は議席・氏名・地区名・所属委員会等・期数・党派）"},{"kind":"議会だより","title":"議会だより なかのじょう 第215号（令和8年5月15日発行）","outsideRaw":"陳情者など議員でない人の氏名（p8）が載るので raw に入れない。2026-12-26 に全16ページの文字を検索し「会派」0回（前後の第214号・第216号も0回）"},{"kind":"議会基本条例","title":"中之条町議会基本条例（平成30年条例第17号）","url":"https://en3-jg.d1-law.com/nakanojo/d1w_reiki/H430901010017/H430901010017_j.html"},{"kind":"会議録","title":"令和8年3月定例会議 会議録","url":"https://www.town.nakanojo.gunma.jp/uploaded/attachment/6279.pdf"}]},
+      resolution: {"url":"https://www.town.nakanojo.gunma.jp/uploaded/attachment/6279.pdf","title":"令和8年第1回中之条町議会定例会3月定例会議 会議録","billNo":"議案第1号","billName":"令和８年度中之条町一般会計予算","sessionLabel":"令和8年第1回定例会3月定例会議","decidedDate":"2026-03-25","result":"原案のとおり可決","farOk":["decidedDate"],"decidedDateText":"（令和８年３月２５日午前９時３０分開議）","afterWindow":130},
+    },
+  },
+  {
+    // 片品村議会（団体コード 104434）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26）: 議会委員名簿（令和7年5月15日現在・12人。欄は職名・氏名・住所・備考）、議会だより第188号（第186〜190号も0回）、議会基本条例（例規集の本文と、議会のページの逐条解説PDFの全文）、3月13日の会議録。委員会条例・会議規則・議員会則にも「会派」は無い。名簿は住所（大字）の欄、だよりは高校生の寄稿と児童生徒の写真があるので raw に入れない
+    // 定数: 議決時は12人。⚠ 現行の定数条例の本文は「９人」（令和6年条例第20号。附則「次の一般選挙から適用する」）なので、条例のページを定数の原典に使わない。原文は令和6年6月14日の会議録の趣旨説明「現在、片品村の議員定数は１２人ですが」。3月13日の会議録は出席議員12名・欠席と欠員は空欄
+    // 議決は「異議なし」の簡易採決で、議員ごとの賛否の表は無い（賛否は未収録）。議会だより第188号 p.2 に「すべての議案を全員賛成で可決しました」とある。結果語は会議録の「原案のとおり可決されました」
+    id: "katashina-songikai-r8",
+    title: "令和8年度 片品村議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "片品村議会",
+    url: null,
+    urls: [
+      "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/20260313.pdf",
+      "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/r6-6-2.pdf",
+      "http://www.vill.katashina.gunma.jp/reiki/H502901010013/H502901010013_j.html",
+    ],
+    landingPage: "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/2016-0330-1855-38.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "片品村議会（定数12・団体コード104434）",
+    license: "Copyright © 片品村役場. All rights Reserved.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "片品村議会",
+      teisu: 12,
+      teisuText: "現在、片品村の議員定数は１２人ですが",
+      teisuUrl: "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/r6-6-2.pdf",
+      noFactions: {"status":"not-found","checked":[{"kind":"議員名簿","title":"片品村議会委員名簿（令和7年5月15日現在）","outsideRaw":"議員の住所（大字）の欄があるので raw に入れない。2026-12-26 に1ページの全文を目視し「会派」0回（欄は職名・氏名・住所・備考）"},{"kind":"議会だより","title":"かたしな議会だより 第188号（2026年4月22日発行）","outsideRaw":"高校生の寄稿（氏名・顔写真）と園児・児童生徒の写真があるので raw に入れない。2026-12-26 に全12ページを確認し「会派」0回。前後の第186〜190号も0回"},{"kind":"議会基本条例","title":"片品村議会基本条例（令和2年条例第13号）","url":"http://www.vill.katashina.gunma.jp/reiki/H502901010013/H502901010013_j.html"},{"kind":"会議録","title":"令和8年第1回片品村議会定例会会議録 第2号（3月13日）","url":"https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/20260313.pdf"}]},
+      resolution: {"url":"https://www.vill.katashina.gunma.jp/gaiyou/kakuka/gikai/files/20260313.pdf","title":"令和8年第1回片品村議会定例会会議録 第2号","billNo":"議案第２５号","billName":"令和８年度片品村一般会計予算","sessionLabel":"令和8年第1回片品村議会定例会","decidedDate":"2026-03-13","decidedDateText":"令和８年３月１３日（金曜日）午後１時３０分開議","farOk":["decidedDate"],"result":"原案のとおり可決"},
+    },
+  },
+  {
+    // 昭和村議会（群馬県・団体コード 104485。福島県昭和村・山梨県昭和町とは別）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26）: 議員名簿（令和6年12月10日〜・議決前の 2025-08-25 の魚拓。現行のページは 2026-11-29 の選挙後の構成）、議会だより第122号（第120〜124号も0回）、議会基本条例（例規集）、3月17日の会議録。委員会条例・会議規則にも「会派」は無い
+    // 3月17日の会議録で林幸司議員が「髙橋村長が自民党、私が野党」と述べるが、政党の話で会派の記載ではない
+    // 議員ごとの賛否は議会だより第122号 p.6 にだけある（賛成10・反対1＝林幸司・議長 永井一行は採決に加わらない。凡例「※○は賛成　●は反対　※議長は、採決に加わらない。」）。同じ号に請願・陳情者の氏名と村民の顔写真があり raw に入れられないので、賛否は未収録。会議録は「挙手多数」で人数の記載は無い
+    // 定数12人の原文は議会のしくみのページ。3月17日の会議録（名簿）は出席議員12人・欠席なし。会議録の本文に開催日が無いので、議決日は同じ日の名簿PDF（alsoUrls）で確かめる
+    id: "showa-gunma-songikai-r8",
+    title: "令和8年度 昭和村議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "昭和村議会",
+    url: null,
+    urls: [
+      "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_honbun.pdf",
+      "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_meibo.pdf",
+      "https://web.archive.org/web/20250825204202id_/https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1116-29.html",
+      "https://www1.g-reiki.net/gunma-showa/reiki_honbun/e257RG00000574.html",
+      "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1109-29.html",
+    ],
+    landingPage: "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2026_3gatsu_teireikai_giziroku.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "昭和村議会（定数12・団体コード104485）",
+    license: "copyright © Showa Village All Rights Reserved.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "昭和村議会",
+      teisu: 12,
+      teisuText: "平成18年から、12人となっています",
+      teisuUrl: "https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1109-29.html",
+      noFactions: {"status":"not-found","checked":[{"kind":"議員名簿","title":"昭和村議会 議会議員名簿（令和6年12月10日〜）","url":"https://web.archive.org/web/20250825204202id_/https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/2017-0224-1116-29.html"},{"kind":"議会だより","title":"昭和村議会だより 第122号（令和8年4月15日）","outsideRaw":"請願・陳情者など議員でない人の氏名と顔写真があるので raw に入れない。2026-12-26 に全22ページの文字を検索し「会派」0回。前後の第120・121・123・124号も0回"},{"kind":"議会基本条例","title":"昭和村議会基本条例（平成24年条例第18号）","url":"https://www1.g-reiki.net/gunma-showa/reiki_honbun/e257RG00000574.html"},{"kind":"会議録","title":"令和8年第1回昭和村議会定例会会議録（3月17日）","url":"https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_honbun.pdf"}]},
+      resolution: {"url":"https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_honbun.pdf","title":"令和8年第1回昭和村議会定例会会議録（第3号・3月17日）","alsoUrls":["https://www.vill.showa.gunma.jp/kurashi/gyousei/assembly/files/01/20260317_meibo.pdf"],"billNo":"議案第16号","billName":"令和８年度昭和村一般会計予算","sessionLabel":"令和8年第1回昭和村議会定例会","decidedDate":"2026-03-17","decidedDateText":"令和８年３月１７日（火曜日）午後２時００分開議","farOk":["decidedDate"],"afterWindow":100,"result":"原案のとおり可決"},
+    },
+  },
+  {
+    // 板倉町議会（団体コード 105210）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26）: 議員名簿のページ（2025年7月16日更新・12人。欄は所属委員会・当選回数・党派で、会派の欄は無い）、議会だより第177号（令和8年5月1日・7ページ全部を目視）、議会基本条例の町のページ（2025年7月24日更新）。だよりは中学生と住民の氏名・顔写真（p.12）、人権擁護委員候補者の氏名と大字（p.2）があるので raw に入れない（outsideRaw）
+    // ほかに議会だより第176号・第178号、第1回定例会の本会議の会議録（3/6・3/9・3/19）、予算審査の委員会の会議録、議会基本条例運用基準の本文を検索し「会派」0回。例規集の議会の章に政務活動費の条例は無い
+    // 議員ごとの賛否の表は見つかっていない（賛否は未収録）。議決結果の備考は「賛成全員」、3/19 の会議録は5議案一括で「起立全員」、だより第177号 p.7 は「全員一致で原案どおり可決」
+    // 定数12人。議決当日の会議録は出席議員12名・欠席議員なしで、欠員なし。⚠ 令和8年6月定例会で定数を11人にする条例改正が可決され、令和9年4月の一般選挙から施行（議会だより第178号）。例規集のページは差し替わる
+    id: "itakura-chogikai-r8",
+    title: "令和8年度 板倉町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "板倉町議会",
+    url: null,
+    urls: [
+      "https://www.town.itakura.gunma.jp/cont/s034000/d034040/20260306giketukekka.pdf",
+      "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20210617085823-3.html",
+      "https://www.town.itakura.gunma.jp/cont/s034000/d034010/20130313165436.html",
+      "https://www1.g-reiki.net/town.itakura.gunma/reiki_honbun/e267RG00000017.html",
+    ],
+    landingPage: "https://www.town.itakura.gunma.jp/cont/s034000/d034010/202603290223-41.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "板倉町議会（定数12・団体コード105210）",
+    license: "Copyright © Itakura town All Rights Reserved.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "板倉町議会",
+      teisu: 12,
+      teisuText: "第91条第1項の規定により12人とする",
+      teisuUrl: "https://www1.g-reiki.net/town.itakura.gunma/reiki_honbun/e267RG00000017.html",
+      noFactions: {"status":"not-found","checked":[{"kind":"議員名簿","title":"板倉町議会 議員名簿（2025年7月16日更新）","url":"https://www.town.itakura.gunma.jp/cont/s034000/d034010/20210617085823-3.html"},{"kind":"議会だより","title":"いたくら議会だより 第177号（令和8年5月1日）","outsideRaw":"中学生と住民の氏名・顔写真があるので raw に入れない。2026-12-26 に全ページを目視し、本文の検索でも「会派」0回"},{"kind":"議会基本条例","title":"板倉町議会基本条例","url":"https://www.town.itakura.gunma.jp/cont/s034000/d034010/20130313165436.html"}]},
+      resolution: {"url":"https://www.town.itakura.gunma.jp/cont/s034000/d034040/20260306giketukekka.pdf","title":"令和8年第1回定例会（3月）議決結果","billNo":"議案第12号","billName":"令和8年度板倉町一般会計予算について","sessionLabel":"令和8年第1回板倉町議会定例会","decidedDate":"2026-03-19","result":"原案可決"},
+    },
+  },
+  {
+    // 邑楽町議会（団体コード 105252）。会派の記載が見つからない議会（noFactions・not-found）。「会派が無い」と書いた原文は無いので、画面は断定しない
+    // 確認した資料（2026-12-26）: 議員名簿のページ（2025年10月1日更新・令和7年5月22日現在・14人。欄は期数・所属委員会・政治信条で、会派の欄は無い）、議会だより No.187（令和8年4月30日発行・18ページ全部を目視）、議会基本条例（例規集）。議会だよりは住民2人の氏名・顔写真・行政区（p.17・18）と園児の写真（p.1）があるので raw に入れない（outsideRaw）
+    // ⚠ 名簿のページからリンクされる議員名簿 PDF（giinmeibo-r7-10.pdf）は住所・電話・生年月日つきなので raw に入れない（目視で「会派」0回）。名簿のページ自体には無い
+    // ほかに議会だより No.185・186・188、3/11・3/12 の会議録、基本条例の検証シート（令和8年3月配布）の本文を検索し「会派」0回。例規集の議会の章に政務活動費の条例は無い
+    // 議員ごとの賛否は議会だより No.187 p.6 の表にだけある（議案第15号は賛成13・議長1＝松島茂喜。目視）。だよりを raw に入れられないので賛否は未収録。議決結果の採決欄は「賛成全員」、3/11 の会議録は「起立全員」
+    // 定数14人。議決当日の会議録は出席議員14名・欠席議員なしで、欠員なし
+    id: "ora-chogikai-r8",
+    title: "令和8年度 邑楽町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "邑楽町議会",
+    url: null,
+    urls: [
+      "https://www.town.ora.gunma.jp/s049/070/120/080/giketukekka-r8-3.pdf",
+      "https://www.town.ora.gunma.jp/s049/070/080/giinmeibo.html",
+      "https://www.town.ora.gunma.jp/chosei/jorei/reiki_honbun/e271RG00000770.html",
+    ],
+    landingPage: "https://www.town.ora.gunma.jp/s049/070/120/080/reiwa8-nen.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "邑楽町議会（定数14・団体コード105252）",
+    license: "このホームページに掲載される記事、画像、データ類の著作権は、邑楽町役場、またはその情報提供者に帰属します。また、そのすべてについて、「私的利用のための複製」や「引用」など著作権法上認められた場合を除き、邑楽町役場の許可、承諾を得ないままほかの媒体へ転載することはできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "邑楽町議会",
+      teisu: 14,
+      teisuText: "議員定数：14人",
+      teisuUrl: "https://www.town.ora.gunma.jp/s049/070/080/giinmeibo.html",
+      noFactions: {"status":"not-found","checked":[{"kind":"議員名簿","title":"邑楽町議会 議員名簿（2025年10月1日更新）","url":"https://www.town.ora.gunma.jp/s049/070/080/giinmeibo.html"},{"kind":"議会だより","title":"おうらまち議会だより No.187（令和8年4月30日）","outsideRaw":"住民の氏名・顔写真があるので raw に入れない。2026-12-26 に全ページを目視し、本文の検索でも「会派」0回"},{"kind":"議会基本条例","title":"邑楽町議会基本条例","url":"https://www.town.ora.gunma.jp/chosei/jorei/reiki_honbun/e271RG00000770.html"}]},
+      resolution: {"url":"https://www.town.ora.gunma.jp/s049/070/120/080/giketukekka-r8-3.pdf","title":"令和8年第1回定例会 議決結果","billNo":"議案第15号","billName":"令和８年度邑楽町一般会計予算","sessionLabel":"令和８年第１回定例会","decidedDate":"2026-03-11","result":"原案可決"},
+    },
+  },
+  // ---- 第235巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
