@@ -1,0 +1,33 @@
+{
+  "sourceId": "minamikyushu-shigikai-r8",
+  "files": [
+    {
+      "filename": "82kekka.pdf",
+      "sha256": "b940658765a04329dde80a425feff53fb34e58166453cea5b13110f08348cb66",
+      "bytes": 59948,
+      "fetchedAt": "2026-12-26T11:49:21.965Z",
+      "fetchedFrom": "https://www.city.minamikyushu.lg.jp/material/files/group/13/82kekka.pdf"
+    },
+    {
+      "filename": "3051.html",
+      "sha256": "6fd9800792b7bd3d557d8f30ede46a1b74b27d2fceb45465186cf37c878e20e2",
+      "bytes": 56187,
+      "fetchedAt": "2026-12-26T11:49:23.303Z",
+      "fetchedFrom": "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/3/3051.html"
+    },
+    {
+      "filename": "r378RG00000884.html",
+      "sha256": "5c94acab394f6e34a3d834e34acfc401251277666e81de5e6e6bbce38e719e90",
+      "bytes": 53494,
+      "fetchedAt": "2026-12-26T11:49:24.078Z",
+      "fetchedFrom": "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000884.html"
+    },
+    {
+      "filename": "r378RG00000751.html",
+      "sha256": "34826c47f614bf7af1a50d1d41d25762d203f524fe439be01e8c0935f88292f2",
+      "bytes": 8550,
+      "fetchedAt": "2026-12-26T11:30:24.000Z",
+      "fetchedFrom": "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000751.html"
+    }
+  ]
+}
