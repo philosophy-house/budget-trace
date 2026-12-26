@@ -1,0 +1,26 @@
+{
+  "sourceId": "kikuchi-shigikai-r8",
+  "files": [
+    {
+      "filename": "3a4aa97aa8669de6f050552bd8e80486.pdf",
+      "sha256": "2fad6213310eae65b6f5f6036d805abc34bc3d5f10949101881a6da494a842b0",
+      "bytes": 56845,
+      "fetchedAt": "2026-12-26T11:49:21.934Z",
+      "fetchedFrom": "https://www.city.kikuchi.lg.jp/dl/3a4aa97aa8669de6f050552bd8e80486.pdf"
+    },
+    {
+      "filename": "r190RG00000020.html",
+      "sha256": "f9a17964d6f77b79b1e410c832fb2c49b90d9a8fe44aa0a46b84b49b73af87d8",
+      "bytes": 55079,
+      "fetchedAt": "2026-12-26T11:49:22.619Z",
+      "fetchedFrom": "https://www1.g-reiki.net/city.kikuchi/reiki_honbun/r190RG00000020.html"
+    },
+    {
+      "filename": "2e89950c4c97a35ed0a83e7ca113454d.pdf",
+      "sha256": "358cdc3fbfb302d5f50cfc7a5fdb86ec6cd89bc30e5787dc5f1d8fe2e8e9113d",
+      "bytes": 2931830,
+      "fetchedAt": "2026-12-26T11:49:23.645Z",
+      "fetchedFrom": "https://www.city.kikuchi.lg.jp/dl/2e89950c4c97a35ed0a83e7ca113454d.pdf"
+    }
+  ]
+}

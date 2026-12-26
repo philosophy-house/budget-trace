@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "minamikyushu-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:59:39.375Z",
+  "fiscalYear": "R8",
+  "body": "南九州市議会",
+  "seats": 18,
+  "asOf": "2026-03-25",
+  "teisu": 18,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "南九州市議会 議員名簿（2025年12月26日更新）",
+        "url": "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/3/3051.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "南九州市議会だより 第73号（令和8年2月5日）・第74号（令和8年5月7日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "南九州市議会基本条例（平成26年1月1日施行）",
+        "url": "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000884.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第31号",
+    "billName": "令和８年度南九州市一般会計予算",
+    "sessionLabel": "令和８年 第２回定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "82kekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年 第2回定例会 会議の結果報告表",
+  "resultTitle": "令和8年 第2回定例会 会議の結果報告表"
+}

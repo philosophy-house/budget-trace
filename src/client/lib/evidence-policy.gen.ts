@@ -68790,5 +68790,95 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www1.g-reiki.net/yufu/reiki_honbun/r222RG00000746.html",
     "license": "ページに掲載されている文書、画像等の著作権は市及び各製作者に帰属しており、無断使用、転載を禁止する。ただし、許可申請を行った場合はこの限りでない。",
     "target": "page"
+  },
+  "/sources/ichikikushikino-shigikai-r8/r803giketsu.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/r803giketsu.pdf",
+    "license": "このサイトはいちき串木野市の公式ホームページです。著作権はいちき串木野市に属しており、このウェブサイトに掲載されている記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/ichikikushikino-shigikai-r8/r0803mokuji.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ichikikushikino.lg.jp/gikai1/documents/r0803mokuji.pdf",
+    "license": "このサイトはいちき串木野市の公式ホームページです。著作権はいちき串木野市に属しており、このウェブサイトに掲載されている記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/ichikikushikino-shigikai-r8/gikaikihonjourei.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/gikaikihonjourei.pdf",
+    "license": "このサイトはいちき串木野市の公式ホームページです。著作権はいちき串木野市に属しており、このウェブサイトに掲載されている記事・写真・図表などの無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/ichikikushikino-shigikai-r8/r412RG00000019.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/city.ichikikushikino/reiki_honbun/r412RG00000019.html",
+    "license": "このサイトはいちき串木野市の公式ホームページです。著作権はいちき串木野市に属しており、このウェブサイトに掲載されている記事・写真・図表などの無断転載を禁じます。",
+    "target": "page"
+  },
+  "/sources/nishinoomote-shigikai-r8/R81Hkekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/46/R81Hkekka.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-shigikai-r8/giin_gisekijun202602.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.nishinoomote.lg.jp/material/files/group/46/giin_gisekijun202602.pdf",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "file"
+  },
+  "/sources/nishinoomote-shigikai-r8/q714RG00000018.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000018.html",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "page"
+  },
+  "/sources/nishinoomote-shigikai-r8/q714RG00000017.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000017.html",
+    "license": "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    "target": "page"
+  },
+  "/sources/tarumizu-shigikai-r8/r8_01_teirei_giketu.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/shingi/kekka.html",
+    "license": "本サイトに掲載している文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として垂水市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）また本サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用による複製」や「引用」など著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像等を、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/tarumizu-shigikai-r8/sigikaidayori148.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/shingi/kekka.html",
+    "license": "本サイトに掲載している文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として垂水市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）また本サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用による複製」や「引用」など著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像等を、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/tarumizu-shigikai-r8/q715RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/shingi/kekka.html",
+    "license": "本サイトに掲載している文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として垂水市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）また本サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用による複製」や「引用」など著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像等を、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。",
+    "target": "page"
+  },
+  "/sources/aso-shigikai-r8/R8_vol1_teirei_deliberation_result.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.aso.kumamoto.jp/files/uploads/2026/03/R8_vol1_teirei_deliberation_result.pdf",
+    "license": "当ホームページに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として阿蘇市に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、阿蘇市の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/aso-shigikai-r8/R8_vol1_teirei_question_report.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.aso.kumamoto.jp/files/uploads/2026/08/R8_vol1_teirei_question_report.pdf",
+    "license": "当ホームページに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として阿蘇市に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、阿蘇市の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/aso-shigikai-r8/reiki_H503901010027.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H503901010027",
+    "license": "当ホームページに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として阿蘇市に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、阿蘇市の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/aso-shigikai-r8/reiki_H417901010074.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H417901010074",
+    "license": "当ホームページに掲載されている文書や画像等の各ファイル及びその内容に関する諸権利は、原則として阿蘇市に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、阿蘇市の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
   }
 };

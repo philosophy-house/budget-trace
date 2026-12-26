@@ -90004,6 +90004,189 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.city.yufu.oita.jp/uploads/files/2026/03/teireikaigiketukekka.pdf", "title": "令和8年第1回定例会 議決結果一覧表", "billNo": "議案第33号", "billName": "令和８年度由布市一般会計予算", "sessionLabel": "令和８年第１回定例会", "decidedDate": "2026-03-24", "result": "原案可決", "alsoUrls": ["https://www.city.yufu.oita.jp/uploads/files/2026/06/r8-3-24.pdf"], "farOk": ["decidedDate"], "decidedDateText": "令和８年３月24日　午前10時00分開議"},
     },
   },
+  // ---- 第233巡（会派の無い議会・南九州） ----
+  {
+    // 南九州市議会（団体コード 462233）。会派の記載が見つからない議会（not-found）。確認した資料は、議員名簿（更新日 2025-12-26・改選後の18人・欄は議席番号と氏名だけ）、議会だより第73号・第74号、議会基本条例（例規集・平成26年1月1日施行）
+    // 市は「南九州市では、政務活動費はありません。」と書く（よくある質問）。例規集の議会の編（24件）にも政務活動費の条例は無い。定数条例・委員会条例・会議規則・全員協議会規程にも「会派」0回。会議録検索（ssp.kaigiroku.net）は未確認
+    // 定数は例規集の条例による。市議会のページ 4290.html（更新 2024-01-04）は、著作権のページの更新（2025-03-06）より前の掲載で、R7・R6 の予算書を要許可に倒したのと同じ条件なので使わない
+    // 予算は全会一致（議会だより第74号 物理 p.5「全会一致の審議結果」の「令和８年度南九州市一般会計予算 原案可決」）で、議員ごとの表には行が無い。議会だよりは人権擁護委員候補者の氏名・顔写真・居住地区があるので raw に入れない
+    id: "minamikyushu-shigikai-r8",
+    title: "令和8年度 南九州市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "南九州市議会",
+    url: null,
+    urls: [
+      "https://www.city.minamikyushu.lg.jp/material/files/group/13/82kekka.pdf",
+      "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000751.html",
+      "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/3/3051.html",
+      "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000884.html",
+    ],
+    landingPage: "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/2/10783.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "南九州市議会（定数18・団体コード462233）",
+    license: MINAMIKYUSHU_LICENSE,
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "南九州市議会",
+      teisu: 18,
+      teisuText: "南九州市議会議員の定数は、地方自治法(昭和22年法律第67号)第91条第1項の規定により、18人とする。",
+      teisuUrl: "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000751.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "南九州市議会 議員名簿（2025年12月26日更新）", "url": "https://www.city.minamikyushu.lg.jp/gyoseijoho/minamikyushushigikai/3/3051.html"}, {"kind": "議会だより", "title": "南九州市議会だより 第73号（令和8年2月5日）・第74号（令和8年5月7日）", "outsideRaw": "議員でない人（固定資産評価審査委員・教育委員・人権擁護委員候補者）の氏名と居住地区があるので raw に入れない。全16頁と全10頁を検索し「会派」0回（2026-12-26 目視）"}, {"kind": "議会基本条例", "title": "南九州市議会基本条例（平成26年1月1日施行）", "url": "https://www1.g-reiki.net/city.minamikyushu/reiki_honbun/r378RG00000884.html"}]},
+      resolution: {"url": "https://www.city.minamikyushu.lg.jp/material/files/group/13/82kekka.pdf", "title": "令和8年 第2回定例会 会議の結果報告表", "billNo": "議案第31号", "billName": "令和８年度南九州市一般会計予算", "sessionLabel": "令和８年 第２回定例会", "decidedDate": "2026-03-25", "result": "原案可決"},
+    },
+  },
+  {
+    // いちき串木野市議会（団体コード 462195）。会派の記載が見つからない議会（not-found）。確認した資料は、議員名簿（令和8年11月4日現在・欄は「党派別」）、市議会だより第106号・第107号、議会基本条例（令和3年4月1日改正）。名簿は住所・電話つき、だよりは年齢や市民の氏名があるので raw に入れない
+    // ⚠ 名簿 PDF を pdftotext -layout で読むと、縦書きの見出し「議会運営」と「党派別」が並んで「会　派」に見える（画像で「党派別」を目視）
+    // 議会基本条例 第9条は政務活動費を「議員個人に対して交付する」と定め、会派の結成の規定は無い。例規集の定数条例・委員会条例・会議規則・政治倫理条例・政務活動費の条例と規則、3月定例会の会議録（目次と5日分）にも「会派」0回
+    // 議案番号は議決結果の PDF では「予算」と「議案第1号」が件名の上下の行に分かれるので、会議録の目次の付議事件「予算議案第１号 令和８年度いちき串木野市一般会計予算」で照合する。議決日は議決結果の見出し「○議決の日：令和8年3月27日」
+    // 予算は全会一致（市議会だより第107号 物理 p.13「原案可決 全会一致」）で、議員ごとの表は無い。3/27 の会議録は出席13・欠席1（二井谷友希）、簡易採決（異議なし）
+    id: "ichikikushikino-shigikai-r8",
+    title: "令和8年度 いちき串木野市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "いちき串木野市議会",
+    url: null,
+    urls: [
+      "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/r803giketsu.pdf",
+      "https://www.city.ichikikushikino.lg.jp/gikai1/documents/r0803mokuji.pdf",
+      "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/gikaikihonjourei.pdf",
+      "https://www1.g-reiki.net/city.ichikikushikino/reiki_honbun/r412RG00000019.html",
+    ],
+    landingPage: "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/giketsukekkaitiran.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "いちき串木野市議会（定数14・団体コード462195）",
+    license: ICHIKIKUSHIKINO_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "いちき串木野市議会",
+      teisu: 14,
+      teisuText: "いちき串木野市議会議員の定数は、14人とする。",
+      teisuUrl: "https://www1.g-reiki.net/city.ichikikushikino/reiki_honbun/r412RG00000019.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "いちき串木野市議会議員名簿（令和8年11月4日現在）", "outsideRaw": "住所・電話番号つきの名簿なので raw に入れない。欄は「党派別」で会派の欄は無い（2026-12-26 目視。議決後に議員1人が減った版）"}, {"kind": "議会だより", "title": "市議会だより いちき串木野 第106号（2026年2月5日）・第107号（2026年5月7日）", "outsideRaw": "第106号は新人議員の年齢、第107号は人権擁護委員候補者の氏名があるので raw に入れない。どちらも全14頁を検索し「会派」0回（2026-12-26 目視）"}, {"kind": "議会基本条例", "title": "いちき串木野市議会基本条例（令和3年4月1日改正）", "url": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/gikaikihonjourei.pdf"}]},
+      resolution: {"url": "https://www.city.ichikikushikino.lg.jp/gikai1/shise/gikai/documents/r803giketsu.pdf", "title": "令和8年第1回いちき串木野市議会定例会 議決結果", "alsoUrls": ["https://www.city.ichikikushikino.lg.jp/gikai1/documents/r0803mokuji.pdf"], "farOk": ["decidedDate"], "decidedDateText": "○議決の日：令和8年3月27日", "billNo": "予算議案第1号", "billName": "令和8年度いちき串木野市一般会計予算", "sessionLabel": "令和８年第１回いちき串木野市議会定例会", "decidedDate": "2026-03-27", "result": "原案可決"},
+    },
+  },
+  {
+    // 西之表市議会（団体コード 462136）。会派の記載が見つからない議会（not-found）。確認した資料は、議員名簿（議席順・任期 令和7年2月19日〜・住所なし）、市議会だより第148号、議会基本条例（例規集）。第147・149・150号、会議規則、委員会条例、政務活動費の条例と規則も「会派」0回
+    // ⚠ none にしない理由: 令和元年12月13日の議会運営委員長の報告（会議録検索 dbsr.jp の Id=262）に「会派制度につきましては、本市は導入をしていないために…」があるが、前の任期の発言で、パーサの言い切りの語にも合わない。会議録に他市の会派の説明が並ぶので raw にも入れていない
+    // 議決日は議案整理簿の「議決月日」の欄「R８.３.25」。直後の議決番号「20」と数字がつながって件名の直後60字では日付として読めないので farOk。本会議第六号の会議録の名簿（Id=645「本会議第六号（三月二十五日）（水）」・出席議員14名）でも確かめた（raw の外・漢数字の日付はパーサが読まない）
+    // 賛否は入れていない — 議員ごとの表は市議会だより第148号 物理 p.12 にだけあり（目視で賛成10・反対3（和田香穂里・橋口美幸・橋口好文）・議長1（下川和博））、同じ PDF の一般質問のページ（p.5〜11）に議員の居住する校区・集落の名前がある（野田・取手・津の前例どおり raw に入れない）
+    id: "nishinoomote-shigikai-r8",
+    title: "令和8年度 西之表市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "西之表市議会",
+    url: null,
+    urls: [
+      "https://www.city.nishinoomote.lg.jp/material/files/group/46/R81Hkekka.pdf",
+      "https://www.city.nishinoomote.lg.jp/material/files/group/46/giin_gisekijun202602.pdf",
+      "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000018.html",
+      "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000017.html",
+    ],
+    landingPage: "https://www.city.nishinoomote.lg.jp/admin/soshiki/gikai/youkososhigikai/sigikai/sinnsakekkahoukoku/273.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "西之表市議会（定数14・団体コード462136）",
+    license: "西之表市ホームページにおいて提供している情報（文書や画像等の各ファイルおよびその内容）の著作権は、原則として西之表市に帰属します。このウェブサイトに掲載されている記事・写真・図表などについては、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断転載を禁じます。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "西之表市議会",
+      teisu: 14,
+      teisuText: "西之表市議会議員の定数は、14人とする",
+      teisuUrl: "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000017.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "西之表市議会議員名簿（議席順・任期 令和7年2月19日〜）", "url": "https://www.city.nishinoomote.lg.jp/material/files/group/46/giin_gisekijun202602.pdf"}, {"kind": "議会だより", "title": "西之表市議会だより 第148号（令和8年5月11日発行）", "outsideRaw": "一般質問のページ（物理p.5〜11）に議員の居住する校区・集落の名前があるので raw に入れない。全14ページを検索・目視し「会派」0回（2026-12-26）"}, {"kind": "議会基本条例", "title": "西之表市議会基本条例", "url": "https://www1.g-reiki.net/city.nishinoomote/reiki_honbun/q714RG00000018.html"}]},
+      resolution: {"url": "https://www.city.nishinoomote.lg.jp/material/files/group/46/R81Hkekka.pdf", "title": "令和8年第1回定例会 議案整理簿", "billNo": "議案第19号", "billName": "令和８年度西之表市一般会計予算", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-25", "result": "原案可決", "farOk": ["decidedDate"], "decidedDateText": "R８.３.25"},
+    },
+  },
+  {
+    // 垂水市議会（団体コード 462144）。会派の記載が見つからない議会（not-found）。確認した資料は、議員名簿（令和8年12月1日現在・年齢と住所と電話つき）、議会だより第147号・第148号、議会基本条例（例規集）。第146号と会議録（令和7年第2回・第4回、令和8年第1回）も「会派」0回
+    // ⚠ 議会だより第147号には「会派」の語が1回あるが、市民アンケートの意見「会派もなく各個人ごとになると思うが…」（物理 p.17・政務活動費についての意見）で、議会による会派の記載ではない
+    // 定数14の原文は第148号 物理 p.11「現行の議員定数14人を2人減じて、12人に改めるもの」。例規集の今の条文は次の改選（令和9年4月）からの12人なので使わない。議決時の実人数は会議録の席次から13人と読めるが、欠員を書いた原文は見つかっていない（賛否の無い議会の画面は現員を出さず定数だけ）
+    // 予算は全会一致（議会だより第147号 物理 p.2「一般会計予算（案）全会一致で可決」）で、議員ごとの表には行が無い。会議録は副市長候補の町名と年齢があるので raw に入れない
+    id: "tarumizu-shigikai-r8",
+    title: "令和8年度 垂水市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "垂水市議会",
+    url: null,
+    urls: [
+      "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/shingi/documents/r8_01_teirei_giketu.pdf",
+      "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/tayori/documents/sigikaidayori148.pdf",
+      "https://www1.g-reiki.net/city.tarumizu/reiki_honbun/q715RG00000011.html",
+    ],
+    landingPage: "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/shingi/kekka.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "垂水市議会（定数14・団体コード462144）",
+    license: "本サイトに掲載している文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として垂水市に帰属します。（一部の画像等の著作権は、原著作者が所有しています）また本サイト全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用による複製」や「引用」など著作権法上認められる場合を除き、当サイト上に掲載されている文書や画像等を、無断で、使用・複製・転載・販売・改変・印刷配布することはできません。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "垂水市議会",
+      teisu: 14,
+      teisuText: "現行の議員定数14人を2人減じて",
+      teisuUrl: "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/tayori/documents/sigikaidayori148.pdf",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "垂水市議会 議員名簿（令和8年12月1日現在）", "outsideRaw": "年齢・住所・電話番号つきの名簿なので raw に入れない。2026-12-26 に全文を検索し「会派」0回（欄は党派）"}, {"kind": "議会だより", "title": "垂水市議会だより 第147号（令和8年5月16日発行）", "outsideRaw": "「会派」の語が市民アンケートの意見の中に1回だけあり（物理p.17）、議会による会派の記載は無い（2026-12-26 全ページ目視）。語があるとパーサが照合できないので raw に入れない"}, {"kind": "議会だより", "title": "垂水市議会だより 第148号（令和8年8月16日発行）", "url": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/tayori/documents/sigikaidayori148.pdf"}, {"kind": "議会基本条例", "title": "垂水市議会基本条例", "url": "https://www1.g-reiki.net/city.tarumizu/reiki_honbun/q715RG00000011.html"}]},
+      resolution: {"url": "https://www.city.tarumizu.lg.jp/gikaigiji/shise/shigi/shingi/documents/r8_01_teirei_giketu.pdf", "title": "令和8年第1回定例会の結果報告について", "billNo": "第28号", "billName": "令和８年度垂水市一般会計予算　案", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-16", "result": "原案可決"},
+    },
+  },
+  {
+    // 阿蘇市議会（団体コード 432148）。会派の記載が見つからない議会（not-found）。確認した資料は、議員名簿のページ（職業・住所・電話つき）、議会だより「かるでら」第79号（全20ページが画像）、議会基本条例（令和3年条例第27号）、3月16日の会議録。会議規則と委員会条例も「会派」0回
+    // 審議結果の PDF に議決日が無いので、3月16日の会議録（物理 p.1 の開議の日付・p.21「議案第 21 号は各常任委員長の報告のとおり可決されました」）で照合する。採決は「異議なし」で、議員ごとの賛否の表は無い。出席18人・欠席なし
+    // 例規集（ops-jg.d1-law.com）は2件とも URL の末尾が「init?…」で同じ名前になるので、raw は houcd の番号で名前を付け直した（取得元は元の URL のまま）。ページに毎回変わる番号が入るので、取り直すとハッシュが変わる
+    id: "aso-shigikai-r8",
+    title: "令和8年度 阿蘇市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "阿蘇市議会",
+    url: null,
+    urls: [
+      "https://www.city.aso.kumamoto.jp/files/uploads/2026/03/R8_vol1_teirei_deliberation_result.pdf",
+      "https://www.city.aso.kumamoto.jp/files/uploads/2026/08/R8_vol1_teirei_question_report.pdf",
+      "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H503901010027",
+      "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H417901010074",
+    ],
+    landingPage: "https://www.city.aso.kumamoto.jp/municipal/city_council/city_council/parliament_proceedings/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "阿蘇市議会（定数18・団体コード432148）",
+    license: ASO_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "阿蘇市議会",
+      teisu: 18,
+      teisuText: "第91条第１項の規定により、18人とする",
+      teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H417901010074",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "阿蘇市議会 議員名簿（2026年12月26日確認）", "outsideRaw": "職業・住所・電話番号つきの名簿なので raw に入れない。2026-12-26 に全文を検索し「会派」0回"}, {"kind": "議会だより", "title": "阿蘇市議会だより「かるでら」第79号（2026年5月）", "outsideRaw": "全20ページが画像で文字層が無く、パーサが語を確かめられないので raw に入れない。2026-12-26 に全ページを目視し「会派」の記載なし"}, {"kind": "議会基本条例", "title": "阿蘇市議会基本条例", "url": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918D7793&houcd=H503901010027"}, {"kind": "会議録", "title": "令和8年第1回定例会 会議録（3月16日・委員長報告から採決まで）", "url": "https://www.city.aso.kumamoto.jp/files/uploads/2026/08/R8_vol1_teirei_question_report.pdf"}]},
+      resolution: {"url": "https://www.city.aso.kumamoto.jp/files/uploads/2026/03/R8_vol1_teirei_deliberation_result.pdf", "title": "令和8年第1回阿蘇市議会定例会 審議結果", "alsoUrls": ["https://www.city.aso.kumamoto.jp/files/uploads/2026/08/R8_vol1_teirei_question_report.pdf"], "billNo": "議案第21号", "billName": "令和８年度阿蘇市一般会計予算について", "sessionLabel": "令和8年第1回阿蘇市議会定例会", "decidedDate": "2026-03-16", "result": "原案可決", "farOk": ["decidedDate"], "decidedDateText": "令和 8 年 3 月 16 日 午前 10 時 00 分 開議"},
+    },
+  },
+  {
+    // 菊池市議会（団体コード 432105）。会派の記載が見つからない議会（not-found）。確認した資料は、議員名簿（令和7年9月25日現在・議決時の任期・住所と電話つき。リンクは魚拓 20251116005326 のページにある）、市議会だより Vol.85、議会基本条例（例規集）。例規集の議会の編22件と会議録（令和4〜8年）にも菊池市議会の会派の記載は無い
+    // ⚠ 定数は議決時20人。例規集の今の条文は19人（2026年5月の改選から）なので使わない。原文は令和7年第3回定例会の会議録 物理 p.217 の提案理由「議員定数を現行の20人から」（この減員案は否決）。議決時は現員18・欠員2（会議録）だが、賛否の無い議会の画面は現員を出さず定数だけ
+    // 審議結果表は提出日（2月17日）と議決日（3月19日）が並ぶので、farOk と原文「3月19日 原案可決」で議決日の側に縛る
+    // 賛否は入れていない — 議員ごとの表は市議会だより Vol.85 物理 p.2 にだけあり（目視で賛成13・反対4（大山宝治・福島英德・荒木崇之・木下雄二）・議長1（水上隆光））、同じ PDF の表紙に児童の氏名・学校・学年があるので raw に入れない（みやまの型）
+    // raw の会議録（254頁）は、住所・氏名・年齢などの語を検索して点検した。亡くなった議員の享年のほかに、個人の住所・年齢の記載は見当たらない（訴えの相手方は「記載のとおり」とだけ）
+    id: "kikuchi-shigikai-r8",
+    title: "令和8年度 菊池市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "菊池市議会",
+    url: null,
+    urls: [
+      "https://www.city.kikuchi.lg.jp/dl/3a4aa97aa8669de6f050552bd8e80486.pdf",
+      "https://www1.g-reiki.net/city.kikuchi/reiki_honbun/r190RG00000020.html",
+      "https://www.city.kikuchi.lg.jp/dl/2e89950c4c97a35ed0a83e7ca113454d.pdf",
+    ],
+    landingPage: "https://www.city.kikuchi.lg.jp/article/view/1421/2007.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "菊池市議会（定数20・団体コード432105）",
+    license: KIKUCHI_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "菊池市議会",
+      teisu: 20,
+      teisuText: "議員定数を現行の20人から",
+      teisuUrl: "https://www.city.kikuchi.lg.jp/dl/2e89950c4c97a35ed0a83e7ca113454d.pdf",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "菊池市議会 議員名簿（令和7年9月25日現在）", "outsideRaw": "議員の住所・電話番号つきの名簿なので raw に入れない。2026-12-26 に全文を検索し「会派」0回（欄は住所・電話番号・所属委員会・期数）"}, {"kind": "議会だより", "title": "菊池市議会だより Vol.85（令和8年6月1日号）", "outsideRaw": "表紙に題字を書いた児童の氏名・学校・学年があるので raw に入れない。全文を検索し「会派」0回（2026-12-26 目視）"}, {"kind": "議会基本条例", "title": "菊池市議会基本条例（平成26年条例第18号）", "url": "https://www1.g-reiki.net/city.kikuchi/reiki_honbun/r190RG00000020.html"}]},
+      resolution: {"url": "https://www.city.kikuchi.lg.jp/dl/3a4aa97aa8669de6f050552bd8e80486.pdf", "title": "令和８年定例会・臨時会付議事件一覧及び審議結果表", "billNo": "議案第26号", "billName": "令和８年度菊池市一般会計予算", "sessionLabel": "令和８年定例会・臨時会", "decidedDate": "2026-03-19", "result": "原案可決", "farOk": ["decidedDate"], "decidedDateText": "3月19日 原案可決"},
+    },
+  },
+  // ---- 第233巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
