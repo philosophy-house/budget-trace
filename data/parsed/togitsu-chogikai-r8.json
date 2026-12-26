@@ -1,0 +1,49 @@
+{
+  "docType": "council-composition",
+  "sourceId": "togitsu-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:41.479Z",
+  "fiscalYear": "R8",
+  "body": "時津町議会",
+  "seats": 16,
+  "asOf": "2026-03-23",
+  "teisu": 16,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "時津町議会 議員名簿（2026年6月25日作成の版）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "時津町議会だより 181号（2026年4月17日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "時津町議会基本条例",
+        "url": "https://www1.g-reiki.net/town.togitsu/reiki_honbun/q317RG00000684.html"
+      },
+      {
+        "kind": "その他",
+        "title": "時津町議会 正副議長・各種委員等名簿（令和7年5月9日）",
+        "url": "https://www.town.togitsu.nagasaki.jp/material/files/group/16/iinnkaimeibo20250509.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第17号",
+    "billName": "令和8年度時津町一般会計予算",
+    "sessionLabel": "令和8年第1回時津町議会定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "9687.html"
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会会議結果",
+  "resultTitle": "令和8年第1回定例会会議結果"
+}

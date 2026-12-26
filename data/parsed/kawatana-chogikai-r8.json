@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kawatana-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:43.755Z",
+  "fiscalYear": "R8",
+  "body": "川棚町議会",
+  "seats": 14,
+  "asOf": "2026-03-19",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "川棚町議会 議員名簿（令和8年9月2日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "かわたな町議会だより No.172（令和8年4月27日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "川棚町議会基本条例（条文解説）",
+        "url": "https://www.kawatana.jp/item/bbf86356625eb9d51d8e781d42cb0d53_2.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第22号",
+    "billName": "令和８年度川棚町一般会計予算",
+    "sessionLabel": "令和8年3月 川棚町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "f9ab2e9a07c31c9e59dafd42f4bad233_4.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年3月川棚町議会定例会 議決結果",
+  "resultTitle": "令和8年3月川棚町議会定例会 議決結果"
+}

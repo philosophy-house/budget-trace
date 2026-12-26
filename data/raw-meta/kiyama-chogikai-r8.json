@@ -1,0 +1,40 @@
+{
+  "sourceId": "kiyama-chogikai-r8",
+  "files": [
+    {
+      "filename": "index.html",
+      "sha256": "3b7a91a6e03a6404f0ae28858f84bfd19ae944456bfea9328c333a624b0a3426",
+      "bytes": 39590,
+      "fetchedAt": "2026-12-26T11:45:18.854Z",
+      "fetchedFrom": "https://www.town.kiyama.lg.jp/gikai/kiji0036415/index.html"
+    },
+    {
+      "filename": "3_6783_35965_up_67c5s68k.pdf",
+      "sha256": "3ece47b05c1c5423bb4bc78d2ef389dc21468e3dabac64807f11dca49cc0c35f",
+      "bytes": 350996,
+      "fetchedAt": "2026-12-26T11:45:19.530Z",
+      "fetchedFrom": "https://www.town.kiyama.lg.jp/gikai/kiji0036783/3_6783_35965_up_67c5s68k.pdf"
+    },
+    {
+      "filename": "3_4697_29029_up_k0yr7rhz.pdf",
+      "sha256": "b003c24579c8441b0583256d6eae8ad74d3fcd4bf2a116892455453ca67146e0",
+      "bytes": 363071,
+      "fetchedAt": "2026-12-26T11:45:20.144Z",
+      "fetchedFrom": "https://www.town.kiyama.lg.jp/gikai/kiji0034697/3_4697_29029_up_k0yr7rhz.pdf"
+    },
+    {
+      "filename": "H430901010023_j.html",
+      "sha256": "d4d6e67f0eb7111e3de5418ddaed5b6d7893dbbcb5cdbf7c4a537a03fc1c3d8b",
+      "bytes": 35132,
+      "fetchedAt": "2026-12-26T11:45:20.604Z",
+      "fetchedFrom": "https://www.town.kiyama.lg.jp/static/reiki/H430901010023/H430901010023_j.html"
+    },
+    {
+      "filename": "H414901010017_j.html",
+      "sha256": "7a955451f747dde5040b55a3e6fbed07ffc932eef663fa1b068d94114be2316b",
+      "bytes": 12925,
+      "fetchedAt": "2026-12-26T11:45:21.053Z",
+      "fetchedFrom": "https://www.town.kiyama.lg.jp/static/reiki/H414901010017/H414901010017_j.html"
+    }
+  ]
+}

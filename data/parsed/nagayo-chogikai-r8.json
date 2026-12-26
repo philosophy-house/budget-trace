@@ -1,0 +1,166 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nagayo-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.9.0",
+  "parsedAt": "2026-12-26T11:37:38.996Z",
+  "fiscalYear": "R8",
+  "body": "長与町議会",
+  "seats": 14,
+  "asOf": "2026-03-19",
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 14,
+      "isIndependent": true,
+      "members": [
+        "下町純子",
+        "堀真",
+        "岡田義晴",
+        "八木亮三",
+        "松林敏",
+        "西田健",
+        "浦川圭一",
+        "安部都",
+        "金子恵",
+        "山口憲一郎",
+        "堤理志",
+        "竹中悟",
+        "西岡克之",
+        "安藤克彦"
+      ],
+      "locator": {
+        "file": "3_6134_35936_up_n04gi2rk.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "長与町議会 議員名簿（令和7年12月23日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "長与町議会だより 197号（令和8年4月発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "長与町議会基本条例",
+        "url": "https://webtown.nagayo.jp/reiki/reiki_honbun/q316RG00000678.html"
+      },
+      {
+        "kind": "その他",
+        "title": "長与町議会の構成（委員会名簿・2026年2月13日更新）",
+        "url": "https://webtown.nagayo.jp/gikai/kiji003912/index.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "２３",
+    "billName": "令和８年度長与町一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "3_6133_35875_up_hw442zw0.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会の賛否表",
+  "resultTitle": "令和8年第1回定例会 議案審議の結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年第1回定例会の賛否表",
+    "sourceFile": "3_6134_35936_up_n04gi2rk.pdf",
+    "columns": [
+      {
+        "label": "下町純子",
+        "faction": "無会派",
+        "member": "下町純子",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀真",
+        "faction": "無会派",
+        "member": "堀真",
+        "stance": "賛成"
+      },
+      {
+        "label": "岡田義晴",
+        "faction": "無会派",
+        "member": "岡田義晴",
+        "stance": "賛成"
+      },
+      {
+        "label": "八木亮三",
+        "faction": "無会派",
+        "member": "八木亮三",
+        "stance": "賛成"
+      },
+      {
+        "label": "松林敏",
+        "faction": "無会派",
+        "member": "松林敏",
+        "stance": "賛成"
+      },
+      {
+        "label": "西田健",
+        "faction": "無会派",
+        "member": "西田健",
+        "stance": "賛成"
+      },
+      {
+        "label": "浦川圭一",
+        "faction": "無会派",
+        "member": "浦川圭一",
+        "stance": "賛成"
+      },
+      {
+        "label": "安部都",
+        "faction": "無会派",
+        "member": "安部都",
+        "stance": "賛成"
+      },
+      {
+        "label": "金子恵",
+        "faction": "無会派",
+        "member": "金子恵",
+        "stance": "賛成"
+      },
+      {
+        "label": "山口憲一郎",
+        "faction": "無会派",
+        "member": "山口憲一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "堤理志",
+        "faction": "無会派",
+        "member": "堤理志",
+        "stance": "反対"
+      },
+      {
+        "label": "竹中悟",
+        "faction": "無会派",
+        "member": "竹中悟",
+        "stance": "賛成"
+      },
+      {
+        "label": "西岡克之",
+        "faction": "無会派",
+        "member": "西岡克之",
+        "stance": "賛成"
+      },
+      {
+        "label": "安藤克彦",
+        "faction": "無会派",
+        "member": "安藤克彦",
+        "stance": "議長"
+      }
+    ]
+  }
+}
