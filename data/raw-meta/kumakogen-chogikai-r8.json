@@ -1,0 +1,33 @@
+{
+  "sourceId": "kumakogen-chogikai-r8",
+  "files": [
+    {
+      "filename": "25958_49363_misc.pdf",
+      "sha256": "e2e251a851a027b15e6b594e060bf1dead977c75665069e1abb63b040a0f10da",
+      "bytes": 241268,
+      "fetchedAt": "2026-12-28T13:31:30.355Z",
+      "fetchedFrom": "https://www.kumakogen.jp/uploaded/life/25958_49363_misc.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "cb3903cb2d7da8a22cf03c766a0c1cb69163a0758b9ba05c680c43fd0fe406ad",
+      "bytes": 19250,
+      "fetchedAt": "2026-12-28T13:31:31.180Z",
+      "fetchedFrom": "https://www1.g-reiki.net/kumakogen/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "r032RG00000691.html",
+      "sha256": "9031661e251d110d3739a77dcef4da2e6ee6ceee351b11a6222cbb293bf29f19",
+      "bytes": 8761,
+      "fetchedAt": "2026-12-28T13:31:31.622Z",
+      "fetchedFrom": "https://www1.g-reiki.net/kumakogen/reiki_honbun/r032RG00000691.html"
+    },
+    {
+      "filename": "1253.html",
+      "sha256": "108efccbb2eb447a1765bcc137abf9ee626a03506380f59e2245e747a308ab45",
+      "bytes": 26872,
+      "fetchedAt": "2026-12-28T13:31:32.398Z",
+      "fetchedFrom": "https://www.kumakogen.jp/site/gikai/1253.html"
+    }
+  ]
+}

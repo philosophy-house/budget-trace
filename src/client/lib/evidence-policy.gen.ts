@@ -69642,5 +69642,59 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.hasami.lg.jp/kiji003859/index.html",
     "license": "©2025 Hasami Town",
     "target": "page"
+  },
+  "/sources/mori-shizuoka-chogikai-r8/R080325sungi.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080325sungi.pdf",
+    "license": "2019 © Morimachi.",
+    "target": "file"
+  },
+  "/sources/mori-shizuoka-chogikai-r8/bunya_00200000010000.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html",
+    "license": "2019 © Morimachi.",
+    "target": "page"
+  },
+  "/sources/mori-shizuoka-chogikai-r8/H414901010023_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/mori/d1w_reiki/H414901010023/H414901010023_j.html",
+    "license": "2019 © Morimachi.",
+    "target": "page"
+  },
+  "/sources/mori-shizuoka-chogikai-r8/1600.html": {
+    "mode": "origin",
+    "href": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html",
+    "license": "2019 © Morimachi.",
+    "target": "page"
+  },
+  "/sources/mori-shizuoka-chogikai-r8/6501.html": {
+    "mode": "origin",
+    "href": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html",
+    "license": "2019 © Morimachi.",
+    "target": "page"
+  },
+  "/sources/tobe-chogikai-r8/226.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/4/5260.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/tobe-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/4/5260.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/tobe-chogikai-r8/r061RG00000557.html": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/4/5260.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
+  },
+  "/sources/tobe-chogikai-r8/2282.html": {
+    "mode": "origin",
+    "href": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/4/5260.html",
+    "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
+    "target": "page"
   }
 };

@@ -91237,6 +91237,93 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第240巡ここまで ----
+  // ---- 議会基本条例の無い議会（council-transcribed 0.10.0・2026-12-28・docs §6-53） ----
+  {
+    // 森町議会（静岡県・団体コード 224618）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。政務活動費は議員個人に交付（条例・公開ページとも「会派」0回。議員ごとの収支報告 PDF の中身は見ていない）。町議会のページ17件も0回
+    // 賛否（賛成10・反対1・議長1）は議会だより第107号 p.11 にだけあり、町民の氏名があるので入れない
+    id: "mori-shizuoka-chogikai-r8",
+    title: "令和8年度 森町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "森町議会",
+    url: null,
+    urls: [
+      "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080325sungi.pdf",
+      "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html",
+      "https://en3-jg.d1-law.com/mori/d1w_reiki/H414901010023/H414901010023_j.html",
+      "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html",
+      "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html",
+    ],
+    landingPage: "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/gikaijimukyoku/giji_shomugakari/1/2/3/6001.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "森町議会（定数12・団体コード224618）",
+    license: MORI_SHIZUOKA_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "森町議会",
+      teisu: 12,
+      teisuText: "第91条第１項の規定により12人とする",
+      teisuUrl: "https://en3-jg.d1-law.com/mori/d1w_reiki/H414901010023/H414901010023_j.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "森町議会 議会の構成（2026年4月1日更新）", "url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"}, {"kind": "議会だより", "title": "もりまち議会だより 第107号（令和8年5月号）", "outsideRaw": "町民の氏名と議長の生年月日があるので raw に入れない。2026-12-28 に全16ページを文字の検索と文字認識で見て「会派」0回"}, {"kind": "例規集", "title": "森町例規集 議会の章の目次", "url": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html", "reviewed": "議会の章の15件（定数・委員会条例・会議規則・政務活動費の交付に関する条例と規則など）の本文をすべて開いて「会派」0回（2026-12-28）"}, {"kind": "政務活動費", "title": "森町議会 政務活動費について（2025年11月14日更新）", "url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html"}]},
+      resolution: {"url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080325sungi.pdf", "title": "令和8年3月定例会審議結果", "billNo": "議案第26号", "billName": "令和８年度森町一般会計予算", "sessionLabel": "令和8年3月定例会", "decidedDate": "2026-03-25", "result": "原案可決"},
+    },
+  },
+  {
+    // 久万高原町議会（愛媛県・団体コード 383864）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。名簿は議決後の版（欠員1）で、議決日は11人在職（§6-51）
+    // 採決は異議なしで、議員ごとの賛否は無い
+    id: "kumakogen-chogikai-r8",
+    title: "令和8年度 久万高原町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "久万高原町議会",
+    url: null,
+    urls: [
+      "https://www.kumakogen.jp/uploaded/life/25958_49363_misc.pdf",
+      "https://www1.g-reiki.net/kumakogen/reiki_taikei/r_taikei_02.html",
+      "https://www1.g-reiki.net/kumakogen/reiki_honbun/r032RG00000691.html",
+      "https://www.kumakogen.jp/site/gikai/1253.html",
+    ],
+    landingPage: "https://www.kumakogen.jp/site/gikai/25958.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "久万高原町議会（定数11・団体コード383864）",
+    license: KUMAKOGEN_LICENSE_PDL,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "久万高原町議会",
+      teisu: 11,
+      teisuText: "久万高原町議会議員の定数は、11人とする",
+      teisuUrl: "https://www1.g-reiki.net/kumakogen/reiki_honbun/r032RG00000691.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "久万高原町議会 議員紹介（2026年12月2日更新）", "url": "https://www.kumakogen.jp/site/gikai/1253.html"}, {"kind": "議会だより", "title": "久万高原町議会だより 第49号（2026年5月）", "outsideRaw": "町民の氏名や写真が載る号なので raw に入れない。2026-12-28 に全32ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "久万高原町例規集 議会の編の目次（令和8年10月5日現在）", "url": "https://www1.g-reiki.net/kumakogen/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の17件（定数・委員会条例・会議規則・議会報告会実施要綱など）の本文をすべて開いて「会派」0回（2026-12-28）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-28 に例規集の体系目次81ページの全題名と、町議会のページ221件を検索し「政務活動費」「政務調査費」「会派」0件"}]},
+      resolution: {"url": "https://www.kumakogen.jp/uploaded/life/25958_49363_misc.pdf", "title": "令和8年第2回久万高原町議会定例会 議決結果", "billNo": "議案第28号", "billName": "令和８年度久万高原町一般会計予算", "sessionLabel": "令和8年第2回久万高原町議会定例会", "decidedDate": "2026-03-13", "result": "原案のとおり可決"},
+    },
+  },
+  {
+    // 砥部町議会（愛媛県・団体コード 384020）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。⚠ だより別号（group/17 の 237.pdf・242.pdf）の「会派制をとっていない」は視察先の宇多津町議会のこと
+    // 採決は議案18〜24号を一括で全員起立（会議録 225.pdf）。議員ごとの表は無い
+    id: "tobe-chogikai-r8",
+    title: "令和8年度 砥部町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "砥部町議会",
+    url: null,
+    urls: [
+      "https://www.town.tobe.ehime.jp/material/files/group/17/226.pdf",
+      "https://www.town.tobe.ehime.jp/section/reiki/reiki_taikei/r_taikei_02.html",
+      "https://www.town.tobe.ehime.jp/section/reiki/reiki_honbun/r061RG00000557.html",
+      "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/3/2282.html",
+    ],
+    landingPage: "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/4/5260.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "砥部町議会（定数15・団体コード384020）",
+    license: TOBE_LICENSE,
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "砥部町議会",
+      teisu: 15,
+      teisuText: "砥部町の議会議員の定数は15人とする",
+      teisuUrl: "https://www.town.tobe.ehime.jp/section/reiki/reiki_honbun/r061RG00000557.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "砥部町議会 議員紹介（令和8年2月6日現在）", "url": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/3/2282.html"}, {"kind": "議会だより", "title": "とべ議会だより 第85号（令和8年5月1日）", "outsideRaw": "町民の氏名や写真が載る号なので raw に入れない。2026-12-28 に全16ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "砥部町例規集 議会の編の目次（令和8年9月30日現在）", "url": "https://www.town.tobe.ehime.jp/section/reiki/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の18件（定数・委員会条例・会議規則・議員政治倫理条例など）の本文をすべて開いて「会派」0回（2026-12-28）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-28 に例規集の体系目次81ページの全題名と、町議会のページ51件を検索し「政務活動費」「政務調査費」「会派」0件"}]},
+      resolution: {"url": "https://www.town.tobe.ehime.jp/material/files/group/17/226.pdf", "title": "令和8年第1回定例会 会議結果", "billNo": "議案第18号", "billName": "令和８年度砥部町一般会計予算", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-13", "result": "可決"},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

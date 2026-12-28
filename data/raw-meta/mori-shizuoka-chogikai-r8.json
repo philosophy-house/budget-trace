@@ -1,0 +1,40 @@
+{
+  "sourceId": "mori-shizuoka-chogikai-r8",
+  "files": [
+    {
+      "filename": "R080325sungi.pdf",
+      "sha256": "0beaba147524e36b4848e9d2dc4e53b2e14ca47cf2bfb1a652a03ea3bde31d95",
+      "bytes": 111693,
+      "fetchedAt": "2026-12-28T13:31:26.873Z",
+      "fetchedFrom": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080325sungi.pdf"
+    },
+    {
+      "filename": "bunya_00200000010000.html",
+      "sha256": "9aea170a332213ddd80252a7424d8b4f0851ad4f6e5d8c9f5f6a5a89abeecc6f",
+      "bytes": 6209,
+      "fetchedAt": "2026-12-28T13:31:27.570Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html"
+    },
+    {
+      "filename": "H414901010023_j.html",
+      "sha256": "d88e309031dbf184bc35524d58fd3cbf097b7ab4456a79263362296d84800301",
+      "bytes": 11063,
+      "fetchedAt": "2026-12-28T13:31:28.034Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/mori/d1w_reiki/H414901010023/H414901010023_j.html"
+    },
+    {
+      "filename": "1600.html",
+      "sha256": "d92d47b1b8d225da381234347f8958fe5ee1c5f0999463b11708c5e92e85a6b8",
+      "bytes": 46867,
+      "fetchedAt": "2026-12-28T13:31:28.505Z",
+      "fetchedFrom": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+    },
+    {
+      "filename": "6501.html",
+      "sha256": "21ecf37f51038dc747257bc173e8839bcc5b88ac64e47ed4eb745a9f2b44e85a",
+      "bytes": 65468,
+      "fetchedAt": "2026-12-28T13:31:29.055Z",
+      "fetchedFrom": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html"
+    }
+  ]
+}
