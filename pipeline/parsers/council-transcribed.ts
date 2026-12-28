@@ -1943,9 +1943,12 @@ export function parseCouncilTranscribed(
           const tocs = readDoc(fileFor(c.url)).views;
           // 題名は「議会基本条例」のほか「議会運営基本条例」などもある。目次に「基本条例」があれば止めて人が確かめる（#630 のレビュー）
           if (tocs.some((v) => v.text.includes("基本条例")) && noOrdinance) missing.push(`${c.url}: 例規集の目次に「基本条例」があります — 議会基本条例を確認してください`);
-          // 議会の編の**目次**であること。1語だけを見ると、定数条例の本文や議員名簿のページでも通った（#630 のレビュー）
-          const TITLES = ["定数", "定例会", "委員会条例", "会議規則", "傍聴規則"];
-          if (!tocs.some((v) => TITLES.filter((t) => v.text.includes(t)).length >= 3)) missing.push(`${c.url}: 議会の編の目次に見えません（${TITLES.join("・")}のうち3つ以上が要る）`);
+          // 議会の編の**目次**であること。語だけを見ると、定数条例・委員会条例の本文や議員名簿のページでも通った（#630 のレビュー1・2巡目）ので、
+          // 「議会」が直前に付く例規の題名の種類を数える（手元の目次23件はどれも3種類以上、例規の本文は多くて2種類）
+          const TITLE = /議会(?:の)?(会議規則|委員会条例|傍聴(?:人)?(?:取締)?規[則程]|事務局[^◆]{0,6}条例)/g;
+          const kindOf = (t: string) => t.replace(/^(傍聴|事務局).*/, "$1");
+          if (!tocs.some((v) => new Set([...v.text.matchAll(TITLE)].map((m) => kindOf(m[1]!))).size >= 3))
+            missing.push(`${c.url}: 議会の編の目次に見えません（議会の会議規則・委員会条例・傍聴規則・事務局の条例のうち3種類以上の題名が要る）`);
           // 政務活動費の条例が目次にあるのに「見つかっていない」とは書けない（#630 のレビュー）
           if (nf.checked.some((o) => o.absent) && tocs.some((v) => /政務(活動|調査)費/.test(v.text))) missing.push(`${c.url}: 例規集の目次に政務活動費の例規があります — absent ではありません`);
         }
