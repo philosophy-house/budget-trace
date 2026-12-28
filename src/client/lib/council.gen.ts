@@ -53,7 +53,7 @@ export interface Council {
    */
   noFactions?:
     | { status: "none"; asOfLabel: string; allIndependent: boolean; source: CouncilEvidence }
-    | { status: "not-found"; checked: { kind: string; title: string; source: CouncilEvidence | null }[] };
+    | { status: "not-found"; checked: { kind: string; title: string; source: CouncilEvidence | null; absent?: true }[] };
   /** noFactions のとき: 賛否表から議員の数が分かっているか（false なら seats は定数で、現員ではない） */
   membersKnown?: boolean;
   roster: CouncilEvidence | null;
@@ -36956,6 +36956,77 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "224618": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "森町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-25",
+      "asOfLabel": "2026年3月25日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第26号",
+        "billName": "令和８年度森町一般会計予算",
+        "sessionLabel": "令和8年3月定例会",
+        "decidedDate": "2026-03-25",
+        "decidedDateLabel": "令和8年3月25日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 森町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "森町議会 議会の構成（2026年4月1日更新）",
+            "source": {
+              "title": "森町議会 議会の構成（2026年4月1日更新）",
+              "localUrl": "/sources/mori-shizuoka-chogikai-r8/1600.html",
+              "originUrl": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html",
+              "archiveUrl": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "もりまち議会だより 第107号（令和8年5月号）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "森町例規集 議会の章の目次（令和8年7月31日現在）",
+            "source": {
+              "title": "森町例規集 議会の章の目次（令和8年7月31日現在）",
+              "localUrl": "/sources/mori-shizuoka-chogikai-r8/bunya_00200000010000.html",
+              "originUrl": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "森町議会 政務活動費について（2025年11月14日更新）",
+            "source": {
+              "title": "森町議会 政務活動費について（2025年11月14日更新）",
+              "localUrl": "/sources/mori-shizuoka-chogikai-r8/6501.html",
+              "originUrl": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html",
+              "archiveUrl": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年3月定例会審議結果",
+        "localUrl": "/sources/mori-shizuoka-chogikai-r8/R080325sungi.pdf",
+        "originUrl": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080325sungi.pdf",
+        "archiveUrl": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080325sungi.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "231002": [
     {
       "fy": "R8",
@@ -65256,6 +65327,140 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/shikokuchuo-shigikai-r8/32449.pdf",
         "originUrl": "https://www.city.shikokuchuo.ehime.jp/uploaded/attachment/32449.pdf",
         "archiveUrl": "https://web.archive.org/web/20261031084003/https://www.city.shikokuchuo.ehime.jp/uploaded/attachment/32449.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "383864": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "久万高原町議会",
+      "seats": 11,
+      "teisu": 11,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第28号",
+        "billName": "令和８年度久万高原町一般会計予算",
+        "sessionLabel": "令和8年第2回久万高原町議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 久万高原町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "久万高原町議会 議員紹介（2026年12月2日更新）",
+            "source": {
+              "title": "久万高原町議会 議員紹介（2026年12月2日更新）",
+              "localUrl": "/sources/kumakogen-chogikai-r8/1253.html",
+              "originUrl": "https://www.kumakogen.jp/site/gikai/1253.html",
+              "archiveUrl": "https://www.kumakogen.jp/site/gikai/1253.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "久万高原町議会だより 第49号（2026年5月）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "久万高原町例規集 議会の編の目次（令和8年10月5日現在）",
+            "source": {
+              "title": "久万高原町例規集 議会の編の目次（令和8年10月5日現在）",
+              "localUrl": "/sources/kumakogen-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/kumakogen/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/kumakogen/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第2回久万高原町議会定例会 議決結果",
+        "localUrl": "/sources/kumakogen-chogikai-r8/25958_49363_misc.pdf",
+        "originUrl": "https://www.kumakogen.jp/uploaded/life/25958_49363_misc.pdf",
+        "archiveUrl": "https://www.kumakogen.jp/uploaded/life/25958_49363_misc.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "384020": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "砥部町議会",
+      "seats": 15,
+      "teisu": 15,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第18号",
+        "billName": "令和８年度砥部町一般会計予算",
+        "sessionLabel": "令和8年第1回定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 砥部町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "砥部町議会 議員紹介（令和8年2月6日現在）",
+            "source": {
+              "title": "砥部町議会 議員紹介（令和8年2月6日現在）",
+              "localUrl": "/sources/tobe-chogikai-r8/2282.html",
+              "originUrl": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/3/2282.html",
+              "archiveUrl": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/3/2282.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "とべ議会だより 第85号（令和8年5月1日）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "砥部町例規集 議会の編の目次（令和8年9月30日現在）",
+            "source": {
+              "title": "砥部町例規集 議会の編の目次（令和8年9月30日現在）",
+              "localUrl": "/sources/tobe-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www.town.tobe.ehime.jp/section/reiki/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www.town.tobe.ehime.jp/section/reiki/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会 会議結果",
+        "localUrl": "/sources/tobe-chogikai-r8/226.pdf",
+        "originUrl": "https://www.town.tobe.ehime.jp/material/files/group/17/226.pdf",
+        "archiveUrl": "https://www.town.tobe.ehime.jp/material/files/group/17/226.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null

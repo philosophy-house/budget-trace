@@ -1,0 +1,33 @@
+{
+  "sourceId": "tobe-chogikai-r8",
+  "files": [
+    {
+      "filename": "226.pdf",
+      "sha256": "6ae1079d50ba3bc5b6e40506754105fb322947c8bac119148c6b20bc31ac665b",
+      "bytes": 144403,
+      "fetchedAt": "2026-12-28T13:31:33.604Z",
+      "fetchedFrom": "https://www.town.tobe.ehime.jp/material/files/group/17/226.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "b68ecbcc49fc69997d2e578f6913f29e33f87c6c81538b71594933ebe92611f1",
+      "bytes": 19557,
+      "fetchedAt": "2026-12-28T13:31:34.366Z",
+      "fetchedFrom": "https://www.town.tobe.ehime.jp/section/reiki/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "r061RG00000557.html",
+      "sha256": "7a6f6d374b86bb915669f1d3d3bd43a5970239a830db93eb26c72b79fb846ae8",
+      "bytes": 5926,
+      "fetchedAt": "2026-12-28T13:31:34.886Z",
+      "fetchedFrom": "https://www.town.tobe.ehime.jp/section/reiki/reiki_honbun/r061RG00000557.html"
+    },
+    {
+      "filename": "2282.html",
+      "sha256": "58b569495b7a273d06ab4cf2a3c018af8e7d168699a795aaf0f0605e75f68af9",
+      "bytes": 75385,
+      "fetchedAt": "2026-12-28T13:31:35.395Z",
+      "fetchedFrom": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/3/2282.html"
+    }
+  ]
+}

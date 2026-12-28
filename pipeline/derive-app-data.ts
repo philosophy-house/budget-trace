@@ -1102,7 +1102,7 @@ function buildCouncilVotes(
             noFactions:
               doc.noFactions.status === "none"
                 ? { status: "none", asOfLabel: jpDate(doc.noFactions.asOf), allIndependent: doc.noFactions.allIndependent, source: ev(doc.noFactions.url, doc.noFactions.title) }
-                : { status: "not-found", checked: doc.noFactions.checked.map((c) => ({ kind: c.kind, title: c.title, source: c.url ? ev(c.url, c.title) : null })) },
+                : { status: "not-found", checked: doc.noFactions.checked.map((c) => ({ kind: c.kind, title: c.title, source: c.url ? ev(c.url, c.title) : null, ...(c.absent ? { absent: true as const } : {}) })) },
           }
         : {}),
       roster: doc.noFactions ? null : ev(opt.roster.url, doc.rosterTitle ?? "会派別議員名簿"),
@@ -1188,7 +1188,7 @@ export interface Council {
    */
   noFactions?:
     | { status: "none"; asOfLabel: string; allIndependent: boolean; source: CouncilEvidence }
-    | { status: "not-found"; checked: { kind: string; title: string; source: CouncilEvidence | null }[] };
+    | { status: "not-found"; checked: { kind: string; title: string; source: CouncilEvidence | null; absent?: true }[] };
   /** noFactions のとき: 賛否表から議員の数が分かっているか（false なら seats は定数で、現員ではない） */
   membersKnown?: boolean;
   roster: CouncilEvidence | null;
