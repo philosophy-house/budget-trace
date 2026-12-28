@@ -24,7 +24,7 @@ import { z } from "zod";
 import { readRawMeta } from "../lib/store";
 import type { CouncilCompositionDoc, CouncilFactionFact, SourceEntry } from "../types";
 
-export const PARSER_VERSION = "0.9.0";
+export const PARSER_VERSION = "0.10.0";
 
 /** 名前の字が原典に無くても書ける、会派に属さない議員の呼び名（`nameAbsentReason`） */
 const INDEPENDENT_NAMES = ["無所属", "無所属議員", "無会派", "会派に属さない議員", "会派に所属しない議員", "会派に所属していない議員", "会派を構成しない議員"];
@@ -217,7 +217,10 @@ const votesSchema = z.object({
  * - none: **会派が無いことを原文で確かめた**議会。text は「会派はございません」「当市議会には会派がないため」のような原文か、
  *   名簿の全員に「無会派」とあること（everyMember）。画面は「この議会に会派はありません」と書く
  * - not-found: 「会派が無い」と書いた原文は無いが、確認した資料に「会派」の語が1つも出ない議会。画面は断定せず、
- *   「会派の記載は、確認した資料（…）に見つかっていません」と資料の名前を書く。名簿・議会だより・議会基本条例の3種を必ず確認する
+ *   「会派の記載は、確認した資料（…）に見つかっていません」と資料の名前を書く。名簿・議会だより・議会基本条例の3種を必ず確認する。
+ *   議会基本条例の無い議会（0.10.0・2026-12-28 に載せると決めた）は、代わりに**例規集の議会の編の目次**（基本条例が無く、会派の定めも
+ *   無いこと）と**政務活動費**（ページ・条例・収支報告。制度も公開ページも無ければ absent）の2種を確認する。名簿・だより・会議録が0件でも、
+ *   政務活動費のページにだけ会派が載る議会がある（上市町・docs §6-48）
  * ⚠ 会派があるのに所属議員を確かめられない議会（鹿島・行方の型）には**使わない**（会派が無いように見える）
  */
 const noFactionsSchema = z.discriminatedUnion("status", [
@@ -240,17 +243,30 @@ const noFactionsSchema = z.discriminatedUnion("status", [
     checked: z
       .array(
         z.object({
-          kind: z.enum(["議員名簿", "議会だより", "議会基本条例", "会議録", "その他"]),
+          kind: z.enum(["議員名簿", "議会だより", "議会基本条例", "例規集", "政務活動費", "会議録", "その他"]),
           title: z.string().min(1),
+          /**
+           * 政務活動費だけ: 条例も公開ページも見つからないとき true（outsideRaw に、どこを探したかを書く）。
+           * 画面では確認した資料に数えず、「政務活動費の条例や公開ページも見つかっていません」と書く
+           */
+          absent: z.literal(true).optional(),
+          /** 例規集では必須: 議会の編のうち本文まで開いて「会派」が無いことを見た例規と、開けなかった例規（人の記録・画面には出さない） */
+          reviewed: z.string().min(15).optional(),
           /** raw にある資料。本文に「会派」の語が無いことをパーサが確かめる */
           url: z.string().url().optional(),
           /** raw に入れられない資料（住所つきの名簿など）を目視で確かめたときの理由。パーサは確かめられない */
           outsideRaw: z.string().min(15).optional(),
-        }).refine((c) => (c.url != null) !== (c.outsideRaw != null), { message: "url か outsideRaw のどちらか一方が要ります" }),
+        }).refine((c) => (c.url != null) !== (c.outsideRaw != null), { message: "url か outsideRaw のどちらか一方が要ります" })
+          .refine((c) => !c.absent || (c.kind === "政務活動費" && c.outsideRaw != null), { message: "absent は政務活動費でだけ、outsideRaw（探した場所）と一緒に書きます" })
+          .refine((c) => (c.kind === "例規集") === (c.reviewed != null), { message: "例規集には reviewed（本文まで見た例規）が要ります。ほかの資料には書きません" }),
       )
-      .refine((cs) => ["議員名簿", "議会だより", "議会基本条例"].every((k) => cs.some((c) => c.kind === k)), {
-        message: "議員名簿・議会だより・議会基本条例の3種を確かめること（そろわない議会は収録しない）",
-      }),
+      .refine(
+        (cs) => {
+          const has = (k: string) => cs.some((c) => c.kind === k);
+          return has("議員名簿") && has("議会だより") && (has("議会基本条例") || (has("例規集") && has("政務活動費")));
+        },
+        { message: "議員名簿・議会だより・議会基本条例の3種を確かめること。議会基本条例の無い議会は、代わりに例規集と政務活動費の2種（そろわない議会は収録しない）" },
+      ),
   }),
 ]);
 
@@ -1918,8 +1934,17 @@ export function parseCouncilTranscribed(
         missing.push(`原文「${nf.text}」は会派が無いことを言い切っていません（「会派はございません」「会派がない」などで終わり、原典で直後が句読点か「ため」「ので」であること）`);
       }
     } else {
+      const noOrdinance = !nf.checked.some((c) => c.kind === "議会基本条例");
+      // 「議会基本条例が無い」ことの原典は、raw にある例規集の目次。目視だけでは受けない
+      if (noOrdinance && !nf.checked.some((c) => c.kind === "例規集" && c.url)) missing.push(`議会基本条例の無い議会は、例規集の議会の編の目次を raw に入れます（基本条例が無いことを照合する）`);
       for (const c of nf.checked) {
         if (!c.url) continue;
+        if (c.kind === "例規集") {
+          const tocs = readDoc(fileFor(c.url)).views;
+          if (tocs.some((v) => /議会(の)?基本(に関する)?条例/.test(v.text)) && noOrdinance) missing.push(`${c.url}: 例規集の目次に議会基本条例があります — 議会基本条例を確認してください`);
+          // 議会の編の目次であること（予算や財務の編を取り違えると、基本条例が無いのは当たり前になる）
+          if (!tocs.some((v) => v.text.includes("議会") && /(定数|定例会|会議規則|委員会条例)/.test(v.text))) missing.push(`${c.url}: 議会の編の目次に見えません（議員定数・定例会・会議規則・委員会条例のどれも無い）`);
+        }
         const views = readDoc(fileFor(c.url)).views;
         if (views.some((v) => v.text.includes("会派"))) missing.push(`${c.url}: 「会派」の語があります — not-found ではありません（会派があるなら収録しない）`);
         // 文字が画像・輪郭になっている資料は「語が無い」ことを確かめられない
@@ -2438,7 +2463,7 @@ export function parseCouncilTranscribed(
           noFactions:
             opt.noFactions.status === "none"
               ? { status: "none" as const, title: opt.noFactions.title, url: opt.noFactions.url, asOf: opt.noFactions.asOf, allIndependent: opt.noFactions.everyMember === true }
-              : { status: "not-found" as const, checked: opt.noFactions.checked.map((c) => ({ kind: c.kind, title: c.title, ...(c.url ? { url: c.url } : {}) })) },
+              : { status: "not-found" as const, checked: opt.noFactions.checked.map((c) => ({ kind: c.kind, title: c.title, ...(c.url ? { url: c.url } : {}), ...(c.absent ? { absent: true as const } : {}) })) },
         }
       : {}),
     ...(departuresOut.length ? { departures: departuresOut } : {}),
