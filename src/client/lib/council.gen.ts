@@ -36996,9 +36996,9 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           },
           {
             "kind": "例規集",
-            "title": "森町例規集 議会の章の目次",
+            "title": "森町例規集 議会の章の目次（令和8年7月31日現在）",
             "source": {
-              "title": "森町例規集 議会の章の目次",
+              "title": "森町例規集 議会の章の目次（令和8年7月31日現在）",
               "localUrl": "/sources/mori-shizuoka-chogikai-r8/bunya_00200000010000.html",
               "originUrl": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html",
               "archiveUrl": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html"

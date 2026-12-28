@@ -91239,7 +91239,7 @@ export const SOURCES: SourceEntry[] = [
   // ---- 第240巡ここまで ----
   // ---- 議会基本条例の無い議会（council-transcribed 0.10.0・2026-12-28・docs §6-53） ----
   {
-    // 森町議会（静岡県・団体コード 224618）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。政務活動費は議員個人に交付（条例・公開ページとも「会派」0回。議員ごとの収支報告 PDF の中身は見ていない）。町議会のページ17件も0回
+    // 森町議会（静岡県・団体コード 224618）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。政務活動費は議員個人に交付（条例・公開ページとも「会派」0回。収支報告 PDF 60件も文字認識で0回）。会派に触れた会議録の発言が1件ある（平成30年6月・「会派制はとっていないにしても」。docs §6-53）
     // 賛否（賛成10・反対1・議長1）は議会だより第107号 p.11 にだけあり、町民の氏名があるので入れない
     id: "mori-shizuoka-chogikai-r8",
     title: "令和8年度 森町議会の構成（会派の記載なし）と当初予算の議決",
@@ -91263,7 +91263,7 @@ export const SOURCES: SourceEntry[] = [
       teisu: 12,
       teisuText: "第91条第１項の規定により12人とする",
       teisuUrl: "https://en3-jg.d1-law.com/mori/d1w_reiki/H414901010023/H414901010023_j.html",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "森町議会 議会の構成（2026年4月1日更新）", "url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"}, {"kind": "議会だより", "title": "もりまち議会だより 第107号（令和8年5月号）", "outsideRaw": "町民の氏名と議長の生年月日があるので raw に入れない。2026-12-28 に全16ページを文字の検索と文字認識で見て「会派」0回"}, {"kind": "例規集", "title": "森町例規集 議会の章の目次", "url": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html", "reviewed": "議会の章の15件（定数・委員会条例・会議規則・政務活動費の交付に関する条例と規則など）の本文をすべて開いて「会派」0回（2026-12-28）"}, {"kind": "政務活動費", "title": "森町議会 政務活動費について（2025年11月14日更新）", "url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "森町議会 議会の構成（2026年4月1日更新）", "url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"}, {"kind": "議会だより", "title": "もりまち議会だより 第107号（令和8年5月号）", "outsideRaw": "町民の氏名と議長の生年月日があるので raw に入れない。2026-12-28 に全16ページを文字の検索と文字認識で見て「会派」0回"}, {"kind": "例規集", "title": "森町例規集 議会の章の目次（令和8年7月31日現在）", "url": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html", "reviewed": "議会の章の15件（定数・委員会条例・会議規則・政務活動費の交付に関する条例と規則など）の本文をすべて開いて「会派」0回（2026-12-28）"}, {"kind": "政務活動費", "title": "森町議会 政務活動費について（2025年11月14日更新）", "url": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html"}]},
       resolution: {"url": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080325sungi.pdf", "title": "令和8年3月定例会審議結果", "billNo": "議案第26号", "billName": "令和８年度森町一般会計予算", "sessionLabel": "令和8年3月定例会", "decidedDate": "2026-03-25", "result": "原案可決"},
     },
   },
