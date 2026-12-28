@@ -36986,7 +36986,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "森町議会 議会の構成（2026年4月1日更新）",
               "localUrl": "/sources/mori-shizuoka-chogikai-r8/1600.html",
               "originUrl": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html",
-              "archiveUrl": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
+              "archiveUrl": "https://web.archive.org/web/20261228141138/https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/giimmeibo/1600.html"
             }
           },
           {
@@ -37001,7 +37001,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "森町例規集 議会の章の目次（令和8年7月31日現在）",
               "localUrl": "/sources/mori-shizuoka-chogikai-r8/bunya_00200000010000.html",
               "originUrl": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html",
-              "archiveUrl": "https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html"
+              "archiveUrl": "https://web.archive.org/web/20261228141117/https://en3-jg.d1-law.com/mori/d1w_reiki/bunya_00200000010000.html"
             }
           },
           {
@@ -37011,7 +37011,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "森町議会 政務活動費について（2025年11月14日更新）",
               "localUrl": "/sources/mori-shizuoka-chogikai-r8/6501.html",
               "originUrl": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html",
-              "archiveUrl": "https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html"
+              "archiveUrl": "https://web.archive.org/web/20261228140430/https://www.town.morimachi.shizuoka.jp/gyosei/choseijoho/gikai/johokokai/6501.html"
             }
           }
         ]
@@ -37021,7 +37021,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年3月定例会審議結果",
         "localUrl": "/sources/mori-shizuoka-chogikai-r8/R080325sungi.pdf",
         "originUrl": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080325sungi.pdf",
-        "archiveUrl": "https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080325sungi.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261228140402/https://www.town.morimachi.shizuoka.jp/material/files/group/13/R080325sungi.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -43465,7 +43465,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第2回定例会 会議録（第5日 3月23日）",
         "localUrl": "/sources/toin-chogikai-r8/GetText3_R080323A_25322.html",
         "originUrl": "https://www.kensakusystem.jp/toin/cgi-bin3/GetText3.exe?c5ek9o9sgnujg9n1yd/R080323A/25322/10/1//0/0",
-        "archiveUrl": "https://web.archive.org/web/20261226135158/https://www.kensakusystem.jp/toin/cgi-bin3/GetText3.exe?c5ek9o9sgnujg9n1yd/R080323A/25322/10/1//0/0"
+        "archiveUrl": "https://web.archive.org/web/20261228141701/https://www.kensakusystem.jp/toin/cgi-bin3/GetText3.exe?c5ek9o9sgnujg9n1yd/R080323A/25322/10/1//0/0"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -65362,7 +65362,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "久万高原町議会 議員紹介（2026年12月2日更新）",
               "localUrl": "/sources/kumakogen-chogikai-r8/1253.html",
               "originUrl": "https://www.kumakogen.jp/site/gikai/1253.html",
-              "archiveUrl": "https://www.kumakogen.jp/site/gikai/1253.html"
+              "archiveUrl": "https://web.archive.org/web/20261228141442/https://www.kumakogen.jp/site/gikai/1253.html"
             }
           },
           {
@@ -65393,7 +65393,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第2回久万高原町議会定例会 議決結果",
         "localUrl": "/sources/kumakogen-chogikai-r8/25958_49363_misc.pdf",
         "originUrl": "https://www.kumakogen.jp/uploaded/life/25958_49363_misc.pdf",
-        "archiveUrl": "https://www.kumakogen.jp/uploaded/life/25958_49363_misc.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261228141208/https://www.kumakogen.jp/uploaded/life/25958_49363_misc.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -65429,7 +65429,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "砥部町議会 議員紹介（令和8年2月6日現在）",
               "localUrl": "/sources/tobe-chogikai-r8/2282.html",
               "originUrl": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/3/2282.html",
-              "archiveUrl": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/3/2282.html"
+              "archiveUrl": "https://web.archive.org/web/20261228140926/https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/3/2282.html"
             }
           },
           {
@@ -65444,7 +65444,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "砥部町例規集 議会の編の目次（令和8年9月30日現在）",
               "localUrl": "/sources/tobe-chogikai-r8/r_taikei_02.html",
               "originUrl": "https://www.town.tobe.ehime.jp/section/reiki/reiki_taikei/r_taikei_02.html",
-              "archiveUrl": "https://www.town.tobe.ehime.jp/section/reiki/reiki_taikei/r_taikei_02.html"
+              "archiveUrl": "https://web.archive.org/web/20261228140803/https://www.town.tobe.ehime.jp/section/reiki/reiki_taikei/r_taikei_02.html"
             }
           },
           {
@@ -65460,7 +65460,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第1回定例会 会議結果",
         "localUrl": "/sources/tobe-chogikai-r8/226.pdf",
         "originUrl": "https://www.town.tobe.ehime.jp/material/files/group/17/226.pdf",
-        "archiveUrl": "https://www.town.tobe.ehime.jp/material/files/group/17/226.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261228140645/https://www.town.tobe.ehime.jp/material/files/group/17/226.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -69514,7 +69514,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "会議の結果（令和8年3月議会定例会）",
         "localUrl": "/sources/kiyama-chogikai-r8/index.html",
         "originUrl": "https://www.town.kiyama.lg.jp/gikai/kiji0036415/index.html",
-        "archiveUrl": "https://web.archive.org/web/20261226140834/https://www.town.kiyama.lg.jp/gikai/kiji0036415/index.html"
+        "archiveUrl": "https://web.archive.org/web/20261228141904/https://www.town.kiyama.lg.jp/gikai/kiji0036415/index.html"
       },
       "minutesUrl": null,
       "newsletterUrl": null
