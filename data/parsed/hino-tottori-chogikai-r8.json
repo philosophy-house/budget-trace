@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hino-tottori-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-30T06:51:44.274Z",
+  "fiscalYear": "R8",
+  "body": "日野町議会",
+  "seats": 10,
+  "asOf": "2026-03-24",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "日野町議会 議員紹介（令和5年5月24日現在）",
+        "url": "https://www.town.hino.tottori.jp/1843.htm"
+      },
+      {
+        "kind": "議会だより",
+        "title": "ひの議会だより No.147（令和8年5月発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "日野町例規集 議会の編の目次（令和8年9月17日現在）",
+        "url": "https://www.town.hino.tottori.jp/reiki/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "11",
+    "billName": "令和8年度日野町一般会計予算",
+    "sessionLabel": "令和８年３月 第２回日野町議会定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R8_3giketukekkaitiran.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和８年３月 第２回日野町議会定例会付議議案 議決結果一覧表",
+  "resultTitle": "令和８年３月 第２回日野町議会定例会付議議案 議決結果一覧表"
+}
