@@ -69888,5 +69888,71 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.hino.tottori.jp/1843.htm",
     "license": "コンテンツにおいて他の個人等が著作権を有する画像等は、それぞれの個人等に帰属します。その他、このサイトに掲載してあるコンテンツ(文章、画像で構成された閲覧可能な情報)の著作権は、日野町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
+  },
+  "/sources/matsuno-chogikai-r8/7014.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7014.pdf",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "file"
+  },
+  "/sources/matsuno-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.matsuno.ehime/reiki_taikei/r_taikei_02.html",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "page"
+  },
+  "/sources/matsuno-chogikai-r8/o264RG00000025.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.matsuno.ehime/reiki_honbun/o264RG00000025.html",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "page"
+  },
+  "/sources/matsuno-chogikai-r8/11052.html": {
+    "mode": "origin",
+    "href": "https://www.town.matsuno.ehime.jp/site/gikai/11052.html",
+    "license": "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    "target": "page"
+  },
+  "/sources/higashisonogi-chogikai-r8/reiwa8nenndai1kaiteireikai3gatu19niti.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.higashisonogi.lg.jp/material/files/group/44/reiwa8nenndai1kaiteireikai3gatu19niti.pdf",
+    "license": "東彼杵町ホームページに掲載されている個々の情報（文書、写真、イラスト、各ファイル等）は、著作権の対象となっているため、原則として東彼杵町に帰属し、国際条約・法律等によって保護されています。当サイト上の情報を、許可なく複製・無断使用・転載・販売・改変・印刷配布する行為等、私的利用の範囲用など著作権法上認められる場合を除き、禁止します。",
+    "target": "file"
+  },
+  "/sources/higashisonogi-chogikai-r8/r_taikei_02_01.html": {
+    "mode": "origin",
+    "href": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02_01.html",
+    "license": "東彼杵町ホームページに掲載されている個々の情報（文書、写真、イラスト、各ファイル等）は、著作権の対象となっているため、原則として東彼杵町に帰属し、国際条約・法律等によって保護されています。当サイト上の情報を、許可なく複製・無断使用・転載・販売・改変・印刷配布する行為等、私的利用の範囲用など著作権法上認められる場合を除き、禁止します。",
+    "target": "page"
+  },
+  "/sources/higashisonogi-chogikai-r8/q325RG00000015.html": {
+    "mode": "origin",
+    "href": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_honbun/q325RG00000015.html",
+    "license": "東彼杵町ホームページに掲載されている個々の情報（文書、写真、イラスト、各ファイル等）は、著作権の対象となっているため、原則として東彼杵町に帰属し、国際条約・法律等によって保護されています。当サイト上の情報を、許可なく複製・無断使用・転載・販売・改変・印刷配布する行為等、私的利用の範囲用など著作権法上認められる場合を除き、禁止します。",
+    "target": "page"
+  },
+  "/sources/saza-chogikai-r8/3_6162_9804_up_kxjp5c7p.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/gikai/kiji0036162/3_6162_9804_up_kxjp5c7p.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-chogikai-r8/3_6224_10034_up_byle3ekm.pdf": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/gikai/kiji0036224/3_6224_10034_up_byle3ekm.pdf",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/saza-chogikai-r8/bunya_00200000010000.html": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/reikisyu/bunya_00200000010000.html",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "page"
+  },
+  "/sources/saza-chogikai-r8/H326901010012_j.html": {
+    "mode": "origin",
+    "href": "https://www.sazacho-nagasaki.jp/reikisyu/H326901010012/H326901010012_j.html",
+    "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "page"
   }
 };

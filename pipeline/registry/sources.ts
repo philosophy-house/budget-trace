@@ -91567,6 +91567,93 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.town.hino.tottori.jp/secure/40821/R8_3giketukekkaitiran.pdf", "title": "令和８年３月 第２回日野町議会定例会付議議案 議決結果一覧表", "billNo": "11", "billName": "令和8年度日野町一般会計予算", "sessionLabel": "令和８年３月 第２回日野町議会定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
     },
   },
+  // ---- 議会基本条例の無い議会の調べ直し（第245巡・2026-12-30・docs §6-58） ----
+  {
+    // 松野町議会（愛媛県・団体コード 384844）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。名簿は議決前の版（令和7年7月20日現在・7人）。docs §6-58
+    // 議決は議事日程 第2号に結果を書き足した PDF。議案番号は「議案」と「３３」が2行に割れて印字される。採決は会議録で起立全員（§6-51。会議録は議案に個人名があるかを確かめていないので raw に入れない）
+    id: "matsuno-chogikai-r8",
+    title: "令和8年度 松野町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "松野町議会",
+    url: null,
+    urls: [
+      "https://www.town.matsuno.ehime.jp/uploaded/attachment/7014.pdf",
+      "https://www1.g-reiki.net/town.matsuno.ehime/reiki_taikei/r_taikei_02.html",
+      "https://www1.g-reiki.net/town.matsuno.ehime/reiki_honbun/o264RG00000025.html",
+      "https://www.town.matsuno.ehime.jp/site/gikai/11052.html",
+    ],
+    landingPage: "https://www.town.matsuno.ehime.jp/site/gikai/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "松野町議会（定数7・団体コード384844）",
+    license: "本サイトに掲載されている各ファイル及びその内容に関する諸権利は、原則として松野町に帰属します。 私的利用の範囲や、引用など著作権法上認められる場合を除き、当サイト上の情報を、許可なく使用・複製・転載・販売・改変・印刷配布する行為等は禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "松野町議会",
+      teisu: 7,
+      teisuText: "松野町議会の議員の定数は、7人とする",
+      teisuUrl: "https://www1.g-reiki.net/town.matsuno.ehime/reiki_honbun/o264RG00000025.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "松野町議会 議員名簿（令和7年7月20日現在）", "url": "https://www.town.matsuno.ehime.jp/site/gikai/11052.html"}, {"kind": "議会だより", "title": "まつの議会だより 第10号（令和8年5月22日発行）", "outsideRaw": "町民の姓と家族の写真が載る号なので raw に入れない。2026-12-30 に全8ページを目で読み、文字の検索も合わせて「会派」0回"}, {"kind": "例規集", "title": "松野町例規集 議会の編の目次（令和8年9月25日現在）", "url": "https://www1.g-reiki.net/town.matsuno.ehime/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の14件（定数・委員会条例・会議規則など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次72ページの全題名に「政務」0件。町議会のページと PDF 331件にも、交付のページや収支報告は無い（令和6年12月13日の会議録に、特別委員会の報告として「当町議会としては導入を見送る」とある）"}]},
+      resolution: {"url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7014.pdf", "title": "令和8年第1回松野町議会定例会 議事日程 第2号（議決の結果つき）", "billNo": "議案３３", "billName": "令和８年度松野町一般会計予算", "sessionLabel": "令和8年第1回松野町議会定例会", "decidedDate": "2026-03-13", "farOk": ["decidedDate"], "decidedDateText": "令和８年３月１３日（金）午前９時３０分開議", "result": "原案可決"},
+    },
+  },
+  {
+    // 東彼杵町議会（長崎県・団体コード 423211）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。名簿は議決前の版（令和7年6月11日時点・8人）。docs §6-58
+    // 議決は 3/19 の会議録 物理 p.31「委員長の報告のとおり可決されました」（起立多数）。賛成6・反対1（大石俊郎）・議長1 は議会だより第194号にだけある
+    // raw の会議録に、議員と町の職員のほかの個人の住所・生年月日・年齢は無い（37ページの全文を検索して確認）。物理 p.12 に「茶友さんの、商社名を出して申し訳ないですけど、松尾さんと」とあり、発言のとおり茶の商社の名前と読む【解釈】。個人の姓である可能性は残る（docs §6-58）
+    id: "higashisonogi-chogikai-r8",
+    title: "令和8年度 東彼杵町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "東彼杵町議会",
+    url: null,
+    urls: [
+      "https://www.town.higashisonogi.lg.jp/material/files/group/44/reiwa8nenndai1kaiteireikai3gatu19niti.pdf",
+      "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02_01.html",
+      "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_honbun/q325RG00000015.html",
+    ],
+    landingPage: "https://www.town.higashisonogi.lg.jp/gyoseijoho/gikai/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "東彼杵町議会（定数8・団体コード423211）",
+    license: HIGASHISONOGI_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "東彼杵町議会",
+      teisu: 8,
+      teisuText: "東彼杵町議会議員の定数は、8人とする",
+      teisuUrl: "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_honbun/q325RG00000015.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "東彼杵町議会 議員名簿（令和7年6月11日時点）", "outsideRaw": "住所（郷名）・年齢・電話番号つきの名簿なので raw に入れない。2026-12-30 にページの全文を検索し「会派」0回（欄は「党派」で全員「無所属」）"}, {"kind": "議会だより", "title": "東そのぎ議会だより 第194号（令和8年4月15日発行）", "outsideRaw": "町民の氏名と写真が載る号なので raw に入れない。2026-12-30 に全7ページ（見開き）を目で読み「会派」0回"}, {"kind": "例規集", "title": "東彼杵町例規集 議会の章の目次（令和8年10月1日現在）", "url": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02_01.html", "reviewed": "議会の章の15件（定数・委員会条例・会議規則・全員協議会規程など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次93ページの全題名に「政務」0件。町議会のページと PDF 275件にも、交付のページや収支報告は無い（令和4年3月9日の会議録に「政務活動費の導入については反対多数により否決された」とある）"}]},
+      resolution: {"url": "https://www.town.higashisonogi.lg.jp/material/files/group/44/reiwa8nenndai1kaiteireikai3gatu19niti.pdf", "title": "東彼杵町議会 令和8年第1回定例会 会議録（令和8年3月19日）", "billNo": "議案第18号", "billName": "令和8年度東彼杵町一般会計予算", "sessionLabel": "令和8年第1回東彼杵町議会定例会", "decidedDate": "2026-03-19", "farOk": ["decidedDate"], "decidedDateText": "令和 8 年 3 月 19 日本町役場議場に招集された", "result": "可決"},
+    },
+  },
+  {
+    // 佐々町議会（長崎県・団体コード 423912）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。docs §6-58
+    // 議決は審議結果一覧の議案番号 18（採決 3/12・原案可決）。一覧の日付と番号は列が詰まって読めないので、議案番号と議決日は 3/12 の会議録で照合した。賛成9・反対0・議長は採決に加わらない（議会だより No.158 p.10）
+    // raw の会議録に、議員と町の職員のほかの個人の氏名・住所・生年月日は無い（31ページの全文を検索して確認）
+    id: "saza-chogikai-r8",
+    title: "令和8年度 佐々町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "佐々町議会",
+    url: null,
+    urls: [
+      "https://www.sazacho-nagasaki.jp/gikai/kiji0036162/3_6162_9804_up_kxjp5c7p.pdf",
+      "https://www.sazacho-nagasaki.jp/gikai/kiji0036224/3_6224_10034_up_byle3ekm.pdf",
+      "https://www.sazacho-nagasaki.jp/reikisyu/bunya_00200000010000.html",
+      "https://www.sazacho-nagasaki.jp/reikisyu/H326901010012/H326901010012_j.html",
+    ],
+    landingPage: "https://www.sazacho-nagasaki.jp/gikai/kiji0036162/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "佐々町議会（定数10・団体コード423912）",
+    license: "Copyright(C)2018 town saza. All rights reserved.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "佐々町議会",
+      teisu: 10,
+      teisuText: "佐々町議会の議員定数を10名とする",
+      teisuUrl: "https://www.sazacho-nagasaki.jp/reikisyu/H326901010012/H326901010012_j.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "佐々町議会 議員名簿（令和8年5月21日現在）", "outsideRaw": "年齢つきの名簿なので raw に入れない。2026-12-30 に全文を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "さざ議会だより No.158（令和8年5月1日発行）", "outsideRaw": "子ども議会の児童の氏名と写真が載る号なので raw に入れない。2026-12-30 に全20ページの文字を検索し、文字の層に欠けのあるページ（p.1・6・20）は目で読んで「会派」0回"}, {"kind": "例規集", "title": "佐々町例規集 議会の節の目次（令和8年5月20日現在）", "url": "https://www.sazacho-nagasaki.jp/reikisyu/bunya_00200000010000.html", "reviewed": "議会の節の9件（定数・委員会条例・会議規則・議員報酬の条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の目次54ページの全題名と、町議会のページと PDF など466件を検索し「政務活動費」「政務調査費」「会派」0件"}]},
+      resolution: {"url": "https://www.sazacho-nagasaki.jp/gikai/kiji0036162/3_6162_9804_up_kxjp5c7p.pdf", "title": "令和8年第1回（3月）佐々町議会定例会 審議結果一覧", "billNo": "議案第18号", "alsoUrls": ["https://www.sazacho-nagasaki.jp/gikai/kiji0036224/3_6224_10034_up_byle3ekm.pdf"], "billName": "令和８年度 佐々町一般会計予算", "sessionLabel": "令和8年第1回（3月）佐々町議会定例会", "decidedDate": "2026-03-12", "farOk": ["decidedDate"], "decidedDateText": "令和８年３月12日（木曜日） 午前10時00分", "result": "原案可決"},
+    },
+  },
+  // ---- 第245巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
