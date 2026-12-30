@@ -91326,8 +91326,8 @@ export const SOURCES: SourceEntry[] = [
   },
   // ---- 第243巡（議会基本条例の無い議会・中部・2026-12-30・docs §6-56） ----
   {
-    // 西桂町議会（山梨県・団体コード 194239）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。議会の章10件の本文・例規集の全編の題名・議会のページと PDF 379件で「会派」0回（docs §6-56）
-    // 議決: 会議結果報告書（令和8年3月19日・町長あて）p.2 の表の行「議案第11号 令和８年度西桂町一般会計予算 令和8年3月19日 原案可決(全員賛成)」。議員ごとの賛否は無い
+    // 西桂町議会（山梨県・団体コード 194239）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。議会の章10件の本文・例規集の全編の題名・議会のページと PDF 377件で「会派」0回（docs §6-56）
+    // 議決: 議会結果報告書（令和8年3月19日・町長あて）p.2 の表の行「議案第11号 令和８年度西桂町一般会計予算 令和8年3月19日 原案可決(全員賛成)」。議員ごとの賛否は無い
     // 会議録（R0803honkaigi.pdf）とだより第128号は、教育委員などの氏名と地区があるので raw に入れない
     id: "nishikatsura-chogikai-r8",
     title: "令和8年度 西桂町議会の構成（会派の記載なし）と当初予算の議決",
@@ -91349,8 +91349,8 @@ export const SOURCES: SourceEntry[] = [
       teisu: 9,
       teisuText: "西桂町議会の議員の定数は、9人とする",
       teisuUrl: "https://www1.g-reiki.net/town.nishikatsura/reiki_honbun/e656RG00000013.html",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "西桂町議会 議員名簿（2026年12月17日更新）", "outsideRaw": "議員の生年月日と住所があるので raw に入れない。2026-12-30 に全文を見て「会派」0回。党派の欄は9人とも「無所属」"}, {"kind": "議会だより", "title": "西桂町議会だより 第128号（令和8年5月13日発行）", "outsideRaw": "教育長・教育委員の氏名と住んでいる地区があるので raw に入れない。2026-12-30 に全ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "西桂町例規集 議会の章の目次（令和8年6月30日現在）", "url": "https://www1.g-reiki.net/town.nishikatsura/reiki_taikei/r_taikei_02_01.html", "reviewed": "議会の章の10件（定数・委員会条例・会議規則・議員政治倫理条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次66ページの全題名と、町議会のページ・PDF 379件を検索し「政務活動費」「政務調査費」「会派」0件"}]},
-      resolution: {"url": "https://www.town.nishikatsura.yamanashi.jp/div/0011/pdf/keiziban/R0803giketsukekka.pdf", "title": "西桂町議会 令和8年3月定例会 会議結果報告書", "billNo": "議案第11号", "billName": "令和８年度西桂町一般会計予算", "sessionLabel": "令和８年３月定例会", "decidedDate": "2026-03-19", "result": "原案可決(全員賛成)"},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "西桂町議会 議員名簿（2026年12月17日更新）", "outsideRaw": "議員の生年月日と住所があるので raw に入れない。2026-12-30 に全文を見て「会派」0回。党派の欄は9人とも「無所属」"}, {"kind": "議会だより", "title": "西桂町議会だより 第128号（令和8年5月13日発行）", "outsideRaw": "教育長・教育委員の氏名と住んでいる地区があるので raw に入れない。2026-12-30 に全ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "西桂町例規集 議会の章の目次（令和8年6月30日現在）", "url": "https://www1.g-reiki.net/town.nishikatsura/reiki_taikei/r_taikei_02_01.html", "reviewed": "議会の章の10件（定数・委員会条例・会議規則・議員政治倫理条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次66ページの全題名と、町議会のページ・PDF 377件を検索し「政務活動費」「政務調査費」「会派」0件"}]},
+      resolution: {"url": "https://www.town.nishikatsura.yamanashi.jp/div/0011/pdf/keiziban/R0803giketsukekka.pdf", "title": "西桂町議会 令和8年3月定例会 議会結果報告書", "billNo": "議案第11号", "billName": "令和８年度西桂町一般会計予算", "sessionLabel": "令和８年３月定例会", "decidedDate": "2026-03-19", "result": "原案可決(全員賛成)"},
     },
   },
   {
@@ -91377,7 +91377,7 @@ export const SOURCES: SourceEntry[] = [
       teisu: 7,
       teisuText: "舟橋村の議会議員の定数を7名とする",
       teisuUrl: "https://public2.legalcrud.com/funahashi_vill/reiki/act/110000007.html",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "舟橋村議会議員名簿（令和8年10月23日作成）", "outsideRaw": "議員の住所があるので raw に入れない。2026-12-30 に全1ページを見て「会派」0回。党派の欄は「所属党」"}, {"kind": "議会だより", "title": "ふなはし議会だより No.52（2026年5月1日）", "outsideRaw": "村民の写真が載る号なので raw に入れない。2026-12-30 に全20ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "舟橋村例規集 全編の目次（2026年12月25日現在）", "url": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html", "reviewed": "議会の章の12件（定数・委員会条例・会議規則・議会広報発行規程など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の全編の題名と、村議会のページ・PDF を検索し、政務活動費の条例も公開ページも「会派」も0件"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "舟橋村議会議員名簿（令和8年10月23日作成）", "outsideRaw": "議員の住所があるので raw に入れない。2026-12-30 に全1ページを見て「会派」0回。党派の欄は「所属党」"}, {"kind": "議会だより", "title": "ふなはし議会だより No.52（2026年5月1日）", "outsideRaw": "村民の写真と氏名が載る号なので raw に入れない。2026-12-30 に全20ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "舟橋村例規集 全編の目次（2026年12月25日現在）", "url": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html", "reviewed": "議会の章の12件（定数・委員会条例・会議規則・議会広報発行規程など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の全編の題名と、村議会の HTML 306件・PDF 917件を検索し、政務活動費の条例も公開ページも見つからず、「会派」は0回。会議録の「政務活動費」「政務調査費」は、ほかの議会の話・支給の検討・支給が無いことに触れた発言だけ"}]},
       resolution: {"url": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf", "title": "令和8年3月舟橋村議会定例会会議録（第3号）", "billNo": "議案第3号", "billName": "令和８年度舟橋村一般会計予算", "sessionLabel": "令和8年3月舟橋村議会定例会", "decidedDate": "2026-03-13", "result": "可決", "afterWindow": 200, "farOk": ["decidedDate"], "decidedDateText": "令和８年３月１３日"},
     },
   },
@@ -91407,7 +91407,7 @@ export const SOURCES: SourceEntry[] = [
       teisu: 11,
       teisuText: "朝日町議会議員の定数は、11人とする",
       teisuUrl: "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000009.html",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "朝日町議会 議員名簿（令和7年4月30日現在）", "outsideRaw": "議員の住所があるので raw に入れない。2026-12-30 に全ページを見て「会派」0回。各議員の欄は「所属党派」で全員「無所属」"}, {"kind": "議会だより", "title": "朝日町ぎかいだより No.202（令和8年5月1日発行）", "outsideRaw": "町民の写真が載る号なので raw に入れない。2026-12-30 に全14ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "朝日町例規集 議会の編の目次（令和8年9月10日現在）", "url": "https://www2.town.asahi.mie.jp/reiki/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の8件（定数・委員会条例・会議規則・政務活動費の交付に関する条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "朝日町議会政務活動費の交付に関する条例（平成24年条例第16号）", "url": "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000584.html"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "朝日町議会 議員名簿（令和7年4月30日現在）", "outsideRaw": "議員の住所があるので raw に入れない。2026-12-30 に全ページを見て「会派」0回。各議員の欄は「所属党派」で全員「無所属」"}, {"kind": "議会だより", "title": "朝日町ぎかいだより No.202（令和8年5月1日発行）", "outsideRaw": "町民の写真と、人権擁護委員の候補者の氏名が載る号なので raw に入れない。2026-12-30 に全14ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "朝日町例規集 議会の編の目次（令和8年9月10日現在）", "url": "https://www2.town.asahi.mie.jp/reiki/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の8件（定数・委員会条例・会議規則・政務活動費の交付に関する条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "朝日町議会政務活動費の交付に関する条例（平成24年条例第16号）", "url": "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000584.html"}]},
       resolution: {"url": "https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/24452/10/1//0/0", "alsoUrls": ["https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/0/10/1//0/0"], "title": "令和8年第1回定例会 会議録（3月16日）", "billNo": "議案第19号", "billName": "令和８年度朝日町一般会計予算", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-16", "result": "原案どおり可決", "farOk": ["decidedDate"], "decidedDateText": "令和８年３月１６日"},
     },
   },
@@ -91445,7 +91445,7 @@ export const SOURCES: SourceEntry[] = [
   {
     // 度会町議会（三重県・団体コード 244708）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。議会の編9件の本文・例規集の全編の題名・議会のページと PDF 289件で「会派」0回（docs §6-56）
     // 議決: 会議録（3月12日）印字 p.45「議案第１号 令和８年度度会町一般会計予算に対し、原案に賛成の方の挙手を求めます。」「賛成全員であります。よって、議案第１号は、原案どおり可決されました。」。議員ごとの表は無い。出席10人・欠席なし（定数11・欠員1）
-    // 会議録とだより 2026年5月号は全ページを読み、議員と町の機関のほかに個人の氏名・住所が無いことを確かめた。noDeepLink は予算の行と同じ
+    // 会議録とだより 2026年5月号は全ページを読み、議員と町の機関のほかに個人の氏名・住所が無いことを確かめた（一般質問に、姓を含む医院の名前が1か所ある）。noDeepLink は予算の行と同じ
     id: "watarai-chogikai-r8",
     title: "令和8年度 度会町議会の構成（会派の記載なし）と当初予算の議決",
     publisher: "度会町議会",

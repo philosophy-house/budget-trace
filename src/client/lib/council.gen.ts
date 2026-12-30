@@ -30745,7 +30745,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       },
       "roster": null,
       "result": {
-        "title": "西桂町議会 令和8年3月定例会 会議結果報告書",
+        "title": "西桂町議会 令和8年3月定例会 議会結果報告書",
         "localUrl": "/sources/nishikatsura-chogikai-r8/R0803giketsukekka.pdf",
         "originUrl": "https://www.town.nishikatsura.yamanashi.jp/div/0011/pdf/keiziban/R0803giketsukekka.pdf",
         "archiveUrl": "https://www.town.nishikatsura.yamanashi.jp/div/0011/pdf/keiziban/R0803giketsukekka.pdf"

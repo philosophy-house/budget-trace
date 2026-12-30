@@ -3,7 +3,7 @@
   "sourceId": "nishikatsura-chogikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-30T07:02:09.658Z",
+  "parsedAt": "2026-12-30T07:17:05.653Z",
   "fiscalYear": "R8",
   "body": "西桂町議会",
   "seats": 9,
@@ -45,6 +45,6 @@
       "page": 2
     }
   },
-  "rosterTitle": "西桂町議会 令和8年3月定例会 会議結果報告書",
-  "resultTitle": "西桂町議会 令和8年3月定例会 会議結果報告書"
+  "rosterTitle": "西桂町議会 令和8年3月定例会 議会結果報告書",
+  "resultTitle": "西桂町議会 令和8年3月定例会 議会結果報告書"
 }
