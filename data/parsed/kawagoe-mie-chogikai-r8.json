@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kawagoe-mie-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-30T07:02:09.755Z",
+  "fiscalYear": "R8",
+  "body": "川越町議会",
+  "seats": 12,
+  "asOf": "2026-03-18",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "川越町議会 議員名簿（令和7年5月14日更新）",
+        "url": "https://www.town.kawagoe.mie.jp/gyousei/gikai/1002206.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "かわごえ議会だより No.188（令和8年5月1日発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "川越町例規集 議会の章の目次（令和8年9月30日現在）",
+        "url": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/bunya_001000000200000010000.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "川越町議会政務活動費の交付に関する条例（平成24年条例第9号）",
+        "url": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/H424901010009/H424901010009_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第10号",
+    "billName": "令和８年度川越町一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "可決",
+    "locator": {
+      "file": "ji.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和８年第１回定例会 議決事件",
+  "resultTitle": "令和８年第１回定例会 議決事件"
+}

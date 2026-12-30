@@ -1,0 +1,26 @@
+{
+  "sourceId": "nishikatsura-chogikai-r8",
+  "files": [
+    {
+      "filename": "R0803giketsukekka.pdf",
+      "sha256": "095a62731147b66dc85becaffd5244ed00731af58e580c4f8634d8157dc7679c",
+      "bytes": 186859,
+      "fetchedAt": "2026-12-30T07:01:41.506Z",
+      "fetchedFrom": "https://www.town.nishikatsura.yamanashi.jp/div/0011/pdf/keiziban/R0803giketsukekka.pdf"
+    },
+    {
+      "filename": "r_taikei_02_01.html",
+      "sha256": "7b74322f87890c0cd3fc1df4559d2d1431d0052ad773d9daa76c429b2dd17fbc",
+      "bytes": 14917,
+      "fetchedAt": "2026-12-30T07:01:42.123Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.nishikatsura/reiki_taikei/r_taikei_02_01.html"
+    },
+    {
+      "filename": "e656RG00000013.html",
+      "sha256": "3fe3904824c7d842694106d4f5a2851445c2b64b46f02bd5d3be601fe62f018a",
+      "bytes": 8324,
+      "fetchedAt": "2026-12-30T07:01:42.535Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.nishikatsura/reiki_honbun/e656RG00000013.html"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "docType": "council-composition",
+  "sourceId": "asahi-mie-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-30T07:02:09.491Z",
+  "fiscalYear": "R8",
+  "body": "朝日町議会",
+  "seats": 11,
+  "asOf": "2026-03-16",
+  "teisu": 11,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "朝日町議会 議員名簿（令和7年4月30日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "朝日町ぎかいだより No.202（令和8年5月1日発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "朝日町例規集 議会の編の目次（令和8年9月10日現在）",
+        "url": "https://www2.town.asahi.mie.jp/reiki/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "朝日町議会政務活動費の交付に関する条例（平成24年条例第16号）",
+        "url": "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000584.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第19号",
+    "billName": "令和８年度朝日町一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "原案どおり可決",
+    "locator": {
+      "file": "GetText3_R080316A_24452.html"
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会 会議録（3月16日）",
+  "resultTitle": "令和8年第1回定例会 会議録（3月16日）"
+}
