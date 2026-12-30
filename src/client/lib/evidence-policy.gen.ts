@@ -69697,6 +69697,48 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "本町ホームページから発信する文章・写真・動画などのコンテンツの著作権は、原則として砥部町または原著作者に帰属します。著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、改変、編集、頒布、販売等を行うことはできません。",
     "target": "page"
   },
+  "/sources/itako-shigikai-r8/1774517939_doc_265_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.itako.lg.jp/data/doc/1774517939_doc_265_0.pdf",
+    "license": "潮来市公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、潮来市公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/itako-shigikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.city.itako.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html",
+    "license": "潮来市公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、潮来市公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/itako-shigikai-r8/e053RG00000427.html": {
+    "mode": "origin",
+    "href": "https://www.city.itako.lg.jp/reiki_int/reiki_honbun/e053RG00000427.html",
+    "license": "潮来市公式ホームページに掲載している個々の情報（文章、写真、イラストなど）は、著作権の対象となっています。また、潮来市公式ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/uda-shigikai-r8/22943.html": {
+    "mode": "origin",
+    "href": "https://www.city.uda.lg.jp/site/gikai/22943.html",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、宇陀市または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "page"
+  },
+  "/sources/uda-shigikai-r8/reiki_mokuji_02.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、宇陀市または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/uda-shigikai-r8/reiki_H421901010001.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85DFA8F1&houcd=H421901010001",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、宇陀市または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/uda-shigikai-r8/1402.html": {
+    "mode": "origin",
+    "href": "https://www.city.uda.lg.jp/site/gikai/1402.html",
+    "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、宇陀市または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "page"
+  },
   "/sources/aisho-chogikai-r8/14711.html": {
     "mode": "origin",
     "href": "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html",
