@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "aisho-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-30T06:51:44.250Z",
+  "fiscalYear": "R8",
+  "body": "愛荘町議会",
+  "seats": 12,
+  "asOf": "2026-03-23",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "愛荘町議会議員構成（令和8年3月5日現在）",
+        "url": "https://www.town.aisho.shiga.jp/material/files/group/2/20260305.pdf"
+      },
+      {
+        "kind": "議会だより",
+        "title": "愛荘町議会だより No.81（令和8年5月20日）"
+      },
+      {
+        "kind": "例規集",
+        "title": "愛荘町例規集 議会の編の目次（令和8年10月3日現在）",
+        "url": "https://www.town.aisho.shiga.jp/section/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第14号",
+    "billName": "令和8年度愛荘町一般会計予算",
+    "sessionLabel": "令和8年3月愛荘町議会定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "14711.html"
+    }
+  },
+  "rosterTitle": "令和8年3月愛荘町議会定例会 議決結果",
+  "resultTitle": "令和8年3月愛荘町議会定例会 議決結果"
+}
