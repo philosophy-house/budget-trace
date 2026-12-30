@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "watarai-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-30T07:02:10.156Z",
+  "fiscalYear": "R8",
+  "body": "度会町議会",
+  "seats": 11,
+  "asOf": "2026-03-12",
+  "teisu": 11,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "度会町議会議員名簿（令和6年10月7日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "度会町議会だより 2026年（令和8年）5月号",
+        "url": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3710/gikaidayori2026.5.pdf"
+      },
+      {
+        "kind": "例規集",
+        "title": "度会町例規集 議会の編の目次（令和8年9月30日現在）",
+        "url": "https://www1.g-reiki.net/watarai/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第1号",
+    "billName": "令和８年度度会町一般会計予算",
+    "sessionLabel": "令和8年第1回度会町議会定例会",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "原案どおり可決",
+    "locator": {
+      "file": "R080312kaigiroku.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回度会町議会定例会 会議録（3月12日）",
+  "resultTitle": "令和8年第1回度会町議会定例会 会議録（3月12日）"
+}

@@ -1,0 +1,26 @@
+{
+  "sourceId": "funahashi-songikai-r8",
+  "files": [
+    {
+      "filename": "3gou_r8_3.pdf",
+      "sha256": "b775e23229a2cb7482e8faadbc9f1058f08870152944c98e89ff5bd21530f680",
+      "bytes": 203495,
+      "fetchedAt": "2026-12-30T07:01:41.678Z",
+      "fetchedFrom": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf"
+    },
+    {
+      "filename": "index.html",
+      "sha256": "1c203b3e950bc70ee6c319945e5a2ad95287d8ebf9a1598450536ed4b97b4a31",
+      "bytes": 111958,
+      "fetchedAt": "2026-12-30T07:01:42.330Z",
+      "fetchedFrom": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html"
+    },
+    {
+      "filename": "110000007.html",
+      "sha256": "d8da3234b0cd9aca5583e9e91ecfaf2515cfff5e0dd06ffd58175e601f4d9659",
+      "bytes": 5557,
+      "fetchedAt": "2026-12-30T07:01:42.717Z",
+      "fetchedFrom": "https://public2.legalcrud.com/funahashi_vill/reiki/act/110000007.html"
+    }
+  ]
+}

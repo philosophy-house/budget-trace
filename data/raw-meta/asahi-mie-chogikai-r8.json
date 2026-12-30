@@ -1,0 +1,46 @@
+{
+  "sourceId": "asahi-mie-chogikai-r8",
+  "files": [
+    {
+      "filename": "GetText3_R080316A_0.html",
+      "sha256": "7aa65121f4c7f4436531af48e01f2eef9356ecd5e0c6fb89b4efa26b97e7565e",
+      "bytes": 5642,
+      "fetchedAt": "2026-12-30T07:01:41.419Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/0/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "GetText3_R080316A_24452.html",
+      "sha256": "7304c777beaf1f710ac477742434ede017ae7edf40c149a9ecae8007b64e787a",
+      "bytes": 992,
+      "fetchedAt": "2026-12-30T07:01:41.779Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/24452/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "0e3a3c38a6bc029ec54fda892a0993cd44e2708426be8c63f09dd98e3efa336b",
+      "bytes": 16220,
+      "fetchedAt": "2026-12-30T07:01:41.969Z",
+      "fetchedFrom": "https://www2.town.asahi.mie.jp/reiki/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "i625RG00000009.html",
+      "sha256": "7caf1352bb08e53d6708748376b1ae8665ce8508d54784c04b7309c96037d536",
+      "bytes": 10709,
+      "fetchedAt": "2026-12-30T07:01:42.094Z",
+      "fetchedFrom": "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000009.html"
+    },
+    {
+      "filename": "i625RG00000584.html",
+      "sha256": "9bbc296bf948ac750d3487fe907af93359a40d336a38941e21f82033b864b14c",
+      "bytes": 33667,
+      "fetchedAt": "2026-12-30T07:01:42.212Z",
+      "fetchedFrom": "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000584.html"
+    }
+  ]
+}
