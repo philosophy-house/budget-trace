@@ -64593,6 +64593,77 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "373249": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "小豆島町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第7号",
+        "billName": "令和8年度小豆島町一般会計予算",
+        "sessionLabel": "令和8年第1回定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 小豆島町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "小豆島町議会 議員名簿（令和8年5月1日時点）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "しょうどしま議会だより No.80（令和8年5月1日発行）",
+            "source": {
+              "title": "しょうどしま議会だより No.80（令和8年5月1日発行）",
+              "localUrl": "/sources/shodoshima-chogikai-r8/gikaidayori2605.pdf",
+              "originUrl": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
+              "archiveUrl": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf"
+            }
+          },
+          {
+            "kind": "例規集",
+            "title": "小豆島町例規集 議会の編の目次（令和8年10月1日現在）",
+            "source": {
+              "title": "小豆島町例規集 議会の編の目次（令和8年10月1日現在）",
+              "localUrl": "/sources/shodoshima-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "小豆島町議会 議会費等（「政務調査費 なし」・2024年4月12日更新）",
+            "source": {
+              "title": "小豆島町議会 議会費等（「政務調査費 なし」・2024年4月12日更新）",
+              "localUrl": "/sources/shodoshima-chogikai-r8/3518.html",
+              "originUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
+              "archiveUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "小豆島町議会 令和8年第1回定例会日程（3月議会） 審議内容について",
+        "localUrl": "/sources/shodoshima-chogikai-r8/9350.html",
+        "originUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html",
+        "archiveUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "380008": [
     {
       "fy": "R8",
@@ -65611,6 +65682,73 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "archiveUrl": "https://web.archive.org/web/20261226132128/https://www.town.uchiko.ehime.jp/uploaded/life/145845_336650_misc.pdf"
         }
       }
+    }
+  ],
+  "384844": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "松野町議会",
+      "seats": 7,
+      "teisu": 7,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案３３",
+        "billName": "令和８年度松野町一般会計予算",
+        "sessionLabel": "令和8年第1回松野町議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 松野町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "松野町議会 議員名簿（令和7年7月20日現在）",
+            "source": {
+              "title": "松野町議会 議員名簿（令和7年7月20日現在）",
+              "localUrl": "/sources/matsuno-chogikai-r8/11052.html",
+              "originUrl": "https://www.town.matsuno.ehime.jp/site/gikai/11052.html",
+              "archiveUrl": "https://www.town.matsuno.ehime.jp/site/gikai/11052.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "まつの議会だより 第10号（令和8年5月22日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "松野町例規集 議会の編の目次（令和8年9月25日現在）",
+            "source": {
+              "title": "松野町例規集 議会の編の目次（令和8年9月25日現在）",
+              "localUrl": "/sources/matsuno-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/town.matsuno.ehime/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.matsuno.ehime/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回松野町議会定例会 議事日程 第2号（議決の結果つき）",
+        "localUrl": "/sources/matsuno-chogikai-r8/7014.pdf",
+        "originUrl": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7014.pdf",
+        "archiveUrl": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7014.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
     }
   ],
   "385069": [
@@ -71094,6 +71232,68 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "423211": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "東彼杵町議会",
+      "seats": 8,
+      "teisu": 8,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第18号",
+        "billName": "令和8年度東彼杵町一般会計予算",
+        "sessionLabel": "令和8年第1回東彼杵町議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 東彼杵町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "東彼杵町議会 議員名簿（令和7年6月11日時点）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "東そのぎ議会だより 第194号（令和8年4月15日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "東彼杵町例規集 議会の章の目次（令和8年10月1日現在）",
+            "source": {
+              "title": "東彼杵町例規集 議会の章の目次（令和8年10月1日現在）",
+              "localUrl": "/sources/higashisonogi-chogikai-r8/r_taikei_02_01.html",
+              "originUrl": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02_01.html",
+              "archiveUrl": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02_01.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "東彼杵町議会 令和8年第1回定例会 会議録（令和8年3月19日）",
+        "localUrl": "/sources/higashisonogi-chogikai-r8/reiwa8nenndai1kaiteireikai3gatu19niti.pdf",
+        "originUrl": "https://www.town.higashisonogi.lg.jp/material/files/group/44/reiwa8nenndai1kaiteireikai3gatu19niti.pdf",
+        "archiveUrl": "https://www.town.higashisonogi.lg.jp/material/files/group/44/reiwa8nenndai1kaiteireikai3gatu19niti.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "423220": [
     {
       "fy": "R8",
@@ -71201,6 +71401,68 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/hasami-chogikai-r8/3_872_2589_up_j82czd5q.pdf",
         "originUrl": "https://www.town.hasami.lg.jp/kiji003872/3_872_2589_up_j82czd5q.pdf",
         "archiveUrl": "https://web.archive.org/web/20261226141402/https://www.town.hasami.lg.jp/kiji003872/3_872_2589_up_j82czd5q.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "423912": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "佐々町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-12",
+      "asOfLabel": "2026年3月12日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第18号",
+        "billName": "令和８年度 佐々町一般会計予算",
+        "sessionLabel": "令和8年第1回（3月）佐々町議会定例会",
+        "decidedDate": "2026-03-12",
+        "decidedDateLabel": "令和8年3月12日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 佐々町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "佐々町議会 議員名簿（令和8年5月21日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "さざ議会だより No.158（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "佐々町例規集 議会の節の目次（令和8年5月20日現在）",
+            "source": {
+              "title": "佐々町例規集 議会の節の目次（令和8年5月20日現在）",
+              "localUrl": "/sources/saza-chogikai-r8/bunya_00200000010000.html",
+              "originUrl": "https://www.sazacho-nagasaki.jp/reikisyu/bunya_00200000010000.html",
+              "archiveUrl": "https://www.sazacho-nagasaki.jp/reikisyu/bunya_00200000010000.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回（3月）佐々町議会定例会 審議結果一覧",
+        "localUrl": "/sources/saza-chogikai-r8/3_6162_9804_up_kxjp5c7p.pdf",
+        "originUrl": "https://www.sazacho-nagasaki.jp/gikai/kiji0036162/3_6162_9804_up_kxjp5c7p.pdf",
+        "archiveUrl": "https://www.sazacho-nagasaki.jp/gikai/kiji0036162/3_6162_9804_up_kxjp5c7p.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null

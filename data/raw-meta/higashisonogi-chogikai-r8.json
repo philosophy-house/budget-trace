@@ -1,0 +1,26 @@
+{
+  "sourceId": "higashisonogi-chogikai-r8",
+  "files": [
+    {
+      "filename": "reiwa8nenndai1kaiteireikai3gatu19niti.pdf",
+      "sha256": "40b9c7d04a83d06b8438eb979394ed5a3e0b3ea67484ed1bbb08789828c2c565",
+      "bytes": 682528,
+      "fetchedAt": "2026-12-30T06:51:38.468Z",
+      "fetchedFrom": "https://www.town.higashisonogi.lg.jp/material/files/group/44/reiwa8nenndai1kaiteireikai3gatu19niti.pdf"
+    },
+    {
+      "filename": "r_taikei_02_01.html",
+      "sha256": "5186ece9153968691e789edb4017602abf5d98f54f834089c994dce3e1dbad2b",
+      "bytes": 20068,
+      "fetchedAt": "2026-12-30T06:51:39.194Z",
+      "fetchedFrom": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02_01.html"
+    },
+    {
+      "filename": "q325RG00000015.html",
+      "sha256": "7e43144419e6008349feb1de178ec9efa87cd1ed1c8bf1ca82352d708d0086d0",
+      "bytes": 10185,
+      "fetchedAt": "2026-12-30T06:51:39.667Z",
+      "fetchedFrom": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_honbun/q325RG00000015.html"
+    }
+  ]
+}

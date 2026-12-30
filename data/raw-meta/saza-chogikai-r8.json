@@ -1,0 +1,33 @@
+{
+  "sourceId": "saza-chogikai-r8",
+  "files": [
+    {
+      "filename": "3_6162_9804_up_kxjp5c7p.pdf",
+      "sha256": "3dffb8fb71fb5d04b9c5a393dbf861c44659fa56439644e391315c7b22b0927d",
+      "bytes": 196631,
+      "fetchedAt": "2026-12-30T06:51:42.759Z",
+      "fetchedFrom": "https://www.sazacho-nagasaki.jp/gikai/kiji0036162/3_6162_9804_up_kxjp5c7p.pdf"
+    },
+    {
+      "filename": "3_6224_10034_up_byle3ekm.pdf",
+      "sha256": "ea6a5d8174b7134f4c26e426600c2c0f6bbfd7a32630433a2651afb6397fa87d",
+      "bytes": 656307,
+      "fetchedAt": "2026-12-30T06:51:43.460Z",
+      "fetchedFrom": "https://www.sazacho-nagasaki.jp/gikai/kiji0036224/3_6224_10034_up_byle3ekm.pdf"
+    },
+    {
+      "filename": "bunya_00200000010000.html",
+      "sha256": "916eb044aac0f4adf01a8b9137b09f9f0ca1a4c87cb1a338d21fe9952d3dab4f",
+      "bytes": 4069,
+      "fetchedAt": "2026-12-30T06:51:43.921Z",
+      "fetchedFrom": "https://www.sazacho-nagasaki.jp/reikisyu/bunya_00200000010000.html"
+    },
+    {
+      "filename": "H326901010012_j.html",
+      "sha256": "27e502c1bea5c612bfa93bc70b831d6ab6736068200ae186130e1f355dfc924b",
+      "bytes": 13662,
+      "fetchedAt": "2026-12-30T06:51:44.425Z",
+      "fetchedFrom": "https://www.sazacho-nagasaki.jp/reikisyu/H326901010012/H326901010012_j.html"
+    }
+  ]
+}
