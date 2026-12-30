@@ -1,0 +1,33 @@
+{
+  "sourceId": "hino-tottori-chogikai-r8",
+  "files": [
+    {
+      "filename": "R8_3giketukekkaitiran.pdf",
+      "sha256": "e00da931cd17d5bee0e3c1366d2aa99304c15c84247a576b675739b014158953",
+      "bytes": 189273,
+      "fetchedAt": "2026-12-30T06:51:40.087Z",
+      "fetchedFrom": "https://www.town.hino.tottori.jp/secure/40821/R8_3giketukekkaitiran.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "9bc233482d095e5029288b8cc42bd14d8c59cef826fedd5f3b090e7ffbc1ae0a",
+      "bytes": 18433,
+      "fetchedAt": "2026-12-30T06:51:40.641Z",
+      "fetchedFrom": "https://www.town.hino.tottori.jp/reiki/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "k022RG00000418.html",
+      "sha256": "93f7d7e90ae43b2f0556bf299f3364ce2920c0cdb2ace80f1c044dee47f43fe2",
+      "bytes": 6861,
+      "fetchedAt": "2026-12-30T06:51:41.047Z",
+      "fetchedFrom": "https://www.town.hino.tottori.jp/reiki/reiki_honbun/k022RG00000418.html"
+    },
+    {
+      "filename": "1843.htm",
+      "sha256": "7e765627949eac497806e5ca302a1188ecf3349e225184c933d9d897616c694f",
+      "bytes": 38482,
+      "fetchedAt": "2026-12-30T06:51:41.509Z",
+      "fetchedFrom": "https://www.town.hino.tottori.jp/1843.htm"
+    }
+  ]
+}

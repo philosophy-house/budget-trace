@@ -964,6 +964,8 @@ const SHINHIDAKA_LICENSE =
 // ---- 第109巡（2026-11-12・docs/data-sources.md §13-125）のライセンス原文 ----
 const MIYAMA_LICENSE =
   "本ホームページの文章・画像などのコンテンツに関する諸権利は、原則として本市に帰属します。ただし、一部の画像などの著作権は、コンテンツ提供者に帰属します。本ホームページの文書・画像などを無断で使用・転載することを禁止します。";
+const UDA_LICENSE =
+  "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、宇陀市または著作権を有する第三者の財産であり、著作権によって保護されています。";
 const KAMA_LICENSE =
   "本ホームページの文章・画像等のコンテンツに関する諸権利は、原則として本市に帰属します。 但し、一部の画像等の著作権は、コンテンツ提供者に帰属します。 本ホームページの文書・画像等を無断で使用・転載することを禁止します。";
 const MASHIKI_LICENSE = "©2024 Town Mashiki";
@@ -1367,6 +1369,8 @@ const MAKURAZAKI_LICENSE =
   "「枕崎市ウェブサイト」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として枕崎市に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、枕崎市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。";
 const KUNITOMI_LICENSE =
   "国富町ホームページに掲載されている個々の情報(文章、写真、イラストなど)について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。";
+const AISHO_LICENSE =
+  "愛荘町が運営するホームページ（以下、「ホームページ」という）に掲載されている個々の情報（文字、写真、イラスト等）は愛荘町（以下、「当町」）著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されます。ホームページの内容の全部または一部については、適宜の方法で出所を明示することにより、私的使用または引用等著作権法上認められた行為として、引用、転載、複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。ホームページの内容の全部または一部について、当町に無断で改変を行うことはできません。";
 const ARITA_SAGA_LICENSE =
   "有田町ホームページに掲載しているすべての文章や写真、イラスト、画像等、またはプログラムの著作権は有田町またはコンテンツ提供者が保有します。権利者の許可なくこれらの情報を無断で複製・転用・引用・販売といった二次利用することを固く禁じます。";
 const SUSAKI_LICENSE = "Copyright （C） Susaki City All Rights Reserved";
@@ -41828,7 +41832,7 @@ export const SOURCES: SourceEntry[] = [
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "宇陀市（一般会計・団体コード292125）",
-    license: "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、宇陀市または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    license: UDA_LICENSE,
     parser: "kofu-yosansho" as const,
     parserOptions: {
       revenuePage: rp, expenditurePage: rp + 1,
@@ -72569,7 +72573,7 @@ export const SOURCES: SourceEntry[] = [
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "愛荘町（一般会計・団体コード254258）",
-    license: "愛荘町が運営するホームページ（以下、「ホームページ」という）に掲載されている個々の情報（文字、写真、イラスト等）は愛荘町（以下、「当町」）著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されます。ホームページの内容の全部または一部については、適宜の方法で出所を明示することにより、私的使用または引用等著作権法上認められた行為として、引用、転載、複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。ホームページの内容の全部または一部について、当町に無断で改変を行うことはできません。",
+    license: AISHO_LICENSE,
     noDeepLink: true,
     parser: "kofu-yosansho" as const,
     parserOptions: {
@@ -91322,6 +91326,245 @@ export const SOURCES: SourceEntry[] = [
       teisuUrl: "https://www.town.tobe.ehime.jp/section/reiki/reiki_honbun/r061RG00000557.html",
       noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "砥部町議会 議員紹介（令和8年2月6日現在）", "url": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechogikai/3/2282.html"}, {"kind": "議会だより", "title": "とべ議会だより 第85号（令和8年5月1日）", "outsideRaw": "町民の氏名や写真が載る号なので raw に入れない。2026-12-28 に全16ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "砥部町例規集 議会の編の目次（令和8年9月30日現在）", "url": "https://www.town.tobe.ehime.jp/section/reiki/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の18件（定数・委員会条例・会議規則・議員政治倫理条例など）の本文をすべて開いて「会派」0回（2026-12-28）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-28 に例規集の体系目次81ページの全題名と、町議会のページ51件を検索し「政務活動費」「政務調査費」「会派」0件"}]},
       resolution: {"url": "https://www.town.tobe.ehime.jp/material/files/group/17/226.pdf", "title": "令和8年第1回定例会 会議結果", "billNo": "議案第18号", "billName": "令和８年度砥部町一般会計予算", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-13", "result": "可決"},
+    },
+  },
+  // ---- 第241巡: 議会基本条例の無い議会（2026-12-30・docs §6-54） ----
+  {
+    // 潮来市議会（茨城県・団体コード 082236）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。市議会の資料の「会派」は、視察先と来訪したほかの市議会の話だけ（docs §6-54）
+    // 議会基本条例の制定と政務活動費は議会改革調査特別委員会が調査中（令和8年3月25日の報告書で継続調査）。制定されたら画面の文が古くなるので見直す
+    // 賛否（賛成8・反対7・議長1）は議会だより第202号 p.3 にだけあり、同じ号に高校生の氏名があるので入れない。議決結果の PDF には同じ議案第17号の修正動議（否決）の行が直前にある
+    id: "itako-shigikai-r8",
+    title: "令和8年度 潮来市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "潮来市議会",
+    url: null,
+    urls: [
+      "https://www.city.itako.lg.jp/data/doc/1774517939_doc_265_0.pdf",
+      "https://www.city.itako.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html",
+      "https://www.city.itako.lg.jp/reiki_int/reiki_honbun/e053RG00000427.html",
+    ],
+    landingPage: "https://www.city.itako.lg.jp/gikai/gikai-info/page008834.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "潮来市議会（定数16・団体コード082236）",
+    license: ITAKO_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "潮来市議会",
+      teisu: 16,
+      teisuText: "潮来市議会議員の定数は，16人とする",
+      teisuUrl: "https://www.city.itako.lg.jp/reiki_int/reiki_honbun/e053RG00000427.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "潮来市議会 議員紹介（令和8年2月12日現在）", "outsideRaw": "住所と電話番号つきの名簿なので raw に入れない。2026-12-30 にページの全文を検索し「会派」0回"}, {"kind": "議会だより", "title": "潮来市議会だより「みらい」第202号（令和8年4月発行）", "outsideRaw": "高校生の氏名（p.23）があるので raw に入れない。2026-12-30 に文字の層がある p.2〜24 を検索し、ほとんど無い p.1（表紙）を目で読んで「会派」0回"}, {"kind": "例規集", "title": "潮来市例規集 議会の編の目次（令和8年9月1日現在）", "url": "https://www.city.itako.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の13件（定数・委員会条例・会議規則・傍聴規則・議長交際費の支出に関する要綱など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次91ページの全題名を検索し「政務活動費」「政務調査費」0件。市議会のページ147件と PDF 426件にも、交付している記載は無い（議会改革調査特別委員会の報告書・令和8年3月25日に、検討事項として出てくるだけ）"}]},
+      resolution: {"url": "https://www.city.itako.lg.jp/data/doc/1774517939_doc_265_0.pdf", "title": "令和8年第1回議会定例会 潮来市議会会議報告", "billNo": "議案第17号", "billName": "令和８年度潮来市一般会計予算", "sessionLabel": "令和8年第1回議会定例会", "decidedDate": "2026-03-25", "result": "原案可決"},
+    },
+  },
+  {
+    // 宇陀市議会（奈良県・団体コード 292125）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。政務活動費は議員個人に交付（条例第2条「議員の職にある者」）。「宇陀市議会は会派制度を設けておりません」は議員1人の発言（令和6年12月24日の会議録）なので none の根拠にしない（docs §6-54）
+    // ⚠ 例規集（ops-jg.d1-law.com）の議会の編の目次は、検索画面で「第2編 議会」を選んだとき（POST）にだけ出て、固定の URL が無い。raw の reiki_mokuji_02.html はその応答の HTML（2026-12-30 取得）で、取得元には検索画面の URL を書いた。この URL を開くと出るのは編を選ぶ前の画面。「内容現在：令和8年10月5日」もこの画面の表示で、raw には入っていない（raw の「令和8年12月30日 時点」は見た日の日付）
+    // 例規集の2件は URL の末尾がどちらも「init?…」なので、raw の名前を付け直した（阿蘇と同じ）。pipeline:fetch では取り直せない
+    // 一般会計の予算は全会一致（議会だより第43号）。附帯決議つき
+    id: "uda-shigikai-r8",
+    title: "令和8年度 宇陀市議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "宇陀市議会",
+    url: null,
+    urls: [
+      "https://www.city.uda.lg.jp/site/gikai/22943.html",
+      "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1",
+      "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85DFA8F1&houcd=H421901010001",
+      "https://www.city.uda.lg.jp/site/gikai/1402.html",
+    ],
+    landingPage: "https://www.city.uda.lg.jp/site/gikai/22943.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "宇陀市議会（定数12・団体コード292125）",
+    license: UDA_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "宇陀市議会",
+      teisu: 12,
+      teisuText: "第91条第１項の規定により、12人とする",
+      teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85DFA8F1&houcd=H421901010001",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "宇陀市議会 議員名簿（令和8年5月12日現在）", "outsideRaw": "住まいの地区つきの名簿なので raw に入れない。2026-12-30 にページの全文を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "うだ市議会だより みんなのギカイ 第43号（令和8年5月1日）", "outsideRaw": "議員でない人の氏名（p.10・印字9 の教育長）があるので raw に入れない。2026-12-30 に文字の層がある p.3〜12 を検索し、無い p.1・2 を目で読んで「会派」0回"}, {"kind": "例規集", "title": "宇陀市例規集 議会の編の目次（令和8年10月5日現在。例規集の画面で「第2編 議会」を選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1", "reviewed": "議会の編の13件（定数・委員会条例・会議規則・政務活動費の交付に関する条例と規則など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "宇陀市議会 政務活動費（2024年12月16日更新）", "url": "https://www.city.uda.lg.jp/site/gikai/1402.html"}]},
+      resolution: {"url": "https://www.city.uda.lg.jp/site/gikai/22943.html", "title": "令和8年3月第1回定例会審議結果", "billNo": "議案第21号", "billName": "令和8年度宇陀市一般会計予算について", "sessionLabel": "令和8年3月第1回定例会", "decidedDate": "2026-03-23", "result": "原案可決"},
+    },
+  },
+  // ---- 第243巡（議会基本条例の無い議会・中部・2026-12-30・docs §6-56） ----
+  {
+    // 西桂町議会（山梨県・団体コード 194239）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。議会の章10件の本文・例規集の全編の題名・議会のページと PDF 377件で「会派」0回（文字の層が無い・化けているページは目で読んだ。docs §6-56）
+    // 議決: 議会結果報告書（令和8年3月19日・町長あて）p.2 の表の行「議案第11号 令和８年度西桂町一般会計予算 令和8年3月19日 原案可決(全員賛成)」。議員ごとの賛否は無い
+    // 会議録（R0803honkaigi.pdf）とだより第128号は、教育委員などの氏名と地区があるので raw に入れない
+    id: "nishikatsura-chogikai-r8",
+    title: "令和8年度 西桂町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "西桂町議会",
+    url: null,
+    urls: [
+      "https://www.town.nishikatsura.yamanashi.jp/div/0011/pdf/keiziban/R0803giketsukekka.pdf",
+      "https://www1.g-reiki.net/town.nishikatsura/reiki_taikei/r_taikei_02_01.html",
+      "https://www1.g-reiki.net/town.nishikatsura/reiki_honbun/e656RG00000013.html",
+    ],
+    landingPage: "https://www.town.nishikatsura.yamanashi.jp/Info/1326",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "西桂町議会（定数9・団体コード194239）",
+    license: "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "西桂町議会",
+      teisu: 9,
+      teisuText: "西桂町議会の議員の定数は、9人とする",
+      teisuUrl: "https://www1.g-reiki.net/town.nishikatsura/reiki_honbun/e656RG00000013.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "西桂町議会 議員名簿（2026年12月17日更新）", "outsideRaw": "議員の生年月日と住所があるので raw に入れない。2026-12-30 に全文を見て「会派」0回。党派の欄は9人とも「無所属」"}, {"kind": "議会だより", "title": "西桂町議会だより 第128号（令和8年5月13日発行）", "outsideRaw": "教育長・教育委員の氏名と住んでいる地区があるので raw に入れない。2026-12-30 に全ページの文字を検索し、文字の層の乱れた6・7ページは目で読んで「会派」0回"}, {"kind": "例規集", "title": "西桂町例規集 議会の章の目次（令和8年6月30日現在）", "url": "https://www1.g-reiki.net/town.nishikatsura/reiki_taikei/r_taikei_02_01.html", "reviewed": "議会の章の10件（定数・委員会条例・会議規則・議員政治倫理条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次66ページの全題名と、町議会のページ・PDF 377件を検索し「政務活動費」「政務調査費」「会派」0件"}]},
+      resolution: {"url": "https://www.town.nishikatsura.yamanashi.jp/div/0011/pdf/keiziban/R0803giketsukekka.pdf", "title": "西桂町議会 令和8年3月定例会 議会結果報告書", "billNo": "議案第11号", "billName": "令和８年度西桂町一般会計予算", "sessionLabel": "令和８年３月定例会", "decidedDate": "2026-03-19", "result": "原案可決(全員賛成)"},
+    },
+  },
+  {
+    // 朝日町議会（三重県・団体コード 243434）。富山・山形の朝日町とは別の団体。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。政務活動費は議員個人に交付（条例第3条「議員の職にある者」）（docs §6-56）
+    // 議決: 会議録検索システム（kensakusystem.jp）の 3月16日の会議録「日程第１７ 議案第１９号 令和８年度朝日町一般会計予算については、原案どおり可決いたしました。」（異議なしの採決）。議決日は同じ会議録の議事日程。GET の固定 URL（Shift_JIS の HTML・守口と同じ）で、.html を付けて持つ（transform ext:.html）
+    // 議決事件一覧（8-1giketukekka.pdf）は人権擁護委員の候補者の氏名があるので raw に入れない
+    id: "asahi-mie-chogikai-r8",
+    title: "令和8年度 朝日町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "朝日町議会",
+    url: null,
+    urls: [
+      "https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/0/10/1//0/0",
+      "https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/24452/10/1//0/0",
+      "https://www2.town.asahi.mie.jp/reiki/reiki_taikei/r_taikei_02.html",
+      "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000009.html",
+      "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000584.html",
+    ],
+    landingPage: "https://www2.town.asahi.mie.jp/www/genre/1539742925334/index.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "朝日町議会（定数11・団体コード243434）",
+    license: "Copyright © Asahi Town. All Rights Reserved.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "朝日町議会",
+      teisu: 11,
+      teisuText: "朝日町議会議員の定数は、11人とする",
+      teisuUrl: "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000009.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "朝日町議会 議員名簿（令和7年4月30日現在）", "outsideRaw": "議員の住所があるので raw に入れない。2026-12-30 に全ページを見て「会派」0回。各議員の欄は「所属党派」で全員「無所属」"}, {"kind": "議会だより", "title": "朝日町ぎかいだより No.202（令和8年5月1日発行）", "outsideRaw": "町民の写真と、人権擁護委員の候補者の氏名が載る号なので raw に入れない。2026-12-30 に全14ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "朝日町例規集 議会の編の目次（令和8年9月10日現在）", "url": "https://www2.town.asahi.mie.jp/reiki/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の8件（定数・委員会条例・会議規則・政務活動費の交付に関する条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "朝日町議会政務活動費の交付に関する条例（平成24年条例第16号）", "url": "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000584.html"}]},
+      resolution: {"url": "https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/24452/10/1//0/0", "alsoUrls": ["https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/0/10/1//0/0"], "title": "令和8年第1回定例会 会議録（3月16日）", "billNo": "議案第19号", "billName": "令和８年度朝日町一般会計予算", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-16", "result": "原案どおり可決", "farOk": ["decidedDate"], "decidedDateText": "令和８年３月１６日"},
+    },
+  },
+  {
+    // 川越町議会（三重県・団体コード 243442）。埼玉県の川越市とは別の団体。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。政務活動費は議員個人に交付（条例第3条「議員の職にある者」）（docs §6-56）
+    // 議決: 議決事件の一覧（ji.pdf）の行「議案第１０号 令和８年度川越町一般会計予算 令和8年3月18日 可決」。議員ごとの賛否は無い。⚠ だより No.188 は「全会一致」、会議録は「起立多数」で食い違うので、賛否の人数は書かない
+    // 名簿は定数12・11人で、令和7年5月14日更新（欠員と書いた原文は未発見）。noDeepLink は予算の行と同じ
+    id: "kawagoe-mie-chogikai-r8",
+    title: "令和8年度 川越町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "川越町議会",
+    url: null,
+    urls: [
+      "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/003/935/ji.pdf",
+      "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/bunya_001000000200000010000.html",
+      "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/H412901010001/H412901010001_j.html",
+      "https://www.town.kawagoe.mie.jp/gyousei/gikai/1002206.html",
+      "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/H424901010009/H424901010009_j.html",
+    ],
+    landingPage: "https://www.town.kawagoe.mie.jp/gyousei/gikai/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "川越町議会（定数12・団体コード243442）",
+    license: "当ホームページで提供するすべてのコンテンツ（情報・文章・画像など)について、権利者の許可なく複製・転用・販売といった二次利用をすることを固く禁じます。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "川越町議会",
+      teisu: 12,
+      teisuText: "川越町議会の議員の定数は、12人とする",
+      teisuUrl: "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/H412901010001/H412901010001_j.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "川越町議会 議員名簿（令和7年5月14日更新）", "url": "https://www.town.kawagoe.mie.jp/gyousei/gikai/1002206.html"}, {"kind": "議会だより", "title": "かわごえ議会だより No.188（令和8年5月1日発行）", "outsideRaw": "紙面の1〜3・7ページが画像で、町民の写真が載るので raw に入れない。2026-12-30 に4〜6ページは文字を検索し、画像の1〜3・7ページは目で読んで「会派」0回"}, {"kind": "例規集", "title": "川越町例規集 議会の章の目次（令和8年9月30日現在）", "url": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/bunya_001000000200000010000.html", "reviewed": "議会の章の9件（定数・委員会条例・会議規則・政務活動費の交付に関する条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "川越町議会政務活動費の交付に関する条例（平成24年条例第9号）", "url": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/H424901010009/H424901010009_j.html"}]},
+      resolution: {"url": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/003/935/ji.pdf", "title": "令和８年第１回定例会 議決事件", "billNo": "議案第10号", "billName": "令和８年度川越町一般会計予算", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-18", "result": "可決"},
+    },
+  },
+  {
+    // 度会町議会（三重県・団体コード 244708）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。議会の編9件の本文・例規集の全編の題名・議会のページと PDF 289件で「会派」0回（文字の層が無いページは縦書きも読める文字認識と目で読んだ。docs §6-56）
+    // 議決: 会議録（3月12日）印字 p.45「議案第１号 令和８年度度会町一般会計予算に対し、原案に賛成の方の挙手を求めます。」「賛成全員であります。よって、議案第１号は、原案どおり可決されました。」。議員ごとの表は無い。出席10人・欠席なし（定数11・欠員1）
+    // 会議録とだより 2026年5月号は全ページを読み、議員と町の機関のほかに個人の氏名・住所が無いことを確かめた（一般質問に、姓を含む医院の名前が1か所ある）。noDeepLink は予算の行と同じ
+    id: "watarai-chogikai-r8",
+    title: "令和8年度 度会町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "度会町議会",
+    url: null,
+    urls: [
+      "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3774/R080312kaigiroku.pdf",
+      "https://www1.g-reiki.net/watarai/reiki_taikei/r_taikei_02.html",
+      "https://www1.g-reiki.net/watarai/reiki_honbun/i654RG00000008.html",
+      "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3710/gikaidayori2026.5.pdf",
+    ],
+    landingPage: "https://www.town.watarai.lg.jp/contents_detail.php?co=cat&frmId=3774&frmCd=8-6-0-0-0",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "度会町議会（定数11・団体コード244708）",
+    license: "度会町ホームページに掲載している記事や写真、イラストなどの著作権は、度会町およびコンテンツの提供者に帰属します。著作権は、法律や国際条約で保護されています。このホームページに掲載されているコンテンツを、私的な利用、その他法律で認める範囲を超えて許可なく使用・複製・転載できません。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "度会町議会",
+      teisu: 11,
+      teisuText: "度会町議会議員の定数を次のとおり定める。11人",
+      teisuUrl: "https://www1.g-reiki.net/watarai/reiki_honbun/i654RG00000008.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "度会町議会議員名簿（令和6年10月7日）", "outsideRaw": "議員の住所と電話があるので raw に入れない。2026-12-30 に全1ページを見て「会派」0回。欄は番号・氏名・郵便番号・住所・電話番号"}, {"kind": "議会だより", "title": "度会町議会だより 2026年（令和8年）5月号", "url": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3710/gikaidayori2026.5.pdf"}, {"kind": "例規集", "title": "度会町例規集 議会の編の目次（令和8年9月30日現在）", "url": "https://www1.g-reiki.net/watarai/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の9件（定数・委員会条例・会議規則・ハラスメント防止条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次71ページの全題名と、町議会のページ・PDF 289件を検索し「政務活動費」「政務調査費」「会派」0件"}]},
+      resolution: {"url": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3774/R080312kaigiroku.pdf", "title": "令和8年第1回度会町議会定例会 会議録（3月12日）", "billNo": "議案第1号", "billName": "令和８年度度会町一般会計予算", "sessionLabel": "令和8年第1回度会町議会定例会", "decidedDate": "2026-03-12", "result": "原案どおり可決", "afterWindow": 120, "farOk": ["decidedDate"], "decidedDateText": "招集年月日 令和８年３月12日"},
+    },
+  },
+  // ---- 第243巡ここまで ----
+  // ---- 議会基本条例の無い議会（第244巡・2026-12-30・docs §6-57） ----
+  {
+    // 愛荘町議会（滋賀県・団体コード 254258）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。「愛荘町議会改革条例」（平成26年条例第2号・r304RG00001042）は議会と議員の活動原則などを定めるが、題名が議会基本条例ではないので
+    // 議会基本条例とは数えず、例規集の確認の1件として全14条を読んだ（「会派」0回。docs §6-57）。議員名簿のページ（2113.html）は議員の住所が載るので、住所の無い議員構成の PDF を使う
+    // 賛否（賛成10・反対1・議長1）は議会だより第81号にだけあり、児童の氏名があるので入れない
+    id: "aisho-chogikai-r8",
+    title: "令和8年度 愛荘町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "愛荘町議会",
+    url: null,
+    urls: [
+      "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html",
+      "https://www.town.aisho.shiga.jp/section/reiki_taikei/r_taikei_02.html",
+      "https://www.town.aisho.shiga.jp/section/reiki_honbun/r304RG00000988.html",
+      "https://www.town.aisho.shiga.jp/material/files/group/2/20260305.pdf",
+    ],
+    landingPage: "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "愛荘町議会（定数12・団体コード254258）",
+    license: AISHO_LICENSE,
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "愛荘町議会",
+      teisu: 12,
+      teisuText: "愛荘町議会議員の定数は、12人とする",
+      teisuUrl: "https://www.town.aisho.shiga.jp/section/reiki_honbun/r304RG00000988.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "愛荘町議会議員構成（令和8年3月5日現在）", "url": "https://www.town.aisho.shiga.jp/material/files/group/2/20260305.pdf"}, {"kind": "議会だより", "title": "愛荘町議会だより No.81（令和8年5月20日）", "outsideRaw": "児童の氏名が載る号なので raw に入れない。2026-12-30 に全13ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "愛荘町例規集 議会の編の目次（令和8年10月3日現在）", "url": "https://www.town.aisho.shiga.jp/section/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の19件（議会改革条例・定数・委員会条例・会議規則など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次78ページの全題名を検索し「政務活動費」「政務調査費」0件。町議会のページと PDF 706件でこの語が出るのは、視察先の条例と住民の意見に触れた記事だけ"}]},
+      resolution: {"url": "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html", "title": "令和8年3月愛荘町議会定例会 議決結果", "billNo": "議案第14号", "billName": "令和8年度愛荘町一般会計予算", "sessionLabel": "令和8年3月愛荘町議会定例会", "decidedDate": "2026-03-23", "result": "原案可決"},
+    },
+  },
+  {
+    // 日野町議会（鳥取県・団体コード 314021。滋賀県の日野町 253839 とは別）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認。docs §6-57）
+    // 賛否（○8・×1）は議会だより第147号にだけあり、記号の凡例が無く町民の氏名もあるので入れない。議決結果の一覧表の議案番号は「11」とだけある
+    id: "hino-tottori-chogikai-r8",
+    title: "令和8年度 日野町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "日野町議会（鳥取県）",
+    url: null,
+    urls: [
+      "https://www.town.hino.tottori.jp/secure/40821/R8_3giketukekkaitiran.pdf",
+      "https://www.town.hino.tottori.jp/reiki/reiki_taikei/r_taikei_02.html",
+      "https://www.town.hino.tottori.jp/reiki/reiki_honbun/k022RG00000418.html",
+      "https://www.town.hino.tottori.jp/1843.htm",
+    ],
+    landingPage: "https://www.town.hino.tottori.jp/3589.htm",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "日野町議会（定数10・団体コード314021）",
+    license: HINO_TOTTORI_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "日野町議会",
+      teisu: 10,
+      teisuText: "日野町議会の議員の定数は、10人とする",
+      teisuUrl: "https://www.town.hino.tottori.jp/reiki/reiki_honbun/k022RG00000418.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "日野町議会 議員紹介（令和5年5月24日現在）", "url": "https://www.town.hino.tottori.jp/1843.htm"}, {"kind": "議会だより", "title": "ひの議会だより No.147（令和8年5月発行）", "outsideRaw": "町民の氏名が載る号なので raw に入れない。2026-12-30 に全12ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "日野町例規集 議会の編の目次（令和8年9月17日現在）", "url": "https://www.town.hino.tottori.jp/reiki/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の19件（定数・委員会条例・会議規則・全員協議会規程など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次72ページの全題名と、町議会のページと PDF 375件（画像の PDF は文字認識）を検索し「政務活動費」「政務調査費」「会派」0件"}]},
+      resolution: {"url": "https://www.town.hino.tottori.jp/secure/40821/R8_3giketukekkaitiran.pdf", "title": "令和８年３月 第２回日野町議会定例会付議議案 議決結果一覧表", "billNo": "11", "billName": "令和8年度日野町一般会計予算", "sessionLabel": "令和８年３月 第２回日野町議会定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
     },
   },
   // ---- 議会基本条例の無い議会の調べ直し（第245巡・2026-12-30・docs §6-58） ----

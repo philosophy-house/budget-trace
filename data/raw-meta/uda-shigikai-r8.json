@@ -1,0 +1,33 @@
+{
+  "sourceId": "uda-shigikai-r8",
+  "files": [
+    {
+      "filename": "22943.html",
+      "sha256": "47f8655129df75ba4e6386b98436366febc6a9e184f71842a7f9dd91423bd803",
+      "bytes": 47814,
+      "fetchedAt": "2026-12-30T06:52:59.719Z",
+      "fetchedFrom": "https://www.city.uda.lg.jp/site/gikai/22943.html"
+    },
+    {
+      "filename": "reiki_mokuji_02.html",
+      "sha256": "861024e7273fe80974eda872958248da33f98453e0f3b2450153a91eb3413b3c",
+      "bytes": 31399,
+      "fetchedAt": "2026-12-30T06:53:00.351Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1"
+    },
+    {
+      "filename": "reiki_H421901010001.html",
+      "sha256": "667d54cf4b62b5a4540c46ed018915abd6dbb37fc84324f7a581aac37c57beb8",
+      "bytes": 133404,
+      "fetchedAt": "2026-12-30T06:53:00.420Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85DFA8F1&houcd=H421901010001"
+    },
+    {
+      "filename": "1402.html",
+      "sha256": "85001493e45e07b913a8db90320cd7ea00bef142b710da02e6fd88dcaa506d84",
+      "bytes": 27004,
+      "fetchedAt": "2026-12-30T06:53:00.503Z",
+      "fetchedFrom": "https://www.city.uda.lg.jp/site/gikai/1402.html"
+    }
+  ]
+}
