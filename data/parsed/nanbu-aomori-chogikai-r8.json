@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nanbu-aomori-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-30T08:02:48.977Z",
+  "fiscalYear": "R8",
+  "body": "南部町議会",
+  "seats": 16,
+  "asOf": "2026-03-13",
+  "teisu": 16,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "南部町議会 議員名簿（令和5年10月13日現在）",
+        "url": "https://www.town.aomori-nanbu.lg.jp/site/gikai/1223.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "なんぶ議会だより 第84号（広報なんぶちょう 令和8年6月号に掲載）"
+      },
+      {
+        "kind": "例規集",
+        "title": "南部町例規集 議会の編の目次（令和8年9月16日現在。例規集の画面で「第2編 議会」を選ぶと出る）",
+        "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A7A0267D1"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２号",
+    "billName": "令和８年度南部町一般会計予算",
+    "sessionLabel": "第137回南部町議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "7337.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "第137回 南部町議会定例会 議案審議結果",
+  "resultTitle": "第137回 南部町議会定例会 議案審議結果"
+}
