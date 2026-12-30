@@ -28030,6 +28030,68 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "163210": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "舟橋村議会",
+      "seats": 7,
+      "teisu": 7,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第3号",
+        "billName": "令和８年度舟橋村一般会計予算",
+        "sessionLabel": "令和8年3月舟橋村議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 舟橋村議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "舟橋村議会議員名簿（令和8年10月23日作成）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "ふなはし議会だより No.52（2026年5月1日）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "舟橋村例規集 全編の目次（2026年12月25日現在）",
+            "source": {
+              "title": "舟橋村例規集 全編の目次（2026年12月25日現在）",
+              "localUrl": "/sources/funahashi-songikai-r8/index.html",
+              "originUrl": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html",
+              "archiveUrl": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年3月舟橋村議会定例会会議録（第3号）",
+        "localUrl": "/sources/funahashi-songikai-r8/3gou_r8_3.pdf",
+        "originUrl": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf",
+        "archiveUrl": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "170003": [
     {
       "fy": "R8",
@@ -65054,6 +65116,77 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/mitoyo-shigikai-r8/mitoyo_81giankekkahp.pdf",
         "originUrl": "https://www.city.mitoyo.lg.jp/material/files/group/3/81giankekkahp.pdf",
         "archiveUrl": "https://web.archive.org/web/20261031083829/https://www.city.mitoyo.lg.jp/material/files/group/3/81giankekkahp.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "373249": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "小豆島町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第7号",
+        "billName": "令和8年度小豆島町一般会計予算",
+        "sessionLabel": "令和8年第1回定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 小豆島町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "小豆島町議会 議員名簿（令和8年5月1日時点）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "しょうどしま議会だより No.80（令和8年5月1日発行）",
+            "source": {
+              "title": "しょうどしま議会だより No.80（令和8年5月1日発行）",
+              "localUrl": "/sources/shodoshima-chogikai-r8/gikaidayori2605.pdf",
+              "originUrl": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
+              "archiveUrl": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf"
+            }
+          },
+          {
+            "kind": "例規集",
+            "title": "小豆島町例規集 議会の編の目次（令和8年10月1日現在）",
+            "source": {
+              "title": "小豆島町例規集 議会の編の目次（令和8年10月1日現在）",
+              "localUrl": "/sources/shodoshima-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "小豆島町議会 議会費等（「政務調査費 なし」・2024年4月12日更新）",
+            "source": {
+              "title": "小豆島町議会 議会費等（「政務調査費 なし」・2024年4月12日更新）",
+              "localUrl": "/sources/shodoshima-chogikai-r8/3518.html",
+              "originUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
+              "archiveUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "小豆島町議会 令和8年第1回定例会日程（3月議会） 審議内容について",
+        "localUrl": "/sources/shodoshima-chogikai-r8/9350.html",
+        "originUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html",
+        "archiveUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html"
       },
       "minutesUrl": null,
       "newsletterUrl": null
