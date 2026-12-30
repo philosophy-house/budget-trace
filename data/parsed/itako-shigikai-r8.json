@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "itako-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-30T06:53:07.000Z",
+  "fiscalYear": "R8",
+  "body": "潮来市議会",
+  "seats": 16,
+  "asOf": "2026-03-25",
+  "teisu": 16,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "潮来市議会 議員紹介（令和8年2月12日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "潮来市議会だより「みらい」第202号（令和8年4月発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "潮来市例規集 議会の編の目次（令和8年9月1日現在）",
+        "url": "https://www.city.itako.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第17号",
+    "billName": "令和８年度潮来市一般会計予算",
+    "sessionLabel": "令和8年第1回議会定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "1774517939_doc_265_0.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第1回議会定例会 潮来市議会会議報告",
+  "resultTitle": "令和8年第1回議会定例会 潮来市議会会議報告"
+}

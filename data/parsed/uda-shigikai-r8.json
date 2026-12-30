@@ -1,0 +1,49 @@
+{
+  "docType": "council-composition",
+  "sourceId": "uda-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-30T06:53:09.187Z",
+  "fiscalYear": "R8",
+  "body": "宇陀市議会",
+  "seats": 12,
+  "asOf": "2026-03-23",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "宇陀市議会 議員名簿（令和8年5月12日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "うだ市議会だより みんなのギカイ 第43号（令和8年5月1日）"
+      },
+      {
+        "kind": "例規集",
+        "title": "宇陀市例規集 議会の編の目次（令和8年12月30日時点）",
+        "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "宇陀市議会 政務活動費（2024年12月16日更新）",
+        "url": "https://www.city.uda.lg.jp/site/gikai/1402.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第21号",
+    "billName": "令和8年度宇陀市一般会計予算について",
+    "sessionLabel": "令和8年3月第1回定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "22943.html"
+    }
+  },
+  "rosterTitle": "令和8年3月第1回定例会審議結果",
+  "resultTitle": "令和8年3月第1回定例会審議結果"
+}

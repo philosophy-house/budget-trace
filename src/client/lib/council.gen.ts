@@ -55675,6 +55675,72 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "292125": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "宇陀市議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-23",
+      "asOfLabel": "2026年3月23日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第21号",
+        "billName": "令和8年度宇陀市一般会計予算について",
+        "sessionLabel": "令和8年3月第1回定例会",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 宇陀市議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "宇陀市議会 議員名簿（令和8年5月12日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "うだ市議会だより みんなのギカイ 第43号（令和8年5月1日）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "宇陀市例規集 議会の編の目次（令和8年12月30日時点）",
+            "source": {
+              "title": "宇陀市例規集 議会の編の目次（令和8年12月30日時点）",
+              "localUrl": "/sources/uda-shigikai-r8/reiki_mokuji_02.html",
+              "originUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1",
+              "archiveUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "宇陀市議会 政務活動費（2024年12月16日更新）",
+            "source": {
+              "title": "宇陀市議会 政務活動費（2024年12月16日更新）",
+              "localUrl": "/sources/uda-shigikai-r8/1402.html",
+              "originUrl": "https://www.city.uda.lg.jp/site/gikai/1402.html",
+              "archiveUrl": "https://www.city.uda.lg.jp/site/gikai/1402.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年3月第1回定例会審議結果",
+        "localUrl": "/sources/uda-shigikai-r8/22943.html",
+        "originUrl": "https://www.city.uda.lg.jp/site/gikai/22943.html",
+        "archiveUrl": "https://www.city.uda.lg.jp/site/gikai/22943.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "300004": [
     {
       "fy": "R8",
@@ -92249,6 +92315,68 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/ugo-chogikai-r8/令和８年３月定例会会議録（第５日）.pdf",
         "originUrl": "https://www.town.ugo.lg.jp/uploads/user/gikaijimu/File/%EF%BC%B28/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%93%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2%EF%BC%88%E7%AC%AC%EF%BC%95%E6%97%A5%EF%BC%89.pdf",
         "archiveUrl": "https://web.archive.org/web/20261226134231/https://www.town.ugo.lg.jp/uploads/user/gikaijimu/File/%EF%BC%B28/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%93%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2%EF%BC%88%E7%AC%AC%EF%BC%95%E6%97%A5%EF%BC%89.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "082236": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "潮来市議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2026-03-25",
+      "asOfLabel": "2026年3月25日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第17号",
+        "billName": "令和８年度潮来市一般会計予算",
+        "sessionLabel": "令和8年第1回議会定例会",
+        "decidedDate": "2026-03-25",
+        "decidedDateLabel": "令和8年3月25日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 潮来市議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "潮来市議会 議員紹介（令和8年2月12日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "潮来市議会だより「みらい」第202号（令和8年4月発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "潮来市例規集 議会の編の目次（令和8年9月1日現在）",
+            "source": {
+              "title": "潮来市例規集 議会の編の目次（令和8年9月1日現在）",
+              "localUrl": "/sources/itako-shigikai-r8/r_taikei_02.html",
+              "originUrl": "https://www.city.itako.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www.city.itako.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回議会定例会 潮来市議会会議報告",
+        "localUrl": "/sources/itako-shigikai-r8/1774517939_doc_265_0.pdf",
+        "originUrl": "https://www.city.itako.lg.jp/data/doc/1774517939_doc_265_0.pdf",
+        "archiveUrl": "https://www.city.itako.lg.jp/data/doc/1774517939_doc_265_0.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null

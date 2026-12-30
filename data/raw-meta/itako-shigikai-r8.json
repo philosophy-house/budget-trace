@@ -1,0 +1,26 @@
+{
+  "sourceId": "itako-shigikai-r8",
+  "files": [
+    {
+      "filename": "1774517939_doc_265_0.pdf",
+      "sha256": "bb0657059f14a07f7ec36fef209aaf4edb1e61315b27cf34729294f7670a7ea1",
+      "bytes": 78919,
+      "fetchedAt": "2026-12-30T06:53:03.254Z",
+      "fetchedFrom": "https://www.city.itako.lg.jp/data/doc/1774517939_doc_265_0.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "d18dac6f64c8044ad237d9818d2a7308ad9629adb103e0b8287fcd81ffccd755",
+      "bytes": 19295,
+      "fetchedAt": "2026-12-30T06:53:03.810Z",
+      "fetchedFrom": "https://www.city.itako.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "e053RG00000427.html",
+      "sha256": "1ad5e759e4d75a4ec42b6c343a96dfb067262e5cd49d0ddd4d4bdded7d6ebbe6",
+      "bytes": 8742,
+      "fetchedAt": "2026-12-30T06:53:04.195Z",
+      "fetchedFrom": "https://www.city.itako.lg.jp/reiki_int/reiki_honbun/e053RG00000427.html"
+    }
+  ]
+}
