@@ -28030,68 +28030,6 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
-  "163210": [
-    {
-      "fy": "R8",
-      "fyLabel": "令和8年度 当初予算",
-      "body": "舟橋村議会",
-      "seats": 7,
-      "teisu": 7,
-      "asOf": "2026-03-13",
-      "asOfLabel": "2026年3月13日",
-      "factions": [],
-      "resolution": {
-        "billNo": "議案第3号",
-        "billName": "令和８年度舟橋村一般会計予算",
-        "sessionLabel": "令和8年3月舟橋村議会定例会",
-        "decidedDate": "2026-03-13",
-        "decidedDateLabel": "令和8年3月13日",
-        "result": "可決"
-      },
-      "sourceTitle": "令和8年度 舟橋村議会の構成（会派の記載なし）と当初予算の議決",
-      "membersKnown": false,
-      "noFactions": {
-        "status": "not-found",
-        "checked": [
-          {
-            "kind": "議員名簿",
-            "title": "舟橋村議会議員名簿（令和8年10月23日作成）",
-            "source": null
-          },
-          {
-            "kind": "議会だより",
-            "title": "ふなはし議会だより No.52（2026年5月1日）",
-            "source": null
-          },
-          {
-            "kind": "例規集",
-            "title": "舟橋村例規集 全編の目次（2026年12月25日現在）",
-            "source": {
-              "title": "舟橋村例規集 全編の目次（2026年12月25日現在）",
-              "localUrl": "/sources/funahashi-songikai-r8/index.html",
-              "originUrl": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html",
-              "archiveUrl": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html"
-            }
-          },
-          {
-            "kind": "政務活動費",
-            "title": "政務活動費の条例・公開ページ",
-            "source": null,
-            "absent": true
-          }
-        ]
-      },
-      "roster": null,
-      "result": {
-        "title": "令和8年3月舟橋村議会定例会会議録（第3号）",
-        "localUrl": "/sources/funahashi-songikai-r8/3gou_r8_3.pdf",
-        "originUrl": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf",
-        "archiveUrl": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf"
-      },
-      "minutesUrl": null,
-      "newsletterUrl": null
-    }
-  ],
   "170003": [
     {
       "fy": "R8",

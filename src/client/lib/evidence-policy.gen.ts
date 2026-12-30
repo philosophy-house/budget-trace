@@ -69715,24 +69715,6 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
-  "/sources/funahashi-songikai-r8/3gou_r8_3.pdf": {
-    "mode": "origin",
-    "href": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf",
-    "license": "Copyright © Funahashi-mura All rights reserved.",
-    "target": "file"
-  },
-  "/sources/funahashi-songikai-r8/index.html": {
-    "mode": "origin",
-    "href": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html",
-    "license": "Copyright © Funahashi-mura All rights reserved.",
-    "target": "page"
-  },
-  "/sources/funahashi-songikai-r8/110000007.html": {
-    "mode": "origin",
-    "href": "https://public2.legalcrud.com/funahashi_vill/reiki/act/110000007.html",
-    "license": "Copyright © Funahashi-mura All rights reserved.",
-    "target": "page"
-  },
   "/sources/asahi-mie-chogikai-r8/GetText3_R080316A_0.html": {
     "mode": "origin",
     "href": "https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/0/10/1//0/0",
