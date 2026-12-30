@@ -46266,6 +46266,73 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "254258": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "愛荘町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-23",
+      "asOfLabel": "2026年3月23日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第14号",
+        "billName": "令和8年度愛荘町一般会計予算",
+        "sessionLabel": "令和8年3月愛荘町議会定例会",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 愛荘町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "愛荘町議会議員構成（令和8年3月5日現在）",
+            "source": {
+              "title": "愛荘町議会議員構成（令和8年3月5日現在）",
+              "localUrl": "/sources/aisho-chogikai-r8/20260305.pdf",
+              "originUrl": "https://www.town.aisho.shiga.jp/material/files/group/2/20260305.pdf",
+              "archiveUrl": "https://www.town.aisho.shiga.jp/material/files/group/2/20260305.pdf"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "愛荘町議会だより No.81（令和8年5月20日）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "愛荘町例規集 議会の編の目次（令和8年10月3日現在）",
+            "source": {
+              "title": "愛荘町例規集 議会の編の目次（令和8年10月3日現在）",
+              "localUrl": "/sources/aisho-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www.town.aisho.shiga.jp/section/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www.town.aisho.shiga.jp/section/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年3月愛荘町議会定例会 議決結果",
+        "localUrl": "/sources/aisho-chogikai-r8/14711.html",
+        "originUrl": "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html",
+        "archiveUrl": "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "254428": [
     {
       "fy": "R8",
@@ -58116,6 +58183,73 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "archiveUrl": "https://web.archive.org/web/20261226140427/https://www.houki-town.jp/user/filer_public/dc/d9/dcd938a2-a02a-4c51-9b32-0074ea4a5639/yi-an-nidui-suruyi-yuan-nozan-fou.pdf"
         }
       }
+    }
+  ],
+  "314021": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "日野町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [],
+      "resolution": {
+        "billNo": "11",
+        "billName": "令和8年度日野町一般会計予算",
+        "sessionLabel": "令和８年３月 第２回日野町議会定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 日野町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "日野町議会 議員紹介（令和5年5月24日現在）",
+            "source": {
+              "title": "日野町議会 議員紹介（令和5年5月24日現在）",
+              "localUrl": "/sources/hino-tottori-chogikai-r8/1843.htm",
+              "originUrl": "https://www.town.hino.tottori.jp/1843.htm",
+              "archiveUrl": "https://www.town.hino.tottori.jp/1843.htm"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "ひの議会だより No.147（令和8年5月発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "日野町例規集 議会の編の目次（令和8年9月17日現在）",
+            "source": {
+              "title": "日野町例規集 議会の編の目次（令和8年9月17日現在）",
+              "localUrl": "/sources/hino-tottori-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www.town.hino.tottori.jp/reiki/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www.town.hino.tottori.jp/reiki/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年３月 第２回日野町議会定例会付議議案 議決結果一覧表",
+        "localUrl": "/sources/hino-tottori-chogikai-r8/R8_3giketukekkaitiran.pdf",
+        "originUrl": "https://www.town.hino.tottori.jp/secure/40821/R8_3giketukekkaitiran.pdf",
+        "archiveUrl": "https://www.town.hino.tottori.jp/secure/40821/R8_3giketukekkaitiran.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
     }
   ],
   "314030": [

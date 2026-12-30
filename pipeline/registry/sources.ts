@@ -1367,6 +1367,8 @@ const MAKURAZAKI_LICENSE =
   "「枕崎市ウェブサイト」（以下、当サイトといいます）に掲載されている情報（文章、写真、イラスト、画像等の各ファイル）およびその内容に関する諸権利は、原則として枕崎市に帰属し、国際条約・法律等によって保護されています（一部の画像等の著作権は、原著作者が所有しています）。また、当サイトに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、枕崎市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。";
 const KUNITOMI_LICENSE =
   "国富町ホームページに掲載されている個々の情報(文章、写真、イラストなど)について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。";
+const AISHO_LICENSE =
+  "愛荘町が運営するホームページ（以下、「ホームページ」という）に掲載されている個々の情報（文字、写真、イラスト等）は愛荘町（以下、「当町」）著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されます。ホームページの内容の全部または一部については、適宜の方法で出所を明示することにより、私的使用または引用等著作権法上認められた行為として、引用、転載、複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。ホームページの内容の全部または一部について、当町に無断で改変を行うことはできません。";
 const ARITA_SAGA_LICENSE =
   "有田町ホームページに掲載しているすべての文章や写真、イラスト、画像等、またはプログラムの著作権は有田町またはコンテンツ提供者が保有します。権利者の許可なくこれらの情報を無断で複製・転用・引用・販売といった二次利用することを固く禁じます。";
 const SUSAKI_LICENSE = "Copyright （C） Susaki City All Rights Reserved";
@@ -72569,7 +72571,7 @@ export const SOURCES: SourceEntry[] = [
     kind: "pdf" as const,
     fiscalYear: fy,
     scope: "愛荘町（一般会計・団体コード254258）",
-    license: "愛荘町が運営するホームページ（以下、「ホームページ」という）に掲載されている個々の情報（文字、写真、イラスト等）は愛荘町（以下、「当町」）著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに日本国著作権法および国際条約により保護されます。ホームページの内容の全部または一部については、適宜の方法で出所を明示することにより、私的使用または引用等著作権法上認められた行為として、引用、転載、複製を行うことができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。ホームページの内容の全部または一部について、当町に無断で改変を行うことはできません。",
+    license: AISHO_LICENSE,
     noDeepLink: true,
     parser: "kofu-yosansho" as const,
     parserOptions: {
@@ -91473,6 +91475,65 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第243巡ここまで ----
+  // ---- 議会基本条例の無い議会（第244巡・2026-12-30・docs §6-57） ----
+  {
+    // 愛荘町議会（滋賀県・団体コード 254258）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。「愛荘町議会改革条例」（平成26年条例第2号・r304RG00001042）は議会と議員の活動原則などを定めるが、題名が議会基本条例ではないので
+    // 議会基本条例とは数えず、例規集の確認の1件として全14条を読んだ（「会派」0回。docs §6-57）。議員名簿のページ（2113.html）は議員の住所が載るので、住所の無い議員構成の PDF を使う
+    // 賛否（賛成10・反対1・議長1）は議会だより第81号にだけあり、児童の氏名があるので入れない
+    id: "aisho-chogikai-r8",
+    title: "令和8年度 愛荘町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "愛荘町議会",
+    url: null,
+    urls: [
+      "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html",
+      "https://www.town.aisho.shiga.jp/section/reiki_taikei/r_taikei_02.html",
+      "https://www.town.aisho.shiga.jp/section/reiki_honbun/r304RG00000988.html",
+      "https://www.town.aisho.shiga.jp/material/files/group/2/20260305.pdf",
+    ],
+    landingPage: "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "愛荘町議会（定数12・団体コード254258）",
+    license: AISHO_LICENSE,
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "愛荘町議会",
+      teisu: 12,
+      teisuText: "愛荘町議会議員の定数は、12人とする",
+      teisuUrl: "https://www.town.aisho.shiga.jp/section/reiki_honbun/r304RG00000988.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "愛荘町議会議員構成（令和8年3月5日現在）", "url": "https://www.town.aisho.shiga.jp/material/files/group/2/20260305.pdf"}, {"kind": "議会だより", "title": "愛荘町議会だより No.81（令和8年5月20日）", "outsideRaw": "児童の氏名が載る号なので raw に入れない。2026-12-30 に全13ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "愛荘町例規集 議会の編の目次（令和8年10月3日現在）", "url": "https://www.town.aisho.shiga.jp/section/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の19件（議会改革条例・定数・委員会条例・会議規則など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次78ページの全題名を検索し「政務活動費」「政務調査費」0件。町議会のページと PDF 706件でこの語が出るのは、視察先の条例と住民の意見に触れた記事だけ"}]},
+      resolution: {"url": "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html", "title": "令和8年3月愛荘町議会定例会 議決結果", "billNo": "議案第14号", "billName": "令和8年度愛荘町一般会計予算", "sessionLabel": "令和8年3月愛荘町議会定例会", "decidedDate": "2026-03-23", "result": "原案可決"},
+    },
+  },
+  {
+    // 日野町議会（鳥取県・団体コード 314021。滋賀県の日野町 253839 とは別）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認。docs §6-57）
+    // 賛否（○8・×1）は議会だより第147号にだけあり、記号の凡例が無く町民の氏名もあるので入れない。議決結果の一覧表の議案番号は「11」とだけある
+    id: "hino-tottori-chogikai-r8",
+    title: "令和8年度 日野町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "日野町議会（鳥取県）",
+    url: null,
+    urls: [
+      "https://www.town.hino.tottori.jp/secure/40821/R8_3giketukekkaitiran.pdf",
+      "https://www.town.hino.tottori.jp/reiki/reiki_taikei/r_taikei_02.html",
+      "https://www.town.hino.tottori.jp/reiki/reiki_honbun/k022RG00000418.html",
+      "https://www.town.hino.tottori.jp/1843.htm",
+    ],
+    landingPage: "https://www.town.hino.tottori.jp/3589.htm",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "日野町議会（定数10・団体コード314021）",
+    license: HINO_TOTTORI_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "日野町議会",
+      teisu: 10,
+      teisuText: "日野町議会の議員の定数は、10人とする",
+      teisuUrl: "https://www.town.hino.tottori.jp/reiki/reiki_honbun/k022RG00000418.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "日野町議会 議員紹介（令和5年5月24日現在）", "url": "https://www.town.hino.tottori.jp/1843.htm"}, {"kind": "議会だより", "title": "ひの議会だより No.147（令和8年5月発行）", "outsideRaw": "町民の氏名が載る号なので raw に入れない。2026-12-30 に全12ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "日野町例規集 議会の編の目次（令和8年9月17日現在）", "url": "https://www.town.hino.tottori.jp/reiki/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の19件（定数・委員会条例・会議規則・全員協議会規程など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次72ページの全題名と、町議会のページと PDF 375件（画像の PDF は文字認識）を検索し「政務活動費」「政務調査費」「会派」0件"}]},
+      resolution: {"url": "https://www.town.hino.tottori.jp/secure/40821/R8_3giketukekkaitiran.pdf", "title": "令和８年３月 第２回日野町議会定例会付議議案 議決結果一覧表", "billNo": "11", "billName": "令和8年度日野町一般会計予算", "sessionLabel": "令和８年３月 第２回日野町議会定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

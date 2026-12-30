@@ -1,0 +1,33 @@
+{
+  "sourceId": "aisho-chogikai-r8",
+  "files": [
+    {
+      "filename": "14711.html",
+      "sha256": "48ab364a4e821ed823ba0ed392c21a4cec6f123dd598b1dccc9c161170b01b5c",
+      "bytes": 36918,
+      "fetchedAt": "2026-12-30T06:51:40.148Z",
+      "fetchedFrom": "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "3fb5c4c226aaa94510c6c2a6a2b2016c271636a02dd0ff45b8c3ef5d0f2a8b8d",
+      "bytes": 18932,
+      "fetchedAt": "2026-12-30T06:51:40.691Z",
+      "fetchedFrom": "https://www.town.aisho.shiga.jp/section/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "r304RG00000988.html",
+      "sha256": "c495a6599ecdeea5f90632a02adb081d57709f3bdb9ac83131a67634ed417ffc",
+      "bytes": 6852,
+      "fetchedAt": "2026-12-30T06:51:41.107Z",
+      "fetchedFrom": "https://www.town.aisho.shiga.jp/section/reiki_honbun/r304RG00000988.html"
+    },
+    {
+      "filename": "20260305.pdf",
+      "sha256": "7236dbe074781bb396554233fd4f196f28a0703ba434d90e85f505d9f177ef5e",
+      "bytes": 27603,
+      "fetchedAt": "2026-12-30T06:51:41.500Z",
+      "fetchedFrom": "https://www.town.aisho.shiga.jp/material/files/group/2/20260305.pdf"
+    }
+  ]
+}
