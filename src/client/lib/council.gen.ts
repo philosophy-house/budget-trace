@@ -28070,7 +28070,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "舟橋村例規集 全編の目次（2026年12月25日現在）",
               "localUrl": "/sources/funahashi-songikai-r8/index.html",
               "originUrl": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html",
-              "archiveUrl": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html"
+              "archiveUrl": "https://web.archive.org/web/20261230104240/https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html"
             }
           },
           {
@@ -28086,7 +28086,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年3月舟橋村議会定例会会議録（第3号）",
         "localUrl": "/sources/funahashi-songikai-r8/3gou_r8_3.pdf",
         "originUrl": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf",
-        "archiveUrl": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261230100518/https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -46327,7 +46327,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年3月愛荘町議会定例会 議決結果",
         "localUrl": "/sources/aisho-chogikai-r8/14711.html",
         "originUrl": "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html",
-        "archiveUrl": "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html"
+        "archiveUrl": "https://web.archive.org/web/20261230083808/https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -65166,7 +65166,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "小豆島町例規集 議会の編の目次（令和8年10月1日現在）",
               "localUrl": "/sources/shodoshima-chogikai-r8/r_taikei_02.html",
               "originUrl": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html",
-              "archiveUrl": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html"
+              "archiveUrl": "https://web.archive.org/web/20261230100729/https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html"
             }
           },
           {
@@ -65176,7 +65176,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "小豆島町議会 議会費等（「政務調査費 なし」・2024年4月12日更新）",
               "localUrl": "/sources/shodoshima-chogikai-r8/3518.html",
               "originUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
-              "archiveUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html"
+              "archiveUrl": "https://web.archive.org/web/20261230100724/https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html"
             }
           }
         ]
@@ -65186,7 +65186,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "小豆島町議会 令和8年第1回定例会日程（3月議会） 審議内容について",
         "localUrl": "/sources/shodoshima-chogikai-r8/9350.html",
         "originUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html",
-        "archiveUrl": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html"
+        "archiveUrl": "https://web.archive.org/web/20261230100551/https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html"
       },
       "minutesUrl": null,
       "newsletterUrl": null
