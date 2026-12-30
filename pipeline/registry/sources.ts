@@ -91449,6 +91449,35 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   {
+    // 舟橋村議会（富山県・団体コード 163210）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。例規集は全編が1ページの目次で「基本条例」0件（docs §6-56）
+    // 議決: 会議録 第3号（3月13日）印字 p.47「まず、議案第３号 令和８年度舟橋村一般会計予算から…５件を一括して採決します。」「起立全員であります。よって、議案第３号から議案第７号までの５件は原案のとおり可決されました。」。結果の語は「可決」（最初に当たる「可決」は「各常任委員長の報告は可決であります」で、本会議の「可決されました」はその後ろ。目視で確かめた・羽後と同じ）
+    // 議員ごとの賛否は無い。だより No.52 の「予算評価」（◎○△×）は議員の感想で、採決ではない
+    // ⚠ 令和5年12月の会議録に「私ども日本共産党議員団でも」という発言がある。会派と示す記載は無く、載せると決めた（2026-12-30・ユーザーの判断・docs §6-56）
+    id: "funahashi-songikai-r8",
+    title: "令和8年度 舟橋村議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "舟橋村議会",
+    url: null,
+    urls: [
+      "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf",
+      "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html",
+      "https://public2.legalcrud.com/funahashi_vill/reiki/act/110000007.html",
+    ],
+    landingPage: "https://www.vill.funahashi.toyama.jp/gyosei_new/gikai.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "舟橋村議会（定数7・団体コード163210）",
+    license: "Copyright © Funahashi-mura All rights reserved.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "舟橋村議会",
+      teisu: 7,
+      teisuText: "舟橋村の議会議員の定数を7名とする",
+      teisuUrl: "https://public2.legalcrud.com/funahashi_vill/reiki/act/110000007.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "舟橋村議会議員名簿（令和8年10月23日作成）", "outsideRaw": "議員の住所があるので raw に入れない。2026-12-30 に全1ページを見て「会派」0回。党派の欄は「所属党」"}, {"kind": "議会だより", "title": "ふなはし議会だより No.52（2026年5月1日）", "outsideRaw": "村民の写真と氏名が載る号なので raw に入れない。2026-12-30 に全20ページの文字を検索し、文字の層の乱れた16ページは目で読み「会派」0回"}, {"kind": "例規集", "title": "舟橋村例規集 全編の目次（2026年12月25日現在）", "url": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html", "reviewed": "議会の章の12件（定数・委員会条例・会議規則・議会広報発行規程など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の全編の題名と、村議会の HTML 306件・PDF 917件を検索し、政務活動費の条例も公開ページも見つからず、「会派」は0回。会議録の「政務活動費」「政務調査費」は、ほかの議会の話・支給の検討・支給が無いことに触れた発言だけ"}]},
+      resolution: {"url": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf", "title": "令和8年3月舟橋村議会定例会会議録（第3号）", "billNo": "議案第3号", "billName": "令和８年度舟橋村一般会計予算", "sessionLabel": "令和8年3月舟橋村議会定例会", "decidedDate": "2026-03-13", "result": "可決", "afterWindow": 200, "farOk": ["decidedDate"], "decidedDateText": "令和８年３月１３日"},
+    },
+  },
+  {
     // 朝日町議会（三重県・団体コード 243434）。富山・山形の朝日町とは別の団体。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。政務活動費は議員個人に交付（条例第3条「議員の職にある者」）（docs §6-56）
     // 議決: 会議録検索システム（kensakusystem.jp）の 3月16日の会議録「日程第１７ 議案第１９号 令和８年度朝日町一般会計予算については、原案どおり可決いたしました。」（異議なしの採決）。議決日は同じ会議録の議事日程。GET の固定 URL（Shift_JIS の HTML・守口と同じ）で、.html を付けて持つ（transform ext:.html）
     // 議決事件一覧（8-1giketukekka.pdf）は人権擁護委員の候補者の氏名があるので raw に入れない
@@ -91683,6 +91712,36 @@ export const SOURCES: SourceEntry[] = [
       teisuUrl: "https://www.sazacho-nagasaki.jp/reikisyu/H326901010012/H326901010012_j.html",
       noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "佐々町議会 議員名簿（令和8年5月21日現在）", "outsideRaw": "年齢つきの名簿なので raw に入れない。2026-12-30 に全文を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "さざ議会だより No.158（令和8年5月1日発行）", "outsideRaw": "子ども議会の児童の氏名と写真が載る号なので raw に入れない。2026-12-30 に全20ページの文字を検索し、文字の層に欠けのあるページ（p.1・6・20）は目で読んで「会派」0回"}, {"kind": "例規集", "title": "佐々町例規集 議会の節の目次（令和8年5月20日現在）", "url": "https://www.sazacho-nagasaki.jp/reikisyu/bunya_00200000010000.html", "reviewed": "議会の節の9件（定数・委員会条例・会議規則・議員報酬の条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の目次54ページの全題名と、町議会のページと PDF など466件を検索し「政務活動費」「政務調査費」「会派」0件"}]},
       resolution: {"url": "https://www.sazacho-nagasaki.jp/gikai/kiji0036162/3_6162_9804_up_kxjp5c7p.pdf", "title": "令和8年第1回（3月）佐々町議会定例会 審議結果一覧", "billNo": "議案第18号", "alsoUrls": ["https://www.sazacho-nagasaki.jp/gikai/kiji0036224/3_6224_10034_up_byle3ekm.pdf"], "billName": "令和８年度 佐々町一般会計予算", "sessionLabel": "令和8年第1回（3月）佐々町議会定例会", "decidedDate": "2026-03-12", "farOk": ["decidedDate"], "decidedDateText": "令和８年３月12日（木曜日） 午前10時00分", "result": "原案可決"},
+    },
+  },
+  {
+    // 小豆島町議会（香川県・団体コード 373249）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。議決の後に改選があった（議員の任期は令和8年4月23日から）。名簿は改選後の版。docs §6-58
+    // 議員ごとの賛否は無い。⚠ だより63号の「会派「創政こうふ」」は視察に来た甲府市議会のこと
+    // ⚠ 平成23年6月の会議録に「日本共産党議員団は…反対してきました」という発言がある。会派と示す記載は無く、載せると決めた（2026-12-30・ユーザーの判断・docs §6-58）
+    id: "shodoshima-chogikai-r8",
+    title: "令和8年度 小豆島町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "小豆島町議会",
+    url: null,
+    urls: [
+      "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html",
+      "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
+      "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html",
+      "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_honbun/r262RG00000522.html",
+      "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
+    ],
+    landingPage: "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "小豆島町議会（定数14・団体コード373249）",
+    license: "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "小豆島町議会",
+      teisu: 14,
+      teisuText: "小豆島町議会の議員の定数は、14人とする",
+      teisuUrl: "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_honbun/r262RG00000522.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "小豆島町議会 議員名簿（令和8年5月1日時点）", "outsideRaw": "年齢つきの名簿なので raw に入れない。2026-12-30 にページの全文を検索し「会派」0回（欄は「党派」と「所属委員会等」）"}, {"kind": "議会だより", "title": "しょうどしま議会だより No.80（令和8年5月1日発行）", "url": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf"}, {"kind": "例規集", "title": "小豆島町例規集 議会の編の目次（令和8年10月1日現在）", "url": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の10件（定数・委員会条例・会議規則・事務局設置条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "小豆島町議会 議会費等（「政務調査費 なし」・2024年4月12日更新）", "url": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html"}]},
+      resolution: {"url": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html", "title": "小豆島町議会 令和8年第1回定例会日程（3月議会） 審議内容について", "billNo": "議案第7号", "billName": "令和8年度小豆島町一般会計予算", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-13", "result": "原案可決", "table": "row"},
     },
   },
   // ---- 第245巡ここまで ----

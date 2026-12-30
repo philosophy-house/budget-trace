@@ -69781,6 +69781,24 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "西桂町ホームページに掲載されている情報（文章、写真、画像等）は、著作権の対象となっています。また、西桂町ホームページ内の全てのコンテンツも編集著作物として著作権の対象となっており、ともに著作権法により保護されています。私的使用のための複製や引用などは、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
+  "/sources/funahashi-songikai-r8/3gou_r8_3.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.funahashi.toyama.jp/kaigiroku/r8-3cont/r8-3PDF/3gou_r8_3.pdf",
+    "license": "Copyright © Funahashi-mura All rights reserved.",
+    "target": "file"
+  },
+  "/sources/funahashi-songikai-r8/index.html": {
+    "mode": "origin",
+    "href": "https://public2.legalcrud.com/funahashi_vill/reiki/aggregate/catalog/index.html",
+    "license": "Copyright © Funahashi-mura All rights reserved.",
+    "target": "page"
+  },
+  "/sources/funahashi-songikai-r8/110000007.html": {
+    "mode": "origin",
+    "href": "https://public2.legalcrud.com/funahashi_vill/reiki/act/110000007.html",
+    "license": "Copyright © Funahashi-mura All rights reserved.",
+    "target": "page"
+  },
   "/sources/asahi-mie-chogikai-r8/GetText3_R080316A_0.html": {
     "mode": "origin",
     "href": "https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/0/10/1//0/0",
@@ -69977,6 +69995,36 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "mode": "origin",
     "href": "https://www.sazacho-nagasaki.jp/reikisyu/H326901010012/H326901010012_j.html",
     "license": "Copyright(C)2018 town saza. All rights reserved.",
+    "target": "page"
+  },
+  "/sources/shodoshima-chogikai-r8/9350.html": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "page"
+  },
+  "/sources/shodoshima-chogikai-r8/gikaidayori2605.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "file"
+  },
+  "/sources/shodoshima-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "page"
+  },
+  "/sources/shodoshima-chogikai-r8/r262RG00000522.html": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_honbun/r262RG00000522.html",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
+    "target": "page"
+  },
+  "/sources/shodoshima-chogikai-r8/3518.html": {
+    "mode": "origin",
+    "href": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
+    "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
     "target": "page"
   }
 };

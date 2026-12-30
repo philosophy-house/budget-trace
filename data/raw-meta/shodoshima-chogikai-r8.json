@@ -1,0 +1,40 @@
+{
+  "sourceId": "shodoshima-chogikai-r8",
+  "files": [
+    {
+      "filename": "9350.html",
+      "sha256": "1d92e4553bb080219f4116b7eb2b42c6dc80f7bd9ea092dd1dd76396c4032729",
+      "bytes": 68984,
+      "fetchedAt": "2026-12-30T06:51:31.319Z",
+      "fetchedFrom": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html"
+    },
+    {
+      "filename": "gikaidayori2605.pdf",
+      "sha256": "f24cb906ff31868346686b847f82de5f1f0fdc2b6e4e3886a723bdb7cfeca2b6",
+      "bytes": 3197065,
+      "fetchedAt": "2026-12-30T06:51:34.154Z",
+      "fetchedFrom": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "b9dc00e3d358c08b8a8ff78ecfa1fb3285dc7b2db02942cba16e9f4ca313efbb",
+      "bytes": 16637,
+      "fetchedAt": "2026-12-30T06:51:34.873Z",
+      "fetchedFrom": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "r262RG00000522.html",
+      "sha256": "d79ed5492051c63457d32812ecce19a6750e4f7539cd97ca9a5e2600558e61b0",
+      "bytes": 8377,
+      "fetchedAt": "2026-12-30T06:51:35.311Z",
+      "fetchedFrom": "https://www.town.shodoshima.lg.jp/section/reiki_int/reiki_honbun/r262RG00000522.html"
+    },
+    {
+      "filename": "3518.html",
+      "sha256": "aeac5a0202a7aa6c4075b8437361f86d7334833584541bbb41977cf21b6bebed",
+      "bytes": 53279,
+      "fetchedAt": "2026-12-30T06:51:35.735Z",
+      "fetchedFrom": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html"
+    }
+  ]
+}
