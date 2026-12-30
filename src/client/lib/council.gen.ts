@@ -55710,9 +55710,9 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           },
           {
             "kind": "例規集",
-            "title": "宇陀市例規集 議会の編の目次（令和8年12月30日時点）",
+            "title": "宇陀市例規集 議会の編の目次（令和8年10月5日現在。例規集の画面で「第2編 議会」を選ぶと出る）",
             "source": {
-              "title": "宇陀市例規集 議会の編の目次（令和8年12月30日時点）",
+              "title": "宇陀市例規集 議会の編の目次（令和8年10月5日現在。例規集の画面で「第2編 議会」を選ぶと出る）",
               "localUrl": "/sources/uda-shigikai-r8/reiki_mokuji_02.html",
               "originUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1",
               "archiveUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1"

@@ -91357,7 +91357,7 @@ export const SOURCES: SourceEntry[] = [
   },
   {
     // 宇陀市議会（奈良県・団体コード 292125）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。政務活動費は議員個人に交付（条例第2条「議員の職にある者」）。「宇陀市議会は会派制度を設けておりません」は議員1人の発言（令和6年12月24日の会議録）なので none の根拠にしない（docs §6-54）
-    // ⚠ 例規集（ops-jg.d1-law.com）の議会の編の目次は、検索画面で「第2編 議会」を選んだとき（POST）にだけ出て、固定の URL が無い。raw の reiki_mokuji_02.html はその応答の HTML（2026-12-30 取得）で、取得元には検索画面の URL を書いた。この URL を開くと出るのは編を選ぶ前の画面
+    // ⚠ 例規集（ops-jg.d1-law.com）の議会の編の目次は、検索画面で「第2編 議会」を選んだとき（POST）にだけ出て、固定の URL が無い。raw の reiki_mokuji_02.html はその応答の HTML（2026-12-30 取得）で、取得元には検索画面の URL を書いた。この URL を開くと出るのは編を選ぶ前の画面。「内容現在：令和8年10月5日」もこの画面の表示で、raw には入っていない（raw の「令和8年12月30日 時点」は見た日の日付）
     // 例規集の2件は URL の末尾がどちらも「init?…」なので、raw の名前を付け直した（阿蘇と同じ）。pipeline:fetch では取り直せない
     // 一般会計の予算は全会一致（議会だより第43号）。附帯決議つき
     id: "uda-shigikai-r8",
@@ -91381,7 +91381,7 @@ export const SOURCES: SourceEntry[] = [
       teisu: 12,
       teisuText: "第91条第１項の規定により、12人とする",
       teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85DFA8F1&houcd=H421901010001",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "宇陀市議会 議員名簿（令和8年5月12日現在）", "outsideRaw": "住まいの地区つきの名簿なので raw に入れない。2026-12-30 にページの全文を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "うだ市議会だより みんなのギカイ 第43号（令和8年5月1日）", "outsideRaw": "議員でない人の氏名（p.9 の教育長）があるので raw に入れない。2026-12-30 に全12ページを文字の検索と文字認識で見て「会派」0回"}, {"kind": "例規集", "title": "宇陀市例規集 議会の編の目次（令和8年12月30日時点）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1", "reviewed": "議会の編の13件（定数・委員会条例・会議規則・政務活動費の交付に関する条例と規則など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "宇陀市議会 政務活動費（2024年12月16日更新）", "url": "https://www.city.uda.lg.jp/site/gikai/1402.html"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "宇陀市議会 議員名簿（令和8年5月12日現在）", "outsideRaw": "住まいの地区つきの名簿なので raw に入れない。2026-12-30 にページの全文を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "うだ市議会だより みんなのギカイ 第43号（令和8年5月1日）", "outsideRaw": "議員でない人の氏名（p.10・印字9 の教育長）があるので raw に入れない。2026-12-30 に全12ページを文字の検索と文字認識で見て「会派」0回"}, {"kind": "例規集", "title": "宇陀市例規集 議会の編の目次（令和8年10月5日現在。例規集の画面で「第2編 議会」を選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A85DFA8F1", "reviewed": "議会の編の13件（定数・委員会条例・会議規則・政務活動費の交付に関する条例と規則など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "宇陀市議会 政務活動費（2024年12月16日更新）", "url": "https://www.city.uda.lg.jp/site/gikai/1402.html"}]},
       resolution: {"url": "https://www.city.uda.lg.jp/site/gikai/22943.html", "title": "令和8年3月第1回定例会審議結果", "billNo": "議案第21号", "billName": "令和8年度宇陀市一般会計予算について", "sessionLabel": "令和8年3月第1回定例会", "decidedDate": "2026-03-23", "result": "原案可決"},
     },
   },
