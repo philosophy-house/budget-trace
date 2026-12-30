@@ -69739,6 +69739,30 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当サイト内で提供されるすべての情報やコーポレートマーク、商標、映像や画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、宇陀市または著作権を有する第三者の財産であり、著作権によって保護されています。",
     "target": "page"
   },
+  "/sources/nanbu-aomori-chogikai-r8/7337.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aomori-nanbu.lg.jp/site/gikai/1222.html",
+    "license": "南部町ホームページに掲載、利用されている文字、写真、イラストなどの情報に関しては、原則として南部町に著作権があります。ただし、原所有者は著作権を有している情報を利用している場合があります。南部町ホームページの内容の全部または一部は、著作権法上に認められた行為以外で、南部町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用ができません。",
+    "target": "page"
+  },
+  "/sources/nanbu-aomori-chogikai-r8/reiki_mokuji_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.aomori-nanbu.lg.jp/site/gikai/1222.html",
+    "license": "南部町ホームページに掲載、利用されている文字、写真、イラストなどの情報に関しては、原則として南部町に著作権があります。ただし、原所有者は著作権を有している情報を利用している場合があります。南部町ホームページの内容の全部または一部は、著作権法上に認められた行為以外で、南部町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用ができません。",
+    "target": "page"
+  },
+  "/sources/nanbu-aomori-chogikai-r8/reiki_H423901010006.html": {
+    "mode": "origin",
+    "href": "https://www.town.aomori-nanbu.lg.jp/site/gikai/1222.html",
+    "license": "南部町ホームページに掲載、利用されている文字、写真、イラストなどの情報に関しては、原則として南部町に著作権があります。ただし、原所有者は著作権を有している情報を利用している場合があります。南部町ホームページの内容の全部または一部は、著作権法上に認められた行為以外で、南部町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用ができません。",
+    "target": "page"
+  },
+  "/sources/nanbu-aomori-chogikai-r8/1223.html": {
+    "mode": "origin",
+    "href": "https://www.town.aomori-nanbu.lg.jp/site/gikai/1222.html",
+    "license": "南部町ホームページに掲載、利用されている文字、写真、イラストなどの情報に関しては、原則として南部町に著作権があります。ただし、原所有者は著作権を有している情報を利用している場合があります。南部町ホームページの内容の全部または一部は、著作権法上に認められた行為以外で、南部町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用ができません。",
+    "target": "page"
+  },
   "/sources/aisho-chogikai-r8/14711.html": {
     "mode": "origin",
     "href": "https://www.town.aisho.shiga.jp/gikai/koukai/kekka/reiwa8/14711.html",

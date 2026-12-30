@@ -1,0 +1,33 @@
+{
+  "sourceId": "nanbu-aomori-chogikai-r8",
+  "files": [
+    {
+      "filename": "7337.pdf",
+      "sha256": "c57fd0987def5086a97634d73de25854d769b8966e3c7f7a62317b04b7175882",
+      "bytes": 264077,
+      "fetchedAt": "2026-12-30T07:55:10.015Z",
+      "fetchedFrom": "https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7337.pdf"
+    },
+    {
+      "filename": "reiki_mokuji_02.html",
+      "sha256": "70684ca6d9eeda4f34de534fb0a9d0363d269ff6e463f48bd7839605b64abfcd",
+      "bytes": 37803,
+      "fetchedAt": "2026-12-30T07:55:10.489Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A7A0267D1"
+    },
+    {
+      "filename": "reiki_H423901010006.html",
+      "sha256": "b99d1b529a3204340f2b172f5dfaecc0aa529922ed52dad51181fb28e853aedf",
+      "bytes": 136437,
+      "fetchedAt": "2026-12-30T07:55:10.567Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A7A0267D1&houcd=H423901010006"
+    },
+    {
+      "filename": "1223.html",
+      "sha256": "1e3b2cbd4c92c60910300107d74660640424f2397138480f7d1582fa84f859f3",
+      "bytes": 24697,
+      "fetchedAt": "2026-12-30T07:55:10.664Z",
+      "fetchedFrom": "https://www.town.aomori-nanbu.lg.jp/site/gikai/1223.html"
+    }
+  ]
+}

@@ -92515,5 +92515,72 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "minutesUrl": null,
       "newsletterUrl": null
     }
+  ],
+  "024457": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "南部町議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第２号",
+        "billName": "令和８年度南部町一般会計予算",
+        "sessionLabel": "第137回南部町議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 南部町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "南部町議会 議員名簿（令和5年10月13日現在）",
+            "source": {
+              "title": "南部町議会 議員名簿（令和5年10月13日現在）",
+              "localUrl": "/sources/nanbu-aomori-chogikai-r8/1223.html",
+              "originUrl": "https://www.town.aomori-nanbu.lg.jp/site/gikai/1223.html",
+              "archiveUrl": "https://www.town.aomori-nanbu.lg.jp/site/gikai/1223.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "なんぶ議会だより 第84号（広報なんぶちょう 令和8年6月号に掲載）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "南部町例規集 議会の編の目次（令和8年9月16日現在。例規集の画面で「第2編 議会」を選ぶと出る）",
+            "source": {
+              "title": "南部町例規集 議会の編の目次（令和8年9月16日現在。例規集の画面で「第2編 議会」を選ぶと出る）",
+              "localUrl": "/sources/nanbu-aomori-chogikai-r8/reiki_mokuji_02.html",
+              "originUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A7A0267D1",
+              "archiveUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A7A0267D1"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "第137回 南部町議会定例会 議案審議結果",
+        "localUrl": "/sources/nanbu-aomori-chogikai-r8/7337.pdf",
+        "originUrl": "https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7337.pdf",
+        "archiveUrl": "https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7337.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
   ]
 };
