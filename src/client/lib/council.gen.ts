@@ -30630,6 +30630,68 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "194239": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "西桂町議会",
+      "seats": 9,
+      "teisu": 9,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第11号",
+        "billName": "令和８年度西桂町一般会計予算",
+        "sessionLabel": "令和８年３月定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決(全員賛成)"
+      },
+      "sourceTitle": "令和8年度 西桂町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "西桂町議会 議員名簿（2026年12月17日更新）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "西桂町議会だより 第128号（令和8年5月13日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "西桂町例規集 議会の章の目次（令和8年6月30日現在）",
+            "source": {
+              "title": "西桂町例規集 議会の章の目次（令和8年6月30日現在）",
+              "localUrl": "/sources/nishikatsura-chogikai-r8/r_taikei_02_01.html",
+              "originUrl": "https://www1.g-reiki.net/town.nishikatsura/reiki_taikei/r_taikei_02_01.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.nishikatsura/reiki_taikei/r_taikei_02_01.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "西桂町議会 令和8年3月定例会 議会結果報告書",
+        "localUrl": "/sources/nishikatsura-chogikai-r8/R0803giketsukekka.pdf",
+        "originUrl": "https://www.town.nishikatsura.yamanashi.jp/div/0011/pdf/keiziban/R0803giketsukekka.pdf",
+        "archiveUrl": "https://www.town.nishikatsura.yamanashi.jp/div/0011/pdf/keiziban/R0803giketsukekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "200000": [
     {
       "fy": "R8",
@@ -43471,6 +43533,143 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "243434": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "朝日町議会",
+      "seats": 11,
+      "teisu": 11,
+      "asOf": "2026-03-16",
+      "asOfLabel": "2026年3月16日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第19号",
+        "billName": "令和８年度朝日町一般会計予算",
+        "sessionLabel": "令和8年第1回定例会",
+        "decidedDate": "2026-03-16",
+        "decidedDateLabel": "令和8年3月16日",
+        "result": "原案どおり可決"
+      },
+      "sourceTitle": "令和8年度 朝日町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "朝日町議会 議員名簿（令和7年4月30日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "朝日町ぎかいだより No.202（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "朝日町例規集 議会の編の目次（令和8年9月10日現在）",
+            "source": {
+              "title": "朝日町例規集 議会の編の目次（令和8年9月10日現在）",
+              "localUrl": "/sources/asahi-mie-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www2.town.asahi.mie.jp/reiki/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www2.town.asahi.mie.jp/reiki/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "朝日町議会政務活動費の交付に関する条例（平成24年条例第16号）",
+            "source": {
+              "title": "朝日町議会政務活動費の交付に関する条例（平成24年条例第16号）",
+              "localUrl": "/sources/asahi-mie-chogikai-r8/i625RG00000584.html",
+              "originUrl": "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000584.html",
+              "archiveUrl": "https://www2.town.asahi.mie.jp/reiki/reiki_honbun/i625RG00000584.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会 会議録（3月16日）",
+        "localUrl": "/sources/asahi-mie-chogikai-r8/GetText3_R080316A_24452.html",
+        "originUrl": "https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/24452/10/1//0/0",
+        "archiveUrl": "https://www.kensakusystem.jp/asahi/cgi-bin3/GetText3.exe?d9wongsgqrkheax9il/R080316A/24452/10/1//0/0"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "243442": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "川越町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第10号",
+        "billName": "令和８年度川越町一般会計予算",
+        "sessionLabel": "令和8年第1回定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 川越町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "川越町議会 議員名簿（令和7年5月14日更新）",
+            "source": {
+              "title": "川越町議会 議員名簿（令和7年5月14日更新）",
+              "localUrl": "/sources/kawagoe-mie-chogikai-r8/1002206.html",
+              "originUrl": "https://www.town.kawagoe.mie.jp/gyousei/gikai/1002206.html",
+              "archiveUrl": "https://www.town.kawagoe.mie.jp/gyousei/gikai/1002206.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "かわごえ議会だより No.188（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "川越町例規集 議会の章の目次（令和8年9月30日現在）",
+            "source": {
+              "title": "川越町例規集 議会の章の目次（令和8年9月30日現在）",
+              "localUrl": "/sources/kawagoe-mie-chogikai-r8/bunya_001000000200000010000.html",
+              "originUrl": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/bunya_001000000200000010000.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/bunya_001000000200000010000.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "川越町議会政務活動費の交付に関する条例（平成24年条例第9号）",
+            "source": {
+              "title": "川越町議会政務活動費の交付に関する条例（平成24年条例第9号）",
+              "localUrl": "/sources/kawagoe-mie-chogikai-r8/H424901010009_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/H424901010009/H424901010009_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/H424901010009/H424901010009_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第１回定例会 議決事件",
+        "localUrl": "/sources/kawagoe-mie-chogikai-r8/ji.pdf",
+        "originUrl": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/003/935/ji.pdf",
+        "archiveUrl": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/003/935/ji.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "244414": [
     {
       "fy": "R8",
@@ -43634,6 +43833,73 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/odai-chogikai-r8/r8dai1kaiteireikaikaiginokekkanituite.pdf",
         "originUrl": "https://www.odaitown.jp/material/files/group/11/r8dai1kaiteireikaikaiginokekkanituite.pdf",
         "archiveUrl": "https://web.archive.org/web/20261226135555/https://www.odaitown.jp/material/files/group/11/r8dai1kaiteireikaikaiginokekkanituite.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "244708": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "度会町議会",
+      "seats": 11,
+      "teisu": 11,
+      "asOf": "2026-03-12",
+      "asOfLabel": "2026年3月12日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第1号",
+        "billName": "令和８年度度会町一般会計予算",
+        "sessionLabel": "令和8年第1回度会町議会定例会",
+        "decidedDate": "2026-03-12",
+        "decidedDateLabel": "令和8年3月12日",
+        "result": "原案どおり可決"
+      },
+      "sourceTitle": "令和8年度 度会町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "度会町議会議員名簿（令和6年10月7日）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "度会町議会だより 2026年（令和8年）5月号",
+            "source": {
+              "title": "度会町議会だより 2026年（令和8年）5月号",
+              "localUrl": "/sources/watarai-chogikai-r8/gikaidayori2026.5.pdf",
+              "originUrl": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3710/gikaidayori2026.5.pdf",
+              "archiveUrl": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3710/gikaidayori2026.5.pdf"
+            }
+          },
+          {
+            "kind": "例規集",
+            "title": "度会町例規集 議会の編の目次（令和8年9月30日現在）",
+            "source": {
+              "title": "度会町例規集 議会の編の目次（令和8年9月30日現在）",
+              "localUrl": "/sources/watarai-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/watarai/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/watarai/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回度会町議会定例会 会議録（3月12日）",
+        "localUrl": "/sources/watarai-chogikai-r8/R080312kaigiroku.pdf",
+        "originUrl": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3774/R080312kaigiroku.pdf",
+        "archiveUrl": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3774/R080312kaigiroku.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -65813,6 +66079,73 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "384844": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "松野町議会",
+      "seats": 7,
+      "teisu": 7,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案３３",
+        "billName": "令和８年度松野町一般会計予算",
+        "sessionLabel": "令和8年第1回松野町議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 松野町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "松野町議会 議員名簿（令和7年7月20日現在）",
+            "source": {
+              "title": "松野町議会 議員名簿（令和7年7月20日現在）",
+              "localUrl": "/sources/matsuno-chogikai-r8/11052.html",
+              "originUrl": "https://www.town.matsuno.ehime.jp/site/gikai/11052.html",
+              "archiveUrl": "https://www.town.matsuno.ehime.jp/site/gikai/11052.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "まつの議会だより 第10号（令和8年5月22日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "松野町例規集 議会の編の目次（令和8年9月25日現在）",
+            "source": {
+              "title": "松野町例規集 議会の編の目次（令和8年9月25日現在）",
+              "localUrl": "/sources/matsuno-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/town.matsuno.ehime/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.matsuno.ehime/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回松野町議会定例会 議事日程 第2号（議決の結果つき）",
+        "localUrl": "/sources/matsuno-chogikai-r8/7014.pdf",
+        "originUrl": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7014.pdf",
+        "archiveUrl": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7014.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "385069": [
     {
       "fy": "R8",
@@ -71294,6 +71627,68 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "423211": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "東彼杵町議会",
+      "seats": 8,
+      "teisu": 8,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第18号",
+        "billName": "令和8年度東彼杵町一般会計予算",
+        "sessionLabel": "令和8年第1回東彼杵町議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 東彼杵町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "東彼杵町議会 議員名簿（令和7年6月11日時点）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "東そのぎ議会だより 第194号（令和8年4月15日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "東彼杵町例規集 議会の章の目次（令和8年10月1日現在）",
+            "source": {
+              "title": "東彼杵町例規集 議会の章の目次（令和8年10月1日現在）",
+              "localUrl": "/sources/higashisonogi-chogikai-r8/r_taikei_02_01.html",
+              "originUrl": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02_01.html",
+              "archiveUrl": "https://www.town.higashisonogi.lg.jp/section/reiki_int/reiki_taikei/r_taikei_02_01.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "東彼杵町議会 令和8年第1回定例会 会議録（令和8年3月19日）",
+        "localUrl": "/sources/higashisonogi-chogikai-r8/reiwa8nenndai1kaiteireikai3gatu19niti.pdf",
+        "originUrl": "https://www.town.higashisonogi.lg.jp/material/files/group/44/reiwa8nenndai1kaiteireikai3gatu19niti.pdf",
+        "archiveUrl": "https://www.town.higashisonogi.lg.jp/material/files/group/44/reiwa8nenndai1kaiteireikai3gatu19niti.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "423220": [
     {
       "fy": "R8",
@@ -71401,6 +71796,68 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/hasami-chogikai-r8/3_872_2589_up_j82czd5q.pdf",
         "originUrl": "https://www.town.hasami.lg.jp/kiji003872/3_872_2589_up_j82czd5q.pdf",
         "archiveUrl": "https://web.archive.org/web/20261226141402/https://www.town.hasami.lg.jp/kiji003872/3_872_2589_up_j82czd5q.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "423912": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "佐々町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-12",
+      "asOfLabel": "2026年3月12日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第18号",
+        "billName": "令和８年度 佐々町一般会計予算",
+        "sessionLabel": "令和8年第1回（3月）佐々町議会定例会",
+        "decidedDate": "2026-03-12",
+        "decidedDateLabel": "令和8年3月12日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 佐々町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "佐々町議会 議員名簿（令和8年5月21日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "さざ議会だより No.158（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "佐々町例規集 議会の節の目次（令和8年5月20日現在）",
+            "source": {
+              "title": "佐々町例規集 議会の節の目次（令和8年5月20日現在）",
+              "localUrl": "/sources/saza-chogikai-r8/bunya_00200000010000.html",
+              "originUrl": "https://www.sazacho-nagasaki.jp/reikisyu/bunya_00200000010000.html",
+              "archiveUrl": "https://www.sazacho-nagasaki.jp/reikisyu/bunya_00200000010000.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回（3月）佐々町議会定例会 審議結果一覧",
+        "localUrl": "/sources/saza-chogikai-r8/3_6162_9804_up_kxjp5c7p.pdf",
+        "originUrl": "https://www.sazacho-nagasaki.jp/gikai/kiji0036162/3_6162_9804_up_kxjp5c7p.pdf",
+        "archiveUrl": "https://www.sazacho-nagasaki.jp/gikai/kiji0036162/3_6162_9804_up_kxjp5c7p.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null

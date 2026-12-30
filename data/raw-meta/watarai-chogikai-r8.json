@@ -1,0 +1,33 @@
+{
+  "sourceId": "watarai-chogikai-r8",
+  "files": [
+    {
+      "filename": "R080312kaigiroku.pdf",
+      "sha256": "b3beeb026fa92b959a977dbf2cea5e08edfb73ae3eda4fcaa035e2f852095d97",
+      "bytes": 452326,
+      "fetchedAt": "2026-12-30T07:01:52.370Z",
+      "fetchedFrom": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3774/R080312kaigiroku.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "84dd4ef487b81b2bd26e08838711aa107dc2b2204c44b6aba72c996bb2565844",
+      "bytes": 15383,
+      "fetchedAt": "2026-12-30T07:01:53.017Z",
+      "fetchedFrom": "https://www1.g-reiki.net/watarai/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "i654RG00000008.html",
+      "sha256": "2ccfb99ede70ad13d63071c9ffcefdb5800ffaf11a59750c8f07368f6329de19",
+      "bytes": 9178,
+      "fetchedAt": "2026-12-30T07:01:53.421Z",
+      "fetchedFrom": "https://www1.g-reiki.net/watarai/reiki_honbun/i654RG00000008.html"
+    },
+    {
+      "filename": "gikaidayori2026.5.pdf",
+      "sha256": "50e3c8704682f1e85854158306184974986eb760e59a89bf3fcbffcf9352620b",
+      "bytes": 1325453,
+      "fetchedAt": "2026-12-30T07:01:53.935Z",
+      "fetchedFrom": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3710/gikaidayori2026.5.pdf"
+    }
+  ]
+}

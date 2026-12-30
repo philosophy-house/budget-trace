@@ -1,0 +1,40 @@
+{
+  "sourceId": "kawagoe-mie-chogikai-r8",
+  "files": [
+    {
+      "filename": "ji.pdf",
+      "sha256": "956907e86d5d735e14403706b9f0e2bee2ecd5ed1c9526b64be84b4daa4fe929",
+      "bytes": 82117,
+      "fetchedAt": "2026-12-30T07:01:41.431Z",
+      "fetchedFrom": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/003/935/ji.pdf"
+    },
+    {
+      "filename": "bunya_001000000200000010000.html",
+      "sha256": "c7c430b7161b8bb23c756ada234175a96911f6bf3332feafb30418a313aee878",
+      "bytes": 4136,
+      "fetchedAt": "2026-12-30T07:01:42.014Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/bunya_001000000200000010000.html"
+    },
+    {
+      "filename": "H412901010001_j.html",
+      "sha256": "2de798f805d7ad0d3080f44959f7f3aa78619b41e8b78d5a6cce9a416351318e",
+      "bytes": 11765,
+      "fetchedAt": "2026-12-30T07:01:42.412Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/H412901010001/H412901010001_j.html"
+    },
+    {
+      "filename": "1002206.html",
+      "sha256": "bdf3287ede1490ca4017ef8e1fd6911a56a0ecfb0dd61d6889612a218accee26",
+      "bytes": 21593,
+      "fetchedAt": "2026-12-30T07:01:42.841Z",
+      "fetchedFrom": "https://www.town.kawagoe.mie.jp/gyousei/gikai/1002206.html"
+    },
+    {
+      "filename": "H424901010009_j.html",
+      "sha256": "5c908bc63a0becb3db729a62957fab12adc82d9bb9f09bbf8d83d4306f566573",
+      "bytes": 33367,
+      "fetchedAt": "2026-12-30T07:01:43.240Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/kawagoe/d1w_reiki/H424901010009/H424901010009_j.html"
+    }
+  ]
+}

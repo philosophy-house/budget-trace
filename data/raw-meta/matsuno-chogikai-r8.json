@@ -1,0 +1,33 @@
+{
+  "sourceId": "matsuno-chogikai-r8",
+  "files": [
+    {
+      "filename": "7014.pdf",
+      "sha256": "b8d923e2b65db2136e80cfd8876e403cc037853b4c22417479bca257eb8d1a01",
+      "bytes": 37382,
+      "fetchedAt": "2026-12-30T06:54:45.554Z",
+      "fetchedFrom": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7014.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "91d667f8e1fbf9c1422acd89cba797a42d395a95e32cdc6e33e78588da55a08d",
+      "bytes": 17004,
+      "fetchedAt": "2026-12-30T06:54:46.358Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.matsuno.ehime/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "o264RG00000025.html",
+      "sha256": "9356d95a69c46ede040ef01d6aade8bc6dbf42db14010d9fb96251449a40aa6f",
+      "bytes": 10713,
+      "fetchedAt": "2026-12-30T06:54:46.779Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.matsuno.ehime/reiki_honbun/o264RG00000025.html"
+    },
+    {
+      "filename": "11052.html",
+      "sha256": "f15d63089509c74590af8dfc2772a59f383a422bfe9ebd8b327a020e484bd702",
+      "bytes": 20229,
+      "fetchedAt": "2026-12-30T06:54:47.190Z",
+      "fetchedFrom": "https://www.town.matsuno.ehime.jp/site/gikai/11052.html"
+    }
+  ]
+}

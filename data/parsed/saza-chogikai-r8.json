@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "saza-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-30T06:51:54.220Z",
+  "fiscalYear": "R8",
+  "body": "佐々町議会",
+  "seats": 10,
+  "asOf": "2026-03-12",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "佐々町議会 議員名簿（令和8年5月21日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "さざ議会だより No.158（令和8年5月1日発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "佐々町例規集 議会の節の目次（令和8年5月20日現在）",
+        "url": "https://www.sazacho-nagasaki.jp/reikisyu/bunya_00200000010000.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第18号",
+    "billName": "令和８年度 佐々町一般会計予算",
+    "sessionLabel": "令和8年第1回（3月）佐々町議会定例会",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "原案可決",
+    "locator": {
+      "file": "3_6162_9804_up_kxjp5c7p.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回（3月）佐々町議会定例会 審議結果一覧",
+  "resultTitle": "令和8年第1回（3月）佐々町議会定例会 審議結果一覧"
+}
