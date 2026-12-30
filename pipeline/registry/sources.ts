@@ -91387,6 +91387,38 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.city.uda.lg.jp/site/gikai/22943.html", "title": "令和8年3月第1回定例会審議結果", "billNo": "議案第21号", "billName": "令和8年度宇陀市一般会計予算について", "sessionLabel": "令和8年3月第1回定例会", "decidedDate": "2026-03-23", "result": "原案可決"},
     },
   },
+  // ---- 議会基本条例の無い議会（第242巡・2026-12-30・docs §6-55） ----
+  {
+    // 南部町議会（青森県三戸郡・団体コード 024457。山梨・鳥取の南部町とは別）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。議会だよりは広報なんぶちょうの中にある
+    // ⚠ 例規集（ops-jg.d1-law.com）の議会の編の目次は、宇陀と同じく検索画面で「第2編 議会」を選んだとき（POST）にだけ出て、固定の URL が無い。raw の reiki_mokuji_02.html はその応答の HTML（2026-12-30 取得）で、取得元には検索画面の URL を書いた。
+    //   「内容現在：令和8年9月16日」も検索画面の表示で、raw には入っていない（raw の「令和8年12月30日 時点」は見た日の日付）。例規集の2件は名前を付け直したので、pipeline:fetch では取り直せない
+    // ⚠ 議員名簿の PDF（attachment/1501.pdf）は年齢つきなので使わない（ページの 1223.html には無い）。定数と報酬は、令和8年3月に置いた議会改革推進特別委員会が見直しを検討していた（議会だより第84号）
+    id: "nanbu-aomori-chogikai-r8",
+    title: "令和8年度 南部町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "南部町議会",
+    url: null,
+    urls: [
+      "https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7337.pdf",
+      "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A7A0267D1",
+      "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A7A0267D1&houcd=H423901010006",
+      "https://www.town.aomori-nanbu.lg.jp/site/gikai/1223.html",
+    ],
+    landingPage: "https://www.town.aomori-nanbu.lg.jp/site/gikai/1222.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "南部町議会（定数16・団体コード024457）",
+    license: NANBU_AOMORI_LICENSE,
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "南部町議会",
+      teisu: 16,
+      teisuText: "南部町議会の議員の定数は16人とする",
+      teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A7A0267D1&houcd=H423901010006",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "南部町議会 議員名簿（令和5年10月13日現在）", "url": "https://www.town.aomori-nanbu.lg.jp/site/gikai/1223.html"}, {"kind": "議会だより", "title": "なんぶ議会だより 第84号（広報なんぶちょう 令和8年6月号に掲載）", "outsideRaw": "高校生の写真（p.17）と氏名（p.27）があるので raw に入れない。2026-12-30 に議会だよりの全ページ（p.17〜27）を目で読み、広報の全28ページの文字の層も検索して「会派」0回"}, {"kind": "例規集", "title": "南部町例規集 議会の編の目次（令和8年9月16日現在。例規集の画面で「第2編 議会」を選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A7A0267D1", "reviewed": "議会の編の17件（定数・委員会条例・会議規則・政治倫理条例・傍聴規則・議会広報発行規程など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の全12編の題名を検索し「政務活動費」「政務調査費」0件。町議会のページ16件と PDF 129件にも、交付している記載は無い"}]},
+      resolution: {"url": "https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7337.pdf", "title": "第137回 南部町議会定例会 議案審議結果", "billNo": "議案第２号", "billName": "令和８年度南部町一般会計予算", "sessionLabel": "第137回南部町議会定例会", "decidedDate": "2026-03-13", "result": "原案可決"},
+    },
+  },
   // ---- 第243巡（議会基本条例の無い議会・中部・2026-12-30・docs §6-56） ----
   {
     // 西桂町議会（山梨県・団体コード 194239）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。議会の章10件の本文・例規集の全編の題名・議会のページと PDF 377件で「会派」0回（文字の層が無い・化けているページは目で読んだ。docs §6-56）
