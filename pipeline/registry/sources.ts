@@ -93307,7 +93307,7 @@ export const SOURCES: SourceEntry[] = [
     // 瑞穂町議会（東京都西多摩郡・団体コード133035）。5会派・現員14。docs §6-81
     // 議決日の3月24日は、会期予定の「3月24日 本会議 議案審議」と、議案の結果のページの更新日（3月25日）からの読み取り【解釈】。会議録検索は 2027-01-04 まで止まっていて未確認
     // 会派一覧は令和7年6月13日現在。掲載ページは WARP の2026年4月の保存でも同じ版で、議決の時点まで変わっていない
-    // 住所・年齢つきの議員名簿は raw に入れていない。議員ごとの賛否は公表が見つからない
+    // 住所・年齢つきの議員名簿は raw に入れていない。予算の議員ごとの賛否表は無い（だより Vol.249 p.12 は全会一致で可決・画像だけの PDF）
     // ライセンス・リンクの扱いは予算の行（tokyo-mizuho-yosan-setsumei-r8）と同じ
     id: "tokyo-mizuho-chogikai-r8",
     title: "令和8年度 瑞穂町議会の構成（会派別議席数）と当初予算の議決",
@@ -93483,7 +93483,7 @@ export const SOURCES: SourceEntry[] = [
       "https://www1.g-reiki.net/chosei/reiki_honbun/g064RG00000496.html",
     ],
     landingPage: "https://www.vill.chosei.chiba.jp/gikai/",
-    kind: "pdf",
+    kind: "page",
     fiscalYear: "R8",
     scope: "長生村議会（議決時の定数16・団体コード124231）",
     license: "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
