@@ -1,0 +1,36 @@
+{
+  "sourceId": "wanouchi-chogikai-r8",
+  "files": [
+    {
+      "filename": "080304.p113,122.pdf",
+      "sha256": "8c9eb4ba443e2d39d3bf921cb6c3b429a65088e5c91ed13eedc87a597c4d3c38",
+      "bytes": 340145,
+      "fetchedAt": "2026-12-31T11:47:32.639Z",
+      "fetchedFrom": "https://town.wanouchi.gifu.jp/wp-content/uploads/080304.pdf",
+      "excerpt": {
+        "pages": [
+          113,
+          122
+        ],
+        "originalPages": 127,
+        "originalSha256": "20c7e8ba03019ff852d3845e236efbcc0f54f1cc2ee712b82106b58bb819806e",
+        "originalBytes": 620054,
+        "reason": "p.23〜24 に候補の段階の人の住所・氏名・生年月日がある。残した2ページに氏名は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "32ce7ed1e4ae512e2f6451477e12dbc5cdfbc3e7ee5270cc6911dc68a0aaec55",
+      "bytes": 15674,
+      "fetchedAt": "2026-12-31T11:47:33.018Z",
+      "fetchedFrom": "https://www1.g-reiki.net/wanouchi/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "i328RG00000426.html",
+      "sha256": "316aac2e62e00b2da8b0b465f39465ac8b92a2e643a528b5afb15e7ac8ce3a3e",
+      "bytes": 8179,
+      "fetchedAt": "2026-12-31T11:47:33.424Z",
+      "fetchedFrom": "https://www1.g-reiki.net/wanouchi/reiki_honbun/i328RG00000426.html"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "godo-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:48:28.940Z",
+  "fiscalYear": "R8",
+  "body": "神戸町議会",
+  "seats": 10,
+  "asOf": "2026-03-12",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "神戸町議会 議員紹介（任期 令和5年4月30日～令和9年4月29日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "ごうど議会だより 196号（令和8年3月定例会）"
+      },
+      {
+        "kind": "例規集",
+        "title": "神戸町例規集 議会の編の目次",
+        "url": "https://www1.g-reiki.net/godo/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議第14号",
+    "billName": "令和８年度神戸町一般会計予算",
+    "sessionLabel": "令和８年第１回神戸町議会定例会",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "r8_1.p85,91.pdf",
+      "page": 91
+    }
+  },
+  "rosterTitle": "令和8年第1回神戸町議会定例会 会議録（第3号・3月12日）",
+  "resultTitle": "令和8年第1回神戸町議会定例会 会議録（第3号・3月12日）"
+}

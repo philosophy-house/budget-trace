@@ -1,0 +1,36 @@
+{
+  "sourceId": "kawabe-gifu-chogikai-r8",
+  "files": [
+    {
+      "filename": "第１回定例会（3.3-13）HP用.p16,31.pdf",
+      "sha256": "bcd25f5ba97e50b5f729a3508328e9726e1b5876a6de896bf4785076566433e3",
+      "bytes": 405568,
+      "fetchedAt": "2026-12-31T11:25:15.522Z",
+      "fetchedFrom": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/06/第１回定例会（3.3-13）HP用.pdf",
+      "excerpt": {
+        "pages": [
+          16,
+          31
+        ],
+        "originalPages": 33,
+        "originalSha256": "5cb9903c42810f88f8eb1c1ded1522d00a622edcea4b439c86cea3bf653ce5c9",
+        "originalBytes": 758716,
+        "reason": "p.6 に教育長の候補の住所と生年月日、人権擁護委員の候補者の氏名がある。残した2ページは議長の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "i363RG00000501.html",
+      "sha256": "19c2d6ca3773db575d3028ed2f5505783b9bc77421ecfdcf2547b8af2688d27f",
+      "bytes": 34578,
+      "fetchedAt": "2026-12-31T11:25:16.113Z",
+      "fetchedFrom": "https://www1.g-reiki.net/kawabe/reiki_honbun/i363RG00000501.html"
+    },
+    {
+      "filename": "i363RG00000303.html",
+      "sha256": "fb16b0a8477bb05498abfed21151e52cd52af0dc203f71a27abe73daa270300a",
+      "bytes": 9487,
+      "fetchedAt": "2026-12-31T11:25:16.585Z",
+      "fetchedFrom": "https://www1.g-reiki.net/kawabe/reiki_honbun/i363RG00000303.html"
+    }
+  ]
+}
