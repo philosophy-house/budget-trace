@@ -1,0 +1,37 @@
+{
+  "sourceId": "shichigahama-chogikai-r8",
+  "files": [
+    {
+      "filename": "令和8年定例会3月会議.p227,229,238.pdf",
+      "sha256": "c068df1c507c319d9770a819aef681c264d461981d64c8a913542d7bcce2a49e",
+      "bytes": 221834,
+      "fetchedAt": "2026-12-31T06:18:43.967Z",
+      "fetchedFrom": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A3%E6%9C%88%E4%BC%9A%E8%AD%B0.pdf",
+      "excerpt": {
+        "pages": [
+          227,
+          229,
+          238
+        ],
+        "originalPages": 250,
+        "originalSha256": "c5b3f273bd66b10a57eade1561f0686cbacf8a9ed84fc320461daca8841d1692",
+        "originalBytes": 1849509,
+        "reason": "p.7〜9 に叙勲を受けた人や講師などの氏名がある。残した3ページにある氏名は、議員と職名つきの職員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "七ヶ浜町議会基本条例.pdf",
+      "sha256": "459079fa4df24687bc712915a3d42a26c602dadaf749eb8f981570b76d3762d0",
+      "bytes": 149532,
+      "fetchedAt": "2026-12-31T06:18:44.349Z",
+      "fetchedFrom": "https://www.shichigahama.com/benricho/joho/assets/%E4%B8%83%E3%83%B6%E6%B5%9C%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B.pdf"
+    },
+    {
+      "filename": "gikai2-010-9121.html",
+      "sha256": "ba99d048817ccbefafd10012e6d3d1ca849af4a22b7d83982eb680d616beb8fd",
+      "bytes": 23928,
+      "fetchedAt": "2026-12-31T06:18:44.804Z",
+      "fetchedFrom": "https://www.shichigahama.com/benricho/otoiawase/gikai2-010-9121.html"
+    }
+  ]
+}

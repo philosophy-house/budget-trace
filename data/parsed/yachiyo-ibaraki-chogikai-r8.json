@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yachiyo-ibaraki-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T06:18:57.678Z",
+  "fiscalYear": "R8",
+  "body": "八千代町議会",
+  "seats": 14,
+  "asOf": "2026-03-13",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "八千代町議会 議員紹介"
+      },
+      {
+        "kind": "議会だより",
+        "title": "広報やちよ・議会だより No.201（令和8年5月発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "八千代町例規集 第2編 議会の目次（令和8年10月1日現在）",
+        "url": "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第21号",
+    "billName": "令和８年度八千代町一般会計予算",
+    "sessionLabel": "令和８年第１回八千代町議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "1797986281_doc_62_0.p1,4,9.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "令和8年第1回八千代町議会定例会 会議録（第5号）",
+  "resultTitle": "令和8年第1回八千代町議会定例会 会議録（第5号）"
+}

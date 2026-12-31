@@ -1,0 +1,37 @@
+{
+  "sourceId": "minamisanriku-chogikai-r8",
+  "files": [
+    {
+      "filename": "r08-03t-06-0316_.p1,3,6.pdf",
+      "sha256": "ae558abc6bfdcdc7a161d520c32870d9e1d48235d83454906bd2089ffa8ea911",
+      "bytes": 208247,
+      "fetchedAt": "2026-12-31T06:18:38.128Z",
+      "fetchedFrom": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-03t-06-0316_.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          3,
+          6
+        ],
+        "originalPages": 14,
+        "originalSha256": "7cb61a3e053459fd6f13df848f04b574b765602340b5cb949bc4cd8e12726436",
+        "originalBytes": 275095,
+        "reason": "会議録の後半に副町長の候補者の氏名と職歴がある。残した3ページにある氏名は、発言した議長と職名つきの職員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "r231RG00000878.html",
+      "sha256": "28d159aad5fc43cc707997d2ad44d7951c157c95b9c6a23e8c7b6f8de04a40b8",
+      "bytes": 18206,
+      "fetchedAt": "2026-12-31T06:18:38.547Z",
+      "fetchedFrom": "https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000878.html"
+    },
+    {
+      "filename": "r231RG00000646.html",
+      "sha256": "deffd87a517370388aee9c06f3cb44f61b78e75a1944d3e248985df91d8ba741",
+      "bytes": 5860,
+      "fetchedAt": "2026-12-31T06:18:39.085Z",
+      "fetchedFrom": "https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000646.html"
+    }
+  ]
+}
