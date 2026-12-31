@@ -93302,6 +93302,42 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf", "title": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）", "billNo": "議案第21号", "billName": "令和８年度三芳町一般会計予算", "sessionLabel": "令和８年第２回定例会", "alsoUrls": ["https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html", "https://www.town.saitama-miyoshi.lg.jp/gikai/rokuga_R8-2.html"], "decidedDate": "2026-03-23", "decidedDateText": "令和8年3月23日　議案審議等", "farOk": ["decidedDate"], "result": "原案可決"},
     },
   },
+  {
+    // 双葉町議会（福島県双葉郡・団体コード 075469 ＝ 総務省 R6.json から実引き）。会派の記載が見つからない議会（not-found・議会基本条例なし ⇒ 例規集の目次と政務活動費・§6-53）。
+    //   議決は「会議の審議結果」（議案第28号・3月18日・原案可決）。同じ日の会議録 /secure/17335/R803.pdf 印字 p.92 の「賛成多数」「議案第28号は原案のとおり可決されました」とも一致する（raw には入れない）。
+    //   賛否は議会だより第155号 p.5。議長の列は「－」で、凡例に「－」の説明は無い ⇒ ignoreChars で外し、名簿の「議長 岩本 久人」で blank にする。
+    //   名簿は党派の欄だけ（全員が無所属）。会派の欄は無い。
+    // ライセンス・リンクは予算の行（futaba-yosan-setsumei-r8）と同じ。確認日 2026-12-31
+    id: "futaba-chogikai-r8",
+    title: "令和8年度 双葉町議会の構成（会派の記載なし・議員ごとの賛否）と当初予算の議決",
+    publisher: "双葉町議会",
+    url: null,
+    urls: [
+      "https://www.town.fukushima-futaba.lg.jp/12672.htm",
+      "https://www.town.fukushima-futaba.lg.jp/secure/5274/155.pdf",
+      "https://www.town.fukushima-futaba.lg.jp/2643.htm",
+      "https://www1.g-reiki.net/futaba/reiki_taikei/r_taikei_02.html",
+      "https://www1.g-reiki.net/futaba/reiki_honbun/c585RG00000014.html",
+    ],
+    landingPage: "https://www.town.fukushima-futaba.lg.jp/1615.htm",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "双葉町議会（定数8・団体コード075469）",
+    license: "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    excerpts: [
+      {"url": "https://www.town.fukushima-futaba.lg.jp/secure/5274/155.pdf", "pages": [5], "originalSha256": "f7eb3aafaaf65813df5c2b4db455f88e152eca1fc85fdb38bb8f3aca7c2d504f", "reason": "p.2 と p.10 に契約の相手方の代表者の氏名、p.11 に町民が写った写真がある。残した p.5 は賛否の表だけで、氏名は議員だけ。写真は無い（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "双葉町議会",
+      teisu: 8,
+      teisuText: "双葉町議会の議員の定数は、8人とする",
+      teisuUrl: "https://www1.g-reiki.net/futaba/reiki_honbun/c585RG00000014.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "双葉町議会 議員名簿（2025年3月19日更新）", "url": "https://www.town.fukushima-futaba.lg.jp/2643.htm"}, {"kind": "議会だより", "title": "議会だよりふたば 第155号（令和8年6月発行）", "outsideRaw": "契約の相手方の代表者の氏名（p.2・p.10）と町民が写った写真（p.11）があるので、raw には p.5 の抜粋だけを入れた。2026-12-31 に全12ページの文字を検索し、「会派」3回はどれも視察に来たいわき市議会の会派名"}, {"kind": "例規集", "title": "双葉町例規集 議会の編の目次", "url": "https://www1.g-reiki.net/futaba/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の19件（定数・委員会条例・会議規則・傍聴規則・全員協議会の運営に関する規程など）の本文をすべて開いて「会派」0回（2026-12-31）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-31 に例規集の体系目次70ページの全題名と、町議会のページ約60件を検索し「政務活動費」「政務調査費」「会派」0件"}]},
+      votes: {"url": "https://www.town.fukushima-futaba.lg.jp/secure/5274/155.pdf", "title": "議会だよりふたば 第155号（令和8年6月発行）p.5 3月定例会の採決状況", "basis": "member", "legend": {"○": "賛成", "●": "反対"}, "legendText": "○：賛成 ●：反対", "anchor": "令和８年度双葉町一般会計予算", "headerBbox": true, "maxGap": 60, "ignoreChars": "－", "symbols": "○○○○○○●", "columns": [{"label": "渡部昭洋"}, {"label": "山根辰洋"}, {"label": "小川貴永"}, {"label": "伊藤哲雄"}, {"label": "作本信一"}, {"label": "菅野博紀"}, {"label": "高萩文孝"}], "blank": [{"label": "岩本久人", "stance": "議長", "evidence": "議長 岩本 久人", "evidenceUrl": "https://www.town.fukushima-futaba.lg.jp/2643.htm"}]},
+      resolution: {"url": "https://www.town.fukushima-futaba.lg.jp/12672.htm", "title": "令和8年第1回議会定例会【3月】審議結果（2026年3月18日更新）", "billNo": "議案第28号", "billName": "令和８年度双葉町一般会計予算", "sessionLabel": "令和８年第1回議会定例会", "decidedDate": "2026-03-18", "result": "原案可決"},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
