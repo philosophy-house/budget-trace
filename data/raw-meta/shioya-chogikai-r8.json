@@ -1,0 +1,26 @@
+{
+  "sourceId": "shioya-chogikai-r8",
+  "files": [
+    {
+      "filename": "DR_R080317.pdf",
+      "sha256": "0fddf1766a779c495bcf5e6a365a4596e6b113788361e3c60f8ed58c5292ba0e",
+      "bytes": 63946,
+      "fetchedAt": "2026-12-31T02:47:42.857Z",
+      "fetchedFrom": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf"
+    },
+    {
+      "filename": "e136RG00000829.html",
+      "sha256": "f958b8accf09429e01408baf12f375783f4943951efc9c09184ecf816f20785b",
+      "bytes": 59965,
+      "fetchedAt": "2026-12-31T02:47:48.329Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html"
+    },
+    {
+      "filename": "e136RG00000012.html",
+      "sha256": "142dfd944cfc66290c44b9b86ddb189aaac6671363cf05dcb2268985c1a699e3",
+      "bytes": 8244,
+      "fetchedAt": "2026-12-31T02:47:50.718Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000012.html"
+    }
+  ]
+}
