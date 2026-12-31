@@ -1,0 +1,37 @@
+{
+  "sourceId": "nagomi-chogikai-r8",
+  "files": [
+    {
+      "filename": "和水町令和８年第１回定例会　結合済.p1,71,87.pdf",
+      "sha256": "26c31d934c22cf0d00e018ff7626e94519988ed549f19b65d566bdd99ea9eaec",
+      "bytes": 510404,
+      "fetchedAt": "2026-12-31T11:23:53.206Z",
+      "fetchedFrom": "https://www.town.nagomi.lg.jp/nagomitown/009_gikai-jimukyoku/%E5%92%8C%E6%B0%B4%E7%94%BA%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E7%B5%90%E5%90%88%E6%B8%88.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          71,
+          87
+        ],
+        "originalPages": 99,
+        "originalSha256": "5c50fd8307f772980714fd73904daa1d5e96e408a95d837912c2a98563b8ca31",
+        "originalBytes": 2404824,
+        "reason": "会議録の質疑の中に町民や団体の人の氏名がありうるので、必要なページだけを残す。残したページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "r309RG00000725.html",
+      "sha256": "6fe83d0085ec4f341890695d8c07a4e7d9aad7df7dce360ae5b4043021ed58af",
+      "bytes": 49430,
+      "fetchedAt": "2026-12-31T11:23:53.526Z",
+      "fetchedFrom": "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000725.html"
+    },
+    {
+      "filename": "r309RG00000501.html",
+      "sha256": "469d9d23eeda76d057dcb805608fc38073a0aacaff98cda60a07ed03ac2c7387",
+      "bytes": 6994,
+      "fetchedAt": "2026-12-31T11:23:53.929Z",
+      "fetchedFrom": "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000501.html"
+    }
+  ]
+}

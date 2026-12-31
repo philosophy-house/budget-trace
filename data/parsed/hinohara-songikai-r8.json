@@ -1,0 +1,124 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hinohara-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:23:50.555Z",
+  "fiscalYear": "R8",
+  "body": "檜原村議会",
+  "seats": 8,
+  "asOf": "2025-05-10",
+  "teisu": 8,
+  "factions": [
+    {
+      "name": "自由民主党檜原新政会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "山嵜源重",
+        "野村雅巳",
+        "田中惣一",
+        "青木亮輔",
+        "峰岸茂"
+      ],
+      "locator": {
+        "file": "0000001913.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "けやきの会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "中村賢次"
+      ],
+      "locator": {
+        "file": "0000001913.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "無所属",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "松岡賢二",
+        "嶋﨑佐有理"
+      ],
+      "locator": {
+        "file": "0000001913.html",
+        "row": 3
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第3号",
+    "billName": "令和８年度檜原村一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "可決",
+    "locator": {
+      "file": "R8_gikaidayori_5_185.p8.pdf",
+      "page": 8
+    }
+  },
+  "rosterTitle": "檜原村議会 議員名簿（一覧）（令和7年5月10日現在）",
+  "resultTitle": "ひのはら議会だより No.185 p.8 令和8年第1回定例会で審議された議案と議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "ひのはら議会だより No.185（2026年5月1日）p.8 令和8年第1回定例会で審議された議案と議決結果",
+    "sourceFile": "R8_gikaidayori_5_185.p8.pdf",
+    "columns": [
+      {
+        "label": "松岡賢二",
+        "faction": "無所属",
+        "member": "松岡賢二",
+        "stance": "賛成"
+      },
+      {
+        "label": "山嵜源重",
+        "faction": "自由民主党檜原新政会",
+        "member": "山嵜源重",
+        "stance": "賛成"
+      },
+      {
+        "label": "嶋﨑佐有理",
+        "faction": "無所属",
+        "member": "嶋﨑佐有理",
+        "stance": "賛成"
+      },
+      {
+        "label": "田中惣一",
+        "faction": "自由民主党檜原新政会",
+        "member": "田中惣一",
+        "stance": "賛成"
+      },
+      {
+        "label": "青木亮輔",
+        "faction": "自由民主党檜原新政会",
+        "member": "青木亮輔",
+        "stance": "賛成"
+      },
+      {
+        "label": "中村賢次",
+        "faction": "けやきの会",
+        "member": "中村賢次",
+        "stance": "賛成"
+      },
+      {
+        "label": "峰岸茂",
+        "faction": "自由民主党檜原新政会",
+        "member": "峰岸茂",
+        "stance": "賛成"
+      },
+      {
+        "label": "野村雅巳",
+        "faction": "自由民主党檜原新政会",
+        "member": "野村雅巳",
+        "stance": "議長"
+      }
+    ]
+  }
+}

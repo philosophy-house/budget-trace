@@ -1,0 +1,40 @@
+{
+  "sourceId": "chosei-songikai-r8",
+  "files": [
+    {
+      "filename": "100000",
+      "sha256": "48574ae28606259a74ebae9c62a1c70401aa19683a90dfe39076d18fc3272f4f",
+      "bytes": 19608,
+      "fetchedAt": "2026-12-31T11:35:53.758Z",
+      "fetchedFrom": "https://www.vill.chosei.chiba.dbsr.jp/100000?Template=document&Id=728"
+    },
+    {
+      "filename": "index.php__100000",
+      "sha256": "93074721f6fa0284b8ec82f5a5b3e6266d6b9dbd2b57ecc0b600ab7ca13a90bb",
+      "bytes": 365520,
+      "fetchedAt": "2026-12-31T11:37:12.141Z",
+      "fetchedFrom": "https://www.vill.chosei.chiba.dbsr.jp/index.php/100000?Template=document&Id=727"
+    },
+    {
+      "filename": "0000002520.html",
+      "sha256": "38b236c96613279c4d7c8ad3266473ff54b57c3013eadb242d1efc9660cc2d74",
+      "bytes": 18350,
+      "fetchedAt": "2026-12-31T11:37:12.794Z",
+      "fetchedFrom": "https://www.vill.chosei.chiba.jp/gikai/0000002520.html"
+    },
+    {
+      "filename": "0000002739.html",
+      "sha256": "11a706a43c2c8c2d60e44cbe566d0cd2fb0dfe16f87c234f001d65118e480df5",
+      "bytes": 29103,
+      "fetchedAt": "2026-12-31T11:37:13.236Z",
+      "fetchedFrom": "https://www.vill.chosei.chiba.jp/gikai/0000002739.html"
+    },
+    {
+      "filename": "g064RG00000496.html",
+      "sha256": "5970677e00cca47926523c891f3f9ef99714c5e67748ed6723670d3ebd08de3b",
+      "bytes": 73533,
+      "fetchedAt": "2026-12-31T11:37:13.677Z",
+      "fetchedFrom": "https://www1.g-reiki.net/chosei/reiki_honbun/g064RG00000496.html"
+    }
+  ]
+}

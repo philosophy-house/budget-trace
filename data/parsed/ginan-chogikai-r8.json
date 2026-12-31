@@ -1,0 +1,139 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ginan-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:26:18.092Z",
+  "fiscalYear": "R8",
+  "body": "岐南町議会",
+  "seats": 10,
+  "asOf": "2026-03-19",
+  "teisu": 10,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 10,
+      "isIndependent": true,
+      "members": [
+        "小島英雄",
+        "渡邉憲司",
+        "松原浩二",
+        "三宅祐司",
+        "松本暁大",
+        "長谷川淳",
+        "廣瀬恵理子",
+        "小椋正子",
+        "倉内貴成",
+        "加藤雅浩"
+      ],
+      "locator": {
+        "file": "gikaidayori_62_web.p4.pdf",
+        "page": 4
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "岐南町議会 議員名簿（2025年9月26日更新）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "ぎなん議会だより 第62号（令和8年3月議会）"
+      },
+      {
+        "kind": "例規集",
+        "title": "岐南町例規集 議会の編の目次",
+        "url": "https://www.town.ginan.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第14号",
+    "billName": "令和８年度岐南町一般会計予算",
+    "sessionLabel": "令和８年第１回岐南町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "260319.p1,17,22.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "ぎなん議会だより 第62号 p.4 3月定例会ではこんなことが決まりました",
+  "resultTitle": "令和8年第1回岐南町議会定例会 会議録（第5号・3月19日）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "ぎなん議会だより 第62号 p.4 3月定例会ではこんなことが決まりました",
+    "sourceFile": "gikaidayori_62_web.p4.pdf",
+    "columns": [
+      {
+        "label": "小島英雄",
+        "faction": "無会派",
+        "member": "小島英雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡邉憲司",
+        "faction": "無会派",
+        "member": "渡邉憲司",
+        "stance": "賛成"
+      },
+      {
+        "label": "松原浩二",
+        "faction": "無会派",
+        "member": "松原浩二",
+        "stance": "賛成"
+      },
+      {
+        "label": "三宅祐司",
+        "faction": "無会派",
+        "member": "三宅祐司",
+        "stance": "賛成"
+      },
+      {
+        "label": "松本暁大",
+        "faction": "無会派",
+        "member": "松本暁大",
+        "stance": "賛成"
+      },
+      {
+        "label": "長谷川淳",
+        "faction": "無会派",
+        "member": "長谷川淳",
+        "stance": "賛成"
+      },
+      {
+        "label": "廣瀬恵理子",
+        "faction": "無会派",
+        "member": "廣瀬恵理子",
+        "stance": "賛成"
+      },
+      {
+        "label": "小椋正子",
+        "faction": "無会派",
+        "member": "小椋正子",
+        "stance": "賛成"
+      },
+      {
+        "label": "倉内貴成",
+        "faction": "無会派",
+        "member": "倉内貴成",
+        "stance": "賛成"
+      },
+      {
+        "label": "加藤雅浩",
+        "faction": "無会派",
+        "member": "加藤雅浩",
+        "stance": "議長"
+      }
+    ]
+  }
+}

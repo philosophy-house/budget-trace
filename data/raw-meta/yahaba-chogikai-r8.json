@@ -1,0 +1,60 @@
+{
+  "sourceId": "yahaba-chogikai-r8",
+  "files": [
+    {
+      "filename": "gikai237.p22.pdf",
+      "sha256": "0a747d832703a4498fe114bc7e6e61bbb02cbe590bc2ca9e7bde5c8e3b1d7be3",
+      "bytes": 804412,
+      "fetchedAt": "2026-12-31T11:35:00.895Z",
+      "fetchedFrom": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/dayori/gikai237.pdf",
+      "excerpt": {
+        "pages": [
+          22
+        ],
+        "originalPages": 24,
+        "originalSha256": "a5d717b88b0b1365196c22e80311bbd7731e931bd8de48e4c4d872b81c49e126",
+        "originalBytes": 15848824,
+        "reason": "議会だよりのほかのページに町民の氏名や写真がある。残した p.22 は議員の氏名だけで、絵はイラスト（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "gikai236.p7.pdf",
+      "sha256": "5d5dce45b0ce44d6d476979ea7430388b3c60626e877f69ba8cf3e112aa6fba5",
+      "bytes": 320913,
+      "fetchedAt": "2026-12-31T11:35:03.803Z",
+      "fetchedFrom": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/dayori/gikai236.pdf",
+      "excerpt": {
+        "pages": [
+          7
+        ],
+        "originalPages": 24,
+        "originalSha256": "03c54824d918074d1e2cd24e531b92de99a66b83228bf843d143a8dd9ed13a7d",
+        "originalBytes": 12502663,
+        "reason": "議会だよりのほかのページに町民の氏名や写真がある。残した p.7 は議員の氏名だけで、写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "R0803_14（議案一覧表）結果あり.p1.pdf",
+      "sha256": "cfd02f04579316202c5234d61664ef0994ba01cc2af36298dad6815516958599",
+      "bytes": 89781,
+      "fetchedAt": "2026-12-31T11:35:04.426Z",
+      "fetchedFrom": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/R0803/R0803_14（議案一覧表）結果あり.pdf",
+      "excerpt": {
+        "pages": [
+          1
+        ],
+        "originalPages": 3,
+        "originalSha256": "337a81852c1a6730f11b4ed5743f9fb2065dca643bba36e31659c5882fb462e9",
+        "originalBytes": 129300,
+        "reason": "PDF の文書情報に、議員でない作成者の氏名がある。残した p.1（全3ページの1ページ目）に人の氏名は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "r800RG00000563.html",
+      "sha256": "a4a791ffc040f07acbee8feb06a3231e76069ffb344cc49b69b5ab23ec21c47e",
+      "bytes": 8310,
+      "fetchedAt": "2026-12-31T11:35:04.739Z",
+      "fetchedFrom": "https://www.town.yahaba.iwate.jp/contents/18reiki/reiki_honbun/r800RG00000563.html"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tokyo-mizuho-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:23:50.640Z",
+  "fiscalYear": "R8",
+  "body": "瑞穂町議会",
+  "seats": 14,
+  "asOf": "2025-06-13",
+  "factions": [
+    {
+      "name": "自民誠和会",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "森亘",
+        "榎本義輝",
+        "古宮郁夫",
+        "下澤章夫",
+        "香取幸子",
+        "大和雅彦",
+        "髙橋洋子",
+        "浜﨑崇"
+      ],
+      "locator": {
+        "file": "R7-6-13.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "小川龍美",
+        "下野義子",
+        "原隆夫"
+      ],
+      "locator": {
+        "file": "R7-6-13.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "大坪国広"
+      ],
+      "locator": {
+        "file": "R7-6-13.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "もっと瑞穂に笑顔",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "井上一也"
+      ],
+      "locator": {
+        "file": "R7-6-13.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "立憲民主党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "川島靖弘"
+      ],
+      "locator": {
+        "file": "R7-6-13.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第27号",
+    "billName": "令和8年度瑞穂町一般会計予算",
+    "sessionLabel": "令和8年第1回瑞穂町議会定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "p011439.html"
+    }
+  },
+  "rosterTitle": "瑞穂町議会 会派一覧（令和7年6月13日現在）",
+  "resultTitle": "令和8年第1回瑞穂町議会定例会 議案件名"
+}

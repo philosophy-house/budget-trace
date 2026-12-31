@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "miharu-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:40:41.196Z",
+  "fiscalYear": "R8",
+  "body": "三春町議会",
+  "seats": 16,
+  "asOf": "2026-03-12",
+  "teisu": 16,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "三春町議会 議員名簿（2025年3月24日更新）",
+        "url": "https://www.town.miharu.fukushima.jp/site/gikai/giinmeibo_r5-9.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "みはる議会だより No.184（2026年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "三春町議会基本条例",
+        "url": "https://www1.g-reiki.net/town.miharu.fukushima/reiki_honbun/c573RG00000090.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２４号",
+    "billName": "令和８年度三春町一般会計予算",
+    "sessionLabel": "令和８年三春町議会定例会３月会議",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "原案可決",
+    "locator": {
+      "file": "提出議案（審議結果）_3.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年三春町議会定例会3月会議 提出議案（審議結果）",
+  "resultTitle": "令和8年三春町議会定例会3月会議 提出議案（審議結果）"
+}

@@ -1,0 +1,38 @@
+{
+  "sourceId": "nagawa-chogikai-r8",
+  "files": [
+    {
+      "filename": "r8nen3teireikaikaigiroku.p1,158,160,200.pdf",
+      "sha256": "e6a294354da54a922fc3ca50a515f665c99c4458fe2fec44cbf77bed4ceb15ca",
+      "bytes": 628502,
+      "fetchedAt": "2026-12-31T11:30:31.827Z",
+      "fetchedFrom": "https://www.town.nagawa.nagano.jp/material/files/group/11/r8nen3teireikaikaigiroku.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          158,
+          160,
+          200
+        ],
+        "originalPages": 220,
+        "originalSha256": "1446c2be959d14ffdbd365da739a0e0b5c89d56a54be33a41caa0b9dcda99cb8",
+        "originalBytes": 1462512,
+        "reason": "全220ページの会議録。指定管理者の代表者の氏名（p.55）、人権擁護委員の候補者の件（p.58）、財産区管理会の委員の件（p.215・216）があるので全体は入れない。残すのは表紙（p.1）と3月23日の議事日程（p.158・160）と採決（p.200）で、画像と文字で見て、氏名は議員だけ"
+      }
+    },
+    {
+      "filename": "H430901010018_j.html",
+      "sha256": "564f414059869610e9e6c07e559aa7fb35613e86bc53f9f4f5f147eba50c7e94",
+      "bytes": 39642,
+      "fetchedAt": "2026-12-31T11:30:32.209Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/nagawa/d1w_reiki/H430901010018/H430901010018_j.html"
+    },
+    {
+      "filename": "H420901010046_j.html",
+      "sha256": "962ab71ce2ddf0f55c626df8a0629aad943a3bf0d67ee8fc2be7ff504d85e613",
+      "bytes": 11287,
+      "fetchedAt": "2026-12-31T11:30:32.617Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/nagawa/d1w_reiki/H420901010046/H420901010046_j.html"
+    }
+  ]
+}

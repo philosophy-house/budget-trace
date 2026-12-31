@@ -1,0 +1,49 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kitashiobara-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:40:54.508Z",
+  "fiscalYear": "R8",
+  "body": "北塩原村議会",
+  "seats": 10,
+  "asOf": "2026-03-11",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "北塩原村議会 議員名簿（令和7年5月13日更新）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "北塩原村議会だより 令和8年4月発行の号"
+      },
+      {
+        "kind": "例規集",
+        "title": "北塩原村例規集 議会の章の目次",
+        "url": "https://en3-jg.d1-law.com/kitashiobara/d1w_reiki/bunya_00200000010000.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第19号",
+    "billName": "令和8年度北塩原村一般会計予算",
+    "sessionLabel": "第3回定例会",
+    "decidedDate": "2026-03-11",
+    "decidedDateLabel": "令和8年3月11日",
+    "result": "原案可決",
+    "locator": {
+      "file": "8645.html"
+    }
+  },
+  "rosterTitle": "2026年審議結果 第3回定例会（3月6日～3月11日）",
+  "resultTitle": "2026年審議結果 第3回定例会（3月6日～3月11日）"
+}

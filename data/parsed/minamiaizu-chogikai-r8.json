@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "minamiaizu-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:43:29.753Z",
+  "fiscalYear": "R8",
+  "body": "南会津町議会",
+  "seats": 16,
+  "asOf": "2026-03-12",
+  "teisu": 16,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "南会津町議会 議会構成（令和8年4月19日現在）",
+        "url": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/4/776.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "みなみあいづ議会だより 第80号（令和8年5月13日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "南会津町議会基本条例",
+        "url": "https://www1.g-reiki.net/minamiaizu/reiki_honbun/r298RG00000850.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２９号",
+    "billName": "一般会計予算",
+    "sessionLabel": "令和8年第1回南会津町議会定例会",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "2026_01_teireikai.p214,225,277.pdf",
+      "page": 214
+    }
+  },
+  "rosterTitle": "令和8年第1回南会津町議会定例会会議録（第4日）",
+  "resultTitle": "令和8年第1回南会津町議会定例会会議録（第4日）"
+}

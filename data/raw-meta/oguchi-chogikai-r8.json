@@ -1,0 +1,26 @@
+{
+  "sourceId": "oguchi-chogikai-r8",
+  "files": [
+    {
+      "filename": "2738.htm",
+      "sha256": "eb2dbfb57e6128b8769173119988342d038aa84010c5f6a173f8c9d68db7d3b6",
+      "bytes": 77363,
+      "fetchedAt": "2026-12-31T10:58:09.029Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2738.htm"
+    },
+    {
+      "filename": "2739.htm",
+      "sha256": "1cea3a10921ca73f3ebe09a0ba71c89bdd044251813532e18c28e09ada52facf",
+      "bytes": 144834,
+      "fetchedAt": "2026-12-31T10:58:09.791Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2739.htm"
+    },
+    {
+      "filename": "i542RG00000011.html",
+      "sha256": "0f4c1b3c8e4df87fd7a8d1a39e26d2d267375618337997bf0b389533aeedae63",
+      "bytes": 6811,
+      "fetchedAt": "2026-12-31T10:58:10.320Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260811/20260809114452id_/https://www.town.oguchi.lg.jp/FTPdirect/reiki_int/reiki_honbun/i542RG00000011.html"
+    }
+  ]
+}

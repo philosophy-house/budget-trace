@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tarui-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:39:31.261Z",
+  "fiscalYear": "R8",
+  "body": "垂井町議会",
+  "seats": 13,
+  "asOf": "2026-03-19",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "垂井町議会 議員名簿（議席番号順・2026年9月18日更新）",
+        "url": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "たるい議会だより No.220（2026年5月）"
+      },
+      {
+        "kind": "例規集",
+        "title": "垂井町例規集 議会の編の目次",
+        "url": "https://www.town.tarui.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議第13号",
+    "billName": "令和８年度垂井町一般会計予算",
+    "sessionLabel": "令和８年第１回垂井町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "13236.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回垂井町議会定例会の会議結果",
+  "resultTitle": "令和8年第1回垂井町議会定例会の会議結果"
+}

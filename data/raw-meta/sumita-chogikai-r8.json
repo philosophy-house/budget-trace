@@ -1,0 +1,33 @@
+{
+  "sourceId": "sumita-chogikai-r8",
+  "files": [
+    {
+      "filename": "20260313gijikekka.pdf",
+      "sha256": "4d1aa096fab2f976c8f529016ecc4e859e1ba7c0fec46737b467b060b6f9a271",
+      "bytes": 98954,
+      "fetchedAt": "2026-12-31T11:52:18.827Z",
+      "fetchedFrom": "https://www.town.sumita.iwate.jp/docs/2025062600010/files/20260313gijikekka.pdf"
+    },
+    {
+      "filename": "2015021700073",
+      "sha256": "c766d6aa01a49dcc7138445c34675a3522cff4580182a246075016fcfb2fd2cd",
+      "bytes": 19847,
+      "fetchedAt": "2026-12-31T11:52:19.424Z",
+      "fetchedFrom": "https://www.town.sumita.iwate.jp/docs/2015021700073/"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "bcf0737091f47429e959330c8d35566d0c711f9f211184b42b80643350117f25",
+      "bytes": 21067,
+      "fetchedAt": "2026-12-31T11:52:19.860Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.sumita.iwate/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "c141RG00000020.html",
+      "sha256": "31aa583207e9f0152fc7fd84566e2bab9f7190b719a2f6934a6b72cccdd6bba5",
+      "bytes": 9394,
+      "fetchedAt": "2026-12-31T11:52:20.274Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.sumita.iwate/reiki_honbun/c141RG00000020.html"
+    }
+  ]
+}

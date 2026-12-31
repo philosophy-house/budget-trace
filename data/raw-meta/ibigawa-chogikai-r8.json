@@ -1,0 +1,39 @@
+{
+  "sourceId": "ibigawa-chogikai-r8",
+  "files": [
+    {
+      "filename": "dbsr_Id69.html",
+      "sha256": "d97989e9d6961d83dbf425d63d3bad8fb3f2e32323b8ed901a1995feefcb3557",
+      "bytes": 71083,
+      "fetchedAt": "2026-12-31T11:26:06.921Z",
+      "fetchedFrom": "https://www.town.ibigawa.gifu.dbsr.jp/100000?Template=document&Id=69",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "dbsr_Id70.html",
+      "sha256": "cbb5855db55a31470c652bd3afda95a827c3c3f51dd542f0bdd401c5e0a8ba22",
+      "bytes": 19715,
+      "fetchedAt": "2026-12-31T11:26:12.954Z",
+      "fetchedFrom": "https://www.town.ibigawa.gifu.dbsr.jp/100000?Template=document&Id=70",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "14636812642e2f69819da080ff541e318e44122d3c47acc22c8504e2bf26e0d2",
+      "bytes": 18429,
+      "fetchedAt": "2026-12-31T11:26:13.810Z",
+      "fetchedFrom": "https://www.town.ibigawa.lg.jp/html/reiki/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "r133RG00000004.html",
+      "sha256": "311794ca2029dcaa7c1a0bb9a23d9f414229e89af8de4bc6351e7af7144c6ada",
+      "bytes": 14125,
+      "fetchedAt": "2026-12-31T11:26:14.605Z",
+      "fetchedFrom": "https://www.town.ibigawa.lg.jp/html/reiki/reiki_honbun/r133RG00000004.html"
+    }
+  ]
+}
