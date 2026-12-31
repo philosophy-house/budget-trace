@@ -70902,5 +70902,71 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.kensakusystem.jp/fuso/cgi-bin3/GetText3.exe?7dqk207rem2n02i7ej/R080325A/14/10/1//0/0",
     "license": "扶桑町公式ホームページに掲載されている情報等の著作権は、扶桑町が所有しております。掲載内容を無断で転載・複製等などは著作権の侵害となり法律で禁止されています。",
     "target": "file"
+  },
+  "/sources/mihama-aichi-chogikai-r8/186202605.p9.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808193216id_/https://www.town.aichi-mihama.lg.jp/material/files/group/36/186202605.pdf",
+    "license": "美浜町ホームページに掲載されている文章・画像は著作権の対象となっています。またホームページ全体も編集者著作物として著作権の対象となっています。これらの著作権は、原則美浜町に帰属しており、「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/mihama-aichi-chogikai-r8/R0803teireikai.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808193705id_/https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0803teireikai.pdf",
+    "license": "美浜町ホームページに掲載されている文章・画像は著作権の対象となっています。またホームページ全体も編集者著作物として著作権の対象となっています。これらの著作権は、原則美浜町に帰属しており、「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/mihama-aichi-chogikai-r8/i562RG00000012.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808221834id_/https://www.town.aichi-mihama.lg.jp/section/reiki_int/reiki_honbun/i562RG00000012.html",
+    "license": "美浜町ホームページに掲載されている文章・画像は著作権の対象となっています。またホームページ全体も編集者著作物として著作権の対象となっています。これらの著作権は、原則美浜町に帰属しており、「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/mizumaki-chogikai-r8/gikaidayori242.p1,6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/010/gikaidayori242.pdf",
+    "license": "このページは水巻町のオフィシャルホームページになります。著作権は水巻町に属し、法律で認められた場合を除き、このウェブサイトに掲載の記事・写真・図表などの無断転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/mizumaki-chogikai-r8/gikaidayori243.p8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/010/gikaidayori243.pdf",
+    "license": "このページは水巻町のオフィシャルホームページになります。著作権は水巻町に属し、法律で認められた場合を除き、このウェブサイトに掲載の記事・写真・図表などの無断転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/mizumaki-chogikai-r8/20260319kaigiroku.p1,19.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/100/210/20260319kaigiroku.pdf",
+    "license": "このページは水巻町のオフィシャルホームページになります。著作権は水巻町に属し、法律で認められた場合を除き、このウェブサイトに掲載の記事・写真・図表などの無断転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/mizumaki-chogikai-r8/init": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A9160EC6E&houcd=H413901010043",
+    "license": "このページは水巻町のオフィシャルホームページになります。著作権は水巻町に属し、法律で認められた場合を除き、このウェブサイトに掲載の記事・写真・図表などの無断転載を禁止します。",
+    "target": "file"
+  },
+  "/sources/inagawa-chogikai-r8/gikaidayoriNo198Feb2026.p3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.inagawa.lg.jp/material/files/group/29/gikaidayoriNo198Feb2026.pdf",
+    "license": "「猪名川町ホームページ」に掲載されている個々の情報（文字・イラスト・写真等）に関する諸権利は、著作権の対象であり法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き、無断で複製・転用等をすることは法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/inagawa-chogikai-r8/9340.html": {
+    "mode": "origin",
+    "href": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/3/reiwa8nen/9340.html",
+    "license": "「猪名川町ホームページ」に掲載されている個々の情報（文字・イラスト・写真等）に関する諸権利は、著作権の対象であり法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き、無断で複製・転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/inagawa-chogikai-r8/3036.html": {
+    "mode": "origin",
+    "href": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/4/3036.html",
+    "license": "「猪名川町ホームページ」に掲載されている個々の情報（文字・イラスト・写真等）に関する諸権利は、著作権の対象であり法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き、無断で複製・転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/inagawa-chogikai-r8/r7seimukatsudohiseisan.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.inagawa.lg.jp/material/files/group/29/r7seimukatsudohiseisan.pdf",
+    "license": "「猪名川町ホームページ」に掲載されている個々の情報（文字・イラスト・写真等）に関する諸権利は、著作権の対象であり法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き、無断で複製・転用等をすることは法律で禁止されています。",
+    "target": "file"
   }
 };

@@ -1,0 +1,62 @@
+{
+  "sourceId": "mizumaki-chogikai-r8",
+  "files": [
+    {
+      "filename": "gikaidayori242.p1,6.pdf",
+      "sha256": "58a93f1b0167e5ebfa27f71fe1080d56cf8db932ea5b657b482e0b8f05e9fce4",
+      "bytes": 2073467,
+      "fetchedAt": "2026-12-31T07:10:09.047Z",
+      "fetchedFrom": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/010/gikaidayori242.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          6
+        ],
+        "originalPages": 8,
+        "originalSha256": "80970f3dfead6928d282902d8e236ea6ebf442f0136f89dc7d2f083b51a0ba4f",
+        "originalBytes": 2784927,
+        "reason": "p.3 に議員の住所がある。残した p.1（表紙の風景写真）と p.6 は議員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "gikaidayori243.p8.pdf",
+      "sha256": "ce21040bc7456b7dea19ebb0b36fe8d4aa8f9ebcf086542d7cc6156a6741b974",
+      "bytes": 998740,
+      "fetchedAt": "2026-12-31T07:10:12.427Z",
+      "fetchedFrom": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/010/gikaidayori243.pdf",
+      "excerpt": {
+        "pages": [
+          8
+        ],
+        "originalPages": 8,
+        "originalSha256": "532808247fbdd18aa44686dae929e7c52f719edce01c64a5d4374ecf9db3dbfb",
+        "originalBytes": 4418563,
+        "reason": "p.7 に固定資産評価審査委員会の委員の氏名がある。残した p.8 は議員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "20260319kaigiroku.p1,19.pdf",
+      "sha256": "cda1c56862dd6b7770175fa917db8c10c55692734bb5f5fa92765d13716b6c8b",
+      "bytes": 217371,
+      "fetchedAt": "2026-12-31T07:10:13.429Z",
+      "fetchedFrom": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/100/210/20260319kaigiroku.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          19
+        ],
+        "originalPages": 28,
+        "originalSha256": "fed6815b2c4f4e64343b3fa900d5a15314d8f5f6f74574906ff55bc9b602ae1f",
+        "originalBytes": 307799,
+        "reason": "p.26 の発言に議員でも職員でもない人の氏名がある。残した p.1 と p.19 は議員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "init",
+      "sha256": "60d3040c610cefa9fb9ea8cc2d03117a8d6de058e8d5e278d7f6d551ef200f75",
+      "bytes": 137096,
+      "fetchedAt": "2026-12-31T07:10:13.949Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A9160EC6E&houcd=H413901010043"
+    }
+  ]
+}

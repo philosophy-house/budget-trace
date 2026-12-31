@@ -1,0 +1,42 @@
+{
+  "sourceId": "inagawa-chogikai-r8",
+  "files": [
+    {
+      "filename": "gikaidayoriNo198Feb2026.p3.pdf",
+      "sha256": "bcee2746d7d22ac62b0944f4d08b08d0da98fa533970e49429e11081c825b080",
+      "bytes": 565472,
+      "fetchedAt": "2026-12-31T07:10:17.451Z",
+      "fetchedFrom": "https://www.town.inagawa.lg.jp/material/files/group/29/gikaidayoriNo198Feb2026.pdf",
+      "excerpt": {
+        "pages": [
+          3
+        ],
+        "originalPages": 8,
+        "originalSha256": "2169f51d9c3dbdd8a82249d45c1994f2c155c435e1fa3bfc6d71e75b984fdc88",
+        "originalBytes": 3481614,
+        "reason": "表紙と p.2 に子どもの写真、p.7 に講師の氏名、p.8 に住民の氏名と写真がある。残した p.3 は議員の氏名と写真だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "9340.html",
+      "sha256": "bcf3ebb086f5ff4849a7897584a24e3ae83b2af44805bdf9075015ff8546dc87",
+      "bytes": 71092,
+      "fetchedAt": "2026-12-31T07:10:17.817Z",
+      "fetchedFrom": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/3/reiwa8nen/9340.html"
+    },
+    {
+      "filename": "3036.html",
+      "sha256": "7db25686758b9a915e7ffc322e80979afdd2317bbae69c781b2ea32683457d64",
+      "bytes": 59139,
+      "fetchedAt": "2026-12-31T07:10:18.249Z",
+      "fetchedFrom": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/4/3036.html"
+    },
+    {
+      "filename": "r7seimukatsudohiseisan.pdf",
+      "sha256": "6f8688ff184069dfa10944c1a180b9616289db7c744a454ea138cfac266c5fa7",
+      "bytes": 1093378,
+      "fetchedAt": "2026-12-31T07:10:19.063Z",
+      "fetchedFrom": "https://www.town.inagawa.lg.jp/material/files/group/29/r7seimukatsudohiseisan.pdf"
+    }
+  ]
+}
