@@ -71091,37 +71091,37 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/chikuhoku-songikai-r8/令和８年３月筑北村議会定例会会議録（第４号）.p4,9.pdf": {
     "mode": "origin",
-    "href": "https://www.vill.chikuhoku.lg.jp/docs/4677.html",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/5338.html",
     "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
     "target": "page"
   },
   "/sources/chikuhoku-songikai-r8/r_taikei_02.html": {
     "mode": "origin",
-    "href": "https://www.vill.chikuhoku.lg.jp/docs/4677.html",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/5338.html",
     "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
     "target": "page"
   },
   "/sources/chikuhoku-songikai-r8/r408RG00000009.html": {
     "mode": "origin",
-    "href": "https://www.vill.chikuhoku.lg.jp/docs/4677.html",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/5338.html",
     "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
     "target": "page"
   },
   "/sources/asahi-nagano-songikai-r8/r8_giketsukekka_3t.pdf": {
     "mode": "origin",
-    "href": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/songikainoshikumi/669.html",
+    "href": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/giketsu_kaigiroku/giketsukekka/4922.html",
     "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、朝日村の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "page"
   },
   "/sources/asahi-nagano-songikai-r8/669.html": {
     "mode": "origin",
-    "href": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/songikainoshikumi/669.html",
+    "href": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/giketsu_kaigiroku/giketsukekka/4922.html",
     "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、朝日村の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "page"
   },
   "/sources/asahi-nagano-songikai-r8/r_taikei_02.html": {
     "mode": "origin",
-    "href": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/songikainoshikumi/669.html",
+    "href": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/giketsu_kaigiroku/giketsukekka/4922.html",
     "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、朝日村の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "page"
   }

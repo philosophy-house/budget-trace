@@ -5007,6 +5007,8 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
 | 筑北村 | 204528 | 例規集型 | 議案第13号・3月13日・原案のとおり可決 | 会議録（第4号）の抜粋 p.4・p.9（全28ページ） | 12 |
 | 朝日村 | 204510 | 例規集型 | 議案第32号・3月13日・可決 | 議決結果 p.2（全3ページをそのまま） | 10 |
 
+**議決の掲載ページ**（次の年度を探す入口。会期ごとの資料の URL は registry）: 松川町 `https://www.town.matsukawa.lg.jp/choseijoho/matsukawamachigikai/teireikai_rinjikai/11728.html`、木曽町 `https://www.town-kiso.com/gikai/kekka/100312/102348/`、宮田村 `https://www.vill.miyada.nagano.jp/government-pages/c-r8-1teireikai`、筑北村 `https://www.vill.chikuhoku.lg.jp/docs/5338.html`、朝日村 `https://www.vill.asahi.nagano.jp/special/asahimuragikai/giketsu_kaigiroku/giketsukekka/4922.html`。筑北村と朝日村は `noDeepLink` で出典のリンクが全部このページへ向くので、名簿や概要のページではなく議決の掲載ページにした。
+
 **個人の情報**: 抜粋に残したページは画像でも確かめ、氏名は議員と議会事務局の職員だけ、写真は無い。木曽町と朝日村の議決の PDF は全ページを読み、木曽町は町長と議長の氏名だけ、朝日村は氏名なし。
 
 団体ごとの注意:

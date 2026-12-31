@@ -3,7 +3,7 @@
   "sourceId": "asahi-nagano-songikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-31T11:29:44.856Z",
+  "parsedAt": "2026-12-31T11:38:32.298Z",
   "fiscalYear": "R8",
   "body": "朝日村議会",
   "seats": 10,
@@ -24,7 +24,7 @@
       },
       {
         "kind": "例規集",
-        "title": "朝日村例規集 議会の編の目次",
+        "title": "朝日村例規集 第2類の目次（内容現在 令和8年9月29日）",
         "url": "https://www1.g-reiki.net/vill.asahi.nagano/reiki_taikei/r_taikei_02.html"
       },
       {
@@ -36,7 +36,7 @@
   },
   "resolution": {
     "billNo": "議案第32号",
-    "billName": "令和８年度朝日村一般会計予算",
+    "billName": "令和８年度朝日村一般会計予算について",
     "sessionLabel": "令和８年朝日村議会３月定例会",
     "decidedDate": "2026-03-13",
     "decidedDateLabel": "令和8年3月13日",

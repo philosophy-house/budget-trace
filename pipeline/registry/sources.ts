@@ -93378,7 +93378,7 @@ export const SOURCES: SourceEntry[] = [
           {"kind": "政務活動費", "title": "松川町議会政務活動費の交付に関する条例", "url": "https://www.town.matsukawa.lg.jp/section/reiki/reiki_honbun/u100RG00001111.html"},
         ],
       },
-      resolution: {"url": "https://www.town.matsukawa.lg.jp/material/files/group/11/R0803_gikaiteireikai_kaigiroku.pdf", "title": "令和8年第1回松川町議会定例会 会議録 p.6 付議議案および議決結果一覧表", "billNo": "議案第12号", "billName": "令和８年度松川町一般会計予算", "sessionLabel": "令和８年第１回定例会", "decidedDate": "2026-03-23", "result": "可決"},
+      resolution: {"url": "https://www.town.matsukawa.lg.jp/material/files/group/11/R0803_gikaiteireikai_kaigiroku.pdf", "title": "令和8年第1回松川町議会定例会 会議録 p.6 付議議案および議決結果一覧表", "billNo": "議案第12号", "billName": "令和８年度松川町一般会計予算について", "sessionLabel": "令和８年第１回定例会", "decidedDate": "2026-03-23", "result": "可決"},
     },
   },
   // 木曽町（長野県木曽郡・団体コード 204323。木祖村 204251 とは別）。第267巡・議会基本条例型（docs §6-83）
@@ -93447,11 +93447,11 @@ export const SOURCES: SourceEntry[] = [
         checked: [
           {"kind": "議員名簿", "title": "宮田村議会議会構成名簿（令和8年4月2日まで）", "url": "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/285b51c70b167846ab88d975fde235abcce9cc44-1743397646908.pdf"},
           {"kind": "議会だより", "title": "宮田村議会だより No.61（令和8年5月14日）", "outsideRaw": "村民の写真や議員でない人の氏名が載る号なので raw に入れない。文字の層が無いため、2026-12-31 に縦書きも読める文字認識で全16ページを検索し「会派」「議員団」「代表質問」0回"},
-          {"kind": "例規集", "title": "宮田村例規集 第2編の目次", "url": "https://www1.g-reiki.net/miyada/reiki_taikei/r_taikei_02.html", "reviewed": "「第2編 議会・選挙・監査」のうち第1章 議会の33件（定数・委員会条例・会議規則・広報広聴条例・各要綱など）の本文をすべて開いて「会派」0回（2026-12-31）。議会基本条例は無く、議会の章がある宮田村むらづくり基本条例（平成27年条例第28号）の本文も「会派」0回"},
+          {"kind": "例規集", "title": "宮田村例規集 第2編の目次（内容現在 令和8年9月16日）", "url": "https://www1.g-reiki.net/miyada/reiki_taikei/r_taikei_02.html", "reviewed": "「第2編 議会・選挙・監査」のうち第1章 議会の33件（定数・委員会条例・会議規則・広報広聴条例・各要綱など）の本文をすべて開いて「会派」0回（2026-12-31）。議会基本条例は無く、議会の章がある宮田村むらづくり基本条例（平成27年条例第28号）の本文も「会派」0回"},
           {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-31 に例規集の目次13編の全題名696件を検索し「政務」0件。村のサイトの議会のページにも、交付や収支報告のページは無い"},
         ],
       },
-      resolution: {"url": "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/b62ebf04d48425cb9163893a027f842c4a930fc0-1781741523479.pdf", "title": "令和8年第1回宮田村議会定例会 最終日の会議録 p.5・p.27", "billNo": "議案第23号", "billName": "令和８年度宮田村一般会計予算", "sessionLabel": "令和８年第１回宮田村議会定例会", "decidedDate": "2026-03-17", "decidedDateText": "令和８年３月１７日午後２時００分開議", "farOk": ["decidedDate"], "result": "可決"},
+      resolution: {"url": "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/b62ebf04d48425cb9163893a027f842c4a930fc0-1781741523479.pdf", "title": "令和8年第1回宮田村議会定例会 最終日の会議録 p.5・p.27", "billNo": "議案第23号", "billName": "令和８年度宮田村一般会計予算を定めることについて", "sessionLabel": "令和８年第１回宮田村議会定例会", "decidedDate": "2026-03-17", "decidedDateText": "令和８年３月１７日午後２時００分開議", "farOk": ["decidedDate"], "result": "可決"},
     },
   },
   // 筑北村（長野県・団体コード 204528）。第267巡・例規集型（docs §6-83。議会基本条例も政務活動費の条例も無い）
@@ -93468,7 +93468,7 @@ export const SOURCES: SourceEntry[] = [
       "https://www1.g-reiki.net/vill.chikuhoku/reiki_taikei/r_taikei_02.html",
       "https://www1.g-reiki.net/vill.chikuhoku/reiki_honbun/r408RG00000009.html",
     ],
-    landingPage: "https://www.vill.chikuhoku.lg.jp/docs/4677.html",
+    landingPage: "https://www.vill.chikuhoku.lg.jp/docs/5338.html",
     kind: "pdf",
     fiscalYear: "R8",
     scope: "筑北村議会（定数12・団体コード204528）",
@@ -93486,7 +93486,7 @@ export const SOURCES: SourceEntry[] = [
         checked: [
           {"kind": "議員名簿", "title": "筑北村議会議員名簿・委員会構成（令和7年11月）", "outsideRaw": "議員の住所と年齢が載るので raw に入れない。2026-12-31 に全文を検索し「会派」0回"},
           {"kind": "議会だより", "title": "筑北村議会だより 第123号（令和8年5月発行）", "outsideRaw": "議員の顔写真と、子どもの奨学金などの案内が同じ紙面にある号で、議決の原典には使わないので raw に入れない。2026-12-31 に文字の層を全5ページ検索して「会派」0回"},
-          {"kind": "例規集", "title": "筑北村例規集 第2編の目次", "url": "https://www1.g-reiki.net/vill.chikuhoku/reiki_taikei/r_taikei_02.html", "reviewed": "「第2編 議会・選挙・監査」のうち第1章 議会の15件（定数の協議書・委員会条例・会議規則・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名442件に議会基本条例は無い"},
+          {"kind": "例規集", "title": "筑北村例規集 第2編の目次（内容現在 令和8年10月1日）", "url": "https://www1.g-reiki.net/vill.chikuhoku/reiki_taikei/r_taikei_02.html", "reviewed": "「第2編 議会・選挙・監査」のうち第1章 議会の15件（定数の協議書・委員会条例・会議規則・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名442件に議会基本条例は無い"},
           {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-31 に例規集の目次13編の全題名442件を検索し「政務」0件（議会事務局規程の事務分掌に「政務調査費に関すること」の1行だけがある）。村議会のページにも、交付や収支報告のページは無い"},
         ],
       },
@@ -93506,7 +93506,7 @@ export const SOURCES: SourceEntry[] = [
       "https://www.vill.asahi.nagano.jp/special/asahimuragikai/songikainoshikumi/669.html",
       "https://www1.g-reiki.net/vill.asahi.nagano/reiki_taikei/r_taikei_02.html",
     ],
-    landingPage: "https://www.vill.asahi.nagano.jp/special/asahimuragikai/songikainoshikumi/669.html",
+    landingPage: "https://www.vill.asahi.nagano.jp/special/asahimuragikai/giketsu_kaigiroku/giketsukekka/4922.html",
     kind: "pdf",
     fiscalYear: "R8",
     scope: "朝日村議会（定数10・団体コード204510）",
@@ -93523,11 +93523,11 @@ export const SOURCES: SourceEntry[] = [
         checked: [
           {"kind": "議員名簿", "title": "朝日村議会 村議会の概要（議会の構成）", "url": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/songikainoshikumi/669.html"},
           {"kind": "議会だより", "title": "あさひむら議会だより 第60号", "outsideRaw": "人権擁護委員の候補者の氏名（p.3）があるので raw に入れない。2026-12-31 に全12ページの文字を検索し「会派」0回"},
-          {"kind": "例規集", "title": "朝日村例規集 議会の編の目次", "url": "https://www1.g-reiki.net/vill.asahi.nagano/reiki_taikei/r_taikei_02.html", "reviewed": "議会の22件（定数・委員会条例・会議規則・議会の運営に関する基準・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名711件に議会基本条例は無い"},
+          {"kind": "例規集", "title": "朝日村例規集 第2類の目次（内容現在 令和8年9月29日）", "url": "https://www1.g-reiki.net/vill.asahi.nagano/reiki_taikei/r_taikei_02.html", "reviewed": "「第2類 議会・選挙・監査」のうち議会の22件（定数・委員会条例・会議規則・議会の運営に関する基準・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名711件に議会基本条例は無い"},
           {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-31 に例規集の目次の全編の題名711件を検索し「政務」0件。村のサイトの議会のページにも、交付や収支報告のページは無い"},
         ],
       },
-      resolution: {"url": "https://www.vill.asahi.nagano.jp/material/files/group/2/r8_giketsukekka_3t.pdf", "title": "令和8年朝日村議会3月定例会 議決結果", "billNo": "議案第32号", "billName": "令和８年度朝日村一般会計予算", "sessionLabel": "令和８年朝日村議会３月定例会", "decidedDate": "2026-03-13", "result": "可決"},
+      resolution: {"url": "https://www.vill.asahi.nagano.jp/material/files/group/2/r8_giketsukekka_3t.pdf", "title": "令和8年朝日村議会3月定例会 議決結果", "billNo": "議案第32号", "billName": "令和８年度朝日村一般会計予算について", "sessionLabel": "令和８年朝日村議会３月定例会", "decidedDate": "2026-03-13", "result": "可決"},
     },
   },
 ];

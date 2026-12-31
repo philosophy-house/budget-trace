@@ -33822,7 +33822,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "factions": [],
       "resolution": {
         "billNo": "議案第23号",
-        "billName": "令和８年度宮田村一般会計予算",
+        "billName": "令和８年度宮田村一般会計予算を定めることについて",
         "sessionLabel": "令和８年第１回宮田村議会定例会",
         "decidedDate": "2026-03-17",
         "decidedDateLabel": "令和8年3月17日",
@@ -33850,9 +33850,9 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           },
           {
             "kind": "例規集",
-            "title": "宮田村例規集 第2編の目次",
+            "title": "宮田村例規集 第2編の目次（内容現在 令和8年9月16日）",
             "source": {
-              "title": "宮田村例規集 第2編の目次",
+              "title": "宮田村例規集 第2編の目次（内容現在 令和8年9月16日）",
               "localUrl": "/sources/miyada-songikai-r8/r_taikei_02.html",
               "originUrl": "https://www1.g-reiki.net/miyada/reiki_taikei/r_taikei_02.html",
               "archiveUrl": "https://www1.g-reiki.net/miyada/reiki_taikei/r_taikei_02.html"
@@ -33889,7 +33889,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "factions": [],
       "resolution": {
         "billNo": "議案第12号",
-        "billName": "令和８年度松川町一般会計予算",
+        "billName": "令和８年度松川町一般会計予算について",
         "sessionLabel": "令和８年第１回定例会",
         "decidedDate": "2026-03-23",
         "decidedDateLabel": "令和8年3月23日",
@@ -34016,7 +34016,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "factions": [],
       "resolution": {
         "billNo": "議案第32号",
-        "billName": "令和８年度朝日村一般会計予算",
+        "billName": "令和８年度朝日村一般会計予算について",
         "sessionLabel": "令和８年朝日村議会３月定例会",
         "decidedDate": "2026-03-13",
         "decidedDateLabel": "令和8年3月13日",
@@ -34044,9 +34044,9 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           },
           {
             "kind": "例規集",
-            "title": "朝日村例規集 議会の編の目次",
+            "title": "朝日村例規集 第2類の目次（内容現在 令和8年9月29日）",
             "source": {
-              "title": "朝日村例規集 議会の編の目次",
+              "title": "朝日村例規集 第2類の目次（内容現在 令和8年9月29日）",
               "localUrl": "/sources/asahi-nagano-songikai-r8/r_taikei_02.html",
               "originUrl": "https://www1.g-reiki.net/vill.asahi.nagano/reiki_taikei/r_taikei_02.html",
               "archiveUrl": "https://www1.g-reiki.net/vill.asahi.nagano/reiki_taikei/r_taikei_02.html"
@@ -34106,9 +34106,9 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           },
           {
             "kind": "例規集",
-            "title": "筑北村例規集 第2編の目次",
+            "title": "筑北村例規集 第2編の目次（内容現在 令和8年10月1日）",
             "source": {
-              "title": "筑北村例規集 第2編の目次",
+              "title": "筑北村例規集 第2編の目次（内容現在 令和8年10月1日）",
               "localUrl": "/sources/chikuhoku-songikai-r8/r_taikei_02.html",
               "originUrl": "https://www1.g-reiki.net/vill.chikuhoku/reiki_taikei/r_taikei_02.html",
               "archiveUrl": "https://www1.g-reiki.net/vill.chikuhoku/reiki_taikei/r_taikei_02.html"
