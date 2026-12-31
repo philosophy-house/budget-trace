@@ -70050,5 +70050,71 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
     "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
     "target": "page"
+  },
+  "/sources/ami-chogikai-r8/R08_1st_teirei_gian.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ami.lg.jp/0000000307.html",
+    "license": "本ホームページの各ファイル、およびその内容に関しての諸権利は特記事項がない限り、阿見町に帰属します。阿見町の許可なく無断で使用、転載、加工することを禁止します。",
+    "target": "page"
+  },
+  "/sources/ami-chogikai-r8/e058RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www.town.ami.lg.jp/0000000307.html",
+    "license": "本ホームページの各ファイル、およびその内容に関しての諸権利は特記事項がない限り、阿見町に帰属します。阿見町の許可なく無断で使用、転載、加工することを禁止します。",
+    "target": "page"
+  },
+  "/sources/ami-chogikai-r8/e058RG00000012.html": {
+    "mode": "origin",
+    "href": "https://www.town.ami.lg.jp/0000000307.html",
+    "license": "本ホームページの各ファイル、およびその内容に関しての諸権利は特記事項がない限り、阿見町に帰属します。阿見町の許可なく無断で使用、転載、加工することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kawachi-ibaraki-chogikai-r8/page003084.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html",
+    "license": "©KAWACHI TOWN.",
+    "target": "page"
+  },
+  "/sources/kawachi-ibaraki-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.ibaraki-kawachi/reiki_taikei/r_taikei_02.html",
+    "license": "©KAWACHI TOWN.",
+    "target": "page"
+  },
+  "/sources/kawachi-ibaraki-chogikai-r8/page000028.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/page/page000028.html",
+    "license": "©KAWACHI TOWN.",
+    "target": "page"
+  },
+  "/sources/kawachi-ibaraki-chogikai-r8/page000078.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/page/page000078.html",
+    "license": "©KAWACHI TOWN.",
+    "target": "page"
+  },
+  "/sources/goka-chogikai-r8/1773385051_doc_88_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf",
+    "license": "© GOKA TOWN.",
+    "target": "file"
+  },
+  "/sources/goka-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/goka/reiki_taikei/r_taikei_02.html",
+    "license": "© GOKA TOWN.",
+    "target": "page"
+  },
+  "/sources/goka-chogikai-r8/e080RG00000014.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/goka/reiki_honbun/e080RG00000014.html",
+    "license": "© GOKA TOWN.",
+    "target": "page"
+  },
+  "/sources/goka-chogikai-r8/page001216.html": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html",
+    "license": "© GOKA TOWN.",
+    "target": "page"
   }
 };

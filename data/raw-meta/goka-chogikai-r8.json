@@ -1,0 +1,33 @@
+{
+  "sourceId": "goka-chogikai-r8",
+  "files": [
+    {
+      "filename": "1773385051_doc_88_0.pdf",
+      "sha256": "2af133826f3be25d8c40abdb76f5ea034db5b51dcc8e2e4941efcd85b9643d3a",
+      "bytes": 104296,
+      "fetchedAt": "2026-12-31T02:56:52.384Z",
+      "fetchedFrom": "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "3ba4913cdfe8121f1d6db4aeadf2e5e570d04cc3e44f2ace926fb6654dfa183d",
+      "bytes": 19709,
+      "fetchedAt": "2026-12-31T02:56:54.812Z",
+      "fetchedFrom": "https://www1.g-reiki.net/goka/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "e080RG00000014.html",
+      "sha256": "e4f4421c56bdc38203d5c61ad6cbde8a71c8b6ec3e832ba4bdf0f5d43f06013c",
+      "bytes": 10651,
+      "fetchedAt": "2026-12-31T02:56:55.520Z",
+      "fetchedFrom": "https://www1.g-reiki.net/goka/reiki_honbun/e080RG00000014.html"
+    },
+    {
+      "filename": "page001216.html",
+      "sha256": "e80e6442378d0616a2fca2672f46ece40c04931e118f3613407d056b74c1bfb8",
+      "bytes": 17654,
+      "fetchedAt": "2026-12-31T02:56:56.287Z",
+      "fetchedFrom": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html"
+    }
+  ]
+}

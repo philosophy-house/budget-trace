@@ -93239,5 +93239,195 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "minutesUrl": null,
       "newsletterUrl": null
     }
+  ],
+  "084433": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "阿見町議会",
+      "seats": 18,
+      "teisu": 18,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第35号",
+        "billName": "令和8年度阿見町一般会計予算",
+        "sessionLabel": "令和８年第１回定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 阿見町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "阿見町議会議員名簿（令和8年11月2日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "あみ議会だより 第188号",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "阿見町議会基本条例（平成27年条例第47号）",
+            "source": {
+              "title": "阿見町議会基本条例（平成27年条例第47号）",
+              "localUrl": "/sources/ami-chogikai-r8/e058RG00000011.html",
+              "originUrl": "https://www1.g-reiki.net/town.ami/reiki_honbun/e058RG00000011.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.ami/reiki_honbun/e058RG00000011.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会 議案・審議結果一覧",
+        "localUrl": "/sources/ami-chogikai-r8/R08_1st_teirei_gian.pdf",
+        "originUrl": "https://www.town.ami.lg.jp/cmsfiles/contents/0000000/307/R08_1st_teirei_gian.pdf",
+        "archiveUrl": "https://www.town.ami.lg.jp/cmsfiles/contents/0000000/307/R08_1st_teirei_gian.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "084476": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "河内町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第8号",
+        "billName": "令和8年度河内町一般会計予算",
+        "sessionLabel": "令和8年第1回（3月）定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 河内町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "河内町議会 議会議員構成（令和8年3月5日現在）",
+            "source": {
+              "title": "河内町議会 議会議員構成（令和8年3月5日現在）",
+              "localUrl": "/sources/kawachi-ibaraki-chogikai-r8/page000078.html",
+              "originUrl": "https://www.town.ibaraki-kawachi.lg.jp/page/page000078.html",
+              "archiveUrl": "https://www.town.ibaraki-kawachi.lg.jp/page/page000078.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "河内町議会だより 第82号（2026年5月）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "河内町例規集 議会の編の目次（令和8年9月17日現在）",
+            "source": {
+              "title": "河内町例規集 議会の編の目次（令和8年9月17日現在）",
+              "localUrl": "/sources/kawachi-ibaraki-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/town.ibaraki-kawachi/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.ibaraki-kawachi/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回（3月）定例会 議決結果",
+        "localUrl": "/sources/kawachi-ibaraki-chogikai-r8/page003084.html",
+        "originUrl": "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html",
+        "archiveUrl": "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "085421": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "五霞町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-16",
+      "asOfLabel": "2026年3月16日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第２４号",
+        "billName": "令和８年度五霞町一般会計予算",
+        "sessionLabel": "令和８年第１回五霞町議会定例会",
+        "decidedDate": "2026-03-16",
+        "decidedDateLabel": "令和8年3月16日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 五霞町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "五霞町議会 役職構成（令和7年5月13日現在）",
+            "source": {
+              "title": "五霞町議会 役職構成（令和7年5月13日現在）",
+              "localUrl": "/sources/goka-chogikai-r8/page001216.html",
+              "originUrl": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html",
+              "archiveUrl": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "ごか議会だより No.179（令和8年6月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "五霞町例規集 議会の編の目次（令和8年12月1日現在）",
+            "source": {
+              "title": "五霞町例規集 議会の編の目次（令和8年12月1日現在）",
+              "localUrl": "/sources/goka-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/goka/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/goka/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回五霞町議会定例会 審議結果",
+        "localUrl": "/sources/goka-chogikai-r8/1773385051_doc_88_0.pdf",
+        "originUrl": "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf",
+        "archiveUrl": "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
   ]
 };

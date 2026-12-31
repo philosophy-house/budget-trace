@@ -91777,6 +91777,96 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第245巡ここまで ----
+  // ---- 会派の記載が見つからない議会（茨城県の町村・第247巡・2026-12-31・docs §6-60） ----
+  {
+    // 阿見町議会（茨城県・団体コード 084433）。会派の記載が見つからない議会（noFactions・not-found・3種で確認）。docs §6-60
+    // ⚠ 議案第27号（同じ件名の当初案）は撤回され、出し直した議案第35号が 3/18 に可決された（議案・審議結果一覧の「撤回」）。取り違えない
+    // 賛成12・反対5・議長1（野口雅弘）の表はあみ議会だより 第188号 p.6 にだけある。外部講師の氏名があるので raw に入れず、賛否は載せていない
+    // 「代表質問」は常任委員会を代表する質問など（会派を代表する質問ではない）。議会に政務活動費は無い（議会報告会の資料「政務活動費なし」）
+    // ライセンス・リンクは予算の行（ami-yosansho-…）と同じ（トップページへのリンクだけ原則自由）なので noDeepLink
+    id: "ami-chogikai-r8",
+    title: "令和8年度 阿見町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "阿見町議会",
+    url: null,
+    urls: [
+      "https://www.town.ami.lg.jp/cmsfiles/contents/0000000/307/R08_1st_teirei_gian.pdf",
+      "https://www1.g-reiki.net/town.ami/reiki_honbun/e058RG00000011.html",
+      "https://www1.g-reiki.net/town.ami/reiki_honbun/e058RG00000012.html",
+    ],
+    landingPage: "https://www.town.ami.lg.jp/0000000307.html",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "阿見町議会（定数18・団体コード084433）",
+    license: "本ホームページの各ファイル、およびその内容に関しての諸権利は特記事項がない限り、阿見町に帰属します。阿見町の許可なく無断で使用、転載、加工することを禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "阿見町議会",
+      teisu: 18,
+      teisuText: "阿見町議会議員の定数は18人とする",
+      teisuUrl: "https://www1.g-reiki.net/town.ami/reiki_honbun/e058RG00000012.html",
+      noFactions: {"status":"not-found","checked":[{"kind":"議員名簿","title":"阿見町議会議員名簿（令和8年11月2日現在）","outsideRaw":"住所・電話番号つきの名簿なので raw に入れない。2026-12-31 に全文を見て「会派」0回（欄は議席・氏名・住所・電話・党派・備考）"},{"kind":"議会だより","title":"あみ議会だより 第188号","outsideRaw":"研修の外部講師の氏名などがあるので raw に入れない。2026-12-31 に全15ページの文字を検索し「会派」0回"},{"kind":"議会基本条例","title":"阿見町議会基本条例（平成27年条例第47号）","url":"https://www1.g-reiki.net/town.ami/reiki_honbun/e058RG00000011.html"}]},
+      resolution: {"url":"https://www.town.ami.lg.jp/cmsfiles/contents/0000000/307/R08_1st_teirei_gian.pdf","title":"令和8年第1回定例会 議案・審議結果一覧","billNo":"議案第35号","billName":"令和8年度阿見町一般会計予算","sessionLabel":"令和８年第１回定例会","decidedDate":"2026-03-18","result":"原案可決"},
+    },
+  },
+  {
+    // 河内町議会（茨城県・団体コード 084476）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。docs §6-60
+    // 政務活動費の条例は令和7年3月18日に廃止を可決。廃止前の条例の交付の対象（議員か会派か）は未確認
+    // 議員ごとの賛否は無い。ライセンス・リンクは予算の行（kawachi-ibaraki-yosansho-…）と同じ
+    id: "kawachi-ibaraki-chogikai-r8",
+    title: "令和8年度 河内町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "河内町議会",
+    url: null,
+    urls: [
+      "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html",
+      "https://www1.g-reiki.net/town.ibaraki-kawachi/reiki_taikei/r_taikei_02.html",
+      "https://www.town.ibaraki-kawachi.lg.jp/page/page000028.html",
+      "https://www.town.ibaraki-kawachi.lg.jp/page/page000078.html",
+    ],
+    landingPage: "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "河内町議会（定数10・団体コード084476）",
+    license: "©KAWACHI TOWN.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "河内町議会",
+      teisu: 10,
+      teisuText: "河内町議会の議員定数は 10人 です。",
+      teisuUrl: "https://www.town.ibaraki-kawachi.lg.jp/page/page000028.html",
+      noFactions: {"status":"not-found","checked":[{"kind":"議員名簿","title":"河内町議会 議会議員構成（令和8年3月5日現在）","url":"https://www.town.ibaraki-kawachi.lg.jp/page/page000078.html"},{"kind":"議会だより","title":"河内町議会だより 第82号（2026年5月）","outsideRaw":"教育委員に任命された人と講師の氏名があるので raw に入れない。2026-12-31 に全ページの文字を検索し「会派」0回（第74号〜第84号も0回）"},{"kind":"例規集","title":"河内町例規集 議会の編の目次（令和8年9月17日現在）","url":"https://www1.g-reiki.net/town.ibaraki-kawachi/reiki_taikei/r_taikei_02.html","reviewed":"議会の編の15件（定数・委員会条例・政治倫理条例・会議規則・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）"},{"kind":"政務活動費","title":"政務活動費の条例・公開ページ","absent":true,"outsideRaw":"交付の条例は、令和7年3月18日に可決された「河内町議会政務活動費の交付に関する条例を廃止する条例」で廃止（会議録 1746751851_doc_11_0.pdf と議決結果 page002632.html）。例規集の全題名と町議会のページに、今の条例も公開ページも無い（2026-12-31）"}]},
+      resolution: {"url":"https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html","title":"令和8年第1回（3月）定例会 議決結果","table":"row","billNo":"議案第8号","billName":"令和8年度河内町一般会計予算","sessionLabel":"令和8年第1回（3月）定例会","decidedDate":"2026-03-13","result":"可決"},
+    },
+  },
+  {
+    // 五霞町議会（茨城県・団体コード 085421）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。docs §6-60
+    // 名簿は住所・電話つきの議員名簿（page002731）ではなく、氏名と役職だけの役職構成のページを使う。議員ごとの賛否は無い。ライセンス・リンクは予算の行（goka-yosansho-…）と同じ
+    id: "goka-chogikai-r8",
+    title: "令和8年度 五霞町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "五霞町議会",
+    url: null,
+    urls: [
+      "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf",
+      "https://www1.g-reiki.net/goka/reiki_taikei/r_taikei_02.html",
+      "https://www1.g-reiki.net/goka/reiki_honbun/e080RG00000014.html",
+      "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html",
+    ],
+    landingPage: "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/shingikeeka-kaigiroku/reiwa8nen/page006377.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "五霞町議会（定数10・団体コード085421）",
+    license: "© GOKA TOWN.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "五霞町議会",
+      teisu: 10,
+      teisuText: "五霞町議会議員の定数は，10人とする",
+      teisuUrl: "https://www1.g-reiki.net/goka/reiki_honbun/e080RG00000014.html",
+      noFactions: {"status":"not-found","checked":[{"kind":"議員名簿","title":"五霞町議会 役職構成（令和7年5月13日現在）","url":"https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html"},{"kind":"議会だより","title":"ごか議会だより No.179（令和8年6月1日発行）","outsideRaw":"教育委員に任命された人と研修の講師の氏名があるので raw に入れない。2026-12-31 に全12ページの文字を検索し「会派」0回（No.174〜181 も0回）"},{"kind":"例規集","title":"五霞町例規集 議会の編の目次（令和8年12月1日現在）","url":"https://www1.g-reiki.net/goka/reiki_taikei/r_taikei_02.html","reviewed":"議会の編の21件（定数・委員会条例・会議規則・全員協議会運営規程・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）"},{"kind":"政務活動費","title":"政務活動費の条例・公開ページ","absent":true,"outsideRaw":"2026-12-31 に例規集の体系目次の全題名と町議会のページ・PDF を検索し「政務活動費」「政務調査費」0件"}]},
+      resolution: {"url":"https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf","title":"令和8年第1回五霞町議会定例会 審議結果","billNo":"議案第２４号","billName":"令和８年度五霞町一般会計予算","sessionLabel":"令和８年第１回五霞町議会定例会","decidedDate":"2026-03-16","decidedDateText":"R8.3.16","result":"原案可決"},
+    },
+  },
+  // ---- 第247巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

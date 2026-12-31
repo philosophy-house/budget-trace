@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "goka-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:56:57.647Z",
+  "fiscalYear": "R8",
+  "body": "五霞町議会",
+  "seats": 10,
+  "asOf": "2026-03-16",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "五霞町議会 役職構成（令和7年5月13日現在）",
+        "url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "ごか議会だより No.179（令和8年6月1日発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "五霞町例規集 議会の編の目次（令和8年12月1日現在）",
+        "url": "https://www1.g-reiki.net/goka/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２４号",
+    "billName": "令和８年度五霞町一般会計予算",
+    "sessionLabel": "令和８年第１回五霞町議会定例会",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "原案可決",
+    "locator": {
+      "file": "1773385051_doc_88_0.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回五霞町議会定例会 審議結果",
+  "resultTitle": "令和8年第1回五霞町議会定例会 審議結果"
+}
