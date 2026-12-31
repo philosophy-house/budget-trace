@@ -93302,6 +93302,46 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf", "title": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）", "billNo": "議案第21号", "billName": "令和８年度三芳町一般会計予算", "sessionLabel": "令和８年第２回定例会", "alsoUrls": ["https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html", "https://www.town.saitama-miyoshi.lg.jp/gikai/rokuga_R8-2.html"], "decidedDate": "2026-03-23", "decidedDateText": "令和8年3月23日　議案審議等", "farOk": ["decidedDate"], "result": "原案可決"},
     },
   },
+  // 大口町（愛知県丹羽郡・団体コード 233617）。第252・258巡で見送り、2026-12-31 のユーザーの判断で収録（docs §6-75）。会派別名簿のページに、議員全員の「地区」（行政区の名前）の欄がある。番地・電話・年齢は無い。
+  // ⚠ 地区名つきの名簿を認めたのはこの1件だけ（一般の決まりではない）。生年月のある議員紹介 4708.htm は使わない
+  // 会派別名簿は令和7年7月4日現在。発行元はボット判定なので WARP の写しを原典にする（予算の行と同じ）。同じページの議会構成名簿（令和8年5月8日現在）に15人全員の氏名がある＝議決（3月23日）の後も同じ顔ぶれ。会派の異動が無かったことを直接示す資料は無い
+  // 議案番号「20」は表の別のセル（件名との間に提出日「3月2日」）なので、同じ行のセルで照合する（table: "row"）。議員ごとの賛否は議会だより No.248 p.6 にあるが未収録
+  // ライセンス・noDeepLink は予算の行と同じ（リンクはトップページ）
+  {
+    id: "oguchi-chogikai-r8",
+    title: "令和8年度 大口町議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "大口町議会",
+    url: null,
+    urls: [
+      "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2738.htm",
+      "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2739.htm",
+      "https://warp.ndl.go.jp/20260811/20260809114452id_/https://www.town.oguchi.lg.jp/FTPdirect/reiki_int/reiki_honbun/i542RG00000011.html",
+    ],
+    landingPage: "https://www.town.oguchi.lg.jp/",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "大口町議会（定数15・団体コード233617）",
+    license: OGUCHI_LICENSE,
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "大口町議会",
+      asOf: "2025-07-04",
+      asOfText: "会派別名簿 (令和7年7月4日現在)",
+      teisu: 15,
+      teisuText: "大口町議会の議員の定数は、15人とする。",
+      teisuUrl: "https://warp.ndl.go.jp/20260811/20260809114452id_/https://www.town.oguchi.lg.jp/FTPdirect/reiki_int/reiki_honbun/i542RG00000011.html",
+      roster: {"url": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2738.htm", "title": "大口町議会 会派別名簿（令和7年7月4日現在）"},
+      factions: [
+        {"name": "公明党", "members": ["佐名かよ子"], "noDeclaredCount": true},
+        {"name": "新郷クラブ", "members": ["宮川基英"], "noDeclaredCount": true},
+        {"name": "大政クラブ", "members": ["齊木一三", "江口昌史", "大竹伸一", "鈴木和江", "藤田敏英", "仙田王一", "松本佳子", "社本與七", "飯田正志", "酒井一平", "山﨑卓美"], "noDeclaredCount": true},
+        {"name": "日本共産党大口町議団", "members": ["江幡満世志"], "noDeclaredCount": true},
+        {"name": "鈴和(れいわ)クラブ", "members": ["丹羽勉"], "noDeclaredCount": true},
+      ],
+      resolution: {"url": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2739.htm", "title": "令和8年第1回大口町議会定例会 議案、議決結果一覧", "billNo": "20", "billName": "令和８年度大口町一般会計予算", "sessionLabel": "令和８年第１回大口町議会定例会", "decidedDate": "2026-03-23", "table": "row", "result": "原案可決"},
+    },
+  },
   // ---- 第262巡（2026-12-31・docs §6-78）: 福島県の町村 ----
   {
     // 桑折町議会（福島県・団体コード 073016）。会派の記載が見つからない議会（not-found）。議員ごとの賛否は「賛否が分かれた議案の審議結果表」（賛成8・反対3）
