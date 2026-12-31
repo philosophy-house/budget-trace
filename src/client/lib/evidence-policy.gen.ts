@@ -70176,5 +70176,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
     "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
     "target": "page"
+  },
+  "/sources/kanie-chogikai-r8/kaihanokousei.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260510110903id_/https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html",
+    "license": "当サイトのコンテンツの著作権は原則として蟹江町が所有しています。そのため当サイトに掲載されている写真は、「私的使用」または「引用」など著作権法上認められた例外を除き、蟹江町に無断で転用、転載などを行うことはできません。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "page"
+  },
+  "/sources/kanie-chogikai-r8/24568.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808222054id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24568.pdf",
+    "license": "当サイトのコンテンツの著作権は原則として蟹江町が所有しています。そのため当サイトに掲載されている写真は、「私的使用」または「引用」など著作権法上認められた例外を除き、蟹江町に無断で転用、転載などを行うことはできません。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/kanie-chogikai-r8/24566.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260808222051id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24566.pdf",
+    "license": "当サイトのコンテンツの著作権は原則として蟹江町が所有しています。そのため当サイトに掲載されている写真は、「私的使用」または「引用」など著作権法上認められた例外を除き、蟹江町に無断で転用、転載などを行うことはできません。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/kanie-chogikai-r8/i551RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/kanie/reiki_honbun/i551RG00000011.html",
+    "license": "当サイトのコンテンツの著作権は原則として蟹江町が所有しています。そのため当サイトに掲載されている写真は、「私的使用」または「引用」など著作権法上認められた例外を除き、蟹江町に無断で転用、転載などを行うことはできません。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "page"
   }
 };

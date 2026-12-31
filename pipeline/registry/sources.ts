@@ -91969,6 +91969,50 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第249巡ここまで ----
+  // ---- 第252巡: 愛知の8町村の議会の構成（2026-12-31・docs §6-65）。収録は蟹江町だけ。発行元はボット判定なので、町のサイトの資料は WARP の写しから取る ----
+  {
+    // 蟹江町議会（愛知県・団体コード 234257）。会派は「会派の構成」のページ（更新日 2025年4月25日公開）。WARP の 2026-05-10 の写しなので、議決（3月24日）の前に公開した内容が議決の後も同じ
+    // 会員数の印字は会派ごとにあり、（無会派）の3人だけ無い。現員14＝定数14（条例）で書き落としを見る
+    // 在籍の裏付け: 3月17日（第3日）の会議録の応招議員が同じ14人。議決当日（3月24日）の会議録 24567.pdf は、契約の相手方の代表者の氏名があるので raw に入れない
+    // 議案第16号は 3月17日に訂正が許可されている（会議録の追加日程第1）。議決は訂正後の議案
+    // 議員ごとの賛否は議会だより No.196 にあるが、議員でない人の氏名があるので raw に入れず、書き写していない
+    id: "kanie-chogikai-r8",
+    title: "令和8年度 蟹江町議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "蟹江町議会",
+    url: null,
+    urls: [
+      "https://warp.ndl.go.jp/20260810/20260510110903id_/https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html",
+      "https://warp.ndl.go.jp/20260810/20260808222054id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24568.pdf",
+      "https://warp.ndl.go.jp/20260810/20260808222051id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24566.pdf",
+      "https://www1.g-reiki.net/kanie/reiki_honbun/i551RG00000011.html",
+    ],
+    landingPage: "https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "蟹江町議会（定数14・団体コード234257）",
+    license: KANIE_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "蟹江町議会",
+      asOf: "2025-04-25",
+      asOfText: "更新日：2025年4月25日公開",
+      roster: {"url": "https://warp.ndl.go.jp/20260810/20260510110903id_/https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html", "title": "蟹江町議会 会派の構成（更新日 2025年4月25日公開）", "confirmUrls": ["https://warp.ndl.go.jp/20260810/20260808222051id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24566.pdf"]},
+      factions: [
+        {"name": "新風", "declared": "新風 ４", "members": ["安藤洋一", "佐藤茂", "志治市義", "石原裕介"]},
+        {"name": "新政会", "declared": "新政会 ２", "members": ["吉田正昭", "三浦知将"]},
+        {"name": "新生クラブ", "declared": "新生クラブ ２", "members": ["伊藤俊一", "冨田さとみ"]},
+        {"name": "公明党", "declared": "公明党 １", "members": ["山岸美登利"]},
+        {"name": "立憲民主党", "declared": "立憲民主党 １", "members": ["飯田雅広"]},
+        {"name": "日本共産党", "declared": "日本共産党 １", "members": ["板倉浩幸"]},
+        {"name": "無会派", "independent": true, "noDeclaredCount": true, "members": ["水野智見", "多田陽子", "武藤くるみ"]},
+      ],
+      teisu: 14,
+      teisuText: "蟹江町議会議員の定数は、14人とする",
+      teisuUrl: "https://www1.g-reiki.net/kanie/reiki_honbun/i551RG00000011.html",
+      resolution: {"url": "https://warp.ndl.go.jp/20260810/20260808222054id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24568.pdf", "title": "令和8年第1回蟹江町議会定例会 議決結果一覧表", "billNo": "第16号", "billName": "令和８年度蟹江町一般会計予算", "sessionLabel": "令和8年第1回蟹江町議会定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
+    },
+  },
+  // ---- 第252巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
