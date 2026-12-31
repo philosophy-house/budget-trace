@@ -18,6 +18,8 @@ export interface CoverageFile {
   bytes: number;
   fetchedAt: string;
   localUrl: string;
+  /** 必要なページだけの抜粋を原本にしているときの説明（元の PDF の sha256 つき） */
+  excerpt?: string;
 }
 export interface CoverageSource {
   /** 原案・修正書の両方を掲載する発行元ページを資料名のリンクに使う。 */

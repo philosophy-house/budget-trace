@@ -1,0 +1,33 @@
+{
+  "sourceId": "hisayama-chogikai-r8",
+  "files": [
+    {
+      "filename": "20260313.pdf",
+      "sha256": "16f25c816e0ce0887c00d770b931aea9f24d42c1c3a8b8cff2c518b8be92cd79",
+      "bytes": 201460,
+      "fetchedAt": "2026-12-31T02:54:51.511Z",
+      "fetchedFrom": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf"
+    },
+    {
+      "filename": "gikaikihonjourei.pdf",
+      "sha256": "23af36c6ca30d45c51c1f94c4e751241fd6ee4598484eada3aa7cc0940024698",
+      "bytes": 541413,
+      "fetchedAt": "2026-12-31T02:54:55.411Z",
+      "fetchedFrom": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf"
+    },
+    {
+      "filename": "2441.html",
+      "sha256": "af69bc4013a1b7645346c90897e79198cb9860e343de5f5b468b35e2032a6d3d",
+      "bytes": 56348,
+      "fetchedAt": "2026-12-31T02:54:56.631Z",
+      "fetchedFrom": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html"
+    },
+    {
+      "filename": "q032RG00000012.html",
+      "sha256": "c52e3c79b4db52a4cc55ab4c123354ceb625b97b48adc831062591faaa534cc9",
+      "bytes": 10371,
+      "fetchedAt": "2026-12-31T02:54:59.218Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.hisayama/reiki_honbun/q032RG00000012.html"
+    }
+  ]
+}

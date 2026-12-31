@@ -1,0 +1,161 @@
+{
+  "docType": "council-composition",
+  "sourceId": "taishi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T03:18:46.194Z",
+  "fiscalYear": "R8",
+  "body": "太子町議会",
+  "seats": 14,
+  "asOf": "2026-03-24",
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 14,
+      "isIndependent": true,
+      "members": [
+        "吉田智子",
+        "山本順久",
+        "玉田晶久",
+        "桑名幸夫",
+        "松浦崇志",
+        "出原賢治",
+        "森田哲夫",
+        "玉田正典",
+        "中薮清志",
+        "藤澤元之介",
+        "清原良典",
+        "中島貞次",
+        "堀卓史",
+        "首藤佳隆"
+      ],
+      "locator": {
+        "file": "8-3-2_3474010_marked.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "太子町議会 議員名簿（令和8年5月13日更新）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "太子町議会だより 第218号（令和8年4月27日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "和のまちをつくる太子町議会基本条例",
+        "url": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第23号",
+    "billName": "令和8年度兵庫県太子町一般会計予算",
+    "sessionLabel": "令和８年第２回太子町議会定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "8-3-2_3474010_marked.pdf",
+      "page": 3
+    }
+  },
+  "rosterTitle": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧",
+  "resultTitle": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧",
+    "sourceFile": "8-3-2_3474010_marked.pdf",
+    "columns": [
+      {
+        "label": "吉田智子",
+        "faction": "無会派",
+        "member": "吉田智子",
+        "stance": "賛成"
+      },
+      {
+        "label": "山本順久",
+        "faction": "無会派",
+        "member": "山本順久",
+        "stance": "賛成"
+      },
+      {
+        "label": "玉田晶久",
+        "faction": "無会派",
+        "member": "玉田晶久",
+        "stance": "反対"
+      },
+      {
+        "label": "桑名幸夫",
+        "faction": "無会派",
+        "member": "桑名幸夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "松浦崇志",
+        "faction": "無会派",
+        "member": "松浦崇志",
+        "stance": "賛成"
+      },
+      {
+        "label": "出原賢治",
+        "faction": "無会派",
+        "member": "出原賢治",
+        "stance": "賛成"
+      },
+      {
+        "label": "森田哲夫",
+        "faction": "無会派",
+        "member": "森田哲夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "玉田正典",
+        "faction": "無会派",
+        "member": "玉田正典",
+        "stance": "賛成"
+      },
+      {
+        "label": "中薮清志",
+        "faction": "無会派",
+        "member": "中薮清志",
+        "stance": "賛成"
+      },
+      {
+        "label": "藤澤元之介",
+        "faction": "無会派",
+        "member": "藤澤元之介",
+        "stance": "賛成"
+      },
+      {
+        "label": "清原良典",
+        "faction": "無会派",
+        "member": "清原良典",
+        "stance": "賛成"
+      },
+      {
+        "label": "中島貞次",
+        "faction": "無会派",
+        "member": "中島貞次",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀卓史",
+        "faction": "無会派",
+        "member": "堀卓史",
+        "stance": "賛成"
+      },
+      {
+        "label": "首藤佳隆",
+        "faction": "無会派",
+        "member": "首藤佳隆",
+        "stance": "議長"
+      }
+    ]
+  }
+}

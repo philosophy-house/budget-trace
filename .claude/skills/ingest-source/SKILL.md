@@ -65,6 +65,10 @@ sha256・取得日時が raw-meta に固定される。**raw はコミットす�
 政府系サイトはクラウド環境から 403 になる（ローカルなら通る）。ダメなら手動DL →
 `bun run pipeline:ingest <sourceId> <file>`。
 
+**fetch の前に、議員でない人の氏名・住所や子どもの写真が無いかを全ページで見る**。必要なページと別のページにあるなら、
+registry に `excerpts` を書いてから fetch する（必要なページだけの抜粋が原本になる。手順は docs/data-sources.md §6-69）。
+必要なページそのものにあるなら収録しない。バケットに入れたものは手元の権限では消せない。
+
 ## 3. parse → validate
 
 ```bash

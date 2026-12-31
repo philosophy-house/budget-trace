@@ -55638,6 +55638,554 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "283657": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "多可町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-26",
+      "asOfLabel": "2026年3月26日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 14,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第3号",
+        "billName": "令和８年度兵庫県多可郡多可町一般会計予算",
+        "sessionLabel": "第139回多可町議会定例会",
+        "decidedDate": "2026-03-26",
+        "decidedDateLabel": "令和8年3月26日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 多可町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "多可町議会 議員紹介（令和8年12月31日に確認）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "たか議会だより 第82号（令和8年3月定例会の号）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "多可町議会基本条例",
+            "source": {
+              "title": "多可町議会基本条例",
+              "localUrl": "/sources/taka-chogikai-r8/H424901010023_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/taka/d1w_reiki/H424901010023/H424901010023_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/taka/d1w_reiki/H424901010023/H424901010023_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "第139回多可町議会定例会 賛否の公表",
+        "localUrl": "/sources/taka-chogikai-r8/41936_ext_01_0.pdf",
+        "originUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+        "archiveUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 12,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "門脇敎蔵",
+                "stance": "賛成"
+              },
+              {
+                "name": "辻誠一",
+                "stance": "反対"
+              },
+              {
+                "name": "藤本一昭",
+                "stance": "賛成"
+              },
+              {
+                "name": "棚倉修規",
+                "stance": "賛成"
+              },
+              {
+                "name": "足立晃一",
+                "stance": "賛成"
+              },
+              {
+                "name": "大山由郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "杉本真",
+                "stance": "賛成"
+              },
+              {
+                "name": "時永尚樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "山本和樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "こたになおみ",
+                "stance": "賛成"
+              },
+              {
+                "name": "日原茂樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "足立吉継",
+                "stance": "賛成"
+              },
+              {
+                "name": "笹倉政芳",
+                "stance": "賛成"
+              },
+              {
+                "name": "廣畑幸子",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "第139回多可町議会定例会 賛否の公表",
+          "localUrl": "/sources/taka-chogikai-r8/41936_ext_01_0.pdf",
+          "originUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+          "archiveUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf"
+        }
+      }
+    }
+  ],
+  "283827": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "播磨町議会",
+      "seats": 13,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [
+        {
+          "name": "チーム新星",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "政風会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "播磨町民の会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "無所属（浅原俊也）",
+          "seats": 1,
+          "isIndependent": true
+        },
+        {
+          "name": "無所属（竹内基就）",
+          "seats": 1,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第21号",
+        "billName": "令和８年度播磨町一般会計予算",
+        "sessionLabel": "令和８年３月播磨町議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 播磨町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "政務活動費収支報告書一覧（令和７年４月～令和８年３月分）",
+        "localUrl": "/sources/harima-chogikai-r8/itirannhyou07.pdf",
+        "originUrl": "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf",
+        "archiveUrl": "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf"
+      },
+      "result": {
+        "title": "令和8年3月播磨町議会定例会 議案の審議結果",
+        "localUrl": "/sources/harima-chogikai-r8/giketu080319.pdf",
+        "originUrl": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf",
+        "archiveUrl": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "284467": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "神河町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第23号議案",
+        "billName": "令和8年度一般会計予算",
+        "sessionLabel": "第128回定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 神河町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "神河町議会 議員名簿（令和8年5月1日からの任期の版）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "かみかわ議会だより 第88号（令和8年4月8日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "神河町議会基本条例",
+            "source": {
+              "title": "神河町議会基本条例",
+              "localUrl": "/sources/kamikawa-hyogo-chogikai-r8/r391RG00000026.html",
+              "originUrl": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000026.html",
+              "archiveUrl": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000026.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "第128回定例会 第5日目（令和8年3月24日開催）",
+        "localUrl": "/sources/kamikawa-hyogo-chogikai-r8/0000003901.html",
+        "originUrl": "https://www.town.kamikawa.hyogo.jp/0000003901.html",
+        "archiveUrl": "https://www.town.kamikawa.hyogo.jp/0000003901.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "284645": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "太子町議会",
+      "seats": 14,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 14,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第23号",
+        "billName": "令和8年度兵庫県太子町一般会計予算",
+        "sessionLabel": "令和８年第２回太子町議会定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 太子町（兵庫県）議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "太子町議会 議員名簿（令和8年5月13日更新）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "太子町議会だより 第218号（令和8年4月27日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "和のまちをつくる太子町議会基本条例",
+            "source": {
+              "title": "和のまちをつくる太子町議会基本条例",
+              "localUrl": "/sources/taishi-chogikai-r8/H507901010003_j.html",
+              "originUrl": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html",
+              "archiveUrl": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧",
+        "localUrl": "/sources/taishi-chogikai-r8/8-3-2_3474010_marked.pdf",
+        "originUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
+        "archiveUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 12,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "吉田智子",
+                "stance": "賛成"
+              },
+              {
+                "name": "山本順久",
+                "stance": "賛成"
+              },
+              {
+                "name": "玉田晶久",
+                "stance": "反対"
+              },
+              {
+                "name": "桑名幸夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "松浦崇志",
+                "stance": "賛成"
+              },
+              {
+                "name": "出原賢治",
+                "stance": "賛成"
+              },
+              {
+                "name": "森田哲夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "玉田正典",
+                "stance": "賛成"
+              },
+              {
+                "name": "中薮清志",
+                "stance": "賛成"
+              },
+              {
+                "name": "藤澤元之介",
+                "stance": "賛成"
+              },
+              {
+                "name": "清原良典",
+                "stance": "賛成"
+              },
+              {
+                "name": "中島貞次",
+                "stance": "賛成"
+              },
+              {
+                "name": "堀卓史",
+                "stance": "賛成"
+              },
+              {
+                "name": "首藤佳隆",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧",
+          "localUrl": "/sources/taishi-chogikai-r8/8-3-2_3474010_marked.pdf",
+          "originUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
+          "archiveUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf"
+        }
+      }
+    }
+  ],
+  "284815": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "上郡町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-23",
+      "asOfLabel": "2026年3月23日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 10,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第２０号",
+        "billName": "令和８年度上郡町一般会計予算の件",
+        "sessionLabel": "令和８年第１回議会（第522回、定例会）",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 上郡町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "上郡町議会 第20期議会議員一覧（令和8年7月22日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "上郡町議会だより 第137号（令和8年5月8日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "上郡町議会基本条例",
+            "source": {
+              "title": "上郡町議会基本条例",
+              "localUrl": "/sources/kamigori-chogikai-r8/k346RG00000568.html",
+              "originUrl": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html",
+              "archiveUrl": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第１回議会（第522回、定例会）審議の結果",
+        "localUrl": "/sources/kamigori-chogikai-r8/522-6.pdf",
+        "originUrl": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf",
+        "archiveUrl": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 9,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 9,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "柳川貴洋",
+                "stance": "賛成"
+              },
+              {
+                "name": "井上としひろ",
+                "stance": "賛成"
+              },
+              {
+                "name": "米田浩樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "佐野廣一",
+                "stance": "賛成"
+              },
+              {
+                "name": "澤田正治",
+                "stance": "賛成"
+              },
+              {
+                "name": "木村公男",
+                "stance": "賛成"
+              },
+              {
+                "name": "立花照弘",
+                "stance": "賛成"
+              },
+              {
+                "name": "田渕千洋",
+                "stance": "賛成"
+              },
+              {
+                "name": "井口まさのり",
+                "stance": "賛成"
+              },
+              {
+                "name": "河井正人",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和８年第１回議会（第522回、定例会）審議の結果",
+          "localUrl": "/sources/kamigori-chogikai-r8/522-6.pdf",
+          "originUrl": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf",
+          "archiveUrl": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf"
+        }
+      }
+    }
+  ],
   "290009": [
     {
       "fy": "R8",
@@ -70301,6 +70849,374 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/fukutsu-shigikai-r8/gikrtukekka0803.pdf",
         "originUrl": "https://www.city.fukutsu.lg.jp/material/files/group/20/gikrtukekka0803.pdf",
         "archiveUrl": "https://web.archive.org/web/20261029145454/https://www.city.fukutsu.lg.jp/material/files/group/20/gikrtukekka0803.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "403423": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "篠栗町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-12",
+      "asOfLabel": "2026年3月12日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第20号",
+        "billName": "令和８年度篠栗町一般会計予算について",
+        "sessionLabel": "令和８年第１回篠栗町議会定例会",
+        "decidedDate": "2026-03-12",
+        "decidedDateLabel": "令和8年3月12日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 篠栗町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "篠栗町議会 議員紹介（令和5年5月1日～令和9年4月30日）",
+            "source": {
+              "title": "篠栗町議会 議員紹介（令和5年5月1日～令和9年4月30日）",
+              "localUrl": "/sources/sasaguri-chogikai-r8/4753.html",
+              "originUrl": "https://www.town.sasaguri.fukuoka.jp/chosei/gikai/4753.html",
+              "archiveUrl": "https://www.town.sasaguri.fukuoka.jp/chosei/gikai/4753.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "ささぐり議会だより No.227（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "篠栗町例規集 第2編 議会の目次（令和8年11月30日現在）",
+            "source": {
+              "title": "篠栗町例規集 第2編 議会の目次（令和8年11月30日現在）",
+              "localUrl": "/sources/sasaguri-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/town.sasaguri/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.sasaguri/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第１回篠栗町議会定例会 議会結果報告",
+        "localUrl": "/sources/sasaguri-chogikai-r8/2026_3ke.pdf",
+        "originUrl": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3ke.pdf",
+        "archiveUrl": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3ke.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "403440": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "須恵町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第１７号",
+        "billName": "令和８年度須恵町一般会計予算の提出について",
+        "sessionLabel": "令和８年 第１回（定例）須恵町議会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 須恵町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "須恵町議会 議員紹介（2026年4月20日更新）",
+            "source": {
+              "title": "須恵町議会 議員紹介（2026年4月20日更新）",
+              "localUrl": "/sources/sue-chogikai-r8/9022.html",
+              "originUrl": "https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html",
+              "archiveUrl": "https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "須恵町議会だより Vol.240（令和8年4月30日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "須恵町議会基本条例（解説つき）",
+            "source": {
+              "title": "須恵町議会基本条例（解説つき）",
+              "localUrl": "/sources/sue-chogikai-r8/10103.pdf",
+              "originUrl": "https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf",
+              "archiveUrl": "https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年 第１回（定例）須恵町議会会議録（第４日）",
+        "localUrl": "/sources/sue-chogikai-r8/saisyu.pdf",
+        "originUrl": "https://www.town.sue.fukuoka.jp/material/files/group/46/saisyu.pdf",
+        "archiveUrl": "https://www.town.sue.fukuoka.jp/material/files/group/46/saisyu.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "403458": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "新宮町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [],
+      "resolution": {
+        "billNo": "34",
+        "billName": "令和８年度新宮町一般会計予算について",
+        "sessionLabel": "令和８年第１回新宮町議会定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 新宮町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "新宮町議会 議員名簿（令和7年6月5日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "しんぐう町議会だより 第113号（令和8年4月25日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "新宮町議会基本条例（解説つき）",
+            "source": {
+              "title": "新宮町議会基本条例（解説つき）",
+              "localUrl": "/sources/shingu-fukuoka-chogikai-r8/1218.pdf",
+              "originUrl": "https://www.town.shingu.fukuoka.jp/material/files/group/14/1218.pdf",
+              "archiveUrl": "https://www.town.shingu.fukuoka.jp/material/files/group/14/1218.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第１回新宮町議会定例会議事内容及び審議結果 ３月１８日（第３号）",
+        "localUrl": "/sources/shingu-fukuoka-chogikai-r8/20260318_sinngikekka.pdf",
+        "originUrl": "https://www.town.shingu.fukuoka.jp/material/files/group/14/20260318_sinngikekka.pdf",
+        "archiveUrl": "https://www.town.shingu.fukuoka.jp/material/files/group/14/20260318_sinngikekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "403482": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "久山町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第26号",
+        "billName": "令和８年度久山町一般会計予算",
+        "sessionLabel": "令和８年第３回久山町議会３月定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 久山町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "久山町議員名簿（2026年1月20日更新）",
+            "source": {
+              "title": "久山町議員名簿（2026年1月20日更新）",
+              "localUrl": "/sources/hisayama-chogikai-r8/2441.html",
+              "originUrl": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html",
+              "archiveUrl": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "久山町議会だより No.101（令和8年5月17日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "久山町議会基本条例（解説つき）",
+            "source": {
+              "title": "久山町議会基本条例（解説つき）",
+              "localUrl": "/sources/hisayama-chogikai-r8/gikaikihonjourei.pdf",
+              "originUrl": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf",
+              "archiveUrl": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第３回久山町議会３月定例会 会議録（第４号）",
+        "localUrl": "/sources/hisayama-chogikai-r8/20260313.pdf",
+        "originUrl": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf",
+        "archiveUrl": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "403831": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "岡垣町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-23",
+      "asOfLabel": "2026年3月23日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第27号",
+        "billName": "令和８年度 岡垣町一般会計予算",
+        "sessionLabel": "令和8年 第1回岡垣町議会定例会",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 岡垣町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "岡垣町議会議員名簿（令和8年4月1日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "議会だよりおかがき No.152（令和8年4月25日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "岡垣町例規集 第2編の目次（令和8年10月23日現在。例規集の画面で「第２編 議会・選挙・監査」を選ぶと出る）",
+            "source": {
+              "title": "岡垣町例規集 第2編の目次（令和8年10月23日現在。例規集の画面で「第２編 議会・選挙・監査」を選ぶと出る）",
+              "localUrl": "/sources/okagaki-chogikai-r8/reiki_mokuji_02.html",
+              "originUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F",
+              "archiveUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年 第1回岡垣町議会定例会会議結果表",
+        "localUrl": "/sources/okagaki-chogikai-r8/R8.3gikaikekka.pdf",
+        "originUrl": "https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf",
+        "archiveUrl": "https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "403849": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "遠賀町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第３５号",
+        "billName": "令和８年度遠賀町一般会計予算",
+        "sessionLabel": "令和８年 第２回遠賀町議会 ３月定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 遠賀町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "遠賀町議会 議員一覧（令和5年5月1日〜令和9年4月30日）",
+            "source": {
+              "title": "遠賀町議会 議員一覧（令和5年5月1日〜令和9年4月30日）",
+              "localUrl": "/sources/onga-chogikai-r8/1563.html",
+              "originUrl": "https://www.town.onga.lg.jp/site/gikai/1563.html",
+              "archiveUrl": "https://www.town.onga.lg.jp/site/gikai/1563.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "遠賀議会だより No.182（2026年4月25日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "遠賀町議会基本条例",
+            "source": {
+              "title": "遠賀町議会基本条例",
+              "localUrl": "/sources/onga-chogikai-r8/7898.pdf",
+              "originUrl": "https://www.town.onga.lg.jp/uploaded/attachment/7898.pdf",
+              "archiveUrl": "https://www.town.onga.lg.jp/uploaded/attachment/7898.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年 第２回遠賀町議会 ３月定例会 審議案件・結果",
+        "localUrl": "/sources/onga-chogikai-r8/11669.pdf",
+        "originUrl": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf",
+        "archiveUrl": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -94498,6 +95414,196 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "084433": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "阿見町議会",
+      "seats": 18,
+      "teisu": 18,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第35号",
+        "billName": "令和8年度阿見町一般会計予算",
+        "sessionLabel": "令和８年第１回定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 阿見町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "阿見町議会議員名簿（令和8年11月2日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "あみ議会だより 第188号",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "阿見町議会基本条例（平成27年条例第47号）",
+            "source": {
+              "title": "阿見町議会基本条例（平成27年条例第47号）",
+              "localUrl": "/sources/ami-chogikai-r8/e058RG00000011.html",
+              "originUrl": "https://www1.g-reiki.net/town.ami/reiki_honbun/e058RG00000011.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.ami/reiki_honbun/e058RG00000011.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会 議案・審議結果一覧",
+        "localUrl": "/sources/ami-chogikai-r8/R08_1st_teirei_gian.pdf",
+        "originUrl": "https://www.town.ami.lg.jp/cmsfiles/contents/0000000/307/R08_1st_teirei_gian.pdf",
+        "archiveUrl": "https://www.town.ami.lg.jp/cmsfiles/contents/0000000/307/R08_1st_teirei_gian.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "084476": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "河内町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第8号",
+        "billName": "令和8年度河内町一般会計予算",
+        "sessionLabel": "令和8年第1回（3月）定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 河内町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "河内町議会 議会議員構成（令和8年3月5日現在）",
+            "source": {
+              "title": "河内町議会 議会議員構成（令和8年3月5日現在）",
+              "localUrl": "/sources/kawachi-ibaraki-chogikai-r8/page000078.html",
+              "originUrl": "https://www.town.ibaraki-kawachi.lg.jp/page/page000078.html",
+              "archiveUrl": "https://www.town.ibaraki-kawachi.lg.jp/page/page000078.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "河内町議会だより 第82号（2026年5月）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "河内町例規集 議会の編の目次（令和8年9月17日現在）",
+            "source": {
+              "title": "河内町例規集 議会の編の目次（令和8年9月17日現在）",
+              "localUrl": "/sources/kawachi-ibaraki-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/town.ibaraki-kawachi/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.ibaraki-kawachi/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回（3月）定例会 議決結果",
+        "localUrl": "/sources/kawachi-ibaraki-chogikai-r8/page003084.html",
+        "originUrl": "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html",
+        "archiveUrl": "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "085421": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "五霞町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-16",
+      "asOfLabel": "2026年3月16日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第２４号",
+        "billName": "令和８年度五霞町一般会計予算",
+        "sessionLabel": "令和８年第１回五霞町議会定例会",
+        "decidedDate": "2026-03-16",
+        "decidedDateLabel": "令和8年3月16日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 五霞町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "五霞町議会 役職構成（令和7年5月13日現在）",
+            "source": {
+              "title": "五霞町議会 役職構成（令和7年5月13日現在）",
+              "localUrl": "/sources/goka-chogikai-r8/page001216.html",
+              "originUrl": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html",
+              "archiveUrl": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "ごか議会だより No.179（令和8年6月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "五霞町例規集 議会の編の目次（令和8年12月1日現在）",
+            "source": {
+              "title": "五霞町例規集 議会の編の目次（令和8年12月1日現在）",
+              "localUrl": "/sources/goka-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/goka/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/goka/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回五霞町議会定例会 審議結果",
+        "localUrl": "/sources/goka-chogikai-r8/1773385051_doc_88_0.pdf",
+        "originUrl": "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf",
+        "archiveUrl": "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "093840": [
     {
       "fy": "R8",
@@ -94608,6 +95714,139 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       },
       "minutesUrl": null,
       "newsletterUrl": null
+    }
+  ],
+  "093432": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "茂木町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2025-04-01",
+      "asOfLabel": "2025年4月1日",
+      "factions": [
+        {
+          "name": "政和会",
+          "seats": 10,
+          "isIndependent": false
+        },
+        {
+          "name": "会派に所属しない議員",
+          "seats": 2,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第33号",
+        "billName": "令和８年度茂木町一般会計予算",
+        "sessionLabel": "令和８年第２回茂木町議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 茂木町議会の構成（会派別議席数・賛否）と当初予算の議決",
+      "roster": {
+        "title": "もてぎ議会だより 第190号（令和8年8月1日）p.4 令和7年度 政務活動費収支報告",
+        "localUrl": "/sources/motegi-chogikai-r8/27840.p4.pdf",
+        "originUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27840.pdf",
+        "archiveUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27840.pdf"
+      },
+      "result": {
+        "title": "令和８年第２回茂木町議会定例会 会議録（第４号）",
+        "localUrl": "/sources/motegi-chogikai-r8/27863.pdf",
+        "originUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27863.pdf",
+        "archiveUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27863.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 10,
+          "議長": 1,
+          "反対": 1
+        },
+        "byFaction": [
+          {
+            "faction": "政和会",
+            "counts": {
+              "賛成": 9,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "川上直樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "石塚正美",
+                "stance": "賛成"
+              },
+              {
+                "name": "大坪正一",
+                "stance": "賛成"
+              },
+              {
+                "name": "山口文明",
+                "stance": "賛成"
+              },
+              {
+                "name": "渡辺直子",
+                "stance": "賛成"
+              },
+              {
+                "name": "平野喜万",
+                "stance": "賛成"
+              },
+              {
+                "name": "七井裕司",
+                "stance": "賛成"
+              },
+              {
+                "name": "半田和男",
+                "stance": "賛成"
+              },
+              {
+                "name": "磯稲藏",
+                "stance": "賛成"
+              },
+              {
+                "name": "古田土志郎",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "会派に所属しない議員",
+            "counts": {
+              "反対": 1,
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "長嶺迅",
+                "stance": "反対"
+              },
+              {
+                "name": "小泉一男",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "もてぎ議会だより 第189号（令和8年5月1日）p.4 議案等の審議結果一覧表",
+          "localUrl": "/sources/motegi-chogikai-r8/27427.p4.pdf",
+          "originUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27427.pdf",
+          "archiveUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27427.pdf"
+        }
+      }
     }
   ]
 };

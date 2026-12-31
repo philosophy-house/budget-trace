@@ -1,0 +1,26 @@
+{
+  "sourceId": "shingu-fukuoka-chogikai-r8",
+  "files": [
+    {
+      "filename": "20260318_sinngikekka.pdf",
+      "sha256": "aa3c94403be4909fac9fac1097eb3bd0ff088ec5f78c513cc6806517d48852ea",
+      "bytes": 99912,
+      "fetchedAt": "2026-12-31T02:54:51.293Z",
+      "fetchedFrom": "https://www.town.shingu.fukuoka.jp/material/files/group/14/20260318_sinngikekka.pdf"
+    },
+    {
+      "filename": "1218.pdf",
+      "sha256": "7f94aab6b8aa00490c34fb79bc2cfaf1c230e6f8d80a2697932236d72ff7d9b0",
+      "bytes": 197261,
+      "fetchedAt": "2026-12-31T02:54:54.835Z",
+      "fetchedFrom": "https://www.town.shingu.fukuoka.jp/material/files/group/14/1218.pdf"
+    },
+    {
+      "filename": "q031RG00000013.html",
+      "sha256": "8d148538969c5183ef13e18b99a6732f2b3f0626d5463d1e37a11e40f139aa79",
+      "bytes": 8377,
+      "fetchedAt": "2026-12-31T02:54:56.257Z",
+      "fetchedFrom": "https://www.town.shingu.fukuoka.jp/section/reiki_int/reiki_honbun/q031RG00000013.html"
+    }
+  ]
+}

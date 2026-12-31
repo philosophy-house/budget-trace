@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "onga-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T03:13:11.692Z",
+  "fiscalYear": "R8",
+  "body": "遠賀町議会",
+  "seats": 13,
+  "asOf": "2026-03-24",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "遠賀町議会 議員一覧（令和5年5月1日〜令和9年4月30日）",
+        "url": "https://www.town.onga.lg.jp/site/gikai/1563.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "遠賀議会だより No.182（2026年4月25日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "遠賀町議会基本条例",
+        "url": "https://www.town.onga.lg.jp/uploaded/attachment/7898.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第３５号",
+    "billName": "令和８年度遠賀町一般会計予算",
+    "sessionLabel": "令和８年 第２回遠賀町議会 ３月定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "11669.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和８年 第２回遠賀町議会 ３月定例会 審議案件・結果",
+  "resultTitle": "令和８年 第２回遠賀町議会 ３月定例会 審議案件・結果"
+}

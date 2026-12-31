@@ -1,6 +1,6 @@
 // このファイルは自動生成です。手で編集しないこと。
 // 再生成: bun run pipeline:derive
-// 発行元が二次利用を許諾していない一次資料（/coverage の「要許可」）の
+// 発行元が二次利用を許諾していない一次資料（/coverage の「要許可」）と、必要なページだけの抜粋を原本にした資料の
 // 自サーバー配信コピー → 発行元（消えている資料は魚拓）のディープリンク。
 // 画面はこのキーに載っている資料だけ、ドロワーではなく外部リンクで開く。
 
@@ -70123,6 +70123,72 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "女川町ホームページは利用目的を問わず自由に閲覧していただくことが可能ですが、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
+  "/sources/ami-chogikai-r8/R08_1st_teirei_gian.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ami.lg.jp/0000000307.html",
+    "license": "本ホームページの各ファイル、およびその内容に関しての諸権利は特記事項がない限り、阿見町に帰属します。阿見町の許可なく無断で使用、転載、加工することを禁止します。",
+    "target": "page"
+  },
+  "/sources/ami-chogikai-r8/e058RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www.town.ami.lg.jp/0000000307.html",
+    "license": "本ホームページの各ファイル、およびその内容に関しての諸権利は特記事項がない限り、阿見町に帰属します。阿見町の許可なく無断で使用、転載、加工することを禁止します。",
+    "target": "page"
+  },
+  "/sources/ami-chogikai-r8/e058RG00000012.html": {
+    "mode": "origin",
+    "href": "https://www.town.ami.lg.jp/0000000307.html",
+    "license": "本ホームページの各ファイル、およびその内容に関しての諸権利は特記事項がない限り、阿見町に帰属します。阿見町の許可なく無断で使用、転載、加工することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kawachi-ibaraki-chogikai-r8/page003084.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html",
+    "license": "©KAWACHI TOWN.",
+    "target": "page"
+  },
+  "/sources/kawachi-ibaraki-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.ibaraki-kawachi/reiki_taikei/r_taikei_02.html",
+    "license": "©KAWACHI TOWN.",
+    "target": "page"
+  },
+  "/sources/kawachi-ibaraki-chogikai-r8/page000028.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/page/page000028.html",
+    "license": "©KAWACHI TOWN.",
+    "target": "page"
+  },
+  "/sources/kawachi-ibaraki-chogikai-r8/page000078.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-kawachi.lg.jp/page/page000078.html",
+    "license": "©KAWACHI TOWN.",
+    "target": "page"
+  },
+  "/sources/goka-chogikai-r8/1773385051_doc_88_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf",
+    "license": "© GOKA TOWN.",
+    "target": "file"
+  },
+  "/sources/goka-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/goka/reiki_taikei/r_taikei_02.html",
+    "license": "© GOKA TOWN.",
+    "target": "page"
+  },
+  "/sources/goka-chogikai-r8/e080RG00000014.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/goka/reiki_honbun/e080RG00000014.html",
+    "license": "© GOKA TOWN.",
+    "target": "page"
+  },
+  "/sources/goka-chogikai-r8/page001216.html": {
+    "mode": "origin",
+    "href": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html",
+    "license": "© GOKA TOWN.",
+    "target": "page"
+  },
   "/sources/shioya-chogikai-r8/DR_R080317.pdf": {
     "mode": "origin",
     "href": "https://www.town.shioya.tochigi.jp/info/2828",
@@ -70397,6 +70463,258 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "mode": "origin",
     "href": "https://www.town.misaki.osaka.jp/soshiki/gikai/chogikai/ginmeibo/5643.html",
     "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/taka-chogikai-r8/41936_ext_01_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taka-chogikai-r8/H424901010023_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/taka/d1w_reiki/H424901010023/H424901010023_j.html",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/taka-chogikai-r8/H420901010031_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/taka/d1w_reiki/H420901010031/H420901010031_j.html",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/taka-chogikai-r8/41936_ext_09_61.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/41936_ext_09_61.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taishi-chogikai-r8/8-3-2_3474010_marked.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
+    "license": "本ホームページで掲載している情報（文章・画像などの全てのコンテンツデータ）の著作権は、原則として太子町に帰属します（一部の画像等は原著作者が所有しています） 著作権法上認められている場合を除き、権利者の許可なく複製・転用・販売・改変といった二次利用をすることを固く禁じます。",
+    "target": "file"
+  },
+  "/sources/taishi-chogikai-r8/H507901010003_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html",
+    "license": "本ホームページで掲載している情報（文章・画像などの全てのコンテンツデータ）の著作権は、原則として太子町に帰属します（一部の画像等は原著作者が所有しています） 著作権法上認められている場合を除き、権利者の許可なく複製・転用・販売・改変といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-chogikai-r8/522-6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-chogikai-r8/GetText3_R080323A_2572.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-chogikai-r8/k346RG00000568.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-chogikai-r8/k346RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamikawa-hyogo-chogikai-r8/0000003901.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamikawa.hyogo.jp/0000003901.html",
+    "license": "Copyright(C) Kamikawa Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/kamikawa-hyogo-chogikai-r8/r391RG00000026.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000026.html",
+    "license": "Copyright(C) Kamikawa Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/kamikawa-hyogo-chogikai-r8/r391RG00000012.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000012.html",
+    "license": "Copyright(C) Kamikawa Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/harima-chogikai-r8/itirannhyou07.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf",
+    "license": "ホームページに掲載している情報（文章、写真、イラストなど）は、著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されていますので、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/harima-chogikai-r8/giketu080319.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf",
+    "license": "ホームページに掲載している情報（文章、写真、イラストなど）は、著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されていますので、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/sasaguri-chogikai-r8/2026_3ke.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3ke.pdf",
+    "license": "篠栗町WEBサイトに掲載されている個々の情報（文章、写真、イラストなど）は著作権の対象となっており、サイト全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/sasaguri-chogikai-r8/2026_3_vote.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3_vote.pdf",
+    "license": "篠栗町WEBサイトに掲載されている個々の情報（文章、写真、イラストなど）は著作権の対象となっており、サイト全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/sasaguri-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.sasaguri/reiki_taikei/r_taikei_02.html",
+    "license": "篠栗町WEBサイトに掲載されている個々の情報（文章、写真、イラストなど）は著作権の対象となっており、サイト全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sasaguri-chogikai-r8/q028RG00000373.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.sasaguri/reiki_honbun/q028RG00000373.html",
+    "license": "篠栗町WEBサイトに掲載されている個々の情報（文章、写真、イラストなど）は著作権の対象となっており、サイト全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sasaguri-chogikai-r8/4753.html": {
+    "mode": "origin",
+    "href": "https://www.town.sasaguri.fukuoka.jp/chosei/gikai/4753.html",
+    "license": "篠栗町WEBサイトに掲載されている個々の情報（文章、写真、イラストなど）は著作権の対象となっており、サイト全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sue-chogikai-r8/saisyu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sue.fukuoka.jp/material/files/group/46/saisyu.pdf",
+    "license": "須恵町公式ウェブサイトの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/sue-chogikai-r8/10103.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf",
+    "license": "須恵町公式ウェブサイトの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/sue-chogikai-r8/9022.html": {
+    "mode": "origin",
+    "href": "https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html",
+    "license": "須恵町公式ウェブサイトの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/sue-chogikai-r8/q030RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/sue/reiki_honbun/q030RG00000011.html",
+    "license": "須恵町公式ウェブサイトの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/shingu-fukuoka-chogikai-r8/20260318_sinngikekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shingu.fukuoka.jp/gyosei/gikai/index.html",
+    "license": "著作権は新宮町に帰属します。記載している文章・画像・データ等は、無断で加工・転載することを禁じます。",
+    "target": "page"
+  },
+  "/sources/shingu-fukuoka-chogikai-r8/1218.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shingu.fukuoka.jp/gyosei/gikai/index.html",
+    "license": "著作権は新宮町に帰属します。記載している文章・画像・データ等は、無断で加工・転載することを禁じます。",
+    "target": "page"
+  },
+  "/sources/shingu-fukuoka-chogikai-r8/q031RG00000013.html": {
+    "mode": "origin",
+    "href": "https://www.town.shingu.fukuoka.jp/gyosei/gikai/index.html",
+    "license": "著作権は新宮町に帰属します。記載している文章・画像・データ等は、無断で加工・転載することを禁じます。",
+    "target": "page"
+  },
+  "/sources/hisayama-chogikai-r8/20260313.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf",
+    "license": "当サイト上のコンテンツの著作権は原則として久山町が所有しており、利用目的を問わずご自由に閲覧していただくことが可能です。提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/hisayama-chogikai-r8/gikaikihonjourei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf",
+    "license": "当サイト上のコンテンツの著作権は原則として久山町が所有しており、利用目的を問わずご自由に閲覧していただくことが可能です。提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/hisayama-chogikai-r8/2441.html": {
+    "mode": "origin",
+    "href": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html",
+    "license": "当サイト上のコンテンツの著作権は原則として久山町が所有しており、利用目的を問わずご自由に閲覧していただくことが可能です。提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "page"
+  },
+  "/sources/hisayama-chogikai-r8/q032RG00000012.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.hisayama/reiki_honbun/q032RG00000012.html",
+    "license": "当サイト上のコンテンツの著作権は原則として久山町が所有しており、利用目的を問わずご自由に閲覧していただくことが可能です。提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "page"
+  },
+  "/sources/okagaki-chogikai-r8/R8.3gikaikekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf",
+    "license": "「岡垣町公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として岡垣町に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/okagaki-chogikai-r8/reiki_mokuji_02.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F",
+    "license": "「岡垣町公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として岡垣町に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/okagaki-chogikai-r8/reiki_H414901010001.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A9160EC6F&houcd=H414901010001",
+    "license": "「岡垣町公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として岡垣町に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/onga-chogikai-r8/11669.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/onga-chogikai-r8/7898.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.onga.lg.jp/uploaded/attachment/7898.pdf",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/onga-chogikai-r8/1576.html": {
+    "mode": "origin",
+    "href": "https://www.town.onga.lg.jp/site/gikai/1576.html",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/onga-chogikai-r8/1563.html": {
+    "mode": "origin",
+    "href": "https://www.town.onga.lg.jp/site/gikai/1563.html",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/motegi-chogikai-r8/27840.p4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/motegi-chogikai-r8/27427.p4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/motegi-chogikai-r8/27863.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/motegi-chogikai-r8/e123RG00000015.html": {
+    "mode": "origin",
+    "href": "https://www.town.motegi.tochigi.jp/",
+    "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
     "target": "page"
   }
 };

@@ -1,0 +1,19 @@
+{
+  "sourceId": "taishi-chogikai-r8",
+  "files": [
+    {
+      "filename": "8-3-2_3474010_marked.pdf",
+      "sha256": "67b0722d8cd44d2f7d09e6fc15dfe69a8dfde2f8c80cb6c45d3a0d1cba9856d6",
+      "bytes": 337066,
+      "fetchedAt": "2026-12-31T02:59:36.951Z",
+      "fetchedFrom": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf"
+    },
+    {
+      "filename": "H507901010003_j.html",
+      "sha256": "031e2f4b43738325a489868ff8de8cf563e526d420183199940e927ef3e74c7f",
+      "bytes": 36256,
+      "fetchedAt": "2026-12-31T02:59:40.084Z",
+      "fetchedFrom": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html"
+    }
+  ]
+}

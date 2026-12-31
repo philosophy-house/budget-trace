@@ -830,7 +830,8 @@ if (jobs.length) {
 const resolveOnly = cliArgs.includes("--resolve-only");
 outer: for (const source of resolveOnly ? [] : targets) {
   const urls: { url: string; kind: "file" | "landing" }[] = [
-    ...(source.urls ?? (source.url ? [source.url] : [])).map((u) => ({ url: u, kind: "file" as const })),
+    // 抜粋だけを原本にした資料（registry の excerpts）は、全体版の写しを第三者のサーバーに増やさない
+    ...(source.urls ?? (source.url ? [source.url] : [])).filter((u) => !source.excerpts?.some((e) => e.url === u)).map((u) => ({ url: u, kind: "file" as const })),
     ...(source.landingPage ? [{ url: source.landingPage, kind: "landing" as const }] : []),
   ];
   for (const { url, kind } of urls) {

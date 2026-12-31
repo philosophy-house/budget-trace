@@ -19,6 +19,7 @@ import {
   readRawMeta,
   validationPath,
 } from "./lib/store";
+import { excerptProblems } from "./lib/excerpt";
 import { eraYear, fyRank, fySeq } from "./lib/fy";
 import { findSource, SOURCES } from "./registry/sources";
 import { NO_GRANT_LICENSES } from "./registry/license-no-grant";
@@ -1864,12 +1865,16 @@ export const WAYBACK_BY_URL: Record<string, string> = ${JSON.stringify(byUrl, nu
   // 「発行元で開く ↗」＝何が開くかを主張しないので、判らないときの受け皿として安全。
   const isPageHref = (href: string) => /\.html?(?=$|[?#])/i.test(href);
   const missing: string[] = [];
+  const excerptIssues: string[] = [];
   let sourceCount = 0;
   for (const s of SOURCES) {
     if (s.fixture) continue;
-    if (sourceLicenseClass(s) !== "permission-required") continue;
-    sourceCount++;
+    const restricted = sourceLicenseClass(s) === "permission-required";
+    // 抜粋だけを原本にした資料（lib/excerpt.ts）は、許諾の区分によらず発行元の全体版へ向ける
     const meta = readRawMeta(s.id);
+    excerptIssues.push(...excerptProblems(s, meta));
+    if (!restricted && !s.excerpts) continue;
+    if (restricted) sourceCount++;
     // registry 側の宛先（ファイル直リンク → ランディングページ）。fetchedFrom が使えないときの控え
     const registryUrl = s.urls?.[0] ?? s.url ?? s.landingPage ?? null;
     // **発行元がファイルへの直リンクを断っている資料**（SourceEntry.noDeepLink 参照・新宿）は
@@ -1882,6 +1887,7 @@ export const WAYBACK_BY_URL: Record<string, string> = ${JSON.stringify(byUrl, nu
       );
     }
     for (const f of meta?.files ?? []) {
+      if (!restricted && !f.excerpt) continue;
       const from = f.fetchedFrom;
       const link: Omit<Link, "target"> | null = s.noDeepLink
         ? // ⚠ **`noDeepLink` でも mode は宛先で決める**（2026-08-23・レビュー指摘）— ここだけ `origin` を
@@ -1907,6 +1913,7 @@ export const WAYBACK_BY_URL: Record<string, string> = ${JSON.stringify(byUrl, nu
       };
     }
   }
+  if (excerptIssues.length > 0) throw new Error(`原本の抜粋が registry と合いません:\n${excerptIssues.join("\n")}`);
   if (missing.length > 0) {
     throw new Error(
       `要許可の資料に外部リンクの宛先がありません（発行元 URL も魚拓も無い）: ${missing.join(", ")}\n` +
@@ -1917,7 +1924,7 @@ export const WAYBACK_BY_URL: Record<string, string> = ${JSON.stringify(byUrl, nu
   const archiveOnly = Object.values(links).filter((l) => l.mode === "archive").length;
   const policyOut = `// このファイルは自動生成です。手で編集しないこと。
 // 再生成: bun run pipeline:derive
-// 発行元が二次利用を許諾していない一次資料（/coverage の「要許可」）の
+// 発行元が二次利用を許諾していない一次資料（/coverage の「要許可」）と、必要なページだけの抜粋を原本にした資料の
 // 自サーバー配信コピー → 発行元（消えている資料は魚拓）のディープリンク。
 // 画面はこのキーに載っている資料だけ、ドロワーではなく外部リンクで開く。
 
@@ -8728,6 +8735,8 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       bytes: f.bytes,
       fetchedAt: f.fetchedAt.slice(0, 10),
       localUrl: `/sources/${s.id}/${f.filename}`,
+      // 抜粋の sha256 は発行元の PDF と合わないので、抜粋であることと元の sha256 を並べて出す
+      ...(f.excerpt ? { excerpt: `抜粋（全${f.excerpt.originalPages}ページのうち p.${f.excerpt.pages.join("・")}）・元の PDF の sha256 ${f.excerpt.originalSha256.slice(0, 12)}…` } : {}),
     }));
     const arch = archiveEntries.filter((a) => a.sourceId === s.id && a.kind === "file");
     // トップページを指定する発行元や、原案と修正書を一緒に掲載する年度では、
