@@ -41476,6 +41476,77 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "234257": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "蟹江町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2025-04-25",
+      "asOfLabel": "2025年4月25日",
+      "factions": [
+        {
+          "name": "新風",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "新政会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "新生クラブ",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "立憲民主党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派",
+          "seats": 3,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "第16号",
+        "billName": "令和８年度蟹江町一般会計予算",
+        "sessionLabel": "令和8年第1回蟹江町議会定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 蟹江町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "蟹江町議会 会派の構成（更新日 2025年4月25日公開）",
+        "localUrl": "/sources/kanie-chogikai-r8/kaihanokousei.html",
+        "originUrl": "https://warp.ndl.go.jp/20260810/20260510110903id_/https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html",
+        "archiveUrl": "https://warp.ndl.go.jp/20260810/20260510110903id_/https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html"
+      },
+      "result": {
+        "title": "令和8年第1回蟹江町議会定例会 議決結果一覧表",
+        "localUrl": "/sources/kanie-chogikai-r8/24568.pdf",
+        "originUrl": "https://warp.ndl.go.jp/20260810/20260808222054id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24568.pdf",
+        "archiveUrl": "https://warp.ndl.go.jp/20260810/20260808222054id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24568.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "234427": [
     {
       "fy": "R8",
