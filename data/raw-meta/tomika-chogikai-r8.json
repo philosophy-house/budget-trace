@@ -15,21 +15,21 @@
         "originalPages": 16,
         "originalSha256": "123966cbce4a174524bc6c6f8481bd5ab4d2d70ac0926a908de92d1c3a0da102",
         "originalBytes": 4154942,
-        "reason": "表紙と p.2〜3 に町民の写真、最後のページに議員の写真がある。残した2ページは議員と町長の氏名だけで、人の写真は無い。p.9 の紙面の外に隣の p.8 の文字が残っていて、欠席した議員の欠席の理由の記載がある（2026-12-31 に画像と文字で確認）"
+        "reason": "表紙と p.2〜3 に町民の写真、最後のページに議員の写真がある。残した2ページは議員と町長の氏名だけで、人の写真は無い。p.4 の紙面の外に隣の p.5 の条例の記事の文字が残っている（個人の情報は無い）。p.9 の紙面の外に隣の p.8 の文字が残っていて、欠席した議員の欠席の理由の記載がある（2026-12-31 に画像と文字で確認）"
       }
     },
     {
       "filename": "r_taikei_02.html",
       "sha256": "71d6fac89d21e4ca914056d9ac0c417123f5ea06542912b348a6f3571bb1b6dc",
       "bytes": 18574,
-      "fetchedAt": "2026-12-31T11:47:49.088Z",
+      "fetchedAt": "2026-12-31T11:55:57.925Z",
       "fetchedFrom": "https://www1.g-reiki.net/tomika/reiki_taikei/r_taikei_02.html"
     },
     {
       "filename": "i362RG00000363.html",
       "sha256": "c296fe657537885d9169e05dd9562f9eb7a636dc6913b81d3b1379e21fdb1044",
       "bytes": 8230,
-      "fetchedAt": "2026-12-31T11:47:49.486Z",
+      "fetchedAt": "2026-12-31T11:55:58.573Z",
       "fetchedFrom": "https://www1.g-reiki.net/tomika/reiki_honbun/i362RG00000363.html"
     }
   ]
