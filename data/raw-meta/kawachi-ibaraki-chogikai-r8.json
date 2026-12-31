@@ -1,0 +1,33 @@
+{
+  "sourceId": "kawachi-ibaraki-chogikai-r8",
+  "files": [
+    {
+      "filename": "page003084.html",
+      "sha256": "3eca290d67365830666872a9474fdac067bae16a57d031780ecd2801e126be71",
+      "bytes": 20805,
+      "fetchedAt": "2026-12-31T02:56:40.332Z",
+      "fetchedFrom": "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "23c0d9ae122a5ebf31818c64a810a7f91a5c6493e6459e88a4c383614021c5f2",
+      "bytes": 17572,
+      "fetchedAt": "2026-12-31T02:56:43.109Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.ibaraki-kawachi/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "page000028.html",
+      "sha256": "50dbc62e13d322036d9ccbc20f366eb5f0813a166d5e129c9a5167917e09441b",
+      "bytes": 7873,
+      "fetchedAt": "2026-12-31T02:56:43.835Z",
+      "fetchedFrom": "https://www.town.ibaraki-kawachi.lg.jp/page/page000028.html"
+    },
+    {
+      "filename": "page000078.html",
+      "sha256": "7ac2b4d706103b6b25c84851e9b4e658ffd23434789bbf9f169d9648de4cf4de",
+      "bytes": 15020,
+      "fetchedAt": "2026-12-31T02:56:44.474Z",
+      "fetchedFrom": "https://www.town.ibaraki-kawachi.lg.jp/page/page000078.html"
+    }
+  ]
+}
