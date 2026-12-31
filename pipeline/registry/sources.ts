@@ -92014,39 +92014,6 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf", "title": "令和８年 第２回遠賀町議会 ３月定例会 審議案件・結果", "billNo": "議案第３５号", "billName": "令和８年度遠賀町一般会計予算", "sessionLabel": "令和８年 第２回遠賀町議会 ３月定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
     },
   },
-  {
-    // 鞍手町議会（福岡県鞍手郡・団体コード404021）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。政務活動費は議員に交付（条例第3条「議員の職にある者とする」）
-    // ⚠ 当初予算は2回審議された。3月定例会の議案第21号は3月18日に否決、3月30日の臨時会で議案第33号として出し直されて可決（会議録 物理 p.6「挙手多数です。よって、議案第33号は原案のとおり可決されました。」）。収録済みの当初予算の総額（125億9,456万6千円）は議案第33号の額と同じ
-    // 賛否は入れない: 議員ごとの表は議会だより No.154 p.12 にだけあり、人権擁護委員の氏名があるので raw に入れない
-    // 3月定例会の会議録に「会派日にお配りしております」が2か所（zengijiroku2-2026.pdf・giansitugi2-2026.pdf）あるが、前後から「開会日」の誤変換とみられる（docs §6-68）
-    // 例規集（ops-jg.d1-law.com）の目次は、検索画面で編を選んだとき（POST）にだけ出て、固定の URL が無い。raw の reiki_mokuji_02.html はその応答の HTML（2026-12-31 取得）で、取得元には検索画面の URL を書いた（宇陀・青森の南部と同じ）。「内容現在」の日付も検索画面の表示で、raw には入っていない。例規集の分は名前を付け直したので、pipeline:fetch では取り直せない
-    id: "kurate-chogikai-r8",
-    title: "令和8年度 鞍手町議会の構成（会派の記載なし）と当初予算の議決",
-    publisher: "鞍手町議会",
-    url: null,
-    urls: [
-      "https://www.town.kurate.lg.jp/gikai/minutes/documents/zengijiroku3-2026.pdf",
-      "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A916110C4",
-      "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A916110C4&houcd=H414901010024",
-      "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A916110C4&houcd=H425901010001",
-      "https://www.town.kurate.lg.jp/gikai/jouhou.html",
-    ],
-    landingPage: "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
-    noDeepLink: true,
-    kind: "pdf",
-    fiscalYear: "R8",
-    scope: "鞍手町議会（定数13・団体コード404021）",
-    license: KURATE_LICENSE,
-    parser: "council-transcribed",
-    parserOptions: {
-      body: "鞍手町議会",
-      teisu: 13,
-      teisuText: "第91条第１項の規定により13人とする",
-      teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A916110C4&houcd=H414901010024",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "鞍手町議会 議会議員名簿（令和5年4月30日）", "url": "https://www.town.kurate.lg.jp/gikai/jouhou.html"}, {"kind": "議会だより", "title": "鞍手町議会だより No.154（令和8年3月定例会号）", "outsideRaw": "人権擁護委員の氏名（p.11）があるので raw に入れない。2026-12-31 に全20ページの文字の層を検索し「会派」0回"}, {"kind": "例規集", "title": "鞍手町例規集 第3類の目次（令和8年11月12日現在。例規集の画面で「第３類 議会・監査」を選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A916110C4", "reviewed": "「第３類 議会・監査」の32件（定数・委員会条例・会議規則・議会の運営に関する基準・政務活動費の条例と規則など）の本文をすべて開いて「会派」0回（2026-12-31）"}, {"kind": "政務活動費", "title": "鞍手町議会政務活動費の交付に関する条例（交付対象は「議員の職にある者」）", "url": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A916110C4&houcd=H425901010001"}]},
-      resolution: {"url": "https://www.town.kurate.lg.jp/gikai/minutes/documents/zengijiroku3-2026.pdf", "title": "令和8年度鞍手町議会第3回臨時会議録（第１号）", "billNo": "議案第３３号", "billName": "令和８年度鞍手町一般会計予算", "sessionLabel": "令和８年 第３回 鞍手町議会臨時会", "decidedDate": "2026-03-30", "decidedDateText": "令和８年３月３０日 第３回臨時会を開会した", "farOk": ["decidedDate"], "result": "原案のとおり可決"},
-    },
-  },
   // ---- 第255巡ここまで ----
 ];
 

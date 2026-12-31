@@ -70224,35 +70224,5 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.onga.lg.jp/site/gikai/1563.html",
     "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
-  },
-  "/sources/kurate-chogikai-r8/zengijiroku3-2026.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
-    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
-    "target": "page"
-  },
-  "/sources/kurate-chogikai-r8/reiki_mokuji_02.html": {
-    "mode": "origin",
-    "href": "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
-    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
-    "target": "page"
-  },
-  "/sources/kurate-chogikai-r8/reiki_H414901010024.html": {
-    "mode": "origin",
-    "href": "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
-    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
-    "target": "page"
-  },
-  "/sources/kurate-chogikai-r8/reiki_H425901010001.html": {
-    "mode": "origin",
-    "href": "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
-    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
-    "target": "page"
-  },
-  "/sources/kurate-chogikai-r8/jouhou.html": {
-    "mode": "origin",
-    "href": "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
-    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
-    "target": "page"
   }
 };
