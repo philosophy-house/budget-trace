@@ -70071,19 +70071,19 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/kanan-chogikai-r8/4520.html": {
     "mode": "origin",
-    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4520.html",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/index.html",
     "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
   "/sources/kanan-chogikai-r8/R0803_teirei-kekka.pdf": {
     "mode": "origin",
-    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4520.html",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/index.html",
     "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
   "/sources/kanan-chogikai-r8/4525.html": {
     "mode": "origin",
-    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4520.html",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/index.html",
     "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     "target": "page"
   },
