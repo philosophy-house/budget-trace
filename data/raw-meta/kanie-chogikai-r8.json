@@ -1,0 +1,33 @@
+{
+  "sourceId": "kanie-chogikai-r8",
+  "files": [
+    {
+      "filename": "kaihanokousei.html",
+      "sha256": "ab009cab8ed918bb8e6dcf09406a6dd433b3ad21cdc1eb4372f96485de303ed1",
+      "bytes": 25631,
+      "fetchedAt": "2026-12-31T02:51:43.958Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260510110903id_/https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html"
+    },
+    {
+      "filename": "24568.pdf",
+      "sha256": "71af458d904d174b4707542a3b63fdbff516f064958a5562be70b51821603626",
+      "bytes": 127390,
+      "fetchedAt": "2026-12-31T02:51:46.745Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260808222054id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24568.pdf"
+    },
+    {
+      "filename": "24566.pdf",
+      "sha256": "737bb52b99976487e08b7541d64b6c1d073e831fb485719b7c603c248971fa2d",
+      "bytes": 931280,
+      "fetchedAt": "2026-12-31T02:51:48.772Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260808222051id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24566.pdf"
+    },
+    {
+      "filename": "i551RG00000011.html",
+      "sha256": "cf9d268891807dd3db1fa950c572e20a6f5f7693f17e743edc818a9d81b3c59a",
+      "bytes": 8839,
+      "fetchedAt": "2026-12-31T02:51:50.784Z",
+      "fetchedFrom": "https://www1.g-reiki.net/kanie/reiki_honbun/i551RG00000011.html"
+    }
+  ]
+}
