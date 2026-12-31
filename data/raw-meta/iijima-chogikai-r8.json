@@ -1,0 +1,44 @@
+{
+  "sourceId": "iijima-chogikai-r8",
+  "files": [
+    {
+      "filename": "content_20260910_163139.p161,177.pdf",
+      "sha256": "2503c61ae7958c2b858da9708e802c74965a2274954a3aead38865702f473459",
+      "bytes": 501171,
+      "fetchedAt": "2026-12-31T11:30:48.380Z",
+      "fetchedFrom": "https://www.town.iijima.lg.jp/assets/images/content/content_20260910_163139.pdf",
+      "excerpt": {
+        "pages": [
+          161,
+          177
+        ],
+        "originalPages": 206,
+        "originalSha256": "a79f08353ce170dd8d9aa4eb0329858cdfcead2f5a048f84615115d0170df34a",
+        "originalBytes": 2632348,
+        "reason": "全206ページの会議録。陳情の提出者の氏名（p.181）などがあるので全体は入れない。残すのは3月19日の議事日程（p.161）と採決（p.177）で、画像と文字で見て、氏名は議員だけ"
+      }
+    },
+    {
+      "filename": "content_20260811_113614.p44-50.pdf",
+      "sha256": "64c7e066791722d85fccbfc4f782fd0161b3cca93f8fcb501416f39753920966",
+      "bytes": 313240,
+      "fetchedAt": "2026-12-31T11:30:50.436Z",
+      "fetchedFrom": "https://www.town.iijima.lg.jp/assets/images/content/content_20260811_113614.pdf",
+      "excerpt": {
+        "pages": [
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "originalPages": 102,
+        "originalSha256": "0a80bd362509581dd8d14fbd4ae2a816540ef3ab35bc67d50b1dc1f968750704",
+        "originalBytes": 1208827,
+        "reason": "全102ページの議会要覧。自治会名のある議員名簿（p.5）と歴代の議員・表彰者の氏名（p.26〜28）があるので全体は入れない。残すのは議会基本条例（p.44〜49）と定数の条例（p.50）で、画像と文字で見て、氏名も写真も無い"
+      }
+    }
+  ]
+}

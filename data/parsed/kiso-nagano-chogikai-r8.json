@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kiso-nagano-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:24:09.160Z",
+  "fiscalYear": "R8",
+  "body": "木曽町議会",
+  "seats": 12,
+  "asOf": "2026-03-12",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "木曽町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "木曽町議会だより 第82号（電子版・2026年5月15日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "木曽町議会基本条例（令和7年6月一部改正）",
+        "url": "https://www.town-kiso.com/files/file/box/14/14265021964545e3121ff0ad4747322d019b406a.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第25号",
+    "billName": "令和８年度木曽町一般会計予算",
+    "sessionLabel": "令和８年木曽町議会３月会議",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "可決",
+    "locator": {
+      "file": "3ece856ee7bcdfaa8be2d8e46fb2fe640f3a04a4.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "令和8年木曽町議会3月会議 議決事項一覧（議決事項送付書・令和8年3月12日）",
+  "resultTitle": "令和8年木曽町議会3月会議 議決事項一覧（議決事項送付書・令和8年3月12日）"
+}

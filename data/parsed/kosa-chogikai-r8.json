@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kosa-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:43:36.641Z",
+  "fiscalYear": "R8",
+  "body": "甲佐町議会",
+  "seats": 11,
+  "asOf": "2026-03-11",
+  "teisu": 11,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "甲佐町議会議員名簿（令和5年3月1日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "甲佐町議会だより 第197号（令和8年6月1日発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "甲佐町例規集 第3章 議会・監査の目次（令和8年9月30日現在）",
+        "url": "https://www.town.kosa.lg.jp/reiki_int/reiki_taikei/r_taikei_03.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第28号",
+    "billName": "令和８年度甲佐町一般会計予算",
+    "sessionLabel": "令和８年第１回甲佐町議会定例会",
+    "decidedDate": "2026-03-11",
+    "decidedDateLabel": "令和8年3月11日",
+    "result": "原案可決",
+    "locator": {
+      "file": "kosa_gikai_kekka_R8_1.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年第1回甲佐町議会定例会 議決結果",
+  "resultTitle": "令和8年第1回甲佐町議会定例会 議決結果"
+}

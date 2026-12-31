@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kumamura-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:24:36.762Z",
+  "fiscalYear": "R8",
+  "body": "球磨村議会",
+  "seats": 8,
+  "asOf": "2026-03-19",
+  "teisu": 8,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "くまむら議会だより 第120号 p.3「球磨村議会議員紹介」（令和8年2月5日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "くまむら議会だより 第120号（令和8年5月25日発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "球磨村例規集 第2編 議会の目次（令和8年10月23日現在）",
+        "url": "https://en3-jg.d1-law.com/kuma/d1w_reiki/bunya_0020000.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第３４号",
+    "billName": "令和８年度球磨村一般会計予算",
+    "sessionLabel": "令和８年第２回球磨村議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "3_2080_1554_up_ingcxqir.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "令和8年第2回球磨村議会定例会 日程表（議決結果）",
+  "resultTitle": "令和8年第2回球磨村議会定例会 日程表（議決結果）"
+}

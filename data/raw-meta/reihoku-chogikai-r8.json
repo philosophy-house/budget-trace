@@ -1,0 +1,36 @@
+{
+  "sourceId": "reihoku-chogikai-r8",
+  "files": [
+    {
+      "filename": "3_676_3986_up_qtlvgdd3.p227,271.pdf",
+      "sha256": "a723af864488d496fd29e1ba92e1ac6b55a2c83ebcd54618b7a48fa266cb1c0e",
+      "bytes": 746692,
+      "fetchedAt": "2026-12-31T11:24:24.024Z",
+      "fetchedFrom": "https://reihoku-kumamoto.jp/kiji003676/3_676_3986_up_qtlvgdd3.pdf",
+      "excerpt": {
+        "pages": [
+          227,
+          271
+        ],
+        "originalPages": 285,
+        "originalSha256": "65173201c8036a88bc8813981a1b2d8571f0131fec651bbc3b354f6f33a55271",
+        "originalBytes": 1982023,
+        "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残したページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "bunya_0020000.html",
+      "sha256": "5df9f5a445cc95bda9a0a636a23cd6fc1a656ef61c75a9cee7affb16e17e4c84",
+      "bytes": 4488,
+      "fetchedAt": "2026-12-31T11:24:24.389Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/reihoku/d1w_reiki/bunya_0020000.html"
+    },
+    {
+      "filename": "H414901010016_j.html",
+      "sha256": "760fa44a415132821556ca7779355af4d627da1a41c31e1dd8361325a111b9a3",
+      "bytes": 11739,
+      "fetchedAt": "2026-12-31T11:24:24.797Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/reihoku/d1w_reiki/H414901010016/H414901010016_j.html"
+    }
+  ]
+}

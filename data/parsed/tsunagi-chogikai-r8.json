@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tsunagi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:42:17.741Z",
+  "fiscalYear": "R8",
+  "body": "津奈木町議会",
+  "seats": 10,
+  "asOf": "2026-03-19",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "津奈木町議会議員名簿（第34期・令和5年5月12日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "津奈木町議会だより 第141号"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "津奈木町議会基本条例",
+        "url": "https://www.town.tsunagi.lg.jp/reiki_int/reiki_honbun/q469RG00000724.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第１３号",
+    "billName": "令和８年度津奈木町一般会計予算",
+    "sessionLabel": "令和８年第１回（定例）津奈木町議会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "tsunagi_kaigiroku_R8_1.p80,97,100.pdf",
+      "page": 80
+    }
+  },
+  "rosterTitle": "令和8年第1回（定例）津奈木町議会会議録（第3日）",
+  "resultTitle": "令和8年第1回（定例）津奈木町議会会議録（第3日）"
+}

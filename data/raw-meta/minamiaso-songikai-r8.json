@@ -1,0 +1,43 @@
+{
+  "sourceId": "minamiaso-songikai-r8",
+  "files": [
+    {
+      "filename": "3_4471_10593_up_4xps54o1.pdf",
+      "sha256": "525ac864ac2c29ae8635877b008074550888be2357e8e6df254fa9b258c1c265",
+      "bytes": 117636,
+      "fetchedAt": "2026-12-31T11:24:01.051Z",
+      "fetchedFrom": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034471/3_4471_10593_up_4xps54o1.pdf"
+    },
+    {
+      "filename": "3_4565_10872_up_xyo0edu3.p50,61.pdf",
+      "sha256": "b786aaab16b86c5fc114d19ddd63a8211c280d409e8808afa999ace46b4b0a4e",
+      "bytes": 320167,
+      "fetchedAt": "2026-12-31T11:24:03.490Z",
+      "fetchedFrom": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034565/3_4565_10872_up_xyo0edu3.pdf",
+      "excerpt": {
+        "pages": [
+          50,
+          61
+        ],
+        "originalPages": 66,
+        "originalSha256": "b5da8b5dc61ea8469a91522a7c5d132aa346b189b292ef86d4b4a5b9f039e715",
+        "originalBytes": 643981,
+        "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残した2ページにある氏名は議員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "r091RG00001180.html",
+      "sha256": "698be102513f0cc3c82df48fb6214aa6b9293df16d1ac2c168fb190af1e65fdb",
+      "bytes": 25163,
+      "fetchedAt": "2026-12-31T11:24:03.859Z",
+      "fetchedFrom": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00001180.html"
+    },
+    {
+      "filename": "r091RG00000630.html",
+      "sha256": "26e4bb0d4dd18cf911628650d83aac399127dcaa42fda6d2f072d3d456144483",
+      "bytes": 5999,
+      "fetchedAt": "2026-12-31T11:24:04.323Z",
+      "fetchedFrom": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00000630.html"
+    }
+  ]
+}
