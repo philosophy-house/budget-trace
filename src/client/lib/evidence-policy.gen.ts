@@ -71154,5 +71154,101 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.oguchi.lg.jp/",
     "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
     "target": "page"
+  },
+  "/sources/oe-chogikai-r8/202607081110041994bfed868.p171,174.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oe.yamagata.jp/files/original/202607081110041994bfed868.pdf",
+    "license": "Copyright © 2021 大江町 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/oe-chogikai-r8/115": {
+    "mode": "origin",
+    "href": "https://www.town.oe.yamagata.jp/government/chousei/council/115",
+    "license": "Copyright © 2021 大江町 All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/mikawa-chogikai-r8/giketsu0803.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mikawa.yamagata.jp/gikai/kekka.files/giketsu0803.pdf",
+    "license": "町公式ホームページに掲載する、写真、イラスト、音声、動画及び記事は、三川町または原著作者に帰属します。私的使用のための複製や引用など、著作権法上認められた場合を除き、無断複製や転用はできないものとします。",
+    "target": "file"
+  },
+  "/sources/mikawa-chogikai-r8/c439RG00000614.html": {
+    "mode": "origin",
+    "href": "https://www.town.mikawa.yamagata.jp/reiki_int/reiki_honbun/c439RG00000614.html",
+    "license": "町公式ホームページに掲載する、写真、イラスト、音声、動画及び記事は、三川町または原著作者に帰属します。私的使用のための複製や引用など、著作権法上認められた場合を除き、無断複製や転用はできないものとします。",
+    "target": "page"
+  },
+  "/sources/mikawa-chogikai-r8/c439RG00000019.html": {
+    "mode": "origin",
+    "href": "https://www.town.mikawa.yamagata.jp/reiki_int/reiki_honbun/c439RG00000019.html",
+    "license": "町公式ホームページに掲載する、写真、イラスト、音声、動画及び記事は、三川町または原著作者に帰属します。私的使用のための複製や引用など、著作権法上認められた場合を除き、無断複製や転用はできないものとします。",
+    "target": "page"
+  },
+  "/sources/yuza-chogikai-r8/８．３遊佐町６号.p1,9-10.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000004031_00/%EF%BC%98%EF%BC%8E%EF%BC%93%E9%81%8A%E4%BD%90%E7%94%BA%EF%BC%96%E5%8F%B7.pdf",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/yuza-chogikai-r8/p20260312154033": {
+    "mode": "origin",
+    "href": "https://www.town.yuza.yamagata.jp/archive/p20260312154033",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/yuza-chogikai-r8/c442RG00000746.html": {
+    "mode": "origin",
+    "href": "https://www.town.yuza.yamagata.jp/reiki/reiki_honbun/c442RG00000746.html",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/yuza-chogikai-r8/c442RG00000515.html": {
+    "mode": "origin",
+    "href": "https://www.town.yuza.yamagata.jp/reiki/reiki_honbun/c442RG00000515.html",
+    "license": "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/asahi-yamagata-chogikai-r8/10606.html": {
+    "mode": "origin",
+    "href": "https://www.town.asahi.yamagata.jp/portal/administration/asahimachigikai/shingikekka/reiwa7nendo/10606.html",
+    "license": "朝日町公式ホームページに掲載されている文書や写真、イラスト等の著作権は、原則として朝日町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/asahi-yamagata-chogikai-r8/R6_gikaigaiyou.p7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.asahi.yamagata.jp/material/files/group/12/R6_gikaigaiyou.pdf",
+    "license": "朝日町公式ホームページに掲載されている文書や写真、イラスト等の著作権は、原則として朝日町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "file"
+  },
+  "/sources/asahi-yamagata-chogikai-r8/bunya_0020000.html": {
+    "mode": "origin",
+    "href": "https://www.town.asahi.yamagata.jp/section/d1w_reiki/bunya_0020000.html",
+    "license": "朝日町公式ホームページに掲載されている文書や写真、イラスト等の著作権は、原則として朝日町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/asahi-yamagata-chogikai-r8/H425901010022_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.asahi.yamagata.jp/section/d1w_reiki/H425901010022/H425901010022_j.html",
+    "license": "朝日町公式ホームページに掲載されている文書や写真、イラスト等の著作権は、原則として朝日町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    "target": "page"
+  },
+  "/sources/takahata-chogikai-r8/100000": {
+    "mode": "origin",
+    "href": "https://www.town.takahata.yamagata.dbsr.jp/index.php/100000?Template=document&Id=1543",
+    "license": "高畠町ホームページに掲載しているすべてのコンテンツ（文章・画像・イラストなど）の各ファイルの著作権は高畠町ホームに帰属します。また、一部の画像などの著作権は、高畠町ホーム以外の原著作者が所有している場合があります。「無断転載を禁じます」等の注記があるものについては、それに従ってください。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことができます。",
+    "target": "file"
+  },
+  "/sources/takahata-chogikai-r8/bunya_0020000.html": {
+    "mode": "origin",
+    "href": "https://www.town.takahata.yamagata.jp/reiki/bunya_0020000.html",
+    "license": "高畠町ホームページに掲載しているすべてのコンテンツ（文章・画像・イラストなど）の各ファイルの著作権は高畠町ホームに帰属します。また、一部の画像などの著作権は、高畠町ホーム以外の原著作者が所有している場合があります。「無断転載を禁じます」等の注記があるものについては、それに従ってください。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことができます。",
+    "target": "page"
+  },
+  "/sources/takahata-chogikai-r8/H351901010011_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.takahata.yamagata.jp/reiki/H351901010011/H351901010011_j.html",
+    "license": "高畠町ホームページに掲載しているすべてのコンテンツ（文章・画像・イラストなど）の各ファイルの著作権は高畠町ホームに帰属します。また、一部の画像などの著作権は、高畠町ホーム以外の原著作者が所有している場合があります。「無断転載を禁じます」等の注記があるものについては、それに従ってください。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことができます。",
+    "target": "page"
   }
 };

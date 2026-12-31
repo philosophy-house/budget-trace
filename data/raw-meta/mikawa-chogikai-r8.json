@@ -1,0 +1,26 @@
+{
+  "sourceId": "mikawa-chogikai-r8",
+  "files": [
+    {
+      "filename": "giketsu0803.pdf",
+      "sha256": "35a51f494f2d42c4838ad9ccdda2f1aa684def07262d4b25021dd85076ca4dd8",
+      "bytes": 93941,
+      "fetchedAt": "2026-12-31T11:30:15.939Z",
+      "fetchedFrom": "https://www.town.mikawa.yamagata.jp/gikai/kekka.files/giketsu0803.pdf"
+    },
+    {
+      "filename": "c439RG00000614.html",
+      "sha256": "c7de6bed4432af45d994768e0a796d218521ebf2d7701d15f97a45b8200a7b0b",
+      "bytes": 39003,
+      "fetchedAt": "2026-12-31T11:30:16.633Z",
+      "fetchedFrom": "https://www.town.mikawa.yamagata.jp/reiki_int/reiki_honbun/c439RG00000614.html"
+    },
+    {
+      "filename": "c439RG00000019.html",
+      "sha256": "ad82fc6267ccc3cebb70fe72505a78df3b86d91d243dda93faa1e6806822478c",
+      "bytes": 9412,
+      "fetchedAt": "2026-12-31T11:30:17.117Z",
+      "fetchedFrom": "https://www.town.mikawa.yamagata.jp/reiki_int/reiki_honbun/c439RG00000019.html"
+    }
+  ]
+}
