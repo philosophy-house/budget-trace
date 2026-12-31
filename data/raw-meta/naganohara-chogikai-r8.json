@@ -1,0 +1,33 @@
+{
+  "sourceId": "naganohara-chogikai-r8",
+  "files": [
+    {
+      "filename": "content_20260626_142525.pdf",
+      "sha256": "a335e98919b249ad62f0e145f2616070e3ca0f8d82e168fc1e7055067d33e644",
+      "bytes": 2864411,
+      "fetchedAt": "2026-12-31T01:55:54.140Z",
+      "fetchedFrom": "https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "823d2f1e95df6ce675bff482b4e8592b5225cff837a333f1e3d5cccc4b2475b4",
+      "bytes": 17424,
+      "fetchedAt": "2026-12-31T01:55:54.697Z",
+      "fetchedFrom": "https://www1.g-reiki.net/naganohara/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "e245RG00000017.html",
+      "sha256": "d851f3070cbcfac335aea4aa4958052d359eb7309268ba04eb7c92f186121570",
+      "bytes": 9522,
+      "fetchedAt": "2026-12-31T01:55:54.775Z",
+      "fetchedFrom": "https://www1.g-reiki.net/naganohara/reiki_honbun/e245RG00000017.html"
+    },
+    {
+      "filename": "naganohara_meibo_320.html",
+      "sha256": "a19d47a826e18026ad624284da64d2cd5ea3582dc520e3acb1ff491b71b03808",
+      "bytes": 24973,
+      "fetchedAt": "2026-12-31T01:55:54.842Z",
+      "fetchedFrom": "https://www.town.naganohara.gunma.jp/administration/?content=320"
+    }
+  ]
+}
