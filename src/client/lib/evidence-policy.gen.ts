@@ -70399,6 +70399,96 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
     "target": "page"
   },
+  "/sources/taka-chogikai-r8/41936_ext_01_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taka-chogikai-r8/H424901010023_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/taka/d1w_reiki/H424901010023/H424901010023_j.html",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/taka-chogikai-r8/H420901010031_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/taka/d1w_reiki/H420901010031/H420901010031_j.html",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/taka-chogikai-r8/41936_ext_09_61.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taka.lg.jp/files/topics/41936_ext_09_61.pdf",
+    "license": "Copyright © 2026 Taka Town All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/taishi-chogikai-r8/8-3-2_3474010_marked.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
+    "license": "本ホームページで掲載している情報（文章・画像などの全てのコンテンツデータ）の著作権は、原則として太子町に帰属します（一部の画像等は原著作者が所有しています） 著作権法上認められている場合を除き、権利者の許可なく複製・転用・販売・改変といった二次利用をすることを固く禁じます。",
+    "target": "file"
+  },
+  "/sources/taishi-chogikai-r8/H507901010003_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html",
+    "license": "本ホームページで掲載している情報（文章・画像などの全てのコンテンツデータ）の著作権は、原則として太子町に帰属します（一部の画像等は原著作者が所有しています） 著作権法上認められている場合を除き、権利者の許可なく複製・転用・販売・改変といった二次利用をすることを固く禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-chogikai-r8/522-6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-chogikai-r8/GetText3_R080323A_2572.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-chogikai-r8/k346RG00000568.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamigori-chogikai-r8/k346RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+    "license": "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    "target": "page"
+  },
+  "/sources/kamikawa-hyogo-chogikai-r8/0000003901.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamikawa.hyogo.jp/0000003901.html",
+    "license": "Copyright(C) Kamikawa Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/kamikawa-hyogo-chogikai-r8/r391RG00000026.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000026.html",
+    "license": "Copyright(C) Kamikawa Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/kamikawa-hyogo-chogikai-r8/r391RG00000012.html": {
+    "mode": "origin",
+    "href": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000012.html",
+    "license": "Copyright(C) Kamikawa Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/harima-chogikai-r8/itirannhyou07.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf",
+    "license": "ホームページに掲載している情報（文章、写真、イラストなど）は、著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されていますので、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/harima-chogikai-r8/giketu080319.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf",
+    "license": "ホームページに掲載している情報（文章、写真、イラストなど）は、著作権の対象となっています。また、ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されていますので、無断で複製・転用することはできません。",
+    "target": "file"
+  },
   "/sources/sasaguri-chogikai-r8/2026_3ke.pdf": {
     "mode": "origin",
     "href": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3ke.pdf",

@@ -92338,6 +92338,149 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf", "title": "令和8年第1回 定例会 審議結果一覧", "billNo": "議案第７号", "billName": "令和８年度岬町一般会計予算", "sessionLabel": "令和8年第1回 定例会", "decidedDate": "2026-03-26", "farOk": ["decidedDate"], "decidedDateText": "令和8年第1回 定例会 審議結果一覧（令和8年3月26日）", "result": "原案可決"},
     },
   },
+  // ---- 第254巡（兵庫県の町・2026-12-31・docs §6-67） ----
+  {
+    // 多可町議会（兵庫県・団体コード 283657）。会派の記載は見つからない（not-found・議員紹介／議会だより／議会基本条例の3種）。docs §6-67
+    // 賛否は「賛否の公表」の14列。予算の行は「12：1」（反対は辻誠一）、議長の列は「－」。凡例に「－」の説明が無いので記号としては読まず、議長は選任第1号の「多可町議会議長 廣畑幸子」を根拠に blank で書いた（賛否の公表の p.2 にも「廣畑議長が裁決します」とある）
+    // 「会派」の語は、住民の意見を載せた資料（傍聴や懇談会の意見）にだけ出る。政党名は議員本人の「日本共産党の辻誠一」という名乗りだけで、会派として扱った記載は無い
+    id: "taka-chogikai-r8",
+    title: "令和8年度 多可町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "多可町議会",
+    url: null,
+    urls: [
+      "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+      "https://en3-jg.d1-law.com/taka/d1w_reiki/H424901010023/H424901010023_j.html",
+      "https://en3-jg.d1-law.com/taka/d1w_reiki/H420901010031/H420901010031_j.html",
+      "https://www.town.taka.lg.jp/files/topics/41936_ext_09_61.pdf",
+    ],
+    landingPage: "https://www.town.taka.lg.jp/takacho_gikai/gian/detail/id=41936",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "多可町議会（定数14・団体コード283657）",
+    license: TAKA_HYOGO_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "多可町議会",
+      teisu: 14,
+      teisuText: "多可町議会議員の定数を14人とする",
+      teisuUrl: "https://en3-jg.d1-law.com/taka/d1w_reiki/H420901010031/H420901010031_j.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "多可町議会 議員紹介（令和8年12月31日に確認）", "outsideRaw": "氏名のほかに住んでいる地区が載るので raw に入れない。2026-12-31 に全文を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "たか議会だより 第82号（令和8年3月定例会の号）", "outsideRaw": "小学生の写真や議員でない人の氏名があるので raw に入れない。全14ページが画像で、文字認識で全文を検索し「会派」「議員団」「代表質問」「無会派」0回（2026-12-31）"}, {"kind": "議会基本条例", "title": "多可町議会基本条例", "url": "https://en3-jg.d1-law.com/taka/d1w_reiki/H424901010023/H424901010023_j.html"}]},
+      votes: {"url": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf", "title": "第139回多可町議会定例会 賛否の公表", "basis": "member", "legend": {"○": "賛成", "×": "反対"}, "legendText": "○印は賛成、×印は反対、欠印は欠席、除印は除斥。", "ignoreChars": "―", "blank": [{"label": "廣畑幸子", "stance": "議長", "evidence": "多可町議会議長 廣畑幸子", "evidenceUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_09_61.pdf"}], "anchor": "令和８年度兵庫県多可郡多可町一般会計予算", "symbols": "○×○○○○○○○○○○○", "columns": [{"label": "門脇敎蔵"}, {"label": "辻誠一"}, {"label": "藤本一昭"}, {"label": "棚倉修規"}, {"label": "足立晃一"}, {"label": "大山由郎"}, {"label": "杉本真"}, {"label": "時永尚樹"}, {"label": "山本和樹"}, {"label": "こたになおみ"}, {"label": "日原茂樹"}, {"label": "足立吉継"}, {"label": "笹倉政芳"}], "tally": {"text": "12：1", "counts": {"賛成": 12, "反対": 1}}},
+      resolution: {"url": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf", "title": "第139回多可町議会定例会 賛否の公表", "billNo": "議案第3号", "billName": "令和８年度兵庫県多可郡多可町一般会計予算", "sessionLabel": "第139回多可町議会定例会", "decidedDate": "2026-03-26", "result": "原案可決"},
+    },
+  },
+  {
+    // 太子町議会（兵庫県揖保郡・団体コード 284645。大阪府の太子町とは別の団体）。会派の記載は見つからない（not-found・議員名簿／議会だより／議会基本条例の3種）。docs §6-67
+    // 条例定数は15、賛否一覧は14人（議席12番が無い）。議決日の会議録も「ただいまの出席議員は14名」「会議に欠席した議員 なし」。欠員の原文は見つからないので teisu は書かない
+    // 会議録に「公明党」「日本維新の会」の名乗りと、平成29年3月の「日本共産党議員団のこれまでの議会での論戦」という発言があるが、会派として扱った記載は無い
+    id: "taishi-chogikai-r8",
+    title: "令和8年度 太子町（兵庫県）議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "太子町議会",
+    url: null,
+    urls: [
+      "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
+      "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html",
+    ],
+    landingPage: "https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/taishityougikai/gikainonixtutei/1422934247070.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "太子町議会（定数15・団体コード284645）",
+    license: TAISHI_HYOGO_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "太子町議会",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "太子町議会 議員名簿（令和8年5月13日更新）", "outsideRaw": "年齢と自治会名つきの名簿なので raw に入れない。2026-12-31 に全文を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "太子町議会だより 第218号（令和8年4月27日発行）", "outsideRaw": "議員でない人の氏名があるので raw に入れない。2026-12-31 に全9ページの本文を検索し「会派」「議員団」「代表質問」「無会派」0回"}, {"kind": "議会基本条例", "title": "和のまちをつくる太子町議会基本条例", "url": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html"}]},
+      votes: {"url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf", "title": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧", "basis": "member", "legend": {"○": "賛成", "×": "反対", "－": "議長"}, "legendText": "議案賛成者は「○」、反対者は「×」とします。退席者は「退」、欠席者は「欠」とします。議長は「－」、議長に表決権はありません。", "anchor": "令和8年度兵庫県太子町一般会計予算", "symbols": "○○×○○○○○○○○○○－", "columns": [{"label": "吉田智子"}, {"label": "山本順久"}, {"label": "玉田晶久"}, {"label": "桑名幸夫"}, {"label": "松浦崇志"}, {"label": "出原賢治"}, {"label": "森田哲夫"}, {"label": "玉田正典"}, {"label": "中薮清志"}, {"label": "藤澤元之介"}, {"label": "清原良典"}, {"label": "中島貞次"}, {"label": "堀卓史"}, {"label": "首藤佳隆"}]},
+      resolution: {"url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf", "title": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧", "billNo": "議案第23号", "billName": "令和8年度兵庫県太子町一般会計予算", "sessionLabel": "令和８年第２回太子町議会定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
+    },
+  },
+  {
+    // 上郡町議会（兵庫県・団体コード 284815）。会派の記載は見つからない（not-found・議員一覧／議会だより／議会基本条例の3種）。議員一覧は議決後の版（第20期・令和8年7月22日現在）で、欄は「党派」。docs §6-67
+    // 予算の議案番号は審議の結果の表に無いので、議決当日の会議録（議案第２０号）で補う。会議録検索システムの URL は拡張子が無いので .html を付けて持つ（守口と同じ）
+    // 凡例は表の行の直後に続くためパーサが読めない。同じ注記のある議会だより第137号を legendOutsideRaw に書いた。会議録の「公明党の議員団」（平成16・18年）は政党の議員団で、会派として扱った記載は無い。凡例の原文は「〇印は賛成を、×印は反対を示し、「欠」は表決に参加しなかったことを示す。「－」は、議長のため表決に参加しなかったことを示す。」
+    id: "kamigori-chogikai-r8",
+    title: "令和8年度 上郡町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "上郡町議会",
+    url: null,
+    urls: [
+      "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf",
+      "http://www.kensakusystem.jp/kamigori/cgi-bin3/GetText3.exe?w7o8zwvr1rphhr5qpl/R080323A/2572/10/1//0/0",
+      "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html",
+      "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000011.html",
+    ],
+    landingPage: "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "上郡町議会（定数10・団体コード284815）",
+    license: "当サイトの内容の全部又は一部について、上郡町に無断で掲載内容の複製・転載・印刷・配布・放送・翻訳・貸与・販売などをおこなうことをかたく禁じます。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "上郡町議会",
+      teisu: 10,
+      teisuText: "定数 10人",
+      teisuUrl: "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000011.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "上郡町議会 第20期議会議員一覧（令和8年7月22日現在）", "outsideRaw": "議決後の版で、確認にだけ使ったので raw に入れない。2026-12-31 に全4ページの本文を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "上郡町議会だより 第137号（令和8年5月8日発行）", "outsideRaw": "議員でない委員の氏名があるので raw に入れない。2026-12-31 に全16ページの本文を検索し「会派」「議員団」「代表質問」「無会派」0回"}, {"kind": "議会基本条例", "title": "上郡町議会基本条例", "url": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html"}]},
+      votes: {"url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf", "title": "令和８年第１回議会（第522回、定例会）審議の結果", "basis": "member", "legend": {"○": "賛成", "×": "反対"}, "legendOutsideRaw": "上郡町議会だより第137号 物理p.12「〇印は賛成を、×印は反対を示し、」（賛否の表の下の注記）。記号の読みは ○：賛成、×：反対。同じ注記は審議の結果の PDF（raw）の表の下にもある（2026-12-31 目視）。議員でない委員の氏名があるので議会だよりは raw に入れない", "ignoreChars": "―", "blank": [{"label": "河井正人", "stance": "議長", "evidence": "議長（河井正人君）", "evidenceUrl": "http://www.kensakusystem.jp/kamigori/cgi-bin3/GetText3.exe?w7o8zwvr1rphhr5qpl/R080323A/2572/10/1//0/0"}], "anchor": "令和８年度上郡町一般会計予算の件", "symbols": "○○○○○○○○○", "columns": [{"label": "柳川貴洋"}, {"label": "井上としひろ"}, {"label": "米田浩樹"}, {"label": "佐野廣一"}, {"label": "澤田正治"}, {"label": "木村公男"}, {"label": "立花照弘"}, {"label": "田渕千洋"}, {"label": "井口まさのり"}]},
+      resolution: {"url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf", "title": "令和８年第１回議会（第522回、定例会）審議の結果", "alsoUrls": ["http://www.kensakusystem.jp/kamigori/cgi-bin3/GetText3.exe?w7o8zwvr1rphhr5qpl/R080323A/2572/10/1//0/0"], "billNo": "議案第２０号", "billName": "令和８年度上郡町一般会計予算の件", "sessionLabel": "令和８年第１回議会（第522回、定例会）", "decidedDate": "2026-03-23", "farOk": ["billNo"], "result": "可決"},
+    },
+  },
+  {
+    // 神河町議会（兵庫県・団体コード 284467）。会派の記載は見つからない（not-found・議員名簿／議会だより／議会基本条例の3種）。名簿は議決後の任期（令和8年5月1日から）の版。docs §6-67
+    // 予算の議員ごとの賛否表は見つからない（3/24 の会議録は「起立全員」、議会だより第88号は「全会一致」）。⚠ 第88号 p.11 の賛否表（反対1）は別の議案（神崎いこいの村条例の廃止）のもの。議決時は欠員1（会議録「欠員（１名）」）
+    id: "kamikawa-hyogo-chogikai-r8",
+    title: "令和8年度 神河町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "神河町議会",
+    url: null,
+    urls: [
+      "https://www.town.kamikawa.hyogo.jp/0000003901.html",
+      "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000026.html",
+      "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000012.html",
+    ],
+    landingPage: "https://www.town.kamikawa.hyogo.jp/0000003901.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "神河町議会（定数12・団体コード284467）",
+    license: "Copyright(C) Kamikawa Town. All Rights Reserved.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "神河町議会",
+      teisu: 12,
+      teisuText: "神河町議会議員の定数を12人とする",
+      teisuUrl: "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000012.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "神河町議会 議員名簿（令和8年5月1日からの任期の版）", "outsideRaw": "住所・電話・生年月日つきの名簿なので raw に入れない。2026-12-31 に全文を検索し「会派」0回（欄は「所属政党」）"}, {"kind": "議会だより", "title": "かみかわ議会だより 第88号（令和8年4月8日発行）", "outsideRaw": "議員でない人の氏名があるので raw に入れない。2026-12-31 に全24ページの本文を検索し「会派」「議員団」「代表質問」「無会派」0回"}, {"kind": "議会基本条例", "title": "神河町議会基本条例", "url": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000026.html"}]},
+      resolution: {"url": "https://www.town.kamikawa.hyogo.jp/0000003901.html", "title": "第128回定例会 第5日目（令和8年3月24日開催）", "table": "row", "billNo": "第23号議案", "billName": "令和8年度一般会計予算", "sessionLabel": "第128回定例会", "decidedDate": "2026-03-24", "decidedDateText": "令和8年3月24日開催", "farOk": ["decidedDate"], "result": "可決"},
+    },
+  },
+  {
+    // 播磨町議会（兵庫県・団体コード 283827）。名簿は、議決日（令和8年3月19日）を含む令和7年度の政務活動費の収支報告書一覧（会派・議員名・人数の合計13）。docs §6-67
+    // 会派の人数は表の「議員数」の欄（2・5・2・2・1・1）。無所属の2人は会派ではないので1人ずつ independent にした
+    // 条例定数は14。議決時の「欠員1」の原文は見つからないが、7月5日の補欠選挙で議員が1人増えた（発委の PDF・docs §6-67）。賛否は議会だより第272号に「全員賛成で可決した議案」とあるが、議員ごとの表が無いので載せない
+    id: "harima-chogikai-r8",
+    title: "令和8年度 播磨町議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "播磨町議会",
+    url: null,
+    urls: [
+      "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf",
+      "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf",
+    ],
+    landingPage: "https://www.town.harima.lg.jp/gikaijimukyoku/seimukatsudouhi.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "播磨町議会（定数14・団体コード283827）",
+    license: HARIMA_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "播磨町議会",
+      asOf: "2026-03-19",
+      asOfText: "令和７年４月～令和８年３月分",
+      totalText: {"text": "合計 13", "url": "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf"},
+      roster: {"url": "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf", "title": "政務活動費収支報告書一覧（令和７年４月～令和８年３月分）"},
+      factions: [{"name": "公明党", "members": ["大瀧金三", "木村晴恵"], "box": [55, 148, 190, 36], "declared": "2"}, {"name": "チーム新星", "members": ["大北良子", "奥田俊則", "神吉史久", "河野照代", "細田武男"], "box": [55, 194, 190, 107], "declared": "5"}, {"name": "政風会", "members": ["岡田千賀子", "藤原秀策"], "box": [55, 311, 190, 36], "declared": "2"}, {"name": "播磨町民の会", "members": ["板谷良祐", "宮宅良"], "box": [55, 357, 190, 36], "declared": "2"}, {"name": "無所属", "members": ["浅原俊也"], "box": [55, 403, 190, 14], "independent": true, "declared": "1"}, {"name": "無所属", "members": ["竹内基就"], "box": [55, 426, 190, 15], "independent": true, "declared": "1"}],
+      resolution: {"url": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf", "title": "令和8年3月播磨町議会定例会 議案の審議結果", "billNo": "議案第21号", "billName": "令和８年度播磨町一般会計予算", "sessionLabel": "令和８年３月播磨町議会定例会", "decidedDate": "2026-03-19", "result": "可決"},
+    },
+  },
+  // ---- 第254巡ここまで ----
   // ---- 福岡県の町の議会（第255巡・2026-12-31・docs §6-68） ----
   {
     // 篠栗町議会（福岡県糟屋郡・団体コード403423）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）
