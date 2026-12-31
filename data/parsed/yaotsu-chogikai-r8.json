@@ -1,0 +1,124 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yaotsu-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:48:29.215Z",
+  "fiscalYear": "R8",
+  "body": "八百津町議会",
+  "seats": 8,
+  "asOf": "2026-03-19",
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 8,
+      "isIndependent": true,
+      "members": [
+        "渡邊成章",
+        "安藤峰行",
+        "後藤香代里",
+        "赤塚孝博",
+        "加藤良治",
+        "林俊宏",
+        "アディエ三恵",
+        "後藤一夫"
+      ],
+      "locator": {
+        "file": "web_YaotsuGikai202.p7.pdf",
+        "page": 7
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "八百津町議会 議員名簿（2026年4月13日更新）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "やおつ議会だより No.202（2026年5月）"
+      },
+      {
+        "kind": "例規集",
+        "title": "八百津町例規集 議会の編の目次",
+        "url": "https://www1.g-reiki.net/yaotsu/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第22号",
+    "billName": "令和８年度八百津町一般会計予算",
+    "sessionLabel": "令和８年第２回八百津町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "kaigirokuR080319.p1,9.pdf",
+      "page": 9
+    }
+  },
+  "rosterTitle": "やおつ議会だより No.202 p.7 3月定例会 議案等の審議結果",
+  "resultTitle": "令和8年第2回八百津町議会定例会 会議録（第3日・3月19日）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "やおつ議会だより No.202 p.7 3月定例会 議案等の審議結果",
+    "sourceFile": "web_YaotsuGikai202.p7.pdf",
+    "columns": [
+      {
+        "label": "渡邊成章",
+        "faction": "無会派",
+        "member": "渡邊成章",
+        "stance": "賛成"
+      },
+      {
+        "label": "安藤峰行",
+        "faction": "無会派",
+        "member": "安藤峰行",
+        "stance": "賛成"
+      },
+      {
+        "label": "後藤香代里",
+        "faction": "無会派",
+        "member": "後藤香代里",
+        "stance": "賛成"
+      },
+      {
+        "label": "赤塚孝博",
+        "faction": "無会派",
+        "member": "赤塚孝博",
+        "stance": "賛成"
+      },
+      {
+        "label": "加藤良治",
+        "faction": "無会派",
+        "member": "加藤良治",
+        "stance": "賛成"
+      },
+      {
+        "label": "林俊宏",
+        "faction": "無会派",
+        "member": "林俊宏",
+        "stance": "賛成"
+      },
+      {
+        "label": "アディエ三恵",
+        "faction": "無会派",
+        "member": "アディエ三恵",
+        "stance": "欠席"
+      },
+      {
+        "label": "後藤一夫",
+        "faction": "無会派",
+        "member": "後藤一夫",
+        "stance": "議長"
+      }
+    ]
+  }
+}

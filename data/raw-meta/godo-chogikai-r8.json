@@ -1,0 +1,36 @@
+{
+  "sourceId": "godo-chogikai-r8",
+  "files": [
+    {
+      "filename": "r8_1.p85,91.pdf",
+      "sha256": "6eed0490a1b6651a5bb1fa0fce190b5d73a5fe68d2132c71e8ff9487dbc0409c",
+      "bytes": 189358,
+      "fetchedAt": "2026-12-31T11:47:17.239Z",
+      "fetchedFrom": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_1.pdf",
+      "excerpt": {
+        "pages": [
+          85,
+          91
+        ],
+        "originalPages": 99,
+        "originalSha256": "8fdbe51e033b7f6bc1db450464c43836f5659ef842b79e665a08efa9ceed2956",
+        "originalBytes": 1575906,
+        "reason": "p.96〜97 に固定資産評価審査委員会の委員と人権擁護委員の候補者の氏名がある。残した2ページは議長の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "e066ebb1d4465a8a90c696e6a5d8b5873c06bdf7a72a5b10f4d3958125692740",
+      "bytes": 14629,
+      "fetchedAt": "2026-12-31T11:47:17.863Z",
+      "fetchedFrom": "https://www1.g-reiki.net/godo/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "i327RG00000405.html",
+      "sha256": "a295a4139c9911552e719849bcbe6305b8617bfddf50df4fe411dcf65c343322",
+      "bytes": 8191,
+      "fetchedAt": "2026-12-31T11:47:18.259Z",
+      "fetchedFrom": "https://www1.g-reiki.net/godo/reiki_honbun/i327RG00000405.html"
+    }
+  ]
+}
