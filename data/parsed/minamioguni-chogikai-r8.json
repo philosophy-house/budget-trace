@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "minamioguni-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:42:16.447Z",
+  "fiscalYear": "R8",
+  "body": "南小国町議会",
+  "seats": 9,
+  "asOf": "2026-03-06",
+  "teisu": 9,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "南小国町議会議員名簿（令和5年5月9日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "南小国町議会だより 第140号（2026年5月）"
+      },
+      {
+        "kind": "例規集",
+        "title": "南小国町例規集 議会の編の目次（令和8年11月11日現在。例規集の画面で「議会」の編を選ぶと出る）",
+        "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC6D5"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第11号",
+    "billName": "令和８年度南小国町一般会計予算書",
+    "sessionLabel": "令和８年第１回南小国町議会定例会",
+    "decidedDate": "2026-03-06",
+    "decidedDateLabel": "令和8年3月6日",
+    "result": "原案可決",
+    "locator": {
+      "file": "令和8年第1回3月定例会.p209,357.pdf",
+      "page": 209
+    }
+  },
+  "rosterTitle": "令和8年第1回南小国町議会定例会 会議録（第4号・会議顛末）",
+  "resultTitle": "令和8年第1回南小国町議会定例会 会議録（第4号・会議顛末）"
+}

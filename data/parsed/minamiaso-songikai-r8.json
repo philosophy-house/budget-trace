@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "minamiaso-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:24:33.573Z",
+  "fiscalYear": "R8",
+  "body": "南阿蘇村議会",
+  "seats": 12,
+  "asOf": "2026-03-13",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "南阿蘇村議会議員名簿（2025年3月6日更新）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "南阿蘇村議会だより（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "南阿蘇村議会基本条例",
+        "url": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00001180.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第24号",
+    "billName": "令和８年度南阿蘇村一般会計予算",
+    "sessionLabel": "令和８年第１回（３月）議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "3_4471_10593_up_4xps54o1.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第1回（3月）南阿蘇村議会定例会 提出議案審査結果",
+  "resultTitle": "令和8年第1回（3月）南阿蘇村議会定例会 提出議案審査結果"
+}

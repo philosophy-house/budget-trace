@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "reihoku-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:24:37.308Z",
+  "fiscalYear": "R8",
+  "body": "苓北町議会",
+  "seats": 10,
+  "asOf": "2026-03-12",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "苓北町議会議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "苓北町議会だより 第137号"
+      },
+      {
+        "kind": "例規集",
+        "title": "苓北町例規集 第2編 議会の目次（令和8年9月10日現在）",
+        "url": "https://en3-jg.d1-law.com/reihoku/d1w_reiki/bunya_0020000.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第１６号",
+    "billName": "令和８年度苓北町一般会計予算",
+    "sessionLabel": "令和８年第２回苓北町議会定例会",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "3_676_3986_up_qtlvgdd3.p227,271.pdf",
+      "page": 271
+    }
+  },
+  "rosterTitle": "令和8年第2回苓北町議会定例会会議録（第4日目）",
+  "resultTitle": "令和8年第2回苓北町議会定例会会議録（第4日目）"
+}

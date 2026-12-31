@@ -1,0 +1,52 @@
+{
+  "sourceId": "mashiki-chogikai-r8",
+  "files": [
+    {
+      "filename": "3_7967_shiryou1_4sah7wxp.p108,122.pdf",
+      "sha256": "55fd486c674f227ab775fce553994d3adcf1462dde878f3aa295e88fa58a356a",
+      "bytes": 398973,
+      "fetchedAt": "2026-12-31T11:23:33.379Z",
+      "fetchedFrom": "https://www.town.mashiki.lg.jp/kiji0037967/3_7967_shiryou1_4sah7wxp.pdf",
+      "excerpt": {
+        "pages": [
+          108,
+          122
+        ],
+        "originalPages": 124,
+        "originalSha256": "52ecbffb60c73e0dd105e132593dc74e68cb548a62c1c19322443f4487c8fd27",
+        "originalBytes": 2491400,
+        "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残したページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "3_7937_shiryou1_itx3518n.p8.pdf",
+      "sha256": "aeff1c79c4ab2a6de5de6b27ed6496c39c2fee64f5938187ab2d9111193df7c8",
+      "bytes": 57441,
+      "fetchedAt": "2026-12-31T11:23:35.640Z",
+      "fetchedFrom": "https://www.town.mashiki.lg.jp/kiji0037937/3_7937_shiryou1_itx3518n.pdf",
+      "excerpt": {
+        "pages": [
+          8
+        ],
+        "originalPages": 12,
+        "originalSha256": "ba20ef6f79762531be4893798f56c8a9a5d33bce2af9cfcb5a97249cb71294b0",
+        "originalBytes": 3122855,
+        "reason": "ほかのページに写真と町民の話題がある。残した p.8 の氏名は議員だけで、写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "reiki_mokuji_02.html",
+      "sha256": "a3b463b714092fcae659f8f37b435af0b1b097f6e3bbda43b43e30a04aca67e8",
+      "bytes": 68745,
+      "fetchedAt": "2026-12-31T11:23:35.729Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC79F"
+    },
+    {
+      "filename": "reiki_H414901010017.html",
+      "sha256": "9b6512e8ed5402be62eeca025b10cfd069b5bf02fbcf2851020f9ee3d20ce134",
+      "bytes": 137198,
+      "fetchedAt": "2026-12-31T11:23:36.650Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC79F&houcd=H414901010017"
+    }
+  ]
+}
