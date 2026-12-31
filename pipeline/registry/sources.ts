@@ -93496,6 +93496,155 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第266巡ここまで ----
+  {
+    // 大江町議会（山形県・団体コード 063240）。会派の記載が見つからない議会（not-found）。会議録は「挙手全員」（議第32〜38号の一括採決）
+    // ⚠ 議員ごとの賛否は、議会だより第179号 p.11 の表に一般会計予算の行がある（賛成10・議長1）が未収録。表の氏名2人に見えない制御文字（U+0007）が入り、凡例「賛成-○」の書き方もパーサが読めない（docs §6-77）
+    // 議決: 議案番号と件名は会議録 物理 p.171 の議事日程、採決は p.174。ページが分かれるので farOk に billNo を入れた
+    id: "oe-chogikai-r8",
+    title: "令和8年度 大江町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "大江町議会",
+    url: null,
+    urls: [
+      "https://www.town.oe.yamagata.jp/files/original/202607081110041994bfed868.pdf",
+      "https://www.town.oe.yamagata.jp/government/chousei/council/115",
+    ],
+    landingPage: "https://www.town.oe.yamagata.jp/government/chousei/council/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "大江町議会（定数11・団体コード063240）",
+    license: "Copyright © 2021 大江町 All Rights Reserved.",
+    excerpts: [
+      {"url": "https://www.town.oe.yamagata.jp/files/original/202607081110041994bfed868.pdf", "pages": [171, 174], "originalSha256": "a6ab98e68b2b5900ab9b5e901233add68582995922cc199fb495834ab5dfcae4", "reason": "会議録は全177ページで、一般質問などに議員と職員のほかの人や事業者の話が出る（p.36 など）。残した2ページにある氏名は議長だけ（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "大江町議会",
+      teisu: 11,
+      teisuText: "条例定数：11人",
+      teisuUrl: "https://www.town.oe.yamagata.jp/government/chousei/council/115",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "大江町議会 議員名簿", "outsideRaw": "議員の住所の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回"}, {"kind": "議会だより", "title": "おおえまち議会だより 第179号（令和8年5月14日）", "outsideRaw": "町民の写真と氏名が載る号なので raw に入れない。2026-12-31 に全20ページの文字を検索して「会派」「議員団」「代表質問」0回"}, {"kind": "議会基本条例", "title": "大江町議会基本条例", "outsideRaw": "文字が画像の PDF なので語の照合ができない。2026-12-31 に全ページを文字認識して「会派」0回"}, {"kind": "会議録", "title": "令和8年第1回大江町議会定例会 会議録（第5号）の抜粋", "url": "https://www.town.oe.yamagata.jp/files/original/202607081110041994bfed868.pdf"}]},
+      resolution: {"url": "https://www.town.oe.yamagata.jp/files/original/202607081110041994bfed868.pdf", "title": "令和8年第1回大江町議会定例会 会議録（第5号）", "billNo": "議第３２号", "billName": "令和８年度大江町一般会計予算", "sessionLabel": "令和８年第１回大江町議会定例会", "decidedDate": "2026-03-12", "decidedDateText": "令和８年３月１２日", "farOk": ["decidedDate", "billNo"], "result": "可決", "resultBlock": {"heading": "令和８年度予算７件は、委員長報告のとおり可決されました"}},
+    },
+  },
+  {
+    // 三川町議会（山形県・団体コード 064262）。会派の記載が見つからない議会（not-found）。会議録 p.172 は「起立9名不起立0名」。議員ごとの表は「全会一致を除く」で、一般会計予算の行は無い
+    // 会議結果の PDF には、議会が任命に同意した教育委員会委員の氏名が1人ある（役職と氏名だけ。同意された公職の委員は載せてよい決まり）
+    id: "mikawa-chogikai-r8",
+    title: "令和8年度 三川町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "三川町議会",
+    url: null,
+    urls: [
+      "https://www.town.mikawa.yamagata.jp/gikai/kekka.files/giketsu0803.pdf",
+      "https://www.town.mikawa.yamagata.jp/reiki_int/reiki_honbun/c439RG00000614.html",
+      "https://www.town.mikawa.yamagata.jp/reiki_int/reiki_honbun/c439RG00000019.html",
+    ],
+    landingPage: "https://www.town.mikawa.yamagata.jp/gikai/kekka.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "三川町議会（定数10・団体コード064262）",
+    license: MIKAWA_YAMAGATA_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "三川町議会",
+      teisu: 10,
+      teisuText: "地方自治法（昭和22年法律第67号）第91条第1項の規定により、10名とする",
+      teisuUrl: "https://www.town.mikawa.yamagata.jp/reiki_int/reiki_honbun/c439RG00000019.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "三川町議会 議員名簿", "outsideRaw": "議員の住所と電話番号の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は政党）"}, {"kind": "議会だより", "title": "みかわ議会だより No.173（令和8年4月15日発行）", "outsideRaw": "町民の写真が載る紙面なので raw に入れない。2026-12-31 に全16ページの文字を検索して「会派」「議員団」「代表質問」0回"}, {"kind": "議会基本条例", "title": "三川町議会基本条例（平成23年条例第8号）", "url": "https://www.town.mikawa.yamagata.jp/reiki_int/reiki_honbun/c439RG00000614.html"}]},
+      resolution: {"url": "https://www.town.mikawa.yamagata.jp/gikai/kekka.files/giketsu0803.pdf", "title": "令和8年第2回議会定例会 会議結果", "billNo": "議第９号", "billName": "令和８年度三川町一般会計予算", "sessionLabel": "令和８年第２回議会定例会", "decidedDate": "2026-03-19", "result": "原案可決"},
+    },
+  },
+  {
+    // 遊佐町議会（山形県・団体コード 064611）。会派の記載が見つからない議会（not-found）。会議録は「起立全員」。議会だよりの賛否の表は「賛否が分かれた議案」だけで、一般会計予算の行は無い
+    // ⚠ 町の議決結果の PDF（第585回）は議第9号の議決日を「令和７年３月１３日」と書いている（年の誤り）。会議録の日付を使った
+    // 会期の回次（第585回）は会議録の抜粋に無いので、会議録の一覧ページを alsoUrls に入れた
+    id: "yuza-chogikai-r8",
+    title: "令和8年度 遊佐町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "遊佐町議会",
+    url: null,
+    urls: [
+      "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000004031_00/%EF%BC%98%EF%BC%8E%EF%BC%93%E9%81%8A%E4%BD%90%E7%94%BA%EF%BC%96%E5%8F%B7.pdf",
+      "https://www.town.yuza.yamagata.jp/archive/p20260312154033",
+      "https://www.town.yuza.yamagata.jp/reiki/reiki_honbun/c442RG00000746.html",
+      "https://www.town.yuza.yamagata.jp/reiki/reiki_honbun/c442RG00000515.html",
+    ],
+    landingPage: "https://www.town.yuza.yamagata.jp/archive/p20260312154033",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "遊佐町議会（定数12・団体コード064611）",
+    license: "当サイトに掲載されている情報（文章、写真、イラスト等）は著作権法により保護されています。無断で複製、転用することはできません。",
+    excerpts: [
+      {"url": "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000004031_00/%EF%BC%98%EF%BC%8E%EF%BC%93%E9%81%8A%E4%BD%90%E7%94%BA%EF%BC%96%E5%8F%B7.pdf", "pages": [1, 9, 10], "originalSha256": "883a5158582dd38be04013da8c4537ff3840e00d42975fdd7a3811e165f7a3df", "reason": "会議録の後半に固定資産評価審査委員会委員の選任の議案がある。残した3ページにある氏名は、議員と議会事務局長だけ（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "遊佐町議会",
+      teisu: 12,
+      teisuText: "遊佐町議会議員の定数は、12人とする",
+      teisuUrl: "https://www.town.yuza.yamagata.jp/reiki/reiki_honbun/c442RG00000515.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "遊佐町議会 議員名簿（令和6年3月25日）", "outsideRaw": "議員の住所と電話番号の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回"}, {"kind": "議会だより", "title": "ゆざ議会 172号（令和8年5月1日発行）", "outsideRaw": "町民の写真が載る紙面なので raw に入れない。2026-12-31 に全20ページの文字を検索して「会派」「議員団」「代表質問」0回"}, {"kind": "議会基本条例", "title": "遊佐町議会基本条例（平成25年条例第32号）", "url": "https://www.town.yuza.yamagata.jp/reiki/reiki_honbun/c442RG00000746.html"}]},
+      resolution: {"url": "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000004031_00/%EF%BC%98%EF%BC%8E%EF%BC%93%E9%81%8A%E4%BD%90%E7%94%BA%EF%BC%96%E5%8F%B7.pdf", "alsoUrls": ["https://www.town.yuza.yamagata.jp/archive/p20260312154033"], "title": "第585回遊佐町議会定例会 会議録（第6号）", "billNo": "議第９号", "billName": "令和８年度遊佐町一般会計予算", "sessionLabel": "第585回", "decidedDate": "2026-03-13", "decidedDateText": "令和８年３月１３日（金曜日）", "farOk": ["decidedDate"], "result": "原案のとおり可決", "resultBlock": {"heading": "本案は原案のとおり可決されました"}},
+    },
+  },
+  {
+    // 朝日町議会（山形県・団体コード 063231。富山県に同名の町がある）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）
+    // ⚠ 議員ごとの賛否は議会だより No.162 p.14 の表にある（全員賛成）が、同じ表に人権擁護委員の候補者の氏名があるので raw に入れず、未収録（docs §6-77）
+    // 定数: 議決の時点は12人（議会概要 p.7・令和6年5月1日現在）。定数条例はいま「10人」だが、令和8年3月16日の改正の附則で次の一般選挙から適用する
+    id: "asahi-yamagata-chogikai-r8",
+    title: "令和8年度 朝日町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "朝日町議会",
+    url: null,
+    urls: [
+      "https://www.town.asahi.yamagata.jp/portal/administration/asahimachigikai/shingikekka/reiwa7nendo/10606.html",
+      "https://www.town.asahi.yamagata.jp/material/files/group/12/R6_gikaigaiyou.pdf",
+      "https://www.town.asahi.yamagata.jp/section/d1w_reiki/bunya_0020000.html",
+      "https://www.town.asahi.yamagata.jp/section/d1w_reiki/H425901010022/H425901010022_j.html",
+    ],
+    landingPage: "https://www.town.asahi.yamagata.jp/portal/administration/asahimachigikai/index.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "朝日町議会（定数12・団体コード063231）",
+    license: "朝日町公式ホームページに掲載されている文書や写真、イラスト等の著作権は、原則として朝日町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。",
+    excerpts: [
+      {"url": "https://www.town.asahi.yamagata.jp/material/files/group/12/R6_gikaigaiyou.pdf", "pages": [7], "originalSha256": "9ce22644f5a5beb73bd8cd9a9267d06d435fa376eeaed91b0c281771bd4f8107", "reason": "定数のページだけを使う。残した1ページに氏名は無い（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "朝日町議会",
+      teisu: 12,
+      teisuText: "朝日町議会議員定数条例で定める定数 … １２人",
+      teisuUrl: "https://www.town.asahi.yamagata.jp/material/files/group/12/R6_gikaigaiyou.pdf",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "朝日町議会 議員紹介（令和7年5月8日現在）", "outsideRaw": "議員の住所と電話番号の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は所属政党）"}, {"kind": "議会だより", "title": "あさひまち議会だより No.162", "outsideRaw": "人権擁護委員の候補者の氏名（p.14）などが載る号なので raw に入れない。2026-12-31 に全24ページの文字を検索して「会派」「議員団」0回"}, {"kind": "例規集", "title": "朝日町例規集 第2類 議会・選挙・監査の目次", "url": "https://www.town.asahi.yamagata.jp/section/d1w_reiki/bunya_0020000.html", "reviewed": "議会の章の18件（定数・委員会条例・会議規則・政務活動費・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）"}, {"kind": "政務活動費", "title": "朝日町議会政務活動費の交付に関する条例（平成25年条例第22号）", "url": "https://www.town.asahi.yamagata.jp/section/d1w_reiki/H425901010022/H425901010022_j.html"}]},
+      resolution: {"url": "https://www.town.asahi.yamagata.jp/portal/administration/asahimachigikai/shingikekka/reiwa7nendo/10606.html", "title": "令和8年3月朝日町議会定例会審議結果", "billNo": "議第24号", "billName": "令和8年度朝日町一般会計予算", "sessionLabel": "令和8年3月朝日町議会定例会", "decidedDate": "2026-03-13", "result": "原案可決", "table": "row"},
+    },
+  },
+  {
+    // 高畠町議会（山形県・団体コード 063819）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。議員ごとの賛否は無い（会議録は「異議なし」の採決）
+    // 定数15・欠員1（議会のしくみのページ・2026年2月26日更新）。議決の日の出席は13人・欠席1人
+    // 会議録検索の URL の「100000」は文書の番号ではない（100000 と 806448 で同じ文書が開くことを 2026-12-31 に確認）
+    id: "takahata-chogikai-r8",
+    title: "令和8年度 高畠町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "高畠町議会",
+    url: null,
+    urls: [
+      "https://www.town.takahata.yamagata.dbsr.jp/index.php/100000?Template=document&Id=1543",
+      "https://www.town.takahata.yamagata.jp/reiki/bunya_0020000.html",
+      "https://www.town.takahata.yamagata.jp/reiki/H351901010011/H351901010011_j.html",
+    ],
+    landingPage: "https://www.town.takahata.yamagata.jp/site/gikai/",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "高畠町議会（定数15・団体コード063819）",
+    license: "高畠町ホームページに掲載しているすべてのコンテンツ（文章・画像・イラストなど）の各ファイルの著作権は高畠町ホームに帰属します。また、一部の画像などの著作権は、高畠町ホーム以外の原著作者が所有している場合があります。「無断転載を禁じます」等の注記があるものについては、それに従ってください。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことができます。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "高畠町議会",
+      teisu: 15,
+      teisuText: "15人とする",
+      teisuUrl: "https://www.town.takahata.yamagata.jp/reiki/H351901010011/H351901010011_j.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "高畠町議会 議員名簿", "outsideRaw": "議員の住所と電話番号の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（区分は政党別）"}, {"kind": "議会だより", "title": "高畠町議会だより No.171（令和8年4月20日号）", "outsideRaw": "町民の写真が載る紙面なので raw に入れない。2026-12-31 に全9ページの文字を検索して「会派」「議員団」0回"}, {"kind": "例規集", "title": "高畠町例規集 議会の編の目次", "url": "https://www.town.takahata.yamagata.jp/reiki/bunya_0020000.html", "reviewed": "議会の編の17件（定数・委員会条例・会議規則・傍聴規則・政治倫理条例など）の本文をすべて開いて「会派」0回（2026-12-31）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-31 に例規集の全945件の題名を検索し「政務活動費」「政務調査費」「会派」0件"}]},
+      resolution: {"url": "https://www.town.takahata.yamagata.dbsr.jp/index.php/100000?Template=document&Id=1543", "title": "第565回高畠町議会定例会 会議録（第3号）", "billNo": "議第12号", "billName": "令和8年度高畠町一般会計予算", "sessionLabel": "令和8年第565回定例会", "decidedDate": "2026-03-23", "decidedDateText": "令和8年3月23日", "farOk": ["decidedDate"], "result": "可決", "resultBlock": {"heading": "予算特別委員会付託に係る議案は、ただいまの委員長報告のとおり、それぞれ可決と決定いたしました"}},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
