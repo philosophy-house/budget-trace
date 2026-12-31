@@ -4215,7 +4215,7 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
 
 | 町 | 会派 | 見送った理由 |
 |---|---|---|
-| 三芳（113247） | ある | 所属の全員分が載る資料に、議員でない人の氏名がある。議決日と結果の資料も見つからない |
+| 三芳（113247） | ある | 所属の全員分と議決の結果が載る資料に、議員でない人の氏名がある |
 | 毛呂山（113263） | ある | 所属が載るのは住所・電話つきの議員紹介だけ。議決時の所属も未確認 |
 | 滑川（113417） | 見つからない | 条例が会派への交付を認めている |
 | 嵐山（113425） | ある | 所属が載るだよりに、高校生の顔写真がある |
@@ -4225,18 +4225,18 @@ budget 階層で議会の構成が未収録で、まだ調べていなかった�
 | ときがわ（113492） | ある | 所属が載るのは議決より後の名簿だけ |
 | 横瀬（113611） | 見つからない | 議決日と結果が載るのは、議員でない人の氏名がある会議録だけ |
 
-- **三芳町**: 議会だより200号 `https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf` 物理 p.11 の賛否表（目視）に、三芳みらい4（議長を含む）・日本共産党3・公明党3・輝2・会派の欄が空の3人が載る。同じページに公平委員・農業委員・教育長の氏名がある。一般質問の一覧 `https://www.town.saitama-miyoshi.lg.jp/gikai/rokuga_R8-2.html` は会派つきだが13人だけで、議長など2人が出ない。会議録検索が開いたら議決日を確かめる。会派の規程は `https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000033.html`、定数15は同 e348RG00000578
+- **三芳町**: 議会だより200号 `https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf` 物理 p.11 の賛否表（目視）に、三芳みらい4（議長を含む）・日本共産党3・公明党3・輝2・会派の欄が空の3人が載る。同じページに公平委員・農業委員・教育長の氏名がある。一般質問の一覧 `https://www.town.saitama-miyoshi.lg.jp/gikai/rokuga_R8-2.html` は会派つきだが13人だけで、議長など2人が出ない。議決日は同じページの「令和8年3月23日　議案審議等」で分かり（議案第21号）、結果の「原案可決」は議会だよりの同じ p.11 にある。会派の規程は `https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000033.html`、定数15は同 e348RG00000578
 - **毛呂山町**: `https://www.town.moroyama.saitama.jp/gyoseisite/choseijoho/moroyamamachigikai/6/4848.html` の会派の欄に自民・改、立憲民主党、日本共産党、公明党、社会民主党、志政会、瑶沙、無所属会派 絆、創政会がある。だより132号 物理 p.15 の賛否表に会派の欄は無く、同じページに人権擁護委員の氏名がある
 - **滑川町**: 政務活動費の条例 `https://en3-jg.d1-law.com/namegawa/d1w_reiki/H413901010020/H413901010020_j.html` 第3条「政務活動費は、滑川町議会の会派（所属議員が一人の場合を含む。）及び議員の職にある者に対し交付する。」。議会だより161・163号、3月の会議録 `https://www.town.namegawa.saitama.jp/material/files/group/12/R0803Teireikai.pdf`、議員名簿、議会基本条例に町の会派の記載は0件。政務活動費の公開ページは見つからない
 - **嵐山町**: 議会だより202号 `https://www.town.ranzan.saitama.jp/cmsfiles/contents/0000007/7894/gikaidayori202.pdf` 物理 p.11 の政務活動費の表に、月ごとの所属がある。議決時は政友会7・日本共産党2・会派に入らない議員3（現員12・定数13）と読める【解釈】。**物理 p.12 に高校生の議会の顔写真があり、これまでの扱いにそろえて raw に入れなかった（ユーザーの判断が要る）**。議員名簿 `https://www.town.ranzan.saitama.jp/0000004715.html` は同じ会派が載るが、住所の欄に大字がある。政務活動費の収支報告書 `/0000007879.html` に所属議員の一覧は無い
 - **小川町**: 令和7年度の政務活動費収支報告書 `https://www.town.ogawa.saitama.jp/gyosei/sosiki/18/1/7/1_2/6993.html` に、一三七七会・一水会・公明党・水明会・創生会・日本共産党の6会派と議員2人の個人の報告書がある。PDF は画像で、会派の所属として書かれているのは代表者名だけ（目視。水明会と創生会の領収書の宛名に別の議員の名前が1人ずつあるが、所属の記載ではない）。領収書に取引先の個人名・口座があるので raw に入れない。議員名簿・議会構成・議会だより119号・審議結果に「会派」は0件。条例 `https://www1.g-reiki.net/town.ogawa/reiki_honbun/e354RG00000865.html` 第3条は「会派（所属議員が1人の場合を含む。）及び議員の職にある者とする」。議決と議員ごとの賛否は `https://www.town.ogawa.saitama.jp/material/files/group/18/shinngikekka200803.pdf`（議案14・令和8年3月19日議決分・可決）にそろっているので、所属が分かれば載せられる
-- **川島町**: 会派が見つからない議会として載せる資料は、議決日のほかそろう見込み。審議結果 `https://www.town.kawajima.saitama.jp/secure/1956/R8.02sinngikekka.pdf`（第２回定例会・議案第１４号・賛成多数・原案可決）に議決日が無い。議会だより153号 `https://www.town.kawajima.saitama.jp/secure/2573/gikaidayori153.pdf` 物理 p.16 は「４日～１８日　３月定例会」だけ。同号 p.11 に町民の氏名がある。議会基本条例は例規集の議会の編 `https://www.town.kawajima.saitama.jp/reiki_int/reiki_taikei/r_taikei_02.html`（21件）に無く、政務活動費の条例（e357RG00000026）は議員個人への交付
+- **川島町**: 会派が見つからない議会として載せる資料は、議決日のほかはそろう見込み。審議結果 `https://www.town.kawajima.saitama.jp/secure/1956/R8.02sinngikekka.pdf`（第２回定例会・議案第１４号・賛成多数・原案可決）に議決日が無い。議会だより153号 `https://www.town.kawajima.saitama.jp/secure/2573/gikaidayori153.pdf` 物理 p.16 は「４日～１８日　３月定例会」だけ。同号 p.11 に町民の氏名がある。議会基本条例は例規集の議会の編 `https://www.town.kawajima.saitama.jp/reiki_int/reiki_taikei/r_taikei_02.html`（21件）に無く、政務活動費の条例（e357RG00000026）は議員個人への交付
 - **吉見町**: 議員名簿 `https://www.town.yoshimi.saitama.jp/room_gikai/2991.html`（2025-05-19 更新）に会派の欄があり、公明党2人・ほか12人は「なし」。審議結果 `https://www.town.yoshimi.saitama.jp/material/files/group/14/shingikekka0803.pdf`（議案第15号・原案可決）に議決日が無い。議会だより12号は p.1・p.16 に住民などの氏名があり、議員の表示は党名だけ
 - **ときがわ町**: 名簿 `https://www.town.tokigawa.lg.jp/div/203010/pdf/giinmeibo/R81001giinmeibo.pdf`（令和8年10月1日現在）に「会派：ときがわ町議会に届出された会派」とあり、政策研究会4人。議決に近い議会構成 `https://www.town.tokigawa.lg.jp/div/203010/pdf/gikai/R8227gikaikousei.pdf`（令和8年2月27日現在）は委員会だけで会派の記載が無い。議決時に政策研究会があったかは未確認
 - **横瀬町**: 議案第18号・3月10日・原案可決は会議録 `https://www.town.yokoze.saitama.jp/wp-content/uploads/2026/06/８．３横瀬町表紙本文.pdf` にあるが、議員と職員のほかの人の姓名が出る。議会だより No.150 `https://www.town.yokoze.saitama.jp/wp-content/uploads/2026/04/No.150.pdf` は p.1 に児童5人の顔写真があり、議案番号と議決日の印字も無い。3月の会期日程は公開ページに残っていない
 
 **未確認のこと**:
-- 会議録検索 `ssp.kaigiroku.net` は 2026年12月29日〜2027年1月4日 8:00 の保守で停止中。三芳・毛呂山・小川・川島・吉見・鳩山の会議録は見ていない。**開いたら川島から調べ直す**（議決日が氏名の無いページにあれば載せられる見込み）
+- 会議録検索 `ssp.kaigiroku.net` は 2026年12月29日〜2027年1月4日 8:00 の保守で停止中。三芳・毛呂山・小川・川島・吉見・鳩山の会議録は見ていない。**開いたら川島から調べ直す**（議決日が氏名の無いページにあれば載せられる見込み。その前に、議会だより153号 p.15〜16 の「川島町議会議員クラブ」が議員全体の会か会派かを確かめる）
 - 横瀬の例規集は、目次71枚のうち20枚（第8編第1章第3節から第13編）が `www1.g-reiki.net` の 429 で開けず、そこで止めた。見た51枚に政務活動費の条例と議会基本条例は無い。議会の編12件の本文も見ていない
 
 **魚拓**: この巡では登録していない（親のセッションが行う）。

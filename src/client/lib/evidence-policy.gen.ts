@@ -70053,25 +70053,25 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/hatoyama-chogikai-r8/1796803286_doc_63_0.pdf": {
     "mode": "origin",
-    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/shingikekka.html",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
     "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
     "target": "page"
   },
   "/sources/hatoyama-chogikai-r8/1777361747_doc_63_0.pdf": {
     "mode": "origin",
-    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/shingikekka.html",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
     "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
     "target": "page"
   },
   "/sources/hatoyama-chogikai-r8/H504901010007_j.html": {
     "mode": "origin",
-    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/shingikekka.html",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
     "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
     "target": "page"
   },
   "/sources/hatoyama-chogikai-r8/page003712.html": {
     "mode": "origin",
-    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/shingikekka.html",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
     "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
     "target": "page"
   }

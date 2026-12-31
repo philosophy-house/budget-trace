@@ -8767,7 +8767,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       ],
       "resolution": {
         "billNo": "17",
-        "billName": "令和 8 年度鳩山町一般会計予算の議定について",
+        "billName": "令和8年度鳩山町一般会計予算の議定について",
         "sessionLabel": "令和8年第１回定例会",
         "decidedDate": "2026-03-13",
         "decidedDateLabel": "令和8年3月13日",
