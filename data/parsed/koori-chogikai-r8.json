@@ -1,0 +1,147 @@
+{
+  "docType": "council-composition",
+  "sourceId": "koori-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:40:54.968Z",
+  "fiscalYear": "R8",
+  "body": "桑折町議会",
+  "seats": 12,
+  "asOf": "2026-03-17",
+  "teisu": 12,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 12,
+      "isIndependent": true,
+      "members": [
+        "川村滋道",
+        "齋藤松夫",
+        "半沢正保",
+        "羽根田ひとみ",
+        "石幡政子",
+        "岡本貴士",
+        "鈴木隆志",
+        "佐藤武朗",
+        "斉藤謙",
+        "半澤高",
+        "川名靜子",
+        "原賢志"
+      ],
+      "locator": {
+        "file": "100000",
+        "row": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "桑折町議会の構成（議員紹介）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "桑折町議会だより VOL.144 春号（令和8年5月8日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "桑折町議会基本条例",
+        "url": "https://en3-jg.d1-law.com/koori/d1w_reiki/H423901010019/H423901010019_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第18号",
+    "billName": "令和8年度桑折町一般会計予算",
+    "sessionLabel": "令和8年第2回（3月）定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "5431.html"
+    }
+  },
+  "rosterTitle": "令和8年第2回（3月）定例会 賛否が分かれた議案の審議結果表",
+  "resultTitle": "令和8年第2回（3月）定例会審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年第2回（3月）定例会 賛否が分かれた議案の審議結果表",
+    "sourceFile": "6184.pdf",
+    "columns": [
+      {
+        "label": "川村滋道",
+        "faction": "無会派",
+        "member": "川村滋道",
+        "stance": "反対"
+      },
+      {
+        "label": "齋藤松夫",
+        "faction": "無会派",
+        "member": "齋藤松夫",
+        "stance": "反対"
+      },
+      {
+        "label": "半沢正保",
+        "faction": "無会派",
+        "member": "半沢正保",
+        "stance": "賛成"
+      },
+      {
+        "label": "羽根田ひとみ",
+        "faction": "無会派",
+        "member": "羽根田ひとみ",
+        "stance": "賛成"
+      },
+      {
+        "label": "石幡政子",
+        "faction": "無会派",
+        "member": "石幡政子",
+        "stance": "賛成"
+      },
+      {
+        "label": "岡本貴士",
+        "faction": "無会派",
+        "member": "岡本貴士",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木隆志",
+        "faction": "無会派",
+        "member": "鈴木隆志",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤武朗",
+        "faction": "無会派",
+        "member": "佐藤武朗",
+        "stance": "賛成"
+      },
+      {
+        "label": "斉藤謙",
+        "faction": "無会派",
+        "member": "斉藤謙",
+        "stance": "反対"
+      },
+      {
+        "label": "半澤高",
+        "faction": "無会派",
+        "member": "半澤高",
+        "stance": "賛成"
+      },
+      {
+        "label": "川名靜子",
+        "faction": "無会派",
+        "member": "川名靜子",
+        "stance": "賛成"
+      },
+      {
+        "label": "原賢志",
+        "faction": "無会派",
+        "member": "原賢志",
+        "stance": "議長"
+      }
+    ]
+  }
+}

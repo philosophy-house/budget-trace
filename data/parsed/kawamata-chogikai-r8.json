@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kawamata-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:43:29.676Z",
+  "fiscalYear": "R8",
+  "body": "川俣町議会",
+  "seats": 12,
+  "asOf": "2026-03-19",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "川俣町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "かわまた議会だより No.197（令和8年5月1日発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "川俣町例規集 第2編 議会の目次",
+        "url": "https://www1.g-reiki.net/kawamata/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "第27号",
+    "billName": "令和８年度川俣町一般会計予算",
+    "sessionLabel": "令和8年第2回定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決（全会一致）",
+    "locator": {
+      "file": "24711.p6.pdf",
+      "page": 6
+    }
+  },
+  "rosterTitle": "かわまた議会だより No.197 p.6 議案の審議結果",
+  "resultTitle": "かわまた議会だより No.197 p.6 議案の審議結果"
+}

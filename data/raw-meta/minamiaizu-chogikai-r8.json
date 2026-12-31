@@ -1,0 +1,53 @@
+{
+  "sourceId": "minamiaizu-chogikai-r8",
+  "files": [
+    {
+      "filename": "2026_01_teireikai.p214,225,277.pdf",
+      "sha256": "8c5834a2509a7ac5d188340ea14e2d48768979b91889318b2e6d20b2a1801c07",
+      "bytes": 275749,
+      "fetchedAt": "2026-12-31T11:43:13.872Z",
+      "fetchedFrom": "https://www.town.minamiaizu.lg.jp/material/files/group/12/2026_01_teireikai.pdf",
+      "excerpt": {
+        "pages": [
+          214,
+          225,
+          277
+        ],
+        "originalPages": 296,
+        "originalSha256": "0e4743ef9e9c95e3878bc7c3efee2b15f64942b671e93eafc8c055bc229b72a7",
+        "originalBytes": 3030738,
+        "reason": "全体版には、人権擁護委員の候補者の氏名（p.28）と、町民などの写る写真の資料（p.289〜296）がある。残すのは、第4日の議事日程の p.214、当初予算を議題にした p.225、採決の p.277 だけ。人は議員と職名つきの町長・職員だけで、目で確かめた"
+      }
+    },
+    {
+      "filename": "20260826.p2.pdf",
+      "sha256": "43f1244158b202036ef13f6bec47dcee2d674e204512f5798eb7635aa92f56b5",
+      "bytes": 900363,
+      "fetchedAt": "2026-12-31T11:43:15.599Z",
+      "fetchedFrom": "https://www.town.minamiaizu.lg.jp/material/files/group/12/20260826.pdf",
+      "excerpt": {
+        "pages": [
+          2
+        ],
+        "originalPages": 24,
+        "originalSha256": "fbb1eb86e6e71f7f38a18d3c93681aa790410f12bb71d6169fa6965912cf655e",
+        "originalBytes": 2593015,
+        "reason": "全体版には、議員でない人（研修の講師）の氏名がある（p.23）。残すのは、議員定数の条例改正の記事がある p.2 だけ。議員でない人の氏名や写真が無いことを目で確かめた"
+      }
+    },
+    {
+      "filename": "776.html",
+      "sha256": "03d027846ae7a6f70466050f15ee7f7b90afe7eda03f82cb1a7a7760f512f86f",
+      "bytes": 60096,
+      "fetchedAt": "2026-12-31T11:43:16.000Z",
+      "fetchedFrom": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/4/776.html"
+    },
+    {
+      "filename": "r298RG00000850.html",
+      "sha256": "36512a76147c9ded32c6f9fd93311db6a5b479605b3929c7630c4a4dfc99c0d8",
+      "bytes": 50982,
+      "fetchedAt": "2026-12-31T11:43:16.439Z",
+      "fetchedFrom": "https://www1.g-reiki.net/minamiaizu/reiki_honbun/r298RG00000850.html"
+    }
+  ]
+}

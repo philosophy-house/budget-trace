@@ -70998,5 +70998,167 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.saitama-miyoshi.lg.jp/",
     "license": "「三芳町ホームページ」のコンテンツの著作権は、三芳町または情報提供者に帰属しています。「三芳町ホームページ」の記事や写真等のコンテンツまたはデータ等については、著作権法上認められた私的利用の範囲を除き、無断転載、無断コピー等をすることはできません。",
     "target": "page"
+  },
+  "/sources/koori-chogikai-r8/6184.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/koori-chogikai-r8/5431.html": {
+    "mode": "origin",
+    "href": "https://www.town.koori.fukushima.jp/site/gikai/5431.html",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/koori-chogikai-r8/5895.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.koori.fukushima.jp/uploaded/attachment/5895.pdf",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/koori-chogikai-r8/100000": {
+    "mode": "origin",
+    "href": "https://www.town.koori.fukushima.dbsr.jp/index.php/100000?Template=document&Id=916",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/koori-chogikai-r8/H423901010019_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/koori/d1w_reiki/H423901010019/H423901010019_j.html",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/koori-chogikai-r8/H413901010024_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/koori/d1w_reiki/H413901010024/H413901010024_j.html",
+    "license": "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/aizubange-chogikai-r8/10452.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.aizubange.fukushima.jp/uploaded/attachment/10452.pdf",
+    "license": "会津坂下町ホームページ上の写真、文章、写真、イラストは全て、会津坂下町に著作権があり、許可なく複製・公開すること禁じます。ただし、個人・組織内で閲覧する場合にはハードコピーが可能です。",
+    "target": "file"
+  },
+  "/sources/aizubange-chogikai-r8/c547RG00000017.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000017.html",
+    "license": "会津坂下町ホームページ上の写真、文章、写真、イラストは全て、会津坂下町に著作権があり、許可なく複製・公開すること禁じます。ただし、個人・組織内で閲覧する場合にはハードコピーが可能です。",
+    "target": "page"
+  },
+  "/sources/aizubange-chogikai-r8/c547RG00000018.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000018.html",
+    "license": "会津坂下町ホームページ上の写真、文章、写真、イラストは全て、会津坂下町に著作権があり、許可なく複製・公開すること禁じます。ただし、個人・組織内で閲覧する場合にはハードコピーが可能です。",
+    "target": "page"
+  },
+  "/sources/shimogo-chogikai-r8/3801.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3801.pdf",
+    "license": "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    "target": "file"
+  },
+  "/sources/shimogo-chogikai-r8/3750.p2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3750.pdf",
+    "license": "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    "target": "file"
+  },
+  "/sources/shimogo-chogikai-r8/H503901010014_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.shimogo.fukushima.jp/section/reiki/H503901010014/H503901010014_j.html",
+    "license": "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    "target": "page"
+  },
+  "/sources/tadami-chogikai-r8/6947ba427dac5ee67fb88a6f3bb6a312.p4,18.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tadami.lg.jp/parliament/2026/07/13/6947ba427dac5ee67fb88a6f3bb6a312.pdf",
+    "license": "只見町のホームページに掲載されている、文章・写真画像・イラスト等のコンテンツの著作権は、すべて只見町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ホームページのコンテンツを改変することもできません。",
+    "target": "file"
+  },
+  "/sources/tadami-chogikai-r8/183.p8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tadami.lg.jp/parliament/2026/04/13/183.pdf",
+    "license": "只見町のホームページに掲載されている、文章・写真画像・イラスト等のコンテンツの著作権は、すべて只見町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ホームページのコンテンツを改変することもできません。",
+    "target": "file"
+  },
+  "/sources/tadami-chogikai-r8/kihonjourei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tadami.lg.jp/parliament/File/2014/02/28/kihonjourei.pdf",
+    "license": "只見町のホームページに掲載されている、文章・写真画像・イラスト等のコンテンツの著作権は、すべて只見町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ホームページのコンテンツを改変することもできません。",
+    "target": "file"
+  },
+  "/sources/tadami-chogikai-r8/e0003ec109222994595da90f86e74419.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tadami.lg.jp/parliament/2026/07/13/e0003ec109222994595da90f86e74419.pdf",
+    "license": "只見町のホームページに掲載されている、文章・写真画像・イラスト等のコンテンツの著作権は、すべて只見町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ホームページのコンテンツを改変することもできません。",
+    "target": "file"
+  },
+  "/sources/minamiaizu-chogikai-r8/2026_01_teireikai.p214,225,277.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/2/3919.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-chogikai-r8/20260826.p2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/2/3919.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-chogikai-r8/776.html": {
+    "mode": "origin",
+    "href": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/2/3919.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaizu-chogikai-r8/r298RG00000850.html": {
+    "mode": "origin",
+    "href": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/2/3919.html",
+    "license": "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/kitashiobara-songikai-r8/8645.html": {
+    "mode": "origin",
+    "href": "https://www.vill.kitashiobara.fukushima.jp/site/gikai/8645.html",
+    "license": "本ホームページに掲載されているデジタルコンテンツの著作権は北塩原村に帰属します。また、一部のデジタルコンテンツについては、その作者・撮影者が所有しているものを、北塩原村が許可を得て使用しています。したがって、本ホームページに掲載されている文書や画像等の各ファイルおよび内容の無断使用および転載はご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kitashiobara-songikai-r8/H424901010026_j.html": {
+    "mode": "origin",
+    "href": "https://www.vill.kitashiobara.fukushima.jp/site/gikai/8645.html",
+    "license": "本ホームページに掲載されているデジタルコンテンツの著作権は北塩原村に帰属します。また、一部のデジタルコンテンツについては、その作者・撮影者が所有しているものを、北塩原村が許可を得て使用しています。したがって、本ホームページに掲載されている文書や画像等の各ファイルおよび内容の無断使用および転載はご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kitashiobara-songikai-r8/bunya_00200000010000.html": {
+    "mode": "origin",
+    "href": "https://www.vill.kitashiobara.fukushima.jp/site/gikai/8645.html",
+    "license": "本ホームページに掲載されているデジタルコンテンツの著作権は北塩原村に帰属します。また、一部のデジタルコンテンツについては、その作者・撮影者が所有しているものを、北塩原村が許可を得て使用しています。したがって、本ホームページに掲載されている文書や画像等の各ファイルおよび内容の無断使用および転載はご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kawamata-chogikai-r8/24711.p6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/site/gikai/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
+  },
+  "/sources/kawamata-chogikai-r8/GetText3.exe": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/site/gikai/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
+  },
+  "/sources/kawamata-chogikai-r8/c519RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/site/gikai/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
+  },
+  "/sources/kawamata-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.kawamata.lg.jp/site/gikai/",
+    "license": "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    "target": "page"
   }
 };
