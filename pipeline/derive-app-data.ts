@@ -1037,7 +1037,7 @@ function buildCouncilVotes(
     if (!code) throw new Error(`${s.id}: scope に「団体コードNNNNNN」がありません（議会の構成の配信先が決まらない）`);
     return { srcId: s.id, muniCode: code };
   });
-  const jpDate = (iso: string) => iso.replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_m, y, mo, d) => `${y}年${Number(mo)}月${Number(d)}日`);
+  const jpDate = (iso: string) => iso.replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_m, y, mo, d) => `${y}年${Number(mo)}月${Number(d)}日`).replace(/^(\d{4})-(\d{2})$/, (_m, y, mo) => `${y}年${Number(mo)}月`);
   const muniCouncils: Record<string, unknown[]> = {};
   for (const { srcId, muniCode } of COUNCIL_SOURCES) {
     const v = validationResultSchema.parse(readJson(validationPath(srcId)));

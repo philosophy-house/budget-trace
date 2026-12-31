@@ -14751,6 +14751,48 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "124036": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "九十九里町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第2号",
+        "billName": "令和８年度九十九里町一般会計予算",
+        "sessionLabel": "令和８年第１回九十九里町議会定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 九十九里町議会の構成（会派なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "none",
+        "asOfLabel": "2025年4月1日",
+        "allIndependent": false,
+        "source": {
+          "title": "令和7年度 九十九里町議会の概要 p.6 党派別議員数の表（令和7年4月1日現在）",
+          "localUrl": "/sources/kujukuri-chogikai-r8/R7gikainogaiyou.p6.pdf",
+          "originUrl": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000004/4475/R7gikainogaiyou.pdf",
+          "archiveUrl": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000004/4475/R7gikainogaiyou.pdf"
+        }
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回九十九里町議会定例会 審議結果",
+        "localUrl": "/sources/kujukuri-chogikai-r8/R8.3Tkekka.pdf",
+        "originUrl": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf",
+        "archiveUrl": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "124095": [
     {
       "fy": "R8",
@@ -101864,37 +101906,18 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "decidedDateLabel": "令和8年3月17日",
         "result": "可決"
       },
-      "sourceTitle": "令和8年度 石川町議会の構成（会派の記載なし）と当初予算の議決",
+      "sourceTitle": "令和8年度 石川町議会の構成（会派なし）と当初予算の議決",
       "membersKnown": false,
       "noFactions": {
-        "status": "not-found",
-        "checked": [
-          {
-            "kind": "議員名簿",
-            "title": "石川町議会 議員名簿（議席番号順・任期 令和5年9月15日〜令和9年9月14日）",
-            "source": {
-              "title": "石川町議会 議員名簿（議席番号順・任期 令和5年9月15日〜令和9年9月14日）",
-              "localUrl": "/sources/ishikawa-fukushima-chogikai-r8/meibo.html",
-              "originUrl": "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html",
-              "archiveUrl": "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html"
-            }
-          },
-          {
-            "kind": "議会だより",
-            "title": "石川町議会だより No.230（令和8年5月1日発行）",
-            "source": null
-          },
-          {
-            "kind": "議会基本条例",
-            "title": "石川町議会基本条例",
-            "source": {
-              "title": "石川町議会基本条例",
-              "localUrl": "/sources/ishikawa-fukushima-chogikai-r8/a000RG00000919.html",
-              "originUrl": "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html",
-              "archiveUrl": "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html"
-            }
-          }
-        ]
+        "status": "none",
+        "asOfLabel": "2025年4月",
+        "allIndependent": false,
+        "source": {
+          "title": "石川町議会 議会の概要【令和7年4月】p.5 党派別議員数の注記",
+          "localUrl": "/sources/ishikawa-fukushima-chogikai-r8/3875848969f654289768c368495a49ea.p5.pdf",
+          "originUrl": "https://www.town.ishikawa.fukushima.jp/admin/files/3875848969f654289768c368495a49ea.pdf",
+          "archiveUrl": "https://www.town.ishikawa.fukushima.jp/admin/files/3875848969f654289768c368495a49ea.pdf"
+        }
       },
       "roster": null,
       "result": {

@@ -1,0 +1,28 @@
+{
+  "sourceId": "kujukuri-chogikai-r8",
+  "files": [
+    {
+      "filename": "R7gikainogaiyou.p6.pdf",
+      "sha256": "602298a0c63edd269f16761631f5d76711548c1e67aeff931c728145e3bdf9ee",
+      "bytes": 197283,
+      "fetchedAt": "2026-12-31T12:42:07.316Z",
+      "fetchedFrom": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000004/4475/R7gikainogaiyou.pdf",
+      "excerpt": {
+        "pages": [
+          6
+        ],
+        "originalPages": 10,
+        "originalSha256": "3429a2fe13a704d100ff1a4ff498b0717212d3ae9f8e874c19eb45e62dcc910d",
+        "originalBytes": 339547,
+        "reason": "別のページに議員の地区名つきの名簿がある。必要なのは、定数と「会派　なし」の表がある p.6 だけで、残したページに氏名も写真も無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "R8.3Tkekka.pdf",
+      "sha256": "b6384d28bd3c935ca1aaab1278097cf1129410ebbe37515aec355dae40557daa",
+      "bytes": 188432,
+      "fetchedAt": "2026-12-31T12:42:07.650Z",
+      "fetchedFrom": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf"
+    }
+  ]
+}

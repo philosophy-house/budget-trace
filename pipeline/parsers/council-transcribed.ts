@@ -24,7 +24,7 @@ import { z } from "zod";
 import { readRawMeta } from "../lib/store";
 import type { CouncilCompositionDoc, CouncilFactionFact, SourceEntry } from "../types";
 
-export const PARSER_VERSION = "0.10.0";
+export const PARSER_VERSION = "0.11.0";
 
 /** 名前の字が原典に無くても書ける、会派に属さない議員の呼び名（`nameAbsentReason`） */
 const INDEPENDENT_NAMES = ["無所属", "無所属議員", "無会派", "会派に属さない議員", "会派に所属しない議員", "会派に所属していない議員", "会派を構成しない議員"];
@@ -215,7 +215,7 @@ const votesSchema = z.object({
 /**
  * 会派の無い議会（0.9.0・2026-12-26 に見せ方を決めた。docs §6-42）。画面は会派の帯の代わりに賛否の帯を出す。
  * - none: **会派が無いことを原文で確かめた**議会。text は「会派はございません」「当市議会には会派がないため」のような原文か、
- *   名簿の全員に「無会派」とあること（everyMember）。画面は「この議会に会派はありません」と書く
+ *   名簿の全員に「無会派」とあること（everyMember）、人数の表の「会派」欄が「なし」であること（tableCell・0.11.0）。画面は「この議会に会派はありません」と書く
  * - not-found: 「会派が無い」と書いた原文は無いが、確認した資料に「会派」の語が1つも出ない議会。画面は断定せず、
  *   「会派の記載は、確認した資料（…）に見つかっていません」と資料の名前を書く。名簿・議会だより・議会基本条例の3種を必ず確認する。
  *   議会基本条例の無い議会（0.10.0・2026-12-28 に載せると決めた）は、代わりに**例規集の議会の編の目次**（基本条例が無く、会派の定めも
@@ -228,14 +228,20 @@ const noFactionsSchema = z.discriminatedUnion("status", [
     status: z.literal("none"),
     url: z.string().url(),
     title: z.string().min(1),
-    text: z.string().min(3),
+    text: z.string().min(2),
     /**
      * 名簿の議員1人ごとに「無会派」と書いてある議会（雲仙）。text（「無会派」）の出現数が定数（欠員を除く）と同じことを見る。
      * 賛否表の無い議会で欠員があると数を決められないので使えない
      */
     everyMember: z.literal(true).optional(),
-    /** 原文の基準日（「令和６年３月６日現在」）。画面で会派が無いことの時点として出す */
-    asOf: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    /**
+     * 党派別などの人数の表の「会派」欄に「なし」とある議会（九十九里・0.11.0）。text は「なし」。表は字の並びが崩れるので、語の座標で
+     * 「会派」の見出しの真下に「なし」があることを見る。heading は表の見出し、until は次の見出し（表の範囲）。
+     * 名簿の議員1人の会派欄の「なし」には使わない（heading は「議員数」で終わること）
+     */
+    tableCell: z.object({ page: z.number().int().positive(), heading: z.string().regex(/議員数$/), until: z.string().min(2) }).optional(),
+    /** 原文の基準日（「令和６年３月６日現在」）。日の無い資料（「令和7年4月」版）は YYYY-MM。画面で会派が無いことの時点として出す */
+    asOf: z.string().regex(/^\d{4}-\d{2}(-\d{2})?$/),
     asOfText: z.string().min(1),
   }),
   z.object({
@@ -551,6 +557,30 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
     headerReason = bad.join(" / ");
   }
   return headerReason ?? reason;
+}
+
+/** 人数の表の「会派」の見出しの真下に「なし」があるか（座標で見る）。無ければ理由を返す */
+function tableCellError(f: { path: string; filename: string }, c: { page: number; heading: string; until: string }): string | null {
+  if (!isPdf(f)) return `tableCell は PDF にだけ使えます`;
+  const words = bboxWords(f.path).filter((w) => w.page === c.page);
+  // 見出しは語の先頭に番号が付くことがある（「２ 党派別議員数」）ので、語の終わりで見る
+  const at = (h: string) => words.filter((w) => norm(w.text).endsWith(norm(h)));
+  const [head, next] = [at(c.heading), at(c.until)];
+  if (head.length !== 1 || next.length !== 1 || next[0]!.y0 <= head[0]!.y0) return `表の見出し「${c.heading}」と次の見出し「${c.until}」が、p.${c.page} に1つずつ、この順にありません`;
+  const inTable = words.filter((w) => w.y0 > head[0]!.y1 && w.y1 < next[0]!.y0);
+  const mid = (w: BboxWord) => (w.y0 + w.y1) / 2;
+  // 「会 派」と字を離して組むことがある: 同じ行で隣り合う「会」「派」も見出しとして受ける
+  const labels = inTable.flatMap((w) => {
+    if (norm(w.text) === "会派") return [{ x0: w.x0, x1: w.x1, y: mid(w) }];
+    if (norm(w.text) !== "会") return [];
+    const r = inTable.filter((o) => o.x0 > w.x0 && Math.abs(mid(o) - mid(w)) < (w.y1 - w.y0) / 2).sort((a, b) => a.x0 - b.x0)[0];
+    return r && norm(r.text) === "派" ? [{ x0: w.x0, x1: r.x1, y: mid(w) }] : [];
+  });
+  if (labels.length !== 1) return `表「${c.heading}」に「会派」の見出しが ${labels.length} 個あります（1個であること）`;
+  const l = labels[0]!;
+  const under = inTable.filter((w) => mid(w) > l.y + (w.y1 - w.y0) / 2 && w.x0 < l.x1 && w.x1 > l.x0);
+  if (under.length !== 1 || norm(under[0]!.text) !== "なし") return `表「${c.heading}」の「会派」の欄が「なし」だけではありません: ${under.map((w) => w.text).join(" ")}`;
+  return null;
 }
 
 /**
@@ -1905,16 +1935,21 @@ export function parseCouncilTranscribed(
     if (nf.status === "none") {
       const views = readDoc(fileFor(nf.url)).views;
       const t = norm(nf.text);
-      if (!views.some((v) => v.text.includes(t))) missing.push(`${nf.url}: 会派が無いことの原文「${nf.text}」が見つかりません`);
+      if (!views.some((v) => (nf.tableCell == null || v.page === nf.tableCell.page) && v.text.includes(t))) missing.push(`${nf.url}: 会派が無いことの原文「${nf.text}」が見つかりません`);
       if (!has(views, nf.asOfText)) missing.push(`${nf.url}: 会派が無いことの基準日「${nf.asOfText}」が見つかりません`);
-      const [y, mo, d] = nf.asOf.split("-").map(Number) as [number, number, number];
-      if (!new RegExp(`(?<!\\d)${mo}月${d}日`).test(norm(nf.asOfText)) || !(norm(nf.asOfText).includes(`令和${y - 2018}年`) || norm(nf.asOfText).includes(`${y}年`)))
+      const [y, mo, d] = nf.asOf.split("-").map(Number) as [number, number, number | undefined];
+      if (!new RegExp(`(?<!\\d)${mo}月${d == null ? "(?!\\d+日)" : `${d}日`}`).test(norm(nf.asOfText)) || !(norm(nf.asOfText).includes(`令和${y - 2018}年`) || norm(nf.asOfText).includes(`${y}年`)))
         missing.push(`会派が無いことの基準日 ${nf.asOf} が原文「${nf.asOfText}」と合いません`);
-      if (nf.asOf > opt.resolution.decidedDate) missing.push(`会派が無いことの基準日 ${nf.asOf} が議決日より後です（議決時に無かったことを示さない）`);
+      // 原文に日があるのに短く書き写すと、日が黙って落ちる（#668 のレビュー）
+      const cut = norm(nf.asOfText).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      if (d == null && views.some((v) => new RegExp(`${cut}\\d*日`).test(v.text))) missing.push(`${nf.url}: 基準日の原文「${nf.asOfText}」の後に日があります — 日まで書いてください`);
+      // 月までの基準日は、議決の月より前であること（同じ月だと前後が分からない）
+      if (d == null ? nf.asOf >= opt.resolution.decidedDate.slice(0, 7) : nf.asOf > opt.resolution.decidedDate) missing.push(`会派が無いことの基準日 ${nf.asOf} が議決日より後です（議決時に無かったことを示さない）`);
       // 会派が無いことの原文は、原典の中で**言い切って終わる**こと。断片だけを見ると「会派がない議員は次のとおり」「会派がないわけでは
       // ありません」で通った（#617 のレビュー1巡目）。議員1人についての記載（会派欄の「会派なし」・「所属会派はありません」）も議会の
-      // 会派の有無ではないので、「なし」「無し」は everyMember でだけ受け、直前が「所属」の出現は数えない（2巡目）
-      const DENY = /会派(制度?|構成)?[はがを]?(現在)?、?(ありません|ございません|ない|結成されていません|結成していない|結成していません)$/;
+      // 会派の有無ではないので、助詞の無い「会派なし」「なし」は everyMember か tableCell でだけ受け
+      // （「※会派はなし」は、党派別議員数の表の注として石川町（福島）にある・0.11.0）、直前が「所属」の出現は数えない（2巡目）
+      const DENY = /会派(制度?|構成)?[はがを]?(現在)?、?(ありません|ございません|ない|結成されていません|結成していない|結成していません)$|^会派[はが]なし$/;
       // 句点の無い段落の終わりを見るため、空白（HTML のタグ・改行）を1つ残した本文で探す
       const spacedRe = new RegExp([...t].map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join(" ?"), "g");
       const denied =
@@ -1927,7 +1962,11 @@ export function parseCouncilTranscribed(
             return /^ ?($|[。、,.」』)]|ため|ので|ことから)/.test(rest) || (rest.startsWith(" ") && !/^ (議員|わけ|こと|と|の)/.test(rest));
           }),
         );
-      if (nf.everyMember) {
+      if (nf.tableCell) {
+        if (nf.everyMember || t !== "なし") missing.push(`tableCell の text は「なし」にし、everyMember と一緒に書きません`);
+        const err = tableCellError(fileFor(nf.url), nf.tableCell);
+        if (err) missing.push(`${nf.url}: ${err}`);
+      } else if (nf.everyMember) {
         const marked = Math.max(0, ...views.map((v) => v.text.split(t).length - 1));
         if (!["無会派", "会派なし"].includes(t) || marked !== seats) missing.push(`everyMember: 「${nf.text}」は名簿に ${marked} 回、議員は ${seats}人（text は「無会派」か「会派なし」にする）`);
       } else if (!denied) {
