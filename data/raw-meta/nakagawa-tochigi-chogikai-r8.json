@@ -1,0 +1,26 @@
+{
+  "sourceId": "nakagawa-tochigi-chogikai-r8",
+  "files": [
+    {
+      "filename": "69cb71a50a576.pdf",
+      "sha256": "f279b383dc92e681d9175683274898d1b2f683f65ba7e7ca8ae08df40e601047",
+      "bytes": 167463,
+      "fetchedAt": "2026-12-31T02:47:54.758Z",
+      "fetchedFrom": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf"
+    },
+    {
+      "filename": "r215RG00000844.html",
+      "sha256": "bfdc6f189357a37a3724b1eb8b167f8e6e8d07859400d526cb15e8e5d155f4ca",
+      "bytes": 49849,
+      "fetchedAt": "2026-12-31T02:47:56.973Z",
+      "fetchedFrom": "https://www1.g-reiki.net/nakagawa/reiki_honbun/r215RG00000844.html"
+    },
+    {
+      "filename": "info-0000001744-0.html",
+      "sha256": "0aae6e05344d4d2c8898eeab28fcaba19975ce1dc0747d9736a69ce9aa3360fd",
+      "bytes": 106549,
+      "fetchedAt": "2026-12-31T02:47:58.323Z",
+      "fetchedFrom": "https://www.town.tochigi-nakagawa.lg.jp/0009/info-0000001744-0.html"
+    }
+  ]
+}
