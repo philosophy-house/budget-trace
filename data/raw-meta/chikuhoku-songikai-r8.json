@@ -17,6 +17,20 @@
         "originalBytes": 566464,
         "reason": "会議録（第4号）の全28ページのうち、議事日程（会期の名前と開議の日付）のページと、一般会計予算を採決したページだけを残す。議決の原典に要るのはこの2ページだけ"
       }
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "5090c22280328a7b386d3d4b94fae1673cf34e68318590caf0438e0c04c222d1",
+      "bytes": 25193,
+      "fetchedAt": "2026-12-31T11:31:02.367Z",
+      "fetchedFrom": "https://www1.g-reiki.net/vill.chikuhoku/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "r408RG00000009.html",
+      "sha256": "cd97415554f935bf48bfcdfeea1cdcd62a8d100b6fdf8f070d4ba2d1ff2ee1a2",
+      "bytes": 6071,
+      "fetchedAt": "2026-12-31T11:31:02.930Z",
+      "fetchedFrom": "https://www1.g-reiki.net/vill.chikuhoku/reiki_honbun/r408RG00000009.html"
     }
   ]
 }

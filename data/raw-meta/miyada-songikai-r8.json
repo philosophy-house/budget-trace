@@ -22,8 +22,22 @@
       "filename": "285b51c70b167846ab88d975fde235abcce9cc44-1743397646908.pdf",
       "sha256": "89a2421e014d6bf65789d8295cadee82e379b8c98b4c75bc3965749351468f47",
       "bytes": 104954,
-      "fetchedAt": "2026-12-31T11:29:56.689Z",
+      "fetchedAt": "2026-12-31T11:30:59.946Z",
       "fetchedFrom": "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/285b51c70b167846ab88d975fde235abcce9cc44-1743397646908.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "1f54a54870ecbefb846612386cfc4da6eca15941fc13181f42cd43b41352d180",
+      "bytes": 29447,
+      "fetchedAt": "2026-12-31T11:31:00.588Z",
+      "fetchedFrom": "https://www1.g-reiki.net/miyada/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "e750RG00000007.html",
+      "sha256": "9e2fb3136a2f601ea51f17d274cd0486222593cda7b793aa52616032365ae8b7",
+      "bytes": 7235,
+      "fetchedAt": "2026-12-31T11:31:00.983Z",
+      "fetchedFrom": "https://www1.g-reiki.net/miyada/reiki_honbun/e750RG00000007.html"
     }
   ]
 }

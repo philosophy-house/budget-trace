@@ -93381,43 +93381,6 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.town.matsukawa.lg.jp/material/files/group/11/R0803_gikaiteireikai_kaigiroku.pdf", "title": "令和8年第1回松川町議会定例会 会議録 p.6 付議議案および議決結果一覧表", "billNo": "議案第12号", "billName": "令和８年度松川町一般会計予算", "sessionLabel": "令和８年第１回定例会", "decidedDate": "2026-03-23", "result": "可決"},
     },
   },
-  // 豊丘村（長野県・団体コード 204161）。第267巡・議会基本条例型（docs §6-83）
-  // 議決は会議録の p.6 の一覧表。会期の名前は p.1（表紙）。賛否の表は見つかっていないので votes は置かない
-  // ⚠ 議会の概要のページは委員会の構成が令和8年12月23日からのもの。名簿を差し替えたら取り直す
-  {
-    id: "toyooka-nagano-songikai-r8",
-    title: "令和8年度 豊丘村議会の構成（会派の記載なし）と当初予算の議決",
-    publisher: "豊丘村議会",
-    url: null,
-    urls: [
-      "https://www.vill.nagano-toyooka.lg.jp/01gikai/07shingikekka/08.03.pdf",
-      "https://www.vill.nagano-toyooka.lg.jp/01gikai/01gaiyou/index.html",
-      "https://www.vill.nagano-toyooka.lg.jp/70reiki/reiki_honbun/e764RG00000547.html",
-      "https://www.vill.nagano-toyooka.lg.jp/70reiki/reiki_honbun/e764RG00000314.html",
-    ],
-    landingPage: "https://www.vill.nagano-toyooka.lg.jp/01gikai/index.html",
-    kind: "pdf",
-    fiscalYear: "R8",
-    scope: "豊丘村議会（定数12・団体コード204161）",
-    license: TOYOOKA_NAGANO_LICENSE,
-    excerpts: [{"url": "https://www.vill.nagano-toyooka.lg.jp/01gikai/07shingikekka/08.03.pdf", "pages": [1, 6], "originalSha256": "474dd6738d8dcc46ad740399dcb89c897321a2c6cd40fe3fd43338b3a54658cc", "reason": "会議録の全167ページのうち、表紙（会期の名前）と「付議議案及び議決結果一覧表」のページだけを残す。ほかのページには一般質問などの議事があり、議員・職員のほかの人が話に出てくるおそれがある"}],
-    parser: "council-transcribed",
-    parserOptions: {
-      body: "豊丘村議会",
-      teisu: 12,
-      teisuText: "豊丘村議会の議員の定数は12人とする",
-      teisuUrl: "https://www.vill.nagano-toyooka.lg.jp/70reiki/reiki_honbun/e764RG00000314.html",
-      noFactions: {
-        status: "not-found",
-        checked: [
-          {"kind": "議員名簿", "title": "豊丘村議会の組織（議員の任期 令和5年4月30日～令和9年4月29日）", "url": "https://www.vill.nagano-toyooka.lg.jp/01gikai/01gaiyou/index.html"},
-          {"kind": "議会だより", "title": "とよおか議会だより 第115号（令和8年4月20日）", "outsideRaw": "村民の氏名と写真が載るので raw に入れない。文字の層が無いため、2026-12-31 に縦書きも読める文字認識で全13ページを検索し「会派」「議員団」「代表質問」0回"},
-          {"kind": "議会基本条例", "title": "豊丘村議会基本条例（平成26年条例第31号）", "url": "https://www.vill.nagano-toyooka.lg.jp/70reiki/reiki_honbun/e764RG00000547.html"},
-        ],
-      },
-      resolution: {"url": "https://www.vill.nagano-toyooka.lg.jp/01gikai/07shingikekka/08.03.pdf", "title": "令和8年第1回豊丘村議会定例会 会議録 p.6 付議議案及び議決結果一覧表", "billNo": "議案第14号", "billName": "令和８年度豊丘村一般会計予算", "sessionLabel": "令和８年第１回定例会", "decidedDate": "2026-03-26", "result": "可決"},
-    },
-  },
   // 木曽町（長野県木曽郡・団体コード 204323。木祖村 204251 とは別）。第267巡・議会基本条例型（docs §6-83）
   // 議決は議長から町長への議決事項送付書（全4ページ）の p.4。全ページを読み、人の氏名は町長と議長だけ
   // 名簿は住所と生年月日つきなので raw に入れない。定数は条例の本文（発行元の例規システム）
