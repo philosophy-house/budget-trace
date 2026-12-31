@@ -93358,7 +93358,7 @@ export const SOURCES: SourceEntry[] = [
       "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6459/gikaidayori151.pdf",
       "https://www.town.shibayama.lg.jp/0000002564.html",
     ],
-    landingPage: "https://www.town.shibayama.lg.jp/0000006459.html",
+    landingPage: "https://www.town.shibayama.lg.jp/category/28-4-0-0-0-0-0-0-0-0.html",
     kind: "pdf",
     fiscalYear: "R8",
     scope: "芝山町議会（定数12・団体コード124095）",
@@ -93388,7 +93388,7 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // 神崎町議会（千葉県香取郡・定数10・123421）。docs §6-80。会派の記載は見つからない（名簿・議会だより146号・議会の編の10件の本文・例規集の目次）。議会基本条例は無い。
-  // 議決は会議録（第３号）の物理 p.1（日付・議事日程）と p.37（起立全員・可決）だけの抜粋（§6-69）。
+  // 議決は会議録（第３号）の物理 p.1（日付・議事日程）と p.37（起立全員・可決）。全38ページは文字だけで、議員と職名つきの職員のほかに氏名は無い。
   // 賛否の表は議会だより146号 p.8 にあるが、同じページの議場の写真に、誰か確かめられない人の顔があるので raw に入れていない。議決の日の議員は9人（2番が欠員）。
   {
     id: "kozaki-chogikai-r8",
@@ -93405,9 +93405,6 @@ export const SOURCES: SourceEntry[] = [
     fiscalYear: "R8",
     scope: "神崎町議会（定数10・団体コード123421）",
     license: "神崎町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、神崎町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
-    excerpts: [
-      {"url": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf", "pages": [1, 37], "originalSha256": "ec178837a5e1534c25aab30ddcd6ea2fe3b2044af091c95b08486e47b2b538d1", "reason": "必要なのは、日付と議事日程の p.1 と採決の p.37 だけ。ほかのページは議員でない人の氏名の有無を1枚ずつは確かめていない"},
-    ],
     parser: "council-transcribed",
     parserOptions: {
       body: "神崎町議会",
@@ -93463,7 +93460,7 @@ export const SOURCES: SourceEntry[] = [
   // 東庄町議会（千葉県香取郡・定数14・123498）。docs §6-80。会派は議員名簿（令和７年１２月１日現在）の「会派」欄（公明党1・無所属13）。
   // 今の町のページにあるのは議決の後の版なので、国立国会図書館 WARP の写しを使う。2026-02-05 と 2026-05-08 の収集が同じファイル（sha256 一致）で、議決日の3月13日はその間。
   // 議決の日の会議録の出席議員14人と、名簿の14人が一致する。会議録では起立多数で、議員ごとの賛否の表は見つからない。
-  // 公明党は枠（box）で照合する。無所属は2ページ・複数の欄にまたがり1つの枠にできないので、名簿の全体を範囲にする（公明党の議員を無所属に書いても枠では鳴らない。画像で全員を確かめた）。
+  // 公明党は枠（box）で照合する。無所属は2ページ・複数の欄にまたがり1つの枠にできないので、名簿の全体を範囲にする。公明党を会派ごと落として14人全員を無所属に書いても鳴らないので、画像で全員の欄を確かめた。
   {
     id: "tohnosho-chogikai-r8",
     title: "令和8年度 東庄町議会の構成（会派別議席数）と当初予算の議決",
@@ -93493,42 +93490,6 @@ export const SOURCES: SourceEntry[] = [
         {"name": "公明党", "page": 2, "box": [25, 205, 270, 150], "members": ["山崎ひろみ"], "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。定数14と全員の数で照合する"},
       ],
       resolution: {"url": "https://www.town.tohnosho.chiba.jp/material/files/group/9/kaigi0803-2.pdf", "title": "令和８年３月定例会上程議案等議決結果", "billNo": "議案第 ３号", "billName": "令和８年度東庄町一般会計予算", "sessionLabel": "令和８年３月定例会", "decidedDate": "2026-03-13", "result": "原案可決"},
-    },
-  },
-  // 九十九里町議会（千葉県山武郡・定数14・124036）。docs §6-80。会派の記載は見つからない。町の「議会の概要」（令和7年4月1日現在・令和8年4月1日現在）の表に「会派　なし」とあるが、
-  // 議員の名簿（地区名つき）と同じ資料なので raw に入れず、not-found とした（湖西と同じ・§6-43）。定数を12にする条例（令和8年6月9日）は次の一般選挙から。
-  // 賛否は審議結果の表に議員ごとにある（反対1・欠席1）が、13番の議員の氏名が文字の層で「功」しか読めず、パーサの照合を通らないので載せていない。
-  {
-    id: "kujukuri-chogikai-r8",
-    title: "令和8年度 九十九里町議会の構成（会派の記載なし・賛否）と当初予算の議決",
-    publisher: "九十九里町議会",
-    url: "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf",
-    urls: [
-      "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf",
-      "https://www.town.kujukuri.chiba.jp/0000000017.html",
-      "https://www1.g-reiki.net/kujukuri/reiki_taikei/r_taikei_02.html",
-    ],
-    landingPage: "https://www.town.kujukuri.chiba.jp/0000008895.html",
-    kind: "pdf",
-    fiscalYear: "R8",
-    scope: "九十九里町議会（定数14・団体コード124036）",
-    license: "本サイトに掲載されている情報については、原則として九十九里町が著作権を有しています。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
-    parser: "council-transcribed",
-    parserOptions: {
-      body: "九十九里町議会",
-      teisu: 14,
-      teisuText: "九十九里町議会議員の定数を定める条例により14人と定めています。",
-      teisuUrl: "https://www.town.kujukuri.chiba.jp/0000000017.html",
-      noFactions: {
-        "status": "not-found",
-        "checked": [
-          {"kind": "議員名簿", "title": "九十九里町議会 議員名簿", "outsideRaw": "議員の写真と地区名の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は「党派」）"},
-          {"kind": "議会だより", "title": "九十九里町議会だより №28（令和8年6月1日発行）", "outsideRaw": "人権擁護委員の候補者と研修の講師の氏名があるので raw に入れない。2026-12-31 に全12ページの文字を検索して「会派」0回。画像でも全ページを見た"},
-          {"kind": "例規集", "title": "九十九里町例規集 第2編 議会の目次", "url": "https://www1.g-reiki.net/kujukuri/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の15件のうち、定数・委員会条例・会議規則・傍聴規則・事務局設置条例の本文を2026-12-31 に開き、「会派」0回。議会基本条例は無い"},
-          {"kind": "政務活動費", "title": "九十九里町議会 政務活動費", "absent": true, "outsideRaw": "例規集の全56ページの目次に「政務活動費」「政務調査費」の題名が0件。町のサイトにも公開ページが見つからない（2026-12-31）"},
-        ],
-      },
-      resolution: {"url": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf", "title": "令和８年第１回九十九里町議会定例会審議結果", "billNo": "議案第2号", "billName": "令和８年度九十九里町一般会計予算", "sessionLabel": "令和８年第１回九十九里町議会定例会", "decidedDate": "2026-03-18", "result": "原案可決", "farOk": ["billNo"]},
     },
   },
 ];

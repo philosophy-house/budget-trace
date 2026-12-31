@@ -2,34 +2,24 @@
   "sourceId": "kozaki-chogikai-r8",
   "files": [
     {
-      "filename": "26.3giziroku3.p1,37.pdf",
-      "sha256": "961877e289a997de91404b76bd70c43f1af976677e65612847195d6d7065013a",
-      "bytes": 426923,
-      "fetchedAt": "2026-12-31T11:34:16.481Z",
-      "fetchedFrom": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf",
-      "excerpt": {
-        "pages": [
-          1,
-          37
-        ],
-        "originalPages": 38,
-        "originalSha256": "ec178837a5e1534c25aab30ddcd6ea2fe3b2044af091c95b08486e47b2b538d1",
-        "originalBytes": 833290,
-        "reason": "必要なのは、日付と議事日程の p.1 と採決の p.37 だけ。ほかのページは議員でない人の氏名の有無を1枚ずつは確かめていない"
-      }
+      "filename": "26.3giziroku3.pdf",
+      "sha256": "ec178837a5e1534c25aab30ddcd6ea2fe3b2044af091c95b08486e47b2b538d1",
+      "bytes": 833290,
+      "fetchedAt": "2026-12-31T11:46:36.215Z",
+      "fetchedFrom": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf"
     },
     {
       "filename": "g042RG00000006.html",
       "sha256": "357e5b6f5ad48c10d037c87522b7d85590f271add909a4af17ed429ea2011b51",
       "bytes": 8520,
-      "fetchedAt": "2026-12-31T11:34:16.851Z",
+      "fetchedAt": "2026-12-31T11:46:36.856Z",
       "fetchedFrom": "https://www1.g-reiki.net/kozaki/reiki_honbun/g042RG00000006.html"
     },
     {
       "filename": "r_taikei_02.html",
       "sha256": "6cd91cd742ee6e3cb7b280567353a4ee93129bea62e1d43c50c4ab6c59dfd809",
       "bytes": 14347,
-      "fetchedAt": "2026-12-31T11:34:17.262Z",
+      "fetchedAt": "2026-12-31T11:46:37.313Z",
       "fetchedFrom": "https://www1.g-reiki.net/kozaki/reiki_taikei/r_taikei_02.html"
     }
   ]

@@ -14697,7 +14697,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "roster": null,
       "result": {
         "title": "令和８年第２回神崎町議会定例会 会議録（第３号）",
-        "localUrl": "/sources/kozaki-chogikai-r8/26.3giziroku3.p1,37.pdf",
+        "localUrl": "/sources/kozaki-chogikai-r8/26.3giziroku3.pdf",
         "originUrl": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf",
         "archiveUrl": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf"
       },
@@ -14746,68 +14746,6 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/tohnosho-chogikai-r8/kaigi0803-2.pdf",
         "originUrl": "https://www.town.tohnosho.chiba.jp/material/files/group/9/kaigi0803-2.pdf",
         "archiveUrl": "https://www.town.tohnosho.chiba.jp/material/files/group/9/kaigi0803-2.pdf"
-      },
-      "minutesUrl": null,
-      "newsletterUrl": null
-    }
-  ],
-  "124036": [
-    {
-      "fy": "R8",
-      "fyLabel": "令和8年度 当初予算",
-      "body": "九十九里町議会",
-      "seats": 14,
-      "teisu": 14,
-      "asOf": "2026-03-18",
-      "asOfLabel": "2026年3月18日",
-      "factions": [],
-      "resolution": {
-        "billNo": "議案第2号",
-        "billName": "令和８年度九十九里町一般会計予算",
-        "sessionLabel": "令和８年第１回九十九里町議会定例会",
-        "decidedDate": "2026-03-18",
-        "decidedDateLabel": "令和8年3月18日",
-        "result": "原案可決"
-      },
-      "sourceTitle": "令和8年度 九十九里町議会の構成（会派の記載なし・賛否）と当初予算の議決",
-      "membersKnown": false,
-      "noFactions": {
-        "status": "not-found",
-        "checked": [
-          {
-            "kind": "議員名簿",
-            "title": "九十九里町議会 議員名簿",
-            "source": null
-          },
-          {
-            "kind": "議会だより",
-            "title": "九十九里町議会だより №28（令和8年6月1日発行）",
-            "source": null
-          },
-          {
-            "kind": "例規集",
-            "title": "九十九里町例規集 第2編 議会の目次",
-            "source": {
-              "title": "九十九里町例規集 第2編 議会の目次",
-              "localUrl": "/sources/kujukuri-chogikai-r8/r_taikei_02.html",
-              "originUrl": "https://www1.g-reiki.net/kujukuri/reiki_taikei/r_taikei_02.html",
-              "archiveUrl": "https://www1.g-reiki.net/kujukuri/reiki_taikei/r_taikei_02.html"
-            }
-          },
-          {
-            "kind": "政務活動費",
-            "title": "九十九里町議会 政務活動費",
-            "source": null,
-            "absent": true
-          }
-        ]
-      },
-      "roster": null,
-      "result": {
-        "title": "令和８年第１回九十九里町議会定例会審議結果",
-        "localUrl": "/sources/kujukuri-chogikai-r8/R8.3Tkekka.pdf",
-        "originUrl": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf",
-        "archiveUrl": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
