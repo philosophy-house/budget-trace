@@ -1,0 +1,53 @@
+{
+  "sourceId": "ginan-chogikai-r8",
+  "files": [
+    {
+      "filename": "260319.p1,17,22.pdf",
+      "sha256": "25175f883f93deaa405230c629d85b391e2ff40742bb727ab29d13f3b96f8fa9",
+      "bytes": 213755,
+      "fetchedAt": "2026-12-31T11:24:56.380Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/7529/260319.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          17,
+          22
+        ],
+        "originalPages": 22,
+        "originalSha256": "24382f2f6dd43bbd13daaf024acdd86b48c695ec2487457f9b74d6b599486685",
+        "originalBytes": 278644,
+        "reason": "全22ページのうち、ほかのページは1枚ずつは確かめていない。残した3ページは議長と署名した議員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "gikaidayori_62_web.p4.pdf",
+      "sha256": "87392506c9c4500b51494f0ec29e0a1412b8f97512f4436513a4db8351a2a78d",
+      "bytes": 824413,
+      "fetchedAt": "2026-12-31T11:25:00.729Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/secure/1716/gikaidayori_62_web.pdf",
+      "excerpt": {
+        "pages": [
+          4
+        ],
+        "originalPages": 8,
+        "originalSha256": "d87bad1c4a1d1a18f5dc7aaa8845b3a15cbab243859b3f94f970ccba660d408e",
+        "originalBytes": 4912021,
+        "reason": "ほかのページに議員の写真と趣味などの紹介がある。残した p.4 は議員の氏名と教育長の姓だけで、人の写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "1dfd4d9958c1ed2962d63f39fbe54f3053f5febb441afc33bf842f91b4dece5f",
+      "bytes": 16075,
+      "fetchedAt": "2026-12-31T11:25:01.089Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "i317RG00000011.html",
+      "sha256": "7e88cde28028a92c4233a268f2b02ff8a00e60c750490a15602db43171338f59",
+      "bytes": 8771,
+      "fetchedAt": "2026-12-31T11:25:01.507Z",
+      "fetchedFrom": "https://www.town.ginan.lg.jp/reiki_int/reiki_honbun/i317RG00000011.html"
+    }
+  ]
+}

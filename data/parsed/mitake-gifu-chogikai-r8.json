@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "mitake-gifu-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:26:17.730Z",
+  "fiscalYear": "R8",
+  "body": "御嵩町議会",
+  "seats": 12,
+  "asOf": "2026-03-19",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "御嵩町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "MITAKE GIKAI Newsletter No.161（2026年6月1日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "御嵩町議会基本条例",
+        "url": "https://www.town.mitake.lg.jp/reiki_int/reiki_honbun/q100RG00001698.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第10号",
+    "billName": "令和８年度御嵩町一般会計予算",
+    "sessionLabel": "令和８年御嵩町議会第１回定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "560eccbd0f6dde42b25409eee59d2b50.p1,10,19.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年御嵩町議会第1回定例会 会議録（第4号・3月19日）",
+  "resultTitle": "令和8年御嵩町議会第1回定例会 会議録（第4号・3月19日）"
+}

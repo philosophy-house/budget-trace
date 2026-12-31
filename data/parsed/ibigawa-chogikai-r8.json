@@ -1,0 +1,49 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ibigawa-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:26:17.603Z",
+  "fiscalYear": "R8",
+  "body": "揖斐川町議会",
+  "seats": 13,
+  "asOf": "2026-03-13",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "揖斐川町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "揖斐川町議会だより（町議会のウェブページ）"
+      },
+      {
+        "kind": "例規集",
+        "title": "揖斐川町例規集 議会の編の目次",
+        "url": "https://www.town.ibigawa.lg.jp/html/reiki/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議第24号",
+    "billName": "令和８年度揖斐川町一般会計予算",
+    "sessionLabel": "令和８年第２回揖斐川町議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "dbsr_Id69.html"
+    }
+  },
+  "rosterTitle": "令和8年第2回揖斐川町議会定例会 会議録（3日目・3月13日）",
+  "resultTitle": "令和8年第2回揖斐川町議会定例会 会議録（3日目・3月13日）"
+}

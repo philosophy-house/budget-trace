@@ -71016,5 +71016,131 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.oguchi.lg.jp/",
     "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
     "target": "page"
+  },
+  "/sources/ginan-chogikai-r8/260319.p1,17,22.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ginan.lg.jp/5802.htm",
+    "license": "岐南町公式ホームページに掲載されている個々の情報(文章・写真・イラストなど)は、原則として岐南町に帰属し、著作権の対象となっています(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名、商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」「引用」など著作権法上認められる場合を除き、岐南町の許可なく当ホームページに掲載されている文書・画像などを無断使用・複製・転載・販売・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/ginan-chogikai-r8/gikaidayori_62_web.p4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ginan.lg.jp/5802.htm",
+    "license": "岐南町公式ホームページに掲載されている個々の情報(文章・写真・イラストなど)は、原則として岐南町に帰属し、著作権の対象となっています(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名、商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」「引用」など著作権法上認められる場合を除き、岐南町の許可なく当ホームページに掲載されている文書・画像などを無断使用・複製・転載・販売・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/ginan-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.ginan.lg.jp/5802.htm",
+    "license": "岐南町公式ホームページに掲載されている個々の情報(文章・写真・イラストなど)は、原則として岐南町に帰属し、著作権の対象となっています(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名、商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」「引用」など著作権法上認められる場合を除き、岐南町の許可なく当ホームページに掲載されている文書・画像などを無断使用・複製・転載・販売・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/ginan-chogikai-r8/i317RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www.town.ginan.lg.jp/5802.htm",
+    "license": "岐南町公式ホームページに掲載されている個々の情報(文章・写真・イラストなど)は、原則として岐南町に帰属し、著作権の対象となっています(一部の画像等の著作権は、原著作者が所有しています)。また、当ホームページに掲載された社名、商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」「引用」など著作権法上認められる場合を除き、岐南町の許可なく当ホームページに掲載されている文書・画像などを無断使用・複製・転載・販売・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yoro-chogikai-r8/8-3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/8-3.pdf",
+    "license": "Copyright © Yoro town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/yoro-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "http://reiki.town.yoro.gifu.jp/reiki_taikei/r_taikei_02.html",
+    "license": "Copyright © Yoro town. All rights reserved.",
+    "target": "page"
+  },
+  "/sources/yoro-chogikai-r8/i323RG00000579.html": {
+    "mode": "origin",
+    "href": "http://reiki.town.yoro.gifu.jp/reiki_honbun/i323RG00000579.html",
+    "license": "Copyright © Yoro town. All rights reserved.",
+    "target": "page"
+  },
+  "/sources/tarui-chogikai-r8/13236.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tarui.lg.jp/site/gikai/",
+    "license": "町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/tarui-chogikai-r8/15133.p15.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tarui.lg.jp/site/gikai/",
+    "license": "町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/tarui-chogikai-r8/1206.html": {
+    "mode": "origin",
+    "href": "https://www.town.tarui.lg.jp/site/gikai/",
+    "license": "町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/tarui-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.tarui.lg.jp/site/gikai/",
+    "license": "町ホームページに掲載されている文章、写真、イラストなどの個々の情報は、著作権の対象となります。また、町ホームページ全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/ibigawa-chogikai-r8/dbsr_Id69.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibigawa.gifu.dbsr.jp/100000?Template=document&Id=69",
+    "license": "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ibigawa-chogikai-r8/dbsr_Id70.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibigawa.gifu.dbsr.jp/100000?Template=document&Id=70",
+    "license": "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/ibigawa-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibigawa.lg.jp/html/reiki/reiki_taikei/r_taikei_02.html",
+    "license": "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/ibigawa-chogikai-r8/r133RG00000004.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibigawa.lg.jp/html/reiki/reiki_honbun/r133RG00000004.html",
+    "license": "当サイトに掲載されている文章、写真、イラスト、画像などは、著作権の対象であり、法律によって保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、許可なく無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/mitake-gifu-chogikai-r8/560eccbd0f6dde42b25409eee59d2b50.p1,10,19.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mitake.lg.jp/wp-content/uploads/560eccbd0f6dde42b25409eee59d2b50.pdf",
+    "license": "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/mitake-gifu-chogikai-r8/q100RG00001698.html": {
+    "mode": "origin",
+    "href": "https://www.town.mitake.lg.jp/reiki_int/reiki_honbun/q100RG00001698.html",
+    "license": "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/mitake-gifu-chogikai-r8/q100RG00000010.html": {
+    "mode": "origin",
+    "href": "https://www.town.mitake.lg.jp/reiki_int/reiki_honbun/q100RG00000010.html",
+    "license": "本サイト上の文書や画像等のファイル、及びその内容に関する諸権利は、原則として御嵩町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kawabe-gifu-chogikai-r8/第１回定例会（3.3-13）HP用.p16,31.pdf": {
+    "mode": "origin",
+    "href": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/06/第１回定例会（3.3-13）HP用.pdf",
+    "license": "Copyright © KAWABE TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/kawabe-gifu-chogikai-r8/i363RG00000501.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/kawabe/reiki_honbun/i363RG00000501.html",
+    "license": "Copyright © KAWABE TOWN All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/kawabe-gifu-chogikai-r8/i363RG00000303.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/kawabe/reiki_honbun/i363RG00000303.html",
+    "license": "Copyright © KAWABE TOWN All Rights Reserved.",
+    "target": "page"
   }
 };
