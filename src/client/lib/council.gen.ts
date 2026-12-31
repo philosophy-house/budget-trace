@@ -14709,6 +14709,67 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "124231": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "長生村議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2026-03-05",
+      "asOfLabel": "2026年3月5日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第１５号",
+        "billName": "令和８年度長生村一般会計予算",
+        "sessionLabel": "令和８年長生村議会定例会３月会議",
+        "decidedDate": "2026-03-05",
+        "decidedDateLabel": "令和8年3月5日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 長生村議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "長生村議会 議員紹介（2026年9月17日更新）",
+            "source": {
+              "title": "長生村議会 議員紹介（2026年9月17日更新）",
+              "localUrl": "/sources/chosei-songikai-r8/0000002739.html",
+              "originUrl": "https://www.vill.chosei.chiba.jp/gikai/0000002739.html",
+              "archiveUrl": "https://www.vill.chosei.chiba.jp/gikai/0000002739.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "長生村議会だより 第193号（令和8年3月会議）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "長生村議会基本条例",
+            "source": {
+              "title": "長生村議会基本条例",
+              "localUrl": "/sources/chosei-songikai-r8/g064RG00000496.html",
+              "originUrl": "https://www1.g-reiki.net/chosei/reiki_honbun/g064RG00000496.html",
+              "archiveUrl": "https://www1.g-reiki.net/chosei/reiki_honbun/g064RG00000496.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年長生村議会定例会３月会議 会議録（3日目）",
+        "localUrl": "/sources/chosei-songikai-r8/index.php__100000",
+        "originUrl": "https://www.vill.chosei.chiba.dbsr.jp/index.php/100000?Template=document&Id=727",
+        "archiveUrl": "https://www.vill.chosei.chiba.dbsr.jp/index.php/100000?Template=document&Id=727"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "124630": [
     {
       "fy": "R8",

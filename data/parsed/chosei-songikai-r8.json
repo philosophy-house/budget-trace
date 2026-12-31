@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "chosei-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:37:14.912Z",
+  "fiscalYear": "R8",
+  "body": "長生村議会",
+  "seats": 16,
+  "asOf": "2026-03-05",
+  "teisu": 16,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "長生村議会 議員紹介（2026年9月17日更新）",
+        "url": "https://www.vill.chosei.chiba.jp/gikai/0000002739.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "長生村議会だより 第193号（令和8年3月会議）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "長生村議会基本条例",
+        "url": "https://www1.g-reiki.net/chosei/reiki_honbun/g064RG00000496.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第１５号",
+    "billName": "令和８年度長生村一般会計予算",
+    "sessionLabel": "令和８年長生村議会定例会３月会議",
+    "decidedDate": "2026-03-05",
+    "decidedDateLabel": "令和8年3月5日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "index.php__100000"
+    }
+  },
+  "rosterTitle": "令和８年長生村議会定例会３月会議 会議録（3日目）",
+  "resultTitle": "令和８年長生村議会定例会３月会議 会議録（3日目）"
+}

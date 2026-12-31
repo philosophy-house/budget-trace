@@ -71106,5 +71106,35 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.kyonan.chiba.jp/site/machigikai/",
     "license": "町ホームページに掲載されている情報（文章、写真、イラスト、画像などの各ファイル）や、その内容に関する諸権利は、原則として鋸南町に帰属し、国際条約・法律などによって保護されています（一部の画像などの著作権は、原著作者が所有しています）。また、当ページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、鋸南町の許可なく当ページに掲載されている文書・画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "page"
+  },
+  "/sources/chosei-songikai-r8/100000": {
+    "mode": "origin",
+    "href": "https://www.vill.chosei.chiba.dbsr.jp/100000?Template=document&Id=728",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/chosei-songikai-r8/index.php__100000": {
+    "mode": "origin",
+    "href": "https://www.vill.chosei.chiba.dbsr.jp/index.php/100000?Template=document&Id=727",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/chosei-songikai-r8/0000002520.html": {
+    "mode": "origin",
+    "href": "https://www.vill.chosei.chiba.jp/gikai/0000002520.html",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/chosei-songikai-r8/0000002739.html": {
+    "mode": "origin",
+    "href": "https://www.vill.chosei.chiba.jp/gikai/0000002739.html",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/chosei-songikai-r8/g064RG00000496.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/chosei/reiki_honbun/g064RG00000496.html",
+    "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    "target": "page"
   }
 };

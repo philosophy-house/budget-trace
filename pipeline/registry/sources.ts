@@ -93467,6 +93467,36 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.town.kyonan.chiba.jp/uploaded/attachment/7494.pdf", "title": "令和８年第２回鋸南町議会定例会 議決結果", "billNo": "議案第１４号", "billName": "令和８年度鋸南町一般会計予算", "sessionLabel": "令和８年第２回鋸南町議会定例会", "decidedDate": "2026-03-13", "decidedDateText": "3 月 13 日", "result": "原案可決"},
     },
   },
+  {
+    // 長生村議会（千葉県長生郡・団体コード124231）。会派の記載が見つからない議会（not-found・議会基本条例で確認）。docs §6-81
+    // 定数16は議決の日の定数。令和8年の一般選挙から14人になったので、いまの条例の数と違う
+    // ライセンス・リンクの扱いは予算の行（chosei-yosansho-r8）と同じ
+    id: "chosei-songikai-r8",
+    title: "令和8年度 長生村議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "長生村議会",
+    url: null,
+    urls: [
+      "https://www.vill.chosei.chiba.dbsr.jp/100000?Template=document&Id=728",
+      "https://www.vill.chosei.chiba.dbsr.jp/index.php/100000?Template=document&Id=727",
+      "https://www.vill.chosei.chiba.jp/gikai/0000002520.html",
+      "https://www.vill.chosei.chiba.jp/gikai/0000002739.html",
+      "https://www1.g-reiki.net/chosei/reiki_honbun/g064RG00000496.html",
+    ],
+    landingPage: "https://www.vill.chosei.chiba.jp/gikai/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "長生村議会（議決時の定数16・団体コード124231）",
+    license: "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "長生村議会",
+      teisu: 16,
+      teisuText: "村議会議員の定数が16人から14人に変更",
+      teisuUrl: "https://www.vill.chosei.chiba.jp/gikai/0000002520.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "長生村議会 議員紹介（2026年9月17日更新）", "url": "https://www.vill.chosei.chiba.jp/gikai/0000002739.html"}, {"kind": "議会だより", "title": "長生村議会だより 第193号（令和8年3月会議）", "outsideRaw": "2026-12-31 に全14ページの文字を検索し「会派」0回。議決の原典には会議録を使ったので raw に入れていない"}, {"kind": "議会基本条例", "title": "長生村議会基本条例", "url": "https://www1.g-reiki.net/chosei/reiki_honbun/g064RG00000496.html"}]},
+      resolution: {"url": "https://www.vill.chosei.chiba.dbsr.jp/index.php/100000?Template=document&Id=727", "alsoUrls": ["https://www.vill.chosei.chiba.dbsr.jp/100000?Template=document&Id=728"], "title": "令和８年長生村議会定例会３月会議 会議録（3日目）", "billNo": "議案第１５号", "billName": "令和８年度長生村一般会計予算", "sessionLabel": "令和８年長生村議会定例会３月会議", "decidedDate": "2026-03-05", "decidedDateText": "令和８年３月５日", "afterWindow": 160, "farOk": ["decidedDate"], "result": "原案のとおり可決"},
+    },
+  },
   // ---- 第265巡ここまで ----
 ];
 
