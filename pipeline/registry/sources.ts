@@ -92815,7 +92815,7 @@ export const SOURCES: SourceEntry[] = [
     scope: "南三陸町議会（定数13・団体コード046060）",
     license: "南三陸町ホームページに掲載される個々の情報（文章、写真、イラストなど）は著作権の対象となっていますので、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
     excerpts: [
-      {"url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-03t-06-0316_.pdf", "pages": [1, 3, 6], "originalSha256": "7cb61a3e053459fd6f13df848f04b574b765602340b5cb949bc4cd8e12726436", "reason": "会議録の後半に副町長の候補者の氏名と職歴がある。残した3ページにある氏名は、発言した議長と職名つきの職員だけ（2026-12-31 に画像と文字で確認）"},
+      {"url": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-03t-06-0316_.pdf", "pages": [1, 3, 6], "originalSha256": "7cb61a3e053459fd6f13df848f04b574b765602340b5cb949bc4cd8e12726436", "reason": "会議録の後半に副町長の候補者の氏名と職歴がある。残した3ページにある氏名は、議長と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"},
     ],
     parser: "council-transcribed",
     parserOptions: {
@@ -92847,7 +92847,7 @@ export const SOURCES: SourceEntry[] = [
     scope: "七ケ浜町議会（定数14・団体コード044041）",
     license: SHICHIGAHAMA_LICENSE,
     excerpts: [
-      {"url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A3%E6%9C%88%E4%BC%9A%E8%AD%B0.pdf", "pages": [227, 229, 238], "originalSha256": "c5b3f273bd66b10a57eade1561f0686cbacf8a9ed84fc320461daca8841d1692", "reason": "p.7〜9 に叙勲を受けた人や講師などの氏名がある。残した3ページにある氏名は、議員と職名つきの職員だけ（2026-12-31 に画像と文字で確認）"},
+      {"url": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A3%E6%9C%88%E4%BC%9A%E8%AD%B0.pdf", "pages": [227, 229, 238], "originalSha256": "c5b3f273bd66b10a57eade1561f0686cbacf8a9ed84fc320461daca8841d1692", "reason": "p.7〜9 に叙勲を受けた人や講師などの氏名がある。残した3ページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"},
     ],
     parser: "council-transcribed",
     parserOptions: {
@@ -92942,7 +92942,7 @@ export const SOURCES: SourceEntry[] = [
     scope: "八千代町議会（定数14・団体コード085219）",
     license: "八千代町公式ホームページに記載される記事、画像、データ等の著作権は、八千代町に帰属します。その全てについて、「私的利用のための複製」や「引用」など、著作権法上認められる場合を除き、八千代町の許可を得ないまま転載することはお断りします。",
     excerpts: [
-      {"url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1797986281_doc_62_0.pdf", "pages": [1, 4, 9], "originalSha256": "1eeb67d857df6bb0289a2c7ce21aafbf4849c5ca630b78ff6959e3e2c18318c4", "reason": "p.12〜15 に人権擁護委員の候補者の氏名と副町長の候補者の住所がある。残した3ページにある氏名は、議員と職名つきの職員だけ（2026-12-31 に画像と文字で確認）"},
+      {"url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1797986281_doc_62_0.pdf", "pages": [1, 4, 9], "originalSha256": "1eeb67d857df6bb0289a2c7ce21aafbf4849c5ca630b78ff6959e3e2c18318c4", "reason": "p.12〜15 に人権擁護委員の候補者の氏名と副町長の候補者の住所がある。残した3ページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"},
     ],
     parser: "council-transcribed",
     parserOptions: {
