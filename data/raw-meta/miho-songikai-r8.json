@@ -1,0 +1,29 @@
+{
+  "sourceId": "miho-songikai-r8",
+  "files": [
+    {
+      "filename": "1777247748_doc_165_0.p9,11.pdf",
+      "sha256": "2dc3f6750524a8d204cf6799361ae2d63c2c3b1fa81220e48325a6de21bb703f",
+      "bytes": 658989,
+      "fetchedAt": "2026-12-31T06:18:49.444Z",
+      "fetchedFrom": "https://www.vill.miho.lg.jp/data/doc/1777247748_doc_165_0.pdf",
+      "excerpt": {
+        "pages": [
+          9,
+          11
+        ],
+        "originalPages": 18,
+        "originalSha256": "07b187b8a8859787f3492a8d96b0414c30e0b2d599a44d2b23d16b03b6d9456b",
+        "originalBytes": 1903296,
+        "reason": "p.4 に人権擁護委員の候補者などの氏名がある。残した2ページにある氏名と写真は議員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "e057RG00000514.html",
+      "sha256": "9188e57050a1e937a9717a7dc2b4e0b232a1f925ebff0ab0d4c64e675bc8c2ab",
+      "bytes": 51900,
+      "fetchedAt": "2026-12-31T06:18:49.772Z",
+      "fetchedFrom": "https://www.vill.miho.lg.jp/reiki_int/reiki_honbun/e057RG00000514.html"
+    }
+  ]
+}

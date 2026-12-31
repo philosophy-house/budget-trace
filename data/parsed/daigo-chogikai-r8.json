@@ -1,0 +1,141 @@
+{
+  "docType": "council-composition",
+  "sourceId": "daigo-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T06:18:57.752Z",
+  "fiscalYear": "R8",
+  "body": "大子町議会",
+  "seats": 11,
+  "asOf": "2026-03-13",
+  "teisu": 11,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 11,
+      "isIndependent": true,
+      "members": [
+        "介川秀男",
+        "高村和成",
+        "根本厚子",
+        "飯村剛",
+        "川井正人",
+        "福田祥江",
+        "須藤明",
+        "菊池靖一",
+        "佐藤正弘",
+        "大森勝夫",
+        "齋藤忠一"
+      ],
+      "locator": {
+        "file": "1777627322_doc_48_0.p3,5.pdf",
+        "page": 5
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "大子町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "大子議会だより No.225（令和8年5月7日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "大子町議会基本条例（平成26年）",
+        "url": "https://www1.g-reiki.net/town.daigo.ibaraki/reiki_honbun/e044RG00000980.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第28号",
+    "billName": "令和８年度大子町一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "1777627322_doc_48_0.p3,5.pdf",
+      "page": 5
+    }
+  },
+  "rosterTitle": "大子議会だより No.225（令和8年5月7日発行）p.5 審議結果の賛否の表",
+  "resultTitle": "大子議会だより No.225（令和8年5月7日発行）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "大子議会だより No.225（令和8年5月7日発行）p.5 審議結果の賛否の表",
+    "sourceFile": "1777627322_doc_48_0.p3,5.pdf",
+    "columns": [
+      {
+        "label": "介川秀男",
+        "faction": "無会派",
+        "member": "介川秀男",
+        "stance": "賛成"
+      },
+      {
+        "label": "高村和成",
+        "faction": "無会派",
+        "member": "高村和成",
+        "stance": "賛成"
+      },
+      {
+        "label": "根本厚子",
+        "faction": "無会派",
+        "member": "根本厚子",
+        "stance": "賛成"
+      },
+      {
+        "label": "飯村剛",
+        "faction": "無会派",
+        "member": "飯村剛",
+        "stance": "賛成"
+      },
+      {
+        "label": "川井正人",
+        "faction": "無会派",
+        "member": "川井正人",
+        "stance": "賛成"
+      },
+      {
+        "label": "福田祥江",
+        "faction": "無会派",
+        "member": "福田祥江",
+        "stance": "賛成"
+      },
+      {
+        "label": "須藤明",
+        "faction": "無会派",
+        "member": "須藤明",
+        "stance": "賛成"
+      },
+      {
+        "label": "菊池靖一",
+        "faction": "無会派",
+        "member": "菊池靖一",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤正弘",
+        "faction": "無会派",
+        "member": "佐藤正弘",
+        "stance": "反対"
+      },
+      {
+        "label": "大森勝夫",
+        "faction": "無会派",
+        "member": "大森勝夫",
+        "stance": "議長"
+      },
+      {
+        "label": "齋藤忠一",
+        "faction": "無会派",
+        "member": "齋藤忠一",
+        "stance": "賛成"
+      }
+    ]
+  }
+}

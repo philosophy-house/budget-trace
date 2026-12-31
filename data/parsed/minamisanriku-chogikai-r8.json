@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "minamisanriku-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T06:26:31.511Z",
+  "fiscalYear": "R8",
+  "body": "南三陸町議会",
+  "seats": 13,
+  "asOf": "2026-03-16",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "南三陸町議会 議員名簿（2025年12月4日更新）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "南三陸町議会だより 第81号（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "南三陸町議会基本条例",
+        "url": "https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000878.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第７０号",
+    "billName": "令和８年度南三陸町一般会計予算",
+    "sessionLabel": "令和７年度南三陸町議会３月会議",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "可決",
+    "locator": {
+      "file": "r08-03t-06-0316_.p1,3,6.pdf",
+      "page": 3
+    }
+  },
+  "rosterTitle": "令和7年度南三陸町議会3月会議 会議録（第6日目）",
+  "resultTitle": "令和7年度南三陸町議会3月会議 会議録（第6日目）"
+}
