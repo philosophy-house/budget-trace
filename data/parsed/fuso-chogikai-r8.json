@@ -3,7 +3,7 @@
   "sourceId": "fuso-chogikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-31T06:10:03.506Z",
+  "parsedAt": "2026-12-31T06:16:37.638Z",
   "fiscalYear": "R8",
   "body": "扶桑町議会",
   "seats": 16,
@@ -105,7 +105,7 @@
       "page": 2
     }
   },
-  "rosterTitle": "扶桑町議会だより 第268号（令和8年5月1日）p.4・5 一般質問（議員名と会派名）",
+  "rosterTitle": "扶桑町議会だより 第268号（令和8年5月1日）p.4・5 令和8年度 予算への評価（議員名と会派名）",
   "resultTitle": "令和8年3月定例会 審議結果",
   "votes": {
     "basis": "member",

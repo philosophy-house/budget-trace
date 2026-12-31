@@ -41997,7 +41997,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       },
       "sourceTitle": "令和8年度 扶桑町議会の構成（会派別議席数・賛否）と当初予算の議決",
       "roster": {
-        "title": "扶桑町議会だより 第268号（令和8年5月1日）p.4・5 一般質問（議員名と会派名）",
+        "title": "扶桑町議会だより 第268号（令和8年5月1日）p.4・5 令和8年度 予算への評価（議員名と会派名）",
         "localUrl": "/sources/fuso-chogikai-r8/268.p4-5,8.pdf",
         "originUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf",
         "archiveUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf"
