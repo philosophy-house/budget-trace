@@ -8755,8 +8755,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "fyLabel": "令和8年度 当初予算",
       "body": "嵐山町議会",
       "seats": 12,
-      "asOf": "2026-03-01",
-      "asOfLabel": "2026年3月1日",
+      "asOf": "2026-03-17",
+      "asOfLabel": "2026年3月17日",
       "factions": [
         {
           "name": "政友会",

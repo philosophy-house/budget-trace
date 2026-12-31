@@ -32,28 +32,28 @@
         "originalPages": 326,
         "originalSha256": "f3df4dae9af8ecda16883e747b0bb6cdf54f5aa4c110aa6704a3eb38dd487d91",
         "originalBytes": 4399576,
-        "reason": "全326ページの一般質問や質疑に住民の話が出てくるため、全ページを確かめて丸ごと入れることはせず、要るページだけにした。残した3ページは議員と、職名つきの町長・職員の氏名だけ（2026-12-31 に画像と文字で確認）"
+        "reason": "p.85〜86 に、特定の地区の元区長に触れた発言がある（氏名は無い）。全326ページのほかのページは、1枚ずつは確かめていない。残した3ページは議員と、職名つきの町長・職員の氏名だけ（2026-12-31 に画像と文字で確認）"
       }
     },
     {
       "filename": "R7ha.pdf",
       "sha256": "3cf023e55ea2124d0a811fa6cd4e7d221ced6403010e927561e66ac56c8ea838",
       "bytes": 54912,
-      "fetchedAt": "2026-12-31T06:16:56.879Z",
+      "fetchedAt": "2026-12-31T06:24:03.477Z",
       "fetchedFrom": "https://www.town.ranzan.saitama.jp/cmsfiles/contents/0000007/7879/R7ha.pdf"
     },
     {
       "filename": "R7.si.pdf",
       "sha256": "2ec796f82eb3d10fa1a5cf632a824f5ca445973fb8569554520b90c57b462122",
       "bytes": 60669,
-      "fetchedAt": "2026-12-31T06:16:57.299Z",
+      "fetchedAt": "2026-12-31T06:24:04.286Z",
       "fetchedFrom": "https://www.town.ranzan.saitama.jp/cmsfiles/contents/0000007/7879/R7.si.pdf"
     },
     {
       "filename": "R7.Izu.pdf",
       "sha256": "b9c649d3d34e92b24290426c6e68aefb767af449335e20b97ed7ecf9089a0170",
       "bytes": 56496,
-      "fetchedAt": "2026-12-31T06:16:57.708Z",
+      "fetchedAt": "2026-12-31T06:24:04.866Z",
       "fetchedFrom": "https://www.town.ranzan.saitama.jp/cmsfiles/contents/0000007/7879/R7.Izu.pdf"
     }
   ]
