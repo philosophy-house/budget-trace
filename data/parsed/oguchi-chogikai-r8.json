@@ -1,0 +1,97 @@
+{
+  "docType": "council-composition",
+  "sourceId": "oguchi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T10:58:15.144Z",
+  "fiscalYear": "R8",
+  "body": "大口町議会",
+  "seats": 15,
+  "asOf": "2025-07-04",
+  "teisu": 15,
+  "factions": [
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "佐名かよ子"
+      ],
+      "locator": {
+        "file": "2738.htm",
+        "row": 1
+      }
+    },
+    {
+      "name": "新郷クラブ",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "宮川基英"
+      ],
+      "locator": {
+        "file": "2738.htm",
+        "row": 2
+      }
+    },
+    {
+      "name": "大政クラブ",
+      "seats": 11,
+      "isIndependent": false,
+      "members": [
+        "齊木一三",
+        "江口昌史",
+        "大竹伸一",
+        "鈴木和江",
+        "藤田敏英",
+        "仙田王一",
+        "松本佳子",
+        "社本與七",
+        "飯田正志",
+        "酒井一平",
+        "山﨑卓美"
+      ],
+      "locator": {
+        "file": "2738.htm",
+        "row": 3
+      }
+    },
+    {
+      "name": "日本共産党大口町議団",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "江幡満世志"
+      ],
+      "locator": {
+        "file": "2738.htm",
+        "row": 4
+      }
+    },
+    {
+      "name": "鈴和(れいわ)クラブ",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "丹羽勉"
+      ],
+      "locator": {
+        "file": "2738.htm",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "20",
+    "billName": "令和８年度大口町一般会計予算",
+    "sessionLabel": "令和８年第１回大口町議会定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "2739.htm"
+    }
+  },
+  "rosterTitle": "大口町議会 会派別名簿（令和7年7月4日現在）",
+  "resultTitle": "令和8年第1回大口町議会定例会 議案、議決結果一覧"
+}
