@@ -1,0 +1,42 @@
+{
+  "sourceId": "kawamata-chogikai-r8",
+  "files": [
+    {
+      "filename": "24711.p6.pdf",
+      "sha256": "b577cbb9f715793258b3153ea1828c1c8925d1f9f6b7d20d4849059902ebb9c1",
+      "bytes": 776990,
+      "fetchedAt": "2026-12-31T11:42:59.451Z",
+      "fetchedFrom": "https://www.town.kawamata.lg.jp/uploaded/attachment/24711.pdf",
+      "excerpt": {
+        "pages": [
+          6
+        ],
+        "originalPages": 20,
+        "originalSha256": "bc9464cfed32443931c5406dc694925dc0dfae4818c59ed600f64d9385bc15b2",
+        "originalBytes": 17888435,
+        "reason": "全体版には、陳情を出した団体の代表者の氏名と住所（p.8）や、町民の氏名（p.20）がある。残すのは、議案の審議結果の p.6 だけ。表とイラストだけで、人の氏名が無いことを目で確かめた"
+      }
+    },
+    {
+      "filename": "GetText3.exe",
+      "sha256": "51acb52e02395c06eafeda94cbca7d343235a5a73a12641c317980befe3f0ad5",
+      "bytes": 642,
+      "fetchedAt": "2026-12-31T11:42:59.898Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/kawamata/cgi-bin3/GetText3.exe?q2w6vi30buug94v749/R080319A/32982/10/1//0/0"
+    },
+    {
+      "filename": "c519RG00000011.html",
+      "sha256": "fdb51399ce1eddcfa172f9e39b46ee911fd372540b09fe769d47953cd63a6e4f",
+      "bytes": 9272,
+      "fetchedAt": "2026-12-31T11:43:00.336Z",
+      "fetchedFrom": "https://www1.g-reiki.net/kawamata/reiki_honbun/c519RG00000011.html"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "c08b5d6f3fbc942b6f054e1872e48d2c2a8666647fa6ddd765480785fe19a2a4",
+      "bytes": 14939,
+      "fetchedAt": "2026-12-31T11:43:00.764Z",
+      "fetchedFrom": "https://www1.g-reiki.net/kawamata/reiki_taikei/r_taikei_02.html"
+    }
+  ]
+}

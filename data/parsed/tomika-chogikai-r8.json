@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tomika-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:55:59.402Z",
+  "fiscalYear": "R8",
+  "body": "富加町議会",
+  "seats": 8,
+  "asOf": "2026-03-13",
+  "teisu": 8,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "富加町議会 議員名簿（2024年6月6日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "富加町議会だより No.201（2026年5月）"
+      },
+      {
+        "kind": "例規集",
+        "title": "富加町例規集 議会の編の目次",
+        "url": "https://www1.g-reiki.net/tomika/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第17号",
+    "billName": "令和８年度加茂郡富加町一般会計予算",
+    "sessionLabel": "令和８年第１回富加町議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "_____2026.5___No.201_.p4,9.pdf",
+      "page": 9
+    }
+  },
+  "rosterTitle": "富加町議会だより No.201 p.9 審議の結果",
+  "resultTitle": "富加町議会だより No.201 p.9 審議の結果"
+}

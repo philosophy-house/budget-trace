@@ -1,0 +1,35 @@
+{
+  "sourceId": "shimogo-chogikai-r8",
+  "files": [
+    {
+      "filename": "3801.pdf",
+      "sha256": "c30222b1ea710a81c2bdc1bd4d376cd39ced9d5411d1e58fb73bfe734bedf5dd",
+      "bytes": 89368,
+      "fetchedAt": "2026-12-31T11:40:36.807Z",
+      "fetchedFrom": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3801.pdf"
+    },
+    {
+      "filename": "3750.p2.pdf",
+      "sha256": "7e31311e13ef03943af21adc8fc664baa53d3056ca3c67f9e3d50635b5e284a4",
+      "bytes": 414324,
+      "fetchedAt": "2026-12-31T11:40:37.866Z",
+      "fetchedFrom": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3750.pdf",
+      "excerpt": {
+        "pages": [
+          2
+        ],
+        "originalPages": 16,
+        "originalSha256": "e38a6a6914de8c030050cab52bf8850e3a31b031039a6b58b9e0586628dcface",
+        "originalBytes": 1846566,
+        "reason": "全体版には議員でない人の写る写真がある（p.16 など）。残すのは、議員定数の議決の記事がある p.2 だけ。このページの写真は公園と、人のいない議場で、人の氏名も無いことを目で確かめた"
+      }
+    },
+    {
+      "filename": "H503901010014_j.html",
+      "sha256": "a351a8a54636d1b2ff6a583dd2a82fbb5453a5006e825926ad18bdd2fa5bc76d",
+      "bytes": 41344,
+      "fetchedAt": "2026-12-31T11:40:38.326Z",
+      "fetchedFrom": "https://www.town.shimogo.fukushima.jp/section/reiki/H503901010014/H503901010014_j.html"
+    }
+  ]
+}

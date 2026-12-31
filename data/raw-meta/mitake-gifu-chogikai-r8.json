@@ -1,0 +1,37 @@
+{
+  "sourceId": "mitake-gifu-chogikai-r8",
+  "files": [
+    {
+      "filename": "560eccbd0f6dde42b25409eee59d2b50.p1,10,19.pdf",
+      "sha256": "82705684cbcdc320c2c8efb2fccff68ee4e5a85cf805be5fb936adea4f20aaed",
+      "bytes": 159166,
+      "fetchedAt": "2026-12-31T11:24:56.366Z",
+      "fetchedFrom": "https://www.town.mitake.lg.jp/wp-content/uploads/560eccbd0f6dde42b25409eee59d2b50.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          10,
+          19
+        ],
+        "originalPages": 20,
+        "originalSha256": "c1e841d0804e49f20ea590fcc05514c1ba5c38833d9ba25d459cedb32af34feb",
+        "originalBytes": 208837,
+        "reason": "全20ページのうち、ほかのページは1枚ずつは確かめていない。残した3ページは議長の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "q100RG00001698.html",
+      "sha256": "16888755ec520103bc7d58e888a8bdeedddf2e4241d6a2ecfddbe91179975c82",
+      "bytes": 53069,
+      "fetchedAt": "2026-12-31T11:24:56.741Z",
+      "fetchedFrom": "https://www.town.mitake.lg.jp/reiki_int/reiki_honbun/q100RG00001698.html"
+    },
+    {
+      "filename": "q100RG00000010.html",
+      "sha256": "74324359afc4bb6c04a717643c81c640bfdc522ad75fe6dc69dae412ed825898",
+      "bytes": 11612,
+      "fetchedAt": "2026-12-31T11:24:57.142Z",
+      "fetchedFrom": "https://www.town.mitake.lg.jp/reiki_int/reiki_honbun/q100RG00000010.html"
+    }
+  ]
+}

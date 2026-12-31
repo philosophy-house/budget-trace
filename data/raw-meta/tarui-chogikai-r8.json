@@ -1,0 +1,42 @@
+{
+  "sourceId": "tarui-chogikai-r8",
+  "files": [
+    {
+      "filename": "13236.pdf",
+      "sha256": "2b61503f5acbb35582743b732de529d507aee35452929c95c87420016bd143bb",
+      "bytes": 233277,
+      "fetchedAt": "2026-12-31T11:24:55.351Z",
+      "fetchedFrom": "https://www.town.tarui.lg.jp/uploaded/attachment/13236.pdf"
+    },
+    {
+      "filename": "15133.p15.pdf",
+      "sha256": "14d8407a44f0c27e05151b0520b92089a37c61c536e8c3cd27205c44137057c4",
+      "bytes": 177481,
+      "fetchedAt": "2026-12-31T11:24:56.731Z",
+      "fetchedFrom": "https://www.town.tarui.lg.jp/uploaded/attachment/15133.pdf",
+      "excerpt": {
+        "pages": [
+          15
+        ],
+        "originalPages": 18,
+        "originalSha256": "dfd47aa105c5dc339da9a52b9ba8068d36a20e5c1966447834c3a57afbb3e23f",
+        "originalBytes": 225896,
+        "reason": "p.9 に人権擁護委員の候補者の氏名がある。残した p.15 は議員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "1206.html",
+      "sha256": "ee52ac2a46d229b0de331e9f80048fd37ae837504dd929a9af718041f5c0f021",
+      "bytes": 48245,
+      "fetchedAt": "2026-12-31T11:24:57.071Z",
+      "fetchedFrom": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "6ea431f16270decfe1fd798643aa06634137348ae05aa36bad186b15af85bf25",
+      "bytes": 18288,
+      "fetchedAt": "2026-12-31T11:24:57.496Z",
+      "fetchedFrom": "https://www.town.tarui.lg.jp/reiki_int/reiki_taikei/r_taikei_02.html"
+    }
+  ]
+}

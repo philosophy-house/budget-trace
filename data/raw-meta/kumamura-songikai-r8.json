@@ -1,0 +1,43 @@
+{
+  "sourceId": "kumamura-songikai-r8",
+  "files": [
+    {
+      "filename": "3_2080_1554_up_ingcxqir.pdf",
+      "sha256": "dd355960dc67a3137220337f141ee2097a64f84bdbb94f15f9b73967be9fff4c",
+      "bytes": 118092,
+      "fetchedAt": "2026-12-31T11:24:13.086Z",
+      "fetchedFrom": "https://www.kumamura.com/kiji0032080/3_2080_1554_up_ingcxqir.pdf"
+    },
+    {
+      "filename": "3_2080_1600_up_8w06h5w5.p1,33.pdf",
+      "sha256": "e0fa8e2dce98338b7549b639e9723246f844ddb9272c8e5e0b654be982b3fa0b",
+      "bytes": 450857,
+      "fetchedAt": "2026-12-31T11:24:15.563Z",
+      "fetchedFrom": "https://www.kumamura.com/kiji0032080/3_2080_1600_up_8w06h5w5.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          33
+        ],
+        "originalPages": 48,
+        "originalSha256": "a1d67c9fc6ac5fe313ae87b5a0786818dbd0ed59acf7e1db673506242766cde1",
+        "originalBytes": 710593,
+        "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残した2ページにある氏名は、議員と、職名つきの村の職員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "bunya_0020000.html",
+      "sha256": "5f0bf9a1e062e5455b3a8b9f9206362a30e22eb0765fba2b3f43968c0c72e93c",
+      "bytes": 6680,
+      "fetchedAt": "2026-12-31T11:24:15.936Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/kuma/d1w_reiki/bunya_0020000.html"
+    },
+    {
+      "filename": "H414901010021_j.html",
+      "sha256": "64ef0fe55514253809b665720e34e4b8051996fc9f3966c222734232b4734b9e",
+      "bytes": 12391,
+      "fetchedAt": "2026-12-31T11:24:16.325Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/kuma/d1w_reiki/H414901010021/H414901010021_j.html"
+    }
+  ]
+}

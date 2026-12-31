@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kawabe-gifu-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:26:17.654Z",
+  "fiscalYear": "R8",
+  "body": "川辺町議会",
+  "seats": 9,
+  "asOf": "2026-03-13",
+  "teisu": 9,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "川辺町議会 議員名簿（令和7年4月28日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "かわべ議会だより No.187（2026年5月14日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "川辺町議会基本条例",
+        "url": "https://www1.g-reiki.net/kawabe/reiki_honbun/i363RG00000501.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第15号",
+    "billName": "令和８年度川辺町一般会計予算",
+    "sessionLabel": "令和８年川辺町議会第１回定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "可決",
+    "locator": {
+      "file": "第１回定例会（3.3-13）HP用.p16,31.pdf",
+      "page": 31
+    }
+  },
+  "rosterTitle": "令和8年川辺町議会第1回定例会 会議録（3月3日～13日）",
+  "resultTitle": "令和8年川辺町議会第1回定例会 会議録（3月3日～13日）"
+}

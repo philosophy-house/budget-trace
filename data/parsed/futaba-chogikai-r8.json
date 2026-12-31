@@ -1,0 +1,125 @@
+{
+  "docType": "council-composition",
+  "sourceId": "futaba-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:04:21.397Z",
+  "fiscalYear": "R8",
+  "body": "双葉町議会",
+  "seats": 8,
+  "asOf": "2026-03-18",
+  "teisu": 8,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 8,
+      "isIndependent": true,
+      "members": [
+        "渡部昭洋",
+        "山根辰洋",
+        "小川貴永",
+        "伊藤哲雄",
+        "作本信一",
+        "菅野博紀",
+        "高萩文孝",
+        "岩本久人"
+      ],
+      "locator": {
+        "file": "155.p5.pdf",
+        "page": 5
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "双葉町議会 議員名簿（2025年3月19日更新）",
+        "url": "https://www.town.fukushima-futaba.lg.jp/2643.htm"
+      },
+      {
+        "kind": "議会だより",
+        "title": "議会だよりふたば 第155号（令和8年6月発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "双葉町例規集 議会の編の目次",
+        "url": "https://www1.g-reiki.net/futaba/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第28号",
+    "billName": "令和８年度双葉町一般会計予算",
+    "sessionLabel": "令和８年第1回議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "12672.htm"
+    }
+  },
+  "rosterTitle": "議会だよりふたば 第155号（令和8年6月発行）p.5 3月定例会の採決状況",
+  "resultTitle": "令和8年第1回議会定例会【3月】審議結果（2026年3月18日更新）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "議会だよりふたば 第155号（令和8年6月発行）p.5 3月定例会の採決状況",
+    "sourceFile": "155.p5.pdf",
+    "columns": [
+      {
+        "label": "渡部昭洋",
+        "faction": "無会派",
+        "member": "渡部昭洋",
+        "stance": "賛成"
+      },
+      {
+        "label": "山根辰洋",
+        "faction": "無会派",
+        "member": "山根辰洋",
+        "stance": "賛成"
+      },
+      {
+        "label": "小川貴永",
+        "faction": "無会派",
+        "member": "小川貴永",
+        "stance": "賛成"
+      },
+      {
+        "label": "伊藤哲雄",
+        "faction": "無会派",
+        "member": "伊藤哲雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "作本信一",
+        "faction": "無会派",
+        "member": "作本信一",
+        "stance": "賛成"
+      },
+      {
+        "label": "菅野博紀",
+        "faction": "無会派",
+        "member": "菅野博紀",
+        "stance": "賛成"
+      },
+      {
+        "label": "高萩文孝",
+        "faction": "無会派",
+        "member": "高萩文孝",
+        "stance": "反対"
+      },
+      {
+        "label": "岩本久人",
+        "faction": "無会派",
+        "member": "岩本久人",
+        "stance": "議長"
+      }
+    ]
+  }
+}

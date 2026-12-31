@@ -1,0 +1,33 @@
+{
+  "sourceId": "namie-chogikai-r8",
+  "files": [
+    {
+      "filename": "42962.html",
+      "sha256": "f0cf79ff9ce42bda6fbf69b8075b45a275b7bf3d132d583db3a17d4a855187a5",
+      "bytes": 39121,
+      "fetchedAt": "2026-12-31T11:40:28.019Z",
+      "fetchedFrom": "https://www.town.namie.fukushima.jp/site/gikai/42962.html"
+    },
+    {
+      "filename": "24608.pdf",
+      "sha256": "183c3e3dc01e21510a1aa29e230105235d9842015aa11265e6be0e7b0f868ad1",
+      "bytes": 178793,
+      "fetchedAt": "2026-12-31T11:40:28.702Z",
+      "fetchedFrom": "https://www.town.namie.fukushima.jp/uploaded/attachment/24608.pdf"
+    },
+    {
+      "filename": "giinkousei.html",
+      "sha256": "8c825b6a00df58b70050de1fe9b8e7ac8e8e0f1925cdf771830bd2b69908d378",
+      "bytes": 33215,
+      "fetchedAt": "2026-12-31T11:40:29.141Z",
+      "fetchedFrom": "https://www.town.namie.fukushima.jp/site/gikai/giinkousei.html"
+    },
+    {
+      "filename": "c586RG00000030.html",
+      "sha256": "055c3424427ffad2755439b684ccfa58316199e7e6be374a337a417d33280817",
+      "bytes": 63854,
+      "fetchedAt": "2026-12-31T11:40:29.583Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.namie.fukushima/reiki_honbun/c586RG00000030.html"
+    }
+  ]
+}

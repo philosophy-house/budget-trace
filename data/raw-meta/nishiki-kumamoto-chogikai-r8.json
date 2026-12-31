@@ -1,0 +1,36 @@
+{
+  "sourceId": "nishiki-kumamoto-chogikai-r8",
+  "files": [
+    {
+      "filename": "3_1174_3113_up_rowq861r.p47,93.pdf",
+      "sha256": "fce35e67fc18e1f0a31f11fd80171ca6ab4109b2c45a0d43115925ee06a635ed",
+      "bytes": 433809,
+      "fetchedAt": "2026-12-31T11:24:10.781Z",
+      "fetchedFrom": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031174/3_1174_3113_up_rowq861r.pdf",
+      "excerpt": {
+        "pages": [
+          47,
+          93
+        ],
+        "originalPages": 98,
+        "originalSha256": "6812b9dd6a38143d2adbbf0bf022a36778ce48b75453f4b592cbf05c8eec472f",
+        "originalBytes": 1277865,
+        "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残したページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "q470RG00000620.html",
+      "sha256": "6a338df2030be2f598a6c13599aa772e2f68df7e3a68a63ce8a9fb33917cec92",
+      "bytes": 51904,
+      "fetchedAt": "2026-12-31T11:24:11.188Z",
+      "fetchedFrom": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000620.html"
+    },
+    {
+      "filename": "q470RG00000009.html",
+      "sha256": "a6f34edcd19c8a40e6df4a3786a355c24c7050728f64a8cae0dac1783c99db6f",
+      "bytes": 9158,
+      "fetchedAt": "2026-12-31T11:24:11.681Z",
+      "fetchedFrom": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000009.html"
+    }
+  ]
+}
