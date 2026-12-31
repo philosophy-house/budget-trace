@@ -70794,5 +70794,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100",
     "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "page"
+  },
+  "/sources/fuso-chogikai-r8/268.p4-5,8.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf",
+    "license": "扶桑町公式ホームページに掲載されている情報等の著作権は、扶桑町が所有しております。掲載内容を無断で転載・複製等などは著作権の侵害となり法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/fuso-chogikai-r8/r8.3kekka.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.3kekka.pdf",
+    "license": "扶桑町公式ホームページに掲載されている情報等の著作権は、扶桑町が所有しております。掲載内容を無断で転載・複製等などは著作権の侵害となり法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/fuso-chogikai-r8/1002215.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/gikai/1002215.html",
+    "license": "扶桑町公式ホームページに掲載されている情報等の著作権は、扶桑町が所有しております。掲載内容を無断で転載・複製等などは著作権の侵害となり法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/fuso-chogikai-r8/GetText3_R080325A_14.html": {
+    "mode": "origin",
+    "href": "https://www.kensakusystem.jp/fuso/cgi-bin3/GetText3.exe?7dqk207rem2n02i7ej/R080325A/14/10/1//0/0",
+    "license": "扶桑町公式ホームページに掲載されている情報等の著作権は、扶桑町が所有しております。掲載内容を無断で転載・複製等などは著作権の侵害となり法律で禁止されています。",
+    "target": "file"
   }
 };

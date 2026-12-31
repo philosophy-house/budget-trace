@@ -92918,6 +92918,46 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第257巡ここまで ----
+  // 扶桑町（愛知県・団体コード 233625）。第250巡（§6-65）で個人の情報のため見送り、第258巡に抜粋の決まり（§6-69）で収録。docs §6-72
+  // 発行元（town.fuso.lg.jp）は自動取得を弾くので、原典は予算の行（fuso-yosansho-*）と同じく WARP の id_。会議録検索（kensakusystem.jp・守口と同じ GET の固定 URL・Shift_JIS の HTML）だけは発行元から直接
+  // 会派: だより268号 p.4・5「令和8年度 予算への評価」は16人全員に「氏名＋議員（会派名）」がある（label 方式）。p.8 の賛否表の表頭は「兼松伸行」の「兼」が文字の層に無く、会派の照合には使えない
+  // 賛否: p.8 第27号。記号の並びは文字の層で「〇×11・ｰ・●〇●」。欠席の「＼」は罫線で文字が無く、議長の印「ｰ」は凡例の「－」と字が違うので ignoreChars で外し、2人とも blank で原文を付ける。欠席の原文は議決当日の会議録の「欠席議員（１名）」
+  // 会議録の1ページ目に載る議員以外の氏名は、職名つきの説明員と議会事務局の職員だけ（目視）
+  // ライセンス・noDeepLink は予算の行と同じ
+  {
+    id: "fuso-chogikai-r8",
+    title: "令和8年度 扶桑町議会の構成（会派別議席数・賛否）と当初予算の議決",
+    publisher: "扶桑町議会",
+    url: null,
+    urls: [
+      "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf",
+      "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.3kekka.pdf",
+      "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/gikai/1002215.html",
+      "https://www.kensakusystem.jp/fuso/cgi-bin3/GetText3.exe?7dqk207rem2n02i7ej/R080325A/14/10/1//0/0",
+    ],
+    landingPage: "https://www.town.fuso.lg.jp/gikai/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "扶桑町議会（定数16・団体コード233625）",
+    license: FUSO_LICENSE,
+    excerpts: [
+      {"url": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf", "pages": [4, 5, 8], "originalSha256": "a53f8cac7addec665906731c6151f366f49aba3befc4f678f71e8c76fb3c225e", "reason": "ほかのページに町民を紹介する欄がある。残した p.4・5（議員ごとの予算への評価の欄）と p.8（賛否の表）は、氏名も写真も議員だけ。p.4 に、欠席した議員の欠席の理由の記載がある（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "扶桑町議会",
+      asOf: "2026-03-25",
+      asOfText: "令和8年第2回（3月）扶桑町議会定例会",
+      teisu: 16,
+      teisuText: "議員の定数は「扶桑町議会議員定数条例」により、16人です。",
+      teisuUrl: "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/gikai/1002215.html",
+      vacancies: 0,
+      roster: {"url": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf", "title": "扶桑町議会だより 第268号（令和8年5月1日）p.4・5 令和8年度 予算への評価（議員名と会派名）", "confirmUrls": ["https://www.kensakusystem.jp/fuso/cgi-bin3/GetText3.exe?7dqk207rem2n02i7ej/R080325A/14/10/1//0/0"]},
+      factions: [{"name": "桑政クラブ", "label": "桑政クラブ", "noDeclaredCount": true, "members": ["市橋英男", "伊藤猛", "兼松伸行", "近藤裕", "澤田憲宏", "杉浦敏男", "間宮幹男"]}, {"name": "新政クラブ", "label": "新政クラブ", "noDeclaredCount": true, "members": ["片野泰雅", "千田勝文", "高橋怜央", "和田佳活"]}, {"name": "ふそう立志会", "label": "ふそう立志会", "noDeclaredCount": true, "members": ["大河原光雄", "丹羽友樹"]}, {"name": "日本共産党", "label": "日本共産党", "noDeclaredCount": true, "members": ["荒木孝三"]}, {"name": "公明党", "label": "公明党", "noDeclaredCount": true, "members": ["佐藤智恵子"]}, {"name": "無所属", "label": "無所属", "noDeclaredCount": true, "members": ["山田惇起"], "independent": true}],
+      votes: {"url": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf", "title": "扶桑町議会だより 第268号（令和8年5月1日）p.8 議案の賛否", "basis": "member", "legend": {"○": "賛成", "●": "反対"}, "legendText": "○：賛成 ●：反対 ＼：欠席 －：議長は採決に加わらない。", "anchor": "令和8年度扶桑町一般会計予算", "symbols": "○○○○○○○○○○○●○●", "ignoreChars": "ー", "headerBbox": true, "columns": [{"label": "市橋英男"}, {"label": "伊藤猛"}, {"label": "近藤裕"}, {"label": "澤田憲宏"}, {"label": "杉浦敏男"}, {"label": "間宮幹男"}, {"label": "片野泰雅"}, {"label": "千田勝文"}, {"label": "高橋怜央"}, {"label": "和田佳活"}, {"label": "大河原光雄"}, {"label": "荒木孝三"}, {"label": "佐藤智恵子"}, {"label": "山田惇起"}], "blank": [{"label": "兼松伸行", "stance": "欠席", "evidence": "欠席議員（１名） ７番 兼松伸行", "evidenceUrl": "https://www.kensakusystem.jp/fuso/cgi-bin3/GetText3.exe?7dqk207rem2n02i7ej/R080325A/14/10/1//0/0"}, {"label": "丹羽友樹", "stance": "議長", "evidence": "丹羽友樹議長", "evidenceUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf"}]},
+      resolution: {"url": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.3kekka.pdf", "title": "令和8年3月定例会 審議結果", "billNo": "第27号", "billName": "令和８年度扶桑町一般会計予算", "sessionLabel": "令和8年第2回定例会", "alsoUrls": ["https://www.kensakusystem.jp/fuso/cgi-bin3/GetText3.exe?7dqk207rem2n02i7ej/R080325A/14/10/1//0/0"], "decidedDate": "2026-03-25", "result": "原案可決"},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
