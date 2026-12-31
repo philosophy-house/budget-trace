@@ -73538,6 +73538,29 @@
       "checkedAt": "2026-10-02T11:56:23.527Z"
     },
     {
+      "sourceId": "naganohara-chogikai-r8",
+      "url": "https://www.town.naganohara.gunma.jp/administration/?content=320",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260717235632/http://www.town.naganohara.gunma.jp/administration/?content=320",
+      "waybackTimestamp": "20260717235632",
+      "checkedAt": "2026-12-31T02:19:10.985Z",
+      "sha256Match": false,
+      "waybackBytes": 24759,
+      "rawSha256": "a19d47a826e18026ad624284da64d2cd5ea3582dc520e3acb1ff491b71b03808",
+      "waybackPartial": true
+    },
+    {
+      "sourceId": "naganohara-chogikai-r8",
+      "url": "https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231021852/https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf",
+      "waybackTimestamp": "20261231021852",
+      "checkedAt": "2026-12-31T02:23:15.799Z",
+      "sha256Match": true,
+      "waybackBytes": 2864411,
+      "rawSha256": "a335e98919b249ad62f0e145f2616070e3ca0f8d82e168fc1e7055067d33e644"
+    },
+    {
       "sourceId": "naganoken-yosansho-r8",
       "url": "https://www.pref.nagano.lg.jp/zaisei/kensei/soshiki/yosan/r08/documents/r0802_yosetsu_sokatsu.pdf",
       "kind": "file",
@@ -114402,7 +114425,7 @@
       "kind": "file",
       "waybackUrl": "https://web.archive.org/web/20261230100724/https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
       "waybackTimestamp": "20261230100724",
-      "checkedAt": "2026-12-30T10:41:07.503Z"
+      "checkedAt": "2026-12-31T02:20:49.530Z"
     },
     {
       "sourceId": "shodoshima-chogikai-r8",
@@ -114411,6 +114434,14 @@
       "waybackUrl": "https://web.archive.org/web/20261230100551/https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html",
       "waybackTimestamp": "20261230100551",
       "checkedAt": "2026-12-30T10:41:08.315Z"
+    },
+    {
+      "sourceId": "shodoshima-chogikai-r8",
+      "url": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261230104105/https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
+      "waybackTimestamp": "20261230104105",
+      "checkedAt": "2026-12-31T02:19:28.106Z"
     },
     {
       "sourceId": "shodoshima-chogikai-r8",
