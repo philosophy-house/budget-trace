@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "ishikawa-fukushima-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:40:34.177Z",
+  "fiscalYear": "R8",
+  "body": "石川町議会",
+  "seats": 14,
+  "asOf": "2026-03-17",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "石川町議会 議員名簿（議席番号順・任期 令和5年9月15日〜令和9年9月14日）",
+        "url": "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "石川町議会だより No.230（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "石川町議会基本条例",
+        "url": "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第１２号",
+    "billName": "令和８年度石川町一般会計予算",
+    "sessionLabel": "令和８年 第１回 定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "可決",
+    "locator": {
+      "file": "h801gikai09.p1-2.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "石川町議会議決一覧表（令和8年第1回定例会）",
+  "resultTitle": "石川町議会議決一覧表（令和8年第1回定例会）"
+}

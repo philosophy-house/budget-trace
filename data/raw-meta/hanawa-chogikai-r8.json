@@ -1,0 +1,33 @@
+{
+  "sourceId": "hanawa-chogikai-r8",
+  "files": [
+    {
+      "filename": "1773730197_doc_35_0.pdf",
+      "sha256": "4b860735aaf1c6119380e4d77217ee38f6c54334ad4d4daa3c33db0e3a06b349",
+      "bytes": 387281,
+      "fetchedAt": "2026-12-31T11:40:03.420Z",
+      "fetchedFrom": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf"
+    },
+    {
+      "filename": "page002501.html",
+      "sha256": "04eb74ad92aedad9a64e7c9812f774c9a5209b64d99c1e160416c8d9b82dcef6",
+      "bytes": 11989,
+      "fetchedAt": "2026-12-31T11:40:04.040Z",
+      "fetchedFrom": "https://www.town.hanawa.fukushima.jp/page/page002501.html"
+    },
+    {
+      "filename": "content110001241.htm",
+      "sha256": "7f57e58057901189027aeaaea8fadc9ba7ab3332ddd6904e76f3a005cd97a7e5",
+      "bytes": 33474,
+      "fetchedAt": "2026-12-31T11:40:04.472Z",
+      "fetchedFrom": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110001241.htm"
+    },
+    {
+      "filename": "content110000010.htm",
+      "sha256": "5982c892c27d55fbd7888ba3fad5af0272d9b038d83f7b526025099bc55a04f8",
+      "bytes": 17047,
+      "fetchedAt": "2026-12-31T11:40:04.915Z",
+      "fetchedFrom": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110000010.htm"
+    }
+  ]
+}
