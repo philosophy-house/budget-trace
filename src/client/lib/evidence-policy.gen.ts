@@ -70800,5 +70800,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html",
     "license": "八千代町公式ホームページに記載される記事、画像、データ等の著作権は、八千代町に帰属します。その全てについて、「私的利用のための複製」や「引用」など、著作権法上認められる場合を除き、八千代町の許可を得ないまま転載することはお断りします。",
     "target": "page"
+  },
+  "/sources/fuso-chogikai-r8/268.p4-5,8.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf",
+    "license": "扶桑町公式ホームページに掲載されている情報等の著作権は、扶桑町が所有しております。掲載内容を無断で転載・複製等などは著作権の侵害となり法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/fuso-chogikai-r8/r8.3kekka.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.3kekka.pdf",
+    "license": "扶桑町公式ホームページに掲載されている情報等の著作権は、扶桑町が所有しております。掲載内容を無断で転載・複製等などは著作権の侵害となり法律で禁止されています。",
+    "target": "file"
+  },
+  "/sources/fuso-chogikai-r8/1002215.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/gikai/1002215.html",
+    "license": "扶桑町公式ホームページに掲載されている情報等の著作権は、扶桑町が所有しております。掲載内容を無断で転載・複製等などは著作権の侵害となり法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/fuso-chogikai-r8/GetText3_R080325A_14.html": {
+    "mode": "origin",
+    "href": "https://www.kensakusystem.jp/fuso/cgi-bin3/GetText3.exe?7dqk207rem2n02i7ej/R080325A/14/10/1//0/0",
+    "license": "扶桑町公式ホームページに掲載されている情報等の著作権は、扶桑町が所有しております。掲載内容を無断で転載・複製等などは著作権の侵害となり法律で禁止されています。",
+    "target": "file"
   }
 };
