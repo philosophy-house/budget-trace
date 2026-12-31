@@ -70302,5 +70302,101 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://kaiseigikai.kanagawa.jp/representative/",
     "license": "© 2025 Kaisei Town All Right Reserved.",
     "target": "file"
+  },
+  "/sources/shimamoto-chogikai-r8/12043.html": {
+    "mode": "origin",
+    "href": "https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html",
+    "license": "本サイトに掲載しているコンテンツ（テキスト、画像、PDF、その他のデータなど）の著作権は原則として島本町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイト上のコンテンツを無断で複製・転用することはできません。本ページのコンテンツを使用する場合は、事前に政策企画課（広報広聴担当）までお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/shimamoto-chogikai-r8/15491.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf",
+    "license": "本サイトに掲載しているコンテンツ（テキスト、画像、PDF、その他のデータなど）の著作権は原則として島本町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイト上のコンテンツを無断で複製・転用することはできません。本ページのコンテンツを使用する場合は、事前に政策企画課（広報広聴担当）までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shimamoto-chogikai-r8/15894.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf",
+    "license": "本サイトに掲載しているコンテンツ（テキスト、画像、PDF、その他のデータなど）の著作権は原則として島本町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、本サイト上のコンテンツを無断で複製・転用することはできません。本ページのコンテンツを使用する場合は、事前に政策企画課（広報広聴担当）までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kanan-chogikai-r8/4520.html": {
+    "mode": "origin",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/index.html",
+    "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kanan-chogikai-r8/R0803_teirei-kekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/index.html",
+    "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kanan-chogikai-r8/4525.html": {
+    "mode": "origin",
+    "href": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/index.html",
+    "license": "河南町サイトに掲載している個々の情報（文章、写真、イラストなど）に関する諸権利は、原則として河南町に帰属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/chihayaakasaka-songikai-r8/20250530gikai.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/gikai/2_1/458.html",
+    "license": "千早赤阪村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、千早赤阪村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/chihayaakasaka-songikai-r8/20260331gikai.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/gikai/2_1/458.html",
+    "license": "千早赤阪村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、千早赤阪村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/chihayaakasaka-songikai-r8/H414901010021.html": {
+    "mode": "origin",
+    "href": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/gikai/2_1/458.html",
+    "license": "千早赤阪村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、千早赤阪村の許可なく複製、転用等をすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/taishi-osaka-chogikai-r8/R07seimukatsudou.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf",
+    "license": "Copyright (c) Taishi Town",
+    "target": "file"
+  },
+  "/sources/taishi-osaka-chogikai-r8/R6-11-3seimukatsudouhi.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taishi.osaka.jp/material/files/group/6/R6-11-3seimukatsudouhi.pdf",
+    "license": "Copyright (c) Taishi Town",
+    "target": "file"
+  },
+  "/sources/taishi-osaka-chogikai-r8/R0803kekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf",
+    "license": "Copyright (c) Taishi Town",
+    "target": "file"
+  },
+  "/sources/taishi-osaka-chogikai-r8/yakuwari.html": {
+    "mode": "origin",
+    "href": "https://www.town.taishi.osaka.jp/busyo/gikai_jimu/taishichougikai/yakuwari.html",
+    "license": "Copyright (c) Taishi Town",
+    "target": "page"
+  },
+  "/sources/misaki-osaka-chogikai-r8/r07seimukatsudouhi.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf",
+    "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/misaki-osaka-chogikai-r8/r0803kekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf",
+    "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/misaki-osaka-chogikai-r8/5643.html": {
+    "mode": "origin",
+    "href": "https://www.town.misaki.osaka.jp/soshiki/gikai/chogikai/ginmeibo/5643.html",
+    "license": "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    "target": "page"
   }
 };

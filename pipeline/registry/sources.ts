@@ -92145,6 +92145,199 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第251巡ここまで ----
+  // ---- 第253巡（大阪府の町村・2026-12-31・docs §6-66） ----
+  {
+    // 島本町議会（大阪府・団体コード 273015）。
+    // 名簿: 会派別一覧のページ（更新日 2025年6月26日）。基準日は更新日。議決（令和8年3月26日）の6日後の「議会の概要（令和8年版）」の「会派別議員数（令和８年４月１日現在）」と、4会派と会派に所属しない議員の人数がすべて同じ。名簿に人数の印字が無いので declared はこの表の行（declaredIn）
+    // 議決: 会議結果の PDF の行は「３月２６日 第２２号議案 令和８年度島本町一般会計予算」で、月日が議案番号の前にある（farOk）。議員ごとの賛否表は議会だより第208号（文字の層が無く、目で読んだ）に無い。p.9〜12 の予算討論に会派・議員ごとの「賛成」「反対」の見出しがあるが、採決の記録ではないので載せない（並ぶ会派と議員は名簿の14人と同じ）
+    id: "shimamoto-chogikai-r8",
+    title: "令和8年度 島本町議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "島本町議会",
+    url: null,
+    urls: [
+      "https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html",
+      "https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf",
+      "https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf",
+    ],
+    landingPage: "https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "島本町議会（定数14・団体コード273015）",
+    license: SHIMAMOTO_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "島本町議会",
+      asOf: "2025-06-26",
+      asOfText: "更新日：2025年6月26日更新",
+      teisu: 14,
+      teisuText: "・条例定数 １４人（平成２５年一般選挙より）",
+      teisuUrl: "https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf",
+      roster: {"url": "https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html", "title": "島本町議会 会派別一覧（会派届出順・更新日 2025年6月26日）"},
+      factions: [
+        {"name": "大阪維新の会", "declared": "大阪維新の会 ４", "declaredIn": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf", "members": ["ナカジマ洵智", "大久保たかゆき", "山口博好", "西山ようこ"]},
+        {"name": "人びとの新しい歩み", "declared": "人びとの新しい歩み ２", "declaredIn": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf", "members": ["永山優子", "中田みどり"]},
+        {"name": "自由民主クラブ", "declared": "自由民主クラブ ２", "declaredIn": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf", "members": ["清水貞治", "福嶋保雄"]},
+        {"name": "公明党", "declared": "公明党 ２", "declaredIn": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf", "members": ["川嶋玲子", "野口日利美"]},
+        {"name": "会派に所属しない議員", "independent": true, "declared": "会派に所属しない議員） ４", "declaredIn": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf", "members": ["すえおか友行", "月足まさや", "河上りさ", "東田まさき"]},
+      ],
+      resolution: {"url": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf", "title": "令和８年島本町議会２月定例会議の結果", "billNo": "第２２号議案", "billName": "令和８年度島本町一般会計予算", "sessionLabel": "令和８年島本町議会２月定例会議", "decidedDate": "2026-03-26", "farOk": ["decidedDate"], "decidedDateText": "３月２６日第２２号議案令和８年度島本町一般会計予算", "result": "原案可決"},
+    },
+  },
+  {
+    // 河南町議会（大阪府・団体コード 273821）。
+    // 名簿: 会派名簿のページ（更新日 2025年10月10日）。現行のページは議決の後に変わっているので、国立国会図書館 WARP の 2026-05-11 の収集を使う。1人の会派（リベラルの会・公明党）には人数の印字が無い。noDeepLink の振替先は議会の入口にした（現行の会派名簿は議決の後の版で、開くと数字が食い違うため）
+    // 賛否: 議会だより No.171（令和8年6月1日）p.5 の表に議員ごとの記号があるが、議員名の見出しに文字の層が無く、パーサで照合できないので載せない（目で読んだ内容は docs §6-66）
+    id: "kanan-chogikai-r8",
+    title: "令和8年度 河南町議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "河南町議会",
+    url: null,
+    urls: [
+      "https://warp.ndl.go.jp/20260518/20260511043455id_/https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4520.html",
+      "https://www.town.kanan.osaka.jp/material/files/group/22/R0803_teirei-kekka.pdf",
+      "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4525.html",
+    ],
+    landingPage: "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/index.html",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "河南町議会（定数10・団体コード273821）",
+    license: KANAN_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "河南町議会",
+      asOf: "2025-10-10",
+      asOfText: "更新日：2025年10月10日",
+      teisu: 10,
+      teisuText: "河南町議会は、定数10人の議員で構成されています",
+      teisuUrl: "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4525.html",
+      roster: {"url": "https://warp.ndl.go.jp/20260518/20260511043455id_/https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4520.html", "title": "河南町議会 会派名簿（更新日 2025年10月10日・国立国会図書館 WARP の収集）"},
+      factions: [
+        {"name": "暁", "declared": "暁（3人）", "members": ["河合英紀", "浅岡正広", "藤野裕子"]},
+        {"name": "かなん希望の風", "declared": "かなん希望の風（3人）", "members": ["高田伸也", "ポープ三恵", "大門晶子"]},
+        {"name": "日本共産党", "declared": "日本共産党（2人）", "members": ["力武清", "藤井祥代"]},
+        {"name": "リベラルの会", "members": ["佐々木希絵"], "noDeclaredCount": true},
+        {"name": "公明党", "members": ["中川博"], "noDeclaredCount": true},
+      ],
+      resolution: {"url": "https://www.town.kanan.osaka.jp/material/files/group/22/R0803_teirei-kekka.pdf", "title": "令和８年河南町議会３月定例会議 提出議案・議決結果", "billNo": "議案第51号", "billName": "令和８年度河南町一般会計予算", "sessionLabel": "令和８年河南町議会３月定例会議", "decidedDate": "2026-03-25", "result": "原案可決"},
+    },
+  },
+  {
+    // 千早赤阪村議会（大阪府・団体コード 273830）。
+    // 名簿: 議会だより臨時号（2025年6月1日発行）p.2 の会派の枠。人数の印字が無いので、定数7（村議会議員定数条例）と7人で照合する。定数条例のページは URL の末尾が「init」で拡張子が無いので、H414901010021.html と名前を付けた（pipeline:fetch では取り直さない）
+    // 賛否: 議会だより第156号 p.2 に賛否の分かれた案件の表があるが、教育委員の氏名がある号なので raw に入れない。docs §6-66
+    id: "chihayaakasaka-songikai-r8",
+    title: "令和8年度 千早赤阪村議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "千早赤阪村議会",
+    url: null,
+    urls: [
+      "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf",
+      "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20260331gikai.pdf",
+      "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85C1007F&houcd=H414901010021",
+    ],
+    landingPage: "https://www.vill.chihayaakasaka.osaka.jp/kakuka/gikai/2_1/458.html",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "千早赤阪村議会（定数7・団体コード273830）",
+    license: "千早赤阪村公式ホームページに掲載されている個々の情報（文字、写真、イラスト等）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められた場合を除き、千早赤阪村の許可なく複製、転用等をすることは法律で禁止されています。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "千早赤阪村議会",
+      asOf: "2025-06-01",
+      asOfText: "臨時号 2025 年（令和 7 年）６月１日発行",
+      teisu: 7,
+      teisuText: "議会議員の定数を７人とする",
+      teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85C1007F&houcd=H414901010021",
+      roster: {"url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf", "title": "議会だよりちはやあかさか 臨時号（2025年6月1日発行）会派構成"},
+      factions: [
+        {"name": "平政会", "page": 2, "box": [200, 440, 306, 130], "members": ["田村陽", "尾崎充宏", "建石和則"], "noDeclaredCount": true},
+        {"name": "公明党", "page": 2, "box": [74, 440, 116, 130], "members": ["井上浩一"], "noDeclaredCount": true},
+        {"name": "信智会", "page": 2, "box": [392, 600, 114, 130], "members": ["中野智子"], "noDeclaredCount": true},
+        {"name": "日本共産党", "page": 2, "box": [100, 600, 118, 130], "members": ["畑智惠美"], "noDeclaredCount": true},
+        {"name": "千早赤阪村げんき会議", "page": 2, "box": [246, 595, 114, 135], "members": ["南本斎"], "noDeclaredCount": true},
+      ],
+      resolution: {"url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20260331gikai.pdf", "title": "令和８年第１回定例会 提出議案・議決結果", "billNo": "議案第 18 号", "billName": "令和８年度千早赤阪村一般会計予算", "sessionLabel": "令和８年第１回定例会", "decidedDate": "2026-03-19", "result": "原案可決"},
+    },
+  },
+  {
+    // 太子町議会（大阪府南河内郡・団体コード 273813）。兵庫県揖保郡の太子町（284645）とは別の団体。
+    // 名簿: 令和７年度の政務活動費収支報告一覧表（会派・所属議員数・所属議員）。どの会派も12万円×人数で、年度の途中の異動の記載が無い。基準日は議決日（年度内）とした【解釈】
+    // ⚠ 令和７年度の表は「辻」の字が抽出で「□」に化けるので、公明クラブだけ、同じ様式の令和６年度（１１月～３月分）の表で氏名を照合する（令和７年度の表も目で見て同じ氏名）。議員ごとの賛否は、議会だより第196号に請願・陳情の提出者の氏名があるので使わない（docs §6-66）
+    id: "taishi-osaka-chogikai-r8",
+    title: "令和8年度 太子町議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "太子町議会",
+    url: null,
+    urls: [
+      "https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf",
+      "https://www.town.taishi.osaka.jp/material/files/group/6/R6-11-3seimukatsudouhi.pdf",
+      "https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf",
+      "https://www.town.taishi.osaka.jp/busyo/gikai_jimu/taishichougikai/yakuwari.html",
+    ],
+    landingPage: "https://www.town.taishi.osaka.jp/busyo/gikai_jimu/taishichougikai/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "太子町議会（定数10・団体コード273813）",
+    license: "Copyright (c) Taishi Town",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "太子町議会",
+      asOf: "2026-03-19",
+      asOfText: "令和７年度 政務活動費収支報告一覧表",
+      teisu: 10,
+      teisuText: "本町議会議員の定数は、条例により10人としています。",
+      teisuUrl: "https://www.town.taishi.osaka.jp/busyo/gikai_jimu/taishichougikai/yakuwari.html",
+      roster: {"url": "https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf", "title": "令和７年度 政務活動費収支報告一覧表"},
+      factions: [
+        {"name": "自民クラブ", "page": 1, "box": [147, 86, 68, 142], "declared": "２人", "members": ["森田忠彦", "村井浩二"]},
+        {"name": "しなが会", "page": 1, "box": [216, 86, 68, 142], "declared": "１人", "members": ["斧田秀明"]},
+        {"name": "公明クラブ", "page": 1, "box": [285, 86, 68, 142], "declared": "１人", "members": ["辻本博之"], "url": "https://www.town.taishi.osaka.jp/material/files/group/6/R6-11-3seimukatsudouhi.pdf", "asOfText": "令和６年度 政務活動費収支報告一覧表（１１月～３月分）"},
+        {"name": "日本共産党", "page": 1, "box": [355, 86, 68, 142], "declared": "２人", "members": ["西田いく子", "岡野秀子"]},
+        {"name": "自由民主党", "page": 1, "box": [424, 86, 68, 142], "declared": "１人", "members": ["中村直幸"]},
+        {"name": "たいしにぎわう会", "page": 1, "box": [493, 86, 87, 142], "declared": "１人", "members": ["松井謙昌"]},
+        {"name": "なごみの会", "page": 1, "box": [580, 86, 69, 142], "declared": "１人", "members": ["早瀬和信"]},
+        {"name": "やわらかい", "page": 1, "box": [650, 86, 68, 142], "declared": "１人", "members": ["濵地知英"]},
+      ],
+      resolution: {"url": "https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf", "title": "令和８年第１回 太子町議会定例会 提出議案及び議決結果一覧", "billNo": "議案第15号", "billName": "令和８年度太子町一般会計予算", "sessionLabel": "令和８年第１回 太子町議会定例会", "decidedDate": "2026-03-19", "farOk": ["decidedDate"], "decidedDateText": "R8.3.19", "result": "原案可決"},
+    },
+  },
+  {
+    // 岬町議会（大阪府・団体コード 273660）。定数12・欠員2（令和7年9月16日に2人が町長選挙に立候補して自動失職）。
+    // 名簿: 令和７年度の政務活動費一覧表（会派名・議員名）。「みさき新時代」は令和7年9月12日に解散。基準日は議決日（年度内）とした【解釈】。議員個人に交付された6人は「会派に所属しない議員」とした【解釈】（3月定例会の会派代表質問の通告は自民 岬と大阪維新の会岬町議会議員団の2会派だけ・docs §6-66）。議員名簿（令和7年9月16日現在・住所と生年月日があるので raw に入れない）は、6人の欄が「党派(会派)」の1つで、党派名・「無所属」・解散した「みさき新時代」が入る。議決時の会派とは読まない【解釈】
+    // 議決・賛否: 令和8年第1回定例会 審議結果一覧（3月26日）。議決日は表題の日付（farOk）
+    id: "misaki-osaka-chogikai-r8",
+    title: "令和8年度 岬町議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "岬町議会",
+    url: null,
+    urls: [
+      "https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf",
+      "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf",
+      "https://www.town.misaki.osaka.jp/soshiki/gikai/chogikai/ginmeibo/5643.html",
+    ],
+    landingPage: "https://www.town.misaki.osaka.jp/soshiki/gikai/chogikai/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "岬町議会（定数12・団体コード273660）",
+    license: "個人で利用するための複製・引用など、著作権法上認められた場合を除き、本サイトの情報を無断で複製・転用をすることはできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "岬町議会",
+      asOf: "2026-03-26",
+      asOfText: "令和７年度 政務活動費 一覧表",
+      teisu: 12,
+      teisuText: "岬町議会は現員数は10名（定員12名、うち欠員2名）となります",
+      teisuUrl: "https://www.town.misaki.osaka.jp/soshiki/gikai/chogikai/ginmeibo/5643.html",
+      vacancies: 2,
+      vacanciesText: "うち欠員2名",
+      roster: {"url": "https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf", "title": "令和７年度 政務活動費 一覧表（会派名・議員名）"},
+      factions: [
+        {"name": "大阪維新の会岬町議会議員団", "page": 1, "box": [38, 188, 150, 38], "members": ["谷﨑整史", "竹原伸晃"], "noDeclaredCount": true},
+        {"name": "自民 岬", "page": 1, "box": [38, 234, 150, 38], "members": ["奥野学", "道工晴久"], "noDeclaredCount": true},
+        {"name": "会派に所属しない議員", "independent": true, "page": 1, "box": [38, 274, 150, 213], "nameAbsentReason": "令和７年度の政務活動費の一覧表で、会派でなく議員個人に交付された行の欄（表の注「※政務活動費は個人及び会派に支給されます。」）。枠の本文は -layout で氏名のほか「みさき新時代松尾匡(4月~9月)早川良(4月~9月)(10月~3月)」だけ、-raw で氏名のほか「みさき新時代(4月~9月)松尾匡早川良(4月~9月)(10月~3月)」だけ。みさき新時代は「Ｒ7.9.12会派解散」、早川良は「Ｒ7.9 自動失職」とあり、解散した会派の谷地泰平は個人の行に「（10月～3月）」で載る。「会派に所属しない議員」はこの読み取りによる【解釈】", "members": ["大里武智", "中原晶", "谷地泰平", "出口実", "瀧見明彦", "坂原正勝"], "noDeclaredCount": true},
+      ],
+      votes: {"url": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf", "title": "令和8年第1回 定例会 審議結果一覧", "basis": "member", "legend": {"〇": "賛成", "●": "反対", "-": "議長"}, "legendText": ["〇：賛成 ●：反対", "―：議長は採決に加わらないため"], "anchor": "令和８年度岬町一般会計予算について原案可決", "symbols": "〇●〇〇〇〇〇〇〇-", "headerBbox": true, "columns": [{"label": "大里武智"}, {"label": "中原晶"}, {"label": "竹原伸晃"}, {"label": "奥野学"}, {"label": "道工晴久"}, {"label": "谷地泰平"}, {"label": "谷﨑整史"}, {"label": "出口実"}, {"label": "瀧見明彦"}, {"label": "坂原正勝"}]},
+      resolution: {"url": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf", "title": "令和8年第1回 定例会 審議結果一覧", "billNo": "議案第７号", "billName": "令和８年度岬町一般会計予算", "sessionLabel": "令和8年第1回 定例会", "decidedDate": "2026-03-26", "farOk": ["decidedDate"], "decidedDateText": "令和8年第1回 定例会 審議結果一覧（令和8年3月26日）", "result": "原案可決"},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

@@ -1,0 +1,126 @@
+{
+  "docType": "council-composition",
+  "sourceId": "taishi-osaka-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T03:00:15.575Z",
+  "fiscalYear": "R8",
+  "body": "太子町議会",
+  "seats": 10,
+  "asOf": "2026-03-19",
+  "teisu": 10,
+  "factions": [
+    {
+      "name": "自民クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "森田忠彦",
+        "村井浩二"
+      ],
+      "locator": {
+        "file": "R07seimukatsudou.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "しなが会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "斧田秀明"
+      ],
+      "locator": {
+        "file": "R07seimukatsudou.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "公明クラブ",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "辻本博之"
+      ],
+      "locator": {
+        "file": "R07seimukatsudou.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "西田いく子",
+        "岡野秀子"
+      ],
+      "locator": {
+        "file": "R07seimukatsudou.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "自由民主党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "中村直幸"
+      ],
+      "locator": {
+        "file": "R07seimukatsudou.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "たいしにぎわう会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "松井謙昌"
+      ],
+      "locator": {
+        "file": "R07seimukatsudou.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "なごみの会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "早瀬和信"
+      ],
+      "locator": {
+        "file": "R07seimukatsudou.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "やわらかい",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "濵地知英"
+      ],
+      "locator": {
+        "file": "R07seimukatsudou.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第15号",
+    "billName": "令和８年度太子町一般会計予算",
+    "sessionLabel": "令和８年第１回 太子町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R0803kekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和７年度 政務活動費収支報告一覧表",
+  "resultTitle": "令和８年第１回 太子町議会定例会 提出議案及び議決結果一覧"
+}

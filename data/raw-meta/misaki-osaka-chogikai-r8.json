@@ -1,0 +1,26 @@
+{
+  "sourceId": "misaki-osaka-chogikai-r8",
+  "files": [
+    {
+      "filename": "r07seimukatsudouhi.pdf",
+      "sha256": "4d88bf52bb56541772ed5839ce9a9544d80ef2e59d7e2b2f6f30bc6efd605f41",
+      "bytes": 86400,
+      "fetchedAt": "2026-12-31T02:51:16.453Z",
+      "fetchedFrom": "https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf"
+    },
+    {
+      "filename": "r0803kekka.pdf",
+      "sha256": "10b59b613b8439ecc9d784d0e082ab8f914789ce91ece89417f643e52220d77e",
+      "bytes": 162747,
+      "fetchedAt": "2026-12-31T02:51:19.319Z",
+      "fetchedFrom": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf"
+    },
+    {
+      "filename": "5643.html",
+      "sha256": "3c08f1a352f1c30e64c20885424a7efe4f99e2fee35ee5a348c96c30d3cce734",
+      "bytes": 39633,
+      "fetchedAt": "2026-12-31T02:51:20.715Z",
+      "fetchedFrom": "https://www.town.misaki.osaka.jp/soshiki/gikai/chogikai/ginmeibo/5643.html"
+    }
+  ]
+}

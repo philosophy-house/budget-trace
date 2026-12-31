@@ -1,0 +1,97 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shimamoto-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:51:30.423Z",
+  "fiscalYear": "R8",
+  "body": "島本町議会",
+  "seats": 14,
+  "asOf": "2025-06-26",
+  "teisu": 14,
+  "factions": [
+    {
+      "name": "大阪維新の会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "ナカジマ洵智",
+        "大久保たかゆき",
+        "山口博好",
+        "西山ようこ"
+      ],
+      "locator": {
+        "file": "12043.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "人びとの新しい歩み",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "永山優子",
+        "中田みどり"
+      ],
+      "locator": {
+        "file": "12043.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "自由民主クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "清水貞治",
+        "福嶋保雄"
+      ],
+      "locator": {
+        "file": "12043.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "川嶋玲子",
+        "野口日利美"
+      ],
+      "locator": {
+        "file": "12043.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員",
+      "seats": 4,
+      "isIndependent": true,
+      "members": [
+        "すえおか友行",
+        "月足まさや",
+        "河上りさ",
+        "東田まさき"
+      ],
+      "locator": {
+        "file": "12043.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第２２号議案",
+    "billName": "令和８年度島本町一般会計予算",
+    "sessionLabel": "令和８年島本町議会２月定例会議",
+    "decidedDate": "2026-03-26",
+    "decidedDateLabel": "令和8年3月26日",
+    "result": "原案可決",
+    "locator": {
+      "file": "15491.pdf",
+      "page": 3
+    }
+  },
+  "rosterTitle": "島本町議会 会派別一覧（会派届出順・更新日 2025年6月26日）",
+  "resultTitle": "令和８年島本町議会２月定例会議の結果"
+}
