@@ -1,0 +1,26 @@
+{
+  "sourceId": "kujukuri-chogikai-r8",
+  "files": [
+    {
+      "filename": "R8.3Tkekka.pdf",
+      "sha256": "b6384d28bd3c935ca1aaab1278097cf1129410ebbe37515aec355dae40557daa",
+      "bytes": 188432,
+      "fetchedAt": "2026-12-31T11:35:20.196Z",
+      "fetchedFrom": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf"
+    },
+    {
+      "filename": "0000000017.html",
+      "sha256": "89522d113c7986edd4ea2dbcddc37362d03eba10668287b22965d1b3db5c076b",
+      "bytes": 21357,
+      "fetchedAt": "2026-12-31T11:35:20.802Z",
+      "fetchedFrom": "https://www.town.kujukuri.chiba.jp/0000000017.html"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "628857a0853cb3b2702c767939f43d0e16a57e7626757930fe135842d1a386cd",
+      "bytes": 14993,
+      "fetchedAt": "2026-12-31T11:35:21.249Z",
+      "fetchedFrom": "https://www1.g-reiki.net/kujukuri/reiki_taikei/r_taikei_02.html"
+    }
+  ]
+}

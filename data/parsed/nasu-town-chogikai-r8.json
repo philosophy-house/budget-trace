@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nasu-town-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:35:57.310Z",
+  "fiscalYear": "R8",
+  "body": "那須町議会",
+  "seats": 13,
+  "asOf": "2026-03-13",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "那須町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "なすまち議会だより 180号（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "那須町議会基本条例",
+        "url": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000019.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２３号",
+    "billName": "令和８年度那須町一般会計予算",
+    "sessionLabel": "令和８年第２回那須町議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "6a336f4041711.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和８年第２回那須町議会定例会議決結果",
+  "resultTitle": "令和８年第２回那須町議会定例会議決結果"
+}

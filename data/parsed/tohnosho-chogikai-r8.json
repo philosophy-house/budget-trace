@@ -1,0 +1,64 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tohnosho-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:35:56.390Z",
+  "fiscalYear": "R8",
+  "body": "東庄町議会",
+  "seats": 14,
+  "asOf": "2025-12-01",
+  "teisu": 14,
+  "factions": [
+    {
+      "name": "無所属",
+      "seats": 13,
+      "isIndependent": true,
+      "members": [
+        "海宝和宏",
+        "渡邊幸江",
+        "前田君江",
+        "岩井弘晃",
+        "越川良男",
+        "桜井荘一",
+        "宮澤健",
+        "大網正敏",
+        "板寺正範",
+        "佐久間義房",
+        "高木武男",
+        "鈴木正昭",
+        "栁堀忠"
+      ],
+      "locator": {
+        "file": "meibo0712.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "山崎ひろみ"
+      ],
+      "locator": {
+        "file": "meibo0712.pdf",
+        "page": 2
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第 ３号",
+    "billName": "令和８年度東庄町一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "kaigi0803-2.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "東庄町議会 議員名簿（第18代・令和7年12月1日現在・国立国会図書館 WARP の 2026-05-08 の収集）",
+  "resultTitle": "令和８年３月定例会上程議案等議決結果"
+}
