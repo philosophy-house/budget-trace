@@ -215,7 +215,7 @@ const votesSchema = z.object({
 /**
  * 会派の無い議会（0.9.0・2026-12-26 に見せ方を決めた。docs §6-42）。画面は会派の帯の代わりに賛否の帯を出す。
  * - none: **会派が無いことを原文で確かめた**議会。text は「会派はございません」「当市議会には会派がないため」のような原文か、
- *   名簿の全員に「無会派」とあること（everyMember）。画面は「この議会に会派はありません」と書く
+ *   名簿の全員に「無会派」とあること（everyMember）、人数の表の「会派」欄が「なし」であること（tableCell・0.11.0）。画面は「この議会に会派はありません」と書く
  * - not-found: 「会派が無い」と書いた原文は無いが、確認した資料に「会派」の語が1つも出ない議会。画面は断定せず、
  *   「会派の記載は、確認した資料（…）に見つかっていません」と資料の名前を書く。名簿・議会だより・議会基本条例の3種を必ず確認する。
  *   議会基本条例の無い議会（0.10.0・2026-12-28 に載せると決めた）は、代わりに**例規集の議会の編の目次**（基本条例が無く、会派の定めも
@@ -559,10 +559,6 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
   return headerReason ?? reason;
 }
 
-/**
- * 原典の読み。`views` は抽出モードごと×ページごとの正規化済み本文（区間・近接の判定はモードをまたがない）。
- * PDF は -layout と -raw の両方（組版でどちらかが崩れるため）、HTML は1つ。
- */
 /** 人数の表の「会派」の見出しの真下に「なし」があるか（座標で見る）。無ければ理由を返す */
 function tableCellError(f: { path: string; filename: string }, c: { page: number; heading: string; until: string }): string | null {
   if (!isPdf(f)) return `tableCell は PDF にだけ使えます`;
@@ -587,6 +583,10 @@ function tableCellError(f: { path: string; filename: string }, c: { page: number
   return null;
 }
 
+/**
+ * 原典の読み。`views` は抽出モードごと×ページごとの正規化済み本文（区間・近接の判定はモードをまたがない）。
+ * PDF は -layout と -raw の両方（組版でどちらかが崩れるため）、HTML は1つ。
+ */
 export function readDoc(f: { path: string; filename: string }): { views: { page: number; text: string; spaced?: string }[]; pages: number } {
   if (isPdf(f)) {
     const views: { page: number; text: string; spaced?: string }[] = [];
@@ -1940,6 +1940,9 @@ export function parseCouncilTranscribed(
       const [y, mo, d] = nf.asOf.split("-").map(Number) as [number, number, number | undefined];
       if (!new RegExp(`(?<!\\d)${mo}月${d == null ? "(?!\\d+日)" : `${d}日`}`).test(norm(nf.asOfText)) || !(norm(nf.asOfText).includes(`令和${y - 2018}年`) || norm(nf.asOfText).includes(`${y}年`)))
         missing.push(`会派が無いことの基準日 ${nf.asOf} が原文「${nf.asOfText}」と合いません`);
+      // 原文に日があるのに短く書き写すと、日が黙って落ちる（#668 のレビュー）
+      const cut = norm(nf.asOfText).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      if (d == null && views.some((v) => new RegExp(`${cut}\\d+日`).test(v.text))) missing.push(`${nf.url}: 基準日の原文「${nf.asOfText}」の後に日があります — 日まで書いてください`);
       // 月までの基準日は、議決の月より前であること（同じ月だと前後が分からない）
       if (d == null ? nf.asOf >= opt.resolution.decidedDate.slice(0, 7) : nf.asOf > opt.resolution.decidedDate) missing.push(`会派が無いことの基準日 ${nf.asOf} が議決日より後です（議決時に無かったことを示さない）`);
       // 会派が無いことの原文は、原典の中で**言い切って終わる**こと。断片だけを見ると「会派がない議員は次のとおり」「会派がないわけでは
