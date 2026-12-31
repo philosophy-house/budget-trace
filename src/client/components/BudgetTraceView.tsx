@@ -622,6 +622,7 @@ export default function BudgetTraceView({ v }: { v: any }) {
                                               <span>sha256 {f.sha256}</span>
                                               <span>{(f.bytes / 1024).toFixed(0)}KB</span>
                                               <span>{f.fetchedAt} 取得</span>
+                                              {f.excerpt && <span>{f.excerpt}</span>}
                                             </div>
                                           ))}
                                         </div>

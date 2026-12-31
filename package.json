@@ -10,6 +10,7 @@
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "pipeline:fetch": "bun pipeline/fetch.ts",
+    "pipeline:excerpt": "bun pipeline/excerpt.ts",
     "pipeline:ingest": "bun pipeline/ingest-local.ts",
     "pipeline:try-council": "bun pipeline/try-council.ts",
     "pipeline:try-parse": "bun pipeline/try-parse.ts",

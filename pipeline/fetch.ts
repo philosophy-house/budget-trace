@@ -4,12 +4,13 @@
 // 注: 政府系サイトはデータセンターIPからの自動取得を弾くことがある。
 //     403 等で取れない場合は landingPage から手動ダウンロードして
 //     `bun run pipeline:ingest <sourceId> <ファイルパス>` で投入する。
-import { writeFileSync, mkdirSync } from "node:fs";
+import { writeFileSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { SOURCES, findSource } from "./registry/sources";
-import { rawDir, registerRawFile, readRawMeta } from "./lib/store";
+import { rawDir, rawMetaPath, registerRawFile, readRawMeta, writeJson } from "./lib/store";
 import { uploadRawFile } from "./lib/raw-store";
+import { makeExcerpt, pagesLabel, refuseWhole, sha256Hex } from "./lib/excerpt";
 
 // 政府系サイトは既定 UA のプログラム的アクセスを弾くことがあるため、ブラウザ相当の UA を名乗る
 const FETCH_HEADERS = {
@@ -29,14 +30,15 @@ const FETCH_HEADERS = {
  * → **既に別の URL から同名で登録されていたら、親ディレクトリ名を前置して分ける**。
  *   同じ URL の取り直し（更新）はそのまま上書きさせる（それは意図した動作）。
  */
-function uniqueFilename(id: string, url: string): string {
+function uniqueFilename(id: string, url: string, rename: (name: string) => string = (n) => n): string {
   const parsed = new URL(url);
   const segs = parsed.pathname.split("/").filter(Boolean).map(decodeURIComponent);
   // 新上五島町の配信CGIは、原本名を値のない「&/原本名.pdf」引数で渡す。
   const queryPdf = segs.at(-1) === "dlfile.php"
     ? [...parsed.searchParams].find(([key, value]) => value === "" && /^\/[^/\\\x00-\x1f]+\.pdf$/i.test(key))?.[0].slice(1)
     : undefined;
-  const base = queryPdf ?? (segs[segs.length - 1] || `${id}.bin`);
+  // 抜粋は「p4」を付けた名前で置くので、衝突もその名前で見る
+  const base = rename(queryPdf ?? (segs[segs.length - 1] || `${id}.bin`));
   const meta = readRawMeta(id);
   const clash = meta?.files.find((f) => f.filename === base && f.fetchedFrom !== url);
   if (!clash) return base;
@@ -58,6 +60,40 @@ function uniqueFilename(id: string, url: string): string {
   throw new Error(`${id}: ${base} のファイル名衝突を解消できません（${url}）`);
 }
 
+/** 抜粋と決めた資料（registry の excerpts）。全体版は一時フォルダにだけ置き、data/raw にもバケットにも入れない */
+async function registerExcerpt(id: string, url: string, buf: Buffer, ex: NonNullable<ReturnType<typeof findSource>["excerpts"]>[number]): Promise<void> {
+  const got = sha256Hex(buf);
+  if (got !== ex.originalSha256)
+    throw new Error(`${id}: ${url} は、抜粋を決めたときの PDF と中身が違います（発行元が差し替えた可能性）。pipeline:excerpt で見直してください\n  registry: ${ex.originalSha256}\n  いま: ${got}`);
+  // 同じ抜粋がすでにあれば作り直さない（qpdf の版が違うと、同じ中身でもバイト列が変わり、バケットで「中身が違う」と止まる）
+  const meta = readRawMeta(id);
+  const have = meta?.files.find((f) => f.fetchedFrom === url && f.excerpt?.originalSha256 === got && f.excerpt.pages.join() === ex.pages.join());
+  if (have) {
+    if (have.excerpt!.reason !== ex.reason) {
+      have.excerpt!.reason = ex.reason;
+      writeJson(rawMetaPath(id), meta);
+    }
+    console.log(`✓ ${id}/${have.filename}（抜粋・元の PDF は登録したときのまま）`);
+    return;
+  }
+  const dir = mkdtempSync(join(tmpdir(), "fetch-excerpt-"));
+  try {
+    const whole = join(dir, "whole.pdf");
+    writeFileSync(whole, buf);
+    const filename = uniqueFilename(id, url, (n) => `${n.replace(/\.pdf$/i, "")}.${pagesLabel(ex.pages)}.pdf`);
+    const { originalPages } = makeExcerpt(whole, ex.pages, join(dir, filename));
+    // 送ってから raw-meta に書く（逆だと、送れなかったときに「登録したときのまま」と読み違える）
+    const sent = await uploadRawFile(id, filename, join(dir, filename));
+    const { meta } = registerRawFile(id, join(dir, filename), url, undefined, {
+      pages: ex.pages, originalPages, originalSha256: got, originalBytes: buf.byteLength, reason: ex.reason,
+    });
+    const f = meta.files.find((x) => x.filename === filename)!;
+    console.log(`✓ ${id}/${filename}（抜粋・全${originalPages}ページのうち ${pagesLabel(ex.pages)}。${f.bytes.toLocaleString()} bytes）` + (sent === "same" ? "・バケットに同じものがある" : "・バケットへ送った"));
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
 async function fetchOne(id: string, url: string): Promise<void> {
   console.log(`↓ ${id}: ${url}`);
   const res = await fetch(url, { headers: FETCH_HEADERS });
@@ -67,6 +103,9 @@ async function fetchOne(id: string, url: string): Promise<void> {
     );
   }
   const buf = Buffer.from(await res.arrayBuffer());
+  const ex = findSource(id).excerpts?.find((e) => e.url === url);
+  if (ex) return await registerExcerpt(id, url, buf, ex);
+  refuseWhole(id, buf);
   const filename = uniqueFilename(id, url);
   const tmp = join(tmpdir(), filename);
   mkdirSync(tmpdir(), { recursive: true });

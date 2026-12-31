@@ -46,6 +46,7 @@ bun run typecheck  # tsc --noEmit
 # データパイプライン（一次資料の収集。詳細は docs/architecture.md §10）
 bun run pipeline:fetch [sourceId]               # レジストリのURLから raw を取得
 bun run pipeline:ingest <sourceId> <file>       # 手動取得ファイルの投入
+bun run pipeline:excerpt <PDF> --pages 4 --out <フォルダ>  # 原本の抜粋を試作して目で確かめる（登録はしない・§6-69）
 bun run pipeline:parse <sourceId>               # raw → parsed（locator 付き抽出）
 bun run pipeline:try-parse <parser> <file...> --opts '<JSON>'  # registry を触らずパーサを試す（偵察用ドライラン）
 bun run pipeline:validate <sourceId>            # 整合チェック（検証ゲート）
@@ -123,6 +124,9 @@ bun run pipeline:raw-check [--all] [--sha256 --sample N]  # raw-meta のファ�
 - **fetch / ingest は取得したその場でバケットへ送る**。送れなければ throw して止まる
 - **発行元が差し替えた資料を取り直すと「中身が違う」で止まる**。置き換えは人の判断（バージョニングつきなので前の版は残る）
 - **parse は手元に無い raw をバケットから取り、プロセスの終了時に消す**（`KEEP_RAW=1` で残す）。`data/raw` は gitignore の一時置き場
+- **個人の情報が別のページにある PDF は、必要なページだけの抜粋を原本にする**（2026-12-31・ユーザー判断）。registry の `excerpts` に
+  書くと fetch が抜粋を作る。**書く前に fetch しない**（全体版がバケットに入り、消せない）。出典は発行元の全体版へ向き、魚拓は取らない。
+  決まりと手順は docs/data-sources.md §6-69
 - **CI の `pipeline:raw-check` が「raw-meta だけコミットされて原本がどこにも無い」を止める**（変わった raw-meta だけを見る。全件は手元で `--all`）
 - **画面の出典（`/sources/<sourceId>/<ファイル名>`）は、関数がその場でバケットから読んで返す**（`src/app/sources/[...path]/route.ts`・
   2026-12-11〜）。**配信コピーをビルドに含めない**（public/sources は作らない）。返してよいのは derive が作る許可リスト
