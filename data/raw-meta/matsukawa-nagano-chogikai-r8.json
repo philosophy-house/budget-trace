@@ -1,0 +1,50 @@
+{
+  "sourceId": "matsukawa-nagano-chogikai-r8",
+  "files": [
+    {
+      "filename": "R0803_gikaiteireikai_kaigiroku.p1,6.pdf",
+      "sha256": "6c135840032fa8d1d11fdb44678beffd7d0ddb4839b8ae67f647d9b8f6562d42",
+      "bytes": 128023,
+      "fetchedAt": "2026-12-31T11:22:49.329Z",
+      "fetchedFrom": "https://www.town.matsukawa.lg.jp/material/files/group/11/R0803_gikaiteireikai_kaigiroku.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          6
+        ],
+        "originalPages": 185,
+        "originalSha256": "df7932c4cd554ad05951b0346abba41bdf4a7da06521d9a9eade727c1d568001",
+        "originalBytes": 1573543,
+        "reason": "会議録の全185ページのうち、表紙（会期の名前）と「付議議案および議決結果一覧表」のページだけを残す。ほかのページには一般質問などの議事があり、議員・職員のほかの人が話に出てくるおそれがある"
+      }
+    },
+    {
+      "filename": "gikai_kouseiR6.pdf",
+      "sha256": "b54ebf660aa2c590c63793cf0483ab48e159092fd324b82c7f01c0ce4d6c7b2b",
+      "bytes": 42997,
+      "fetchedAt": "2026-12-31T11:22:49.747Z",
+      "fetchedFrom": "https://www.town.matsukawa.lg.jp/material/files/group/11/gikai_kouseiR6.pdf"
+    },
+    {
+      "filename": "0000003681.pdf",
+      "sha256": "0184c495c33a717b8e4881d901fe77591ddfb1db74e54a8e5429af889cad6044",
+      "bytes": 213248,
+      "fetchedAt": "2026-12-31T11:22:50.426Z",
+      "fetchedFrom": "https://www.town.matsukawa.lg.jp/material/files/group/11/0000003681.pdf"
+    },
+    {
+      "filename": "u100RG00001111.html",
+      "sha256": "51605ef734b7a37a665f5a521af92b1aa59414d988254fb3fa9d5de4b62b70b4",
+      "bytes": 42323,
+      "fetchedAt": "2026-12-31T11:22:51.062Z",
+      "fetchedFrom": "https://www.town.matsukawa.lg.jp/section/reiki/reiki_honbun/u100RG00001111.html"
+    },
+    {
+      "filename": "u100RG00000360.html",
+      "sha256": "72b386dbf11fdf3391e2e0c8480ef3d60ecd47c345dd38bfaef650d47946620e",
+      "bytes": 9862,
+      "fetchedAt": "2026-12-31T11:22:51.544Z",
+      "fetchedFrom": "https://www.town.matsukawa.lg.jp/section/reiki/reiki_honbun/u100RG00000360.html"
+    }
+  ]
+}

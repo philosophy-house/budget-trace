@@ -71017,6 +71017,114 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
     "target": "page"
   },
+  "/sources/matsukawa-nagano-chogikai-r8/R0803_gikaiteireikai_kaigiroku.p1,6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.matsukawa.lg.jp/choseijoho/matsukawamachigikai/teireikai_rinjikai/11728.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、松川町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/matsukawa-nagano-chogikai-r8/gikai_kouseiR6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.matsukawa.lg.jp/choseijoho/matsukawamachigikai/teireikai_rinjikai/11728.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、松川町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/matsukawa-nagano-chogikai-r8/0000003681.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.matsukawa.lg.jp/choseijoho/matsukawamachigikai/teireikai_rinjikai/11728.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、松川町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/matsukawa-nagano-chogikai-r8/u100RG00001111.html": {
+    "mode": "origin",
+    "href": "https://www.town.matsukawa.lg.jp/choseijoho/matsukawamachigikai/teireikai_rinjikai/11728.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、松川町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/matsukawa-nagano-chogikai-r8/u100RG00000360.html": {
+    "mode": "origin",
+    "href": "https://www.town.matsukawa.lg.jp/choseijoho/matsukawamachigikai/teireikai_rinjikai/11728.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、松川町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kiso-nagano-chogikai-r8/3ece856ee7bcdfaa8be2d8e46fb2fe640f3a04a4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town-kiso.com/files/file/box/3e/3ece856ee7bcdfaa8be2d8e46fb2fe640f3a04a4.pdf",
+    "license": "Copyright (C) 木曽町 Kiso Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kiso-nagano-chogikai-r8/14265021964545e3121ff0ad4747322d019b406a.pdf": {
+    "mode": "origin",
+    "href": "https://www.town-kiso.com/files/file/box/14/14265021964545e3121ff0ad4747322d019b406a.pdf",
+    "license": "Copyright (C) 木曽町 Kiso Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/kiso-nagano-chogikai-r8/H424901010006.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A8556CB69&houcd=H424901010006",
+    "license": "Copyright (C) 木曽町 Kiso Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/miyada-songikai-r8/b62ebf04d48425cb9163893a027f842c4a930fc0-1781741523479.p5,27.pdf": {
+    "mode": "origin",
+    "href": "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/b62ebf04d48425cb9163893a027f842c4a930fc0-1781741523479.pdf",
+    "license": "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。",
+    "target": "file"
+  },
+  "/sources/miyada-songikai-r8/285b51c70b167846ab88d975fde235abcce9cc44-1743397646908.pdf": {
+    "mode": "origin",
+    "href": "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/285b51c70b167846ab88d975fde235abcce9cc44-1743397646908.pdf",
+    "license": "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。",
+    "target": "file"
+  },
+  "/sources/miyada-songikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/miyada/reiki_taikei/r_taikei_02.html",
+    "license": "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。",
+    "target": "page"
+  },
+  "/sources/miyada-songikai-r8/e750RG00000007.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/miyada/reiki_honbun/e750RG00000007.html",
+    "license": "『宮田村公式ホームページ』から発信するコンテンツの著作権は宮田村に帰属します。",
+    "target": "page"
+  },
+  "/sources/chikuhoku-songikai-r8/令和８年３月筑北村議会定例会会議録（第４号）.p4,9.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/5338.html",
+    "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
+    "target": "page"
+  },
+  "/sources/chikuhoku-songikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/5338.html",
+    "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
+    "target": "page"
+  },
+  "/sources/chikuhoku-songikai-r8/r408RG00000009.html": {
+    "mode": "origin",
+    "href": "https://www.vill.chikuhoku.lg.jp/docs/5338.html",
+    "license": "筑北村ホームページに掲載されている、写真・イラスト・音声・動画及び記事は、著作権の対象となっています。また、筑北村ホームページ全体も編集著作物として著作権の対象となっており、ともに著作権法により保護されています。原則、著作権は筑北村に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、筑北村ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当にご相談ください。",
+    "target": "page"
+  },
+  "/sources/asahi-nagano-songikai-r8/r8_giketsukekka_3t.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/giketsu_kaigiroku/giketsukekka/4922.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、朝日村の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/asahi-nagano-songikai-r8/669.html": {
+    "mode": "origin",
+    "href": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/giketsu_kaigiroku/giketsukekka/4922.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、朝日村の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/asahi-nagano-songikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/giketsu_kaigiroku/giketsukekka/4922.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、朝日村の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
   "/sources/nagawa-chogikai-r8/r8nen3teireikaikaigiroku.p1,158,160,200.pdf": {
     "mode": "origin",
     "href": "https://www.town.nagawa.nagano.jp/material/files/group/11/r8nen3teireikaikaigiroku.pdf",
