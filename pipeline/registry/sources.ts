@@ -91777,6 +91777,39 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第245巡ここまで ----
+  // ---- 第251巡（神奈川県の11町・2026-12-31・docs §6-64） ----
+  {
+    // 開成町議会（神奈川県・団体コード 143669）。会派の記載が見つからない議会（not-found・名簿とだよりと議会基本条例で確認）。例規集の議会の章に政務活動費の条例は無い（docs §6-64）
+    // 議決: 会議録（第5号）「議案第２３号 令和８年度開成町一般会計予算について、原案に賛成の方は賛成ボタンを…（賛成全員）…採決の結果、賛成全員によって可決しました。」。⚠ パーサが当てる「可決」は、その前の予算特別委員会の報告「全員賛成により可決」（本会議の可決は目視で確かめた）。議員ごとの賛否の表は無い（ギカイだよりは、賛否が分かれたときだけ表を載せる）
+    // raw の個人情報: 会議録に出る氏名は議員と町の職員だけ（全文を読んだ）。会議録・基本条例・議員の紹介は議会のサイト（kaiseigikai.kanagawa.jp）、定数は町の例規集
+    // ライセンスは予算の行（kaisei-yosansho-…）と同じ。議会のサイトのフッターは「©Kaiseimachigikai All Rights Reserved.」
+    // 議員の紹介の URL に拡張子が無いので kaisei_giin_shokai.html と名前を付けた（pipeline:fetch では取り直さない）
+    id: "kaisei-chogikai-r8",
+    title: "令和8年度 開成町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "開成町議会",
+    url: null,
+    urls: [
+      "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf",
+      "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf",
+      "https://www1.g-reiki.net/town.kaisei.kanagawa/reiki_honbun/g229RG00000010.html",
+      "https://kaiseigikai.kanagawa.jp/representative/",
+    ],
+    landingPage: "https://kaiseigikai.kanagawa.jp/minutes/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "開成町議会（定数12・団体コード143669）",
+    license: KAISEI_LICENSE,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "開成町議会",
+      teisu: 12,
+      teisuText: "開成町議会議員の定数は、12人とする",
+      teisuUrl: "https://www1.g-reiki.net/town.kaisei.kanagawa/reiki_honbun/g229RG00000010.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "開成町議会 議員の紹介（2026年12月31日に確認）", "url": "https://kaiseigikai.kanagawa.jp/representative/"}, {"kind": "議会だより", "title": "開成町議会 ギカイだより No.228（令和8年5月1日発行）", "outsideRaw": "町民の顔が分かる写真（p.1）があるので raw に入れない。2026-12-31 に全3枚の文字を検索し、紙面も目で見て「会派」0回"}, {"kind": "議会基本条例", "title": "開成町議会基本条例（平成22年4月1日施行）", "url": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf"}]},
+      resolution: {"url": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf", "title": "令和8年開成町議会3月定例会議 会議録（第5号・3月12日）", "billNo": "議案第23号", "billName": "令和８年度開成町一般会計予算", "sessionLabel": "令和８年開成町議会３月定例会議", "decidedDate": "2026-03-12", "decidedDateText": "令和８年３月１２日（木曜日）", "farOk": ["decidedDate"], "result": "可決", "afterWindow": 60},
+    },
+  },
+  // ---- 第251巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

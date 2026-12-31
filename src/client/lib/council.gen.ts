@@ -25349,6 +25349,67 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "143669": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "開成町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-12",
+      "asOfLabel": "2026年3月12日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第23号",
+        "billName": "令和８年度開成町一般会計予算",
+        "sessionLabel": "令和８年開成町議会３月定例会議",
+        "decidedDate": "2026-03-12",
+        "decidedDateLabel": "令和8年3月12日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 開成町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "開成町議会 議員の紹介（2026年12月31日に確認）",
+            "source": {
+              "title": "開成町議会 議員の紹介（2026年12月31日に確認）",
+              "localUrl": "/sources/kaisei-chogikai-r8/kaisei_giin_shokai.html",
+              "originUrl": "https://kaiseigikai.kanagawa.jp/representative/",
+              "archiveUrl": "https://kaiseigikai.kanagawa.jp/representative/"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "開成町議会 ギカイだより No.228（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "開成町議会基本条例（平成22年4月1日施行）",
+            "source": {
+              "title": "開成町議会基本条例（平成22年4月1日施行）",
+              "localUrl": "/sources/kaisei-chogikai-r8/402-1-20220825194443_b6307529b77a23.pdf",
+              "originUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf",
+              "archiveUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年開成町議会3月定例会議 会議録（第5号・3月12日）",
+        "localUrl": "/sources/kaisei-chogikai-r8/441176-1-20260513111351_b6a03de5f3214c.pdf",
+        "originUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf",
+        "archiveUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "144011": [
     {
       "fy": "R8",
