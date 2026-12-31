@@ -8758,7 +8758,13 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "teisu": 8,
       "asOf": "2026-03-09",
       "asOfLabel": "2026年3月9日",
-      "factions": [],
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 8,
+          "isIndependent": true
+        }
+      ],
       "resolution": {
         "billNo": "議案第１２号",
         "billName": "令和８年度東秩父村一般会計予算",
@@ -8767,8 +8773,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "decidedDateLabel": "令和8年3月9日",
         "result": "原案可決"
       },
-      "sourceTitle": "令和8年度 東秩父村議会の構成（会派の記載なし）と当初予算の議決",
-      "membersKnown": false,
+      "sourceTitle": "令和8年度 東秩父村議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
       "noFactions": {
         "status": "not-found",
         "checked": [
@@ -8779,7 +8785,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           },
           {
             "kind": "議会だより",
-            "title": "東秩父村議会だより タブレット版（No.148 まで）・村議会だより東ちちぶ（第25号まで）",
+            "title": "村議会だより 東ちちぶ（第35号まで。第26号からは広報 東ちちぶに掲載）・東秩父村議会だより タブレット版（No.148 まで）",
             "source": null
           },
           {
@@ -8802,13 +8808,73 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       },
       "roster": null,
       "result": {
-        "title": "議決事項一覧表（令和8年第2回定例会）",
+        "title": "令和8年 村長提出議案一覧表（令和8年第2回 東秩父村議会定例会）",
         "localUrl": "/sources/higashichichibu-songikai-r8/6060.pdf",
         "originUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6060.pdf",
         "archiveUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6060.pdf"
       },
       "minutesUrl": null,
-      "newsletterUrl": null
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 7,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 7,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "渡辺絹代",
+                "stance": "賛成"
+              },
+              {
+                "name": "吉野文泰",
+                "stance": "賛成"
+              },
+              {
+                "name": "梅澤邦夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "吉田泰明",
+                "stance": "賛成"
+              },
+              {
+                "name": "鷹野明",
+                "stance": "賛成"
+              },
+              {
+                "name": "百瀬浩子",
+                "stance": "賛成"
+              },
+              {
+                "name": "田中秀雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "野口勝則",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "村議会だより 東ちちぶ 第33号（広報 東ちちぶ 令和8年6月号）審議した議案と議員の賛否",
+          "localUrl": "/sources/higashichichibu-songikai-r8/6270.pdf",
+          "originUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf",
+          "archiveUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf"
+        }
+      }
     }
   ],
   "113816": [

@@ -5,21 +5,35 @@
       "filename": "6060.pdf",
       "sha256": "798eabd264761833c67534ad9aec0caff90943c174391a541db6070f1b9fe103",
       "bytes": 62992,
-      "fetchedAt": "2026-12-31T02:55:41.464Z",
+      "fetchedAt": "2026-12-31T03:07:10.975Z",
       "fetchedFrom": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6060.pdf"
+    },
+    {
+      "filename": "6270.pdf",
+      "sha256": "8f39bcab21e0e501089a04a687bfe416e5284e4b1534f58d47093c5054268bf6",
+      "bytes": 982025,
+      "fetchedAt": "2026-12-31T03:07:16.098Z",
+      "fetchedFrom": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf"
+    },
+    {
+      "filename": "5663.pdf",
+      "sha256": "b0eb6c851cb58fb963e961ed7518c7e6c49b7b3549664a6964622db418f923c4",
+      "bytes": 41195,
+      "fetchedAt": "2026-12-31T03:07:17.014Z",
+      "fetchedFrom": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/5663.pdf"
     },
     {
       "filename": "r_taikei_02.html",
       "sha256": "8eb328996f7c16df1847fdbfa1bebc7d9e3422ac3b3a4643378ca11dee12d7e4",
       "bytes": 18042,
-      "fetchedAt": "2026-12-31T02:55:44.466Z",
+      "fetchedAt": "2026-12-31T03:07:17.612Z",
       "fetchedFrom": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html"
     },
     {
       "filename": "e368RG00000009.html",
       "sha256": "d9d7909a12149a51738210493ef17d88b43522865f66ba927da5293766554d43",
       "bytes": 9809,
-      "fetchedAt": "2026-12-31T02:55:45.287Z",
+      "fetchedAt": "2026-12-31T03:07:18.414Z",
       "fetchedFrom": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_honbun/e368RG00000009.html"
     }
   ]
