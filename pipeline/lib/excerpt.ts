@@ -17,6 +17,7 @@ import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { SOURCES } from "../registry/sources";
 import type { RawMeta, SourceEntry } from "../types";
 
 const MAX = 1024 * 1024 * 1024;
@@ -34,6 +35,16 @@ function qpdf(args: string[]): string {
 }
 export const sha256Hex = (b: Uint8Array) => createHash("sha256").update(b).digest("hex");
 const pageText = (path: string, page: number) => run("pdftotext", ["-f", String(page), "-l", String(page), "-layout", path, "-"]).replace(/\f/g, "").trimEnd();
+
+/**
+ * どの資料かに関わらず、**抜粋で持つと決めた PDF の全体版**なら止める。URL の書き方が違っても、別の場所に置かれた
+ * 同じ PDF でも効くように、中身（sha256）で見る。バケットに送ったものは消せないので、**原本として登録する前に**呼ぶ。
+ */
+export function refuseWhole(id: string, body: Uint8Array): void {
+  const sha = sha256Hex(body);
+  const owner = SOURCES.find((s) => s.excerpts?.some((e) => e.originalSha256 === sha));
+  if (owner) throw new Error(`${id}: この PDF は ${owner.id} が抜粋で持つ資料の全体版です。原本には入れられません（この資料にも excerpts を書いてください）`);
+}
 
 /** 何ページ目を残すかの名前（`p5-7`・`p4,9`） */
 export function pagesLabel(pages: number[]): string {
@@ -63,14 +74,30 @@ const DRAW_KEYS = keys(`
   FunctionType Range Size BitsPerSample Order Encode C0 C1 N Functions Bounds Alternate WhitePoint BlackPoint Gamma
   LW LC LJ ML D RI OP op OPM Font BG BG2 UCR UCR2 TR TR2 HT FL SM SA BM CA ca AIS TK G BC
   BaseFont FirstChar LastChar Widths FontDescriptor Encoding ToUnicode DescendantFonts CIDSystemInfo Registry Ordering Supplement
-  DW W DW2 W2 CIDToGIDMap FontMatrix FontBBox CharProcs BaseEncoding Differences FontName FontFamily FontStretch FontWeight Flags
+  DW W DW2 W2 CIDToGIDMap FontMatrix FontBBox BaseEncoding Differences FontName FontFamily FontStretch FontWeight Flags
   ItalicAngle Ascent Descent Leading CapHeight XHeight StemV StemH AvgWidth MaxWidth MissingWidth FontFile FontFile2 FontFile3
-  CharSet CIDSet Style Panose Lang FD Length1 Length2 Length3 CMapName UseCMap WMode`);
+  CharSet CIDSet Style Panose FD Length1 Length2 Length3 CMapName UseCMap WMode`);
 type Dict = Record<string, unknown>;
 type PdfObj = { value?: unknown; stream?: { dict: Dict; data?: string } };
 const isRef = (v: unknown): v is string => typeof v === "string" && /^\d+ \d+ R$/.test(v);
 const isDict = (v: unknown): v is Dict => v !== null && typeof v === "object" && !Array.isArray(v);
-const nameOf = (s: string) => s.replace(/#([0-9a-f]{2})/gi, (_m, h: string) => String.fromCharCode(parseInt(h, 16)));
+// 名前は、バイト列（1バイト1字）にそろえて比べる。日本語のリソース名（UTF-8・Shift_JIS）があるため。
+// qpdf の JSON は、UTF-8 として読める名前をその字で、読めない名前を「n:/…#xx」で書く
+const unhash = (s: string) => s.replace(/#([0-9a-f]{2})/gi, (_m, h: string) => String.fromCharCode(parseInt(h, 16)));
+const keyName = (k: string) => (k.startsWith("n:/") ? unhash(k.slice(3)) : Buffer.from(k.slice(1), "utf8").toString("latin1"));
+// 内容の命令ごとに、引くリソースの種類が決まっている。種類を分けないと、同じ名前の使っていない別の種類が残る
+const NAME = String.raw`\/([^\s()<>[\]{}/%]+)`;
+const END = String.raw`(?![^\s()<>[\]{}/%])`;
+const USES: [string, RegExp][] = [
+  ["/XObject", new RegExp(`${NAME}\\s+Do${END}`, "g")],
+  ["/Font", new RegExp(`${NAME}\\s*[-+.\\d]+\\s+Tf${END}`, "g")],
+  ["/ExtGState", new RegExp(`${NAME}\\s+gs${END}`, "g")],
+  ["/Pattern", new RegExp(`${NAME}\\s+(?:scn|SCN)${END}`, "g")],
+  ["/Shading", new RegExp(`${NAME}\\s+sh${END}`, "g")],
+  ["/ColorSpace", new RegExp(`${NAME}\\s+(?:cs|CS)${END}`, "g")],
+  ["/ColorSpace", new RegExp(`/(?:CS|ColorSpace)\\s*${NAME}`, "g")], // 内容に直に書いた画像
+];
+const ALWAYS = new Set(["/ColorSpace /DefaultRGB", "/ColorSpace /DefaultCMYK", "/ColorSpace /DefaultGray"]); // 内容に名前が出ない
 
 /** qpdf の JSON（mid の中身）を、残すキーだけにする。リソースは、そのページや部品が実際に使う名前だけにする */
 function keepOnlyDrawn(doc: { qpdf: [unknown, Record<string, PdfObj>] }, mid: string): void {
@@ -85,7 +112,7 @@ function keepOnlyDrawn(doc: { qpdf: [unknown, Record<string, PdfObj>] }, mid: st
     const hit = cache.get(ref);
     if (hit) return hit;
     const body = execFileSync("qpdf", ["--warning-exit-0", `--show-object=${ref.replace(/^(\d+) (\d+) R$/, "$1,$2")}`, "--filtered-stream-data", mid], { maxBuffer: MAX, stdio: ["ignore", "pipe", "pipe"] }).toString("latin1");
-    const out = new Set([...body.matchAll(/\/([^\s()<>[\]{}/%]+)/g)].map((m) => nameOf(m[1]!)));
+    const out = new Set(USES.flatMap(([kind, re]) => [...body.matchAll(re)].map((m) => `${kind} /${unhash(m[1]!)}`)));
     cache.set(ref, out);
     return out;
   };
@@ -95,7 +122,7 @@ function keepOnlyDrawn(doc: { qpdf: [unknown, Record<string, PdfObj>] }, mid: st
     const xo = deref((deref(resources) as Dict | undefined)?.["/XObject"]);
     if (isDict(xo)) for (const [k, ref] of Object.entries(xo)) {
       const d = deref(ref) as Dict | undefined;
-      if (!isRef(ref) || seen.has(ref) || !out.has(nameOf(k.slice(1))) || d?.["/Subtype"] !== "/Form" || d["/Resources"] !== undefined) continue;
+      if (!isRef(ref) || seen.has(ref) || !out.has(`/XObject /${keyName(k)}`) || d?.["/Subtype"] !== "/Form" || d["/Resources"] !== undefined) continue;
       seen.add(ref);
       for (const n of usedBy([ref], resources, seen)) out.add(n);
     }
@@ -106,22 +133,23 @@ function keepOnlyDrawn(doc: { qpdf: [unknown, Record<string, PdfObj>] }, mid: st
     for (const [k, m] of Object.entries((deref(res) as Dict | undefined) ?? {})) {
       const map = deref(m);
       if (!RESOURCE_MAPS.has(k) || !isDict(map)) continue;
-      const kept = Object.entries(map).filter(([n]) => used.has(nameOf(n.slice(1))));
+      const kept = Object.entries(map).filter(([n]) => [used, ALWAYS].some((x) => x.has(`${k} /${keyName(n)}`)));
       if (kept.length > 0) out[k] = Object.fromEntries(kept.map(([n, v]) => [n, walk(v)]));
     }
     return out;
   };
-  const dict = (d: Dict, self: string | null): Dict =>
-    Object.fromEntries(
+  const dict = (d: Dict, self: string | null): Dict => {
+    // Type 3 フォントの字は、文章や画像も描ける。使っていない字に別のページの中身がありうるので、扱わない
+    if (d["/Subtype"] === "/Type3") throw new Error("残すページに Type 3 フォントがある。この道具では抜粋にできない");
+    return Object.fromEntries(
       Object.entries(d).filter(([k]) => DRAW_KEYS.has(k)).map(([k, v]) => {
         if (k === "/Resources") {
-          const glyphs = deref(d["/CharProcs"]); // Type 3 フォントは、字の1つずつが内容
-          return [k, resourcesOf(v, usedBy(isDict(glyphs) ? Object.values(glyphs).filter(isRef) : self ? [self] : [], v))];
+          return [k, resourcesOf(v, usedBy(self ? [self] : [], v))];
         }
-        if (k === "/CharProcs") return [k, Object.fromEntries(Object.entries((deref(v) as Dict | undefined) ?? {}).map(([n, x]) => [n, walk(x)]))];
         return [k, walk(v)];
       }),
     );
+  };
   function walk(v: unknown): unknown {
     if (Array.isArray(v)) return v.map(walk);
     if (isDict(v)) return dict(v, null);
@@ -202,11 +230,11 @@ export function makeExcerpt(src: string, pages: number[], out: string): { origin
     for (let p = 1; p <= total; p++) {
       const t = pageText(out, p);
       if (!keep.has(p) && t !== "") problems.push(`p.${p} は白紙のはずなのに文字がある`);
-      if (keep.has(p) && t !== pageText(src, p)) problems.push(`p.${p} の文字が元と違う（注釈や、非表示のレイヤーの文字があるページは抜粋にできない）`);
+      if (keep.has(p) && t !== pageText(src, p)) problems.push(`p.${p} の文字が元と違う（注釈や非表示のレイヤーの文字があるか、この道具が扱えない作りの PDF）`);
     }
     const imagePages = run("pdfimages", ["-list", out]).split("\n").slice(2).map((l) => Number(l.trim().split(/\s+/)[0])).filter(Boolean);
     if (imagePages.some((p) => !keep.has(p))) problems.push("白紙のはずのページに画像がある");
-    for (const p of pages) if (render(out, p) !== render(src, p)) problems.push(`p.${p} の見た目が元と違う（注釈・フォーム・レイヤーのあるページは抜粋にできない）`);
+    for (const p of pages) if (render(out, p) !== render(src, p)) problems.push(`p.${p} の見た目が元と違う（注釈・フォーム・レイヤー・リンクの枠線があるか、この道具が扱えない作りの PDF）`);
     const objs = Object.values((JSON.parse(qpdf(["--json=2", "--json-key=qpdf", out])) as { qpdf: [unknown, Record<string, PdfObj>] }).qpdf[1]);
     if (objs.filter((o) => isDict(o.value) && o.value["/Type"] === "/Page").length !== total) problems.push("ページの物の数が総ページ数と違う（抜いたページがどこかから参照されている）");
     if (problems.length > 0) {

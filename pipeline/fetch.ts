@@ -8,9 +8,9 @@ import { writeFileSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { SOURCES, findSource } from "./registry/sources";
-import { rawDir, registerRawFile, readRawMeta } from "./lib/store";
+import { rawDir, rawMetaPath, registerRawFile, readRawMeta, writeJson } from "./lib/store";
 import { uploadRawFile } from "./lib/raw-store";
-import { makeExcerpt, pagesLabel, sha256Hex } from "./lib/excerpt";
+import { makeExcerpt, pagesLabel, refuseWhole, sha256Hex } from "./lib/excerpt";
 
 // 政府系サイトは既定 UA のプログラム的アクセスを弾くことがあるため、ブラウザ相当の UA を名乗る
 const FETCH_HEADERS = {
@@ -66,8 +66,13 @@ async function registerExcerpt(id: string, url: string, buf: Buffer, ex: NonNull
   if (got !== ex.originalSha256)
     throw new Error(`${id}: ${url} は、抜粋を決めたときの PDF と中身が違います（発行元が差し替えた可能性）。pipeline:excerpt で見直してください\n  registry: ${ex.originalSha256}\n  いま: ${got}`);
   // 同じ抜粋がすでにあれば作り直さない（qpdf の版が違うと、同じ中身でもバイト列が変わり、バケットで「中身が違う」と止まる）
-  const have = readRawMeta(id)?.files.find((f) => f.fetchedFrom === url && f.excerpt?.originalSha256 === got && f.excerpt.pages.join() === ex.pages.join() && f.excerpt.reason === ex.reason);
+  const meta = readRawMeta(id);
+  const have = meta?.files.find((f) => f.fetchedFrom === url && f.excerpt?.originalSha256 === got && f.excerpt.pages.join() === ex.pages.join());
   if (have) {
+    if (have.excerpt!.reason !== ex.reason) {
+      have.excerpt!.reason = ex.reason;
+      writeJson(rawMetaPath(id), meta);
+    }
     console.log(`✓ ${id}/${have.filename}（抜粋・元の PDF は登録したときのまま）`);
     return;
   }
@@ -77,11 +82,12 @@ async function registerExcerpt(id: string, url: string, buf: Buffer, ex: NonNull
     writeFileSync(whole, buf);
     const filename = uniqueFilename(id, url, (n) => `${n.replace(/\.pdf$/i, "")}.${pagesLabel(ex.pages)}.pdf`);
     const { originalPages } = makeExcerpt(whole, ex.pages, join(dir, filename));
+    // 送ってから raw-meta に書く（逆だと、送れなかったときに「登録したときのまま」と読み違える）
+    const sent = await uploadRawFile(id, filename, join(dir, filename));
     const { meta } = registerRawFile(id, join(dir, filename), url, undefined, {
       pages: ex.pages, originalPages, originalSha256: got, originalBytes: buf.byteLength, reason: ex.reason,
     });
     const f = meta.files.find((x) => x.filename === filename)!;
-    const sent = await uploadRawFile(id, filename, join(rawDir(id), filename));
     console.log(`✓ ${id}/${filename}（抜粋・全${originalPages}ページのうち ${pagesLabel(ex.pages)}。${f.bytes.toLocaleString()} bytes）` + (sent === "same" ? "・バケットに同じものがある" : "・バケットへ送った"));
   } finally {
     rmSync(dir, { recursive: true, force: true });
@@ -99,6 +105,7 @@ async function fetchOne(id: string, url: string): Promise<void> {
   const buf = Buffer.from(await res.arrayBuffer());
   const ex = findSource(id).excerpts?.find((e) => e.url === url);
   if (ex) return await registerExcerpt(id, url, buf, ex);
+  refuseWhole(id, buf);
   const filename = uniqueFilename(id, url);
   const tmp = join(tmpdir(), filename);
   mkdirSync(tmpdir(), { recursive: true });

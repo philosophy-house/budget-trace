@@ -92804,10 +92804,18 @@ for (const s of SOURCES) sourceEntrySchema.parse(s);
 // どちらも消せないので、書き間違いは**登録や取得の前**にここで止める（2026-12-31・レビュー）:
 // ① excerpts の URL は、同じ資料の urls に完全に同じ字で1回だけある ② ほかの資料の url / urls / landingPage に、同じ PDF が無い
 {
+  // 書き方の違い（http と https・www・ポート・余分な /・% 表記・? の後ろ・魚拓の URL）をそろえる。
+  // 別の場所に置かれた同じ PDF は URL では分からないので、fetch と ingest が中身でも止める（lib/excerpt.ts の refuseWhole）
   const sameDoc = (u: string) => {
-    let t = u.replace(/[#].*$/, "").replace(/^https?:\/\/(www\.)?/i, "");
+    let t = u;
     try { t = decodeURIComponent(t); } catch { /* 壊れた % はそのまま比べる */ }
-    return t.replace(/\/+$/, "").normalize("NFC").toLowerCase();
+    t = t.slice(Math.max(0, t.search(/https?:\/\/(?!.*https?:\/\/)/i)));
+    try {
+      const x = new URL(t);
+      const path = decodeURIComponent(x.pathname).replace(/\/{2,}/g, "/").replace(/\/+$/, "");
+      t = x.hostname.replace(/^www\./, "") + path + (/\.pdf$/i.test(path) ? "" : x.search);
+    } catch { /* URL として読めなければ、そのまま比べる */ }
+    return t.normalize("NFC").toLowerCase();
   };
   const owner = new Map<string, { id: string; url: string }>();
   for (const s of SOURCES) for (const e of s.excerpts ?? []) {
@@ -92817,8 +92825,8 @@ for (const s of SOURCES) sourceEntrySchema.parse(s);
   }
   for (const s of SOURCES) for (const u of [...(s.urls ?? []), s.url, s.landingPage]) {
     if (!u) continue;
-    const o = [...owner.keys()].find((k) => sameDoc(u).endsWith(k)); // 魚拓の URL（…/https://元のURL）も拾う
-    if (o && !(s.excerpts ?? []).some((e) => e.url === u && u !== s.landingPage)) throw new Error(`${s.id}: ${u} は ${owner.get(o)!.id} が抜粋で持つ PDF です。全体版を保存しないよう、この資料にも excerpts を書いてください`);
+    const o = owner.size > 0 ? owner.get(sameDoc(u)) : undefined;
+    if (o && !(s.excerpts ?? []).some((e) => e.url === u && u !== s.landingPage)) throw new Error(`${s.id}: ${u} は ${o.id} が抜粋で持つ PDF です。全体版を保存しないよう、この資料にも excerpts を書いてください`);
   }
 }
 
