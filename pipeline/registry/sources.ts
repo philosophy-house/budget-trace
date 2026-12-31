@@ -93342,6 +93342,474 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2739.htm", "title": "令和8年第1回大口町議会定例会 議案、議決結果一覧", "billNo": "20", "billName": "令和８年度大口町一般会計予算", "sessionLabel": "令和８年第１回大口町議会定例会", "decidedDate": "2026-03-23", "table": "row", "result": "原案可決"},
     },
   },
+  // 和水町（熊本県玉名郡・団体コード 433691）。第269巡。docs §6-85
+  // 会派: 議員名簿・議会だより・議会基本条例のどれにも「会派」の記載が無い（not-found）。名簿の「党派」の欄は会派ではない
+  // 議決: 会議録の p.71（3/6 の開議）と p.87（採決）。結果の語は「議案第25号「令和８年度和水町一般会計予算」は原案のとおり決定することに…原案のとおり可決されました」で件名から離れるので afterWindow を広げた
+  // 賛否: 入れていない — 異議なしで可決され、議員ごとの賛否表が無い
+  {
+    id: "nagomi-chogikai-r8",
+    title: "令和8年度 和水町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "和水町議会",
+    url: null,
+    urls: [
+      "https://www.town.nagomi.lg.jp/nagomitown/009_gikai-jimukyoku/%E5%92%8C%E6%B0%B4%E7%94%BA%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E7%B5%90%E5%90%88%E6%B8%88.pdf",
+      "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000725.html",
+      "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000501.html",
+    ],
+    landingPage: "https://www.town.nagomi.lg.jp/chougikai/kaigiroku/reiwa8/17829794622797935/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "和水町議会（定数12・団体コード433691）",
+    license: "Copyright (C) Town Nagomi All rights reserved",
+    excerpts: [
+      {"url": "https://www.town.nagomi.lg.jp/nagomitown/009_gikai-jimukyoku/%E5%92%8C%E6%B0%B4%E7%94%BA%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E7%B5%90%E5%90%88%E6%B8%88.pdf", "pages": [1, 71, 87], "originalSha256": "5c50fd8307f772980714fd73904daa1d5e96e408a95d837912c2a98563b8ca31", "reason": "会議録の質疑の中に町民や団体の人の氏名がありうるので、必要なページだけを残す。残したページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "和水町議会",
+      teisu: 12,
+      teisuText: "第91条第1項の規定に基づき、和水町議会議員の定数を12人とする",
+      teisuUrl: "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000501.html",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "和水町議会議員名簿（令和5年3月9日現在）", "outsideRaw": "確認にだけ使った資料なので raw に入れない（議決時より古い名簿）。2026-12-31 に全文を確認して「会派」0回（欄は「党派」。会派の記載ではない）"},
+          {"kind": "議会だより", "title": "和水町議会だより 第76号（2026年8月1日発行）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全7ページの文字の層を検索して「会派」0回"},
+          {"kind": "議会基本条例", "title": "和水町議会基本条例", "url": "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000725.html"},
+        ],
+      },
+      resolution: {"url": "https://www.town.nagomi.lg.jp/nagomitown/009_gikai-jimukyoku/%E5%92%8C%E6%B0%B4%E7%94%BA%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E7%B5%90%E5%90%88%E6%B8%88.pdf", "title": "和水町議会会議録 令和8年3月定例会（3月6日・第2日）", "billNo": "議案第25号", "billName": "令和８年度和水町一般会計予算", "sessionLabel": "令和８年３月定例会", "decidedDate": "2026-03-06", "decidedDateText": "令和８年３月６日午前10時00分開会", "farOk": ["decidedDate"], "afterWindow": 150, "result": "原案のとおり可決"},
+    },
+  },
+  // 南小国町（熊本県阿蘇郡・団体コード 434230）。第269巡。docs §6-85
+  // 会派: 議会基本条例が無い町なので、例規集の議会の編（15件を全部開いた）と政務活動費（条例なし）で確かめた（not-found）。例規集の目次は画面の操作（POST）で出る応答なので、取得元は画面の URL にして保存した応答を原本にした
+  // 議決: 会議録 p.357 の会議の顛末の行「議案第11号 令和８年度南小国町一般会計予算書 ３月６日 原案可決」。p.209 は3/6 の会議の冒頭
+  // 賛否: 入れていない — だより第140号 p.7 に議員ごとの賛否表があるが、同じページに同意人事の対象者の氏名と地区名がある（ユーザーの判断待ち・docs §6-85）
+  {
+    id: "minamioguni-chogikai-r8",
+    title: "令和8年度 南小国町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "南小国町議会",
+    url: null,
+    urls: [
+      "https://www.town.minamioguni.lg.jp/gikai/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%AC%AC1%E5%9B%9E3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A.pdf",
+      "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC6D5",
+      "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC6D5&houcd=H412901010016",
+    ],
+    landingPage: "https://www.town.minamioguni.lg.jp/gikai/outline.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "南小国町議会（定数9・団体コード434230）",
+    license: "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り南小国町に帰属します。南小国町からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    excerpts: [
+      {"url": "https://www.town.minamioguni.lg.jp/gikai/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%AC%AC1%E5%9B%9E3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A.pdf", "pages": [209, 357], "originalSha256": "a97e653ab146e9e536b028712f7e0ece156938f8ced164a2d03d9784878a8ebc", "reason": "陳情の扱いのページや質疑に、議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残した2ページに人の氏名は無い（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "南小国町議会",
+      teisu: 9,
+      teisuText: "南小国町議会の議員の定数は、９人とする",
+      teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC6D5&houcd=H412901010016",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "南小国町議会議員名簿（令和5年5月9日現在）", "outsideRaw": "議員の年齢が載っているので raw に入れない。2026-12-31 に全文を確認して「会派」0回"},
+          {"kind": "議会だより", "title": "南小国町議会だより 第140号（2026年5月）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全12ページの文字の層を検索して「会派」0回（p.7 に同意人事の対象者の氏名と地区名がある）"},
+          {"kind": "例規集", "title": "南小国町例規集 議会の編の目次（令和8年11月11日現在。例規集の画面で「議会」の編を選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC6D5", "reviewed": "議会の編の15件（定数・委員会条例・会議規則など）の本文をすべて開いて「会派」0回（2026-12-31）"},
+          {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名（842件）と議会のページを探したが、政務活動費の条例も公開ページも見つからない（2026-12-31）"},
+        ],
+      },
+      resolution: {"url": "https://www.town.minamioguni.lg.jp/gikai/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%AC%AC1%E5%9B%9E3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A.pdf", "title": "令和8年第1回南小国町議会定例会 会議録（第4号・会議顛末）", "billNo": "議案第11号", "billName": "令和８年度南小国町一般会計予算書", "sessionLabel": "令和８年第１回南小国町議会定例会", "decidedDate": "2026-03-06", "result": "原案可決"},
+    },
+  },
+  // 高森町（熊本県阿蘇郡・団体コード 434281。長野県下伊那郡の高森町は別の行）。第269巡。docs §6-85
+  // 会派: 議員名簿・議会だより・議会基本条例のどれにも「会派」の記載が無い（not-found）
+  // 議決: 修正可決。議決結果の PDF に日付が無いので、議決日は会議録（3/19 の p.2・p.17）で照合する（alsoUrls・farOk）
+  // 賛否: 入れていない — だより第100号 p.4 に修正案と修正部分を除く原案の2段の賛否表があるが、会派の無い議会の2段の賛否表はパーサが対応していない（noFactions に votesParts は書けない）
+  {
+    id: "takamori-kumamoto-chogikai-r8",
+    title: "令和8年度 高森町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "高森町議会",
+    url: null,
+    urls: [
+      "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5737.pdf",
+      "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5536.pdf",
+      "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000708.html",
+      "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000422.html",
+    ],
+    landingPage: "https://www.town.kumamoto-takamori.lg.jp/site/gikai/10067.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "高森町議会（定数10・団体コード434281）",
+    license: "Copyrights© Town Takamori All rights reserved.",
+    excerpts: [
+      {"url": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5737.pdf", "pages": [2, 17], "originalSha256": "1d9b61e6229442886188696a35fed7ea9d6e1222ae895af5df355d28d903fbb7", "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残したページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "高森町議会",
+      teisu: 10,
+      teisuText: "第91条第1項の規定に基づき、高森町議会の議員の定数は、10人とする",
+      teisuUrl: "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000422.html",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "高森町議会 町議会名簿（2025年2月6日更新）", "outsideRaw": "議員の年齢が載っているので raw に入れない。2026-12-31 に全文を確認して「会派」0回"},
+          {"kind": "議会だより", "title": "高森町議会だより「絆」第100号（令和8年5月発行）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全16ページの文字の層を検索して「会派」0回"},
+          {"kind": "議会基本条例", "title": "高森町議会基本条例", "url": "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000708.html"},
+        ],
+      },
+      resolution: {"url": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5536.pdf", "title": "令和8年第1回高森町議会定例会 議決結果", "alsoUrls": ["https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5737.pdf"], "billNo": "議案第３３号", "billName": "令和８年度高森町一般会計予算", "sessionLabel": "令和８年第１回高森町議会定例会", "decidedDate": "2026-03-19", "decidedDateText": "令和８年３月１９日", "farOk": ["decidedDate"], "result": "修正可決"},
+    },
+  },
+  // 西原村（熊本県阿蘇郡・団体コード 434329）。第269巡。docs §6-85
+  // 会派: 議員名簿・議会だより・議会基本条例のどれにも「会派」の記載が無い（not-found）。基本条例は 3/13 に議決され 4/1 に施行されたもので、当初予算の議決（3/12）の時点では施行前。条例の本文は村議会のページの PDF（例規集には未収録）
+  // 賛否: 入れていない — 議員ごとの賛否表が無い
+  {
+    id: "nishihara-kumamoto-songikai-r8",
+    title: "令和8年度 西原村議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "西原村議会",
+    url: null,
+    urls: [
+      "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf",
+      "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf",
+      "https://www.vill.nishihara.kumamoto.jp/reiki/reiki_honbun/q453RG00000384.html",
+    ],
+    landingPage: "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "西原村議会（定数10・団体コード434329）",
+    license: "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り西原村に帰属します。西原村からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "西原村議会",
+      teisu: 10,
+      teisuText: "第91条第1項の規定により、西原村議会議員の定数は、10人とする",
+      teisuUrl: "https://www.vill.nishihara.kumamoto.jp/reiki/reiki_honbun/q453RG00000384.html",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "西原村議会 議員名簿（2024年9月27日更新）", "outsideRaw": "議員の住所（大字）が載っているので raw に入れない。2026-12-31 に全文を確認して「会派」0回"},
+          {"kind": "議会だより", "title": "西原村議会広報だより 第141号", "outsideRaw": "確認にだけ使った資料なので raw に入れない。文字の層が無い画像の PDF なので、2026-12-31 に縦書きを読める文字認識で全ページを読み「会派」0回"},
+          {"kind": "議会基本条例", "title": "西原村議会基本条例（令和8年4月1日施行）", "url": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf"},
+        ],
+      },
+      resolution: {"url": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf", "title": "令和8年第1回西原村議会定例会 議決書", "billNo": "議案第20号", "billName": "令和8年度西原村一般会計予算", "sessionLabel": "令和8年第1回西原村議会定例会", "decidedDate": "2026-03-12", "result": "原案可決"},
+    },
+  },
+  // 南阿蘇村（熊本県阿蘇郡・団体コード 434337）。第269巡。docs §6-85
+  // 会派: 議員名簿・議会だより・議会基本条例のどれにも「会派」の記載が無い（not-found）。「議会の内訳」の党派等の「無所属 12人」は会派ではない
+  // 議決: 審査結果の PDF の行「議案第24号…原案可決」。日付が無いので議決日は会議録（3/13 の p.50・p.61）で照合する（alsoUrls・farOk）。会議録の言い方は「委員長の報告のとおり可決されました」
+  // 賛否: 入れていない — 議員ごとの賛否表が無い
+  {
+    id: "minamiaso-songikai-r8",
+    title: "令和8年度 南阿蘇村議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "南阿蘇村議会",
+    url: null,
+    urls: [
+      "https://www.vill.minamiaso.lg.jp/gikai/kiji0034471/3_4471_10593_up_4xps54o1.pdf",
+      "https://www.vill.minamiaso.lg.jp/gikai/kiji0034565/3_4565_10872_up_xyo0edu3.pdf",
+      "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00001180.html",
+      "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00000630.html",
+    ],
+    landingPage: "https://www.vill.minamiaso.lg.jp/gikai/kiji0034565/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "南阿蘇村議会（定数12・団体コード434337）",
+    license: "Copyright 2020 Minami Aso village. All rights reserved.",
+    excerpts: [
+      {"url": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034565/3_4565_10872_up_xyo0edu3.pdf", "pages": [50, 61], "originalSha256": "b5da8b5dc61ea8469a91522a7c5d132aa346b189b292ef86d4b4a5b9f039e715", "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残した2ページにある氏名は議員だけ（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "南阿蘇村議会",
+      teisu: 12,
+      teisuText: "第91条第1項の規定により、南阿蘇村議会議員の定数は12人とする",
+      teisuUrl: "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00000630.html",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "南阿蘇村議会議員名簿（2025年3月6日更新）", "outsideRaw": "議員の住所が載っているので raw に入れない。2026-12-31 に全文を確認して「会派」0回。同じ日に更新された「議会の内訳」の党派等の欄は「無所属 12人」だが、会派の記載ではない"},
+          {"kind": "議会だより", "title": "南阿蘇村議会だより（令和8年5月1日発行）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全14ページの文字の層を検索して「会派」0回"},
+          {"kind": "議会基本条例", "title": "南阿蘇村議会基本条例", "url": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00001180.html"},
+        ],
+      },
+      resolution: {"url": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034471/3_4471_10593_up_4xps54o1.pdf", "title": "令和8年第1回（3月）南阿蘇村議会定例会 提出議案審査結果", "alsoUrls": ["https://www.vill.minamiaso.lg.jp/gikai/kiji0034565/3_4565_10872_up_xyo0edu3.pdf"], "billNo": "議案第24号", "billName": "令和８年度南阿蘇村一般会計予算", "sessionLabel": "令和８年第１回（３月）議会定例会", "decidedDate": "2026-03-13", "decidedDateText": "令和８年３月１３日（金）", "farOk": ["decidedDate"], "result": "原案可決"},
+    },
+  },
+  // 益城町（熊本県上益城郡・団体コード 434434）。第269巡。docs §6-85
+  // 会派: 議会基本条例が無い町なので、例規集の議会・選挙・監査の編（35件を全部開いた）と政務活動費（条例なし）で確かめた（not-found）。例規集の目次は画面の操作（POST）で出る応答
+  // 議決: 会議録 p.108（3/17 の開議）と p.122（採決）。件名の後ろに「委員長報告のとおり可決されました」と続くので、採決の文を見出しにして照合する（resultBlock）。書いた結果は「可決」
+  // 賛否: だより No.99 p.8 の表（賛成10・反対7）。議長の列は「―」で、凡例に「―」の説明が無いので、会議録の「議長（榮 正敏君）」を根拠に blank で示す
+  {
+    id: "mashiki-chogikai-r8",
+    title: "令和8年度 益城町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "益城町議会",
+    url: null,
+    urls: [
+      "https://www.town.mashiki.lg.jp/kiji0037967/3_7967_shiryou1_4sah7wxp.pdf",
+      "https://www.town.mashiki.lg.jp/kiji0037937/3_7937_shiryou1_itx3518n.pdf",
+      "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC79F",
+      "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC79F&houcd=H414901010017",
+    ],
+    landingPage: "https://www.town.mashiki.lg.jp/list01372.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "益城町議会（定数18・団体コード434434）",
+    license: MASHIKI_LICENSE,
+    excerpts: [
+      {"url": "https://www.town.mashiki.lg.jp/kiji0037967/3_7967_shiryou1_4sah7wxp.pdf", "pages": [108, 122], "originalSha256": "52ecbffb60c73e0dd105e132593dc74e68cb548a62c1c19322443f4487c8fd27", "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残したページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"},
+      {"url": "https://www.town.mashiki.lg.jp/kiji0037937/3_7937_shiryou1_itx3518n.pdf", "pages": [8], "originalSha256": "ba20ef6f79762531be4893798f56c8a9a5d33bce2af9cfcb5a97249cb71294b0", "reason": "ほかのページに写真と町民の話題がある。残した p.8 の氏名は議員だけで、写真は無い（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "益城町議会",
+      teisu: 18,
+      teisuText: "益城町議会議員の定数は、18人とする",
+      teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC79F&houcd=H414901010017",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "益城町議会 議員名簿（2025年3月21日更新）", "outsideRaw": "議員の年齢が載っているので raw に入れない。2026-12-31 に全文を確認して「会派」0回"},
+          {"kind": "議会だより", "title": "益城町議会だより「清水」No.99（令和8年3月議会）", "outsideRaw": "賛否表の p.8 だけを抜粋で raw に入れた。2026-12-31 に全12ページの文字の層を検索して「会派」0回"},
+          {"kind": "例規集", "title": "益城町例規集 議会・選挙・監査の編の目次（令和8年6月18日現在。例規集の画面でこの編を選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC79F", "reviewed": "議会・選挙・監査の編の35件の本文をすべて開いて「会派」0回（2026-12-31）"},
+          {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名（812件）と議会のページを探したが、政務活動費の条例も公開ページも見つからない（2026-12-31）"},
+        ],
+      },
+      votes: {"url": "https://www.town.mashiki.lg.jp/kiji0037937/3_7937_shiryou1_itx3518n.pdf", "title": "益城町議会だより「清水」No.99 p.8「3月議会での主な議案への賛否の状況」", "basis": "member", "legend": {"○": "賛成", "×": "反対"}, "legendText": ["〇：賛成", "×：反対"], "anchor": "令和８年度益城町一般会計予算", "symbols": "×○○×○×○×○○×○×○×○○", "headerBbox": true, "columns": [{"label": "坂井金次郎"}, {"label": "木村正史"}, {"label": "西山洋一"}, {"label": "上村幸輝"}, {"label": "冨田德弘"}, {"label": "下田利久雄"}, {"label": "吉村建文"}, {"label": "甲斐康之"}, {"label": "中川公則"}, {"label": "野田祐士"}, {"label": "宮﨑金次"}, {"label": "坂田みはる"}, {"label": "中村健二"}, {"label": "稲田忠則"}, {"label": "渡辺誠男"}, {"label": "荒牧昭博"}, {"label": "松本昭一"}], "blank": [{"label": "榮正敏", "stance": "議長", "evidence": "議長（榮 正敏君）", "evidenceUrl": "https://www.town.mashiki.lg.jp/kiji0037967/3_7967_shiryou1_4sah7wxp.pdf"}]},
+      resolution: {"url": "https://www.town.mashiki.lg.jp/kiji0037967/3_7967_shiryou1_4sah7wxp.pdf", "title": "令和8年第1回益城町議会定例会 会議録（3月17日）", "billNo": "議案第15号", "billName": "令和８年度益城町一般会計予算", "sessionLabel": "令和８年第１回益城町議会定例会", "decidedDate": "2026-03-17", "decidedDateText": "令和８年３月17日午前10時00分開議", "farOk": ["decidedDate"], "afterWindow": 5, "resultBlock": {"heading": "よって、議案第15号「令和８年度益城町一般会計予算」については、委員長報告のとおり可決されました"}, "result": "可決"},
+    },
+  },
+  // 甲佐町（熊本県上益城郡・団体コード 434442）。第269巡。docs §6-85
+  // 会派: 議会基本条例が無い町なので、例規集の議会・監査の章（22件を全部開いた）と政務活動費（条例なし）で確かめた（not-found）
+  // 賛否: 入れていない — 議員ごとの賛否表が無い（結果の表に反対の人数だけが付く議案があるが、当初予算には付いていない）
+  {
+    id: "kosa-chogikai-r8",
+    title: "令和8年度 甲佐町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "甲佐町議会",
+    url: null,
+    urls: [
+      "https://www.town.kosa.lg.jp/dl?q=240936_filelib_32e0fd78059211e58703822e3d9d629e.pdf",
+      "https://www.town.kosa.lg.jp/reiki_int/reiki_taikei/r_taikei_03.html",
+      "https://www.town.kosa.lg.jp/reiki_int/reiki_honbun/q457RG00000022.html",
+    ],
+    landingPage: "https://www.town.kosa.lg.jp/q/aview/144/435.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "甲佐町議会（定数11・団体コード434442）",
+    license: "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "甲佐町議会",
+      teisu: 11,
+      teisuText: "第91条第1項の規定に基づき、甲佐町議会の議員の定数は、11人とする",
+      teisuUrl: "https://www.town.kosa.lg.jp/reiki_int/reiki_honbun/q457RG00000022.html",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "甲佐町議会議員名簿（令和5年3月1日現在）", "outsideRaw": "議員の生年月日と住所が載っているので raw に入れない。2026-12-31 に全文を確認して「会派」0回"},
+          {"kind": "議会だより", "title": "甲佐町議会だより 第197号（令和8年6月1日発行）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全14ページの文字の層を検索して「会派」0回"},
+          {"kind": "例規集", "title": "甲佐町例規集 第3章 議会・監査の目次（令和8年9月30日現在）", "url": "https://www.town.kosa.lg.jp/reiki_int/reiki_taikei/r_taikei_03.html", "reviewed": "議会・監査の章の22件の本文をすべて開いて「会派」0回（2026-12-31）"},
+          {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名（821件）と議会のページを探したが、政務活動費の条例も公開ページも見つからない（2026-12-31）"},
+        ],
+      },
+      resolution: {"url": "https://www.town.kosa.lg.jp/dl?q=240936_filelib_32e0fd78059211e58703822e3d9d629e.pdf", "title": "令和8年第1回甲佐町議会定例会 議決結果", "billNo": "議案第28号", "billName": "令和８年度甲佐町一般会計予算", "sessionLabel": "令和８年第１回甲佐町議会定例会", "decidedDate": "2026-03-11", "result": "原案可決"},
+    },
+  },
+  // 山都町（熊本県上益城郡・団体コード 434477）。第269巡。docs §6-85
+  // 会派: 議会基本条例が無い町なので、例規集の議会の編（20件を全部開いた）と政務活動費（条例なし）で確かめた（not-found）
+  // 賛否: 入れていない — 議員ごとの賛否表が無い
+  {
+    id: "yamato-kumamoto-chogikai-r8",
+    title: "令和8年度 山都町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "山都町議会",
+    url: null,
+    urls: [
+      "https://www.town.kumamoto-yamato.lg.jp/gikai/kiji00310425/index.html",
+      "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_taikei/r_taikei_02.html",
+      "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_honbun/r202RG00000005.html",
+    ],
+    landingPage: "https://www.town.kumamoto-yamato.lg.jp/gikai/kiji00310425/index.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "山都町議会（定数12・団体コード434477）",
+    license: "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "山都町議会",
+      teisu: 12,
+      teisuText: "第91条第1項の規定に基づき、山都町議会の議員の定数は、12人とする",
+      teisuUrl: "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_honbun/r202RG00000005.html",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "山都町議会議員（任期 令和7年11月1日～令和11年10月31日）", "outsideRaw": "確認にだけ使った資料なので raw に入れない（議員の顔写真つき）。2026-12-31 に全文を確認して「会派」0回"},
+          {"kind": "議会だより", "title": "山都町議会だより 第60号", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全14ページの文字の層を検索して「会派」0回"},
+          {"kind": "例規集", "title": "山都町例規集 第2編 議会の目次（令和8年8月7日現在）", "url": "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の20件の本文をすべて開いて「会派」0回（2026-12-31）"},
+          {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名（864件）と議会のページを探したが、政務活動費の条例も公開ページも見つからない（2026-12-31）"},
+        ],
+      },
+      resolution: {"url": "https://www.town.kumamoto-yamato.lg.jp/gikai/kiji00310425/index.html", "title": "令和8年第1回山都町議会定例会 議決結果", "billNo": "議案第15号", "billName": "令和8年度山都町一般会計予算", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-17", "result": "可決", "afterWindow": 120},
+    },
+  },
+  // 津奈木町（熊本県葦北郡・団体コード 434841）。第269巡。docs §6-85
+  // 会派: 議員名簿・議会だより・議会基本条例のどれにも「会派」の記載が無い（not-found）。名簿の「党派」の欄（全員無所属）は会派ではない
+  // 定数: 議決の時点は10人。同じ 3/19 の会議で、予算の議決のあとに9人へ改める条例が可決された（公布のあと最初の一般選挙から）。いまの例規集は9人なので、会議録の改正の説明（p.100）を原文にした
+  // 議決: 会議録 p.80（3/19 の開議）と p.97（採決）。結果は件名ではなく議案番号で述べるので、採決の文を見出しにして照合する（resultBlock）
+  // 賛否: 入れていない — 議員ごとの賛否表が無い（起立多数）
+  {
+    id: "tsunagi-chogikai-r8",
+    title: "令和8年度 津奈木町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "津奈木町議会",
+    url: null,
+    urls: [
+      "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4682&set_doc=1&set_file_field=1",
+      "https://www.town.tsunagi.lg.jp/reiki_int/reiki_honbun/q469RG00000724.html",
+    ],
+    landingPage: "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=849",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "津奈木町議会（定数10・団体コード434841）",
+    license: "CopyRights 2015 town tsunagi Allrights Reserved.",
+    excerpts: [
+      {"url": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4682&set_doc=1&set_file_field=1", "pages": [80, 97, 100], "originalSha256": "553b7acc282f73d8d4a1fc52293e4f47590dc9cf45a4fe2a70ad625f2ec28d0f", "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残した3ページにある氏名は議員だけ（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "津奈木町議会",
+      teisu: 10,
+      teisuText: "議員定数を１０人から１人減の９人とする",
+      teisuUrl: "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4682&set_doc=1&set_file_field=1",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "津奈木町議会議員名簿（第34期・令和5年5月12日現在）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全文を確認して「会派」0回（欄は「党派」で全員「無所属」。会派の記載ではない）"},
+          {"kind": "議会だより", "title": "津奈木町議会だより 第141号", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全8ページの文字の層を検索して「会派」0回"},
+          {"kind": "議会基本条例", "title": "津奈木町議会基本条例", "url": "https://www.town.tsunagi.lg.jp/reiki_int/reiki_honbun/q469RG00000724.html"},
+        ],
+      },
+      resolution: {"url": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4682&set_doc=1&set_file_field=1", "title": "令和8年第1回（定例）津奈木町議会会議録（第3日）", "billNo": "議案第１３号", "billName": "令和８年度津奈木町一般会計予算", "sessionLabel": "令和８年第１回（定例）津奈木町議会会議録", "decidedDate": "2026-03-19", "decidedDateText": "令和８年３月19日（木曜日）", "farOk": ["decidedDate"], "afterWindow": 10, "resultBlock": {"heading": "賛成多数です。したがって、議案第１３号は原案のとおり可決されました"}, "result": "原案のとおり可決"},
+    },
+  },
+  // 錦町（熊本県球磨郡・団体コード 435015）。第269巡。docs §6-85
+  // 会派: 議会構成の資料・議会だより・議会基本条例のどれにも「会派」の記載が無い（not-found）
+  // 議決: 会議録 p.47（3/17 の開議）と p.93（採決）。「議案第５号は議案のとおり可決されました」と述べるので、採決の文を見出しにして照合する（resultBlock）。書いた結果は「可決」
+  // 賛否: 入れていない — 異議なしで可決され、議員ごとの賛否表が無い
+  {
+    id: "nishiki-kumamoto-chogikai-r8",
+    title: "令和8年度 錦町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "錦町議会",
+    url: null,
+    urls: [
+      "https://www.town.kumamoto-nishiki.lg.jp/kiji0031174/3_1174_3113_up_rowq861r.pdf",
+      "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000620.html",
+      "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000009.html",
+    ],
+    landingPage: "https://www.town.kumamoto-nishiki.lg.jp/kiji003651/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "錦町議会（定数12・団体コード435015）",
+    license: "Copyrights(c)2023 Nishiki Town All Rights Reserved",
+    excerpts: [
+      {"url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031174/3_1174_3113_up_rowq861r.pdf", "pages": [47, 93], "originalSha256": "6812b9dd6a38143d2adbbf0bf022a36778ce48b75453f4b592cbf05c8eec472f", "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残したページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "錦町議会",
+      teisu: 12,
+      teisuText: "第91条第1項の規定に基づき、錦町議会議員の定数は、12人とする",
+      teisuUrl: "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000009.html",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "錦町議会構成（令和8年3月10日）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全文を確認して「会派」0回"},
+          {"kind": "議会だより", "title": "錦町議会だより No.156（令和8年4月30日発行）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全14ページの文字の層を検索して「会派」0回"},
+          {"kind": "議会基本条例", "title": "錦町議会基本条例", "url": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000620.html"},
+        ],
+      },
+      resolution: {"url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031174/3_1174_3113_up_rowq861r.pdf", "title": "令和8年第1回錦町議会定例会議録（第2号）", "billNo": "議案第５号", "billName": "令和８年度錦町一般会計予算", "sessionLabel": "令和８年第１回錦町議会定例会", "decidedDate": "2026-03-17", "decidedDateText": "開議 令和８年３月１７日", "farOk": ["decidedDate"], "afterWindow": 5, "resultBlock": {"heading": "異議なしと認めます。よって、議案第５号は議案のとおり可決されました"}, "result": "可決"},
+    },
+  },
+  // 球磨村（熊本県球磨郡・団体コード 435139）。第269巡。docs §6-85
+  // 会派: 議会基本条例が無い村なので、例規集の議会の編（16件を全部開いた）と政務活動費（条例なし）で確かめた（not-found）。村のサイトの「議員名簿」のページは中身が無く、だより第120号の議員構成表で8人を確かめた
+  // 議決: 日程表の行は結果が件名の前に組まれるので resultSide は before。議決日は会議録（3/19 の p.1・p.33）で照合する（alsoUrls・farOk）
+  // 賛否: 入れていない — 議員ごとの賛否表が無い
+  {
+    id: "kumamura-songikai-r8",
+    title: "令和8年度 球磨村議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "球磨村議会",
+    url: null,
+    urls: [
+      "https://www.kumamura.com/kiji0032080/3_2080_1554_up_ingcxqir.pdf",
+      "https://www.kumamura.com/kiji0032080/3_2080_1600_up_8w06h5w5.pdf",
+      "https://en3-jg.d1-law.com/kuma/d1w_reiki/bunya_0020000.html",
+      "https://en3-jg.d1-law.com/kuma/d1w_reiki/H414901010021/H414901010021_j.html",
+    ],
+    landingPage: "https://www.kumamura.com/kiji0032080/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "球磨村議会（定数8・団体コード435139）",
+    license: "©2025 Kuma Village",
+    excerpts: [
+      {"url": "https://www.kumamura.com/kiji0032080/3_2080_1600_up_8w06h5w5.pdf", "pages": [1, 33], "originalSha256": "a1d67c9fc6ac5fe313ae87b5a0786818dbd0ed59acf7e1db673506242766cde1", "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残した2ページにある氏名は、議員と、職名つきの村の職員だけ（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "球磨村議会",
+      teisu: 8,
+      teisuText: "球磨村議会議員の定数は、地方自治法（昭和22年法律第67号）第91条第１項の規定により８人とする",
+      teisuUrl: "https://en3-jg.d1-law.com/kuma/d1w_reiki/H414901010021/H414901010021_j.html",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "くまむら議会だより 第120号 p.3「球磨村議会議員紹介」（令和8年2月5日現在）", "outsideRaw": "確認にだけ使った資料なので raw に入れない（議員の顔写真つき）。村のサイトの「議員名簿」のページには名簿が載っていないので、議会だよりの議員構成表で確かめた。2026-12-31 に全文を確認して「会派」0回"},
+          {"kind": "議会だより", "title": "くまむら議会だより 第120号（令和8年5月25日発行）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全12ページの文字の層を検索して「会派」0回"},
+          {"kind": "例規集", "title": "球磨村例規集 第2編 議会の目次（令和8年10月23日現在）", "url": "https://en3-jg.d1-law.com/kuma/d1w_reiki/bunya_0020000.html", "reviewed": "議会の編の16件の本文をすべて開いて「会派」0回（2026-12-31）"},
+          {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名（376件）と議会のページを探したが、政務活動費の条例も公開ページも見つからない（2026-12-31）"},
+        ],
+      },
+      resolution: {"url": "https://www.kumamura.com/kiji0032080/3_2080_1554_up_ingcxqir.pdf", "title": "令和8年第2回球磨村議会定例会 日程表（議決結果）", "alsoUrls": ["https://www.kumamura.com/kiji0032080/3_2080_1600_up_8w06h5w5.pdf"], "billNo": "議案第３４号", "billName": "令和８年度球磨村一般会計予算", "sessionLabel": "令和８年第２回球磨村議会定例会", "decidedDate": "2026-03-19", "decidedDateText": "令和８年３月19日（木曜日）", "farOk": ["decidedDate"], "resultSide": "before", "result": "原案可決"},
+    },
+  },
+  // 苓北町（熊本県天草郡・団体コード 435317）。第269巡。docs §6-85
+  // 会派: 議会基本条例が無い町なので、例規集の議会の編（10件を全部開いた）と政務活動費（条例なし）で確かめた（not-found）
+  // 議決: 会議録 p.227（3/12 の開議）と p.271（採決）。日ごとの冒頭に日付があり、採決は4日目の 3/12
+  // 賛否: 入れていない — 議員ごとの賛否表が無い
+  {
+    id: "reihoku-chogikai-r8",
+    title: "令和8年度 苓北町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "苓北町議会",
+    url: null,
+    urls: [
+      "https://reihoku-kumamoto.jp/kiji003676/3_676_3986_up_qtlvgdd3.pdf",
+      "https://en3-jg.d1-law.com/reihoku/d1w_reiki/bunya_0020000.html",
+      "https://en3-jg.d1-law.com/reihoku/d1w_reiki/H414901010016/H414901010016_j.html",
+    ],
+    landingPage: "https://reihoku-kumamoto.jp/kiji003676/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "苓北町議会（定数10・団体コード435317）",
+    license: "Copyright (c) Reihoku Town. All Rights Reserved.",
+    excerpts: [
+      {"url": "https://reihoku-kumamoto.jp/kiji003676/3_676_3986_up_qtlvgdd3.pdf", "pages": [227, 271], "originalSha256": "65173201c8036a88bc8813981a1b2d8571f0131fec651bbc3b354f6f33a55271", "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残したページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "苓北町議会",
+      teisu: 10,
+      teisuText: "苓北町議会議員の定数は、地方自治法（昭和22年法律第67号）第91条第１項の規定により、10人とする",
+      teisuUrl: "https://en3-jg.d1-law.com/reihoku/d1w_reiki/H414901010016/H414901010016_j.html",
+      noFactions: {
+        "status": "not-found",
+        "checked": [
+          {"kind": "議員名簿", "title": "苓北町議会議員名簿", "outsideRaw": "議員の住所・電話番号・生年月日が載っているので raw に入れない。2026-12-31 に全文を確認して「会派」0回"},
+          {"kind": "議会だより", "title": "苓北町議会だより 第137号", "outsideRaw": "確認にだけ使った資料なので raw に入れない。文字の層が無い画像の PDF なので、2026-12-31 に縦書きを読める文字認識で全ページを読み「会派」0回"},
+          {"kind": "例規集", "title": "苓北町例規集 第2編 議会の目次（令和8年9月10日現在）", "url": "https://en3-jg.d1-law.com/reihoku/d1w_reiki/bunya_0020000.html", "reviewed": "議会の編の10件の本文をすべて開いて「会派」0回（2026-12-31）"},
+          {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名（574件）と議会のページを探したが、政務活動費の条例も公開ページも見つからない（2026-12-31）"},
+        ],
+      },
+      resolution: {"url": "https://reihoku-kumamoto.jp/kiji003676/3_676_3986_up_qtlvgdd3.pdf", "title": "令和8年第2回苓北町議会定例会会議録（第4日目）", "billNo": "議案第１６号", "billName": "令和８年度苓北町一般会計予算", "sessionLabel": "令和８年第２回苓北町議会定例会", "decidedDate": "2026-03-12", "decidedDateText": "令和８年３月１２日苓北町議会議場に招集された", "farOk": ["decidedDate"], "result": "原案のとおり可決"},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

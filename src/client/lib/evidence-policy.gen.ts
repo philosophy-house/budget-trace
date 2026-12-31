@@ -71016,5 +71016,239 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.oguchi.lg.jp/",
     "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
     "target": "page"
+  },
+  "/sources/nagomi-chogikai-r8/和水町令和８年第１回定例会　結合済.p1,71,87.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/009_gikai-jimukyoku/%E5%92%8C%E6%B0%B4%E7%94%BA%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E7%B5%90%E5%90%88%E6%B8%88.pdf",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "file"
+  },
+  "/sources/nagomi-chogikai-r8/r309RG00000725.html": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000725.html",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "page"
+  },
+  "/sources/nagomi-chogikai-r8/r309RG00000501.html": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000501.html",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "page"
+  },
+  "/sources/minamioguni-chogikai-r8/令和8年第1回3月定例会.p209,357.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamioguni.lg.jp/gikai/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%AC%AC1%E5%9B%9E3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A.pdf",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り南小国町に帰属します。南小国町からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/minamioguni-chogikai-r8/reiki_mokuji_02.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC6D5",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り南小国町に帰属します。南小国町からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/minamioguni-chogikai-r8/reiki_H412901010016.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC6D5&houcd=H412901010016",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り南小国町に帰属します。南小国町からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-chogikai-r8/5737.p2,17.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5737.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-chogikai-r8/5536.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5536.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-chogikai-r8/r370RG00000708.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000708.html",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "page"
+  },
+  "/sources/takamori-kumamoto-chogikai-r8/r370RG00000422.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000422.html",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "page"
+  },
+  "/sources/nishihara-kumamoto-songikai-r8/3_1893_2921_up_t73engrx.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り西原村に帰属します。西原村からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/nishihara-kumamoto-songikai-r8/3_1914_3059_up_hhphs52s.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り西原村に帰属します。西原村からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/nishihara-kumamoto-songikai-r8/q453RG00000384.html": {
+    "mode": "origin",
+    "href": "https://www.vill.nishihara.kumamoto.jp/reiki/reiki_honbun/q453RG00000384.html",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り西原村に帰属します。西原村からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "page"
+  },
+  "/sources/minamiaso-songikai-r8/3_4471_10593_up_4xps54o1.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034471/3_4471_10593_up_4xps54o1.pdf",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/minamiaso-songikai-r8/3_4565_10872_up_xyo0edu3.p50,61.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034565/3_4565_10872_up_xyo0edu3.pdf",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/minamiaso-songikai-r8/r091RG00001180.html": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00001180.html",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaso-songikai-r8/r091RG00000630.html": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00000630.html",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "page"
+  },
+  "/sources/mashiki-chogikai-r8/3_7967_shiryou1_4sah7wxp.p108,122.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mashiki.lg.jp/kiji0037967/3_7967_shiryou1_4sah7wxp.pdf",
+    "license": "©2024 Town Mashiki",
+    "target": "file"
+  },
+  "/sources/mashiki-chogikai-r8/3_7937_shiryou1_itx3518n.p8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mashiki.lg.jp/kiji0037937/3_7937_shiryou1_itx3518n.pdf",
+    "license": "©2024 Town Mashiki",
+    "target": "file"
+  },
+  "/sources/mashiki-chogikai-r8/reiki_mokuji_02.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC79F",
+    "license": "©2024 Town Mashiki",
+    "target": "file"
+  },
+  "/sources/mashiki-chogikai-r8/reiki_H414901010017.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC79F&houcd=H414901010017",
+    "license": "©2024 Town Mashiki",
+    "target": "file"
+  },
+  "/sources/kosa-chogikai-r8/kosa_gikai_kekka_R8_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/dl?q=240936_filelib_32e0fd78059211e58703822e3d9d629e.pdf",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/kosa-chogikai-r8/r_taikei_03.html": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/reiki_int/reiki_taikei/r_taikei_03.html",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kosa-chogikai-r8/q457RG00000022.html": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/reiki_int/reiki_honbun/q457RG00000022.html",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/yamato-kumamoto-chogikai-r8/index.html": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/gikai/kiji00310425/index.html",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "page"
+  },
+  "/sources/yamato-kumamoto-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_taikei/r_taikei_02.html",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "page"
+  },
+  "/sources/yamato-kumamoto-chogikai-r8/r202RG00000005.html": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_honbun/r202RG00000005.html",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "page"
+  },
+  "/sources/tsunagi-chogikai-r8/tsunagi_kaigiroku_R8_1.p80,97,100.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4682&set_doc=1&set_file_field=1",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsunagi-chogikai-r8/q469RG00000724.html": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/reiki_int/reiki_honbun/q469RG00000724.html",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "page"
+  },
+  "/sources/nishiki-kumamoto-chogikai-r8/3_1174_3113_up_rowq861r.p47,93.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031174/3_1174_3113_up_rowq861r.pdf",
+    "license": "Copyrights(c)2023 Nishiki Town All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/nishiki-kumamoto-chogikai-r8/q470RG00000620.html": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000620.html",
+    "license": "Copyrights(c)2023 Nishiki Town All Rights Reserved",
+    "target": "page"
+  },
+  "/sources/nishiki-kumamoto-chogikai-r8/q470RG00000009.html": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000009.html",
+    "license": "Copyrights(c)2023 Nishiki Town All Rights Reserved",
+    "target": "page"
+  },
+  "/sources/kumamura-songikai-r8/3_2080_1554_up_ingcxqir.pdf": {
+    "mode": "origin",
+    "href": "https://www.kumamura.com/kiji0032080/3_2080_1554_up_ingcxqir.pdf",
+    "license": "©2025 Kuma Village",
+    "target": "file"
+  },
+  "/sources/kumamura-songikai-r8/3_2080_1600_up_8w06h5w5.p1,33.pdf": {
+    "mode": "origin",
+    "href": "https://www.kumamura.com/kiji0032080/3_2080_1600_up_8w06h5w5.pdf",
+    "license": "©2025 Kuma Village",
+    "target": "file"
+  },
+  "/sources/kumamura-songikai-r8/bunya_0020000.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/kuma/d1w_reiki/bunya_0020000.html",
+    "license": "©2025 Kuma Village",
+    "target": "page"
+  },
+  "/sources/kumamura-songikai-r8/H414901010021_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/kuma/d1w_reiki/H414901010021/H414901010021_j.html",
+    "license": "©2025 Kuma Village",
+    "target": "page"
+  },
+  "/sources/reihoku-chogikai-r8/3_676_3986_up_qtlvgdd3.p227,271.pdf": {
+    "mode": "origin",
+    "href": "https://reihoku-kumamoto.jp/kiji003676/3_676_3986_up_qtlvgdd3.pdf",
+    "license": "Copyright (c) Reihoku Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/reihoku-chogikai-r8/bunya_0020000.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/reihoku/d1w_reiki/bunya_0020000.html",
+    "license": "Copyright (c) Reihoku Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/reihoku-chogikai-r8/H414901010016_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/reihoku/d1w_reiki/H414901010016/H414901010016_j.html",
+    "license": "Copyright (c) Reihoku Town. All Rights Reserved.",
+    "target": "page"
   }
 };

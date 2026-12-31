@@ -1,0 +1,36 @@
+{
+  "sourceId": "minamioguni-chogikai-r8",
+  "files": [
+    {
+      "filename": "令和8年第1回3月定例会.p209,357.pdf",
+      "sha256": "cc4c777b3ad3ebc69a90c7aa18398afd7a6f83e1920d1936e0730d7740e5d937",
+      "bytes": 202707,
+      "fetchedAt": "2026-12-31T11:23:28.407Z",
+      "fetchedFrom": "https://www.town.minamioguni.lg.jp/gikai/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%AC%AC1%E5%9B%9E3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A.pdf",
+      "excerpt": {
+        "pages": [
+          209,
+          357
+        ],
+        "originalPages": 360,
+        "originalSha256": "a97e653ab146e9e536b028712f7e0ece156938f8ced164a2d03d9784878a8ebc",
+        "originalBytes": 3326534,
+        "reason": "陳情の扱いのページや質疑に、議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残した2ページに人の氏名は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "reiki_mokuji_02.html",
+      "sha256": "92aa3352eec47abe5d21a8a3d7bfbea862aa0b128dc4d1a9c47696a3ed65f9e9",
+      "bytes": 34944,
+      "fetchedAt": "2026-12-31T11:23:28.529Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC6D5"
+    },
+    {
+      "filename": "reiki_H412901010016.html",
+      "sha256": "0529ae5335ef47700a6ba023371af04f908a9c1ef693d7734d56697be5851d47",
+      "bytes": 137091,
+      "fetchedAt": "2026-12-31T11:23:29.605Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC6D5&houcd=H412901010016"
+    }
+  ]
+}

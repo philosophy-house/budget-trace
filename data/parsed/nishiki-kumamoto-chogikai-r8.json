@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nishiki-kumamoto-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:24:36.218Z",
+  "fiscalYear": "R8",
+  "body": "錦町議会",
+  "seats": 12,
+  "asOf": "2026-03-17",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "錦町議会構成（令和8年3月10日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "錦町議会だより No.156（令和8年4月30日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "錦町議会基本条例",
+        "url": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000620.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第５号",
+    "billName": "令和８年度錦町一般会計予算",
+    "sessionLabel": "令和８年第１回錦町議会定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "可決",
+    "locator": {
+      "file": "3_1174_3113_up_rowq861r.p47,93.pdf",
+      "page": 93
+    }
+  },
+  "rosterTitle": "令和8年第1回錦町議会定例会議録（第2号）",
+  "resultTitle": "令和8年第1回錦町議会定例会議録（第2号）"
+}

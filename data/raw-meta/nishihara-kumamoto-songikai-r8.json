@@ -1,0 +1,26 @@
+{
+  "sourceId": "nishihara-kumamoto-songikai-r8",
+  "files": [
+    {
+      "filename": "3_1893_2921_up_t73engrx.pdf",
+      "sha256": "73078b69752d309069e49384a8a65b01fcef3a2f753b2da4e6cab519b2f94987",
+      "bytes": 188071,
+      "fetchedAt": "2026-12-31T11:23:58.641Z",
+      "fetchedFrom": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf"
+    },
+    {
+      "filename": "3_1914_3059_up_hhphs52s.pdf",
+      "sha256": "1e445d7c40148a3e95f9963743f2266a7bf36752284858d98734ced8e0dc4b16",
+      "bytes": 213000,
+      "fetchedAt": "2026-12-31T11:23:59.527Z",
+      "fetchedFrom": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf"
+    },
+    {
+      "filename": "q453RG00000384.html",
+      "sha256": "8c16b7e162154242bda71fac38493ee28712ae25a7ac69c70caaad8d2dce7079",
+      "bytes": 10668,
+      "fetchedAt": "2026-12-31T11:24:00.019Z",
+      "fetchedFrom": "https://www.vill.nishihara.kumamoto.jp/reiki/reiki_honbun/q453RG00000384.html"
+    }
+  ]
+}

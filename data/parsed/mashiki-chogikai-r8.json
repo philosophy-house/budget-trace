@@ -1,0 +1,195 @@
+{
+  "docType": "council-composition",
+  "sourceId": "mashiki-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:24:34.189Z",
+  "fiscalYear": "R8",
+  "body": "益城町議会",
+  "seats": 18,
+  "asOf": "2026-03-17",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 18,
+      "isIndependent": true,
+      "members": [
+        "坂井金次郎",
+        "木村正史",
+        "西山洋一",
+        "上村幸輝",
+        "冨田德弘",
+        "下田利久雄",
+        "吉村建文",
+        "甲斐康之",
+        "中川公則",
+        "野田祐士",
+        "宮﨑金次",
+        "坂田みはる",
+        "中村健二",
+        "稲田忠則",
+        "渡辺誠男",
+        "荒牧昭博",
+        "松本昭一",
+        "榮正敏"
+      ],
+      "locator": {
+        "file": "3_7937_shiryou1_itx3518n.p8.pdf",
+        "page": 8
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "益城町議会 議員名簿（2025年3月21日更新）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "益城町議会だより「清水」No.99（令和8年3月議会）"
+      },
+      {
+        "kind": "例規集",
+        "title": "益城町例規集 議会・選挙・監査の編の目次（令和8年6月18日現在。例規集の画面でこの編を選ぶと出る）",
+        "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC79F"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第15号",
+    "billName": "令和８年度益城町一般会計予算",
+    "sessionLabel": "令和８年第１回益城町議会定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "可決",
+    "locator": {
+      "file": "3_7967_shiryou1_4sah7wxp.p108,122.pdf",
+      "page": 122
+    }
+  },
+  "rosterTitle": "益城町議会だより「清水」No.99 p.8「3月議会での主な議案への賛否の状況」",
+  "resultTitle": "令和8年第1回益城町議会定例会 会議録（3月17日）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "益城町議会だより「清水」No.99 p.8「3月議会での主な議案への賛否の状況」",
+    "sourceFile": "3_7937_shiryou1_itx3518n.p8.pdf",
+    "columns": [
+      {
+        "label": "坂井金次郎",
+        "faction": "無会派",
+        "member": "坂井金次郎",
+        "stance": "反対"
+      },
+      {
+        "label": "木村正史",
+        "faction": "無会派",
+        "member": "木村正史",
+        "stance": "賛成"
+      },
+      {
+        "label": "西山洋一",
+        "faction": "無会派",
+        "member": "西山洋一",
+        "stance": "賛成"
+      },
+      {
+        "label": "上村幸輝",
+        "faction": "無会派",
+        "member": "上村幸輝",
+        "stance": "反対"
+      },
+      {
+        "label": "冨田德弘",
+        "faction": "無会派",
+        "member": "冨田德弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "下田利久雄",
+        "faction": "無会派",
+        "member": "下田利久雄",
+        "stance": "反対"
+      },
+      {
+        "label": "吉村建文",
+        "faction": "無会派",
+        "member": "吉村建文",
+        "stance": "賛成"
+      },
+      {
+        "label": "甲斐康之",
+        "faction": "無会派",
+        "member": "甲斐康之",
+        "stance": "反対"
+      },
+      {
+        "label": "中川公則",
+        "faction": "無会派",
+        "member": "中川公則",
+        "stance": "賛成"
+      },
+      {
+        "label": "野田祐士",
+        "faction": "無会派",
+        "member": "野田祐士",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮﨑金次",
+        "faction": "無会派",
+        "member": "宮﨑金次",
+        "stance": "反対"
+      },
+      {
+        "label": "坂田みはる",
+        "faction": "無会派",
+        "member": "坂田みはる",
+        "stance": "賛成"
+      },
+      {
+        "label": "中村健二",
+        "faction": "無会派",
+        "member": "中村健二",
+        "stance": "反対"
+      },
+      {
+        "label": "稲田忠則",
+        "faction": "無会派",
+        "member": "稲田忠則",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡辺誠男",
+        "faction": "無会派",
+        "member": "渡辺誠男",
+        "stance": "反対"
+      },
+      {
+        "label": "荒牧昭博",
+        "faction": "無会派",
+        "member": "荒牧昭博",
+        "stance": "賛成"
+      },
+      {
+        "label": "松本昭一",
+        "faction": "無会派",
+        "member": "松本昭一",
+        "stance": "賛成"
+      },
+      {
+        "label": "榮正敏",
+        "faction": "無会派",
+        "member": "榮正敏",
+        "stance": "議長"
+      }
+    ]
+  }
+}

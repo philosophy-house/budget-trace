@@ -1,0 +1,49 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yamato-kumamoto-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:24:35.070Z",
+  "fiscalYear": "R8",
+  "body": "山都町議会",
+  "seats": 12,
+  "asOf": "2026-03-17",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "山都町議会議員（任期 令和7年11月1日～令和11年10月31日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "山都町議会だより 第60号"
+      },
+      {
+        "kind": "例規集",
+        "title": "山都町例規集 第2編 議会の目次（令和8年8月7日現在）",
+        "url": "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第15号",
+    "billName": "令和8年度山都町一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "可決",
+    "locator": {
+      "file": "index.html"
+    }
+  },
+  "rosterTitle": "令和8年第1回山都町議会定例会 議決結果",
+  "resultTitle": "令和8年第1回山都町議会定例会 議決結果"
+}
