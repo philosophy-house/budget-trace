@@ -1,0 +1,140 @@
+{
+  "docType": "council-composition",
+  "sourceId": "misato-saitama-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:55:52.747Z",
+  "fiscalYear": "R8",
+  "body": "美里町議会",
+  "seats": 10,
+  "asOf": "2026-03-23",
+  "teisu": 10,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 10,
+      "isIndependent": true,
+      "members": [
+        "フジタルイジ",
+        "田島國利",
+        "新井英行",
+        "堀越賢司",
+        "大島輝雄",
+        "田端恵美子",
+        "橋場倖男",
+        "櫻沢克幸",
+        "根本孝代",
+        "櫻沢保"
+      ],
+      "locator": {
+        "file": "No153_P08-09.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "美里町議会 議員名簿（令和5年5月1日現在）",
+        "url": "https://www.town.saitama-misato.lg.jp/0000000407.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "みさと議会だより No.153（令和8年6月1日発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "美里町例規集 第2編 議会の目次",
+        "url": "https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "美里町議会政務活動費の交付に関する条例",
+        "url": "https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "１",
+    "billName": "令和８年度美里町一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "r8.3kekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "みさと議会だより No.153 3月定例会等の審議結果と議員の賛否内訳",
+  "resultTitle": "令和8年第1回定例会 提出議案",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "みさと議会だより No.153 3月定例会等の審議結果と議員の賛否内訳",
+    "sourceFile": "No153_P08-09.pdf",
+    "columns": [
+      {
+        "label": "フジタルイジ",
+        "faction": "無会派",
+        "member": "フジタルイジ",
+        "stance": "賛成"
+      },
+      {
+        "label": "田島國利",
+        "faction": "無会派",
+        "member": "田島國利",
+        "stance": "賛成"
+      },
+      {
+        "label": "新井英行",
+        "faction": "無会派",
+        "member": "新井英行",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀越賢司",
+        "faction": "無会派",
+        "member": "堀越賢司",
+        "stance": "反対"
+      },
+      {
+        "label": "大島輝雄",
+        "faction": "無会派",
+        "member": "大島輝雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "田端恵美子",
+        "faction": "無会派",
+        "member": "田端恵美子",
+        "stance": "賛成"
+      },
+      {
+        "label": "橋場倖男",
+        "faction": "無会派",
+        "member": "橋場倖男",
+        "stance": "賛成"
+      },
+      {
+        "label": "櫻沢克幸",
+        "faction": "無会派",
+        "member": "櫻沢克幸",
+        "stance": "賛成"
+      },
+      {
+        "label": "根本孝代",
+        "faction": "無会派",
+        "member": "根本孝代",
+        "stance": "賛成"
+      },
+      {
+        "label": "櫻沢保",
+        "faction": "無会派",
+        "member": "櫻沢保",
+        "stance": "議長"
+      }
+    ]
+  }
+}
