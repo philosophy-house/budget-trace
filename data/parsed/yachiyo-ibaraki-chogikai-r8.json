@@ -3,13 +3,39 @@
   "sourceId": "yachiyo-ibaraki-chogikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-31T06:26:31.513Z",
+  "parsedAt": "2026-12-31T08:27:52.298Z",
   "fiscalYear": "R8",
   "body": "八千代町議会",
   "seats": 14,
   "asOf": "2026-03-13",
   "teisu": 14,
-  "factions": [],
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 14,
+      "isIndependent": true,
+      "members": [
+        "赤荻妙子",
+        "赤塚千夏",
+        "榎本哲朗",
+        "𠮷田安夫",
+        "谷中理矩",
+        "安田忠司",
+        "増田光利",
+        "大里岳史",
+        "上野政男",
+        "生井和巳",
+        "大久保武",
+        "水垣正弘",
+        "宮本直志",
+        "大久保敏夫"
+      ],
+      "locator": {
+        "file": "1778198657_doc_62_0.p4.pdf",
+        "page": 4
+      }
+    }
+  ],
   "noFactions": {
     "status": "not-found",
     "checked": [
@@ -45,6 +71,97 @@
       "page": 4
     }
   },
-  "rosterTitle": "令和8年第1回八千代町議会定例会 会議録（第5号）",
-  "resultTitle": "令和8年第1回八千代町議会定例会 会議録（第5号）"
+  "rosterTitle": "広報やちよ・議会だより No.201（2026年5月号）p.4 令和8年3月（第1回）定例会 議案 審議結果",
+  "resultTitle": "令和8年第1回八千代町議会定例会 会議録（第5号）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "広報やちよ・議会だより No.201（2026年5月号）p.4 令和8年3月（第1回）定例会 議案 審議結果",
+    "sourceFile": "1778198657_doc_62_0.p4.pdf",
+    "columns": [
+      {
+        "label": "赤荻妙子",
+        "faction": "無会派",
+        "member": "赤荻妙子",
+        "stance": "賛成"
+      },
+      {
+        "label": "赤塚千夏",
+        "faction": "無会派",
+        "member": "赤塚千夏",
+        "stance": "反対"
+      },
+      {
+        "label": "榎本哲朗",
+        "faction": "無会派",
+        "member": "榎本哲朗",
+        "stance": "賛成"
+      },
+      {
+        "label": "𠮷田安夫",
+        "faction": "無会派",
+        "member": "𠮷田安夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "谷中理矩",
+        "faction": "無会派",
+        "member": "谷中理矩",
+        "stance": "賛成"
+      },
+      {
+        "label": "安田忠司",
+        "faction": "無会派",
+        "member": "安田忠司",
+        "stance": "賛成"
+      },
+      {
+        "label": "増田光利",
+        "faction": "無会派",
+        "member": "増田光利",
+        "stance": "賛成"
+      },
+      {
+        "label": "大里岳史",
+        "faction": "無会派",
+        "member": "大里岳史",
+        "stance": "賛成"
+      },
+      {
+        "label": "上野政男",
+        "faction": "無会派",
+        "member": "上野政男",
+        "stance": "賛成"
+      },
+      {
+        "label": "生井和巳",
+        "faction": "無会派",
+        "member": "生井和巳",
+        "stance": "賛成"
+      },
+      {
+        "label": "大久保武",
+        "faction": "無会派",
+        "member": "大久保武",
+        "stance": "賛成"
+      },
+      {
+        "label": "水垣正弘",
+        "faction": "無会派",
+        "member": "水垣正弘",
+        "stance": "議長"
+      },
+      {
+        "label": "宮本直志",
+        "faction": "無会派",
+        "member": "宮本直志",
+        "stance": "賛成"
+      },
+      {
+        "label": "大久保敏夫",
+        "faction": "無会派",
+        "member": "大久保敏夫",
+        "stance": "賛成"
+      }
+    ]
+  }
 }

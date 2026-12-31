@@ -41,7 +41,7 @@ export const sourceEntrySchema = z.object({
   /**
    * **丸ごとは原本に入れられない PDF の、必要なページだけを原本にする**指定（2026-12-31・lib/excerpt.ts）。
    * 別のページに議員でない人の氏名・住所や子どもの写真がある資料に使う。`pipeline:fetch` は、ここにある URL を
-   * 必ず抜粋してから登録する。**残すページに個人の情報が無いことを `pipeline:excerpt` で見てから書く**。
+   * 必ず抜粋してから登録する。**残すページに個人の情報が無いことを `pipeline:excerpt` で見てから書く**（例外は docs/data-sources.md §6-69）。
    */
   excerpts: z
     .array(
