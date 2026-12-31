@@ -71136,5 +71136,23 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www1.g-reiki.net/chosei/reiki_honbun/g064RG00000496.html",
     "license": "Copyright (C) CHOSEI VILLAGE All Rights Reserved.",
     "target": "page"
+  },
+  "/sources/oguchi-chogikai-r8/2738.htm": {
+    "mode": "origin",
+    "href": "https://www.town.oguchi.lg.jp/",
+    "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/oguchi-chogikai-r8/2739.htm": {
+    "mode": "origin",
+    "href": "https://www.town.oguchi.lg.jp/",
+    "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/oguchi-chogikai-r8/i542RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www.town.oguchi.lg.jp/",
+    "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
+    "target": "page"
   }
 };
