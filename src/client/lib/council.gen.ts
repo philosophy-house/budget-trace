@@ -97588,5 +97588,397 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         }
       }
     }
+  ],
+  "033227": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "矢巾町議会",
+      "seats": 18,
+      "teisu": 18,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [
+        {
+          "name": "町民の会",
+          "seats": 6,
+          "isIndependent": false
+        },
+        {
+          "name": "新誠会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "矢巾未来の会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "不来方",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党矢巾町議団",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "第16号",
+        "billName": "令和８年度矢巾町一般会計予算",
+        "sessionLabel": "令和８年矢巾町議会定例会３月会議",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 矢巾町議会の構成（会派別議席数・賛否）と当初予算の議決",
+      "roster": {
+        "title": "いわてやはば議会だより 237号（令和8年7月24日）p.22 令和７年度 政務活動費の収支状況（会派名と所属議員）",
+        "localUrl": "/sources/yahaba-chogikai-r8/gikai237.p22.pdf",
+        "originUrl": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/dayori/gikai237.pdf",
+        "archiveUrl": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/dayori/gikai237.pdf"
+      },
+      "result": {
+        "title": "令和８年矢巾町議会定例会３月会議 議案一覧表",
+        "localUrl": "/sources/yahaba-chogikai-r8/R0803_14（議案一覧表）結果あり.p1.pdf",
+        "originUrl": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/R0803/R0803_14（議案一覧表）結果あり.pdf",
+        "archiveUrl": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/R0803/R0803_14（議案一覧表）結果あり.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 15,
+          "議長": 1,
+          "反対": 2
+        },
+        "byFaction": [
+          {
+            "faction": "町民の会",
+            "counts": {
+              "賛成": 5,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "髙橋恵",
+                "stance": "賛成"
+              },
+              {
+                "name": "吉田喜博",
+                "stance": "賛成"
+              },
+              {
+                "name": "藤原信悦",
+                "stance": "賛成"
+              },
+              {
+                "name": "高橋安子",
+                "stance": "賛成"
+              },
+              {
+                "name": "水本淳一",
+                "stance": "賛成"
+              },
+              {
+                "name": "廣田清実",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "新誠会",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "山本好章",
+                "stance": "賛成"
+              },
+              {
+                "name": "昆秀一",
+                "stance": "賛成"
+              },
+              {
+                "name": "赤丸秀雄",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "矢巾未来の会",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "齊藤勝浩",
+                "stance": "賛成"
+              },
+              {
+                "name": "村松信一",
+                "stance": "賛成"
+              },
+              {
+                "name": "谷上知子",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "不来方",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "髙橋敬太",
+                "stance": "賛成"
+              },
+              {
+                "name": "横澤駿一",
+                "stance": "賛成"
+              },
+              {
+                "name": "ササキマサヒロ",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "日本共産党矢巾町議団",
+            "counts": {
+              "反対": 2
+            },
+            "members": [
+              {
+                "name": "小川文子",
+                "stance": "反対"
+              },
+              {
+                "name": "木村豊",
+                "stance": "反対"
+              }
+            ]
+          },
+          {
+            "faction": "公明党",
+            "counts": {
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "小笠原佳子",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "いわてやはば議会だより 236号（令和8年4月24日）p.7 各議案の採決状況",
+          "localUrl": "/sources/yahaba-chogikai-r8/gikai236.p7.pdf",
+          "originUrl": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/dayori/gikai236.pdf",
+          "archiveUrl": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/dayori/gikai236.pdf"
+        }
+      }
+    }
+  ],
+  "033219": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "紫波町議会",
+      "seats": 18,
+      "teisu": 18,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [
+        {
+          "name": "チーム紫波",
+          "seats": 6,
+          "isIndependent": false
+        },
+        {
+          "name": "新政会",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "しわ共生の会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党紫波町議団",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派",
+          "seats": 3,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第27号",
+        "billName": "令和８年度紫波町一般会計予算",
+        "sessionLabel": "【令和8年】3月会議",
+        "decidedDate": "2026-03-27",
+        "decidedDateLabel": "令和8年3月27日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 紫波町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "紫波町議会 委員会等名簿（令和8年3月24日現在）p.3 会派別",
+        "localUrl": "/sources/shiwa-chogikai-r8/R5～R9委員会等名簿1（R8.3.24).pdf",
+        "originUrl": "https://www.town.shiwa.iwate.jp/shiwatown/cms/chosei/1/2/R5～R9委員会等名簿1（R8.3.24).pdf",
+        "archiveUrl": "https://www.town.shiwa.iwate.jp/shiwatown/cms/chosei/1/2/R5～R9委員会等名簿1（R8.3.24).pdf"
+      },
+      "result": {
+        "title": "【本会議】【令和8年】3月会議（議案一覧）",
+        "localUrl": "/sources/shiwa-chogikai-r8/177192212528129",
+        "originUrl": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/177192212528129/",
+        "archiveUrl": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/177192212528129/"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "033014": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "雫石町議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第20号",
+        "billName": "令和８年度雫石町一般会計予算",
+        "sessionLabel": "令和８年第２回雫石町議会定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 雫石町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "雫石町議会 議員名簿（R8.3.16時点）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "しずくいし議会だより No.137（令和8年4月23日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "雫石町議会基本条例",
+            "source": {
+              "title": "雫石町議会基本条例",
+              "localUrl": "/sources/shizukuishi-chogikai-r8/H426901010012_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/shizukuishi/d1w_reiki/H426901010012/H426901010012_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/shizukuishi/d1w_reiki/H426901010012/H426901010012_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第２回雫石町議会定例会 議決結果等一覧",
+        "localUrl": "/sources/shizukuishi-chogikai-r8/080318giketsukekka.pdf",
+        "originUrl": "https://www.town.shizukuishi.iwate.jp/docs/2026011400040/file_contents/080318giketsukekka.pdf",
+        "archiveUrl": "https://www.town.shizukuishi.iwate.jp/docs/2026011400040/file_contents/080318giketsukekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "034410": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "住田町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第1号",
+        "billName": "令和８年度住田町一般会計予算",
+        "sessionLabel": "第15回住田町議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 住田町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "住田町議会 議員の紹介（令和5年10月2日現在）",
+            "source": {
+              "title": "住田町議会 議員の紹介（令和5年10月2日現在）",
+              "localUrl": "/sources/sumita-chogikai-r8/2015021700073",
+              "originUrl": "https://www.town.sumita.iwate.jp/docs/2015021700073/",
+              "archiveUrl": "https://www.town.sumita.iwate.jp/docs/2015021700073/"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "すみた議会だより 第193号",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "住田町例規集 第2編の目次",
+            "source": {
+              "title": "住田町例規集 第2編の目次",
+              "localUrl": "/sources/sumita-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/town.sumita.iwate/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.sumita.iwate/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "議員定数・報酬等検討特別委員会 調査報告書（令和8年9月18日）",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "第15回住田町議会定例会議事結果表",
+        "localUrl": "/sources/sumita-chogikai-r8/20260313gijikekka.pdf",
+        "originUrl": "https://www.town.sumita.iwate.jp/docs/2025062600010/files/20260313gijikekka.pdf",
+        "archiveUrl": "https://www.town.sumita.iwate.jp/docs/2025062600010/files/20260313gijikekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
   ]
 };

@@ -93452,6 +93452,35 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.town.shizukuishi.iwate.jp/docs/2026011400040/file_contents/080318giketsukekka.pdf", "title": "令和８年第２回雫石町議会定例会 議決結果等一覧", "billNo": "第20号", "billName": "令和８年度雫石町一般会計予算", "sessionLabel": "令和８年第２回雫石町議会定例会", "decidedDate": "2026-03-18", "farOk": ["billNo"], "result": "原案可決"},
     },
   },
+  {
+    // 第260巡（2026-12-31・docs/data-sources.md §6-76）。議案番号は件名の後ろの行に組まれ、「議案」と「第１号」が分かれて抽出されるので billNo は番号だけ（farOk）。
+    // 議員ごとの賛否は議会だより193号に表があるが、同じページに議会が同意した委員の住所があるので載せていない
+    id: "sumita-chogikai-r8",
+    title: "令和8年度 住田町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "住田町議会",
+    url: null,
+    urls: [
+      "https://www.town.sumita.iwate.jp/docs/2025062600010/files/20260313gijikekka.pdf",
+      "https://www.town.sumita.iwate.jp/docs/2015021700073/",
+      "https://www1.g-reiki.net/town.sumita.iwate/reiki_taikei/r_taikei_02.html",
+      "https://www1.g-reiki.net/town.sumita.iwate/reiki_honbun/c141RG00000020.html",
+    ],
+    landingPage: "https://www.town.sumita.iwate.jp/docs/2025062600010/",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "住田町議会（定数12・団体コード034410）",
+    license: "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "住田町議会",
+      teisu: 12,
+      teisuText: "住田町議会の議員の定数は、12人とする。",
+      teisuUrl: "https://www1.g-reiki.net/town.sumita.iwate/reiki_honbun/c141RG00000020.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "住田町議会 議員の紹介（令和5年10月2日現在）", "url": "https://www.town.sumita.iwate.jp/docs/2015021700073/"}, {"kind": "議会だより", "title": "すみた議会だより 第193号", "outsideRaw": "賛否の表のページに、議会が同意した委員の住所と任期があるので raw に入れない。2026-12-31 に第192号と第193号の全ページの文字を検索して「会派」0回"}, {"kind": "例規集", "title": "住田町例規集 第2編の目次", "url": "https://www1.g-reiki.net/town.sumita.iwate/reiki_taikei/r_taikei_02.html", "reviewed": "議会の章の20件（定数の条例・会議規則・委員会条例・先例集など）と、議員の請負の公表の条例・規程の本文をすべて開いて「会派」0回（2026-12-31）。目次に議会基本条例は無い"}, {"kind": "政務活動費", "title": "議員定数・報酬等検討特別委員会 調査報告書（令和8年9月18日）", "absent": true, "outsideRaw": "p.27 に「本議会では政務活動費が設けられていない」とある（https://www.town.sumita.iwate.jp/docs/2026091800013/files/20260918tyousahoukoku.pdf・2026-12-31 に確認）。同じ報告書は、議会基本条例を「制定に向けた検討」と書く"}]},
+      resolution: {"url": "https://www.town.sumita.iwate.jp/docs/2025062600010/files/20260313gijikekka.pdf", "title": "第15回住田町議会定例会議事結果表", "billNo": "第1号", "billName": "令和８年度住田町一般会計予算", "sessionLabel": "第15回住田町議会定例会", "decidedDate": "2026-03-13", "result": "原案可決", "resultSide": "before", "farOk": ["billNo"]},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

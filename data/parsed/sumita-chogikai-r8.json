@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "sumita-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:52:20.964Z",
+  "fiscalYear": "R8",
+  "body": "住田町議会",
+  "seats": 12,
+  "asOf": "2026-03-13",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "住田町議会 議員の紹介（令和5年10月2日現在）",
+        "url": "https://www.town.sumita.iwate.jp/docs/2015021700073/"
+      },
+      {
+        "kind": "議会だより",
+        "title": "すみた議会だより 第193号"
+      },
+      {
+        "kind": "例規集",
+        "title": "住田町例規集 第2編の目次",
+        "url": "https://www1.g-reiki.net/town.sumita.iwate/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "議員定数・報酬等検討特別委員会 調査報告書（令和8年9月18日）",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "第1号",
+    "billName": "令和８年度住田町一般会計予算",
+    "sessionLabel": "第15回住田町議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "20260313gijikekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "第15回住田町議会定例会議事結果表",
+  "resultTitle": "第15回住田町議会定例会議事結果表"
+}
