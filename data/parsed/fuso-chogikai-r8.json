@@ -1,0 +1,213 @@
+{
+  "docType": "council-composition",
+  "sourceId": "fuso-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T06:10:03.506Z",
+  "fiscalYear": "R8",
+  "body": "扶桑町議会",
+  "seats": 16,
+  "asOf": "2026-03-25",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "桑政クラブ",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "市橋英男",
+        "伊藤猛",
+        "兼松伸行",
+        "近藤裕",
+        "澤田憲宏",
+        "杉浦敏男",
+        "間宮幹男"
+      ],
+      "locator": {
+        "file": "268.p4-5,8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "新政クラブ",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "片野泰雅",
+        "千田勝文",
+        "高橋怜央",
+        "和田佳活"
+      ],
+      "locator": {
+        "file": "268.p4-5,8.pdf",
+        "page": 5
+      }
+    },
+    {
+      "name": "ふそう立志会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "大河原光雄",
+        "丹羽友樹"
+      ],
+      "locator": {
+        "file": "268.p4-5,8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "荒木孝三"
+      ],
+      "locator": {
+        "file": "268.p4-5,8.pdf",
+        "page": 5
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "佐藤智恵子"
+      ],
+      "locator": {
+        "file": "268.p4-5,8.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "無所属（山田惇起）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "山田惇起"
+      ],
+      "locator": {
+        "file": "268.p4-5,8.pdf",
+        "page": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第27号",
+    "billName": "令和８年度扶桑町一般会計予算",
+    "sessionLabel": "令和8年第2回定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "r8.3kekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "扶桑町議会だより 第268号（令和8年5月1日）p.4・5 一般質問（議員名と会派名）",
+  "resultTitle": "令和8年3月定例会 審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "扶桑町議会だより 第268号（令和8年5月1日）p.8 議案の賛否",
+    "sourceFile": "268.p4-5,8.pdf",
+    "columns": [
+      {
+        "label": "市橋英男",
+        "faction": "桑政クラブ",
+        "member": "市橋英男",
+        "stance": "賛成"
+      },
+      {
+        "label": "伊藤猛",
+        "faction": "桑政クラブ",
+        "member": "伊藤猛",
+        "stance": "賛成"
+      },
+      {
+        "label": "近藤裕",
+        "faction": "桑政クラブ",
+        "member": "近藤裕",
+        "stance": "賛成"
+      },
+      {
+        "label": "澤田憲宏",
+        "faction": "桑政クラブ",
+        "member": "澤田憲宏",
+        "stance": "賛成"
+      },
+      {
+        "label": "杉浦敏男",
+        "faction": "桑政クラブ",
+        "member": "杉浦敏男",
+        "stance": "賛成"
+      },
+      {
+        "label": "間宮幹男",
+        "faction": "桑政クラブ",
+        "member": "間宮幹男",
+        "stance": "賛成"
+      },
+      {
+        "label": "片野泰雅",
+        "faction": "新政クラブ",
+        "member": "片野泰雅",
+        "stance": "賛成"
+      },
+      {
+        "label": "千田勝文",
+        "faction": "新政クラブ",
+        "member": "千田勝文",
+        "stance": "賛成"
+      },
+      {
+        "label": "高橋怜央",
+        "faction": "新政クラブ",
+        "member": "高橋怜央",
+        "stance": "賛成"
+      },
+      {
+        "label": "和田佳活",
+        "faction": "新政クラブ",
+        "member": "和田佳活",
+        "stance": "賛成"
+      },
+      {
+        "label": "大河原光雄",
+        "faction": "ふそう立志会",
+        "member": "大河原光雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "荒木孝三",
+        "faction": "日本共産党",
+        "member": "荒木孝三",
+        "stance": "反対"
+      },
+      {
+        "label": "佐藤智恵子",
+        "faction": "公明党",
+        "member": "佐藤智恵子",
+        "stance": "賛成"
+      },
+      {
+        "label": "山田惇起",
+        "faction": "無所属（山田惇起）",
+        "member": "山田惇起",
+        "stance": "反対"
+      },
+      {
+        "label": "兼松伸行",
+        "faction": "桑政クラブ",
+        "member": "兼松伸行",
+        "stance": "欠席"
+      },
+      {
+        "label": "丹羽友樹",
+        "faction": "ふそう立志会",
+        "member": "丹羽友樹",
+        "stance": "議長"
+      }
+    ]
+  }
+}

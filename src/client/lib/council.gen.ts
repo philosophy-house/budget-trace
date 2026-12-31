@@ -41946,6 +41946,209 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "233625": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "扶桑町議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2026-03-25",
+      "asOfLabel": "2026年3月25日",
+      "factions": [
+        {
+          "name": "桑政クラブ",
+          "seats": 7,
+          "isIndependent": false
+        },
+        {
+          "name": "新政クラブ",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "ふそう立志会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "無所属（山田惇起）",
+          "seats": 1,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "第27号",
+        "billName": "令和８年度扶桑町一般会計予算",
+        "sessionLabel": "令和8年第2回定例会",
+        "decidedDate": "2026-03-25",
+        "decidedDateLabel": "令和8年3月25日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 扶桑町議会の構成（会派別議席数・賛否）と当初予算の議決",
+      "roster": {
+        "title": "扶桑町議会だより 第268号（令和8年5月1日）p.4・5 一般質問（議員名と会派名）",
+        "localUrl": "/sources/fuso-chogikai-r8/268.p4-5,8.pdf",
+        "originUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf",
+        "archiveUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf"
+      },
+      "result": {
+        "title": "令和8年3月定例会 審議結果",
+        "localUrl": "/sources/fuso-chogikai-r8/r8.3kekka.pdf",
+        "originUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.3kekka.pdf",
+        "archiveUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.3kekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "欠席",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "欠席": 1,
+          "議長": 1,
+          "反対": 2
+        },
+        "byFaction": [
+          {
+            "faction": "桑政クラブ",
+            "counts": {
+              "賛成": 6,
+              "欠席": 1
+            },
+            "members": [
+              {
+                "name": "市橋英男",
+                "stance": "賛成"
+              },
+              {
+                "name": "伊藤猛",
+                "stance": "賛成"
+              },
+              {
+                "name": "近藤裕",
+                "stance": "賛成"
+              },
+              {
+                "name": "澤田憲宏",
+                "stance": "賛成"
+              },
+              {
+                "name": "杉浦敏男",
+                "stance": "賛成"
+              },
+              {
+                "name": "間宮幹男",
+                "stance": "賛成"
+              },
+              {
+                "name": "兼松伸行",
+                "stance": "欠席"
+              }
+            ]
+          },
+          {
+            "faction": "新政クラブ",
+            "counts": {
+              "賛成": 4
+            },
+            "members": [
+              {
+                "name": "片野泰雅",
+                "stance": "賛成"
+              },
+              {
+                "name": "千田勝文",
+                "stance": "賛成"
+              },
+              {
+                "name": "高橋怜央",
+                "stance": "賛成"
+              },
+              {
+                "name": "和田佳活",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "ふそう立志会",
+            "counts": {
+              "賛成": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "大河原光雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "丹羽友樹",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "日本共産党",
+            "counts": {
+              "反対": 1
+            },
+            "members": [
+              {
+                "name": "荒木孝三",
+                "stance": "反対"
+              }
+            ]
+          },
+          {
+            "faction": "公明党",
+            "counts": {
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "佐藤智恵子",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "無所属（山田惇起）",
+            "counts": {
+              "反対": 1
+            },
+            "members": [
+              {
+                "name": "山田惇起",
+                "stance": "反対"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "扶桑町議会だより 第268号（令和8年5月1日）p.8 議案の賛否",
+          "localUrl": "/sources/fuso-chogikai-r8/268.p4-5,8.pdf",
+          "originUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf",
+          "archiveUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf"
+        }
+      }
+    }
+  ],
   "234257": [
     {
       "fy": "R8",

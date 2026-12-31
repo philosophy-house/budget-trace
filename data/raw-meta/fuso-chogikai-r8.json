@@ -1,0 +1,47 @@
+{
+  "sourceId": "fuso-chogikai-r8",
+  "files": [
+    {
+      "filename": "268.p4-5,8.pdf",
+      "sha256": "2c5c303041ec55a36edd3d53e8bba34b224967e49a736ed05d491c591cafda3a",
+      "bytes": 900744,
+      "fetchedAt": "2026-12-31T06:09:46.565Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf",
+      "excerpt": {
+        "pages": [
+          4,
+          5,
+          8
+        ],
+        "originalPages": 16,
+        "originalSha256": "a53f8cac7addec665906731c6151f366f49aba3befc4f678f71e8c76fb3c225e",
+        "originalBytes": 2853925,
+        "reason": "ほかのページに町民を紹介する欄がある。残した p.4・5（一般質問の一覧）と p.8（賛否の表）は、氏名も写真も議員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "r8.3kekka.pdf",
+      "sha256": "ada07c01685470ec8adb08a5324f0a9e7c363a5d1af4f25ee4f5ee535eced67d",
+      "bytes": 120351,
+      "fetchedAt": "2026-12-31T06:09:46.996Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/852/r8.3kekka.pdf"
+    },
+    {
+      "filename": "1002215.html",
+      "sha256": "e42edf419f1a3e5644b899a3832643d0ca35daad4bad4c193a84feef189290d2",
+      "bytes": 21829,
+      "fetchedAt": "2026-12-31T06:09:47.443Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/gikai/1002215.html"
+    },
+    {
+      "filename": "GetText3_R080325A_14.html",
+      "sha256": "93c2547d2392e608fe9e4ab6814144b89cef792833d85cc4d707c1929576e6d6",
+      "bytes": 6285,
+      "fetchedAt": "2026-12-31T06:09:47.964Z",
+      "fetchedFrom": "https://www.kensakusystem.jp/fuso/cgi-bin3/GetText3.exe?7dqk207rem2n02i7ej/R080325A/14/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}
