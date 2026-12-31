@@ -23,15 +23,31 @@
       "filename": "bunya_0020000.html",
       "sha256": "f8ee855849c5237d4a4c13639dce5fae663c6e51c7b79f6c26980d3bc7de2823",
       "bytes": 6240,
-      "fetchedAt": "2026-12-31T06:18:51.847Z",
+      "fetchedAt": "2026-12-31T08:27:38.810Z",
       "fetchedFrom": "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html"
     },
     {
       "filename": "page000244.html",
       "sha256": "ed4598143fd22a107b13dea85a23155883ece6c5fcb58d0c3afcf799c8ed7162",
       "bytes": 12967,
-      "fetchedAt": "2026-12-31T06:18:52.256Z",
+      "fetchedAt": "2026-12-31T08:27:39.382Z",
       "fetchedFrom": "https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html"
+    },
+    {
+      "filename": "1778198657_doc_62_0.p4.pdf",
+      "sha256": "280a2d40b6dc158dce28f99cedfbf99492f84320b7bb6370115b8e2d67d5e03a",
+      "bytes": 414433,
+      "fetchedAt": "2026-12-31T08:27:40.371Z",
+      "fetchedFrom": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf",
+      "excerpt": {
+        "pages": [
+          4
+        ],
+        "originalPages": 8,
+        "originalSha256": "805fd3741f80a009fa22a18eb2438fde4853e3a0aa33ddfa24079b59b83972d0",
+        "originalBytes": 1922605,
+        "reason": "ほかのページに町民の氏名と地区、町民とみられる人の顔写真がある。残した p.4 の氏名は議員だけ。議員の写真の後ろに、誰か確かめられない人の顔が写っているが、ユーザーの判断で残した（2026-12-31 に画像と文字で確認。写真に撮影情報は無い）"
+      }
     }
   ]
 }

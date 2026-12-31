@@ -92925,16 +92925,17 @@ export const SOURCES: SourceEntry[] = [
   {
     // 八千代町議会（茨城県・団体コード 085219。千葉の八千代市とは別）。会派の記載が見つからない議会（not-found）。議会基本条例が無いので、例規集と政務活動費の2種で確かめた（docs §6-53）
     // 議決: 会議録（第5号）物理 p.9「賛成多数です。よって、議案第21号 令和８年度八千代町一般会計予算は原案のとおり可決されました。」
-    // ⚠ 議員ごとの賛否は議会だより No.201 p.4 にあるが、誰か確かめられない人の顔が写り込んでいるので使っていない（docs §6-70）
+    // ⚠ 議員ごとの賛否は議会だより No.201 p.4 にあるが、誰か確かめられない人の顔が写り込んでいる。2026-12-31 のユーザーの判断で p.4 だけを抜粋で入れた（この1件限り・docs §6-70）
     // ⚠ 定数は議決時14人。条例の現在の本文は12人（令和8年条例第12号・次の一般選挙から）なので、条例を定数の原典にしない
     id: "yachiyo-ibaraki-chogikai-r8",
-    title: "令和8年度 八千代町議会の構成（会派の記載なし）と当初予算の議決",
+    title: "令和8年度 八千代町議会の構成（会派の記載なし・賛否）と当初予算の議決",
     publisher: "八千代町議会",
     url: null,
     urls: [
       "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1797986281_doc_62_0.pdf",
       "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html",
       "https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html",
+      "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf",
     ],
     landingPage: "https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html",
     kind: "pdf",
@@ -92943,6 +92944,7 @@ export const SOURCES: SourceEntry[] = [
     license: "八千代町公式ホームページに記載される記事、画像、データ等の著作権は、八千代町に帰属します。その全てについて、「私的利用のための複製」や「引用」など、著作権法上認められる場合を除き、八千代町の許可を得ないまま転載することはお断りします。",
     excerpts: [
       {"url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1797986281_doc_62_0.pdf", "pages": [1, 4, 9], "originalSha256": "1eeb67d857df6bb0289a2c7ce21aafbf4849c5ca630b78ff6959e3e2c18318c4", "reason": "p.12〜15 に人権擁護委員の候補者の氏名と副町長の候補者の住所がある。残した3ページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"},
+      {"url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf", "pages": [4], "originalSha256": "805fd3741f80a009fa22a18eb2438fde4853e3a0aa33ddfa24079b59b83972d0", "reason": "ほかのページに町民の氏名と地区、町民とみられる人の顔写真がある。残した p.4 の氏名は議員だけ。議員の写真の後ろに、誰か確かめられない人の顔が写っているが、ユーザーの判断で残した（2026-12-31 に画像と文字で確認。写真に撮影情報は無い）"},
     ],
     parser: "council-transcribed",
     parserOptions: {
@@ -92950,7 +92952,8 @@ export const SOURCES: SourceEntry[] = [
       teisu: 14,
       teisuText: "議員定数を14人から12人に改正する",
       teisuUrl: "https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "八千代町議会 議員紹介", "outsideRaw": "議員の住所の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は「所属政党」）"}, {"kind": "議会だより", "title": "広報やちよ・議会だより No.201（令和8年5月発行）", "outsideRaw": "町民の氏名と地区、町民とみられる人の顔写真があるので raw に入れない。2026-12-31 に全文の文字を検索して「会派」0回"}, {"kind": "例規集", "title": "八千代町例規集 第2編 議会の目次（令和8年10月1日現在）", "url": "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html", "reviewed": "議会の編の14件（定数・委員会条例・会議規則・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名に「議会基本」「政務」「会派」は無い"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名と、議会のページ・PDF 75件を探したが、政務活動費の条例も公開ページも見つからない（2026-12-31）"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "八千代町議会 議員紹介", "outsideRaw": "議員の住所の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は「所属政党」）"}, {"kind": "議会だより", "title": "広報やちよ・議会だより No.201（令和8年5月発行）", "outsideRaw": "町民の氏名と地区、町民とみられる人の顔写真があるので、丸ごとは raw に入れない（賛否表の p.4 だけを抜粋で入れた）。2026-12-31 に全文の文字を検索して「会派」0回"}, {"kind": "例規集", "title": "八千代町例規集 第2編 議会の目次（令和8年10月1日現在）", "url": "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html", "reviewed": "議会の編の14件（定数・委員会条例・会議規則・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名に「議会基本」「政務」「会派」は無い"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名と、議会のページ・PDF 75件を探したが、政務活動費の条例も公開ページも見つからない（2026-12-31）"}]},
+      votes: {"url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf", "title": "広報やちよ・議会だより No.201（2026年5月号）p.4 令和8年3月（第1回）定例会 議案 審議結果", "basis": "member", "legend": {"○": "賛成", "×": "反対", "ー": "議長"}, "legendText": ["○ 賛成", "× 反対", "ー 議長は採決に加わらない。"], "anchor": "令和８年度八千代町一般会計予算", "symbols": "○×○○○○○○○○○ー○○", "headerBbox": true, "columns": [{"label": "赤荻妙子"}, {"label": "赤塚千夏"}, {"label": "榎本哲朗"}, {"label": "𠮷田安夫"}, {"label": "谷中理矩"}, {"label": "安田忠司"}, {"label": "増田光利"}, {"label": "大里岳史"}, {"label": "上野政男"}, {"label": "生井和巳"}, {"label": "大久保武"}, {"label": "水垣正弘"}, {"label": "宮本直志"}, {"label": "大久保敏夫"}]},
       resolution: {"url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1797986281_doc_62_0.pdf", "title": "令和8年第1回八千代町議会定例会 会議録（第5号）", "billNo": "議案第21号", "billName": "令和８年度八千代町一般会計予算", "sessionLabel": "令和８年第１回八千代町議会定例会", "decidedDate": "2026-03-13", "decidedDateText": "令和８年３月13日（金曜日）", "farOk": ["decidedDate"], "result": "原案のとおり可決"},
     },
   },
@@ -93251,6 +93254,52 @@ export const SOURCES: SourceEntry[] = [
         {"name": "無会派", "independent": true, "url": "https://www.town.inagawa.lg.jp/material/files/group/29/r7seimukatsudohiseisan.pdf", "asOfText": "令和７年度政務活動費収支報告書", "noDeclaredCount": true, "members": ["丸山純"]},
       ],
       resolution: {"url": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/3/reiwa8nen/9340.html", "title": "第430回猪名川町議会定例会（議案審議結果）", "billNo": "議案第2号", "billName": "令和8年度猪名川町一般会計予算", "sessionLabel": "第430回町議会定例会", "decidedDate": "2026-03-23", "result": "原案可決"},
+    },
+  },
+  // 三芳町（埼玉県入間郡・団体コード 113247）。第249・257巡で個人の情報のため見送り、2026-12-31 のユーザーの判断（議会の同意を得た公職の委員の氏名は、氏名と役職だけのページなら原本に入れてよい・docs §6-69）で収録。docs §6-74
+  // 会派・賛否: だより No.200 物理 p.11（紙面の p.20〜21）の定例会の表。表頭は縦書きで姓と名が離れているので枠で切る。1月の臨時会の表が上にあり、細田三恵の会派が違う（臨時会は三芳みらい）⇒ 枠は定例会の表だけに当てる
+  // 無会派の3人は表の会派の欄が空欄。一般質問の一覧（rokuga_R8-2.html）で3人とも「無会派」
+  // 議決日は同じ一覧の「令和8年3月23日　議案審議等」の「議案第21号から議案第26号 審議（…採決［会計ごと］）」。議案番号と件名は議案の一覧（gian_R8-2.html）
+  // ライセンス・noDeepLink は予算の行と同じ（リンクはトップページに限る条項なので landingPage はトップページ）
+  {
+    id: "miyoshimachi-chogikai-r8",
+    title: "令和8年度 三芳町議会の構成（会派別議席数・賛否）と当初予算の議決",
+    publisher: "三芳町議会",
+    url: null,
+    urls: [
+      "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf",
+      "https://www.town.saitama-miyoshi.lg.jp/gikai/rokuga_R8-2.html",
+      "https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html",
+      "https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000578.html",
+    ],
+    landingPage: "https://www.town.saitama-miyoshi.lg.jp/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "三芳町議会（定数15・団体コード113247）",
+    license: MIYOSHIMACHI_LICENSE,
+    noDeepLink: true,
+    excerpts: [
+      {"url": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf", "pages": [11], "originalSha256": "9c843a6b322236f5ef21ab713c26d14e8a84e59aa07b2a4b70bf6d9e9fb00a91", "reason": "表紙に住民の氏名と、その子どもの写真がある。残した p.11 は議員の氏名と、議会が同意した公職の委員など（公平委員・農業委員・教育長）の氏名と役職だけで、住所・年齢・人の写真は無い（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "三芳町議会",
+      asOf: "2026-03-23",
+      asOfText: "令和８年第２回定例会",
+      teisu: 15,
+      teisuText: "議会の議員の定数は、15人とする。",
+      teisuUrl: "https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000578.html",
+      vacancies: 0,
+      roster: {"url": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf", "title": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）"},
+      factions: [
+        {"name": "三芳みらい", "page": 11, "box": [994, 234, 45, 52], "members": ["池上義典", "細谷光弘", "長野真寿美", "林善美"], "noDeclaredCount": true},
+        {"name": "日本共産党", "page": 11, "box": [1041, 234, 34, 52], "members": ["光下重之", "増田磨美", "本名洋"], "noDeclaredCount": true},
+        {"name": "公明党", "page": 11, "box": [1075, 234, 34, 52], "members": ["内藤美佐子", "小松伸介", "桃園典子"], "noDeclaredCount": true},
+        {"name": "輝", "page": 11, "box": [1109, 234, 23, 52], "members": ["久保健二", "吉村美津子"], "noDeclaredCount": true},
+        {"name": "無会派", "page": 11, "box": [1132, 234, 40, 52], "members": ["細田三恵", "牛丸藍子", "菊地浩二"], "noDeclaredCount": true, "independent": true, "nameAbsentReason": "枠の本文は氏名だけ。賛否表の会派の欄が、この3人の列の上だけ空欄。町の「令和8年第2回定例会」の一般質問の一覧（rokuga_R8-2.html）では、3人とも氏名の下に「無会派」と印字されている"},
+      ],
+      votes: {"url": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf", "title": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）", "basis": "member", "legend": {"○": "賛成", "×": "反対", "議長": "議長"}, "legendText": "○賛成 ×反対", "anchor": "令和８年度三芳町一般会計予算", "symbolSep": ",", "symbols": "○,議長,○,○,×,×,×,○,○,○,×,×,○,×,○", "columns": [{"label": "池上義典"}, {"label": "細谷光弘"}, {"label": "長野真寿美"}, {"label": "林善美"}, {"label": "光下重之"}, {"label": "増田磨美"}, {"label": "本名洋"}, {"label": "内藤美佐子"}, {"label": "小松伸介"}, {"label": "桃園典子"}, {"label": "久保健二"}, {"label": "吉村美津子"}, {"label": "細田三恵"}, {"label": "牛丸藍子"}, {"label": "菊地浩二"}]},
+      resolution: {"url": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf", "title": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）", "billNo": "議案第21号", "billName": "令和８年度三芳町一般会計予算", "sessionLabel": "令和８年第２回定例会", "alsoUrls": ["https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html", "https://www.town.saitama-miyoshi.lg.jp/gikai/rokuga_R8-2.html"], "decidedDate": "2026-03-23", "decidedDateText": "令和8年3月23日　議案審議等", "farOk": ["decidedDate"], "result": "原案可決"},
     },
   },
 ];
