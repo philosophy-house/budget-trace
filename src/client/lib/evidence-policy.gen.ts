@@ -70050,5 +70050,173 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
     "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
     "target": "page"
+  },
+  "/sources/sasaguri-chogikai-r8/2026_3ke.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3ke.pdf",
+    "license": "篠栗町WEBサイトに掲載されている個々の情報（文章、写真、イラストなど）は著作権の対象となっており、サイト全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/sasaguri-chogikai-r8/2026_3_vote.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3_vote.pdf",
+    "license": "篠栗町WEBサイトに掲載されている個々の情報（文章、写真、イラストなど）は著作権の対象となっており、サイト全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/sasaguri-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.sasaguri/reiki_taikei/r_taikei_02.html",
+    "license": "篠栗町WEBサイトに掲載されている個々の情報（文章、写真、イラストなど）は著作権の対象となっており、サイト全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sasaguri-chogikai-r8/q028RG00000373.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.sasaguri/reiki_honbun/q028RG00000373.html",
+    "license": "篠栗町WEBサイトに掲載されている個々の情報（文章、写真、イラストなど）は著作権の対象となっており、サイト全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sasaguri-chogikai-r8/4753.html": {
+    "mode": "origin",
+    "href": "https://www.town.sasaguri.fukuoka.jp/chosei/gikai/4753.html",
+    "license": "篠栗町WEBサイトに掲載されている個々の情報（文章、写真、イラストなど）は著作権の対象となっており、サイト全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sue-chogikai-r8/saisyu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sue.fukuoka.jp/material/files/group/46/saisyu.pdf",
+    "license": "須恵町公式ウェブサイトの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/sue-chogikai-r8/10103.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf",
+    "license": "須恵町公式ウェブサイトの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "file"
+  },
+  "/sources/sue-chogikai-r8/9022.html": {
+    "mode": "origin",
+    "href": "https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html",
+    "license": "須恵町公式ウェブサイトの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/sue-chogikai-r8/q030RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/sue/reiki_honbun/q030RG00000011.html",
+    "license": "須恵町公式ウェブサイトの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたお問い合わせ先へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/shingu-fukuoka-chogikai-r8/20260318_sinngikekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shingu.fukuoka.jp/gyosei/gikai/index.html",
+    "license": "著作権は新宮町に帰属します。記載している文章・画像・データ等は、無断で加工・転載することを禁じます。",
+    "target": "page"
+  },
+  "/sources/shingu-fukuoka-chogikai-r8/1218.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shingu.fukuoka.jp/gyosei/gikai/index.html",
+    "license": "著作権は新宮町に帰属します。記載している文章・画像・データ等は、無断で加工・転載することを禁じます。",
+    "target": "page"
+  },
+  "/sources/shingu-fukuoka-chogikai-r8/q031RG00000013.html": {
+    "mode": "origin",
+    "href": "https://www.town.shingu.fukuoka.jp/gyosei/gikai/index.html",
+    "license": "著作権は新宮町に帰属します。記載している文章・画像・データ等は、無断で加工・転載することを禁じます。",
+    "target": "page"
+  },
+  "/sources/hisayama-chogikai-r8/20260313.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf",
+    "license": "当サイト上のコンテンツの著作権は原則として久山町が所有しており、利用目的を問わずご自由に閲覧していただくことが可能です。提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/hisayama-chogikai-r8/gikaikihonjourei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf",
+    "license": "当サイト上のコンテンツの著作権は原則として久山町が所有しており、利用目的を問わずご自由に閲覧していただくことが可能です。提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "file"
+  },
+  "/sources/hisayama-chogikai-r8/2441.html": {
+    "mode": "origin",
+    "href": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html",
+    "license": "当サイト上のコンテンツの著作権は原則として久山町が所有しており、利用目的を問わずご自由に閲覧していただくことが可能です。提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "page"
+  },
+  "/sources/hisayama-chogikai-r8/q032RG00000012.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.hisayama/reiki_honbun/q032RG00000012.html",
+    "license": "当サイト上のコンテンツの著作権は原則として久山町が所有しており、利用目的を問わずご自由に閲覧していただくことが可能です。提供されるコンテンツを改変しない条件で複製やこれに類する行為を認めますので、私的かつ非商業目的のみに限定してご利用ください。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
+    "target": "page"
+  },
+  "/sources/okagaki-chogikai-r8/R8.3gikaikekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf",
+    "license": "「岡垣町公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として岡垣町に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/okagaki-chogikai-r8/reiki_mokuji_02.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F",
+    "license": "「岡垣町公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として岡垣町に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/okagaki-chogikai-r8/reiki_H414901010001.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A9160EC6F&houcd=H414901010001",
+    "license": "「岡垣町公式ホームページ」に掲載されている情報（文書、写真、イラストなど）は原則として岡垣町に帰属します。また、一部の画像等の著作権は原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/onga-chogikai-r8/11669.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/onga-chogikai-r8/7898.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.onga.lg.jp/uploaded/attachment/7898.pdf",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/onga-chogikai-r8/1576.html": {
+    "mode": "origin",
+    "href": "https://www.town.onga.lg.jp/site/gikai/1576.html",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/onga-chogikai-r8/1563.html": {
+    "mode": "origin",
+    "href": "https://www.town.onga.lg.jp/site/gikai/1563.html",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kurate-chogikai-r8/zengijiroku3-2026.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kurate-chogikai-r8/reiki_mokuji_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kurate-chogikai-r8/reiki_H414901010024.html": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kurate-chogikai-r8/reiki_H425901010001.html": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
+  },
+  "/sources/kurate-chogikai-r8/jouhou.html": {
+    "mode": "origin",
+    "href": "https://www.town.kurate.lg.jp/gikai/minutes/index.html",
+    "license": "「鞍手町ホームページ」の一部に関する著作権は、原則として鞍手町に帰属しますが、掲載している文章・図表・写真・動画・資料データ等には他団体・個人に著作権があるものが含まれています。これらの他団体・個人の著作物は著作権法によって保護されており、著作権者に無断で転載・複製・販売することを禁じます。また、商業目的での利用も禁じます。",
+    "target": "page"
   }
 };

@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "sue-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:55:18.480Z",
+  "fiscalYear": "R8",
+  "body": "須恵町議会",
+  "seats": 13,
+  "asOf": "2026-03-19",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "須恵町議会 議員紹介（2026年4月20日更新）",
+        "url": "https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "須恵町議会だより Vol.240（令和8年4月30日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "須恵町議会基本条例（解説つき）",
+        "url": "https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第１７号",
+    "billName": "令和８年度須恵町一般会計予算の提出について",
+    "sessionLabel": "令和８年 第１回（定例）須恵町議会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "saisyu.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和８年 第１回（定例）須恵町議会会議録（第４日）",
+  "resultTitle": "令和８年 第１回（定例）須恵町議会会議録（第４日）"
+}

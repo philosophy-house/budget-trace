@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kurate-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:55:18.218Z",
+  "fiscalYear": "R8",
+  "body": "鞍手町議会",
+  "seats": 13,
+  "asOf": "2026-03-30",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "鞍手町議会 議会議員名簿（令和5年4月30日）",
+        "url": "https://www.town.kurate.lg.jp/gikai/jouhou.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "くらて鞍手議会だより No.154（令和8年3月定例会号）"
+      },
+      {
+        "kind": "例規集",
+        "title": "鞍手町例規集 「第３類 議会・監査」の目次（令和8年11月12日現在。例規集の画面で選ぶと出る）",
+        "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A916110C4"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "鞍手町議会政務活動費の交付に関する条例（交付対象は「議員の職にある者」）",
+        "url": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A916110C4&houcd=H425901010001"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第３３号",
+    "billName": "令和８年度鞍手町一般会計予算",
+    "sessionLabel": "令和８年 第３回 鞍手町議会臨時会",
+    "decidedDate": "2026-03-30",
+    "decidedDateLabel": "令和8年3月30日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "zengijiroku3-2026.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年度鞍手町議会第3回臨時会議録（第１号）",
+  "resultTitle": "令和8年度鞍手町議会第3回臨時会議録（第１号）"
+}

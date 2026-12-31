@@ -1,0 +1,40 @@
+{
+  "sourceId": "kurate-chogikai-r8",
+  "files": [
+    {
+      "filename": "zengijiroku3-2026.pdf",
+      "sha256": "962dd6ec4a731e20a042a3243b27237c8df7bd87daa1a38b5e35149d824de0a6",
+      "bytes": 369064,
+      "fetchedAt": "2026-12-31T02:54:52.491Z",
+      "fetchedFrom": "https://www.town.kurate.lg.jp/gikai/minutes/documents/zengijiroku3-2026.pdf"
+    },
+    {
+      "filename": "reiki_mokuji_02.html",
+      "sha256": "fef44e63150da66d006705000972bd90fd26161b4a340fe5daa20a63238ae583",
+      "bytes": 63427,
+      "fetchedAt": "2026-12-31T02:54:53.247Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A916110C4"
+    },
+    {
+      "filename": "reiki_H414901010024.html",
+      "sha256": "f0903b609306076770360abd517c810137ae51040e9c9e5d71ea18794e54465d",
+      "bytes": 134641,
+      "fetchedAt": "2026-12-31T02:54:53.643Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A916110C4&houcd=H414901010024"
+    },
+    {
+      "filename": "reiki_H425901010001.html",
+      "sha256": "beaed54c4da7ed58590e17dada41facaca993140c0ff76a70fa80a4ef0338131",
+      "bytes": 170496,
+      "fetchedAt": "2026-12-31T02:54:54.305Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A916110C4&houcd=H425901010001"
+    },
+    {
+      "filename": "jouhou.html",
+      "sha256": "d2f44b74990c00c80b9001474161f227a16cef387c94f26c79aa1e322615b06b",
+      "bytes": 12275,
+      "fetchedAt": "2026-12-31T02:54:54.669Z",
+      "fetchedFrom": "https://www.town.kurate.lg.jp/gikai/jouhou.html"
+    }
+  ]
+}

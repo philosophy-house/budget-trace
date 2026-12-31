@@ -1,0 +1,26 @@
+{
+  "sourceId": "okagaki-chogikai-r8",
+  "files": [
+    {
+      "filename": "R8.3gikaikekka.pdf",
+      "sha256": "a0b555639c2ce3971c94aa1c7de0903dc94aa8254ae34420df60837cae4fa6aa",
+      "bytes": 159830,
+      "fetchedAt": "2026-12-31T02:54:48.750Z",
+      "fetchedFrom": "https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf"
+    },
+    {
+      "filename": "reiki_mokuji_02.html",
+      "sha256": "71482d15f77eaadb7bf649bb8add72212f54bbbf2b096aeb10c7991bb853a02f",
+      "bytes": 65164,
+      "fetchedAt": "2026-12-31T02:54:51.289Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F"
+    },
+    {
+      "filename": "reiki_H414901010001.html",
+      "sha256": "13525f18e730043cc24e7214026d8c61ca8b14367ce86c9ba48acab61980f3b3",
+      "bytes": 135732,
+      "fetchedAt": "2026-12-31T02:54:51.472Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A9160EC6F&houcd=H414901010001"
+    }
+  ]
+}

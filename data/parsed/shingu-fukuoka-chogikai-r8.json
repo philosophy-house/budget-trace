@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shingu-fukuoka-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:55:18.130Z",
+  "fiscalYear": "R8",
+  "body": "新宮町議会",
+  "seats": 12,
+  "asOf": "2026-03-18",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "新宮町議会 議員名簿（令和7年6月5日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "しんぐう町議会だより 第113号（令和8年4月25日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "新宮町議会基本条例（解説つき）",
+        "url": "https://www.town.shingu.fukuoka.jp/material/files/group/14/1218.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "34",
+    "billName": "令和８年度新宮町一般会計予算について",
+    "sessionLabel": "令和８年第１回新宮町議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "20260318_sinngikekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和８年第１回新宮町議会定例会議事内容及び審議結果 ３月１８日（第３号）",
+  "resultTitle": "令和８年第１回新宮町議会定例会議事内容及び審議結果 ３月１８日（第３号）"
+}

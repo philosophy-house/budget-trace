@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hisayama-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:55:18.315Z",
+  "fiscalYear": "R8",
+  "body": "久山町議会",
+  "seats": 10,
+  "asOf": "2026-03-13",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "久山町議員名簿（2026年1月20日更新）",
+        "url": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "久山町議会だより No.101（令和8年5月17日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "久山町議会基本条例（解説つき）",
+        "url": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第26号",
+    "billName": "令和８年度久山町一般会計予算",
+    "sessionLabel": "令和８年第３回久山町議会３月定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "20260313.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和８年第３回久山町議会３月定例会 会議録（第４号）",
+  "resultTitle": "令和８年第３回久山町議会３月定例会 会議録（第４号）"
+}
