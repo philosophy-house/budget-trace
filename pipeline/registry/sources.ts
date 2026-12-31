@@ -91877,6 +91877,77 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第249巡ここまで ----
+  // ---- 第250巡（2026-12-31・docs/data-sources.md §6-63）埼玉の町村議会 ----
+  {
+    // 美里町議会（埼玉県児玉郡・団体コード 113816。宮城県と熊本県の美里町とは別）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。docs §6-63
+    // 名簿の欄は「党派」（無所属・日本維新の会・日本共産党・公明党・自民党）で、会派の欄は無い。名簿の基準日（令和5年5月1日現在）は議決より前で、10人の氏名は賛否の表と同じ
+    // 賛否: みさと議会だより No.153 の8ページ。賛成8・反対1（堀越賢司）・議長1。⚠ 議長の列の印は「━」、凡例は「―」と字が違うので、印の字は読み飛ばし（ignoreChars）、議長の氏名は政策提言書（令和7年12月19日）の「美里町議会議長 櫻沢 保」で確かめる
+    // 議案番号は表の「議案番号」の欄の数字だけ（「１」）。同じ行の「１８」は議決番号
+    id: "misato-saitama-chogikai-r8",
+    title: "令和8年度 美里町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "美里町議会（埼玉県）",
+    url: null,
+    urls: [
+      "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000001/1225/r8.3kekka.pdf",
+      "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf",
+      "https://www.town.saitama-misato.lg.jp/0000000407.html",
+      "https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html",
+      "https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html",
+      "https://en3-jg.d1-law.com/misato/d1w_reiki/H414901010016/H414901010016_j.html",
+      "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2512/seisakuteigen(r7.12.19).pdf",
+    ],
+    landingPage: "https://www.town.saitama-misato.lg.jp/0000001225.html",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "美里町議会（埼玉県・定数10・団体コード113816）",
+    license: "美里町ホームページは利用目的を問わず、自由に閲覧していただくことが可能ですが、著作権法上認められた「私的使用」や「引用」の範囲を越えて、無断で複製・転用などをすることは出来ません。ただし、美里町ホームページ内の各ページ等に利用規約など、特段の定めがある場合は、その取扱いが優先されます。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "美里町議会",
+      teisu: 10,
+      teisuText: "美里町議会の議員の定数は、10人とする",
+      teisuUrl: "https://en3-jg.d1-law.com/misato/d1w_reiki/H414901010016/H414901010016_j.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "美里町議会 議員名簿（令和5年5月1日現在）", "url": "https://www.town.saitama-misato.lg.jp/0000000407.html"}, {"kind": "議会だより", "title": "みさと議会だより No.153（令和8年6月1日発行）", "outsideRaw": "町民の写真や氏名の載るページがあるため、全号の PDF は raw に入れない（賛否の表のある8・9ページだけを入れた）。2026-12-31 に全ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "美里町例規集 第2編 議会の目次", "url": "https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html", "reviewed": "議会の編の20件（定数・委員会条例・会議規則・傍聴規則・政務活動費・個人情報の条例など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名673件に議会基本条例は無い"}, {"kind": "政務活動費", "title": "美里町議会政務活動費の交付に関する条例", "url": "https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html"}]},
+      votes: {"url": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf", "title": "みさと議会だより No.153 3月定例会等の審議結果と議員の賛否内訳", "basis": "member", "legend": {"○": "賛成", "×": "反対"}, "ignoreChars": "━", "legendText": "〇は賛成の議員、×は反対の議員、―は議長のため採決に加わっていません。", "anchor": "美里町一般会計予算 可決", "symbols": "○○○×○○○○○", "columns": [{"label": "フジタルイジ"}, {"label": "田島國利"}, {"label": "新井英行"}, {"label": "堀越賢司"}, {"label": "大島輝雄"}, {"label": "田端恵美子"}, {"label": "橋場倖男"}, {"label": "櫻沢克幸"}, {"label": "根本孝代"}], "blank": [{"label": "櫻沢保", "stance": "議長", "evidence": "美里町議会議長 櫻沢 保", "evidenceUrl": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2512/seisakuteigen(r7.12.19).pdf"}]},
+      resolution: {"url": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000001/1225/r8.3kekka.pdf", "title": "令和8年第1回定例会 提出議案", "billNo": "１", "billName": "令和８年度美里町一般会計予算", "sessionLabel": "令和８年第１回定例会", "decidedDate": "2026-03-23", "result": "原案可決"},
+    },
+  },
+  {
+    // 東秩父村議会（埼玉県秩父郡・団体コード 113697）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。docs §6-63
+    // 議決: 令和8年第2回定例会の議決事項一覧表。年間の一覧（/uploaded/life/8222_63762_misc.pdf）は会議のたびに差し替わるので、定例会ごとの版（掲載ページのリンク名は「議決事項一覧表」）を使う
+    // 賛否: 広報 東ちちぶ 令和8年6月号の8ページにある 村議会だより第33号。議会だよりは第26号から広報の一部になり、議会のページには載らない。賛成7・議長1。議長 野口勝則の列の「※」は凡例の語ではないので読み飛ばし（ignoreChars）、氏名は役職員名簿（令和7年4月23日現在）で確かめる
+    // ⚠ 表の件名は「一般会計予算」だけで、年度は左の結合セル「令和８年度予算」。令和7年度の補正予算の行と取り違えないように anchor に年度を含める
+    // ⚠ 議会だよりの「秩父町村議員クラブ」は郡の町村議員の集まりで、村議会の会派ではない。「埼玉県自民党議員団」は県議会の会派への要望活動の記事
+    id: "higashichichibu-songikai-r8",
+    title: "令和8年度 東秩父村議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "東秩父村議会",
+    url: null,
+    urls: [
+      "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6060.pdf",
+      "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf",
+      "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/5663.pdf",
+      "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html",
+      "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_honbun/e368RG00000009.html",
+    ],
+    landingPage: "https://www.vill.higashichichibu.saitama.jp/soshiki/10/higashichichibumuragikaiteireikai3.html",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "東秩父村議会（定数8・団体コード113697）",
+    license: "東秩父村のホームページに掲載している個々の情報（文章、画像、イラストなど）に関する諸権利は、原則として東秩父村に帰属します。本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。また、本ホームページの内容の全部または一部について、無断で改変することもできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "東秩父村議会",
+      teisu: 8,
+      teisuText: "東秩父村議会の議員の定数は8人とする",
+      teisuUrl: "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_honbun/e368RG00000009.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "東秩父村議会 議員名簿", "outsideRaw": "住所と電話番号の欄があり、番地まで載る議員がいるので raw に入れない。2026-12-31 に令和8年9月15日現在の全文を見て「会派」0回。所属の欄は全員「無所属」"}, {"kind": "議会だより", "title": "村議会だより 東ちちぶ（第35号まで。第26号からは広報 東ちちぶに掲載）・東秩父村議会だより タブレット版（No.148 まで）", "outsideRaw": "村民の写真や氏名の載る号があるので raw に入れない。2026-12-31 に議会のページと広報から開ける号の文字をすべて検索し（文字の無い25件は文字認識）「会派」0回。「秩父町村議員クラブ」は秩父郡の町村議員の集まりの名前で、村議会の会派ではない"}, {"kind": "例規集", "title": "東秩父村例規集 第2類 議会、選挙の目次（令和8年9月16日現在）", "url": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html", "reviewed": "議会の章の12件（定数・会議規則・委員会条例・傍聴規則・議員倫理規範・個人情報の条例など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名603件に議会基本条例は無い"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名603件に「政務活動費」「政務調査費」は無く、議会のページと PDF（2026-12-31 に確認した HTML 32件・PDF 262件）にも公開ページは見つからない"}]},
+      votes: {"url": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf", "title": "村議会だより 東ちちぶ 第33号（広報 東ちちぶ 令和8年6月号）審議した議案と議員の賛否", "basis": "member", "legend": {"○": "賛成", "✕": "反対", "欠": "欠席"}, "legendText": "○：賛成 ✕：反対 欠：欠席", "anchor": "令和８年度 予算 一般会計予算", "maxGap": 6, "ignoreChars": "※", "symbols": "○○○○○○○", "columns": [{"label": "渡辺絹代"}, {"label": "吉野文泰"}, {"label": "梅澤邦夫"}, {"label": "吉田泰明"}, {"label": "鷹野明"}, {"label": "百瀬浩子"}, {"label": "田中秀雄"}], "blank": [{"label": "野口勝則", "stance": "議長", "evidence": "議長 野口 勝則", "evidenceUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/5663.pdf"}]},
+      resolution: {"url": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6060.pdf", "title": "令和8年 村長提出議案一覧表（令和8年第2回 東秩父村議会定例会）", "billNo": "議案第１２号", "billName": "令和８年度東秩父村一般会計予算", "sessionLabel": "令和８年第２回 東秩父村議会定例会", "decidedDate": "2026-03-09", "result": "原案可決"},
+    },
+  },
+  // ---- 第250巡ここまで ----
   // ---- 第252巡: 愛知の8町村の議会の構成（2026-12-31・docs §6-65）。収録は蟹江町だけ。発行元はボット判定なので、町のサイトの資料は WARP の写しから取る ----
   {
     // 蟹江町議会（愛知県・団体コード 234257）。会派は「会派の構成」のページ（更新日 2025年4月25日公開）。WARP の 2026-05-10 の写しなので、議決（3月24日）の前に公開した内容が議決の後も同じ

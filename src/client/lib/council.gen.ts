@@ -8882,6 +8882,282 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "113697": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "東秩父村議会",
+      "seats": 8,
+      "teisu": 8,
+      "asOf": "2026-03-09",
+      "asOfLabel": "2026年3月9日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 8,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第１２号",
+        "billName": "令和８年度東秩父村一般会計予算",
+        "sessionLabel": "令和８年第２回 東秩父村議会定例会",
+        "decidedDate": "2026-03-09",
+        "decidedDateLabel": "令和8年3月9日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 東秩父村議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "東秩父村議会 議員名簿",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "村議会だより 東ちちぶ（第35号まで。第26号からは広報 東ちちぶに掲載）・東秩父村議会だより タブレット版（No.148 まで）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "東秩父村例規集 第2類 議会、選挙の目次（令和8年9月16日現在）",
+            "source": {
+              "title": "東秩父村例規集 第2類 議会、選挙の目次（令和8年9月16日現在）",
+              "localUrl": "/sources/higashichichibu-songikai-r8/r_taikei_02.html",
+              "originUrl": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年 村長提出議案一覧表（令和8年第2回 東秩父村議会定例会）",
+        "localUrl": "/sources/higashichichibu-songikai-r8/6060.pdf",
+        "originUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6060.pdf",
+        "archiveUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6060.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 7,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 7,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "渡辺絹代",
+                "stance": "賛成"
+              },
+              {
+                "name": "吉野文泰",
+                "stance": "賛成"
+              },
+              {
+                "name": "梅澤邦夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "吉田泰明",
+                "stance": "賛成"
+              },
+              {
+                "name": "鷹野明",
+                "stance": "賛成"
+              },
+              {
+                "name": "百瀬浩子",
+                "stance": "賛成"
+              },
+              {
+                "name": "田中秀雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "野口勝則",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "村議会だより 東ちちぶ 第33号（広報 東ちちぶ 令和8年6月号）審議した議案と議員の賛否",
+          "localUrl": "/sources/higashichichibu-songikai-r8/6270.pdf",
+          "originUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf",
+          "archiveUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf"
+        }
+      }
+    }
+  ],
+  "113816": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "美里町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-23",
+      "asOfLabel": "2026年3月23日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 10,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "１",
+        "billName": "令和８年度美里町一般会計予算",
+        "sessionLabel": "令和８年第１回定例会",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 美里町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "美里町議会 議員名簿（令和5年5月1日現在）",
+            "source": {
+              "title": "美里町議会 議員名簿（令和5年5月1日現在）",
+              "localUrl": "/sources/misato-saitama-chogikai-r8/0000000407.html",
+              "originUrl": "https://www.town.saitama-misato.lg.jp/0000000407.html",
+              "archiveUrl": "https://www.town.saitama-misato.lg.jp/0000000407.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "みさと議会だより No.153（令和8年6月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "美里町例規集 第2編 議会の目次",
+            "source": {
+              "title": "美里町例規集 第2編 議会の目次",
+              "localUrl": "/sources/misato-saitama-chogikai-r8/bunya_0020000.html",
+              "originUrl": "https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "美里町議会政務活動費の交付に関する条例",
+            "source": {
+              "title": "美里町議会政務活動費の交付に関する条例",
+              "localUrl": "/sources/misato-saitama-chogikai-r8/H425901010001_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会 提出議案",
+        "localUrl": "/sources/misato-saitama-chogikai-r8/r8.3kekka.pdf",
+        "originUrl": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000001/1225/r8.3kekka.pdf",
+        "archiveUrl": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000001/1225/r8.3kekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 8,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 8,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "フジタルイジ",
+                "stance": "賛成"
+              },
+              {
+                "name": "田島國利",
+                "stance": "賛成"
+              },
+              {
+                "name": "新井英行",
+                "stance": "賛成"
+              },
+              {
+                "name": "堀越賢司",
+                "stance": "反対"
+              },
+              {
+                "name": "大島輝雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "田端恵美子",
+                "stance": "賛成"
+              },
+              {
+                "name": "橋場倖男",
+                "stance": "賛成"
+              },
+              {
+                "name": "櫻沢克幸",
+                "stance": "賛成"
+              },
+              {
+                "name": "根本孝代",
+                "stance": "賛成"
+              },
+              {
+                "name": "櫻沢保",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "みさと議会だより No.153 3月定例会等の審議結果と議員の賛否内訳",
+          "localUrl": "/sources/misato-saitama-chogikai-r8/No153_P08-09.pdf",
+          "originUrl": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf",
+          "archiveUrl": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf"
+        }
+      }
+    }
+  ],
   "114642": [
     {
       "fy": "R8",
