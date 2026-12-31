@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "minowa-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:31:03.008Z",
+  "fiscalYear": "R8",
+  "body": "箕輪町議会",
+  "seats": 15,
+  "asOf": "2026-03-16",
+  "teisu": 15,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "箕輪町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "みんなの議会だより 第96号"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "箕輪町議会基本条例（平成27年3月19日改正）",
+        "url": "https://www.town.minowa.lg.jp/material/files/group/21/H27jourei.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第15号",
+    "billName": "令和８年度箕輪町一般会計予算",
+    "sessionLabel": "令和８年箕輪町議会３月定例会",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "原案可決",
+    "locator": {
+      "file": "reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年箕輪町議会3月定例会 議決事件の送付について",
+  "resultTitle": "令和8年箕輪町議会3月定例会 議決事件の送付について"
+}
