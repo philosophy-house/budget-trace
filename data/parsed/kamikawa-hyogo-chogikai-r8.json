@@ -1,0 +1,44 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kamikawa-hyogo-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T03:00:32.587Z",
+  "fiscalYear": "R8",
+  "body": "神河町議会",
+  "seats": 12,
+  "asOf": "2026-03-24",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "神河町議会 議員名簿（令和8年5月1日からの任期の版）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "かみかわ議会だより 第88号（令和8年4月8日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "神河町議会基本条例",
+        "url": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000026.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "第23号議案",
+    "billName": "令和8年度一般会計予算",
+    "sessionLabel": "第128回定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "可決",
+    "locator": {
+      "file": "0000003901.html"
+    }
+  },
+  "rosterTitle": "第128回定例会 第5日目（令和8年3月24日開催）",
+  "resultTitle": "第128回定例会 第5日目（令和8年3月24日開催）"
+}

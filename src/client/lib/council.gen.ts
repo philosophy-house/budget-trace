@@ -55638,6 +55638,554 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "283657": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "多可町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-26",
+      "asOfLabel": "2026年3月26日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 14,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第3号",
+        "billName": "令和８年度兵庫県多可郡多可町一般会計予算",
+        "sessionLabel": "第139回多可町議会定例会",
+        "decidedDate": "2026-03-26",
+        "decidedDateLabel": "令和8年3月26日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 多可町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "多可町議会 議員紹介（令和8年12月31日に確認）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "たか議会だより 第82号（令和8年3月定例会の号）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "多可町議会基本条例",
+            "source": {
+              "title": "多可町議会基本条例",
+              "localUrl": "/sources/taka-chogikai-r8/H424901010023_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/taka/d1w_reiki/H424901010023/H424901010023_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/taka/d1w_reiki/H424901010023/H424901010023_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "第139回多可町議会定例会 賛否の公表",
+        "localUrl": "/sources/taka-chogikai-r8/41936_ext_01_0.pdf",
+        "originUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+        "archiveUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 12,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "門脇敎蔵",
+                "stance": "賛成"
+              },
+              {
+                "name": "辻誠一",
+                "stance": "反対"
+              },
+              {
+                "name": "藤本一昭",
+                "stance": "賛成"
+              },
+              {
+                "name": "棚倉修規",
+                "stance": "賛成"
+              },
+              {
+                "name": "足立晃一",
+                "stance": "賛成"
+              },
+              {
+                "name": "大山由郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "杉本真",
+                "stance": "賛成"
+              },
+              {
+                "name": "時永尚樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "山本和樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "こたになおみ",
+                "stance": "賛成"
+              },
+              {
+                "name": "日原茂樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "足立吉継",
+                "stance": "賛成"
+              },
+              {
+                "name": "笹倉政芳",
+                "stance": "賛成"
+              },
+              {
+                "name": "廣畑幸子",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "第139回多可町議会定例会 賛否の公表",
+          "localUrl": "/sources/taka-chogikai-r8/41936_ext_01_0.pdf",
+          "originUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+          "archiveUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf"
+        }
+      }
+    }
+  ],
+  "283827": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "播磨町議会",
+      "seats": 13,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [
+        {
+          "name": "チーム新星",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "政風会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "播磨町民の会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "無所属（浅原俊也）",
+          "seats": 1,
+          "isIndependent": true
+        },
+        {
+          "name": "無所属（竹内基就）",
+          "seats": 1,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第21号",
+        "billName": "令和８年度播磨町一般会計予算",
+        "sessionLabel": "令和８年３月播磨町議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 播磨町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "政務活動費収支報告書一覧（令和７年４月～令和８年３月分）",
+        "localUrl": "/sources/harima-chogikai-r8/itirannhyou07.pdf",
+        "originUrl": "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf",
+        "archiveUrl": "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf"
+      },
+      "result": {
+        "title": "令和8年3月播磨町議会定例会 議案の審議結果",
+        "localUrl": "/sources/harima-chogikai-r8/giketu080319.pdf",
+        "originUrl": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf",
+        "archiveUrl": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "284467": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "神河町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第23号議案",
+        "billName": "令和8年度一般会計予算",
+        "sessionLabel": "第128回定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 神河町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "神河町議会 議員名簿（令和8年5月1日からの任期の版）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "かみかわ議会だより 第88号（令和8年4月8日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "神河町議会基本条例",
+            "source": {
+              "title": "神河町議会基本条例",
+              "localUrl": "/sources/kamikawa-hyogo-chogikai-r8/r391RG00000026.html",
+              "originUrl": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000026.html",
+              "archiveUrl": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000026.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "第128回定例会 第5日目（令和8年3月24日開催）",
+        "localUrl": "/sources/kamikawa-hyogo-chogikai-r8/0000003901.html",
+        "originUrl": "https://www.town.kamikawa.hyogo.jp/0000003901.html",
+        "archiveUrl": "https://www.town.kamikawa.hyogo.jp/0000003901.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "284645": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "太子町議会",
+      "seats": 14,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 14,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第23号",
+        "billName": "令和8年度兵庫県太子町一般会計予算",
+        "sessionLabel": "令和８年第２回太子町議会定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 太子町（兵庫県）議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "太子町議会 議員名簿（令和8年5月13日更新）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "太子町議会だより 第218号（令和8年4月27日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "和のまちをつくる太子町議会基本条例",
+            "source": {
+              "title": "和のまちをつくる太子町議会基本条例",
+              "localUrl": "/sources/taishi-chogikai-r8/H507901010003_j.html",
+              "originUrl": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html",
+              "archiveUrl": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧",
+        "localUrl": "/sources/taishi-chogikai-r8/8-3-2_3474010_marked.pdf",
+        "originUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
+        "archiveUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 12,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "吉田智子",
+                "stance": "賛成"
+              },
+              {
+                "name": "山本順久",
+                "stance": "賛成"
+              },
+              {
+                "name": "玉田晶久",
+                "stance": "反対"
+              },
+              {
+                "name": "桑名幸夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "松浦崇志",
+                "stance": "賛成"
+              },
+              {
+                "name": "出原賢治",
+                "stance": "賛成"
+              },
+              {
+                "name": "森田哲夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "玉田正典",
+                "stance": "賛成"
+              },
+              {
+                "name": "中薮清志",
+                "stance": "賛成"
+              },
+              {
+                "name": "藤澤元之介",
+                "stance": "賛成"
+              },
+              {
+                "name": "清原良典",
+                "stance": "賛成"
+              },
+              {
+                "name": "中島貞次",
+                "stance": "賛成"
+              },
+              {
+                "name": "堀卓史",
+                "stance": "賛成"
+              },
+              {
+                "name": "首藤佳隆",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧",
+          "localUrl": "/sources/taishi-chogikai-r8/8-3-2_3474010_marked.pdf",
+          "originUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
+          "archiveUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf"
+        }
+      }
+    }
+  ],
+  "284815": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "上郡町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-23",
+      "asOfLabel": "2026年3月23日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 10,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第２０号",
+        "billName": "令和８年度上郡町一般会計予算の件",
+        "sessionLabel": "令和８年第１回議会（第522回、定例会）",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 上郡町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "上郡町議会 第20期議会議員一覧（令和8年7月22日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "上郡町議会だより 第137号（令和8年5月8日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "上郡町議会基本条例",
+            "source": {
+              "title": "上郡町議会基本条例",
+              "localUrl": "/sources/kamigori-chogikai-r8/k346RG00000568.html",
+              "originUrl": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html",
+              "archiveUrl": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第１回議会（第522回、定例会）審議の結果",
+        "localUrl": "/sources/kamigori-chogikai-r8/522-6.pdf",
+        "originUrl": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf",
+        "archiveUrl": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 9,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 9,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "柳川貴洋",
+                "stance": "賛成"
+              },
+              {
+                "name": "井上としひろ",
+                "stance": "賛成"
+              },
+              {
+                "name": "米田浩樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "佐野廣一",
+                "stance": "賛成"
+              },
+              {
+                "name": "澤田正治",
+                "stance": "賛成"
+              },
+              {
+                "name": "木村公男",
+                "stance": "賛成"
+              },
+              {
+                "name": "立花照弘",
+                "stance": "賛成"
+              },
+              {
+                "name": "田渕千洋",
+                "stance": "賛成"
+              },
+              {
+                "name": "井口まさのり",
+                "stance": "賛成"
+              },
+              {
+                "name": "河井正人",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和８年第１回議会（第522回、定例会）審議の結果",
+          "localUrl": "/sources/kamigori-chogikai-r8/522-6.pdf",
+          "originUrl": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf",
+          "archiveUrl": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf"
+        }
+      }
+    }
+  ],
   "290009": [
     {
       "fy": "R8",

@@ -1,0 +1,26 @@
+{
+  "sourceId": "kamikawa-hyogo-chogikai-r8",
+  "files": [
+    {
+      "filename": "0000003901.html",
+      "sha256": "f82c48692671a53a8825ab39c7388954456082c41a6df09afcfa224a0d8402d2",
+      "bytes": 26077,
+      "fetchedAt": "2026-12-31T02:59:41.110Z",
+      "fetchedFrom": "https://www.town.kamikawa.hyogo.jp/0000003901.html"
+    },
+    {
+      "filename": "r391RG00000026.html",
+      "sha256": "08fc0c217fa716d601c89b239305e49fa65720e380d359363956c54b6a4122b5",
+      "bytes": 65680,
+      "fetchedAt": "2026-12-31T02:59:42.172Z",
+      "fetchedFrom": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000026.html"
+    },
+    {
+      "filename": "r391RG00000012.html",
+      "sha256": "b0435e543aa0a2965bd59c850593f2930d26d64512b7235a00681464bdd99b1e",
+      "bytes": 8426,
+      "fetchedAt": "2026-12-31T02:59:42.863Z",
+      "fetchedFrom": "https://www.town.kamikawa.hyogo.jp/html/reiki/reiki_honbun/r391RG00000012.html"
+    }
+  ]
+}
