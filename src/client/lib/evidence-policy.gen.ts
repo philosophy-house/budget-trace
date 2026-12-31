@@ -70050,5 +70050,65 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
     "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
     "target": "page"
+  },
+  "/sources/misato-saitama-chogikai-r8/r8.3kekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-misato.lg.jp/0000001225.html",
+    "license": "美里町ホームページは利用目的を問わず、自由に閲覧していただくことが可能ですが、著作権法上認められた「私的使用」や「引用」の範囲を越えて、無断で複製・転用などをすることは出来ません。ただし、美里町ホームページ内の各ページ等に利用規約など、特段の定めがある場合は、その取扱いが優先されます。",
+    "target": "page"
+  },
+  "/sources/misato-saitama-chogikai-r8/No153_P08-09.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-misato.lg.jp/0000001225.html",
+    "license": "美里町ホームページは利用目的を問わず、自由に閲覧していただくことが可能ですが、著作権法上認められた「私的使用」や「引用」の範囲を越えて、無断で複製・転用などをすることは出来ません。ただし、美里町ホームページ内の各ページ等に利用規約など、特段の定めがある場合は、その取扱いが優先されます。",
+    "target": "page"
+  },
+  "/sources/misato-saitama-chogikai-r8/0000000407.html": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-misato.lg.jp/0000001225.html",
+    "license": "美里町ホームページは利用目的を問わず、自由に閲覧していただくことが可能ですが、著作権法上認められた「私的使用」や「引用」の範囲を越えて、無断で複製・転用などをすることは出来ません。ただし、美里町ホームページ内の各ページ等に利用規約など、特段の定めがある場合は、その取扱いが優先されます。",
+    "target": "page"
+  },
+  "/sources/misato-saitama-chogikai-r8/bunya_0020000.html": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-misato.lg.jp/0000001225.html",
+    "license": "美里町ホームページは利用目的を問わず、自由に閲覧していただくことが可能ですが、著作権法上認められた「私的使用」や「引用」の範囲を越えて、無断で複製・転用などをすることは出来ません。ただし、美里町ホームページ内の各ページ等に利用規約など、特段の定めがある場合は、その取扱いが優先されます。",
+    "target": "page"
+  },
+  "/sources/misato-saitama-chogikai-r8/H425901010001_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-misato.lg.jp/0000001225.html",
+    "license": "美里町ホームページは利用目的を問わず、自由に閲覧していただくことが可能ですが、著作権法上認められた「私的使用」や「引用」の範囲を越えて、無断で複製・転用などをすることは出来ません。ただし、美里町ホームページ内の各ページ等に利用規約など、特段の定めがある場合は、その取扱いが優先されます。",
+    "target": "page"
+  },
+  "/sources/misato-saitama-chogikai-r8/H414901010016_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-misato.lg.jp/0000001225.html",
+    "license": "美里町ホームページは利用目的を問わず、自由に閲覧していただくことが可能ですが、著作権法上認められた「私的使用」や「引用」の範囲を越えて、無断で複製・転用などをすることは出来ません。ただし、美里町ホームページ内の各ページ等に利用規約など、特段の定めがある場合は、その取扱いが優先されます。",
+    "target": "page"
+  },
+  "/sources/misato-saitama-chogikai-r8/seisakuteigen(r7.12.19).pdf": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-misato.lg.jp/0000001225.html",
+    "license": "美里町ホームページは利用目的を問わず、自由に閲覧していただくことが可能ですが、著作権法上認められた「私的使用」や「引用」の範囲を越えて、無断で複製・転用などをすることは出来ません。ただし、美里町ホームページ内の各ページ等に利用規約など、特段の定めがある場合は、その取扱いが優先されます。",
+    "target": "page"
+  },
+  "/sources/higashichichibu-songikai-r8/6060.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.higashichichibu.saitama.jp/soshiki/10/higashichichibumuragikaiteireikai3.html",
+    "license": "東秩父村のホームページに掲載している個々の情報（文章、画像、イラストなど）に関する諸権利は、原則として東秩父村に帰属します。本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。また、本ホームページの内容の全部または一部について、無断で改変することもできません。",
+    "target": "page"
+  },
+  "/sources/higashichichibu-songikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.vill.higashichichibu.saitama.jp/soshiki/10/higashichichibumuragikaiteireikai3.html",
+    "license": "東秩父村のホームページに掲載している個々の情報（文章、画像、イラストなど）に関する諸権利は、原則として東秩父村に帰属します。本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。また、本ホームページの内容の全部または一部について、無断で改変することもできません。",
+    "target": "page"
+  },
+  "/sources/higashichichibu-songikai-r8/e368RG00000009.html": {
+    "mode": "origin",
+    "href": "https://www.vill.higashichichibu.saitama.jp/soshiki/10/higashichichibumuragikaiteireikai3.html",
+    "license": "東秩父村のホームページに掲載している個々の情報（文章、画像、イラストなど）に関する諸権利は、原則として東秩父村に帰属します。本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。また、本ホームページの内容の全部または一部について、無断で改変することもできません。",
+    "target": "page"
   }
 };

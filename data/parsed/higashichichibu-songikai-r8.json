@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "higashichichibu-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:55:52.675Z",
+  "fiscalYear": "R8",
+  "body": "東秩父村議会",
+  "seats": 8,
+  "asOf": "2026-03-09",
+  "teisu": 8,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "東秩父村議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "東秩父村議会だより タブレット版（No.148 まで）・村議会だより東ちちぶ（第25号まで）"
+      },
+      {
+        "kind": "例規集",
+        "title": "東秩父村例規集 第2類 議会、選挙の目次（令和8年9月16日現在）",
+        "url": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第１２号",
+    "billName": "令和８年度東秩父村一般会計予算",
+    "sessionLabel": "令和８年第２回 東秩父村議会定例会",
+    "decidedDate": "2026-03-09",
+    "decidedDateLabel": "令和8年3月9日",
+    "result": "原案可決",
+    "locator": {
+      "file": "6060.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "議決事項一覧表（令和8年第2回定例会）",
+  "resultTitle": "議決事項一覧表（令和8年第2回定例会）"
+}
