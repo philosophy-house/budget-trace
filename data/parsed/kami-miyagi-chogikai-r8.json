@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kami-miyagi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:54:03.497Z",
+  "fiscalYear": "R8",
+  "body": "加美町議会",
+  "seats": 15,
+  "asOf": "2026-03-05",
+  "teisu": 15,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "加美町議会 議員名簿（任期：令和7年4月～令和11年3月）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "かみまち議会だより 第93号（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "加美町議会基本条例",
+        "url": "https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000909.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２３号",
+    "billName": "令和８年度加美町一般会計予算",
+    "sessionLabel": "令和８年加美町議会 第１回定例会",
+    "decidedDate": "2026-03-05",
+    "decidedDateLabel": "令和8年3月5日",
+    "result": "原案可決",
+    "locator": {
+      "file": "r8-1t-hyouketu.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会 議案等議決結果一覧表",
+  "resultTitle": "令和8年第1回定例会 議案等議決結果一覧表"
+}
