@@ -93338,6 +93338,171 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.town.fukushima-futaba.lg.jp/12672.htm", "title": "令和8年第1回議会定例会【3月】審議結果（2026年3月18日更新）", "billNo": "議案第28号", "billName": "令和８年度双葉町一般会計予算", "sessionLabel": "令和８年第1回議会定例会", "decidedDate": "2026-03-18", "result": "原案可決"},
     },
   },
+  {
+    // 塙町議会（福島県東白川郡・団体コード 074837 ＝ 総務省 R6.json から実引き）。会派の記載が見つからない議会（not-found）で、議員ごとの賛否がある（賛成12・議長1）。
+    //   議決と賛否は会議結果の表の1つにそろう。結果は語ではなく「原案可決 承認 同意 採択」の列に「1」と印字する ⇒ resultBlock にその列見出しを写した。予算の行の「1」が「否決 不承認…」「修正可決」の列ではなく「原案可決…」の列にあることは画像で確認。
+    //   議案番号は件名の下の行に「議案／第15号」と分かれて組まれる ⇒ farOk。会議結果のp.2（教育委員の任命・陳情）は件名だけで、氏名は無い。
+    //   定数13（条例）・13人（賛否の表）。リンクの条項はサイトに無い（予算の行 hanawa-yosan-setsumei と同じ）。確認日 2026-12-31
+    id: "hanawa-chogikai-r8",
+    title: "令和8年度 塙町議会の構成（会派の記載なし・議員ごとの賛否）と当初予算の議決",
+    publisher: "塙町議会",
+    url: null,
+    urls: [
+      "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf",
+      "https://www.town.hanawa.fukushima.jp/page/page002501.html",
+      "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110001241.htm",
+      "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110000010.htm",
+    ],
+    landingPage: "https://www.town.hanawa.fukushima.jp/page/page002501.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "塙町議会（定数13・団体コード074837）",
+    license: "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "塙町議会",
+      teisu: 13,
+      teisuText: "第91条第1項の規定により13人とする",
+      teisuUrl: "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110000010.htm",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "塙町議会 議員の紹介", "outsideRaw": "議員の住所があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は所属政党）"}, {"kind": "議会だより", "title": "塙町議会だより No.174", "outsideRaw": "議場にいる人が写った写真（p.5）があるので raw に入れない。2026-12-31 に全13ページの文字を検索して「会派」0回（No.175 も0回）"}, {"kind": "議会基本条例", "title": "塙町議会基本条例", "url": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110001241.htm"}]},
+      votes: {"url": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf", "title": "塙町議会 会議結果（令和8年3月）p.1 賛否の状況", "basis": "member", "legend": {"○": "賛成", "●": "反対"}, "legendText": "賛否の状況（賛成○、反対●、欠席等△、その他－）", "anchor": "令和8年度塙町一般会計予算", "headerBbox": true, "maxGap": 60, "ignoreChars": "1", "symbols": "○○○○○○○○○○○○", "columns": [{"label": "堀江祐司"}, {"label": "金澤太郎"}, {"label": "菊地哲也"}, {"label": "鈴木元久"}, {"label": "吉村守広"}, {"label": "七宮広樹"}, {"label": "吉田広明"}, {"label": "青砥與藏"}, {"label": "吉田克則"}, {"label": "小林達信"}, {"label": "藤田一男"}, {"label": "下重義人"}], "blank": [{"label": "鈴木孝則", "stance": "議長", "evidence": "鈴木孝則議長", "evidenceUrl": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf"}]},
+      resolution: {"url": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf", "title": "塙町議会 会議結果（令和8年3月）", "billNo": "議案第15号", "billName": "令和8年度塙町一般会計予算", "alsoUrls": ["https://www.town.hanawa.fukushima.jp/page/page002501.html"], "sessionLabel": "令和8年第2回塙町議会定例会", "decidedDate": "2026-03-17", "decidedDateText": "R8.3.17", "result": "原案可決", "farOk": ["billNo", "decidedDate"], "resultBlock": {"heading": "原案可決承認同意採択"}},
+    },
+  },
+  {
+    // 鮫川村議会（福島県東白川郡・団体コード 074845 ＝ 総務省 R6.json から実引き）。会派の記載が見つからない議会（not-found）。議員ごとの賛否は無い（会議録は「起立全員」）。
+    //   議決は会議録 物理 p.100（印字 p.95）「起立全員です。したがって、本案は原案のとおり可決されました。」。議決日と会期名は p.88 の議事日程（第2号）。
+    //   定数10（条例）。議決の日の出席は9人・欠席なし（議席4番が空席）。原典に欠員の数は書かれていない。
+    //   例規集は d1-law。目次からは JavaScript で開く形なので、本文のフレーム（_j.html）の URL を直接登録した。ライセンス・リンクは予算の行（samegawa-tousho-yosan-jokyo）と同じ。確認日 2026-12-31
+    id: "samegawa-songikai-r8",
+    title: "令和8年度 鮫川村議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "鮫川村議会",
+    url: null,
+    urls: [
+      "https://www.vill.samegawa.fukushima.jp/data/doc/1780040951_doc_1_0.pdf",
+      "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/page000516.html",
+      "https://en3-jg.d1-law.com/samegawa/d1w_reiki/H431901010001/H431901010001_j.html",
+      "https://en3-jg.d1-law.com/samegawa/d1w_reiki/H418901010025/H418901010025_j.html",
+    ],
+    landingPage: "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/r8/page003054.html",
+    noDeepLink: true,
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "鮫川村議会（定数10・団体コード074845）",
+    license: "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    excerpts: [
+      {"url": "https://www.vill.samegawa.fukushima.jp/data/doc/1780040951_doc_1_0.pdf", "pages": [88, 100], "originalSha256": "75b87dc21290eff632656f906f83c7cd3b370159d1a58977b7de7105f9507c43", "reason": "p.112〜113 に人権擁護委員の候補者の氏名・地区・経歴、p.111 に教育長の経歴がある。残した2ページにある氏名は議長だけで、写真は無い（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "鮫川村議会",
+      teisu: 10,
+      teisuText: "鮫川村議会議員の定数は、10人とする",
+      teisuUrl: "https://en3-jg.d1-law.com/samegawa/d1w_reiki/H418901010025/H418901010025_j.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "鮫川村議会 議会の組織", "url": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/page000516.html"}, {"kind": "議会だより", "title": "さめがわ議会だより 第184号（令和8年5月発行）", "outsideRaw": "児童・生徒と村民の氏名や写真（p.1・p.12 など）があるので raw に入れない。2026-12-31 に全12ページを縦書きも読める文字認識で読んで検索し「会派」0回"}, {"kind": "議会基本条例", "title": "鮫川村議会基本条例", "url": "https://en3-jg.d1-law.com/samegawa/d1w_reiki/H431901010001/H431901010001_j.html"}]},
+      resolution: {"url": "https://www.vill.samegawa.fukushima.jp/data/doc/1780040951_doc_1_0.pdf", "title": "令和8年第1回鮫川村議会定例会 会議録（第2号）", "billNo": "議案第22号", "billName": "令和８年度鮫川村一般会計予算", "sessionLabel": "令和８年第１回鮫川村議会定例会", "decidedDate": "2026-03-17", "decidedDateText": "令和８年３月１７日（火曜日）午前１０時開議", "farOk": ["decidedDate"], "result": "原案のとおり可決", "afterWindow": 200},
+    },
+  },
+  {
+    // 石川町議会（福島県石川郡・団体コード 075019 ＝ 総務省 R6.json から実引き）。会派の記載が見つからない議会（not-found）。議員ごとの賛否は見つからない（だよりは「全会一致」）。
+    //   ⚠ 「議会の概要」（令和7年4月 /admin/files/3875848969f654289768c368495a49ea.pdf・令和8年4月 /admin/ea07030415235fe1f87396d070bbb4b0.pdf。どちらも印字 p.3）に「※会派はなし」とある。
+    //     パーサは「なし」を議員1人の会派欄と区別できず、status none の原文として受けない（docs §6-42）⇒ 3種の確認による not-found で載せる。
+    //   議決は議決一覧表 p.2（議案第12号・可決）。結果は件名の前の欄。議決月日の欄は「３｜１７」と区切り線で分かれて「3月17日」と読めない ⇒ 会議録（第4号）の名簿・議事日程で補う。
+    //   定数14は議会基本条例第17条。議決の日の出席は13人・欠席なし（議席11番が空席）。id に fukushima を入れたのは予算の行（ishikawa-fukushima-yosan-setsumei）と同じ理由。
+    //   ライセンス・リンク（トップページ以外は断る）は予算の行と同じ。確認日 2026-12-31
+    id: "ishikawa-fukushima-chogikai-r8",
+    title: "令和8年度 石川町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "石川町議会",
+    url: null,
+    urls: [
+      "https://www.town.ishikawa.fukushima.jp/admin/files/h801gikai09.pdf",
+      "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html",
+      "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html",
+      "https://www.town.ishikawa.fukushima.dbsr.jp/index.php/100000?Template=document&Id=396",
+    ],
+    landingPage: "https://www.town.ishikawa.fukushima.jp/",
+    noDeepLink: true,
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "石川町議会（定数14・団体コード075019）",
+    license: "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    excerpts: [
+      {"url": "https://www.town.ishikawa.fukushima.jp/admin/files/h801gikai09.pdf", "pages": [1, 2], "originalSha256": "1ff6036b6066e01b255872229d8da64dc5808ae5c8b17042f1dd7ae4127c6b1e", "reason": "p.3 に請願者の氏名がある。残した2ページは議案の件名と結果の表だけで、氏名も写真も無い（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "石川町議会",
+      teisu: 14,
+      teisuText: "石川町議会の議員の定数は，14名とします",
+      teisuUrl: "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "石川町議会 議員名簿（議席番号順・任期 令和5年9月15日〜令和9年9月14日）", "url": "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html"}, {"kind": "議会だより", "title": "石川町議会だより No.230（令和8年5月1日発行）", "outsideRaw": "人権擁護委員の候補者の氏名（印字 p.3）と、子どもや高校生の写真があるので raw に入れない。2026-12-31 に全20ページの文字を検索して「会派」0回"}, {"kind": "議会基本条例", "title": "石川町議会基本条例", "url": "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html"}]},
+      resolution: {"url": "https://www.town.ishikawa.fukushima.jp/admin/files/h801gikai09.pdf", "title": "石川町議会議決一覧表（令和8年第1回定例会）", "billNo": "議案第１２号", "billName": "令和８年度石川町一般会計予算", "sessionLabel": "令和８年 第１回 定例会", "decidedDate": "2026-03-17", "decidedDateText": "令和８年３月１７日（火曜日）", "alsoUrls": ["https://www.town.ishikawa.fukushima.dbsr.jp/index.php/100000?Template=document&Id=396"], "farOk": ["decidedDate"], "resultSide": "before", "result": "可決"},
+    },
+  },
+  {
+    // 三春町議会（福島県田村郡・団体コード 075213 ＝ 総務省 R6.json から実引き）。会派の記載が見つからない議会（not-found）。議員ごとの賛否は無い（会議録は「異議なし」の採決）。
+    //   議決は提出議案（審議結果）の議案第24号・原案可決。この表に議決日は無い ⇒ 会議録 p.58（3月12日の会議の議事日程）・p.59（議案第24号）・p.68（採決）で補う。会議録の採決の言葉は「委員長報告のとおり可決されました」。
+    //   政務活動費の条例（令和7年条例第8号）の交付先は議員で、会派の語は無い。
+    //   定数16（議決時）。令和8年9月17日の条例で次の一般選挙から14になる。議決の日の出席は16人。ライセンス・リンクは予算の行（miharu-yosansho）と同じ。確認日 2026-12-31
+    id: "miharu-chogikai-r8",
+    title: "令和8年度 三春町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "三春町議会",
+    url: null,
+    urls: [
+      "https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E6%8F%90%E5%87%BA%E8%AD%B0%E6%A1%88%EF%BC%88%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%EF%BC%89_3.pdf",
+      "https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A3%E6%9C%88%E4%BC%9A%E8%AD%B0.pdf",
+      "https://www.town.miharu.fukushima.jp/site/gikai/giinmeibo_r5-9.html",
+      "https://www1.g-reiki.net/town.miharu.fukushima/reiki_honbun/c573RG00000090.html",
+    ],
+    landingPage: "https://www.town.miharu.fukushima.jp/soshiki/13/r8_3teireikai.html",
+    noDeepLink: true,
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "三春町議会（定数16・団体コード075213）",
+    license: "三春町ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として三春町に帰属します。また、一部の画像等の著作権は、三春町以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    excerpts: [
+      {"url": "https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A3%E6%9C%88%E4%BC%9A%E8%AD%B0.pdf", "pages": [58, 59, 68], "originalSha256": "c1ffcc220ca67bd613bae6b596810b9f197e443e56b9a11d40f23f8414326c23", "reason": "p.6 に固定資産評価審査委員の経歴がある。残した3ページにある氏名は、議員と、職名つきの町の役職者・職員だけで、写真は無い（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "三春町議会",
+      teisu: 16,
+      teisuText: "議員定数は16名です",
+      teisuUrl: "https://www.town.miharu.fukushima.jp/site/gikai/giinmeibo_r5-9.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "三春町議会 議員名簿（2025年3月24日更新）", "url": "https://www.town.miharu.fukushima.jp/site/gikai/giinmeibo_r5-9.html"}, {"kind": "議会だより", "title": "みはる議会だより No.184（2026年5月1日発行）", "outsideRaw": "町民の氏名と写真（p.2〜4・p.16 など）があるので raw に入れない。2026-12-31 に全16ページを縦書きも読める文字認識で読んで検索し「会派」0回"}, {"kind": "議会基本条例", "title": "三春町議会基本条例", "url": "https://www1.g-reiki.net/town.miharu.fukushima/reiki_honbun/c573RG00000090.html"}]},
+      resolution: {"url": "https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E6%8F%90%E5%87%BA%E8%AD%B0%E6%A1%88%EF%BC%88%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%EF%BC%89_3.pdf", "title": "令和8年三春町議会定例会3月会議 提出議案（審議結果）", "billNo": "議案第２４号", "billName": "令和８年度三春町一般会計予算", "sessionLabel": "令和８年三春町議会定例会３月会議", "decidedDate": "2026-03-12", "decidedDateText": "令和８年３月１２日（木曜日）", "alsoUrls": ["https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A3%E6%9C%88%E4%BC%9A%E8%AD%B0.pdf"], "farOk": ["decidedDate"], "result": "原案可決"},
+    },
+  },
+  {
+    // 浪江町議会（福島県双葉郡・団体コード 075477 ＝ 総務省 R6.json から実引き）。会派の記載が見つからない議会（not-found）。
+    //   ⚠ 議員ごとの賛否は議会だより No.191 p.5「令和8年3月定例会の採決状況」にある（議案第43号は賛成11・議長「−」）が、この頁の字は輪郭に変えてあって文字として取り出せず、照合できないので載せていない。
+    //   議決は議決結果の PDF（議案第43号・R8.3.18・原案可決）。会期名は結果のページ。定数12は「議員構成について」（2026年1月5日更新）。
+    //   ライセンス・リンクは予算の行（namie-yosan-shiryou）と同じ。確認日 2026-12-31
+    id: "namie-chogikai-r8",
+    title: "令和8年度 浪江町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "浪江町議会",
+    url: null,
+    urls: [
+      "https://www.town.namie.fukushima.jp/site/gikai/42962.html",
+      "https://www.town.namie.fukushima.jp/uploaded/attachment/24608.pdf",
+      "https://www.town.namie.fukushima.jp/site/gikai/giinkousei.html",
+      "https://www1.g-reiki.net/town.namie.fukushima/reiki_honbun/c586RG00000030.html",
+    ],
+    landingPage: "https://www.town.namie.fukushima.jp/site/gikai/42962.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "浪江町議会（定数12・団体コード075477）",
+    license: "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "浪江町議会",
+      teisu: 12,
+      teisuText: "12人（令和4年12月14日条例改正）",
+      teisuUrl: "https://www.town.namie.fukushima.jp/site/gikai/giinkousei.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "浪江町議会 議員名簿（2025年12月9日更新）", "outsideRaw": "議員の住所と電話番号があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回。議員の党派ごとの人数の表（議員構成について）にも会派の欄は無い"}, {"kind": "議会だより", "title": "なみえ議会だより No.191（2026年5月1日発行）", "outsideRaw": "住民の氏名と写真（p.18）があるので raw に入れない。2026-12-31 に全18ページを縦書きも読める文字認識で読んで検索し「会派」0回"}, {"kind": "議会基本条例", "title": "浪江町議会基本条例", "url": "https://www1.g-reiki.net/town.namie.fukushima/reiki_honbun/c586RG00000030.html"}]},
+      resolution: {"url": "https://www.town.namie.fukushima.jp/uploaded/attachment/24608.pdf", "title": "浪江町議会 令和8年3月定例会 議決結果", "billNo": "議案第43号", "billName": "令和8年度浪江町一般会計予算", "sessionLabel": "令和8年3月定例会", "decidedDate": "2026-03-18", "result": "原案可決", "alsoUrls": ["https://www.town.namie.fukushima.jp/site/gikai/42962.html"]},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

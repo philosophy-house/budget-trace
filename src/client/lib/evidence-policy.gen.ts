@@ -70998,5 +70998,155 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.saitama-miyoshi.lg.jp/",
     "license": "「三芳町ホームページ」のコンテンツの著作権は、三芳町または情報提供者に帰属しています。「三芳町ホームページ」の記事や写真等のコンテンツまたはデータ等については、著作権法上認められた私的利用の範囲を除き、無断転載、無断コピー等をすることはできません。",
     "target": "page"
+  },
+  "/sources/futaba-chogikai-r8/12672.htm": {
+    "mode": "origin",
+    "href": "https://www.town.fukushima-futaba.lg.jp/12672.htm",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/futaba-chogikai-r8/155.p5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukushima-futaba.lg.jp/secure/5274/155.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/futaba-chogikai-r8/2643.htm": {
+    "mode": "origin",
+    "href": "https://www.town.fukushima-futaba.lg.jp/2643.htm",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/futaba-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/futaba/reiki_taikei/r_taikei_02.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/futaba-chogikai-r8/c585RG00000014.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/futaba/reiki_honbun/c585RG00000014.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/hanawa-chogikai-r8/1773730197_doc_35_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/hanawa-chogikai-r8/page002501.html": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/page/page002501.html",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hanawa-chogikai-r8/content110001241.htm": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110001241.htm",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hanawa-chogikai-r8/content110000010.htm": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110000010.htm",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/samegawa-songikai-r8/1780040951_doc_1_0.p88,100.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/r8/page003054.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-songikai-r8/page000516.html": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/r8/page003054.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-songikai-r8/H431901010001_j.html": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/r8/page003054.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-songikai-r8/H418901010025_j.html": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/r8/page003054.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-chogikai-r8/h801gikai09.p1-2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-chogikai-r8/meibo.html": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-chogikai-r8/a000RG00000919.html": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-chogikai-r8/100000": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/miharu-chogikai-r8/提出議案（審議結果）_3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miharu.fukushima.jp/soshiki/13/r8_3teireikai.html",
+    "license": "三春町ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として三春町に帰属します。また、一部の画像等の著作権は、三春町以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/miharu-chogikai-r8/令和8年定例会3月会議.p58-59,68.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miharu.fukushima.jp/soshiki/13/r8_3teireikai.html",
+    "license": "三春町ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として三春町に帰属します。また、一部の画像等の著作権は、三春町以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/miharu-chogikai-r8/giinmeibo_r5-9.html": {
+    "mode": "origin",
+    "href": "https://www.town.miharu.fukushima.jp/soshiki/13/r8_3teireikai.html",
+    "license": "三春町ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として三春町に帰属します。また、一部の画像等の著作権は、三春町以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/miharu-chogikai-r8/c573RG00000090.html": {
+    "mode": "origin",
+    "href": "https://www.town.miharu.fukushima.jp/soshiki/13/r8_3teireikai.html",
+    "license": "三春町ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として三春町に帰属します。また、一部の画像等の著作権は、三春町以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/namie-chogikai-r8/42962.html": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/site/gikai/42962.html",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "page"
+  },
+  "/sources/namie-chogikai-r8/24608.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/uploaded/attachment/24608.pdf",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/namie-chogikai-r8/giinkousei.html": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/site/gikai/giinkousei.html",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "page"
+  },
+  "/sources/namie-chogikai-r8/c586RG00000030.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.namie.fukushima/reiki_honbun/c586RG00000030.html",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "page"
   }
 };

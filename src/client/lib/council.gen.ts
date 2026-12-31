@@ -97527,5 +97527,522 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         }
       }
     }
+  ],
+  "075469": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "双葉町議会",
+      "seats": 8,
+      "teisu": 8,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 8,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第28号",
+        "billName": "令和８年度双葉町一般会計予算",
+        "sessionLabel": "令和８年第1回議会定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 双葉町議会の構成（会派の記載なし・議員ごとの賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "双葉町議会 議員名簿（2025年3月19日更新）",
+            "source": {
+              "title": "双葉町議会 議員名簿（2025年3月19日更新）",
+              "localUrl": "/sources/futaba-chogikai-r8/2643.htm",
+              "originUrl": "https://www.town.fukushima-futaba.lg.jp/2643.htm",
+              "archiveUrl": "https://www.town.fukushima-futaba.lg.jp/2643.htm"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "議会だよりふたば 第155号（令和8年6月発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "双葉町例規集 議会の編の目次",
+            "source": {
+              "title": "双葉町例規集 議会の編の目次",
+              "localUrl": "/sources/futaba-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/futaba/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/futaba/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回議会定例会【3月】審議結果（2026年3月18日更新）",
+        "localUrl": "/sources/futaba-chogikai-r8/12672.htm",
+        "originUrl": "https://www.town.fukushima-futaba.lg.jp/12672.htm",
+        "archiveUrl": "https://www.town.fukushima-futaba.lg.jp/12672.htm"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 6,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 6,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "渡部昭洋",
+                "stance": "賛成"
+              },
+              {
+                "name": "山根辰洋",
+                "stance": "賛成"
+              },
+              {
+                "name": "小川貴永",
+                "stance": "賛成"
+              },
+              {
+                "name": "伊藤哲雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "作本信一",
+                "stance": "賛成"
+              },
+              {
+                "name": "菅野博紀",
+                "stance": "賛成"
+              },
+              {
+                "name": "高萩文孝",
+                "stance": "反対"
+              },
+              {
+                "name": "岩本久人",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "議会だよりふたば 第155号（令和8年6月発行）p.5 3月定例会の採決状況",
+          "localUrl": "/sources/futaba-chogikai-r8/155.p5.pdf",
+          "originUrl": "https://www.town.fukushima-futaba.lg.jp/secure/5274/155.pdf",
+          "archiveUrl": "https://www.town.fukushima-futaba.lg.jp/secure/5274/155.pdf"
+        }
+      }
+    }
+  ],
+  "074837": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "塙町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-17",
+      "asOfLabel": "2026年3月17日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 13,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第15号",
+        "billName": "令和8年度塙町一般会計予算",
+        "sessionLabel": "令和8年第2回塙町議会定例会",
+        "decidedDate": "2026-03-17",
+        "decidedDateLabel": "令和8年3月17日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 塙町議会の構成（会派の記載なし・議員ごとの賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "塙町議会 議員の紹介",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "塙町議会だより No.174",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "塙町議会基本条例",
+            "source": {
+              "title": "塙町議会基本条例",
+              "localUrl": "/sources/hanawa-chogikai-r8/content110001241.htm",
+              "originUrl": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110001241.htm",
+              "archiveUrl": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110001241.htm"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "塙町議会 会議結果（令和8年3月）",
+        "localUrl": "/sources/hanawa-chogikai-r8/1773730197_doc_35_0.pdf",
+        "originUrl": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf",
+        "archiveUrl": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 12,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "堀江祐司",
+                "stance": "賛成"
+              },
+              {
+                "name": "金澤太郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "菊地哲也",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木元久",
+                "stance": "賛成"
+              },
+              {
+                "name": "吉村守広",
+                "stance": "賛成"
+              },
+              {
+                "name": "七宮広樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "吉田広明",
+                "stance": "賛成"
+              },
+              {
+                "name": "青砥與藏",
+                "stance": "賛成"
+              },
+              {
+                "name": "吉田克則",
+                "stance": "賛成"
+              },
+              {
+                "name": "小林達信",
+                "stance": "賛成"
+              },
+              {
+                "name": "藤田一男",
+                "stance": "賛成"
+              },
+              {
+                "name": "下重義人",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木孝則",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "塙町議会 会議結果（令和8年3月）p.1 賛否の状況",
+          "localUrl": "/sources/hanawa-chogikai-r8/1773730197_doc_35_0.pdf",
+          "originUrl": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf",
+          "archiveUrl": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf"
+        }
+      }
+    }
+  ],
+  "074845": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "鮫川村議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-17",
+      "asOfLabel": "2026年3月17日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第22号",
+        "billName": "令和８年度鮫川村一般会計予算",
+        "sessionLabel": "令和８年第１回鮫川村議会定例会",
+        "decidedDate": "2026-03-17",
+        "decidedDateLabel": "令和8年3月17日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 鮫川村議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "鮫川村議会 議会の組織",
+            "source": {
+              "title": "鮫川村議会 議会の組織",
+              "localUrl": "/sources/samegawa-songikai-r8/page000516.html",
+              "originUrl": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/page000516.html",
+              "archiveUrl": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/page000516.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "さめがわ議会だより 第184号（令和8年5月発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "鮫川村議会基本条例",
+            "source": {
+              "title": "鮫川村議会基本条例",
+              "localUrl": "/sources/samegawa-songikai-r8/H431901010001_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/samegawa/d1w_reiki/H431901010001/H431901010001_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/samegawa/d1w_reiki/H431901010001/H431901010001_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回鮫川村議会定例会 会議録（第2号）",
+        "localUrl": "/sources/samegawa-songikai-r8/1780040951_doc_1_0.p88,100.pdf",
+        "originUrl": "https://www.vill.samegawa.fukushima.jp/data/doc/1780040951_doc_1_0.pdf",
+        "archiveUrl": "https://www.vill.samegawa.fukushima.jp/data/doc/1780040951_doc_1_0.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "075019": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "石川町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-17",
+      "asOfLabel": "2026年3月17日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第１２号",
+        "billName": "令和８年度石川町一般会計予算",
+        "sessionLabel": "令和８年 第１回 定例会",
+        "decidedDate": "2026-03-17",
+        "decidedDateLabel": "令和8年3月17日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 石川町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "石川町議会 議員名簿（議席番号順・任期 令和5年9月15日〜令和9年9月14日）",
+            "source": {
+              "title": "石川町議会 議員名簿（議席番号順・任期 令和5年9月15日〜令和9年9月14日）",
+              "localUrl": "/sources/ishikawa-fukushima-chogikai-r8/meibo.html",
+              "originUrl": "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html",
+              "archiveUrl": "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "石川町議会だより No.230（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "石川町議会基本条例",
+            "source": {
+              "title": "石川町議会基本条例",
+              "localUrl": "/sources/ishikawa-fukushima-chogikai-r8/a000RG00000919.html",
+              "originUrl": "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html",
+              "archiveUrl": "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "石川町議会議決一覧表（令和8年第1回定例会）",
+        "localUrl": "/sources/ishikawa-fukushima-chogikai-r8/h801gikai09.p1-2.pdf",
+        "originUrl": "https://www.town.ishikawa.fukushima.jp/admin/files/h801gikai09.pdf",
+        "archiveUrl": "https://www.town.ishikawa.fukushima.jp/admin/files/h801gikai09.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "075213": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "三春町議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2026-03-12",
+      "asOfLabel": "2026年3月12日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第２４号",
+        "billName": "令和８年度三春町一般会計予算",
+        "sessionLabel": "令和８年三春町議会定例会３月会議",
+        "decidedDate": "2026-03-12",
+        "decidedDateLabel": "令和8年3月12日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 三春町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "三春町議会 議員名簿（2025年3月24日更新）",
+            "source": {
+              "title": "三春町議会 議員名簿（2025年3月24日更新）",
+              "localUrl": "/sources/miharu-chogikai-r8/giinmeibo_r5-9.html",
+              "originUrl": "https://www.town.miharu.fukushima.jp/site/gikai/giinmeibo_r5-9.html",
+              "archiveUrl": "https://www.town.miharu.fukushima.jp/site/gikai/giinmeibo_r5-9.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "みはる議会だより No.184（2026年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "三春町議会基本条例",
+            "source": {
+              "title": "三春町議会基本条例",
+              "localUrl": "/sources/miharu-chogikai-r8/c573RG00000090.html",
+              "originUrl": "https://www1.g-reiki.net/town.miharu.fukushima/reiki_honbun/c573RG00000090.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.miharu.fukushima/reiki_honbun/c573RG00000090.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年三春町議会定例会3月会議 提出議案（審議結果）",
+        "localUrl": "/sources/miharu-chogikai-r8/提出議案（審議結果）_3.pdf",
+        "originUrl": "https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E6%8F%90%E5%87%BA%E8%AD%B0%E6%A1%88%EF%BC%88%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%EF%BC%89_3.pdf",
+        "archiveUrl": "https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E6%8F%90%E5%87%BA%E8%AD%B0%E6%A1%88%EF%BC%88%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%EF%BC%89_3.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "075477": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "浪江町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第43号",
+        "billName": "令和8年度浪江町一般会計予算",
+        "sessionLabel": "令和8年3月定例会",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 浪江町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "浪江町議会 議員名簿（2025年12月9日更新）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "なみえ議会だより No.191（2026年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "浪江町議会基本条例",
+            "source": {
+              "title": "浪江町議会基本条例",
+              "localUrl": "/sources/namie-chogikai-r8/c586RG00000030.html",
+              "originUrl": "https://www1.g-reiki.net/town.namie.fukushima/reiki_honbun/c586RG00000030.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.namie.fukushima/reiki_honbun/c586RG00000030.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "浪江町議会 令和8年3月定例会 議決結果",
+        "localUrl": "/sources/namie-chogikai-r8/24608.pdf",
+        "originUrl": "https://www.town.namie.fukushima.jp/uploaded/attachment/24608.pdf",
+        "archiveUrl": "https://www.town.namie.fukushima.jp/uploaded/attachment/24608.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
   ]
 };
