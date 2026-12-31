@@ -1,0 +1,26 @@
+{
+  "sourceId": "tohnosho-chogikai-r8",
+  "files": [
+    {
+      "filename": "meibo0712.pdf",
+      "sha256": "10e73e06748cfd607b751e79f8821d552830261e2856c95257fa7a1be7671267",
+      "bytes": 232446,
+      "fetchedAt": "2026-12-31T11:33:41.880Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260508/20260508091930id_/https://www.town.tohnosho.chiba.jp/material/files/group/9/meibo0712.pdf"
+    },
+    {
+      "filename": "kaigi0803-2.pdf",
+      "sha256": "eca68f3ef0a618cb829145783255290c8e80d91526ca1f227d7fc3ba4a2356d0",
+      "bytes": 112413,
+      "fetchedAt": "2026-12-31T11:33:42.943Z",
+      "fetchedFrom": "https://www.town.tohnosho.chiba.jp/material/files/group/9/kaigi0803-2.pdf"
+    },
+    {
+      "filename": "g049RG00000018.html",
+      "sha256": "c2361e99cc4c47d4f53374e36f81331d7d80fe11bc4d2b32fbb74bd405f63b10",
+      "bytes": 9449,
+      "fetchedAt": "2026-12-31T11:33:43.365Z",
+      "fetchedFrom": "https://www1.g-reiki.net/tohnosho/reiki_honbun/g049RG00000018.html"
+    }
+  ]
+}

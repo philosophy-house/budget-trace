@@ -1,0 +1,45 @@
+{
+  "sourceId": "shibayama-chogikai-r8",
+  "files": [
+    {
+      "filename": "gikaidayori152.p4.pdf",
+      "sha256": "8b529e818b2fe32e088ee5530c7dc4eaa823c9d2ba0de1e32a6a9c4dbf14c20b",
+      "bytes": 729179,
+      "fetchedAt": "2026-12-31T11:19:37.572Z",
+      "fetchedFrom": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6544/gikaidayori152.pdf",
+      "excerpt": {
+        "pages": [
+          4
+        ],
+        "originalPages": 20,
+        "originalSha256": "181b07cb449d0dd757fd8a61e922257ad33a7492aa85e0a5e31bc1328d2c64bd",
+        "originalBytes": 6994265,
+        "reason": "住民の氏名（p.19〜20）があるページを除く。必要なのは、会派の表の p.4 だけ"
+      }
+    },
+    {
+      "filename": "gikaidayori151.p2,8.pdf",
+      "sha256": "6d68a199e4aed64856addc10fc157872d505cdf1584136337a36e585c37cc89e",
+      "bytes": 522959,
+      "fetchedAt": "2026-12-31T11:19:38.931Z",
+      "fetchedFrom": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6459/gikaidayori151.pdf",
+      "excerpt": {
+        "pages": [
+          2,
+          8
+        ],
+        "originalPages": 16,
+        "originalSha256": "99540c6128619077812c871a9a1eda2f485beac7c838ca3ac4596cd29f9d659c",
+        "originalBytes": 3482351,
+        "reason": "議員の地区名つきの名簿（p.3）、研修の講師の氏名（p.13）、住民の氏名（p.16）があるページを除く。必要なのは、会期の p.2 と賛否の表の p.8 だけ"
+      }
+    },
+    {
+      "filename": "0000002564.html",
+      "sha256": "407c51b8d0dadc4d8fd05a52a43a019f8770d7a62d914828be1b91a147d2f53d",
+      "bytes": 23814,
+      "fetchedAt": "2026-12-31T11:19:39.336Z",
+      "fetchedFrom": "https://www.town.shibayama.lg.jp/0000002564.html"
+    }
+  ]
+}

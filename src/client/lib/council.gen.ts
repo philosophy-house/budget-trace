@@ -14643,6 +14643,270 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "123421": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "神崎町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第９号",
+        "billName": "令和８年度神崎町一般会計予算",
+        "sessionLabel": "令和８年第２回神崎町議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 神崎町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "神崎町議会 議員名簿",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "こうざき議会だより 第146号（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "神崎町例規集 第2編 議会の目次",
+            "source": {
+              "title": "神崎町例規集 第2編 議会の目次",
+              "localUrl": "/sources/kozaki-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/kozaki/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/kozaki/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "神崎町議会 政務活動費",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第２回神崎町議会定例会 会議録（第３号）",
+        "localUrl": "/sources/kozaki-chogikai-r8/26.3giziroku3.pdf",
+        "originUrl": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf",
+        "archiveUrl": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "123498": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "東庄町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2025-12-01",
+      "asOfLabel": "2025年12月1日",
+      "factions": [
+        {
+          "name": "公明党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "無所属",
+          "seats": 13,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第 ３号",
+        "billName": "令和８年度東庄町一般会計予算",
+        "sessionLabel": "令和８年３月定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 東庄町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "東庄町議会 議員名簿（第18代・令和7年12月1日現在・国立国会図書館 WARP の 2026-05-08 の収集）",
+        "localUrl": "/sources/tohnosho-chogikai-r8/meibo0712.pdf",
+        "originUrl": "https://warp.ndl.go.jp/20260508/20260508091930id_/https://www.town.tohnosho.chiba.jp/material/files/group/9/meibo0712.pdf",
+        "archiveUrl": "https://warp.ndl.go.jp/20260508/20260508091930id_/https://www.town.tohnosho.chiba.jp/material/files/group/9/meibo0712.pdf"
+      },
+      "result": {
+        "title": "令和８年３月定例会上程議案等議決結果",
+        "localUrl": "/sources/tohnosho-chogikai-r8/kaigi0803-2.pdf",
+        "originUrl": "https://www.town.tohnosho.chiba.jp/material/files/group/9/kaigi0803-2.pdf",
+        "archiveUrl": "https://www.town.tohnosho.chiba.jp/material/files/group/9/kaigi0803-2.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "124095": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "芝山町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-24",
+      "asOfLabel": "2026年3月24日",
+      "factions": [
+        {
+          "name": "創芝会",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "緑の会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "眞人",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "清祥会",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "第19号",
+        "billName": "令和8年度芝山町一般会計予算",
+        "sessionLabel": "令和８年第１回定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 芝山町議会の構成（会派別議席数・賛否）と当初予算の議決",
+      "roster": {
+        "title": "芝山町議会だより No.152（令和8年8月1日発行）p.4 令和7年度分の政務活動費支出状況（会派名・所属議員）",
+        "localUrl": "/sources/shibayama-chogikai-r8/gikaidayori152.p4.pdf",
+        "originUrl": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6544/gikaidayori152.pdf",
+        "archiveUrl": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6544/gikaidayori152.pdf"
+      },
+      "result": {
+        "title": "芝山町議会だより No.151（令和8年5月1日発行）p.8 令和８年第１回定例会で審議した議案とその結果",
+        "localUrl": "/sources/shibayama-chogikai-r8/gikaidayori151.p2,8.pdf",
+        "originUrl": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6459/gikaidayori151.pdf",
+        "archiveUrl": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6459/gikaidayori151.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 11,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "創芝会",
+            "counts": {
+              "賛成": 5
+            },
+            "members": [
+              {
+                "name": "八代正義",
+                "stance": "賛成"
+              },
+              {
+                "name": "宮原研吾",
+                "stance": "賛成"
+              },
+              {
+                "name": "大木浩司",
+                "stance": "賛成"
+              },
+              {
+                "name": "岩内章",
+                "stance": "賛成"
+              },
+              {
+                "name": "坂井慶子",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "緑の会",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "吉川真悟",
+                "stance": "賛成"
+              },
+              {
+                "name": "岩澤勝則",
+                "stance": "賛成"
+              },
+              {
+                "name": "岩澤達弥",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "眞人",
+            "counts": {
+              "賛成": 2,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "佐藤良太",
+                "stance": "賛成"
+              },
+              {
+                "name": "實川嘉一",
+                "stance": "賛成"
+              },
+              {
+                "name": "伊橋寿夫",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "清祥会",
+            "counts": {
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "小嶋秀樹",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "芝山町議会だより No.151（令和8年5月1日発行）p.8 議員の賛否を公開",
+          "localUrl": "/sources/shibayama-chogikai-r8/gikaidayori151.p2,8.pdf",
+          "originUrl": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6459/gikaidayori151.pdf",
+          "archiveUrl": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6459/gikaidayori151.pdf"
+        }
+      }
+    }
+  ],
   "130001": [
     {
       "fy": "R8",
@@ -99012,6 +99276,62 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "archiveUrl": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf"
         }
       }
+    }
+  ],
+  "094072": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "那須町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第２３号",
+        "billName": "令和８年度那須町一般会計予算",
+        "sessionLabel": "令和８年第２回那須町議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 那須町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "那須町議会 議員名簿",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "なすまち議会だより 180号（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "那須町議会基本条例",
+            "source": {
+              "title": "那須町議会基本条例",
+              "localUrl": "/sources/nasu-town-chogikai-r8/e146RG00000019.html",
+              "originUrl": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000019.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000019.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第２回那須町議会定例会議決結果",
+        "localUrl": "/sources/nasu-town-chogikai-r8/6a336f4041711.pdf",
+        "originUrl": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf",
+        "archiveUrl": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
     }
   ],
   "063240": [
