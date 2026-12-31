@@ -1,0 +1,106 @@
+{
+  "docType": "council-composition",
+  "sourceId": "harima-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T03:00:33.240Z",
+  "fiscalYear": "R8",
+  "body": "播磨町議会",
+  "seats": 13,
+  "asOf": "2026-03-19",
+  "factions": [
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "大瀧金三",
+        "木村晴恵"
+      ],
+      "locator": {
+        "file": "itirannhyou07.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "チーム新星",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "大北良子",
+        "奥田俊則",
+        "神吉史久",
+        "河野照代",
+        "細田武男"
+      ],
+      "locator": {
+        "file": "itirannhyou07.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "政風会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "岡田千賀子",
+        "藤原秀策"
+      ],
+      "locator": {
+        "file": "itirannhyou07.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "播磨町民の会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "板谷良祐",
+        "宮宅良"
+      ],
+      "locator": {
+        "file": "itirannhyou07.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（浅原俊也）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "浅原俊也"
+      ],
+      "locator": {
+        "file": "itirannhyou07.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（竹内基就）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "竹内基就"
+      ],
+      "locator": {
+        "file": "itirannhyou07.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第21号",
+    "billName": "令和８年度播磨町一般会計予算",
+    "sessionLabel": "令和８年３月",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "giketu080319.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "政務活動費収支報告書一覧（令和７年４月～令和８年３月分）",
+  "resultTitle": "令和8年3月播磨町議会定例会 議案の審議結果"
+}

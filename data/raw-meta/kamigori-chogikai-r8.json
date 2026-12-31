@@ -1,0 +1,36 @@
+{
+  "sourceId": "kamigori-chogikai-r8",
+  "files": [
+    {
+      "filename": "522-6.pdf",
+      "sha256": "bdc67b3eb0cc5914c435939a5c0c3fa92cc5504665860c50557fd57323c6a8b0",
+      "bytes": 310800,
+      "fetchedAt": "2026-12-31T03:00:18.857Z",
+      "fetchedFrom": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf"
+    },
+    {
+      "filename": "GetText3_R080323A_2572.html",
+      "sha256": "d493c31039bdd070e8c424a528ba109494e48eeaf0a8cad36776f54ac7fd399d",
+      "bytes": 1200,
+      "fetchedAt": "2026-12-31T03:00:20.722Z",
+      "fetchedFrom": "http://www.kensakusystem.jp/kamigori/cgi-bin3/GetText3.exe?w7o8zwvr1rphhr5qpl/R080323A/2572/10/1//0/0",
+      "transform": [
+        "ext:.html"
+      ]
+    },
+    {
+      "filename": "k346RG00000568.html",
+      "sha256": "41285ed304313684023a1a9111795036205904912fa744924cbb890409ebd27d",
+      "bytes": 54353,
+      "fetchedAt": "2026-12-31T03:00:23.599Z",
+      "fetchedFrom": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html"
+    },
+    {
+      "filename": "k346RG00000011.html",
+      "sha256": "1289107ab29850f947e58bcf4474006f86a2df35df2a6c5f0b890e911f82607b",
+      "bytes": 9285,
+      "fetchedAt": "2026-12-31T03:00:27.163Z",
+      "fetchedFrom": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000011.html"
+    }
+  ]
+}
