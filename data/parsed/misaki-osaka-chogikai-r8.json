@@ -1,0 +1,138 @@
+{
+  "docType": "council-composition",
+  "sourceId": "misaki-osaka-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:51:29.986Z",
+  "fiscalYear": "R8",
+  "body": "岬町議会",
+  "seats": 10,
+  "asOf": "2026-03-26",
+  "teisu": 12,
+  "factions": [
+    {
+      "name": "大阪維新の会岬町議会議員団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "谷﨑整史",
+        "竹原伸晃"
+      ],
+      "locator": {
+        "file": "r07seimukatsudouhi.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "自民 岬",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "奥野学",
+        "道工晴久"
+      ],
+      "locator": {
+        "file": "r07seimukatsudouhi.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "会派に所属しない議員",
+      "seats": 6,
+      "isIndependent": true,
+      "members": [
+        "大里武智",
+        "中原晶",
+        "谷地泰平",
+        "出口実",
+        "瀧見明彦",
+        "坂原正勝"
+      ],
+      "locator": {
+        "file": "r07seimukatsudouhi.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第７号",
+    "billName": "令和８年度岬町一般会計予算",
+    "sessionLabel": "令和8年第1回 定例会",
+    "decidedDate": "2026-03-26",
+    "decidedDateLabel": "令和8年3月26日",
+    "result": "原案可決",
+    "locator": {
+      "file": "r0803kekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和７年度 政務活動費 一覧表（会派名・議員名）",
+  "resultTitle": "令和8年第1回 定例会 審議結果一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年第1回 定例会 審議結果一覧",
+    "sourceFile": "r0803kekka.pdf",
+    "columns": [
+      {
+        "label": "大里武智",
+        "faction": "会派に所属しない議員",
+        "member": "大里武智",
+        "stance": "賛成"
+      },
+      {
+        "label": "中原晶",
+        "faction": "会派に所属しない議員",
+        "member": "中原晶",
+        "stance": "反対"
+      },
+      {
+        "label": "竹原伸晃",
+        "faction": "大阪維新の会岬町議会議員団",
+        "member": "竹原伸晃",
+        "stance": "賛成"
+      },
+      {
+        "label": "奥野学",
+        "faction": "自民 岬",
+        "member": "奥野学",
+        "stance": "賛成"
+      },
+      {
+        "label": "道工晴久",
+        "faction": "自民 岬",
+        "member": "道工晴久",
+        "stance": "賛成"
+      },
+      {
+        "label": "谷地泰平",
+        "faction": "会派に所属しない議員",
+        "member": "谷地泰平",
+        "stance": "賛成"
+      },
+      {
+        "label": "谷﨑整史",
+        "faction": "大阪維新の会岬町議会議員団",
+        "member": "谷﨑整史",
+        "stance": "賛成"
+      },
+      {
+        "label": "出口実",
+        "faction": "会派に所属しない議員",
+        "member": "出口実",
+        "stance": "賛成"
+      },
+      {
+        "label": "瀧見明彦",
+        "faction": "会派に所属しない議員",
+        "member": "瀧見明彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "坂原正勝",
+        "faction": "会派に所属しない議員",
+        "member": "坂原正勝",
+        "stance": "議長"
+      }
+    ]
+  }
+}

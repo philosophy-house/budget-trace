@@ -1,0 +1,44 @@
+{
+  "docType": "council-composition",
+  "sourceId": "onagawa-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:54:03.389Z",
+  "fiscalYear": "R8",
+  "body": "女川町議会",
+  "seats": 11,
+  "asOf": "2026-03-12",
+  "teisu": 11,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "女川町議会議員・常任委員会等名簿（令和7年11月17日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "議会だより おながわ No.184（令和8年4月15日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "女川町議会基本条例",
+        "url": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H422901010031/H422901010031_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第38号",
+    "billName": "令和8年度女川町一般会計予算",
+    "sessionLabel": "令和8年第2回",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "原案可決",
+    "locator": {
+      "file": "r0802.html"
+    }
+  },
+  "rosterTitle": "令和8年第2回臨時会審議結果",
+  "resultTitle": "令和8年第2回臨時会審議結果"
+}

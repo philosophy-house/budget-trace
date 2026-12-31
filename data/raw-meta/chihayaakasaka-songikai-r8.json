@@ -1,0 +1,26 @@
+{
+  "sourceId": "chihayaakasaka-songikai-r8",
+  "files": [
+    {
+      "filename": "20250530gikai.pdf",
+      "sha256": "0da9a77a6d0bcebf416503e9d6a406987cccdc94934438bc79a1431078e88dff",
+      "bytes": 1479683,
+      "fetchedAt": "2026-12-31T02:51:14.459Z",
+      "fetchedFrom": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf"
+    },
+    {
+      "filename": "20260331gikai.pdf",
+      "sha256": "c6906f4da65e95b73df7b393ee503b0c81b0c06eb1cc41e69fa3b1a724c99dcd",
+      "bytes": 116155,
+      "fetchedAt": "2026-12-31T02:51:17.889Z",
+      "fetchedFrom": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20260331gikai.pdf"
+    },
+    {
+      "filename": "H414901010021.html",
+      "sha256": "f711c26eaf5040699b3557b251899a92fed11355c1f488cde521777f74c887f5",
+      "bytes": 136921,
+      "fetchedAt": "2026-12-31T02:51:20.238Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A85C1007F&houcd=H414901010021"
+    }
+  ]
+}

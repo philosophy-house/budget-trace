@@ -1,0 +1,26 @@
+{
+  "sourceId": "kami-miyagi-chogikai-r8",
+  "files": [
+    {
+      "filename": "r8-1t-hyouketu.pdf",
+      "sha256": "8235aa61f5284f6abd9ef43de5fe281f1564d13cb197be318a2ac775d44b8fee",
+      "bytes": 300698,
+      "fetchedAt": "2026-12-31T02:53:51.890Z",
+      "fetchedFrom": "https://www.town.kami.miyagi.jp/material/files/group/42/r8-1t-hyouketu.pdf"
+    },
+    {
+      "filename": "r004RG00000909.html",
+      "sha256": "762a9d987f98eeb5cb02b3f78ba5576ece194cbf66aab48cafa6824c80d0afec",
+      "bytes": 36381,
+      "fetchedAt": "2026-12-31T02:53:54.557Z",
+      "fetchedFrom": "https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000909.html"
+    },
+    {
+      "filename": "r004RG00000910.html",
+      "sha256": "2c5077e51c0f5b765a8c2e66fc0f1658eb8e45a1ad91e36b1ee1806bfd2c73ce",
+      "bytes": 7217,
+      "fetchedAt": "2026-12-31T02:53:55.509Z",
+      "fetchedFrom": "https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000910.html"
+    }
+  ]
+}
