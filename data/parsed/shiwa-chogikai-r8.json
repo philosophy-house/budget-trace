@@ -1,0 +1,100 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shiwa-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:45:27.483Z",
+  "fiscalYear": "R8",
+  "body": "紫波町議会",
+  "seats": 18,
+  "asOf": "2026-03-24",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "チーム紫波",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "鈴木博",
+        "佐藤光夫",
+        "浅沼有朋",
+        "北條聡",
+        "阿部美佳子",
+        "熊谷育子"
+      ],
+      "locator": {
+        "file": "R5～R9委員会等名簿1（R8.3.24).pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "新政会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "吉田和希",
+        "阿部秀一",
+        "佐々木純子",
+        "細川久"
+      ],
+      "locator": {
+        "file": "R5～R9委員会等名簿1（R8.3.24).pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "しわ共生の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "村上みさと",
+        "髙橋敬子",
+        "根水康博"
+      ],
+      "locator": {
+        "file": "R5～R9委員会等名簿1（R8.3.24).pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "日本共産党紫波町議団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "及川ひとみ",
+        "細川恵一"
+      ],
+      "locator": {
+        "file": "R5～R9委員会等名簿1（R8.3.24).pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "橋浦栄一",
+        "藤原恵子",
+        "武田平八"
+      ],
+      "locator": {
+        "file": "R5～R9委員会等名簿1（R8.3.24).pdf",
+        "page": 3
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第27号",
+    "billName": "令和８年度紫波町一般会計予算",
+    "sessionLabel": "【令和8年】3月会議",
+    "decidedDate": "2026-03-27",
+    "decidedDateLabel": "令和8年3月27日",
+    "result": "原案可決",
+    "locator": {
+      "file": "177192212528129"
+    }
+  },
+  "rosterTitle": "紫波町議会 委員会等名簿（令和8年3月24日現在）p.3 会派別",
+  "resultTitle": "【本会議】【令和8年】3月会議（議案一覧）"
+}

@@ -1,0 +1,26 @@
+{
+  "sourceId": "shizukuishi-chogikai-r8",
+  "files": [
+    {
+      "filename": "080318giketsukekka.pdf",
+      "sha256": "daef6a2bd998e7f66dc22054960ad98e4402b7377b67aabcc2971361979f1af7",
+      "bytes": 119309,
+      "fetchedAt": "2026-12-31T11:33:31.358Z",
+      "fetchedFrom": "https://www.town.shizukuishi.iwate.jp/docs/2026011400040/file_contents/080318giketsukekka.pdf"
+    },
+    {
+      "filename": "H426901010012_j.html",
+      "sha256": "d3c54d521d62c7d625311c243b7b7116045e8483a79fc11d38632fd6554b620c",
+      "bytes": 36593,
+      "fetchedAt": "2026-12-31T11:33:32.146Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/shizukuishi/d1w_reiki/H426901010012/H426901010012_j.html"
+    },
+    {
+      "filename": "H414901010029_j.html",
+      "sha256": "356a6d06de65ac972b6e84f13935eafa8f66248d7c24ce8e7029d19acbc6a305",
+      "bytes": 12456,
+      "fetchedAt": "2026-12-31T11:33:32.572Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/shizukuishi/d1w_reiki/H414901010029/H414901010029_j.html"
+    }
+  ]
+}

@@ -71017,6 +71017,90 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
     "target": "page"
   },
+  "/sources/yahaba-chogikai-r8/gikai237.p22.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/dayori/gikai237.pdf",
+    "license": "矢巾町ホームページ（https://www.town.yahaba.iwate.jp/以下『当サイト』）で公開されるテキスト、画像、イラスト、映像、音楽データ、プログラムなどすべての内容（以下、総称としてコンテンツと呼びます）に関する権利は、当方または原著作者に帰属します。これらコンテンツの私的複製などは、法律によって認められる範囲を超えての使用はできません。当方、原著作者の許諾を得ることなく複製、改変、転載、販売、出版など著作権法そのほか法律に触れる行為は禁止されております。",
+    "target": "file"
+  },
+  "/sources/yahaba-chogikai-r8/gikai236.p7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/dayori/gikai236.pdf",
+    "license": "矢巾町ホームページ（https://www.town.yahaba.iwate.jp/以下『当サイト』）で公開されるテキスト、画像、イラスト、映像、音楽データ、プログラムなどすべての内容（以下、総称としてコンテンツと呼びます）に関する権利は、当方または原著作者に帰属します。これらコンテンツの私的複製などは、法律によって認められる範囲を超えての使用はできません。当方、原著作者の許諾を得ることなく複製、改変、転載、販売、出版など著作権法そのほか法律に触れる行為は禁止されております。",
+    "target": "file"
+  },
+  "/sources/yahaba-chogikai-r8/R0803_14（議案一覧表）結果あり.p1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/R0803/R0803_14（議案一覧表）結果あり.pdf",
+    "license": "矢巾町ホームページ（https://www.town.yahaba.iwate.jp/以下『当サイト』）で公開されるテキスト、画像、イラスト、映像、音楽データ、プログラムなどすべての内容（以下、総称としてコンテンツと呼びます）に関する権利は、当方または原著作者に帰属します。これらコンテンツの私的複製などは、法律によって認められる範囲を超えての使用はできません。当方、原著作者の許諾を得ることなく複製、改変、転載、販売、出版など著作権法そのほか法律に触れる行為は禁止されております。",
+    "target": "file"
+  },
+  "/sources/yahaba-chogikai-r8/r800RG00000563.html": {
+    "mode": "origin",
+    "href": "https://www.town.yahaba.iwate.jp/contents/18reiki/reiki_honbun/r800RG00000563.html",
+    "license": "矢巾町ホームページ（https://www.town.yahaba.iwate.jp/以下『当サイト』）で公開されるテキスト、画像、イラスト、映像、音楽データ、プログラムなどすべての内容（以下、総称としてコンテンツと呼びます）に関する権利は、当方または原著作者に帰属します。これらコンテンツの私的複製などは、法律によって認められる範囲を超えての使用はできません。当方、原著作者の許諾を得ることなく複製、改変、転載、販売、出版など著作権法そのほか法律に触れる行為は禁止されております。",
+    "target": "page"
+  },
+  "/sources/shiwa-chogikai-r8/R5～R9委員会等名簿1（R8.3.24).pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiwa.iwate.jp/chosei/1/",
+    "license": "本サイトに掲載されている情報は、明記されているものを除き、すべて紫波町が著作権を保有しています。紫波町の許可なく複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/shiwa-chogikai-r8/177192212528129": {
+    "mode": "origin",
+    "href": "https://www.town.shiwa.iwate.jp/chosei/1/",
+    "license": "本サイトに掲載されている情報は、明記されているものを除き、すべて紫波町が著作権を保有しています。紫波町の許可なく複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/shiwa-chogikai-r8/R8　議会要覧.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiwa.iwate.jp/chosei/1/",
+    "license": "本サイトに掲載されている情報は、明記されているものを除き、すべて紫波町が著作権を保有しています。紫波町の許可なく複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/shizukuishi-chogikai-r8/080318giketsukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shizukuishi.iwate.jp/docs/2026011400040/file_contents/080318giketsukekka.pdf",
+    "license": "© SHIZUKUISHI TOWN OFFICE.",
+    "target": "file"
+  },
+  "/sources/shizukuishi-chogikai-r8/H426901010012_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/shizukuishi/d1w_reiki/H426901010012/H426901010012_j.html",
+    "license": "© SHIZUKUISHI TOWN OFFICE.",
+    "target": "page"
+  },
+  "/sources/shizukuishi-chogikai-r8/H414901010029_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/shizukuishi/d1w_reiki/H414901010029/H414901010029_j.html",
+    "license": "© SHIZUKUISHI TOWN OFFICE.",
+    "target": "page"
+  },
+  "/sources/sumita-chogikai-r8/20260313gijikekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sumita.iwate.jp/docs/2025062600010/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sumita-chogikai-r8/2015021700073": {
+    "mode": "origin",
+    "href": "https://www.town.sumita.iwate.jp/docs/2025062600010/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sumita-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.sumita.iwate.jp/docs/2025062600010/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sumita-chogikai-r8/c141RG00000020.html": {
+    "mode": "origin",
+    "href": "https://www.town.sumita.iwate.jp/docs/2025062600010/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
   "/sources/futaba-chogikai-r8/12672.htm": {
     "mode": "origin",
     "href": "https://www.town.fukushima-futaba.lg.jp/12672.htm",
