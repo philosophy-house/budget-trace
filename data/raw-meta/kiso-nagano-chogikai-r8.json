@@ -1,0 +1,29 @@
+{
+  "sourceId": "kiso-nagano-chogikai-r8",
+  "files": [
+    {
+      "filename": "3ece856ee7bcdfaa8be2d8e46fb2fe640f3a04a4.pdf",
+      "sha256": "3f554a0cf58cf9cc035776c4ed42627087e1f220a3ea65e816344690407b1115",
+      "bytes": 130584,
+      "fetchedAt": "2026-12-31T11:22:59.371Z",
+      "fetchedFrom": "https://www.town-kiso.com/files/file/box/3e/3ece856ee7bcdfaa8be2d8e46fb2fe640f3a04a4.pdf"
+    },
+    {
+      "filename": "14265021964545e3121ff0ad4747322d019b406a.pdf",
+      "sha256": "f5352dea562aae8e28162324d1dc20be43d5d95d10e66f194a8da94bb933359c",
+      "bytes": 133237,
+      "fetchedAt": "2026-12-31T11:23:00.049Z",
+      "fetchedFrom": "https://www.town-kiso.com/files/file/box/14/14265021964545e3121ff0ad4747322d019b406a.pdf"
+    },
+    {
+      "filename": "H424901010006.html",
+      "sha256": "cccc6080f2ccbb6e1ca162435a3384650c3b62dbe036cd5c150b28cbf2c77fb5",
+      "bytes": 132746,
+      "fetchedAt": "2026-12-31T11:23:01.377Z",
+      "fetchedFrom": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A8556CB69&houcd=H424901010006",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

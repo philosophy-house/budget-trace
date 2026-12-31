@@ -1,0 +1,44 @@
+{
+  "sourceId": "miharu-chogikai-r8",
+  "files": [
+    {
+      "filename": "提出議案（審議結果）_3.pdf",
+      "sha256": "cb46cec18ddca681e0fc118183e7dcacd91d94d4ed0fe24e336d1ab6c0e73d8c",
+      "bytes": 46960,
+      "fetchedAt": "2026-12-31T11:40:30.473Z",
+      "fetchedFrom": "https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E6%8F%90%E5%87%BA%E8%AD%B0%E6%A1%88%EF%BC%88%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%EF%BC%89_3.pdf"
+    },
+    {
+      "filename": "令和8年定例会3月会議.p58-59,68.pdf",
+      "sha256": "342202ea7eed50ce2a2964530de43aa5389d024b6bea3847778564513e3fefcd",
+      "bytes": 295136,
+      "fetchedAt": "2026-12-31T11:40:32.506Z",
+      "fetchedFrom": "https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A3%E6%9C%88%E4%BC%9A%E8%AD%B0.pdf",
+      "excerpt": {
+        "pages": [
+          58,
+          59,
+          68
+        ],
+        "originalPages": 74,
+        "originalSha256": "c1ffcc220ca67bd613bae6b596810b9f197e443e56b9a11d40f23f8414326c23",
+        "originalBytes": 1297298,
+        "reason": "p.6 に固定資産評価審査委員の経歴がある。残した3ページにある氏名は、議員と、職名つきの町の役職者・職員だけで、写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "giinmeibo_r5-9.html",
+      "sha256": "6c25202c9aababc3bbeea48b4cbb0601bf7e5fca9eef1ee3d090da05550bb859",
+      "bytes": 43940,
+      "fetchedAt": "2026-12-31T11:40:32.914Z",
+      "fetchedFrom": "https://www.town.miharu.fukushima.jp/site/gikai/giinmeibo_r5-9.html"
+    },
+    {
+      "filename": "c573RG00000090.html",
+      "sha256": "e20ea9766920725e24661059d611201f120ebc1f21386eeb2b34e7378b072a93",
+      "bytes": 59931,
+      "fetchedAt": "2026-12-31T11:40:33.343Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.miharu.fukushima/reiki_honbun/c573RG00000090.html"
+    }
+  ]
+}

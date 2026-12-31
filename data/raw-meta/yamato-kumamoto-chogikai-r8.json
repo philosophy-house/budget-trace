@@ -1,0 +1,26 @@
+{
+  "sourceId": "yamato-kumamoto-chogikai-r8",
+  "files": [
+    {
+      "filename": "index.html",
+      "sha256": "00099ca3b49e4235d6265da4fb098149b84b76390f6cb8b4c3d216221a160c1b",
+      "bytes": 67925,
+      "fetchedAt": "2026-12-31T11:24:05.157Z",
+      "fetchedFrom": "https://www.town.kumamoto-yamato.lg.jp/gikai/kiji00310425/index.html"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "2ab2b71cc367bc6e4fdc5f6b092ecc02721fea3e4bc82e5f74e6f045fe1b72ff",
+      "bytes": 20145,
+      "fetchedAt": "2026-12-31T11:24:05.744Z",
+      "fetchedFrom": "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "r202RG00000005.html",
+      "sha256": "91acb4a4717161df900004be1cbfb777bf250c37b3bbb8a87f158c0f8af0750a",
+      "bytes": 12258,
+      "fetchedAt": "2026-12-31T11:24:06.157Z",
+      "fetchedFrom": "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_honbun/r202RG00000005.html"
+    }
+  ]
+}

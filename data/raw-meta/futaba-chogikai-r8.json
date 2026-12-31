@@ -1,0 +1,49 @@
+{
+  "sourceId": "futaba-chogikai-r8",
+  "files": [
+    {
+      "filename": "12672.htm",
+      "sha256": "1af8d1da69f13b9e07944a7c12bacd76deef74efd1fbe435e58ec486865ed250",
+      "bytes": 50861,
+      "fetchedAt": "2026-12-31T11:04:18.020Z",
+      "fetchedFrom": "https://www.town.fukushima-futaba.lg.jp/12672.htm"
+    },
+    {
+      "filename": "155.p5.pdf",
+      "sha256": "2f43903bbe9ff484e1f271a64a0a6e0bee113250ba86ae9d54002a8947b51986",
+      "bytes": 245839,
+      "fetchedAt": "2026-12-31T11:04:19.339Z",
+      "fetchedFrom": "https://www.town.fukushima-futaba.lg.jp/secure/5274/155.pdf",
+      "excerpt": {
+        "pages": [
+          5
+        ],
+        "originalPages": 12,
+        "originalSha256": "f7eb3aafaaf65813df5c2b4db455f88e152eca1fc85fdb38bb8f3aca7c2d504f",
+        "originalBytes": 4103857,
+        "reason": "p.2 と p.10 に契約の相手方の代表者の氏名、p.11 に町民が写った写真がある。残した p.5 は賛否の表だけで、氏名は議員だけ。写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "2643.htm",
+      "sha256": "9eb97b73937df5f90e6217fb7bd29251fde021bec623dc9a30b7a838f5f436fd",
+      "bytes": 53240,
+      "fetchedAt": "2026-12-31T11:04:19.698Z",
+      "fetchedFrom": "https://www.town.fukushima-futaba.lg.jp/2643.htm"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "dbcd13c45927118212ce858c2356ab8f0411053169f1ce8ea6172670a5123999",
+      "bytes": 18024,
+      "fetchedAt": "2026-12-31T11:04:20.194Z",
+      "fetchedFrom": "https://www1.g-reiki.net/futaba/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "c585RG00000014.html",
+      "sha256": "a80bc08821d96a736d03371a3dcb4514aa1eebdc5306d908917607d52461e804",
+      "bytes": 9486,
+      "fetchedAt": "2026-12-31T11:04:20.625Z",
+      "fetchedFrom": "https://www1.g-reiki.net/futaba/reiki_honbun/c585RG00000014.html"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "sourceId": "minamiminowa-songikai-r8",
+  "files": [
+    {
+      "filename": "18953.pdf",
+      "sha256": "5b7ad6f347ef6f933f6554a0cf1440fe1527cd5d4aec43e4b24805f33d193826",
+      "bytes": 52941,
+      "fetchedAt": "2026-12-31T11:30:51.110Z",
+      "fetchedFrom": "https://www.vill.minamiminowa.lg.jp/uploaded/attachment/18953.pdf"
+    },
+    {
+      "filename": "13891.pdf",
+      "sha256": "434cafb3af0c230db287de2932ed0487cb3c2171356372141e8eefff4484856f",
+      "bytes": 139478,
+      "fetchedAt": "2026-12-31T11:30:51.699Z",
+      "fetchedFrom": "https://www.vill.minamiminowa.lg.jp/uploaded/attachment/13891.pdf"
+    },
+    {
+      "filename": "28266_75072_misc.pdf",
+      "sha256": "bf03b8a633a15efaf1c629be45bec4f4eaa2677979a00fd14208a4f2e2f9dd20",
+      "bytes": 3266574,
+      "fetchedAt": "2026-12-31T11:30:52.647Z",
+      "fetchedFrom": "https://www.vill.minamiminowa.lg.jp/uploaded/life/28266_75072_misc.pdf"
+    }
+  ]
+}

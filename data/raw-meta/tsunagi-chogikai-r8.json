@@ -1,0 +1,30 @@
+{
+  "sourceId": "tsunagi-chogikai-r8",
+  "files": [
+    {
+      "filename": "tsunagi_kaigiroku_R8_1.p80,97,100.pdf",
+      "sha256": "3e69661f1dbdea42508fddfec7e1d0cda0aecf60c8ce178b993de2a4656ae269",
+      "bytes": 514850,
+      "fetchedAt": "2026-12-31T11:23:43.546Z",
+      "fetchedFrom": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4682&set_doc=1&set_file_field=1",
+      "excerpt": {
+        "pages": [
+          80,
+          97,
+          100
+        ],
+        "originalPages": 104,
+        "originalSha256": "553b7acc282f73d8d4a1fc52293e4f47590dc9cf45a4fe2a70ad625f2ec28d0f",
+        "originalBytes": 3001796,
+        "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残した3ページにある氏名は議員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "q469RG00000724.html",
+      "sha256": "a876b196e6fb8dbcfb22e625aec44a0df1e27427e7792e5051dc56ac47d8b6d1",
+      "bytes": 46923,
+      "fetchedAt": "2026-12-31T11:23:44.426Z",
+      "fetchedFrom": "https://www.town.tsunagi.lg.jp/reiki_int/reiki_honbun/q469RG00000724.html"
+    }
+  ]
+}

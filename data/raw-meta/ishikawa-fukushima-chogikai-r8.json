@@ -1,0 +1,43 @@
+{
+  "sourceId": "ishikawa-fukushima-chogikai-r8",
+  "files": [
+    {
+      "filename": "h801gikai09.p1-2.pdf",
+      "sha256": "f20e9208f8198441a1717df5ea680e2b46e00bf9e75023c1272205ad83612bfd",
+      "bytes": 106859,
+      "fetchedAt": "2026-12-31T11:40:17.395Z",
+      "fetchedFrom": "https://www.town.ishikawa.fukushima.jp/admin/files/h801gikai09.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          2
+        ],
+        "originalPages": 4,
+        "originalSha256": "1ff6036b6066e01b255872229d8da64dc5808ae5c8b17042f1dd7ae4127c6b1e",
+        "originalBytes": 166382,
+        "reason": "p.3 に請願者の氏名がある。残した2ページは議案の件名と結果の表だけで、氏名も写真も無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "meibo.html",
+      "sha256": "640a11c55386c7cbb754d18fedda01715671dfa1d65522cf616262b2eb5876bf",
+      "bytes": 19440,
+      "fetchedAt": "2026-12-31T11:40:17.816Z",
+      "fetchedFrom": "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html"
+    },
+    {
+      "filename": "a000RG00000919.html",
+      "sha256": "d285a9085774872182a84722913dfae02a8042a9e3c128f5bb8f336c2a23bb02",
+      "bytes": 54307,
+      "fetchedAt": "2026-12-31T11:40:18.284Z",
+      "fetchedFrom": "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html"
+    },
+    {
+      "filename": "100000",
+      "sha256": "ec98c23355ea5fc44887634e745cb3ce07da895a40c20cf24b5b1dc615ab3691",
+      "bytes": 23625,
+      "fetchedAt": "2026-12-31T11:40:18.758Z",
+      "fetchedFrom": "https://www.town.ishikawa.fukushima.dbsr.jp/index.php/100000?Template=document&Id=396"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "wanouchi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:55:59.347Z",
+  "fiscalYear": "R8",
+  "body": "輪之内町議会",
+  "seats": 9,
+  "asOf": "2026-03-17",
+  "teisu": 9,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "輪之内町議会 議員紹介（令和6年8月15日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "輪之内町議会だより 150号（2026年5月。3月定例会の号）"
+      },
+      {
+        "kind": "例規集",
+        "title": "輪之内町例規集 議会の編の目次",
+        "url": "https://www1.g-reiki.net/wanouchi/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議第9号",
+    "billName": "令和８年度輪之内町一般会計予算",
+    "sessionLabel": "令和8年3月4日開会第1回定例輪之内町議会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "可決",
+    "locator": {
+      "file": "080304.p113,122.pdf",
+      "page": 122
+    }
+  },
+  "rosterTitle": "令和8年第1回定例輪之内町議会 会議録（第3号・3月17日）",
+  "resultTitle": "令和8年第1回定例輪之内町議会 会議録（第3号・3月17日）"
+}

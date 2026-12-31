@@ -1,0 +1,26 @@
+{
+  "sourceId": "yoro-chogikai-r8",
+  "files": [
+    {
+      "filename": "8-3.pdf",
+      "sha256": "66b7a55fed142858ceddf53711a94769d8df92b5f6448be615c80322b7a27f04",
+      "bytes": 78862,
+      "fetchedAt": "2026-12-31T11:24:55.144Z",
+      "fetchedFrom": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/8-3.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "1e3f4b38209a3b80d6408cac6d8a7f19d549045146445feb6fc4c31303c2fa43",
+      "bytes": 15746,
+      "fetchedAt": "2026-12-31T11:24:56.029Z",
+      "fetchedFrom": "http://reiki.town.yoro.gifu.jp/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "i323RG00000579.html",
+      "sha256": "86c1c38597ff14cac44528bc1a34d458f133c3f35d6e8cb36cc24fd4ad7e5cdf",
+      "bytes": 8184,
+      "fetchedAt": "2026-12-31T11:24:56.504Z",
+      "fetchedFrom": "http://reiki.town.yoro.gifu.jp/reiki_honbun/i323RG00000579.html"
+    }
+  ]
+}

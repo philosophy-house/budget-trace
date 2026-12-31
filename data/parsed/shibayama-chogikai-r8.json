@@ -1,0 +1,163 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shibayama-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:46:43.184Z",
+  "fiscalYear": "R8",
+  "body": "芝山町議会",
+  "seats": 12,
+  "asOf": "2026-03-24",
+  "teisu": 12,
+  "factions": [
+    {
+      "name": "創芝会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "坂井慶子",
+        "岩内章",
+        "大木浩司",
+        "宮原研吾",
+        "八代正義"
+      ],
+      "locator": {
+        "file": "gikaidayori152.p4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "緑の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "岩澤達弥",
+        "岩澤勝則",
+        "吉川真悟"
+      ],
+      "locator": {
+        "file": "gikaidayori152.p4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "眞人",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "實川嘉一",
+        "伊橋寿夫",
+        "佐藤良太"
+      ],
+      "locator": {
+        "file": "gikaidayori152.p4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "清祥会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "小嶋秀樹"
+      ],
+      "locator": {
+        "file": "gikaidayori152.p4.pdf",
+        "page": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第19号",
+    "billName": "令和8年度芝山町一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "可決",
+    "locator": {
+      "file": "gikaidayori151.p2,8.pdf",
+      "page": 8
+    }
+  },
+  "rosterTitle": "芝山町議会だより No.152（令和8年8月1日発行）p.4 令和7年度分の政務活動費支出状況（会派名・所属議員）",
+  "resultTitle": "芝山町議会だより No.151（令和8年5月1日発行）p.8 令和８年第１回定例会で審議した議案とその結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "芝山町議会だより No.151（令和8年5月1日発行）p.8 議員の賛否を公開",
+    "sourceFile": "gikaidayori151.p2,8.pdf",
+    "columns": [
+      {
+        "label": "佐藤良太",
+        "faction": "眞人",
+        "member": "佐藤良太",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉川真悟",
+        "faction": "緑の会",
+        "member": "吉川真悟",
+        "stance": "賛成"
+      },
+      {
+        "label": "八代正義",
+        "faction": "創芝会",
+        "member": "八代正義",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮原研吾",
+        "faction": "創芝会",
+        "member": "宮原研吾",
+        "stance": "賛成"
+      },
+      {
+        "label": "大木浩司",
+        "faction": "創芝会",
+        "member": "大木浩司",
+        "stance": "賛成"
+      },
+      {
+        "label": "岩澤勝則",
+        "faction": "緑の会",
+        "member": "岩澤勝則",
+        "stance": "賛成"
+      },
+      {
+        "label": "岩内章",
+        "faction": "創芝会",
+        "member": "岩内章",
+        "stance": "賛成"
+      },
+      {
+        "label": "坂井慶子",
+        "faction": "創芝会",
+        "member": "坂井慶子",
+        "stance": "賛成"
+      },
+      {
+        "label": "實川嘉一",
+        "faction": "眞人",
+        "member": "實川嘉一",
+        "stance": "賛成"
+      },
+      {
+        "label": "岩澤達弥",
+        "faction": "緑の会",
+        "member": "岩澤達弥",
+        "stance": "賛成"
+      },
+      {
+        "label": "小嶋秀樹",
+        "faction": "清祥会",
+        "member": "小嶋秀樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "伊橋寿夫",
+        "faction": "眞人",
+        "member": "伊橋寿夫",
+        "stance": "議長"
+      }
+    ]
+  }
+}

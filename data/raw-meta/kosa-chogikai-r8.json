@@ -1,0 +1,26 @@
+{
+  "sourceId": "kosa-chogikai-r8",
+  "files": [
+    {
+      "filename": "kosa_gikai_kekka_R8_1.pdf",
+      "sha256": "da8d0f3a2c15e81b0f8c9dd1beadb1bfacc609860f5cda2a8ee36743b51dbee5",
+      "bytes": 125557,
+      "fetchedAt": "2026-12-31T11:23:38.022Z",
+      "fetchedFrom": "https://www.town.kosa.lg.jp/dl?q=240936_filelib_32e0fd78059211e58703822e3d9d629e.pdf"
+    },
+    {
+      "filename": "r_taikei_03.html",
+      "sha256": "212dac456487289001c2ccd47a25c30bbc0cfb41ba8063b93cfbed7ad6743748",
+      "bytes": 17549,
+      "fetchedAt": "2026-12-31T11:23:38.823Z",
+      "fetchedFrom": "https://www.town.kosa.lg.jp/reiki_int/reiki_taikei/r_taikei_03.html"
+    },
+    {
+      "filename": "q457RG00000022.html",
+      "sha256": "a7bf199325fdd6a2885e856a11c59a91ca9f401f053d508c55af134966873078",
+      "bytes": 9384,
+      "fetchedAt": "2026-12-31T11:23:39.726Z",
+      "fetchedFrom": "https://www.town.kosa.lg.jp/reiki_int/reiki_honbun/q457RG00000022.html"
+    }
+  ]
+}

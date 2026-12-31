@@ -1,0 +1,44 @@
+{
+  "sourceId": "yuza-chogikai-r8",
+  "files": [
+    {
+      "filename": "８．３遊佐町６号.p1,9-10.pdf",
+      "sha256": "ab69ea00d3139cdc256133ea4147bb3677a07c26e1a00cf6b62f7ae0d8a27601",
+      "bytes": 276951,
+      "fetchedAt": "2026-12-31T11:30:23.126Z",
+      "fetchedFrom": "https://www.town.yuza.yamagata.jp/uploads/public/archive_0000004031_00/%EF%BC%98%EF%BC%8E%EF%BC%93%E9%81%8A%E4%BD%90%E7%94%BA%EF%BC%96%E5%8F%B7.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          9,
+          10
+        ],
+        "originalPages": 20,
+        "originalSha256": "883a5158582dd38be04013da8c4537ff3840e00d42975fdd7a3811e165f7a3df",
+        "originalBytes": 364583,
+        "reason": "会議録の後半に固定資産評価審査委員会委員の選任の議案がある。残した3ページにある氏名は、議員と議会事務局長だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "p20260312154033",
+      "sha256": "10e4461bc82a78e5ec74c417716fa13e08001a39568c7e5f8d8b1e23f1c332e5",
+      "bytes": 145208,
+      "fetchedAt": "2026-12-31T11:30:23.644Z",
+      "fetchedFrom": "https://www.town.yuza.yamagata.jp/archive/p20260312154033"
+    },
+    {
+      "filename": "c442RG00000746.html",
+      "sha256": "91baf2abc7023083e2f0d583debcfe5cd355ec966cc4f9f51c0661c5e923a9b8",
+      "bytes": 38201,
+      "fetchedAt": "2026-12-31T11:30:24.192Z",
+      "fetchedFrom": "https://www.town.yuza.yamagata.jp/reiki/reiki_honbun/c442RG00000746.html"
+    },
+    {
+      "filename": "c442RG00000515.html",
+      "sha256": "bb90c15cf6bd4a650e2792ef64191489228c71592cc91ae35133d9e0a55c8909",
+      "bytes": 7961,
+      "fetchedAt": "2026-12-31T11:30:24.642Z",
+      "fetchedFrom": "https://www.town.yuza.yamagata.jp/reiki/reiki_honbun/c442RG00000515.html"
+    }
+  ]
+}

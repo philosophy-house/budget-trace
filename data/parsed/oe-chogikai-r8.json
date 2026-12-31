@@ -1,0 +1,49 @@
+{
+  "docType": "council-composition",
+  "sourceId": "oe-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:30:42.753Z",
+  "fiscalYear": "R8",
+  "body": "大江町議会",
+  "seats": 11,
+  "asOf": "2026-03-12",
+  "teisu": 11,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "大江町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "おおえまち議会だより 第179号（令和8年5月14日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "大江町議会基本条例"
+      },
+      {
+        "kind": "会議録",
+        "title": "令和8年第1回大江町議会定例会 会議録（第5号）の抜粋",
+        "url": "https://www.town.oe.yamagata.jp/files/original/202607081110041994bfed868.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議第３２号",
+    "billName": "令和８年度大江町一般会計予算",
+    "sessionLabel": "令和８年第１回大江町議会定例会",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "可決",
+    "locator": {
+      "file": "202607081110041994bfed868.p171,174.pdf",
+      "page": 171
+    }
+  },
+  "rosterTitle": "令和8年第1回大江町議会定例会 会議録（第5号）",
+  "resultTitle": "令和8年第1回大江町議会定例会 会議録（第5号）"
+}

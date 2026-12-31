@@ -1,0 +1,37 @@
+{
+  "sourceId": "anpachi-chogikai-r8",
+  "files": [
+    {
+      "filename": "202603_.p1,67,96.pdf",
+      "sha256": "ffb58792fa439f7e98e3cfe64a0d3825ee45aded4349d27dd8bee9cfd1b44802",
+      "bytes": 252999,
+      "fetchedAt": "2026-12-31T11:47:01.475Z",
+      "fetchedFrom": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2557/202603_.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          67,
+          96
+        ],
+        "originalPages": 101,
+        "originalSha256": "cb6e865b08c8cad529bb37a31c7b45c2e7167f997e872bc63d5895aa9c0bab26",
+        "originalBytes": 755334,
+        "reason": "p.15 に選任の案の段階の人の氏名と経歴がある。残した3ページに氏名は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "i329RG00000478.html",
+      "sha256": "88d89fa21235fb14724013c17d4c37fc0ef718395059ae6ddf8b55a1e3a84e48",
+      "bytes": 36781,
+      "fetchedAt": "2026-12-31T11:47:01.850Z",
+      "fetchedFrom": "https://www1.g-reiki.net/anpachi/reiki_honbun/i329RG00000478.html"
+    },
+    {
+      "filename": "i329RG00000329.html",
+      "sha256": "e0706bd25aafc4d6dfa707df58a27966f680b65adc48f9be61b7b23218fda119",
+      "bytes": 8042,
+      "fetchedAt": "2026-12-31T11:47:02.264Z",
+      "fetchedFrom": "https://www1.g-reiki.net/anpachi/reiki_honbun/i329RG00000329.html"
+    }
+  ]
+}

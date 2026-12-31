@@ -1,0 +1,45 @@
+{
+  "sourceId": "yaotsu-chogikai-r8",
+  "files": [
+    {
+      "filename": "kaigirokuR080319.p1,9.pdf",
+      "sha256": "1251aa723c84dc0976a826df729032daf607b2c9ab611c5b845df7e8f5ed8635",
+      "bytes": 124591,
+      "fetchedAt": "2026-12-31T11:48:02.873Z",
+      "fetchedFrom": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080319.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          9
+        ],
+        "originalPages": 16,
+        "originalSha256": "4b1f4ac936670dd60e82b1bae81809d70a855d3f81fa113d0fb963a09bdb6c41",
+        "originalBytes": 167351,
+        "reason": "全16ページのうち、ほかのページは1枚ずつは確かめていない。残した2ページは、議員と、職名つきの町の役職者・職員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "web_YaotsuGikai202.p7.pdf",
+      "sha256": "ddf9c736680b83202a21225070c19f5f6eddd06d326e821a5cfdac84c705eb57",
+      "bytes": 758594,
+      "fetchedAt": "2026-12-31T11:48:05.040Z",
+      "fetchedFrom": "https://www.town.yaotsu.lg.jp/secure/12816/web_YaotsuGikai202.pdf",
+      "excerpt": {
+        "pages": [
+          7
+        ],
+        "originalPages": 10,
+        "originalSha256": "7f375c6a531208db5c88d57b7e95504e22ddc5840a4eafea6bee39edf24e614d",
+        "originalBytes": 2374617,
+        "reason": "ほかのページに議員の年齢と、議員でない人が写った写真がある。残した p.7 は議員の氏名だけで、人の写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "81fd453903bcdd25ee65c05d65aad81746acf8ff7cfcaede6e8030f1695ad4ed",
+      "bytes": 27157,
+      "fetchedAt": "2026-12-31T11:48:05.557Z",
+      "fetchedFrom": "https://www1.g-reiki.net/yaotsu/reiki_taikei/r_taikei_02.html"
+    }
+  ]
+}
