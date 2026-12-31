@@ -3,6 +3,7 @@
 import { findSource } from "./registry/sources";
 import { getParser } from "./parsers/index";
 import { anyParsedDocSchema } from "./types";
+import { excerptProblems } from "./lib/excerpt";
 import { parsedPath, readRawMeta, resolveRawFile, writeJson } from "./lib/store";
 
 const sourceId = process.argv[2];
@@ -14,6 +15,12 @@ const source = findSource(sourceId);
 const meta = readRawMeta(sourceId);
 if (!meta) {
   console.error(`${sourceId}: raw がありません。先に pipeline:fetch / pipeline:ingest を実行してください。`);
+  process.exit(1);
+}
+
+const excerptIssues = excerptProblems(source, meta);
+if (excerptIssues.length > 0) {
+  console.error(excerptIssues.join("\n"));
   process.exit(1);
 }
 

@@ -50,6 +50,7 @@ export function registerRawFile(
   srcFilePath: string,
   fetchedFrom: string,
   transform?: string[],
+  excerpt?: RawMeta["files"][number]["excerpt"],
 ): { meta: RawMeta; changed: boolean } {
   const dir = rawDir(sourceId);
   mkdirSync(dir, { recursive: true });
@@ -64,6 +65,7 @@ export function registerRawFile(
     fetchedAt: new Date().toISOString(),
     fetchedFrom,
     ...(transform?.length ? { transform } : {}),
+    ...(excerpt ? { excerpt } : {}),
   };
 
   const prev = readRawMeta(sourceId);

@@ -39,6 +39,24 @@ export const sourceEntrySchema = z.object({
    */
   noDeepLink: z.boolean().optional(),
   /**
+   * **丸ごとは原本に入れられない PDF の、必要なページだけを原本にする**指定（2026-12-31・lib/excerpt.ts）。
+   * 別のページに議員でない人の氏名・住所や子どもの写真がある資料に使う。`pipeline:fetch` は、ここにある URL を
+   * 必ず抜粋してから登録する。**残すページに個人の情報が無いことを `pipeline:excerpt` で見てから書く**。
+   */
+  excerpts: z
+    .array(
+      z.object({
+        url: z.string().url(),
+        /** 残すページ（1始まり・昇順） */
+        pages: z.array(z.number().int().positive()).min(1),
+        /** 目で確かめた元の PDF の sha256。発行元が差し替えたら fetch が止まる */
+        originalSha256: z.string().length(64),
+        /** なぜ丸ごと入れられないか（氏名は書かない）と、残すページを確かめた結果 */
+        reason: z.string().min(1),
+      }),
+    )
+    .optional(),
+  /**
    * 原本の種別。⚠ **zip は 2026-08-02（#191・横浜の款項目節 CSV）で足した** —
    * 中身は CSV だが**落ちてくるファイルは zip** なので、`csv` と偽ると
    * ①魚拓の sha256 突合が別物を指す ②/sources の表示が実物と食い違う。
@@ -73,6 +91,19 @@ export const rawFileMetaSchema = z.object({
    * - "ext:.html" / "ext:.pdf" / "ext:.json": URL に拡張子が無いので、中身を見てファイル名に付けた（ビューアは拡張子で見分ける）
    */
   transform: z.array(z.string()).optional(),
+  /**
+   * PDF の必要なページだけを残した抜粋の印（lib/excerpt.ts）。ほかのページは白紙で、ページ番号は元と同じ。
+   * `sha256` / `bytes` は抜粋のもの。元の PDF のものはこちら。
+   */
+  excerpt: z
+    .object({
+      pages: z.array(z.number().int().positive()).min(1),
+      originalPages: z.number().int().positive(),
+      originalSha256: z.string().length(64),
+      originalBytes: z.number().int().positive(),
+      reason: z.string().min(1),
+    })
+    .optional(),
 });
 export const rawMetaSchema = z.object({
   sourceId: z.string(),

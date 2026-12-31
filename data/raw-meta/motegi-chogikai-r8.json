@@ -1,0 +1,51 @@
+{
+  "sourceId": "motegi-chogikai-r8",
+  "files": [
+    {
+      "filename": "27840.p4.pdf",
+      "sha256": "e54d91f59fed2b2765d9e678a7ad1f5efa538f09e44ea5112e2e347a17acffa6",
+      "bytes": 289207,
+      "fetchedAt": "2026-12-31T04:48:05.335Z",
+      "fetchedFrom": "https://www.town.motegi.tochigi.jp/motegi/download/27840.pdf",
+      "excerpt": {
+        "pages": [
+          4
+        ],
+        "originalPages": 12,
+        "originalSha256": "aacab19b6db0d32331fe821f57f4323bb2cf7044e1d16e94c15d165b7db511e5",
+        "originalBytes": 4501039,
+        "reason": "p.2 に人権擁護委員と農業委員の氏名がある。残した p.4 は議員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "27427.p4.pdf",
+      "sha256": "85833fc0d217aa80a1616ebf1a91583d3361797e698d1a97a6d560d253d4e679",
+      "bytes": 348303,
+      "fetchedAt": "2026-12-31T04:48:06.837Z",
+      "fetchedFrom": "https://www.town.motegi.tochigi.jp/motegi/download/27427.pdf",
+      "excerpt": {
+        "pages": [
+          4
+        ],
+        "originalPages": 10,
+        "originalSha256": "76d741f22ea5f52d8c77079b8fbc2ec90f8195b3aaf485d5d2061e94a0e7c83c",
+        "originalBytes": 6775484,
+        "reason": "表紙に小学校の入学式の子どもの写真がある。残した p.4 は議員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "27863.pdf",
+      "sha256": "f0961c506ba14af62371d6097fb2f4b01c44fcd4766b3668b295e32a1f861df2",
+      "bytes": 222091,
+      "fetchedAt": "2026-12-31T04:48:07.325Z",
+      "fetchedFrom": "https://www.town.motegi.tochigi.jp/motegi/download/27863.pdf"
+    },
+    {
+      "filename": "e123RG00000015.html",
+      "sha256": "6eda4e0a9ecae03a6f76bbc351ef6f3bf2ac369f0c60c43aee9418b4f7b8ceae",
+      "bytes": 11398,
+      "fetchedAt": "2026-12-31T04:48:07.842Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.motegi.tochigi/reiki_honbun/e123RG00000015.html"
+    }
+  ]
+}

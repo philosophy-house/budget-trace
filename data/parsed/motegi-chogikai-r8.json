@@ -1,0 +1,141 @@
+{
+  "docType": "council-composition",
+  "sourceId": "motegi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T04:46:33.696Z",
+  "fiscalYear": "R8",
+  "body": "茂木町議会",
+  "seats": 12,
+  "asOf": "2025-04-01",
+  "teisu": 12,
+  "factions": [
+    {
+      "name": "政和会",
+      "seats": 10,
+      "isIndependent": false,
+      "members": [
+        "磯稲藏",
+        "半田和男",
+        "石塚正美",
+        "古田土志郎",
+        "平野喜万",
+        "山口文明",
+        "七井裕司",
+        "大坪正一",
+        "渡辺直子",
+        "川上直樹"
+      ],
+      "locator": {
+        "file": "27840.p4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "会派に所属しない議員",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "長嶺迅",
+        "小泉一男"
+      ],
+      "locator": {
+        "file": "27840.p4.pdf",
+        "page": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第33号",
+    "billName": "令和８年度茂木町一般会計予算",
+    "sessionLabel": "令和８年第２回茂木町議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "27863.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "もてぎ議会だより 第190号（令和8年8月1日）p.4 令和7年度 政務活動費収支報告",
+  "resultTitle": "令和８年第２回茂木町議会定例会 会議録（第４号）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "もてぎ議会だより 第189号（令和8年5月1日）p.4 議案等の審議結果一覧表",
+    "sourceFile": "27427.p4.pdf",
+    "columns": [
+      {
+        "label": "川上直樹",
+        "faction": "政和会",
+        "member": "川上直樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "石塚正美",
+        "faction": "政和会",
+        "member": "石塚正美",
+        "stance": "賛成"
+      },
+      {
+        "label": "長嶺迅",
+        "faction": "会派に所属しない議員",
+        "member": "長嶺迅",
+        "stance": "反対"
+      },
+      {
+        "label": "大坪正一",
+        "faction": "政和会",
+        "member": "大坪正一",
+        "stance": "賛成"
+      },
+      {
+        "label": "山口文明",
+        "faction": "政和会",
+        "member": "山口文明",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡辺直子",
+        "faction": "政和会",
+        "member": "渡辺直子",
+        "stance": "賛成"
+      },
+      {
+        "label": "平野喜万",
+        "faction": "政和会",
+        "member": "平野喜万",
+        "stance": "賛成"
+      },
+      {
+        "label": "七井裕司",
+        "faction": "政和会",
+        "member": "七井裕司",
+        "stance": "賛成"
+      },
+      {
+        "label": "半田和男",
+        "faction": "政和会",
+        "member": "半田和男",
+        "stance": "賛成"
+      },
+      {
+        "label": "小泉一男",
+        "faction": "会派に所属しない議員",
+        "member": "小泉一男",
+        "stance": "賛成"
+      },
+      {
+        "label": "磯稲藏",
+        "faction": "政和会",
+        "member": "磯稲藏",
+        "stance": "賛成"
+      },
+      {
+        "label": "古田土志郎",
+        "faction": "政和会",
+        "member": "古田土志郎",
+        "stance": "議長"
+      }
+    ]
+  }
+}

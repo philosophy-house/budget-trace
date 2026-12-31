@@ -92751,6 +92751,50 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第255巡ここまで ----
+  // ---- 原本を抜粋で持つ議会（2026-12-31・docs §6-69） ----
+  {
+    // 茂木町議会（栃木県・団体コード 093432）。だより2号は、必要な p.4 だけを残した抜粋を原本にする（excerpts）
+    // 名簿: 令和7年度の政務活動費収支報告（R7.4.1 現在）。政和会の交付決定額 960,000円は、10人×96,000円（8,000円×12か月）と一致し、年度の途中の増減は無いと読める【解釈】
+    //   3月13日の会議録にも「政和会を代表し賛成の立場から討論」とある
+    // 議決: 会議録（第4号）。町の職員は職名つきの出席者で、住民の氏名は無い（2026-12-31 に全12ページの文字を確認）
+    // リンク: 「トップページ以外へのリンクは原則として禁止」⇒ noDeepLink（予算の登録と同じ）
+    id: "motegi-chogikai-r8",
+    title: "令和8年度 茂木町議会の構成（会派別議席数・賛否）と当初予算の議決",
+    publisher: "茂木町議会",
+    url: null,
+    urls: [
+      "https://www.town.motegi.tochigi.jp/motegi/download/27840.pdf",
+      "https://www.town.motegi.tochigi.jp/motegi/download/27427.pdf",
+      "https://www.town.motegi.tochigi.jp/motegi/download/27863.pdf",
+      "https://www1.g-reiki.net/town.motegi.tochigi/reiki_honbun/e123RG00000015.html",
+    ],
+    landingPage: "https://www.town.motegi.tochigi.jp/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "茂木町議会（定数12・団体コード093432）",
+    license: "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
+    noDeepLink: true,
+    excerpts: [
+      {"url": "https://www.town.motegi.tochigi.jp/motegi/download/27840.pdf", "pages": [4], "originalSha256": "aacab19b6db0d32331fe821f57f4323bb2cf7044e1d16e94c15d165b7db511e5", "reason": "p.2 に人権擁護委員と農業委員の氏名がある。残した p.4 は議員の氏名だけ（2026-12-31 に画像と文字で確認）"},
+      {"url": "https://www.town.motegi.tochigi.jp/motegi/download/27427.pdf", "pages": [4], "originalSha256": "76d741f22ea5f52d8c77079b8fbc2ec90f8195b3aaf485d5d2061e94a0e7c83c", "reason": "表紙に小学校の入学式の子どもの写真がある。残した p.4 は議員の氏名だけ（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "茂木町議会",
+      asOf: "2025-04-01",
+      asOfText: "R7.4.1 現在",
+      teisu: 12,
+      teisuText: "茂木町議会の議員の定数は、12人とする。",
+      teisuUrl: "https://www1.g-reiki.net/town.motegi.tochigi/reiki_honbun/e123RG00000015.html",
+      roster: {"url": "https://www.town.motegi.tochigi.jp/motegi/download/27840.pdf", "title": "もてぎ議会だより 第190号（令和8年8月1日）p.4 令和7年度 政務活動費収支報告"},
+      factions: [
+        {"name": "政和会", "page": 4, "box": [45, 460, 510, 142], "declared": "10", "members": ["磯稲藏", "半田和男", "石塚正美", "古田土志郎", "平野喜万", "山口文明", "七井裕司", "大坪正一", "渡辺直子", "川上直樹"]},
+        {"name": "会派に所属しない議員", "independent": true, "page": 4, "box": [45, 602, 510, 42], "members": ["長嶺迅", "小泉一男"], "noDeclaredCount": true, "nameAbsentReason": "枠の本文は氏名のほか「196,0000000096,0001申請なし」だけ。令和7年度の政務活動費収支報告で、会派でなく議員個人の名前で載る2行の欄（表の注「会派または会派に属していない議員に交付されています」）。小泉一男は「申請なし」。「会派に所属しない議員」はこの読み取りによる【解釈】"},
+      ],
+      votes: {"url": "https://www.town.motegi.tochigi.jp/motegi/download/27427.pdf", "title": "もてぎ議会だより 第189号（令和8年5月1日）p.4 議案等の審議結果一覧表", "basis": "member", "legend": {"○": "賛成", "×": "反対", "-": "議長"}, "legendText": ["○…賛成、 ×…反対", "議長（古田土志郎）は採決に加わらないため「-」で表示"], "anchor": "令和8年度茂木町一般会計予算について", "symbols": "○○×○○○○○○○○-", "columns": [{"label": "川上直樹"}, {"label": "石塚正美"}, {"label": "長嶺迅"}, {"label": "大坪正一"}, {"label": "山口文明"}, {"label": "渡辺直子"}, {"label": "平野喜万"}, {"label": "七井裕司"}, {"label": "半田和男"}, {"label": "小泉一男"}, {"label": "磯稲藏"}, {"label": "古田土志郎"}]},
+      resolution: {"url": "https://www.town.motegi.tochigi.jp/motegi/download/27863.pdf", "title": "令和８年第２回茂木町議会定例会 会議録（第４号）", "billNo": "議案第33号", "billName": "令和８年度茂木町一般会計予算", "sessionLabel": "令和８年第２回茂木町議会定例会", "decidedDate": "2026-03-13", "decidedDateText": "令和８年３月１３日", "farOk": ["decidedDate"], "result": "原案のとおり可決"},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

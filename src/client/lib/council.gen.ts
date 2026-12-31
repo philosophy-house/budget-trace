@@ -95715,5 +95715,138 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "minutesUrl": null,
       "newsletterUrl": null
     }
+  ],
+  "093432": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "茂木町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2025-04-01",
+      "asOfLabel": "2025年4月1日",
+      "factions": [
+        {
+          "name": "政和会",
+          "seats": 10,
+          "isIndependent": false
+        },
+        {
+          "name": "会派に所属しない議員",
+          "seats": 2,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第33号",
+        "billName": "令和８年度茂木町一般会計予算",
+        "sessionLabel": "令和８年第２回茂木町議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 茂木町議会の構成（会派別議席数・賛否）と当初予算の議決",
+      "roster": {
+        "title": "もてぎ議会だより 第190号（令和8年8月1日）p.4 令和7年度 政務活動費収支報告",
+        "localUrl": "/sources/motegi-chogikai-r8/27840.p4.pdf",
+        "originUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27840.pdf",
+        "archiveUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27840.pdf"
+      },
+      "result": {
+        "title": "令和８年第２回茂木町議会定例会 会議録（第４号）",
+        "localUrl": "/sources/motegi-chogikai-r8/27863.pdf",
+        "originUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27863.pdf",
+        "archiveUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27863.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 10,
+          "議長": 1,
+          "反対": 1
+        },
+        "byFaction": [
+          {
+            "faction": "政和会",
+            "counts": {
+              "賛成": 9,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "川上直樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "石塚正美",
+                "stance": "賛成"
+              },
+              {
+                "name": "大坪正一",
+                "stance": "賛成"
+              },
+              {
+                "name": "山口文明",
+                "stance": "賛成"
+              },
+              {
+                "name": "渡辺直子",
+                "stance": "賛成"
+              },
+              {
+                "name": "平野喜万",
+                "stance": "賛成"
+              },
+              {
+                "name": "七井裕司",
+                "stance": "賛成"
+              },
+              {
+                "name": "半田和男",
+                "stance": "賛成"
+              },
+              {
+                "name": "磯稲藏",
+                "stance": "賛成"
+              },
+              {
+                "name": "古田土志郎",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "会派に所属しない議員",
+            "counts": {
+              "反対": 1,
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "長嶺迅",
+                "stance": "反対"
+              },
+              {
+                "name": "小泉一男",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "もてぎ議会だより 第189号（令和8年5月1日）p.4 議案等の審議結果一覧表",
+          "localUrl": "/sources/motegi-chogikai-r8/27427.p4.pdf",
+          "originUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27427.pdf",
+          "archiveUrl": "https://www.town.motegi.tochigi.jp/motegi/download/27427.pdf"
+        }
+      }
+    }
   ]
 };
