@@ -93383,7 +93383,7 @@ export const SOURCES: SourceEntry[] = [
     landingPage: "https://www.town.minowa.lg.jp/",
     kind: "pdf",
     fiscalYear: "R8",
-    scope: "箕輪町議会（定数15・現員14・団体コード203831）",
+    scope: "箕輪町議会（定数15・団体コード203831）",
     license: "箕輪町ホームページで提供する内容の著作権は、箕輪町が所有しています。各ページの編集著作権中、譲渡不可能な権利は、箕輪町からの委託により作成した業者が有しています。箕輪町ホームページの内容を転載・掲載する場合は、どのような形式・媒体を利用する場合でも企画振興課みのわの魅力発信室まで届け出を行なってください。",
     parser: "council-transcribed",
     parserOptions: {
@@ -93443,7 +93443,7 @@ export const SOURCES: SourceEntry[] = [
     landingPage: "https://www.vill.minamiminowa.lg.jp/site/gikai/",
     kind: "pdf",
     fiscalYear: "R8",
-    scope: "南箕輪村議会（定数10・現員9・団体コード203858）",
+    scope: "南箕輪村議会（定数10・団体コード203858）",
     license: "Copyright © Minamiminowa Village, All rights reserved.",
     parser: "council-transcribed",
     parserOptions: {
