@@ -91892,12 +91892,12 @@ export const SOURCES: SourceEntry[] = [
       teisu: 10,
       teisuText: "久山町議会議員の定数は10人とする",
       teisuUrl: "https://www1.g-reiki.net/town.hisayama/reiki_honbun/q032RG00000012.html",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "久山町議員名簿（2026年1月20日更新）", "url": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html"}, {"kind": "議会だより", "title": "久山町議会だより No.101（令和8年5月17日発行）", "outsideRaw": "行政区長の姓（p.9）と町民の氏名（p.18）があるので raw に入れない。2026-12-31 に全18ページの文字の層を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "久山町議会基本条例（解説つき）", "url": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "久山町議員名簿（2026年1月20日更新）", "url": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html"}, {"kind": "議会だより", "title": "久山町議会だより No.101（令和8年5月17日発行）", "outsideRaw": "行政区長の姓（p.8・9）と町民の氏名（p.18）があるので raw に入れない。2026-12-31 に全18ページの文字の層を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "久山町議会基本条例（解説つき）", "url": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf"}]},
       resolution: {"url": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf", "title": "令和８年第３回久山町議会３月定例会 会議録（第４号）", "billNo": "議案第26号", "billName": "令和８年度久山町一般会計予算", "sessionLabel": "令和８年第３回久山町議会３月定例会", "decidedDate": "2026-03-13", "decidedDateText": "令和８年３月13日", "farOk": ["decidedDate"], "afterWindow": 120, "result": "原案のとおり可決"},
     },
   },
   {
-    // 岡垣町議会（福岡県遠賀郡・団体コード403831）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。基本条例は特別委員会が素案を検討中（議会だより No.154。「会派」「政務活動費」も検討の項目にある）
+    // 岡垣町議会（福岡県遠賀郡・団体コード403831）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。基本条例は特別委員会が素案を検討中（議会だより No.154。「会派」「政務活動費」も検討の項目にある）。芦屋の議会だより第225号に「芦屋、岡垣、遠賀の日本共産党議員団」がある（docs §6-68）
     // 議決: 会議結果表 物理 p.2。1行に委員会の「3月16日 可決」と本会議の「3月23日 13 可決」が並ぶので、議決日は本会議の側の原文で縛る。番号と件名の間に提案日が入るので farOk の billNo を使う（可決・番号とも目視）。議員ごとの賛否は議会だより No.152 にあるが、委員の候補の姓などがあるので raw に入れない
     // 例規集（ops-jg.d1-law.com）の目次は、検索画面で編を選んだとき（POST）にだけ出て、固定の URL が無い。raw の reiki_mokuji_02.html はその応答の HTML（2026-12-31 取得）で、取得元には検索画面の URL を書いた（宇陀・青森の南部と同じ）。「内容現在」の日付も検索画面の表示で、raw には入っていない。例規集の分は名前を付け直したので、pipeline:fetch では取り直せない
     id: "okagaki-chogikai-r8",
@@ -91920,14 +91920,14 @@ export const SOURCES: SourceEntry[] = [
       teisu: 13,
       teisuText: "第91条第１項の規定により13人とする",
       teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A9160EC6F&houcd=H414901010001",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "岡垣町議会議員名簿（令和8年4月1日現在）", "outsideRaw": "住所つきの名簿なので raw に入れない。2026-12-31 にページの全文を検索し「会派」0回"}, {"kind": "議会だより", "title": "議会だよりおかがき No.152（令和8年4月25日発行）", "outsideRaw": "委員の候補の姓（p.7）と町民団体の担当者の姓（p.12）があるので raw に入れない。2026-12-31 に全12ページの文字の層を検索し「会派」0回"}, {"kind": "例規集", "title": "岡垣町例規集 「第２編 議会・選挙・監査」の目次（令和8年10月23日現在。例規集の画面で選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F", "reviewed": "「第２編 議会・選挙・監査」の31件（定数・委員会条例・会議規則・政治倫理条例など）の本文をすべて開いて「会派」0回（2026-12-31）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-31 に例規集の全13編の題名を検索し「政務活動費」「政務調査費」0件。議会だより第143号に「本町も同様に、政務活動費を廃止しています。」とある"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "岡垣町議会議員名簿（令和8年4月1日現在）", "outsideRaw": "住所つきの名簿なので raw に入れない。2026-12-31 にページの全文を検索し「会派」0回"}, {"kind": "議会だより", "title": "議会だよりおかがき No.152（令和8年4月25日発行）", "outsideRaw": "委員の候補の姓（p.7）と町民団体の担当者の姓（p.12）があるので raw に入れない。2026-12-31 に全12ページの文字の層を検索し「会派」0回"}, {"kind": "例規集", "title": "岡垣町例規集 第2編の目次（令和8年10月23日現在。例規集の画面で「第２編 議会・選挙・監査」を選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F", "reviewed": "「第２編 議会・選挙・監査」の31件（定数・委員会条例・会議規則・政治倫理条例など）の本文をすべて開いて「会派」0回（2026-12-31）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-31 に例規集の全13編の題名を検索し「政務活動費」「政務調査費」0件。議会だより第143号に「本町も同様に、政務活動費を廃止しています。」とある"}]},
       resolution: {"url": "https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf", "title": "令和8年 第1回岡垣町議会定例会会議結果表", "billNo": "議案第27号", "billName": "令和８年度 岡垣町一般会計予算", "sessionLabel": "令和8年 第1回岡垣町議会定例会", "decidedDate": "2026-03-23", "decidedDateText": "3月23日 13 可決", "farOk": ["billNo", "decidedDate"], "result": "可決"},
     },
   },
   {
     // 遠賀町議会（福岡県遠賀郡・団体コード403849）。会派の記載が見つからない議会（not-found）
     // ⚠ 定数: 今の定数条例は「10人とする」（令和7年条例第19号）だが、施行後の一般選挙から適用で、議決時は13人。議会のページと、議会だよりの「次回の町議会議員選挙から議員定数が13人から10人へ削減される」で確かめた。条例の本文を定数の原文に使わない
-    // 名簿のページは2番が欠員（更新日の表示は2025年10月1日）。賛否が無い議会の画面は現員を出さず、定数だけ。議員ごとの賛否は議会だより No.182 p.6 にあるが、議員でない人の氏名があるので raw に入れない
+    // 名簿のページ（1563.html）は2番が欠員だが、議決の後の版（更新日の表示は2025年10月1日のままで、議会だより No.182 p.6 の当初予算の表には2番の議員がいる）。定数のページ（1576.html）は2021年8月30日更新の前の任期のもの。13人のままだったことは、No.182 の表と No.183（12323.pdf）p.11 の「13人から10人へ削減」で裏づけた。芦屋の議会だより第225号に「芦屋、岡垣、遠賀の日本共産党議員団」がある（docs §6-68）。賛否が無い議会の画面は現員を出さず、定数だけ。議員ごとの賛否は議会だより No.182 p.6 にあるが、議員でない人の氏名があるので raw に入れない
     id: "onga-chogikai-r8",
     title: "令和8年度 遠賀町議会の構成（会派の記載なし）と当初予算の議決",
     publisher: "遠賀町議会",
@@ -91949,7 +91949,7 @@ export const SOURCES: SourceEntry[] = [
       teisu: 13,
       teisuText: "遠賀町では議員定数を条例により13人と定めています",
       teisuUrl: "https://www.town.onga.lg.jp/site/gikai/1576.html",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "遠賀町議会 議員一覧（令和5年5月1日〜令和9年4月30日）", "url": "https://www.town.onga.lg.jp/site/gikai/1563.html"}, {"kind": "議会だより", "title": "遠賀議会だより No.182（2026年4月25日発行）", "outsideRaw": "監査委員の氏名（p.5）と元議長の叙勲の記事（p.12）、生徒の写真があるので raw に入れない。2026-12-31 に全12ページの文字の層を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "遠賀町議会基本条例", "url": "https://www.town.onga.lg.jp/uploaded/attachment/7898.pdf"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "遠賀町議会 議員一覧（令和5年5月1日〜令和9年4月30日）", "url": "https://www.town.onga.lg.jp/site/gikai/1563.html"}, {"kind": "議会だより", "title": "遠賀議会だより No.182（2026年4月25日発行）", "outsideRaw": "監査委員と人権擁護委員の氏名（p.5）と元議長の叙勲の記事（p.12）、生徒の写真があるので raw に入れない。2026-12-31 に全12ページの文字の層を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "遠賀町議会基本条例", "url": "https://www.town.onga.lg.jp/uploaded/attachment/7898.pdf"}]},
       resolution: {"url": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf", "title": "令和８年 第２回遠賀町議会 ３月定例会 審議案件・結果", "billNo": "議案第３５号", "billName": "令和８年度遠賀町一般会計予算", "sessionLabel": "令和８年 第２回遠賀町議会 ３月定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
     },
   },
@@ -91982,7 +91982,7 @@ export const SOURCES: SourceEntry[] = [
       teisu: 13,
       teisuText: "第91条第１項の規定により13人とする",
       teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A916110C4&houcd=H414901010024",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "鞍手町議会 議会議員名簿（令和5年4月30日）", "url": "https://www.town.kurate.lg.jp/gikai/jouhou.html"}, {"kind": "議会だより", "title": "くらて鞍手議会だより No.154（令和8年3月定例会号）", "outsideRaw": "人権擁護委員の氏名（p.11）があるので raw に入れない。2026-12-31 に全20ページの文字の層を検索し「会派」0回"}, {"kind": "例規集", "title": "鞍手町例規集 「第３類 議会・監査」の目次（令和8年11月12日現在。例規集の画面で選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A916110C4", "reviewed": "「第３類 議会・監査」の32件（定数・委員会条例・会議規則・議会の運営に関する基準・政務活動費の条例と規則など）の本文をすべて開いて「会派」0回（2026-12-31）"}, {"kind": "政務活動費", "title": "鞍手町議会政務活動費の交付に関する条例（交付対象は「議員の職にある者」）", "url": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A916110C4&houcd=H425901010001"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "鞍手町議会 議会議員名簿（令和5年4月30日）", "url": "https://www.town.kurate.lg.jp/gikai/jouhou.html"}, {"kind": "議会だより", "title": "鞍手町議会だより No.154（令和8年3月定例会号）", "outsideRaw": "人権擁護委員の氏名（p.11）があるので raw に入れない。2026-12-31 に全20ページの文字の層を検索し「会派」0回"}, {"kind": "例規集", "title": "鞍手町例規集 第3類の目次（令和8年11月12日現在。例規集の画面で「第３類 議会・監査」を選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A916110C4", "reviewed": "「第３類 議会・監査」の32件（定数・委員会条例・会議規則・議会の運営に関する基準・政務活動費の条例と規則など）の本文をすべて開いて「会派」0回（2026-12-31）"}, {"kind": "政務活動費", "title": "鞍手町議会政務活動費の交付に関する条例（交付対象は「議員の職にある者」）", "url": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A916110C4&houcd=H425901010001"}]},
       resolution: {"url": "https://www.town.kurate.lg.jp/gikai/minutes/documents/zengijiroku3-2026.pdf", "title": "令和8年度鞍手町議会第3回臨時会議録（第１号）", "billNo": "議案第３３号", "billName": "令和８年度鞍手町一般会計予算", "sessionLabel": "令和８年 第３回 鞍手町議会臨時会", "decidedDate": "2026-03-30", "decidedDateText": "令和８年３月３０日 第３回臨時会を開会した", "farOk": ["decidedDate"], "result": "原案のとおり可決"},
     },
   },

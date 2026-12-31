@@ -69648,9 +69648,9 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           },
           {
             "kind": "例規集",
-            "title": "岡垣町例規集 「第２編 議会・選挙・監査」の目次（令和8年10月23日現在。例規集の画面で選ぶと出る）",
+            "title": "岡垣町例規集 第2編の目次（令和8年10月23日現在。例規集の画面で「第２編 議会・選挙・監査」を選ぶと出る）",
             "source": {
-              "title": "岡垣町例規集 「第２編 議会・選挙・監査」の目次（令和8年10月23日現在。例規集の画面で選ぶと出る）",
+              "title": "岡垣町例規集 第2編の目次（令和8年10月23日現在。例規集の画面で「第２編 議会・選挙・監査」を選ぶと出る）",
               "localUrl": "/sources/okagaki-chogikai-r8/reiki_mokuji_02.html",
               "originUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F",
               "archiveUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F"
@@ -69771,14 +69771,14 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           },
           {
             "kind": "議会だより",
-            "title": "くらて鞍手議会だより No.154（令和8年3月定例会号）",
+            "title": "鞍手町議会だより No.154（令和8年3月定例会号）",
             "source": null
           },
           {
             "kind": "例規集",
-            "title": "鞍手町例規集 「第３類 議会・監査」の目次（令和8年11月12日現在。例規集の画面で選ぶと出る）",
+            "title": "鞍手町例規集 第3類の目次（令和8年11月12日現在。例規集の画面で「第３類 議会・監査」を選ぶと出る）",
             "source": {
-              "title": "鞍手町例規集 「第３類 議会・監査」の目次（令和8年11月12日現在。例規集の画面で選ぶと出る）",
+              "title": "鞍手町例規集 第3類の目次（令和8年11月12日現在。例規集の画面で「第３類 議会・監査」を選ぶと出る）",
               "localUrl": "/sources/kurate-chogikai-r8/reiki_mokuji_02.html",
               "originUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A916110C4",
               "archiveUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A916110C4"

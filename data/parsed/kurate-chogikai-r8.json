@@ -3,7 +3,7 @@
   "sourceId": "kurate-chogikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-31T02:55:18.218Z",
+  "parsedAt": "2026-12-31T03:13:11.665Z",
   "fiscalYear": "R8",
   "body": "鞍手町議会",
   "seats": 13,
@@ -20,11 +20,11 @@
       },
       {
         "kind": "議会だより",
-        "title": "くらて鞍手議会だより No.154（令和8年3月定例会号）"
+        "title": "鞍手町議会だより No.154（令和8年3月定例会号）"
       },
       {
         "kind": "例規集",
-        "title": "鞍手町例規集 「第３類 議会・監査」の目次（令和8年11月12日現在。例規集の画面で選ぶと出る）",
+        "title": "鞍手町例規集 第3類の目次（令和8年11月12日現在。例規集の画面で「第３類 議会・監査」を選ぶと出る）",
         "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A916110C4"
       },
       {
