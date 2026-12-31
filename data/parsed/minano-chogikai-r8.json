@@ -1,0 +1,152 @@
+{
+  "docType": "council-composition",
+  "sourceId": "minano-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T06:17:05.336Z",
+  "fiscalYear": "R8",
+  "body": "皆野町議会",
+  "seats": 12,
+  "asOf": "2024-03-01",
+  "teisu": 12,
+  "factions": [
+    {
+      "name": "無所属",
+      "seats": 10,
+      "isIndependent": true,
+      "members": [
+        "新井健司",
+        "倉林郁雄",
+        "黒澤広治",
+        "大塚鉄也",
+        "林太平",
+        "若林光雄",
+        "新井達男",
+        "林豊",
+        "四方田実",
+        "宮原睦夫"
+      ],
+      "locator": {
+        "file": "573",
+        "row": 1
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "常山知子"
+      ],
+      "locator": {
+        "file": "573",
+        "row": 2
+      }
+    },
+    {
+      "name": "新社会党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "内海勝男"
+      ],
+      "locator": {
+        "file": "573",
+        "row": 3
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第17号",
+    "billName": "令和８年度皆野町一般会計予算",
+    "sessionLabel": "令和８年皆野町議会第１回定例会",
+    "decidedDate": "2026-03-09",
+    "decidedDateLabel": "令和8年3月9日",
+    "result": "原案可決",
+    "locator": {
+      "file": "04259ec65dfdcf6b3718571b24020cd2-5.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "皆野町議会議員名簿（令和6年3月1日現在）",
+  "resultTitle": "令和８年皆野町議会第１回定例会議案等結果一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "みなのまち議会だより 第57号（令和8年5月1日）p.5 第1回定例会で審議された議案と議員の賛否",
+    "sourceFile": "bf605710cdfc8e94a868a6f06af1bf9e.p5.pdf",
+    "columns": [
+      {
+        "label": "新井健司",
+        "faction": "無所属",
+        "member": "新井健司",
+        "stance": "賛成"
+      },
+      {
+        "label": "倉林郁雄",
+        "faction": "無所属",
+        "member": "倉林郁雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "黒澤広治",
+        "faction": "無所属",
+        "member": "黒澤広治",
+        "stance": "賛成"
+      },
+      {
+        "label": "大塚鉄也",
+        "faction": "無所属",
+        "member": "大塚鉄也",
+        "stance": "賛成"
+      },
+      {
+        "label": "常山知子",
+        "faction": "日本共産党",
+        "member": "常山知子",
+        "stance": "賛成"
+      },
+      {
+        "label": "若林光雄",
+        "faction": "無所属",
+        "member": "若林光雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "新井達男",
+        "faction": "無所属",
+        "member": "新井達男",
+        "stance": "賛成"
+      },
+      {
+        "label": "林豊",
+        "faction": "無所属",
+        "member": "林豊",
+        "stance": "賛成"
+      },
+      {
+        "label": "四方田実",
+        "faction": "無所属",
+        "member": "四方田実",
+        "stance": "賛成"
+      },
+      {
+        "label": "内海勝男",
+        "faction": "新社会党",
+        "member": "内海勝男",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮原睦夫",
+        "faction": "無所属",
+        "member": "宮原睦夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "林太平",
+        "faction": "無所属",
+        "member": "林太平",
+        "stance": "議長"
+      }
+    ]
+  }
+}

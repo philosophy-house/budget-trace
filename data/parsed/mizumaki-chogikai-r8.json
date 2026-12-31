@@ -1,0 +1,188 @@
+{
+  "docType": "council-composition",
+  "sourceId": "mizumaki-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T07:10:25.536Z",
+  "fiscalYear": "R8",
+  "body": "水巻町議会",
+  "seats": 14,
+  "asOf": "2026-02-25",
+  "teisu": 14,
+  "factions": [
+    {
+      "name": "水清会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "白石雄二",
+        "山口秀信",
+        "髙橋惠司",
+        "中山恵",
+        "垣内美由紀"
+      ],
+      "locator": {
+        "file": "gikaidayori242.p1,6.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "光進会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "廣瀬猛",
+        "名倉亮介"
+      ],
+      "locator": {
+        "file": "gikaidayori242.p1,6.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "松野俊子",
+        "水ノ江晴敏",
+        "亀元公一"
+      ],
+      "locator": {
+        "file": "gikaidayori242.p1,6.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "岡田選子",
+        "井手幸子"
+      ],
+      "locator": {
+        "file": "gikaidayori242.p1,6.pdf",
+        "page": 6
+      }
+    },
+    {
+      "name": "無会派議員",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "住吉浩徳",
+        "近藤進也"
+      ],
+      "locator": {
+        "file": "gikaidayori242.p1,6.pdf",
+        "page": 6
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第15号",
+    "billName": "令和8年度水巻町一般会計予算",
+    "sessionLabel": "令和8年第1回水巻町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "20260319kaigiroku.p1,19.pdf",
+      "page": 19
+    }
+  },
+  "rosterTitle": "みずまき議会だより No.242（2026年2月25日）p.6 会派表",
+  "resultTitle": "令和8年第1回水巻町議会定例会 第4回継続会 会議録（3月19日）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "みずまき議会だより No.243（令和8年5月25日）p.8 議案等の審議結果［3月定例会］",
+    "sourceFile": "gikaidayori243.p8.pdf",
+    "columns": [
+      {
+        "label": "山口秀信",
+        "faction": "水清会",
+        "member": "山口秀信",
+        "stance": "賛成"
+      },
+      {
+        "label": "髙橋惠司",
+        "faction": "水清会",
+        "member": "髙橋惠司",
+        "stance": "賛成"
+      },
+      {
+        "label": "中山恵",
+        "faction": "水清会",
+        "member": "中山恵",
+        "stance": "賛成"
+      },
+      {
+        "label": "廣瀬猛",
+        "faction": "光進会",
+        "member": "廣瀬猛",
+        "stance": "賛成"
+      },
+      {
+        "label": "名倉亮介",
+        "faction": "光進会",
+        "member": "名倉亮介",
+        "stance": "賛成"
+      },
+      {
+        "label": "松野俊子",
+        "faction": "公明党",
+        "member": "松野俊子",
+        "stance": "賛成"
+      },
+      {
+        "label": "水ノ江晴敏",
+        "faction": "公明党",
+        "member": "水ノ江晴敏",
+        "stance": "賛成"
+      },
+      {
+        "label": "亀元公一",
+        "faction": "公明党",
+        "member": "亀元公一",
+        "stance": "賛成"
+      },
+      {
+        "label": "岡田選子",
+        "faction": "日本共産党",
+        "member": "岡田選子",
+        "stance": "反対"
+      },
+      {
+        "label": "井手幸子",
+        "faction": "日本共産党",
+        "member": "井手幸子",
+        "stance": "反対"
+      },
+      {
+        "label": "住吉浩徳",
+        "faction": "無会派議員",
+        "member": "住吉浩徳",
+        "stance": "賛成"
+      },
+      {
+        "label": "近藤進也",
+        "faction": "無会派議員",
+        "member": "近藤進也",
+        "stance": "賛成"
+      },
+      {
+        "label": "垣内美由紀",
+        "faction": "水清会",
+        "member": "垣内美由紀",
+        "stance": "賛成"
+      },
+      {
+        "label": "白石雄二",
+        "faction": "水清会",
+        "member": "白石雄二",
+        "stance": "議長"
+      }
+    ]
+  }
+}

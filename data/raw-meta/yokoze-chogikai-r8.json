@@ -1,0 +1,52 @@
+{
+  "sourceId": "yokoze-chogikai-r8",
+  "files": [
+    {
+      "filename": "８．３横瀬町表紙本文.p87,120.pdf",
+      "sha256": "1d01bb0bc9a453c35ad1cbc846af8664c7804bbafe4eeaf20069ca8e0410f38c",
+      "bytes": 260762,
+      "fetchedAt": "2026-12-31T06:16:52.500Z",
+      "fetchedFrom": "https://www.town.yokoze.saitama.jp/wp-content/uploads/2026/06/８．３横瀬町表紙本文.pdf",
+      "excerpt": {
+        "pages": [
+          87,
+          120
+        ],
+        "originalPages": 130,
+        "originalSha256": "4924c3626d563a28c92cb46e3bd843a6080ccb6b3df78e64d54dd54a82bd5576",
+        "originalBytes": 1877693,
+        "reason": "p.10 に新しく着任した地域おこし協力隊員、p.35 に傍聴した住民の姓がある。残した2ページは議員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "No.150.p5.pdf",
+      "sha256": "58d3d2df0ce85722a057dd421ad78563fe6bcdceebe7085f618f1142befaad39",
+      "bytes": 819720,
+      "fetchedAt": "2026-12-31T06:16:53.940Z",
+      "fetchedFrom": "https://www.town.yokoze.saitama.jp/wp-content/uploads/2026/04/No.150.pdf",
+      "excerpt": {
+        "pages": [
+          5
+        ],
+        "originalPages": 8,
+        "originalSha256": "d73075248bfae3cc01852e61b278d48f164da36fd23bc1f75c96dd2873c32967",
+        "originalBytes": 2787168,
+        "reason": "p.1 に児童の顔のわかる写真がある。残した p.5 は議員の氏名だけで、人の写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "63100",
+      "sha256": "413f3efd394fb4d9249de0e574b098c256b3e206459bca94fe477f4416843168",
+      "bytes": 83937,
+      "fetchedAt": "2026-12-31T06:16:54.461Z",
+      "fetchedFrom": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "0bb22574d3892709afad98324ede0d60e4cd64a1b870f454aed2207314ca9450",
+      "bytes": 16243,
+      "fetchedAt": "2026-12-31T06:16:54.937Z",
+      "fetchedFrom": "https://www1.g-reiki.net/yokoze/reiki_taikei/r_taikei_02.html"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "docType": "council-composition",
+  "sourceId": "miho-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T06:18:57.736Z",
+  "fiscalYear": "R8",
+  "body": "美浦村議会",
+  "seats": 10,
+  "asOf": "2026-03-19",
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 10,
+      "isIndependent": true,
+      "members": [
+        "北出攻",
+        "諸岡正明",
+        "松村広志",
+        "小泉嘉忠",
+        "塚本光司",
+        "下村宏",
+        "林昌子",
+        "小泉輝忠",
+        "沼﨑光芳",
+        "山崎幸子"
+      ],
+      "locator": {
+        "file": "1777247748_doc_165_0.p9,11.pdf",
+        "page": 9
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "美浦村議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "議会だより みほ 第153号（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "美浦村議会基本条例（平成27年）",
+        "url": "https://www.vill.miho.lg.jp/reiki_int/reiki_honbun/e057RG00000514.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案27号",
+    "billName": "令和８年度美浦村一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "1777247748_doc_165_0.p9,11.pdf",
+      "page": 9
+    }
+  },
+  "rosterTitle": "議会だより みほ 第153号（令和8年5月1日発行）p.9 議案・審議結果一覧",
+  "resultTitle": "議会だより みほ 第153号（令和8年5月1日発行）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "議会だより みほ 第153号（令和8年5月1日発行）p.9 議案・審議結果一覧",
+    "sourceFile": "1777247748_doc_165_0.p9,11.pdf",
+    "columns": [
+      {
+        "label": "北出攻",
+        "faction": "無会派",
+        "member": "北出攻",
+        "stance": "賛成"
+      },
+      {
+        "label": "諸岡正明",
+        "faction": "無会派",
+        "member": "諸岡正明",
+        "stance": "賛成"
+      },
+      {
+        "label": "松村広志",
+        "faction": "無会派",
+        "member": "松村広志",
+        "stance": "賛成"
+      },
+      {
+        "label": "小泉嘉忠",
+        "faction": "無会派",
+        "member": "小泉嘉忠",
+        "stance": "賛成"
+      },
+      {
+        "label": "塚本光司",
+        "faction": "無会派",
+        "member": "塚本光司",
+        "stance": "賛成"
+      },
+      {
+        "label": "下村宏",
+        "faction": "無会派",
+        "member": "下村宏",
+        "stance": "賛成"
+      },
+      {
+        "label": "林昌子",
+        "faction": "無会派",
+        "member": "林昌子",
+        "stance": "賛成"
+      },
+      {
+        "label": "小泉輝忠",
+        "faction": "無会派",
+        "member": "小泉輝忠",
+        "stance": "賛成"
+      },
+      {
+        "label": "沼﨑光芳",
+        "faction": "無会派",
+        "member": "沼﨑光芳",
+        "stance": "賛成"
+      },
+      {
+        "label": "山崎幸子",
+        "faction": "無会派",
+        "member": "山崎幸子",
+        "stance": "議長"
+      }
+    ]
+  }
+}

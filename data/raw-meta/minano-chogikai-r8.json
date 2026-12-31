@@ -1,0 +1,52 @@
+{
+  "sourceId": "minano-chogikai-r8",
+  "files": [
+    {
+      "filename": "573",
+      "sha256": "10b1f0007edabe57ed6911bf82defb80d6bd71beadbf4bf7a79a2c94e94591d4",
+      "bytes": 109513,
+      "fetchedAt": "2026-12-31T06:16:49.730Z",
+      "fetchedFrom": "https://www.town.minano.saitama.jp/section/gikai/573/"
+    },
+    {
+      "filename": "04259ec65dfdcf6b3718571b24020cd2-5.pdf",
+      "sha256": "1e73ea063bdea5b3d4f08c4721d01c0fd68e595e5123010269dccc5334a26902",
+      "bytes": 146430,
+      "fetchedAt": "2026-12-31T06:16:50.452Z",
+      "fetchedFrom": "https://www.town.minano.saitama.jp/wp-content/uploads/2010/11/04259ec65dfdcf6b3718571b24020cd2-5.pdf"
+    },
+    {
+      "filename": "68f9ad31d1c5dd2728eff3a9d70cab1f.p109,151.pdf",
+      "sha256": "28ea972f2d2c87155071906176dff8744191449da79aff402993c4b1d9f765b8",
+      "bytes": 240584,
+      "fetchedAt": "2026-12-31T06:16:53.862Z",
+      "fetchedFrom": "https://www.town.minano.saitama.jp/wp-content/uploads/2026/06/68f9ad31d1c5dd2728eff3a9d70cab1f.pdf",
+      "excerpt": {
+        "pages": [
+          109,
+          151
+        ],
+        "originalPages": 181,
+        "originalSha256": "6d263dfa5c358b7d42a54f1a3607221459effd257a30f3c27fc3f9cadcb9eac3",
+        "originalBytes": 1569981,
+        "reason": "p.92 に指定管理者の代表者の氏名がある。残した2ページは議員と町長の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "bf605710cdfc8e94a868a6f06af1bf9e.p5.pdf",
+      "sha256": "8ba631b99a4e76673d17fa5aa8574983088b679a402e7bb51c58652e4559dd71",
+      "bytes": 958123,
+      "fetchedAt": "2026-12-31T06:16:55.483Z",
+      "fetchedFrom": "https://www.town.minano.saitama.jp/wp-content/uploads/2012/05/bf605710cdfc8e94a868a6f06af1bf9e.pdf",
+      "excerpt": {
+        "pages": [
+          5
+        ],
+        "originalPages": 10,
+        "originalSha256": "a718343f82629136b6052c89ba976e5a0b403b29cad550c343a29dd563ec8c50",
+        "originalBytes": 7186276,
+        "reason": "表紙に小学校の入学式の児童の顔のわかる写真がある。残した p.5 は議員の氏名と議長の写真だけで、写真に撮影情報は無い（2026-12-31 に画像と文字で確認）"
+      }
+    }
+  ]
+}

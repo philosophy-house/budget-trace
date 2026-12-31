@@ -1,0 +1,163 @@
+{
+  "docType": "council-composition",
+  "sourceId": "mihama-aichi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T07:10:25.259Z",
+  "fiscalYear": "R8",
+  "body": "美浜町議会",
+  "seats": 12,
+  "asOf": "2026-03-17",
+  "teisu": 12,
+  "factions": [
+    {
+      "name": "美浜みらい",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "都筑新悟",
+        "大嵜暁美"
+      ],
+      "locator": {
+        "file": "186202605.p9.pdf",
+        "page": 9
+      }
+    },
+    {
+      "name": "チャレンジみはま",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "廣澤毅",
+        "荒井勝彦",
+        "大岩靖",
+        "丸田博雅"
+      ],
+      "locator": {
+        "file": "186202605.p9.pdf",
+        "page": 9
+      }
+    },
+    {
+      "name": "創世会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "橋場友昭",
+        "野田謙弥",
+        "中須賀敬",
+        "野田増男",
+        "森川元晴"
+      ],
+      "locator": {
+        "file": "186202605.p9.pdf",
+        "page": 9
+      }
+    },
+    {
+      "name": "無会派（茶谷佳宏）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "茶谷佳宏"
+      ],
+      "locator": {
+        "file": "186202605.p9.pdf",
+        "page": 9
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第27号",
+    "billName": "令和８年度美浜町一般会計予算",
+    "sessionLabel": "令和8年 第1回 3月定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "可決",
+    "locator": {
+      "file": "186202605.p9.pdf",
+      "page": 9
+    }
+  },
+  "rosterTitle": "あいち・みはま議会だより No.186（2026年5月1日）p.9 審議結果一覧表（令和8年第1回3月定例会）",
+  "resultTitle": "あいち・みはま議会だより No.186（2026年5月1日）p.9 審議結果一覧表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "あいち・みはま議会だより No.186（2026年5月1日）p.9 審議結果一覧表（令和8年第1回3月定例会）",
+    "sourceFile": "186202605.p9.pdf",
+    "columns": [
+      {
+        "label": "茶谷佳宏",
+        "faction": "無会派（茶谷佳宏）",
+        "member": "茶谷佳宏",
+        "stance": "反対"
+      },
+      {
+        "label": "都筑新悟",
+        "faction": "美浜みらい",
+        "member": "都筑新悟",
+        "stance": "賛成"
+      },
+      {
+        "label": "大嵜暁美",
+        "faction": "美浜みらい",
+        "member": "大嵜暁美",
+        "stance": "賛成"
+      },
+      {
+        "label": "廣澤毅",
+        "faction": "チャレンジみはま",
+        "member": "廣澤毅",
+        "stance": "賛成"
+      },
+      {
+        "label": "荒井勝彦",
+        "faction": "チャレンジみはま",
+        "member": "荒井勝彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "大岩靖",
+        "faction": "チャレンジみはま",
+        "member": "大岩靖",
+        "stance": "賛成"
+      },
+      {
+        "label": "丸田博雅",
+        "faction": "チャレンジみはま",
+        "member": "丸田博雅",
+        "stance": "賛成"
+      },
+      {
+        "label": "橋場友昭",
+        "faction": "創世会",
+        "member": "橋場友昭",
+        "stance": "賛成"
+      },
+      {
+        "label": "野田謙弥",
+        "faction": "創世会",
+        "member": "野田謙弥",
+        "stance": "賛成"
+      },
+      {
+        "label": "中須賀敬",
+        "faction": "創世会",
+        "member": "中須賀敬",
+        "stance": "賛成"
+      },
+      {
+        "label": "森川元晴",
+        "faction": "創世会",
+        "member": "森川元晴",
+        "stance": "賛成"
+      },
+      {
+        "label": "野田増男",
+        "faction": "創世会",
+        "member": "野田増男",
+        "stance": "議長"
+      }
+    ]
+  }
+}
