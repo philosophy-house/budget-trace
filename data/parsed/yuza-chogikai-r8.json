@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yuza-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:30:43.702Z",
+  "fiscalYear": "R8",
+  "body": "遊佐町議会",
+  "seats": 12,
+  "asOf": "2026-03-13",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "遊佐町議会 議員名簿（令和6年3月25日）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "ゆざ議会 172号（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "遊佐町議会基本条例（平成25年条例第32号）",
+        "url": "https://www.town.yuza.yamagata.jp/reiki/reiki_honbun/c442RG00000746.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議第９号",
+    "billName": "令和８年度遊佐町一般会計予算",
+    "sessionLabel": "第585回",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "８．３遊佐町６号.p1,9-10.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "第585回遊佐町議会定例会 会議録（第6号）",
+  "resultTitle": "第585回遊佐町議会定例会 会議録（第6号）"
+}

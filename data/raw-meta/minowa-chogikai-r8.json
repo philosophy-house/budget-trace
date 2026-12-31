@@ -1,0 +1,26 @@
+{
+  "sourceId": "minowa-chogikai-r8",
+  "files": [
+    {
+      "filename": "reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf",
+      "sha256": "9e4ce995d37292ab76f2db8459169afb0c516d04db0020b217824d8f2060289c",
+      "bytes": 78804,
+      "fetchedAt": "2026-12-31T11:30:42.379Z",
+      "fetchedFrom": "https://www.town.minowa.lg.jp/material/files/group/21/reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf"
+    },
+    {
+      "filename": "H27jourei.pdf",
+      "sha256": "3600fd7d27174d60f4e28a3fc7d2236d90969ff601e3de46e21f363b440f451e",
+      "bytes": 183226,
+      "fetchedAt": "2026-12-31T11:30:42.982Z",
+      "fetchedFrom": "https://www.town.minowa.lg.jp/material/files/group/21/H27jourei.pdf"
+    },
+    {
+      "filename": "gikainogaiyou8nendo.pdf",
+      "sha256": "77bad44b5ffc28c2a895d11e201e7371fbe97973132bd86b1ccac4cbbfcddde6",
+      "bytes": 427878,
+      "fetchedAt": "2026-12-31T11:30:43.631Z",
+      "fetchedFrom": "https://www.town.minowa.lg.jp/material/files/group/21/gikainogaiyou8nendo.pdf"
+    }
+  ]
+}
