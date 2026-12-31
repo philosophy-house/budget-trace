@@ -1942,7 +1942,7 @@ export function parseCouncilTranscribed(
         missing.push(`会派が無いことの基準日 ${nf.asOf} が原文「${nf.asOfText}」と合いません`);
       // 原文に日があるのに短く書き写すと、日が黙って落ちる（#668 のレビュー）
       const cut = norm(nf.asOfText).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      if (d == null && views.some((v) => new RegExp(`${cut}\\d+日`).test(v.text))) missing.push(`${nf.url}: 基準日の原文「${nf.asOfText}」の後に日があります — 日まで書いてください`);
+      if (d == null && views.some((v) => new RegExp(`${cut}\\d*日`).test(v.text))) missing.push(`${nf.url}: 基準日の原文「${nf.asOfText}」の後に日があります — 日まで書いてください`);
       // 月までの基準日は、議決の月より前であること（同じ月だと前後が分からない）
       if (d == null ? nf.asOf >= opt.resolution.decidedDate.slice(0, 7) : nf.asOf > opt.resolution.decidedDate) missing.push(`会派が無いことの基準日 ${nf.asOf} が議決日より後です（議決時に無かったことを示さない）`);
       // 会派が無いことの原文は、原典の中で**言い切って終わる**こと。断片だけを見ると「会派がない議員は次のとおり」「会派がないわけでは
