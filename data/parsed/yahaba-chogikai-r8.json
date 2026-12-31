@@ -1,0 +1,227 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yahaba-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:35:06.465Z",
+  "fiscalYear": "R8",
+  "body": "矢巾町議会",
+  "seats": 18,
+  "asOf": "2025-04-01",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "町民の会",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "水本淳一",
+        "髙橋恵",
+        "吉田喜博",
+        "藤原信悦",
+        "高橋安子",
+        "廣田清実"
+      ],
+      "locator": {
+        "file": "gikai237.p22.pdf",
+        "page": 22
+      }
+    },
+    {
+      "name": "新誠会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "昆秀一",
+        "山本好章",
+        "赤丸秀雄"
+      ],
+      "locator": {
+        "file": "gikai237.p22.pdf",
+        "page": 22
+      }
+    },
+    {
+      "name": "矢巾未来の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "谷上知子",
+        "齊藤勝浩",
+        "村松信一"
+      ],
+      "locator": {
+        "file": "gikai237.p22.pdf",
+        "page": 22
+      }
+    },
+    {
+      "name": "不来方",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "横澤駿一",
+        "髙橋敬太",
+        "ササキマサヒロ"
+      ],
+      "locator": {
+        "file": "gikai237.p22.pdf",
+        "page": 22
+      }
+    },
+    {
+      "name": "日本共産党矢巾町議団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "小川文子",
+        "木村豊"
+      ],
+      "locator": {
+        "file": "gikai237.p22.pdf",
+        "page": 22
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "小笠原佳子"
+      ],
+      "locator": {
+        "file": "gikai237.p22.pdf",
+        "page": 22
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第16号",
+    "billName": "令和８年度矢巾町一般会計予算",
+    "sessionLabel": "令和８年矢巾町議会定例会３月会議",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "可決",
+    "locator": {
+      "file": "R0803_14（議案一覧表）結果あり.p1.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "いわてやはば議会だより 237号（令和8年7月24日）p.22 令和７年度 政務活動費の収支状況（会派名と所属議員）",
+  "resultTitle": "令和８年矢巾町議会定例会３月会議 議案一覧表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "いわてやはば議会だより 236号（令和8年4月24日）p.7 各議案の採決状況",
+    "sourceFile": "gikai236.p7.pdf",
+    "columns": [
+      {
+        "label": "髙橋恵",
+        "faction": "町民の会",
+        "member": "髙橋恵",
+        "stance": "賛成"
+      },
+      {
+        "label": "髙橋敬太",
+        "faction": "不来方",
+        "member": "髙橋敬太",
+        "stance": "賛成"
+      },
+      {
+        "label": "横澤駿一",
+        "faction": "不来方",
+        "member": "横澤駿一",
+        "stance": "賛成"
+      },
+      {
+        "label": "ササキマサヒロ",
+        "faction": "不来方",
+        "member": "ササキマサヒロ",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉田喜博",
+        "faction": "町民の会",
+        "member": "吉田喜博",
+        "stance": "賛成"
+      },
+      {
+        "label": "藤原信悦",
+        "faction": "町民の会",
+        "member": "藤原信悦",
+        "stance": "賛成"
+      },
+      {
+        "label": "齊藤勝浩",
+        "faction": "矢巾未来の会",
+        "member": "齊藤勝浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "小川文子",
+        "faction": "日本共産党矢巾町議団",
+        "member": "小川文子",
+        "stance": "反対"
+      },
+      {
+        "label": "木村豊",
+        "faction": "日本共産党矢巾町議団",
+        "member": "木村豊",
+        "stance": "反対"
+      },
+      {
+        "label": "小笠原佳子",
+        "faction": "公明党",
+        "member": "小笠原佳子",
+        "stance": "賛成"
+      },
+      {
+        "label": "山本好章",
+        "faction": "新誠会",
+        "member": "山本好章",
+        "stance": "賛成"
+      },
+      {
+        "label": "高橋安子",
+        "faction": "町民の会",
+        "member": "高橋安子",
+        "stance": "賛成"
+      },
+      {
+        "label": "水本淳一",
+        "faction": "町民の会",
+        "member": "水本淳一",
+        "stance": "賛成"
+      },
+      {
+        "label": "村松信一",
+        "faction": "矢巾未来の会",
+        "member": "村松信一",
+        "stance": "賛成"
+      },
+      {
+        "label": "昆秀一",
+        "faction": "新誠会",
+        "member": "昆秀一",
+        "stance": "賛成"
+      },
+      {
+        "label": "赤丸秀雄",
+        "faction": "新誠会",
+        "member": "赤丸秀雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "谷上知子",
+        "faction": "矢巾未来の会",
+        "member": "谷上知子",
+        "stance": "賛成"
+      },
+      {
+        "label": "廣田清実",
+        "faction": "町民の会",
+        "member": "廣田清実",
+        "stance": "議長"
+      }
+    ]
+  }
+}
