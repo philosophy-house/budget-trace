@@ -1,0 +1,168 @@
+{
+  "docType": "council-composition",
+  "sourceId": "watari-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:54:03.621Z",
+  "fiscalYear": "R8",
+  "body": "亘理町議会",
+  "seats": 15,
+  "asOf": "2026-03-16",
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 15,
+      "isIndependent": true,
+      "members": [
+        "大槻和弘",
+        "高野進",
+        "結城喜和",
+        "鈴木高行",
+        "増田勝郎",
+        "佐藤邦彦",
+        "鈴木秀一",
+        "小野一雄",
+        "鈴木邦彦",
+        "小野明子",
+        "木村満",
+        "佐藤正司",
+        "清水谷結香",
+        "鈴木邦昭",
+        "安藤美重子"
+      ],
+      "locator": {
+        "file": "content_20260403_170116.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "亘理町議会議員名簿（令和8年7月15日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "亘理町 議会だより vol.171（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "亘理町議会基本条例",
+        "url": "https://www.town.watari.miyagi.jp/reiki_int/reiki_honbun/c219RG00000726.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２１号",
+    "billName": "令和８年度亘理町一般会計予算",
+    "sessionLabel": "令和8年3月第13回定例会",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "原案可決",
+    "locator": {
+      "file": "content_20260403_170116.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年3月第13回定例会 議案等の審議結果",
+  "resultTitle": "令和8年3月第13回定例会 議案等の審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年3月第13回定例会 議案等の審議結果",
+    "sourceFile": "content_20260403_170116.pdf",
+    "columns": [
+      {
+        "label": "大槻和弘",
+        "faction": "無会派",
+        "member": "大槻和弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "高野進",
+        "faction": "無会派",
+        "member": "高野進",
+        "stance": "欠席"
+      },
+      {
+        "label": "結城喜和",
+        "faction": "無会派",
+        "member": "結城喜和",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木高行",
+        "faction": "無会派",
+        "member": "鈴木高行",
+        "stance": "賛成"
+      },
+      {
+        "label": "増田勝郎",
+        "faction": "無会派",
+        "member": "増田勝郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤邦彦",
+        "faction": "無会派",
+        "member": "佐藤邦彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木秀一",
+        "faction": "無会派",
+        "member": "鈴木秀一",
+        "stance": "賛成"
+      },
+      {
+        "label": "小野一雄",
+        "faction": "無会派",
+        "member": "小野一雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木邦彦",
+        "faction": "無会派",
+        "member": "鈴木邦彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "小野明子",
+        "faction": "無会派",
+        "member": "小野明子",
+        "stance": "賛成"
+      },
+      {
+        "label": "木村満",
+        "faction": "無会派",
+        "member": "木村満",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤正司",
+        "faction": "無会派",
+        "member": "佐藤正司",
+        "stance": "賛成"
+      },
+      {
+        "label": "清水谷結香",
+        "faction": "無会派",
+        "member": "清水谷結香",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木邦昭",
+        "faction": "無会派",
+        "member": "鈴木邦昭",
+        "stance": "賛成"
+      },
+      {
+        "label": "安藤美重子",
+        "faction": "無会派",
+        "member": "安藤美重子",
+        "stance": "議長"
+      }
+    ]
+  }
+}

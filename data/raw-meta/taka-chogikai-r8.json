@@ -1,0 +1,33 @@
+{
+  "sourceId": "taka-chogikai-r8",
+  "files": [
+    {
+      "filename": "41936_ext_01_0.pdf",
+      "sha256": "2a3d77270659bfdbda646d2f8350c71f832b640152c44e721587628d2eb61700",
+      "bytes": 152568,
+      "fetchedAt": "2026-12-31T03:00:01.259Z",
+      "fetchedFrom": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf"
+    },
+    {
+      "filename": "H424901010023_j.html",
+      "sha256": "185303e99724338a940bbb58797f0bf9160875129dbe647f6b16ca1705fa7be6",
+      "bytes": 39445,
+      "fetchedAt": "2026-12-31T03:00:04.636Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/taka/d1w_reiki/H424901010023/H424901010023_j.html"
+    },
+    {
+      "filename": "H420901010031_j.html",
+      "sha256": "3a220fb76c7f4af15505942047a17a89bde9654a70f097cb9a5f8e44160eedaa",
+      "bytes": 10154,
+      "fetchedAt": "2026-12-31T03:00:07.781Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/taka/d1w_reiki/H420901010031/H420901010031_j.html"
+    },
+    {
+      "filename": "41936_ext_09_61.pdf",
+      "sha256": "998fadf93a5fd10a63e48d9c1fb3cfa385039f38dc40b1de6f9365541ca261ae",
+      "bytes": 58686,
+      "fetchedAt": "2026-12-31T03:00:09.933Z",
+      "fetchedFrom": "https://www.town.taka.lg.jp/files/topics/41936_ext_09_61.pdf"
+    }
+  ]
+}

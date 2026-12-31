@@ -1,0 +1,26 @@
+{
+  "sourceId": "shimamoto-chogikai-r8",
+  "files": [
+    {
+      "filename": "12043.html",
+      "sha256": "a3f39dd79002ef97e4de329fdda0641db77e69315f1194251badd1c9727365dd",
+      "bytes": 25701,
+      "fetchedAt": "2026-12-31T02:51:16.137Z",
+      "fetchedFrom": "https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html"
+    },
+    {
+      "filename": "15491.pdf",
+      "sha256": "84089dfd66037a2e0aadf031e4f1f90b6b5b2ba92a35363887aa81de316701ab",
+      "bytes": 165499,
+      "fetchedAt": "2026-12-31T02:51:18.767Z",
+      "fetchedFrom": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf"
+    },
+    {
+      "filename": "15894.pdf",
+      "sha256": "cdd02eb3db74517586039f1631bb2ec0e92fdbb15101c34a65f238ba95c2e9d5",
+      "bytes": 898631,
+      "fetchedAt": "2026-12-31T02:51:22.078Z",
+      "fetchedFrom": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf"
+    }
+  ]
+}

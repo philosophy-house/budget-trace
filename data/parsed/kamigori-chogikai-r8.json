@@ -1,0 +1,134 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kamigori-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T03:18:46.599Z",
+  "fiscalYear": "R8",
+  "body": "上郡町議会",
+  "seats": 10,
+  "asOf": "2026-03-23",
+  "teisu": 10,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 10,
+      "isIndependent": true,
+      "members": [
+        "柳川貴洋",
+        "井上としひろ",
+        "米田浩樹",
+        "佐野廣一",
+        "澤田正治",
+        "木村公男",
+        "立花照弘",
+        "田渕千洋",
+        "井口まさのり",
+        "河井正人"
+      ],
+      "locator": {
+        "file": "522-6.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "上郡町議会 第20期議会議員一覧（令和8年7月22日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "上郡町議会だより 第137号（令和8年5月8日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "上郡町議会基本条例",
+        "url": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２０号",
+    "billName": "令和８年度上郡町一般会計予算の件",
+    "sessionLabel": "令和８年第１回議会（第522回、定例会）",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "可決",
+    "locator": {
+      "file": "522-6.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和８年第１回議会（第522回、定例会）審議の結果",
+  "resultTitle": "令和８年第１回議会（第522回、定例会）審議の結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和８年第１回議会（第522回、定例会）審議の結果",
+    "sourceFile": "522-6.pdf",
+    "columns": [
+      {
+        "label": "柳川貴洋",
+        "faction": "無会派",
+        "member": "柳川貴洋",
+        "stance": "賛成"
+      },
+      {
+        "label": "井上としひろ",
+        "faction": "無会派",
+        "member": "井上としひろ",
+        "stance": "賛成"
+      },
+      {
+        "label": "米田浩樹",
+        "faction": "無会派",
+        "member": "米田浩樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐野廣一",
+        "faction": "無会派",
+        "member": "佐野廣一",
+        "stance": "賛成"
+      },
+      {
+        "label": "澤田正治",
+        "faction": "無会派",
+        "member": "澤田正治",
+        "stance": "賛成"
+      },
+      {
+        "label": "木村公男",
+        "faction": "無会派",
+        "member": "木村公男",
+        "stance": "賛成"
+      },
+      {
+        "label": "立花照弘",
+        "faction": "無会派",
+        "member": "立花照弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "田渕千洋",
+        "faction": "無会派",
+        "member": "田渕千洋",
+        "stance": "賛成"
+      },
+      {
+        "label": "井口まさのり",
+        "faction": "無会派",
+        "member": "井口まさのり",
+        "stance": "賛成"
+      },
+      {
+        "label": "河井正人",
+        "faction": "無会派",
+        "member": "河井正人",
+        "stance": "議長"
+      }
+    ]
+  }
+}

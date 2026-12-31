@@ -1,0 +1,162 @@
+{
+  "docType": "council-composition",
+  "sourceId": "taka-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T03:04:21.822Z",
+  "fiscalYear": "R8",
+  "body": "多可町議会",
+  "seats": 14,
+  "asOf": "2026-03-26",
+  "teisu": 14,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 14,
+      "isIndependent": true,
+      "members": [
+        "門脇敎蔵",
+        "辻誠一",
+        "藤本一昭",
+        "棚倉修規",
+        "足立晃一",
+        "大山由郎",
+        "杉本真",
+        "時永尚樹",
+        "山本和樹",
+        "こたになおみ",
+        "日原茂樹",
+        "足立吉継",
+        "笹倉政芳",
+        "廣畑幸子"
+      ],
+      "locator": {
+        "file": "41936_ext_01_0.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "多可町議会 議員紹介（令和8年12月31日に確認）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "たか議会だより 第82号（令和8年3月定例会の号）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "多可町議会基本条例",
+        "url": "https://en3-jg.d1-law.com/taka/d1w_reiki/H424901010023/H424901010023_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第3号",
+    "billName": "令和８年度兵庫県多可郡多可町一般会計予算",
+    "sessionLabel": "第139回多可町議会定例会",
+    "decidedDate": "2026-03-26",
+    "decidedDateLabel": "令和8年3月26日",
+    "result": "原案可決",
+    "locator": {
+      "file": "41936_ext_01_0.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "第139回多可町議会定例会 賛否の公表",
+  "resultTitle": "第139回多可町議会定例会 賛否の公表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "第139回多可町議会定例会 賛否の公表",
+    "sourceFile": "41936_ext_01_0.pdf",
+    "columns": [
+      {
+        "label": "門脇敎蔵",
+        "faction": "無会派",
+        "member": "門脇敎蔵",
+        "stance": "賛成"
+      },
+      {
+        "label": "辻誠一",
+        "faction": "無会派",
+        "member": "辻誠一",
+        "stance": "反対"
+      },
+      {
+        "label": "藤本一昭",
+        "faction": "無会派",
+        "member": "藤本一昭",
+        "stance": "賛成"
+      },
+      {
+        "label": "棚倉修規",
+        "faction": "無会派",
+        "member": "棚倉修規",
+        "stance": "賛成"
+      },
+      {
+        "label": "足立晃一",
+        "faction": "無会派",
+        "member": "足立晃一",
+        "stance": "賛成"
+      },
+      {
+        "label": "大山由郎",
+        "faction": "無会派",
+        "member": "大山由郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "杉本真",
+        "faction": "無会派",
+        "member": "杉本真",
+        "stance": "賛成"
+      },
+      {
+        "label": "時永尚樹",
+        "faction": "無会派",
+        "member": "時永尚樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "山本和樹",
+        "faction": "無会派",
+        "member": "山本和樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "こたになおみ",
+        "faction": "無会派",
+        "member": "こたになおみ",
+        "stance": "賛成"
+      },
+      {
+        "label": "日原茂樹",
+        "faction": "無会派",
+        "member": "日原茂樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "足立吉継",
+        "faction": "無会派",
+        "member": "足立吉継",
+        "stance": "賛成"
+      },
+      {
+        "label": "笹倉政芳",
+        "faction": "無会派",
+        "member": "笹倉政芳",
+        "stance": "賛成"
+      },
+      {
+        "label": "廣畑幸子",
+        "faction": "無会派",
+        "member": "廣畑幸子",
+        "stance": "議長"
+      }
+    ]
+  }
+}

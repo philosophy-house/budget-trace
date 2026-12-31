@@ -1,0 +1,19 @@
+{
+  "sourceId": "harima-chogikai-r8",
+  "files": [
+    {
+      "filename": "itirannhyou07.pdf",
+      "sha256": "a6815b742581721876a9235c07779f9d356c9088255c8dd6b4ec775e3d8e1528",
+      "bytes": 35441,
+      "fetchedAt": "2026-12-31T03:00:13.278Z",
+      "fetchedFrom": "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf"
+    },
+    {
+      "filename": "giketu080319.pdf",
+      "sha256": "3a9debfc7aa47357479b121f14a3365d2d3c4ceb72f515863032d5c08a8ee29a",
+      "bytes": 86708,
+      "fetchedAt": "2026-12-31T03:00:15.574Z",
+      "fetchedFrom": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf"
+    }
+  ]
+}
