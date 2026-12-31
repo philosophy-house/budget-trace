@@ -1,0 +1,26 @@
+{
+  "sourceId": "takahata-chogikai-r8",
+  "files": [
+    {
+      "filename": "100000",
+      "sha256": "47b52cce2b6f309b5f4721fb6255e30c13e4f24be140f459060861d6b4579162",
+      "bytes": 119418,
+      "fetchedAt": "2026-12-31T11:30:38.426Z",
+      "fetchedFrom": "https://www.town.takahata.yamagata.dbsr.jp/index.php/100000?Template=document&Id=1543"
+    },
+    {
+      "filename": "bunya_0020000.html",
+      "sha256": "fb4a52e56b0956eb974d775876c9e8e9a436cb4fb3f93aef5b7505f260fd9d69",
+      "bytes": 7331,
+      "fetchedAt": "2026-12-31T11:30:39.016Z",
+      "fetchedFrom": "https://www.town.takahata.yamagata.jp/reiki/bunya_0020000.html"
+    },
+    {
+      "filename": "H351901010011_j.html",
+      "sha256": "3b397e1ab75fb92116a22d3175b05c4f17edec5094e7eff1846fff99c589cfca",
+      "bytes": 13527,
+      "fetchedAt": "2026-12-31T11:30:39.475Z",
+      "fetchedFrom": "https://www.town.takahata.yamagata.jp/reiki/H351901010011/H351901010011_j.html"
+    }
+  ]
+}
