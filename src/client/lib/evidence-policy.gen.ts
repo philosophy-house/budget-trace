@@ -70134,5 +70134,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www1.g-reiki.net/kanie/reiki_honbun/i551RG00000011.html",
     "license": "当サイトのコンテンツの著作権は原則として蟹江町が所有しています。そのため当サイトに掲載されている写真は、「私的使用」または「引用」など著作権法上認められた例外を除き、蟹江町に無断で転用、転載などを行うことはできません。引用・転用・転載を行う場合は、必ず事前にご連絡いただくようにお願いいたします。",
     "target": "page"
+  },
+  "/sources/kaisei-chogikai-r8/441176-1-20260513111351_b6a03de5f3214c.pdf": {
+    "mode": "origin",
+    "href": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/kaisei-chogikai-r8/402-1-20220825194443_b6307529b77a23.pdf": {
+    "mode": "origin",
+    "href": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "file"
+  },
+  "/sources/kaisei-chogikai-r8/g229RG00000010.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.kaisei.kanagawa/reiki_honbun/g229RG00000010.html",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "page"
+  },
+  "/sources/kaisei-chogikai-r8/kaisei_giin_shokai.html": {
+    "mode": "origin",
+    "href": "https://kaiseigikai.kanagawa.jp/representative/",
+    "license": "© 2025 Kaisei Town All Right Reserved.",
+    "target": "file"
   }
 };
