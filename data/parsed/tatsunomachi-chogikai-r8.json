@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tatsunomachi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:31:03.048Z",
+  "fiscalYear": "R8",
+  "body": "辰野町議会",
+  "seats": 14,
+  "asOf": "2026-03-17",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "辰野町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "たつのまち議会だより No.88（令和5年2月）9ページ",
+        "url": "https://www.town.tatsuno.lg.jp/material/files/group/11/88gikai.pdf"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "辰野町議会基本条例（平成23年条例第9号）"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第1号",
+    "billName": "令和8年度辰野町一般会計予算",
+    "sessionLabel": "令和8年第2回辰野町議会定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "可決",
+    "locator": {
+      "file": "2026-3heikai.p1,20.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第2回辰野町議会定例会会議録（16日目）",
+  "resultTitle": "令和8年第2回辰野町議会定例会会議録（16日目）"
+}

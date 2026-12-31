@@ -1,0 +1,49 @@
+{
+  "docType": "council-composition",
+  "sourceId": "takahata-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:30:45.332Z",
+  "fiscalYear": "R8",
+  "body": "高畠町議会",
+  "seats": 15,
+  "asOf": "2026-03-23",
+  "teisu": 15,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "高畠町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "高畠町議会だより No.171（令和8年4月20日号）"
+      },
+      {
+        "kind": "例規集",
+        "title": "高畠町例規集 議会の編の目次",
+        "url": "https://www.town.takahata.yamagata.jp/reiki/bunya_0020000.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議第12号",
+    "billName": "令和8年度高畠町一般会計予算",
+    "sessionLabel": "令和8年第565回定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "可決",
+    "locator": {
+      "file": "100000"
+    }
+  },
+  "rosterTitle": "第565回高畠町議会定例会 会議録（第3号）",
+  "resultTitle": "第565回高畠町議会定例会 会議録（第3号）"
+}

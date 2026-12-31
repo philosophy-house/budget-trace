@@ -1,0 +1,29 @@
+{
+  "sourceId": "oe-chogikai-r8",
+  "files": [
+    {
+      "filename": "202607081110041994bfed868.p171,174.pdf",
+      "sha256": "41c6b33f093cca4197a230fbeaa2ee79db2a5a246e2966899aa2588d9a6492ae",
+      "bytes": 613570,
+      "fetchedAt": "2026-12-31T11:30:09.973Z",
+      "fetchedFrom": "https://www.town.oe.yamagata.jp/files/original/202607081110041994bfed868.pdf",
+      "excerpt": {
+        "pages": [
+          171,
+          174
+        ],
+        "originalPages": 177,
+        "originalSha256": "a6ab98e68b2b5900ab9b5e901233add68582995922cc199fb495834ab5dfcae4",
+        "originalBytes": 1436458,
+        "reason": "会議録は全177ページで、一般質問などに議員と職員のほかの人や事業者の話が出る（p.36 など）。残した2ページにある氏名は議長だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "115",
+      "sha256": "f3fc0a20c99ea8b65eca3160565e4cfe46f95f093fc33291540338e9ba83ad69",
+      "bytes": 36461,
+      "fetchedAt": "2026-12-31T11:30:10.815Z",
+      "fetchedFrom": "https://www.town.oe.yamagata.jp/government/chousei/council/115"
+    }
+  ]
+}

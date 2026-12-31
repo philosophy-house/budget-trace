@@ -1,0 +1,26 @@
+{
+  "sourceId": "asahi-nagano-songikai-r8",
+  "files": [
+    {
+      "filename": "r8_giketsukekka_3t.pdf",
+      "sha256": "b08684afb42b8f52e976f0fbca448508e293389e4074a67393751f2a56ae6c9c",
+      "bytes": 122400,
+      "fetchedAt": "2026-12-31T11:27:48.859Z",
+      "fetchedFrom": "https://www.vill.asahi.nagano.jp/material/files/group/2/r8_giketsukekka_3t.pdf"
+    },
+    {
+      "filename": "669.html",
+      "sha256": "29edc652fc1aeaad58fa7d48462e8bace5e43cf1760658ade2c8f8b9cc5581d1",
+      "bytes": 61062,
+      "fetchedAt": "2026-12-31T11:27:49.717Z",
+      "fetchedFrom": "https://www.vill.asahi.nagano.jp/special/asahimuragikai/songikainoshikumi/669.html"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "1adea171da9539c1c50470b94d76684f0c247591d2c506ed24669bca98d6f6e6",
+      "bytes": 21587,
+      "fetchedAt": "2026-12-31T11:29:43.473Z",
+      "fetchedFrom": "https://www1.g-reiki.net/vill.asahi.nagano/reiki_taikei/r_taikei_02.html"
+    }
+  ]
+}

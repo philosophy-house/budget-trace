@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nagawa-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:31:02.887Z",
+  "fiscalYear": "R8",
+  "body": "長和町議会",
+  "seats": 10,
+  "asOf": "2026-03-23",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "長和町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "ながわまち議会だより 第82号（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "長和町議会基本条例",
+        "url": "https://en3-jg.d1-law.com/nagawa/d1w_reiki/H430901010018/H430901010018_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２９号",
+    "billName": "令和８年度一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "可決",
+    "locator": {
+      "file": "r8nen3teireikaikaigiroku.p1,158,160,200.pdf",
+      "page": 200
+    }
+  },
+  "rosterTitle": "令和8年3月定例会 長和町議会会議録",
+  "resultTitle": "令和8年3月定例会 長和町議会会議録"
+}
