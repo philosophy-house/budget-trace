@@ -2584,6 +2584,14 @@
       "checkedAt": "2026-10-31T03:29:43.277Z"
     },
     {
+      "sourceId": "ami-chogikai-r8",
+      "url": "https://www.town.ami.lg.jp/0000000307.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231053329/https://www.town.ami.lg.jp/0000000307.html",
+      "waybackTimestamp": "20261231053329",
+      "checkedAt": "2026-12-31T05:56:47.308Z"
+    },
+    {
       "sourceId": "anan-yosan-gaiyou-r6",
       "url": "https://www.city.anan.tokushima.jp/docs/2024030700066/",
       "kind": "landing",
@@ -7961,6 +7969,25 @@
       "checkedAt": "2026-09-14T15:13:31.832Z"
     },
     {
+      "sourceId": "chihayaakasaka-songikai-r8",
+      "url": "https://www.vill.chihayaakasaka.osaka.jp/kakuka/gikai/2_1/458.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231042221/https://www.vill.chihayaakasaka.osaka.jp/kakuka/gikai/2_1/458.html",
+      "waybackTimestamp": "20261231042221",
+      "checkedAt": "2026-12-31T04:34:45.110Z"
+    },
+    {
+      "sourceId": "chihayaakasaka-songikai-r8",
+      "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231042008/https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf",
+      "waybackTimestamp": "20261231042008",
+      "checkedAt": "2026-12-31T04:34:43.094Z",
+      "sha256Match": true,
+      "waybackBytes": 1479683,
+      "rawSha256": "0da9a77a6d0bcebf416503e9d6a406987cccdc94934438bc79a1431078e88dff"
+    },
+    {
       "sourceId": "chikujo-yosansho-r8",
       "url": "https://www.town.chikujo.fukuoka.jp/s009/020/020/050/030/010/01_R8tousyo.pdf",
       "kind": "file",
@@ -9359,6 +9386,14 @@
       "checkedAt": "2026-09-14T07:14:07.562Z",
       "sha256Match": true,
       "rawSha256": "ce98ece87ab15e91b8e7cd59d116bae94078a84ce73b1fd0bef306504dfde9bb"
+    },
+    {
+      "sourceId": "daigo-chogikai-r8",
+      "url": "https://www.town.daigo.ibaraki.jp/page/dir003330.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231082523/https://www.town.daigo.ibaraki.jp/page/dir003330.html",
+      "waybackTimestamp": "20261231082523",
+      "checkedAt": "2026-12-31T10:53:56.987Z"
     },
     {
       "sourceId": "daigo-yosansho-r2",
@@ -13976,6 +14011,17 @@
       "rawSha256": "5a8f6daedbc465853edc09d897b66810711980b32c4cafdeae07d32d1cc1d096"
     },
     {
+      "sourceId": "fuso-chogikai-r8",
+      "url": "https://www.kensakusystem.jp/fuso/cgi-bin3/GetText3.exe?7dqk207rem2n02i7ej/R080325A/14/10/1//0/0",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231082835/https://www.kensakusystem.jp/fuso/cgi-bin3/GetText3.exe?7dqk207rem2n02i7ej/R080325A/14/10/1//0/0",
+      "waybackTimestamp": "20261231082835",
+      "checkedAt": "2026-12-31T10:54:05.495Z",
+      "sha256Match": true,
+      "waybackBytes": 6285,
+      "rawSha256": "93c2547d2392e608fe9e4ab6814144b89cef792833d85cc4d707c1929576e6d6"
+    },
+    {
       "sourceId": "fuso-yosansho-r2",
       "url": "https://www.town.fuso.lg.jp/chousei/1002205/1002563/1002565.html",
       "kind": "landing",
@@ -15241,6 +15287,36 @@
       "waybackUrl": "https://web.archive.org/web/20261203080723/https://www.city.gojo.lg.jp/shisei_soshiki/zaisei/7/19273.html",
       "waybackTimestamp": "20261203080723",
       "checkedAt": "2026-12-10T12:50:28.300Z"
+    },
+    {
+      "sourceId": "goka-chogikai-r8",
+      "url": "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231053509/https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf",
+      "waybackTimestamp": "20261231053509",
+      "checkedAt": "2026-12-31T05:56:51.705Z",
+      "sha256Match": true,
+      "waybackBytes": 104296,
+      "rawSha256": "2af133826f3be25d8c40abdb76f5ea034db5b51dcc8e2e4941efcd85b9643d3a"
+    },
+    {
+      "sourceId": "goka-chogikai-r8",
+      "url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231053747/https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html",
+      "waybackTimestamp": "20261231053747",
+      "checkedAt": "2026-12-31T05:56:53.606Z",
+      "sha256Match": true,
+      "waybackBytes": 17654,
+      "rawSha256": "e80e6442378d0616a2fca2672f46ece40c04931e118f3613407d056b74c1bfb8"
+    },
+    {
+      "sourceId": "goka-chogikai-r8",
+      "url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/shingikeeka-kaigiroku/reiwa8nen/page006377.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231053651/https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/shingikeeka-kaigiroku/reiwa8nen/page006377.html",
+      "waybackTimestamp": "20261231053651",
+      "checkedAt": "2026-12-31T05:56:54.466Z"
     },
     {
       "sourceId": "goka-yosan-gaiyou-r2",
@@ -18844,6 +18920,17 @@
       "rawSha256": "3d4127856854157ec664922330e3d00a5cc2ed8766d56601b2d7684b2a24c48a"
     },
     {
+      "sourceId": "harima-chogikai-r8",
+      "url": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260608052721/https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf",
+      "waybackTimestamp": "20260608052721",
+      "checkedAt": "2026-12-31T05:43:22.572Z",
+      "sha256Match": true,
+      "waybackBytes": 86708,
+      "rawSha256": "3a9debfc7aa47357479b121f14a3365d2d3c4ceb72f515863032d5c08a8ee29a"
+    },
+    {
       "sourceId": "harima-kanbetsu-r2",
       "url": "https://www.town.harima.lg.jp/somu/chosejoho/yosan/gaiyo/documents/r2-02-01sainyuu.pdf",
       "kind": "file",
@@ -19459,6 +19546,39 @@
       "waybackUrl": "https://web.archive.org/web/20260608121755/https://www.city.hasuda.saitama.jp/zaise/shise/zaise/yosansho/yosan.html",
       "waybackTimestamp": "20260608121755",
       "checkedAt": "2026-10-21T21:20:14.679Z"
+    },
+    {
+      "sourceId": "hatoyama-chogikai-r8",
+      "url": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250703095132/https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html",
+      "waybackTimestamp": "20250703095132",
+      "checkedAt": "2026-12-31T05:37:21.035Z",
+      "sha256Match": true,
+      "waybackBytes": 42499,
+      "rawSha256": "deec26d05bdcb12548cd0a25871c558f8844807f9d876695bc9661f048ccddf6"
+    },
+    {
+      "sourceId": "hatoyama-chogikai-r8",
+      "url": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231053730/https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf",
+      "waybackTimestamp": "20261231053730",
+      "checkedAt": "2026-12-31T06:20:19.167Z",
+      "sha256Match": true,
+      "waybackBytes": 314378,
+      "rawSha256": "a584f3b12c73737ac948c1637ff968581b25d574455bd25e8fe759fa68e3ce5d"
+    },
+    {
+      "sourceId": "hatoyama-chogikai-r8",
+      "url": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/news/page003712.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260612141414/https://www.town.hatoyama.saitama.jp/gyousei/gikai/news/page003712.html",
+      "waybackTimestamp": "20260612141414",
+      "checkedAt": "2026-12-31T05:37:21.964Z",
+      "sha256Match": true,
+      "waybackBytes": 17323,
+      "rawSha256": "79dbf64fe9d3fa355f0d762ce38e3344cfea1055fa1a5c92b60347f78eab04e0"
     },
     {
       "sourceId": "hatoyama-yosansho-r5",
@@ -20597,6 +20717,50 @@
       "waybackUrl": "https://web.archive.org/web/20261217162906/https://www.hiezu.jp/%E4%BA%88%E7%AE%97-%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%E5%BA%A6/",
       "waybackTimestamp": "20261217162906",
       "checkedAt": "2026-12-17T18:09:22.233Z"
+    },
+    {
+      "sourceId": "higashichichibu-songikai-r8",
+      "url": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_honbun/e368RG00000009.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231041708/https://www.vill.higashichichibu.saitama.jp/reiki/reiki_honbun/e368RG00000009.html",
+      "waybackTimestamp": "20261231041708",
+      "checkedAt": "2026-12-31T04:27:28.544Z",
+      "sha256Match": true,
+      "waybackBytes": 9809,
+      "rawSha256": "d9d7909a12149a51738210493ef17d88b43522865f66ba927da5293766554d43"
+    },
+    {
+      "sourceId": "higashichichibu-songikai-r8",
+      "url": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260306084719/https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html",
+      "waybackTimestamp": "20260306084719",
+      "checkedAt": "2026-12-31T04:16:23.993Z",
+      "sha256Match": false,
+      "waybackBytes": 18044,
+      "rawSha256": "8eb328996f7c16df1847fdbfa1bebc7d9e3422ac3b3a4643378ca11dee12d7e4"
+    },
+    {
+      "sourceId": "higashichichibu-songikai-r8",
+      "url": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/5663.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260313013911/https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/5663.pdf",
+      "waybackTimestamp": "20260313013911",
+      "checkedAt": "2026-12-31T04:16:21.010Z",
+      "sha256Match": true,
+      "waybackBytes": 41195,
+      "rawSha256": "b0eb6c851cb58fb963e961ed7518c7e6c49b7b3549664a6964622db418f923c4"
+    },
+    {
+      "sourceId": "higashichichibu-songikai-r8",
+      "url": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231041703/https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf",
+      "waybackTimestamp": "20261231041703",
+      "checkedAt": "2026-12-31T04:27:24.462Z",
+      "sha256Match": true,
+      "waybackBytes": 982025,
+      "rawSha256": "8f39bcab21e0e501089a04a687bfe416e5284e4b1534f58d47093c5054268bf6"
     },
     {
       "sourceId": "higashichichibu-yosansho-r6",
@@ -24038,6 +24202,47 @@
       "sha256Match": true,
       "waybackBytes": 1159650,
       "rawSha256": "d335dc2557af5579a41ae088ba7c351e437761900a4d36e83a6bcb18a5eb069a"
+    },
+    {
+      "sourceId": "hisayama-chogikai-r8",
+      "url": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260710173813/https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html",
+      "waybackTimestamp": "20260710173813",
+      "checkedAt": "2026-12-31T05:49:21.400Z",
+      "sha256Match": false,
+      "waybackBytes": 56352,
+      "rawSha256": "af69bc4013a1b7645346c90897e79198cb9860e343de5f5b468b35e2032a6d3d"
+    },
+    {
+      "sourceId": "hisayama-chogikai-r8",
+      "url": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/index.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231054938/https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/index.html",
+      "waybackTimestamp": "20261231054938",
+      "checkedAt": "2026-12-31T06:16:28.391Z"
+    },
+    {
+      "sourceId": "hisayama-chogikai-r8",
+      "url": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231054909/https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf",
+      "waybackTimestamp": "20261231054909",
+      "checkedAt": "2026-12-31T06:16:27.450Z",
+      "sha256Match": true,
+      "waybackBytes": 201460,
+      "rawSha256": "16f25c816e0ce0887c00d770b931aea9f24d42c1c3a8b8cff2c518b8be92cd79"
+    },
+    {
+      "sourceId": "hisayama-chogikai-r8",
+      "url": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250219045930/https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf",
+      "waybackTimestamp": "20250219045930",
+      "checkedAt": "2026-12-31T05:49:10.876Z",
+      "sha256Match": true,
+      "waybackBytes": 541413,
+      "rawSha256": "23af36c6ca30d45c51c1f94c4e751241fd6ee4598484eada3aa7cc0940024698"
     },
     {
       "sourceId": "hisayama-yosansho-r6",
@@ -29595,6 +29800,18 @@
       "waybackUrl": "https://web.archive.org/web/20260508125823/https://www.city.inabe.mie.jp/shisei/zaisei/yosan/1015314.html",
       "waybackTimestamp": "20260508125823",
       "checkedAt": "2026-10-26T13:53:07.667Z"
+    },
+    {
+      "sourceId": "inagawa-chogikai-r8",
+      "url": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/4/3036.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261211221713/https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/4/3036.html",
+      "waybackTimestamp": "20261211221713",
+      "checkedAt": "2026-12-31T10:56:05.652Z",
+      "sha256Match": false,
+      "waybackBytes": 58959,
+      "rawSha256": "7db25686758b9a915e7ffc322e80979afdd2317bbae69c781b2ea32683457d64",
+      "waybackPartial": true
     },
     {
       "sourceId": "inagawa-yosan-gaiyou-r2",
@@ -35844,6 +36061,48 @@
       "rawSha256": "81fb2946e30f35d6d7a61eabd61ffa4fd8f2f0c56aa47505b953a40196fbd2dc"
     },
     {
+      "sourceId": "kaisei-chogikai-r8",
+      "url": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20240719205038/https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf",
+      "waybackTimestamp": "20240719205038",
+      "checkedAt": "2026-12-31T04:18:03.460Z",
+      "sha256Match": true,
+      "waybackBytes": 121239,
+      "rawSha256": "db23117a5787a81eb011fd8a2a0bb0ae274e9f302d67d584ad1a70bd28cfc661"
+    },
+    {
+      "sourceId": "kaisei-chogikai-r8",
+      "url": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260814123425/https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf",
+      "waybackTimestamp": "20260814123425",
+      "checkedAt": "2026-12-31T04:18:01.181Z",
+      "sha256Match": true,
+      "waybackBytes": 231507,
+      "rawSha256": "9c697d63d4ac14c5329e35d19a8addbba83f4b9ce9681f9caef201eccc45fac9"
+    },
+    {
+      "sourceId": "kaisei-chogikai-r8",
+      "url": "https://kaiseigikai.kanagawa.jp/minutes/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231041926/https://kaiseigikai.kanagawa.jp/minutes/",
+      "waybackTimestamp": "20261231041926",
+      "checkedAt": "2026-12-31T04:34:27.449Z"
+    },
+    {
+      "sourceId": "kaisei-chogikai-r8",
+      "url": "https://kaiseigikai.kanagawa.jp/representative/",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260618043059/https://kaiseigikai.kanagawa.jp/representative/",
+      "waybackTimestamp": "20260618043059",
+      "checkedAt": "2026-12-31T04:18:18.120Z",
+      "sha256Match": false,
+      "waybackBytes": 159369,
+      "rawSha256": "6121ccadda61d3419b7a00c9c0fae6ccefb9dcdddc87739b78b7ed8dff45e0a6",
+      "waybackPartial": true
+    },
+    {
       "sourceId": "kaisei-yosan-gaiyou-r2",
       "url": "https://www.town.kaisei.kanagawa.jp/div/zaimu/pdf/R2yosan/R2yosanannogaiyou.pdf",
       "kind": "file",
@@ -37589,6 +37848,47 @@
       "rawSha256": "886955dec5b13568be9dfe3c144dd4b092d34e76281aebf892d2fa0ea51b7bd2"
     },
     {
+      "sourceId": "kami-miyagi-chogikai-r8",
+      "url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/giketsukekka/5582.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231040117/https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/giketsukekka/5582.html",
+      "waybackTimestamp": "20261231040117",
+      "checkedAt": "2026-12-31T04:26:47.600Z"
+    },
+    {
+      "sourceId": "kami-miyagi-chogikai-r8",
+      "url": "https://www.town.kami.miyagi.jp/material/files/group/42/r8-1t-hyouketu.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231040008/https://www.town.kami.miyagi.jp/material/files/group/42/r8-1t-hyouketu.pdf",
+      "waybackTimestamp": "20261231040008",
+      "checkedAt": "2026-12-31T04:26:39.897Z",
+      "sha256Match": true,
+      "waybackBytes": 300698,
+      "rawSha256": "8235aa61f5284f6abd9ef43de5fe281f1564d13cb197be318a2ac775d44b8fee"
+    },
+    {
+      "sourceId": "kami-miyagi-chogikai-r8",
+      "url": "https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000909.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231040050/https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000909.html",
+      "waybackTimestamp": "20261231040050",
+      "checkedAt": "2026-12-31T04:26:42.992Z",
+      "sha256Match": true,
+      "waybackBytes": 36381,
+      "rawSha256": "762a9d987f98eeb5cb02b3f78ba5576ece194cbf66aab48cafa6824c80d0afec"
+    },
+    {
+      "sourceId": "kami-miyagi-chogikai-r8",
+      "url": "https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000910.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231040100/https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000910.html",
+      "waybackTimestamp": "20261231040100",
+      "checkedAt": "2026-12-31T04:26:46.712Z",
+      "sha256Match": true,
+      "waybackBytes": 7217,
+      "rawSha256": "2c5077e51c0f5b765a8c2e66fc0f1658eb8e45a1ad91e36b1ee1806bfd2c73ce"
+    },
+    {
       "sourceId": "kami-miyagi-yosansho-r6",
       "url": "https://www.town.kami.miyagi.jp/choseijoho/gyozaisei/zaisei_yosan_kessan/4151.html",
       "kind": "landing",
@@ -37699,6 +37999,36 @@
       "sha256Match": true,
       "waybackBytes": 3485455,
       "rawSha256": "3b7d5eb9bca25ff4124df0c48e86d9b6a6b944ed13a33ff37d53dd66677350c6"
+    },
+    {
+      "sourceId": "kamigori-chogikai-r8",
+      "url": "http://www.kensakusystem.jp/kamigori/cgi-bin3/GetText3.exe?w7o8zwvr1rphhr5qpl/R080323A/2572/10/1//0/0",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231054106/http://www.kensakusystem.jp/kamigori/cgi-bin3/GetText3.exe?w7o8zwvr1rphhr5qpl/R080323A/2572/10/1//0/0",
+      "waybackTimestamp": "20261231054106",
+      "checkedAt": "2026-12-31T08:35:02.933Z",
+      "sha256Match": true,
+      "waybackBytes": 1200,
+      "rawSha256": "d493c31039bdd070e8c424a528ba109494e48eeaf0a8cad36776f54ac7fd399d"
+    },
+    {
+      "sourceId": "kamigori-chogikai-r8",
+      "url": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231082140/https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html",
+      "waybackTimestamp": "20261231082140",
+      "checkedAt": "2026-12-31T10:53:47.440Z",
+      "sha256Match": false,
+      "waybackBytes": 54487,
+      "rawSha256": "41285ed304313684023a1a9111795036205904912fa744924cbb890409ebd27d"
+    },
+    {
+      "sourceId": "kamigori-chogikai-r8",
+      "url": "https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231054246/https://www.town.kamigori.hyogo.jp/tyoseizyoho/gikai/6452.html",
+      "waybackTimestamp": "20261231054246",
+      "checkedAt": "2026-12-31T08:35:03.871Z"
     },
     {
       "sourceId": "kamigori-tousho-gaiyou-r5",
@@ -38863,6 +39193,36 @@
       "rawSha256": "d3013f0efc308a1633a360241890379266526cfc8ff4644451b1ab0f995bde9e"
     },
     {
+      "sourceId": "kanan-chogikai-r8",
+      "url": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4525.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260606230958/https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4525.html",
+      "waybackTimestamp": "20260606230958",
+      "checkedAt": "2026-12-31T04:19:47.390Z",
+      "sha256Match": true,
+      "waybackBytes": 77544,
+      "rawSha256": "37be21eb098ff2dff70a9ae3be7dcadb2c09b640e0769cf6e85a709a7e5703e4"
+    },
+    {
+      "sourceId": "kanan-chogikai-r8",
+      "url": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/index.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231042056/https://www.town.kanan.osaka.jp/gyoseijoho/gikai/index.html",
+      "waybackTimestamp": "20261231042056",
+      "checkedAt": "2026-12-31T04:34:37.071Z"
+    },
+    {
+      "sourceId": "kanan-chogikai-r8",
+      "url": "https://www.town.kanan.osaka.jp/material/files/group/22/R0803_teirei-kekka.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260722074300/https://www.town.kanan.osaka.jp/material/files/group/22/R0803_teirei-kekka.pdf",
+      "waybackTimestamp": "20260722074300",
+      "checkedAt": "2026-12-31T04:19:44.778Z",
+      "sha256Match": true,
+      "waybackBytes": 99989,
+      "rawSha256": "55951d2faba04a532edd815b63c433ff179a3260d2e17dbe8f24c2cbddfa8969"
+    },
+    {
       "sourceId": "kanan-yosansho-r2",
       "url": "https://www.town.kanan.osaka.jp/gyoseijoho/gyozaisei/1/4332.html",
       "kind": "landing",
@@ -39317,6 +39677,14 @@
       "sha256Match": true,
       "waybackBytes": 775970,
       "rawSha256": "ec2bfa9d76f65914e204c2c11e476856566f30bc8ad4f367ccd1daa250895402"
+    },
+    {
+      "sourceId": "kanie-chogikai-r8",
+      "url": "https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231041911/https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html",
+      "waybackTimestamp": "20261231041911",
+      "checkedAt": "2026-12-31T04:34:26.541Z"
     },
     {
       "sourceId": "kanie-yosansho-r2",
@@ -42932,6 +43300,14 @@
       "sha256Match": true,
       "waybackBytes": 1137933,
       "rawSha256": "b0281b98754e6f4f01077d8bbfffe77675123d4b7a3d210cef8e52da5d4553be"
+    },
+    {
+      "sourceId": "kawachi-ibaraki-chogikai-r8",
+      "url": "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231053327/https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html",
+      "waybackTimestamp": "20261231053327",
+      "checkedAt": "2026-12-31T05:56:48.138Z"
     },
     {
       "sourceId": "kawachi-ibaraki-yosansho-r3",
@@ -62608,6 +62984,14 @@
       "checkedAt": "2026-12-10T18:34:35.879Z"
     },
     {
+      "sourceId": "mihama-aichi-chogikai-r8",
+      "url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/index.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231082856/https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/index.html",
+      "waybackTimestamp": "20261231082856",
+      "checkedAt": "2026-12-31T10:54:06.778Z"
+    },
+    {
       "sourceId": "mihama-fukui-yosan-setsumei-r2",
       "url": "https://www.town.fukui-mihama.lg.jp/",
       "kind": "landing",
@@ -62894,6 +63278,17 @@
       "sha256Match": true,
       "waybackBytes": 1743252,
       "rawSha256": "d9a1f5f97ae7fd7c59fe5a8c804985853a506c0418e51ee20a2b0099ecbfdd8c"
+    },
+    {
+      "sourceId": "miho-songikai-r8",
+      "url": "https://www.vill.miho.lg.jp/reiki_int/reiki_honbun/e057RG00000514.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231082532/https://www.vill.miho.lg.jp/reiki_int/reiki_honbun/e057RG00000514.html",
+      "waybackTimestamp": "20261231082532",
+      "checkedAt": "2026-12-31T10:55:35.269Z",
+      "sha256Match": true,
+      "waybackBytes": 51900,
+      "rawSha256": "9188e57050a1e937a9717a7dc2b4e0b232a1f925ebff0ab0d4c64e675bc8c2ab"
     },
     {
       "sourceId": "miho-yosansho-r2",
@@ -64763,6 +65158,28 @@
       "checkedAt": "2026-12-18T01:39:19.425Z"
     },
     {
+      "sourceId": "minamisanriku-chogikai-r8",
+      "url": "https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000646.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231082320/https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000646.html",
+      "waybackTimestamp": "20261231082320",
+      "checkedAt": "2026-12-31T10:53:52.911Z",
+      "sha256Match": true,
+      "waybackBytes": 5860,
+      "rawSha256": "deffd87a517370388aee9c06f3cb44f61b78e75a1944d3e248985df91d8ba741"
+    },
+    {
+      "sourceId": "minamisanriku-chogikai-r8",
+      "url": "https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000878.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231082309/https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000878.html",
+      "waybackTimestamp": "20261231082309",
+      "checkedAt": "2026-12-31T10:53:50.556Z",
+      "sha256Match": true,
+      "waybackBytes": 18206,
+      "rawSha256": "28d159aad5fc43cc707997d2ad44d7951c157c95b9c6a23e8c7b6f8de04a40b8"
+    },
+    {
       "sourceId": "minamisanriku-yosansho-r8",
       "url": "https://www.town.minamisanriku.miyagi.jp/chosei/shisaku-keikaku/2/1/8147.html",
       "kind": "landing",
@@ -65333,6 +65750,18 @@
       "sha256Match": true,
       "waybackBytes": 1341827,
       "rawSha256": "598ed6a448885e1966be26e23693fbb507df4bce7feab878ee5cdacd302bd1bd"
+    },
+    {
+      "sourceId": "minano-chogikai-r8",
+      "url": "https://www.town.minano.saitama.jp/section/gikai/573/",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260808155123/https://www.town.minano.saitama.jp/section/gikai/573/",
+      "waybackTimestamp": "20260808155123",
+      "checkedAt": "2026-12-31T10:55:48.593Z",
+      "sha256Match": false,
+      "waybackBytes": 108946,
+      "rawSha256": "10b1f0007edabe57ed6911bf82defb80d6bd71beadbf4bf7a79a2c94e94591d4",
+      "waybackPartial": true
     },
     {
       "sourceId": "minano-yosansho-r7",
@@ -66645,6 +67074,47 @@
       "rawSha256": "e6fc56c44fbbc4263de3c4f1f66859463b0e8a95e3f184358b21465b1a679e99"
     },
     {
+      "sourceId": "misaki-osaka-chogikai-r8",
+      "url": "https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231042245/https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf",
+      "waybackTimestamp": "20261231042245",
+      "checkedAt": "2026-12-31T04:34:50.844Z",
+      "sha256Match": true,
+      "waybackBytes": 86400,
+      "rawSha256": "4d88bf52bb56541772ed5839ce9a9544d80ef2e59d7e2b2f6f30bc6efd605f41"
+    },
+    {
+      "sourceId": "misaki-osaka-chogikai-r8",
+      "url": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231042231/https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf",
+      "waybackTimestamp": "20261231042231",
+      "checkedAt": "2026-12-31T04:34:53.259Z",
+      "sha256Match": true,
+      "waybackBytes": 162747,
+      "rawSha256": "10b59b613b8439ecc9d784d0e082ab8f914789ce91ece89417f643e52220d77e"
+    },
+    {
+      "sourceId": "misaki-osaka-chogikai-r8",
+      "url": "https://www.town.misaki.osaka.jp/soshiki/gikai/chogikai/ginmeibo/5643.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260809155803/https://www.town.misaki.osaka.jp/soshiki/gikai/chogikai/ginmeibo/5643.html",
+      "waybackTimestamp": "20260809155803",
+      "checkedAt": "2026-12-31T04:22:26.114Z",
+      "sha256Match": false,
+      "waybackBytes": 39633,
+      "rawSha256": "3c08f1a352f1c30e64c20885424a7efe4f99e2fee35ee5a348c96c30d3cce734"
+    },
+    {
+      "sourceId": "misaki-osaka-chogikai-r8",
+      "url": "https://www.town.misaki.osaka.jp/soshiki/gikai/chogikai/index.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231042402/https://www.town.misaki.osaka.jp/soshiki/gikai/chogikai/index.html",
+      "waybackTimestamp": "20261231042402",
+      "checkedAt": "2026-12-31T04:34:54.175Z"
+    },
+    {
       "sourceId": "misaki-yosan-r2",
       "url": "https://www.town.misaki.osaka.jp/material/files/group/10/2tousyo.pdf",
       "kind": "file",
@@ -66973,6 +67443,29 @@
       "rawSha256": "fa20dd5815c8fd94c0fc908b42d20f1d1178f7ae27a633a6a78281a048466bc7"
     },
     {
+      "sourceId": "misato-miyagi-chogikai-r8",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0318-1541-2.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260813125543/https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0318-1541-2.html",
+      "waybackTimestamp": "20260813125543",
+      "checkedAt": "2026-12-31T04:02:38.309Z",
+      "sha256Match": false,
+      "waybackBytes": 5605,
+      "rawSha256": "05c26415ccac592ea1c1d6e2821f0e837c5f677f7cf38eff5610f0f7b22dc852",
+      "waybackPartial": true
+    },
+    {
+      "sourceId": "misato-miyagi-chogikai-r8",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231040135/https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "waybackTimestamp": "20261231040135",
+      "checkedAt": "2026-12-31T04:26:49.819Z",
+      "sha256Match": true,
+      "waybackBytes": 44252,
+      "rawSha256": "9436d964f4179e7eb010268001febbdd13ba0a68757728df3ddb18a599fa533e"
+    },
+    {
       "sourceId": "misato-miyagi-yosan-hensei-r3",
       "url": "https://www.town.misato.miyagi.jp/13jyoho/zaisei/2016-1007-1713-32.html",
       "kind": "landing",
@@ -67085,6 +67578,61 @@
       "sha256Match": true,
       "waybackBytes": 422359,
       "rawSha256": "4e644e8821dc6cffc25271a01ce2432b064d45268200e5d770fe609faf10550e"
+    },
+    {
+      "sourceId": "misato-saitama-chogikai-r8",
+      "url": "https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231041518/https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html",
+      "waybackTimestamp": "20261231041518",
+      "checkedAt": "2026-12-31T04:27:10.970Z",
+      "sha256Match": true,
+      "waybackBytes": 8026,
+      "rawSha256": "fde05ad7457be888ace19377724f4b35ad4579b38f61043628b06da5425962b5"
+    },
+    {
+      "sourceId": "misato-saitama-chogikai-r8",
+      "url": "https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231041726/https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html",
+      "waybackTimestamp": "20261231041726",
+      "checkedAt": "2026-12-31T04:27:13.305Z",
+      "sha256Match": true,
+      "waybackBytes": 32310,
+      "rawSha256": "e81c63a53738f00d8ddacd787a440df58d04fa28cc5e9f43ffe5f295e2264141"
+    },
+    {
+      "sourceId": "misato-saitama-chogikai-r8",
+      "url": "https://www.town.saitama-misato.lg.jp/0000000407.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260610024609/https://www.town.saitama-misato.lg.jp/0000000407.html",
+      "waybackTimestamp": "20260610024609",
+      "checkedAt": "2026-12-31T04:14:18.419Z",
+      "sha256Match": true,
+      "waybackBytes": 19548,
+      "rawSha256": "c46ad57ea5da116daf6aa4212b51b65b6af25125867cbda6d64a2797d66684ad"
+    },
+    {
+      "sourceId": "misato-saitama-chogikai-r8",
+      "url": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2512/seisakuteigen(r7.12.19).pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260305004324/https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2512/seisakuteigen(r7.12.19).pdf",
+      "waybackTimestamp": "20260305004324",
+      "checkedAt": "2026-12-31T04:15:51.733Z",
+      "sha256Match": true,
+      "waybackBytes": 168720,
+      "rawSha256": "ca9cf98b732a124d6f4caab6be532461f4d3586846146e8e0e08247bb8279443"
+    },
+    {
+      "sourceId": "misato-saitama-chogikai-r8",
+      "url": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231041453/https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf",
+      "waybackTimestamp": "20261231041453",
+      "checkedAt": "2026-12-31T04:27:09.323Z",
+      "sha256Match": true,
+      "waybackBytes": 573797,
+      "rawSha256": "88440c118d5b385f31f60e9f326059b4b2561403113ab58c130b8ea33b7c48b6"
     },
     {
       "sourceId": "misato-saitama-yosan-setsumeisho-r5",
@@ -69952,6 +70500,29 @@
       "rawSha256": "8db6d02eb881203f67c7a3467cb47c8beb25f85d6996e66a99abfa434f404504"
     },
     {
+      "sourceId": "miyoshimachi-chogikai-r8",
+      "url": "https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260612014231/https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html",
+      "waybackTimestamp": "20260612014231",
+      "checkedAt": "2026-12-31T10:56:20.206Z",
+      "sha256Match": false,
+      "waybackBytes": 47246,
+      "rawSha256": "5ebf94403269b19df64e154fa4899e9eae83600e66ca357c447c06866cf1354d"
+    },
+    {
+      "sourceId": "miyoshimachi-chogikai-r8",
+      "url": "https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000578.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20240421010656/https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000578.html",
+      "waybackTimestamp": "20240421010656",
+      "checkedAt": "2026-12-31T10:56:22.169Z",
+      "sha256Match": false,
+      "waybackBytes": 10490,
+      "rawSha256": "b96fa077a952049e6b734c3659efdd7a006985a9f009b9776dc829c2402ff8bc",
+      "waybackPartial": true
+    },
+    {
       "sourceId": "miyoshimachi-yosansho-r2",
       "url": "https://www.town.saitama-miyoshi.lg.jp/town/about/documents/reiwa2tousyo.pdf",
       "kind": "file",
@@ -70089,6 +70660,25 @@
       "sha256Match": true,
       "waybackBytes": 1163821,
       "rawSha256": "2fa18893e698872cc60c6b6601c85c4ad467406a5ccb70dad21dd4bf6799c39a"
+    },
+    {
+      "sourceId": "mizumaki-chogikai-r8",
+      "url": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A9160EC6E&houcd=H413901010043",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231083010/https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A9160EC6E&houcd=H413901010043",
+      "waybackTimestamp": "20261231083010",
+      "checkedAt": "2026-12-31T10:54:09.801Z",
+      "sha256Match": false,
+      "waybackBytes": 137096,
+      "rawSha256": "60d3040c610cefa9fb9ea8cc2d03117a8d6de058e8d5e278d7f6d551ef200f75"
+    },
+    {
+      "sourceId": "mizumaki-chogikai-r8",
+      "url": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/010/20200107201000.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231082953/https://www.town.mizumaki.lg.jp/s043/gyosei/040/010/20200107201000.html",
+      "waybackTimestamp": "20261231082953",
+      "checkedAt": "2026-12-31T10:54:11.423Z"
     },
     {
       "sourceId": "mizumaki-tosho-yosan-r8",
@@ -71587,6 +72177,14 @@
       "waybackUrl": "https://web.archive.org/web/20261126174310/https://www.town.moroyama.saitama.jp/soshikikarasagasu/kikakuzaiseika/zaiseikakari/gyozaisei/2/5/13494.html",
       "waybackTimestamp": "20261126174310",
       "checkedAt": "2026-12-03T09:19:56.601Z"
+    },
+    {
+      "sourceId": "motegi-chogikai-r8",
+      "url": "https://www.town.motegi.tochigi.jp/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231055346/https://www.town.motegi.tochigi.jp/",
+      "waybackTimestamp": "20261231055346",
+      "checkedAt": "2026-12-31T08:22:56.670Z"
     },
     {
       "sourceId": "motegi-yosan-r2",
@@ -73538,6 +74136,29 @@
       "checkedAt": "2026-10-02T11:56:23.527Z"
     },
     {
+      "sourceId": "naganohara-chogikai-r8",
+      "url": "https://www.town.naganohara.gunma.jp/administration/?content=320",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231025631/https://www.town.naganohara.gunma.jp/administration/?content=320",
+      "waybackTimestamp": "20261231025631",
+      "checkedAt": "2026-12-31T02:58:16.329Z",
+      "sha256Match": false,
+      "waybackBytes": 24972,
+      "rawSha256": "a19d47a826e18026ad624284da64d2cd5ea3582dc520e3acb1ff491b71b03808",
+      "waybackPartial": true
+    },
+    {
+      "sourceId": "naganohara-chogikai-r8",
+      "url": "https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231021852/https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf",
+      "waybackTimestamp": "20261231021852",
+      "checkedAt": "2026-12-31T02:58:12.329Z",
+      "sha256Match": true,
+      "waybackBytes": 2864411,
+      "rawSha256": "a335e98919b249ad62f0e145f2616070e3ca0f8d82e168fc1e7055067d33e644"
+    },
+    {
       "sourceId": "naganoken-yosansho-r8",
       "url": "https://www.pref.nagano.lg.jp/zaisei/kensei/soshiki/yosan/r08/documents/r0802_yosetsu_sokatsu.pdf",
       "kind": "file",
@@ -75138,6 +75759,37 @@
       "waybackUrl": "https://web.archive.org/web/20261223152856/https://www.town.nakagawa.hokkaido.jp/section/kikakuzaisei/b02d3l0000001elc.html",
       "waybackTimestamp": "20261223152856",
       "checkedAt": "2026-12-23T15:55:47.972Z"
+    },
+    {
+      "sourceId": "nakagawa-tochigi-chogikai-r8",
+      "url": "https://www.town.tochigi-nakagawa.lg.jp/0009/info-0000001744-0.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260714195211/https://www.town.tochigi-nakagawa.lg.jp/0009/info-0000001744-0.html",
+      "waybackTimestamp": "20260714195211",
+      "checkedAt": "2026-12-31T05:36:52.070Z",
+      "sha256Match": false,
+      "waybackBytes": 106547,
+      "rawSha256": "0aae6e05344d4d2c8898eeab28fcaba19975ce1dc0747d9736a69ce9aa3360fd",
+      "waybackPartial": true
+    },
+    {
+      "sourceId": "nakagawa-tochigi-chogikai-r8",
+      "url": "https://www.town.tochigi-nakagawa.lg.jp/0080/info-0000000435-0.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231053710/https://www.town.tochigi-nakagawa.lg.jp/0080/info-0000000435-0.html",
+      "waybackTimestamp": "20261231053710",
+      "checkedAt": "2026-12-31T05:56:55.325Z"
+    },
+    {
+      "sourceId": "nakagawa-tochigi-chogikai-r8",
+      "url": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231040519/https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf",
+      "waybackTimestamp": "20261231040519",
+      "checkedAt": "2026-12-31T05:36:41.805Z",
+      "sha256Match": true,
+      "waybackBytes": 167463,
+      "rawSha256": "f279b383dc92e681d9175683274898d1b2f683f65ba7e7ca8ae08df40e601047"
     },
     {
       "sourceId": "nakagawa-tochigi-yosan-gaiyou-r7",
@@ -87970,6 +88622,39 @@
       "rawSha256": "c5641c0e146b41fb1f68b862ab558396ecc058aa655b1a9d7ee79f9d12076c68"
     },
     {
+      "sourceId": "okagaki-chogikai-r8",
+      "url": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A9160EC6F&houcd=H414901010001",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231055046/https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A9160EC6F&houcd=H414901010001",
+      "waybackTimestamp": "20261231055046",
+      "checkedAt": "2026-12-31T06:16:30.555Z",
+      "sha256Match": false,
+      "waybackBytes": 135732,
+      "rawSha256": "13525f18e730043cc24e7214026d8c61ca8b14367ce86c9ba48acab61980f3b3"
+    },
+    {
+      "sourceId": "okagaki-chogikai-r8",
+      "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260117202729/https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F",
+      "waybackTimestamp": "20260117202729",
+      "checkedAt": "2026-12-31T05:49:40.299Z",
+      "sha256Match": false,
+      "waybackBytes": 77164,
+      "rawSha256": "71482d15f77eaadb7bf649bb8add72212f54bbbf2b096aeb10c7991bb853a02f"
+    },
+    {
+      "sourceId": "okagaki-chogikai-r8",
+      "url": "https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260904231101/http://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf",
+      "waybackTimestamp": "20260904231101",
+      "checkedAt": "2026-12-31T05:49:36.262Z",
+      "sha256Match": true,
+      "waybackBytes": 159830,
+      "rawSha256": "a0b555639c2ce3971c94aa1c7de0903dc94aa8254ae34420df60837cae4fa6aa"
+    },
+    {
       "sourceId": "okagaki-tosho-yosan-r3",
       "url": "https://www.town.okagaki.lg.jp/s004/060/050/R3tousyoyosan/20210317153746.html",
       "kind": "landing",
@@ -89846,6 +90531,73 @@
       "waybackUrl": "https://web.archive.org/web/20260712083632/https://www.city.omuta.lg.jp/kiji0033580/index.html",
       "waybackTimestamp": "20260712083632",
       "checkedAt": "2026-10-29T14:51:04.952Z"
+    },
+    {
+      "sourceId": "onagawa-chogikai-r8",
+      "url": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H414901010014/H414901010014_j.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231082237/https://en3-jg.d1-law.com/onagawa/d1w_reiki/H414901010014/H414901010014_j.html",
+      "waybackTimestamp": "20261231082237",
+      "checkedAt": "2026-12-31T10:53:43.832Z"
+    },
+    {
+      "sourceId": "onagawa-chogikai-r8",
+      "url": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H422901010031/H422901010031_j.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231053221/https://en3-jg.d1-law.com/onagawa/d1w_reiki/H422901010031/H422901010031_j.html",
+      "waybackTimestamp": "20261231053221",
+      "checkedAt": "2026-12-31T08:21:24.853Z"
+    },
+    {
+      "sourceId": "onagawa-chogikai-r8",
+      "url": "https://gikai-town-onagawa.jp/shingi/r0802.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231040317/https://gikai-town-onagawa.jp/shingi/r0802.html",
+      "waybackTimestamp": "20261231040317",
+      "checkedAt": "2026-12-31T08:21:23.678Z"
+    },
+    {
+      "sourceId": "onga-chogikai-r8",
+      "url": "https://www.town.onga.lg.jp/site/gikai/",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231055228/https://www.town.onga.lg.jp/site/gikai/",
+      "waybackTimestamp": "20261231055228",
+      "checkedAt": "2026-12-31T06:16:38.816Z"
+    },
+    {
+      "sourceId": "onga-chogikai-r8",
+      "url": "https://www.town.onga.lg.jp/site/gikai/1563.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260311130117/https://www.town.onga.lg.jp/site/gikai/1563.html",
+      "waybackTimestamp": "20260311130117",
+      "checkedAt": "2026-12-31T05:51:32.021Z",
+      "sha256Match": false,
+      "waybackBytes": 26382,
+      "rawSha256": "d308ebac01db786d846c62c03c863d9a049e6a8235267db9e4a04c9a6c32678b",
+      "waybackPartial": true
+    },
+    {
+      "sourceId": "onga-chogikai-r8",
+      "url": "https://www.town.onga.lg.jp/site/gikai/1576.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250708164106/https://www.town.onga.lg.jp/site/gikai/1576.html",
+      "waybackTimestamp": "20250708164106",
+      "checkedAt": "2026-12-31T05:51:28.517Z",
+      "sha256Match": false,
+      "waybackBytes": 23484,
+      "rawSha256": "cc4448e610f982bd68219414d7327674c3b28a71dd43894ff409360dcdd18032",
+      "waybackPartial": true
+    },
+    {
+      "sourceId": "onga-chogikai-r8",
+      "url": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231055108/https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf",
+      "waybackTimestamp": "20261231055108",
+      "checkedAt": "2026-12-31T06:16:33.607Z",
+      "sha256Match": true,
+      "waybackBytes": 160662,
+      "rawSha256": "a5d605d57de1c26c40029243949f141511f20c320c651ca1b3e623ec53bfaaa2"
     },
     {
       "sourceId": "onga-tosho-yosan-r2",
@@ -94103,6 +94855,47 @@
       "waybackUrl": "https://web.archive.org/web/20261217152934/https://www.town.pippu.hokkaido.jp/cms/section/soumu/qgaulj0000000bpz.html",
       "waybackTimestamp": "20261217152934",
       "checkedAt": "2026-12-17T17:51:04.984Z"
+    },
+    {
+      "sourceId": "ranzan-chogikai-r8",
+      "url": "https://www.town.ranzan.saitama.jp/0000007894.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231082706/https://www.town.ranzan.saitama.jp/0000007894.html",
+      "waybackTimestamp": "20261231082706",
+      "checkedAt": "2026-12-31T10:54:02.838Z"
+    },
+    {
+      "sourceId": "ranzan-chogikai-r8",
+      "url": "https://www.town.ranzan.saitama.jp/cmsfiles/contents/0000007/7879/R7.Izu.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260409223709/https://www.town.ranzan.saitama.jp/cmsfiles/contents/0000007/7879/R7.Izu.pdf",
+      "waybackTimestamp": "20260409223709",
+      "checkedAt": "2026-12-31T08:26:59.743Z",
+      "sha256Match": true,
+      "waybackBytes": 56496,
+      "rawSha256": "b9c649d3d34e92b24290426c6e68aefb767af449335e20b97ed7ecf9089a0170"
+    },
+    {
+      "sourceId": "ranzan-chogikai-r8",
+      "url": "https://www.town.ranzan.saitama.jp/cmsfiles/contents/0000007/7879/R7.si.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260409210606/https://www.town.ranzan.saitama.jp/cmsfiles/contents/0000007/7879/R7.si.pdf",
+      "waybackTimestamp": "20260409210606",
+      "checkedAt": "2026-12-31T08:26:57.707Z",
+      "sha256Match": true,
+      "waybackBytes": 60669,
+      "rawSha256": "2ec796f82eb3d10fa1a5cf632a824f5ca445973fb8569554520b90c57b462122"
+    },
+    {
+      "sourceId": "ranzan-chogikai-r8",
+      "url": "https://www.town.ranzan.saitama.jp/cmsfiles/contents/0000007/7879/R7ha.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260410001839/https://www.town.ranzan.saitama.jp/cmsfiles/contents/0000007/7879/R7ha.pdf",
+      "waybackTimestamp": "20260410001839",
+      "checkedAt": "2026-12-31T08:26:54.727Z",
+      "sha256Match": true,
+      "waybackBytes": 54912,
+      "rawSha256": "3cf023e55ea2124d0a811fa6cd4e7d221ced6403010e927561e66ac56c8ea838"
     },
     {
       "sourceId": "ranzan-yosansho-r2",
@@ -105934,6 +106727,17 @@
       "checkedAt": "2026-12-18T01:38:11.644Z"
     },
     {
+      "sourceId": "sasaguri-chogikai-r8",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3_vote.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231054450/https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3_vote.pdf",
+      "waybackTimestamp": "20261231054450",
+      "checkedAt": "2026-12-31T10:53:30.514Z",
+      "sha256Match": true,
+      "waybackBytes": 491253,
+      "rawSha256": "4952b3e173797fffe62e30354c2b2df4aafa40bef466137c0738e93a67eb24ff"
+    },
+    {
       "sourceId": "sasaguri-yosansho-r2",
       "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/6/R2_ippan_tosyo.pdf",
       "kind": "file",
@@ -108798,6 +109602,17 @@
       "checkedAt": "2026-07-16T07:29:40.260Z"
     },
     {
+      "sourceId": "shichigahama-chogikai-r8",
+      "url": "https://www.shichigahama.com/benricho/otoiawase/gikai2-010-9121.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250825010137/https://www.shichigahama.com/benricho/otoiawase/gikai2-010-9121.html",
+      "waybackTimestamp": "20250825010137",
+      "checkedAt": "2026-12-31T08:24:39.223Z",
+      "sha256Match": false,
+      "waybackBytes": 28819,
+      "rawSha256": "ba99d048817ccbefafd10012e6d3d1ca849af4a22b7d83982eb680d616beb8fd"
+    },
+    {
       "sourceId": "shichigahama-yosansho-r6",
       "url": "https://www.shichigahama.com/benricho/joho/admin4-040-11820.html",
       "kind": "landing",
@@ -109632,6 +110447,40 @@
       "waybackUrl": "https://web.archive.org/web/20261007134417/https://www.city.shimada.shizuoka.jp/gyosei-docs/886621296.html",
       "waybackTimestamp": "20261007134417",
       "checkedAt": "2026-10-07T14:38:18.969Z"
+    },
+    {
+      "sourceId": "shimamoto-chogikai-r8",
+      "url": "https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260615180241/https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html",
+      "waybackTimestamp": "20260615180241",
+      "checkedAt": "2026-12-31T04:19:41.051Z",
+      "sha256Match": false,
+      "waybackBytes": 25587,
+      "rawSha256": "a3f39dd79002ef97e4de329fdda0641db77e69315f1194251badd1c9727365dd",
+      "waybackPartial": true
+    },
+    {
+      "sourceId": "shimamoto-chogikai-r8",
+      "url": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231041917/https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf",
+      "waybackTimestamp": "20261231041917",
+      "checkedAt": "2026-12-31T04:34:32.841Z",
+      "sha256Match": true,
+      "waybackBytes": 165499,
+      "rawSha256": "84089dfd66037a2e0aadf031e4f1f90b6b5b2ba92a35363887aa81de316701ab"
+    },
+    {
+      "sourceId": "shimamoto-chogikai-r8",
+      "url": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231042018/https://www.town.shimamoto.lg.jp/uploaded/attachment/15894.pdf",
+      "waybackTimestamp": "20261231042018",
+      "checkedAt": "2026-12-31T04:34:36.080Z",
+      "sha256Match": true,
+      "waybackBytes": 898631,
+      "rawSha256": "cdd02eb3db74517586039f1631bb2ec0e92fdbb15101c34a65f238ba95c2e9d5"
     },
     {
       "sourceId": "shimamoto-yosan-profile-r2",
@@ -111303,6 +112152,36 @@
       "rawSha256": "9eb1a385d981f46cd0e92a9e3bb62fe2caf8bf72cacd5f06a1556c9b937a0a66"
     },
     {
+      "sourceId": "shingu-fukuoka-chogikai-r8",
+      "url": "https://www.town.shingu.fukuoka.jp/gyosei/gikai/index.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231054857/https://www.town.shingu.fukuoka.jp/gyosei/gikai/index.html",
+      "waybackTimestamp": "20261231054857",
+      "checkedAt": "2026-12-31T06:16:24.683Z"
+    },
+    {
+      "sourceId": "shingu-fukuoka-chogikai-r8",
+      "url": "https://www.town.shingu.fukuoka.jp/material/files/group/14/20260318_sinngikekka.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231054723/https://www.town.shingu.fukuoka.jp/material/files/group/14/20260318_sinngikekka.pdf",
+      "waybackTimestamp": "20261231054723",
+      "checkedAt": "2026-12-31T07:02:38.309Z",
+      "sha256Match": true,
+      "waybackBytes": 99912,
+      "rawSha256": "aa3c94403be4909fac9fac1097eb3bd0ff088ec5f78c513cc6806517d48852ea"
+    },
+    {
+      "sourceId": "shingu-fukuoka-chogikai-r8",
+      "url": "https://www.town.shingu.fukuoka.jp/section/reiki_int/reiki_honbun/q031RG00000013.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231054846/https://www.town.shingu.fukuoka.jp/section/reiki_int/reiki_honbun/q031RG00000013.html",
+      "waybackTimestamp": "20261231054846",
+      "checkedAt": "2026-12-31T06:16:22.796Z",
+      "sha256Match": false,
+      "waybackBytes": 8511,
+      "rawSha256": "8d148538969c5183ef13e18b99a6732f2b3f0626d5463d1e37a11e40f139aa79"
+    },
+    {
       "sourceId": "shingu-fukuoka-yosansho-r2",
       "url": "https://www.town.shingu.fukuoka.jp/gyosei/gyozaisei/1/2/3275.html",
       "kind": "landing",
@@ -112805,6 +113684,36 @@
       "waybackUrl": "https://web.archive.org/web/20260320030014/https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf",
       "waybackTimestamp": "20260320030014",
       "checkedAt": "2026-10-30T11:11:11.102Z"
+    },
+    {
+      "sourceId": "shioya-chogikai-r8",
+      "url": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231040348/https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf",
+      "waybackTimestamp": "20261231040348",
+      "checkedAt": "2026-12-31T04:26:57.408Z",
+      "sha256Match": true,
+      "waybackBytes": 63946,
+      "rawSha256": "0fddf1766a779c495bcf5e6a365a4596e6b113788361e3c60f8ed58c5292ba0e"
+    },
+    {
+      "sourceId": "shioya-chogikai-r8",
+      "url": "https://www.town.shioya.tochigi.jp/info/2828",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231040533/https://www.town.shioya.tochigi.jp/info/2828",
+      "waybackTimestamp": "20261231040533",
+      "checkedAt": "2026-12-31T04:26:58.547Z"
+    },
+    {
+      "sourceId": "shioya-chogikai-r8",
+      "url": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250703100010/https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html",
+      "waybackTimestamp": "20250703100010",
+      "checkedAt": "2026-12-31T04:03:30.732Z",
+      "sha256Match": true,
+      "waybackBytes": 59965,
+      "rawSha256": "f958b8accf09429e01408baf12f375783f4943951efc9c09184ecf816f20785b"
     },
     {
       "sourceId": "shioya-yosansho-r7",
@@ -114402,7 +115311,7 @@
       "kind": "file",
       "waybackUrl": "https://web.archive.org/web/20261230100724/https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
       "waybackTimestamp": "20261230100724",
-      "checkedAt": "2026-12-30T10:41:07.503Z"
+      "checkedAt": "2026-12-31T02:20:49.530Z"
     },
     {
       "sourceId": "shodoshima-chogikai-r8",
@@ -114411,6 +115320,14 @@
       "waybackUrl": "https://web.archive.org/web/20261230100551/https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/nittei/9350.html",
       "waybackTimestamp": "20261230100551",
       "checkedAt": "2026-12-30T10:41:08.315Z"
+    },
+    {
+      "sourceId": "shodoshima-chogikai-r8",
+      "url": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261230104105/https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
+      "waybackTimestamp": "20261230104105",
+      "checkedAt": "2026-12-31T02:19:28.106Z"
     },
     {
       "sourceId": "shodoshima-chogikai-r8",
@@ -116082,6 +116999,28 @@
       "checkedAt": "2026-09-14T00:55:02.400Z",
       "sha256Match": true,
       "rawSha256": "51eb56f3b399b95f394a6ba3abf36cb7cef461d3b43cbb424881329ff84d9f3f"
+    },
+    {
+      "sourceId": "sue-chogikai-r8",
+      "url": "https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231054652/https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf",
+      "waybackTimestamp": "20261231054652",
+      "checkedAt": "2026-12-31T07:02:34.688Z",
+      "sha256Match": true,
+      "waybackBytes": 445618,
+      "rawSha256": "32f6859a6c0d4099251dc721660b8a9e4c7032d2dbe1dc753e1801874c3d9956"
+    },
+    {
+      "sourceId": "sue-chogikai-r8",
+      "url": "https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260411144318/https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html",
+      "waybackTimestamp": "20260411144318",
+      "checkedAt": "2026-12-31T05:46:55.019Z",
+      "sha256Match": false,
+      "waybackBytes": 48945,
+      "rawSha256": "de41845cdaa0ed1fa377eed3e8ac2b5ce1e6a94fd93e89b2fffa00fadc4d4e83"
     },
     {
       "sourceId": "sue-yosansho-r2",
@@ -119367,6 +120306,36 @@
       "checkedAt": "2026-12-10T12:54:48.281Z"
     },
     {
+      "sourceId": "taishi-chogikai-r8",
+      "url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260810021817/https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
+      "waybackTimestamp": "20260810021817",
+      "checkedAt": "2026-12-31T05:39:25.473Z",
+      "sha256Match": true,
+      "waybackBytes": 337066,
+      "rawSha256": "67b0722d8cd44d2f7d09e6fc15dfe69a8dfde2f8c80cb6c45d3a0d1cba9856d6"
+    },
+    {
+      "sourceId": "taishi-chogikai-r8",
+      "url": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231054040/https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html",
+      "waybackTimestamp": "20261231054040",
+      "checkedAt": "2026-12-31T07:06:44.921Z",
+      "sha256Match": false,
+      "waybackBytes": 36389,
+      "rawSha256": "031e2f4b43738325a489868ff8de8cf563e526d420183199940e927ef3e74c7f"
+    },
+    {
+      "sourceId": "taishi-chogikai-r8",
+      "url": "https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/taishityougikai/gikainonixtutei/1422934247070.html",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231054203/https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/taishityougikai/gikainonixtutei/1422934247070.html",
+      "waybackTimestamp": "20261231054203",
+      "checkedAt": "2026-12-31T07:06:46.159Z"
+    },
+    {
       "sourceId": "taishi-hyogo-yosan-kanbetsu-r4",
       "url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/4/21421763.pdf",
       "kind": "file",
@@ -119460,6 +120429,51 @@
       "waybackUrl": "https://web.archive.org/web/20261112131512/https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/zaisei/yosan/reiwahachinenndoyosan_/7803.html",
       "waybackTimestamp": "20261112131512",
       "checkedAt": "2026-11-12T13:42:41.705Z"
+    },
+    {
+      "sourceId": "taishi-osaka-chogikai-r8",
+      "url": "https://www.town.taishi.osaka.jp/busyo/gikai_jimu/taishichougikai/yakuwari.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260716050903/https://www.town.taishi.osaka.jp/busyo/gikai_jimu/taishichougikai/yakuwari.html",
+      "waybackTimestamp": "20260716050903",
+      "checkedAt": "2026-12-31T04:21:56.447Z",
+      "sha256Match": false,
+      "waybackBytes": 38747,
+      "rawSha256": "fb361d3f762698a2a644d2012f2b95011b77c093734fe0f12fe2fdb62538c227",
+      "waybackPartial": true
+    },
+    {
+      "sourceId": "taishi-osaka-chogikai-r8",
+      "url": "https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231042146/https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf",
+      "waybackTimestamp": "20261231042146",
+      "checkedAt": "2026-12-31T04:34:47.257Z",
+      "sha256Match": true,
+      "waybackBytes": 44470,
+      "rawSha256": "5f9e9da9adf3d96989e574840bdcce7fe7d2f0d4bec7532dd0197a72d3ca54a3"
+    },
+    {
+      "sourceId": "taishi-osaka-chogikai-r8",
+      "url": "https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260613123141/https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf",
+      "waybackTimestamp": "20260613123141",
+      "checkedAt": "2026-12-31T04:21:45.839Z",
+      "sha256Match": true,
+      "waybackBytes": 56708,
+      "rawSha256": "b8211071cb2eb4cbebd0a29a9ea7ed574030b4c477650e47d05460bb0953f3fc"
+    },
+    {
+      "sourceId": "taishi-osaka-chogikai-r8",
+      "url": "https://www.town.taishi.osaka.jp/material/files/group/6/R6-11-3seimukatsudouhi.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260314125518/https://www.town.taishi.osaka.jp/material/files/group/6/R6-11-3seimukatsudouhi.pdf",
+      "waybackTimestamp": "20260314125518",
+      "checkedAt": "2026-12-31T04:21:43.735Z",
+      "sha256Match": true,
+      "waybackBytes": 61833,
+      "rawSha256": "f7329c36d1a02a1e5caaf11751f9fc025e57b574247fbadb7ff09fbfa12a65b7"
     },
     {
       "sourceId": "taishi-osaka-yosan-fuzoku-r4",
@@ -120102,6 +121116,36 @@
       "sha256Match": true,
       "waybackBytes": 495980,
       "rawSha256": "734d4c50ffd71567191eff96f3b4e4d1b12fade8377536a9ba57314355e956d6"
+    },
+    {
+      "sourceId": "taka-chogikai-r8",
+      "url": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231053845/https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+      "waybackTimestamp": "20261231053845",
+      "checkedAt": "2026-12-31T06:20:21.477Z",
+      "sha256Match": true,
+      "waybackBytes": 152568,
+      "rawSha256": "2a3d77270659bfdbda646d2f8350c71f832b640152c44e721587628d2eb61700"
+    },
+    {
+      "sourceId": "taka-chogikai-r8",
+      "url": "https://www.town.taka.lg.jp/files/topics/41936_ext_09_61.pdf",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231053915/https://www.town.taka.lg.jp/files/topics/41936_ext_09_61.pdf",
+      "waybackTimestamp": "20261231053915",
+      "checkedAt": "2026-12-31T06:20:24.134Z",
+      "sha256Match": true,
+      "waybackBytes": 58686,
+      "rawSha256": "998fadf93a5fd10a63e48d9c1fb3cfa385039f38dc40b1de6f9365541ca261ae"
+    },
+    {
+      "sourceId": "taka-chogikai-r8",
+      "url": "https://www.town.taka.lg.jp/takacho_gikai/gian/detail/id=41936",
+      "kind": "landing",
+      "waybackUrl": "https://web.archive.org/web/20261231053934/https://www.town.taka.lg.jp/takacho_gikai/gian/detail/id=41936",
+      "waybackTimestamp": "20261231053934",
+      "checkedAt": "2026-12-31T07:06:43.333Z"
     },
     {
       "sourceId": "taka-hyogo-yosansho-r2",
@@ -136315,6 +137359,17 @@
       "checkedAt": "2026-12-17T17:36:43.435Z"
     },
     {
+      "sourceId": "watari-chogikai-r8",
+      "url": "https://www.town.watari.miyagi.jp/reiki_int/reiki_honbun/c219RG00000726.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20250713234147/https://www.town.watari.miyagi.jp/reiki_int/reiki_honbun/c219RG00000726.html",
+      "waybackTimestamp": "20250713234147",
+      "checkedAt": "2026-12-31T03:59:22.808Z",
+      "sha256Match": false,
+      "waybackBytes": 52714,
+      "rawSha256": "584b41521b9f923dc998a0f095cb32635628dd5d11e8cefc7b4d259788f63b24"
+    },
+    {
       "sourceId": "watari-tosho-yosan-r4",
       "url": "https://www.town.watari.miyagi.jp/common/img/content/content_20220401_084835.pdf",
       "kind": "file",
@@ -136792,6 +137847,29 @@
       "sha256Match": true,
       "waybackBytes": 5396017,
       "rawSha256": "cc3b689de2ebd551eba6bf6b97590b52c94d308695bd7ab26990e9a9300f8739"
+    },
+    {
+      "sourceId": "yachiyo-ibaraki-chogikai-r8",
+      "url": "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20261231082651/https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html",
+      "waybackTimestamp": "20261231082651",
+      "checkedAt": "2026-12-31T10:54:01.237Z",
+      "sha256Match": true,
+      "waybackBytes": 6240,
+      "rawSha256": "f8ee855849c5237d4a4c13639dce5fae663c6e51c7b79f6c26980d3bc7de2823"
+    },
+    {
+      "sourceId": "yachiyo-ibaraki-chogikai-r8",
+      "url": "https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260813033636/https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html",
+      "waybackTimestamp": "20260813033636",
+      "checkedAt": "2026-12-31T08:26:51.648Z",
+      "sha256Match": false,
+      "waybackBytes": 12421,
+      "rawSha256": "ed4598143fd22a107b13dea85a23155883ece6c5fcb58d0c3afcf799c8ed7162",
+      "waybackPartial": true
     },
     {
       "sourceId": "yachiyo-ibaraki-yosansho-r3",
@@ -144773,6 +145851,18 @@
       "waybackUrl": "https://web.archive.org/web/20260711080510/https://www.city.yokote.lg.jp/shisei/1001179/1001480/1001483/1008927.html",
       "waybackTimestamp": "20260711080510",
       "checkedAt": "2026-10-21T16:40:31.970Z"
+    },
+    {
+      "sourceId": "yokoze-chogikai-r8",
+      "url": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260831205817/https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100",
+      "waybackTimestamp": "20260831205817",
+      "checkedAt": "2026-12-31T08:27:21.448Z",
+      "sha256Match": false,
+      "waybackBytes": 72684,
+      "rawSha256": "413f3efd394fb4d9249de0e574b098c256b3e206459bca94fe477f4416843168",
+      "waybackPartial": true
     },
     {
       "sourceId": "yokoze-yosansho-r2",
