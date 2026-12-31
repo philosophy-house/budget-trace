@@ -1871,10 +1871,10 @@ export const WAYBACK_BY_URL: Record<string, string> = ${JSON.stringify(byUrl, nu
     if (s.fixture) continue;
     const restricted = sourceLicenseClass(s) === "permission-required";
     // 抜粋だけを原本にした資料（lib/excerpt.ts）は、許諾の区分によらず発行元の全体版へ向ける
+    const meta = readRawMeta(s.id);
+    excerptIssues.push(...excerptProblems(s, meta));
     if (!restricted && !s.excerpts) continue;
     if (restricted) sourceCount++;
-    const meta = readRawMeta(s.id);
-    if (meta?.files.some((f) => f.excerpt) || s.excerpts) excerptIssues.push(...excerptProblems(s, meta));
     // registry 側の宛先（ファイル直リンク → ランディングページ）。fetchedFrom が使えないときの控え
     const registryUrl = s.urls?.[0] ?? s.url ?? s.landingPage ?? null;
     // **発行元がファイルへの直リンクを断っている資料**（SourceEntry.noDeepLink 参照・新宿）は
@@ -8735,6 +8735,8 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       bytes: f.bytes,
       fetchedAt: f.fetchedAt.slice(0, 10),
       localUrl: `/sources/${s.id}/${f.filename}`,
+      // 抜粋の sha256 は発行元の PDF と合わないので、抜粋であることと元の sha256 を並べて出す
+      ...(f.excerpt ? { excerpt: `抜粋（全${f.excerpt.originalPages}ページのうち p.${f.excerpt.pages.join("・")}）・元の PDF の sha256 ${f.excerpt.originalSha256.slice(0, 12)}…` } : {}),
     }));
     const arch = archiveEntries.filter((a) => a.sourceId === s.id && a.kind === "file");
     // トップページを指定する発行元や、原案と修正書を一緒に掲載する年度では、

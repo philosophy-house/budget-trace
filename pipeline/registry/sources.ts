@@ -92800,6 +92800,28 @@ export const SOURCES: SourceEntry[] = [
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
 for (const s of SOURCES) sourceEntrySchema.parse(s);
 
+// 抜粋だけを原本にすると決めた PDF（excerpts）の全体版が、fetch でバケットに・archive で Wayback に出ないようにする。
+// どちらも消せないので、書き間違いは**登録や取得の前**にここで止める（2026-12-31・レビュー）:
+// ① excerpts の URL は、同じ資料の urls に完全に同じ字で1回だけある ② ほかの資料の url / urls / landingPage に、同じ PDF が無い
+{
+  const sameDoc = (u: string) => {
+    let t = u.replace(/[#].*$/, "").replace(/^https?:\/\/(www\.)?/i, "");
+    try { t = decodeURIComponent(t); } catch { /* 壊れた % はそのまま比べる */ }
+    return t.replace(/\/+$/, "").normalize("NFC").toLowerCase();
+  };
+  const owner = new Map<string, { id: string; url: string }>();
+  for (const s of SOURCES) for (const e of s.excerpts ?? []) {
+    if ((s.urls ?? [s.url]).filter((u) => u === e.url).length !== 1) throw new Error(`${s.id}: excerpts の ${e.url} が urls に（同じ字で1回だけ）ありません`);
+    if (owner.has(sameDoc(e.url)) && owner.get(sameDoc(e.url))!.id === s.id) throw new Error(`${s.id}: excerpts に ${e.url} が2回あります`);
+    owner.set(sameDoc(e.url), { id: s.id, url: e.url });
+  }
+  for (const s of SOURCES) for (const u of [...(s.urls ?? []), s.url, s.landingPage]) {
+    if (!u) continue;
+    const o = [...owner.keys()].find((k) => sameDoc(u).endsWith(k)); // 魚拓の URL（…/https://元のURL）も拾う
+    if (o && !(s.excerpts ?? []).some((e) => e.url === u && u !== s.landingPage)) throw new Error(`${s.id}: ${u} は ${owner.get(o)!.id} が抜粋で持つ PDF です。全体版を保存しないよう、この資料にも excerpts を書いてください`);
+  }
+}
+
 export function findSource(id: string): SourceEntry {
   const s = SOURCES.find((x) => x.id === id);
   if (!s) {

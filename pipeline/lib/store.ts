@@ -78,7 +78,8 @@ export function registerRawFile(
     );
   }
 
-  const files = [...(prev?.files.filter((f) => f.filename !== filename) ?? []), entry];
+  // 抜粋は残すページを変えると名前も変わるので、同じ取得元の前の行を外す
+  const files = [...(prev?.files.filter((f) => f.filename !== filename && !(excerpt && f.fetchedFrom === fetchedFrom)) ?? []), entry];
   const meta: RawMeta = rawMetaSchema.parse({ sourceId, files });
   writeJson(rawMetaPath(sourceId), meta);
   return { meta, changed };

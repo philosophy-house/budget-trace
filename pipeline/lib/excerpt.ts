@@ -9,8 +9,9 @@
 // - **魚拓は取らない**（全体版の写しを第三者のサーバーに増やさないため。archive.ts が対象から外す）
 //
 // ⚠ **残すページそのものに個人の情報があれば、抜粋しても入れられない**。`pipeline:excerpt` で文字と紙面を見てから登録する。
-// ⚠ ページを抜くだけでは足りない: 注釈・記事スレッド・構造木・編集アプリの作業データ（PieceInfo）・サムネイルから、
-//   抜いたページの中身がたどれることがある。下で落としてから書き直す（たどれなくなった物は qpdf が書き出さない）。
+// ⚠ ページを抜くだけでは足りない: 注釈・フォーム・添付・編集アプリの作業データなどから、抜いたページの中身がたどれることがある。
+//   ページを描くのに要るものだけを列挙して残し（keepOnlyDrawn）、見た目と文字が元と同じことを確かめる。
+// ⚠ 埋め込みフォントは文書全体で共有されているので、ほかのページの**字の形**は残る（並び順は無く、文章には戻せない）。
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -46,16 +47,131 @@ export function pagesLabel(pages: number[]): string {
   return `p${out.join(",")}`;
 }
 
-const DROP_ANYWHERE = new Set(["/PieceInfo", "/Metadata", "/Thumb", "/StructParents", "/StructParent", "/LastModified"]);
-const DROP_ON_PAGE = new Set(["/Annots", "/B", "/AA", "/Tabs", "/PresSteps"]);
-function strip(v: unknown): unknown {
-  if (Array.isArray(v)) return v.map(strip);
-  if (v === null || typeof v !== "object") return v;
-  const isPage = (v as Record<string, unknown>)["/Type"] === "/Page";
-  return Object.fromEntries(
-    Object.entries(v).filter(([k]) => !DROP_ANYWHERE.has(k) && !(isPage && DROP_ON_PAGE.has(k))).map(([k, x]) => [k, strip(x)]),
-  );
+// ---- 残すものだけを書き出す -------------------------------------------------------
+// ⚠ 「落とすキー」を並べる方式では、知らないキー（フォームの /AcroForm・関連ファイルの /AF・画像の /Alternates・
+//   独自のキー）から抜いたページの中身が残った（2026-12-31・レビュー）。**ページを描くのに要るキーだけを列挙して残す**。
+const keys = (s: string) => new Set(s.trim().split(/\s+/).map((k) => `/${k}`));
+const PAGE_KEYS = keys("Type Parent MediaBox CropBox Rotate UserUnit Resources Contents Group");
+const RESOURCE_MAPS = keys("Font XObject ColorSpace Pattern Shading ExtGState"); // /Properties（レイヤーや ActualText）は残さない
+const DRAW_KEYS = keys(`
+  Type Subtype Filter DecodeParms Length Predictor Colors Columns K EarlyChange JBIG2Globals BlackIs1 EncodedByteAlign EndOfLine
+  EndOfBlock Rows DamagedRowsBeforeError ColorTransform
+  FormType BBox Matrix Resources Group S CS I
+  Width Height ColorSpace BitsPerComponent Intent ImageMask Mask Decode Interpolate SMask SMaskInData Matte
+  PatternType PaintType TilingType XStep YStep Shading ExtGState
+  ShadingType Background AntiAlias Coords Domain Function Extend BitsPerCoordinate BitsPerFlag VerticesPerRow
+  FunctionType Range Size BitsPerSample Order Encode C0 C1 N Functions Bounds Alternate WhitePoint BlackPoint Gamma
+  LW LC LJ ML D RI OP op OPM Font BG BG2 UCR UCR2 TR TR2 HT FL SM SA BM CA ca AIS TK G BC
+  BaseFont FirstChar LastChar Widths FontDescriptor Encoding ToUnicode DescendantFonts CIDSystemInfo Registry Ordering Supplement
+  DW W DW2 W2 CIDToGIDMap FontMatrix FontBBox CharProcs BaseEncoding Differences FontName FontFamily FontStretch FontWeight Flags
+  ItalicAngle Ascent Descent Leading CapHeight XHeight StemV StemH AvgWidth MaxWidth MissingWidth FontFile FontFile2 FontFile3
+  CharSet CIDSet Style Panose Lang FD Length1 Length2 Length3 CMapName UseCMap WMode`);
+type Dict = Record<string, unknown>;
+type PdfObj = { value?: unknown; stream?: { dict: Dict; data?: string } };
+const isRef = (v: unknown): v is string => typeof v === "string" && /^\d+ \d+ R$/.test(v);
+const isDict = (v: unknown): v is Dict => v !== null && typeof v === "object" && !Array.isArray(v);
+const nameOf = (s: string) => s.replace(/#([0-9a-f]{2})/gi, (_m, h: string) => String.fromCharCode(parseInt(h, 16)));
+
+/** qpdf の JSON（mid の中身）を、残すキーだけにする。リソースは、そのページや部品が実際に使う名前だけにする */
+function keepOnlyDrawn(doc: { qpdf: [unknown, Record<string, PdfObj>] }, mid: string): void {
+  const objs = doc.qpdf[1];
+  const at = (ref: string) => objs[`obj:${ref}`];
+  const deref = (v: unknown): unknown => (isRef(v) ? deref(at(v)?.value ?? at(v)?.stream?.dict) : v);
+  const done = new Set<string>();
+
+  // 内容の中に出てくる名前（/F1 など）。リソースを持たない部品は親のリソースを使うので、その分も親に足す
+  const cache = new Map<string, Set<string>>();
+  const namesIn = (ref: string): Set<string> => {
+    const hit = cache.get(ref);
+    if (hit) return hit;
+    const body = execFileSync("qpdf", ["--warning-exit-0", `--show-object=${ref.replace(/^(\d+) (\d+) R$/, "$1,$2")}`, "--filtered-stream-data", mid], { maxBuffer: MAX, stdio: ["ignore", "pipe", "pipe"] }).toString("latin1");
+    const out = new Set([...body.matchAll(/\/([^\s()<>[\]{}/%]+)/g)].map((m) => nameOf(m[1]!)));
+    cache.set(ref, out);
+    return out;
+  };
+  const usedBy = (streams: string[], resources: unknown, seen = new Set<string>()): Set<string> => {
+    const out = new Set<string>();
+    for (const r of streams) for (const n of namesIn(r)) out.add(n);
+    const xo = deref((deref(resources) as Dict | undefined)?.["/XObject"]);
+    if (isDict(xo)) for (const [k, ref] of Object.entries(xo)) {
+      const d = deref(ref) as Dict | undefined;
+      if (!isRef(ref) || seen.has(ref) || !out.has(nameOf(k.slice(1))) || d?.["/Subtype"] !== "/Form" || d["/Resources"] !== undefined) continue;
+      seen.add(ref);
+      for (const n of usedBy([ref], resources, seen)) out.add(n);
+    }
+    return out;
+  };
+  const resourcesOf = (res: unknown, used: Set<string>): Dict => {
+    const out: Dict = {};
+    for (const [k, m] of Object.entries((deref(res) as Dict | undefined) ?? {})) {
+      const map = deref(m);
+      if (!RESOURCE_MAPS.has(k) || !isDict(map)) continue;
+      const kept = Object.entries(map).filter(([n]) => used.has(nameOf(n.slice(1))));
+      if (kept.length > 0) out[k] = Object.fromEntries(kept.map(([n, v]) => [n, walk(v)]));
+    }
+    return out;
+  };
+  const dict = (d: Dict, self: string | null): Dict =>
+    Object.fromEntries(
+      Object.entries(d).filter(([k]) => DRAW_KEYS.has(k)).map(([k, v]) => {
+        if (k === "/Resources") {
+          const glyphs = deref(d["/CharProcs"]); // Type 3 フォントは、字の1つずつが内容
+          return [k, resourcesOf(v, usedBy(isDict(glyphs) ? Object.values(glyphs).filter(isRef) : self ? [self] : [], v))];
+        }
+        if (k === "/CharProcs") return [k, Object.fromEntries(Object.entries((deref(v) as Dict | undefined) ?? {}).map(([n, x]) => [n, walk(x)]))];
+        return [k, walk(v)];
+      }),
+    );
+  function walk(v: unknown): unknown {
+    if (Array.isArray(v)) return v.map(walk);
+    if (isDict(v)) return dict(v, null);
+    if (isRef(v) && !done.has(v)) {
+      done.add(v);
+      const o = at(v);
+      if (o?.stream) o.stream.dict = dict(o.stream.dict, v);
+      else if (o) o.value = walk(o.value);
+    }
+    return v;
+  }
+
+  const trailer = objs.trailer!.value as Dict;
+  const catalog = at(trailer["/Root"] as string)!;
+  const pagesRef = (catalog.value as Dict)["/Pages"] as string;
+  objs.trailer!.value = { "/Root": trailer["/Root"], "/Size": trailer["/Size"] };
+  catalog.value = { "/Type": "/Catalog", "/Pages": pagesRef };
+  const tree = (ref: string): void => {
+    const o = at(ref)!;
+    const d = o.value as Dict;
+    if (d["/Type"] === "/Pages") {
+      for (const kid of deref(d["/Kids"]) as string[]) tree(kid);
+      o.value = Object.fromEntries(Object.entries(d).filter(([k]) => ["/Type", "/Kids", "/Count", "/Parent"].includes(k)));
+      return;
+    }
+    const inner = deref(d["/Contents"]);
+    const contents = (Array.isArray(inner) ? inner : [d["/Contents"]]).filter(isRef);
+    const used = usedBy(contents, d["/Resources"]);
+    o.value = Object.fromEntries(
+      Object.entries(d).filter(([k]) => PAGE_KEYS.has(k)).map(([k, v]) =>
+        k === "/Resources" ? [k, resourcesOf(v, used)] : k === "/Parent" ? [k, v] : [k, walk(v)]),
+    );
+  };
+  tree(pagesRef);
+  // たどれなかった物を消す（ここで消さないと、どこかの参照で書き出される余地が残る）
+  const live = new Set<string>([trailer["/Root"] as string]);
+  const mark = (v: unknown): void => {
+    if (Array.isArray(v)) return v.forEach(mark);
+    if (isDict(v)) return Object.values(v).forEach(mark);
+    if (!isRef(v) || live.has(v)) return;
+    live.add(v);
+    mark(at(v)?.value ?? at(v)?.stream?.dict);
+  };
+  mark(catalog.value);
+  for (const k of Object.keys(objs)) if (k !== "trailer" && !live.has(k.replace(/^obj:/, ""))) delete objs[k];
 }
+
+/** ページの見た目（元と抜粋の比較に使う） */
+const render = (path: string, page: number) =>
+  sha256Hex(execFileSync("pdftoppm", ["-f", String(page), "-l", String(page), "-r", "72", path], { maxBuffer: MAX, stdio: ["ignore", "pipe", "pipe"] }));
 
 const BLANK_PDF = "%PDF-1.4\n1 0 obj\n<</Type/Catalog/Pages 2 0 R>>\nendobj\n2 0 obj\n<</Type/Pages/Kids[3 0 R]/Count 1>>\nendobj\n3 0 obj\n<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<<>>>>\nendobj\ntrailer\n<</Root 1 0 R/Size 4>>\n%%EOF\n";
 
@@ -72,8 +188,12 @@ export function makeExcerpt(src: string, pages: number[], out: string): { origin
     const keep = new Set(pages);
     const spec: string[] = [];
     for (let p = 1; p <= total; p++) spec.push(...(keep.has(p) ? [src, String(p)] : [blank, "1"]));
-    qpdf(["--empty", "--remove-unreferenced-resources=yes", "--decode-level=none", "--json-output", "--pages", ...spec, "--", json]);
-    writeFileSync(json, JSON.stringify(strip(JSON.parse(readFileSync(json, "utf8")))));
+    const mid = join(dir, "mid.pdf");
+    qpdf(["--empty", "--remove-unreferenced-resources=yes", "--decode-level=none", "--pages", ...spec, "--", mid]);
+    qpdf(["--decode-level=none", "--json-output", mid, json]);
+    const doc = JSON.parse(readFileSync(json, "utf8")) as { qpdf: [unknown, Record<string, PdfObj>] };
+    keepOnlyDrawn(doc, mid);
+    writeFileSync(json, JSON.stringify(doc));
     qpdf(["--json-input", "--deterministic-id", "--object-streams=generate", json, out]);
 
     // ---- できたものを確かめる（1つでも合わなければ使わせない） ----
@@ -82,14 +202,13 @@ export function makeExcerpt(src: string, pages: number[], out: string): { origin
     for (let p = 1; p <= total; p++) {
       const t = pageText(out, p);
       if (!keep.has(p) && t !== "") problems.push(`p.${p} は白紙のはずなのに文字がある`);
-      if (keep.has(p) && t !== pageText(src, p)) problems.push(`p.${p} の文字が元と違う`);
+      if (keep.has(p) && t !== pageText(src, p)) problems.push(`p.${p} の文字が元と違う（注釈や、非表示のレイヤーの文字があるページは抜粋にできない）`);
     }
     const imagePages = run("pdfimages", ["-list", out]).split("\n").slice(2).map((l) => Number(l.trim().split(/\s+/)[0])).filter(Boolean);
     if (imagePages.some((p) => !keep.has(p))) problems.push("白紙のはずのページに画像がある");
-    // ページから参照されない画像が残っていないか（XObject の総数で見る）
-    const objs = JSON.parse(qpdf(["--json=2", "--json-key=qpdf", out])) as { qpdf: [unknown, Record<string, { value?: Record<string, unknown> }>] };
-    const pageObjs = Object.values(objs.qpdf[1]).filter((o) => o.value && typeof o.value === "object" && o.value["/Type"] === "/Page").length;
-    if (pageObjs !== total) problems.push(`ページの物が ${pageObjs} 個ある（${total} 個のはず。抜いたページがどこかから参照されている）`);
+    for (const p of pages) if (render(out, p) !== render(src, p)) problems.push(`p.${p} の見た目が元と違う（注釈・フォーム・レイヤーのあるページは抜粋にできない）`);
+    const objs = Object.values((JSON.parse(qpdf(["--json=2", "--json-key=qpdf", out])) as { qpdf: [unknown, Record<string, PdfObj>] }).qpdf[1]);
+    if (objs.filter((o) => isDict(o.value) && o.value["/Type"] === "/Page").length !== total) problems.push("ページの物の数が総ページ数と違う（抜いたページがどこかから参照されている）");
     if (problems.length > 0) {
       rmSync(out, { force: true });
       throw new Error(`抜粋を作れない（${src}）: ${problems.join(" / ")}`);
@@ -140,10 +259,12 @@ export function offPageText(excerpt: string, page: number): string[] {
 export function excerptProblems(source: SourceEntry, meta: RawMeta | null): string[] {
   const out: string[] = [];
   const want = new Map((source.excerpts ?? []).map((e) => [e.url, e]));
-  for (const u of want.keys()) if (!(source.urls ?? (source.url ? [source.url] : [])).includes(u)) out.push(`${source.id}: excerpts の ${u} が urls にありません`);
+  const urls = source.urls ?? (source.url ? [source.url] : []);
   for (const f of meta?.files ?? []) {
     const w = want.get(f.fetchedFrom);
     if (w && !f.excerpt) out.push(`${source.id}/${f.filename}: 抜粋にすると決めた資料なのに、全体版が原本になっています`);
+    // 手動投入（manual:）や、urls から外れた取得元のファイルは、全体版かどうかを見分けられない
+    if (want.size > 0 && !urls.includes(f.fetchedFrom)) out.push(`${source.id}/${f.filename}: 抜粋のある資料なのに、取得元が urls にないファイルがあります（${f.fetchedFrom}）`);
     if (!w && f.excerpt) out.push(`${source.id}/${f.filename}: 抜粋なのに registry の excerpts にありません`);
     if (w && f.excerpt && (w.pages.join() !== f.excerpt.pages.join() || w.originalSha256 !== f.excerpt.originalSha256))
       out.push(`${source.id}/${f.filename}: 残したページか元の sha256 が registry と違います`);
