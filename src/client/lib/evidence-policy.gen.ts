@@ -70116,5 +70116,41 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html",
     "license": "© GOKA TOWN.",
     "target": "page"
+  },
+  "/sources/shioya-chogikai-r8/DR_R080317.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shioya.tochigi.jp/info/2828",
+    "license": "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
+    "target": "page"
+  },
+  "/sources/shioya-chogikai-r8/e136RG00000829.html": {
+    "mode": "origin",
+    "href": "https://www.town.shioya.tochigi.jp/info/2828",
+    "license": "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
+    "target": "page"
+  },
+  "/sources/shioya-chogikai-r8/e136RG00000012.html": {
+    "mode": "origin",
+    "href": "https://www.town.shioya.tochigi.jp/info/2828",
+    "license": "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
+    "target": "page"
+  },
+  "/sources/nakagawa-tochigi-chogikai-r8/69cb71a50a576.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf",
+    "license": "当ホームページに掲載されている文章、画像等については、原則として那珂川町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）著作権法上認められる場合を除き、権利者の許可なく使用（複製・転用・販売等）することを禁止します。",
+    "target": "file"
+  },
+  "/sources/nakagawa-tochigi-chogikai-r8/r215RG00000844.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/nakagawa/reiki_honbun/r215RG00000844.html",
+    "license": "当ホームページに掲載されている文章、画像等については、原則として那珂川町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）著作権法上認められる場合を除き、権利者の許可なく使用（複製・転用・販売等）することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nakagawa-tochigi-chogikai-r8/info-0000001744-0.html": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-nakagawa.lg.jp/0009/info-0000001744-0.html",
+    "license": "当ホームページに掲載されている文章、画像等については、原則として那珂川町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）著作権法上認められる場合を除き、権利者の許可なく使用（複製・転用・販売等）することを禁止します。",
+    "target": "page"
   }
 };
