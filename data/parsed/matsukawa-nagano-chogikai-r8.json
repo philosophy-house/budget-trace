@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "matsukawa-nagano-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:23:15.540Z",
+  "fiscalYear": "R8",
+  "body": "松川町議会",
+  "seats": 14,
+  "asOf": "2026-03-23",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "松川町議会の構成（令和6年11月30日～令和8年11月29日）",
+        "url": "https://www.town.matsukawa.lg.jp/material/files/group/11/gikai_kouseiR6.pdf"
+      },
+      {
+        "kind": "議会だより",
+        "title": "まつかわ議会だより vol.171（令和8年4月）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "松川町議会基本条例（平成23年12月16日制定）",
+        "url": "https://www.town.matsukawa.lg.jp/material/files/group/11/0000003681.pdf"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "松川町議会政務活動費の交付に関する条例",
+        "url": "https://www.town.matsukawa.lg.jp/section/reiki/reiki_honbun/u100RG00001111.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第12号",
+    "billName": "令和８年度松川町一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "可決",
+    "locator": {
+      "file": "R0803_gikaiteireikai_kaigiroku.p1,6.pdf",
+      "page": 6
+    }
+  },
+  "rosterTitle": "令和8年第1回松川町議会定例会 会議録 p.6 付議議案および議決結果一覧表",
+  "resultTitle": "令和8年第1回松川町議会定例会 会議録 p.6 付議議案および議決結果一覧表"
+}

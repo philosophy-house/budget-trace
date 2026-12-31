@@ -1,0 +1,43 @@
+{
+  "sourceId": "toyooka-nagano-songikai-r8",
+  "files": [
+    {
+      "filename": "08.03.p1,6.pdf",
+      "sha256": "1c8cc070c46ada84cbbfbfe807825931873cbc53a6694e9ec57ff700082e7ca0",
+      "bytes": 153639,
+      "fetchedAt": "2026-12-31T11:22:56.464Z",
+      "fetchedFrom": "https://www.vill.nagano-toyooka.lg.jp/01gikai/07shingikekka/08.03.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          6
+        ],
+        "originalPages": 167,
+        "originalSha256": "474dd6738d8dcc46ad740399dcb89c897321a2c6cd40fe3fd43338b3a54658cc",
+        "originalBytes": 1528711,
+        "reason": "会議録の全167ページのうち、表紙（会期の名前）と「付議議案及び議決結果一覧表」のページだけを残す。ほかのページには一般質問などの議事があり、議員・職員のほかの人が話に出てくるおそれがある"
+      }
+    },
+    {
+      "filename": "index.html",
+      "sha256": "f353c5a6be8130ce65ad18c41e62a4b2f8431e3d708ae86602b69ef49999b3e9",
+      "bytes": 16961,
+      "fetchedAt": "2026-12-31T11:22:56.935Z",
+      "fetchedFrom": "https://www.vill.nagano-toyooka.lg.jp/01gikai/01gaiyou/index.html"
+    },
+    {
+      "filename": "e764RG00000547.html",
+      "sha256": "f25502c1016458197a77098dc38f18ea6bbf3eaaefd2983b86cd643705f4c3f4",
+      "bytes": 35650,
+      "fetchedAt": "2026-12-31T11:22:57.592Z",
+      "fetchedFrom": "https://www.vill.nagano-toyooka.lg.jp/70reiki/reiki_honbun/e764RG00000547.html"
+    },
+    {
+      "filename": "e764RG00000314.html",
+      "sha256": "840857f6882fc222c564d17a46babc454fd4bc99e001edf33bf550aa57989862",
+      "bytes": 8386,
+      "fetchedAt": "2026-12-31T11:22:58.279Z",
+      "fetchedFrom": "https://www.vill.nagano-toyooka.lg.jp/70reiki/reiki_honbun/e764RG00000314.html"
+    }
+  ]
+}
