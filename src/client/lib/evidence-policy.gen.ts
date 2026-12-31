@@ -70051,6 +70051,66 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
     "target": "page"
   },
+  "/sources/shioya-chogikai-r8/DR_R080317.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shioya.tochigi.jp/info/2828",
+    "license": "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
+    "target": "page"
+  },
+  "/sources/shioya-chogikai-r8/e136RG00000829.html": {
+    "mode": "origin",
+    "href": "https://www.town.shioya.tochigi.jp/info/2828",
+    "license": "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
+    "target": "page"
+  },
+  "/sources/shioya-chogikai-r8/e136RG00000012.html": {
+    "mode": "origin",
+    "href": "https://www.town.shioya.tochigi.jp/info/2828",
+    "license": "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
+    "target": "page"
+  },
+  "/sources/nakagawa-tochigi-chogikai-r8/69cb71a50a576.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf",
+    "license": "当ホームページに掲載されている文章、画像等については、原則として那珂川町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）著作権法上認められる場合を除き、権利者の許可なく使用（複製・転用・販売等）することを禁止します。",
+    "target": "file"
+  },
+  "/sources/nakagawa-tochigi-chogikai-r8/r215RG00000844.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/nakagawa/reiki_honbun/r215RG00000844.html",
+    "license": "当ホームページに掲載されている文章、画像等については、原則として那珂川町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）著作権法上認められる場合を除き、権利者の許可なく使用（複製・転用・販売等）することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nakagawa-tochigi-chogikai-r8/info-0000001744-0.html": {
+    "mode": "origin",
+    "href": "https://www.town.tochigi-nakagawa.lg.jp/0009/info-0000001744-0.html",
+    "license": "当ホームページに掲載されている文章、画像等については、原則として那珂川町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）著作権法上認められる場合を除き、権利者の許可なく使用（複製・転用・販売等）することを禁止します。",
+    "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/1796803286_doc_63_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/1777361747_doc_63_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/H504901010007_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/page003712.html": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
+  },
   "/sources/kanie-chogikai-r8/kaihanokousei.html": {
     "mode": "archive",
     "href": "https://warp.ndl.go.jp/20260810/20260510110903id_/https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html",

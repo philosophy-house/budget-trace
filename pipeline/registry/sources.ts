@@ -91777,6 +91777,106 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第245巡ここまで ----
+  // ---- 第248巡（栃木の町・2026-12-31・docs §6-61） ----
+  {
+    // 塩谷町議会（栃木県塩谷郡・団体コード 093840）。会派の記載が見つからない議会（not-found）。docs §6-61
+    // 議決: 審議結果一覧表（3月17日議決分）の表の行「議案第２５号 令和８年度塩谷町一般会計予算について R8.3.17 原案可決」
+    // 賛否はだより第126号 p.4 にあるが、表紙がこども園の卒園式の写真なので raw に入れず、賛否は載せていない（docs に記録）
+    // 定数12。議決時の現員も12人（だより第126号 p.4 の表の11人と、採決に加わらない議長）。例規集の g-reiki.net は 429 を返すことがある
+    id: "shioya-chogikai-r8",
+    title: "令和8年度 塩谷町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "塩谷町議会",
+    url: null,
+    urls: [
+      "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf",
+      "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html",
+      "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000012.html",
+    ],
+    landingPage: "https://www.town.shioya.tochigi.jp/info/2828",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "塩谷町議会（定数12・団体コード093840）",
+    license: "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "塩谷町議会",
+      teisu: 12,
+      teisuText: "塩谷町議会の議員の定数は、12人とする",
+      teisuUrl: "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000012.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "塩谷町議会 議員名簿（令和8年4月12日現在）", "outsideRaw": "議員の住所（大字まで）があるので raw に入れない。2026-12-31 にページの全文を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "しおや議会だより 第126号（令和8年5月発行）", "outsideRaw": "表紙がこども園の卒園式の写真なので raw に入れない。2026-12-31 に全16ページの文字を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "塩谷町議会基本条例（令和4年条例第20号）", "url": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html"}]},
+      resolution: {"url": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf", "title": "審議結果一覧表 令和8年第2回定例会（3月17日議決分）", "billNo": "議案第２５号", "billName": "令和８年度塩谷町一般会計予算について", "sessionLabel": "令和8年第2回定例会", "decidedDate": "2026-03-17", "result": "原案可決"},
+    },
+  },
+  {
+    // 那珂川町議会（栃木県那須郡・団体コード 094111。福岡県那珂川市とは別）。会派の記載が見つからない議会（not-found）。docs §6-61
+    // 議決: 会議結果の表の行「議案第 28 号 令和８年度那珂川町一般会計予算の議決について R8.3.16 可 決」。賛否はだより第83号 p.6 にあるが raw に入れられないので載せていない（docs に記録）
+    // 定数は議決時13人（欠員2人。令和7年10月14日の自動失職のページ）。13人から11人への改正が可決され、令和8年4月の改選後は11人なので、例規集の定数条例は使わない（改正後の条文は未確認）
+    // 名簿は改選後の版。議決した議員は改選前の11人
+    id: "nakagawa-tochigi-chogikai-r8",
+    title: "令和8年度 那珂川町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "那珂川町議会",
+    url: null,
+    urls: [
+      "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf",
+      "https://www1.g-reiki.net/nakagawa/reiki_honbun/r215RG00000844.html",
+      "https://www.town.tochigi-nakagawa.lg.jp/0009/info-0000001744-0.html",
+    ],
+    landingPage: "https://www.town.tochigi-nakagawa.lg.jp/0080/info-0000000435-0.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "那珂川町議会（定数13・団体コード094111）",
+    license: "当ホームページに掲載されている文章、画像等については、原則として那珂川町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）著作権法上認められる場合を除き、権利者の許可なく使用（複製・転用・販売等）することを禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "那珂川町議会",
+      teisu: 13,
+      teisuText: "議員定数13人、うち欠員2人",
+      teisuUrl: "https://www.town.tochigi-nakagawa.lg.jp/0009/info-0000001744-0.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "那珂川町議会議員一覧表（令和8年5月1日現在）", "outsideRaw": "議員の住所と電話番号があるので raw に入れない。2026-12-31 に全1ページの文字を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "那珂川町議会だより 第83号（令和8年5月10日発行）", "outsideRaw": "人権擁護委員の氏名（p.5）と小学生の写真（表紙・p.16）があるので raw に入れない。2026-12-31 に全16ページの文字を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "那珂川町議会基本条例（平成26年条例第11号）", "url": "https://www1.g-reiki.net/nakagawa/reiki_honbun/r215RG00000844.html"}]},
+      resolution: {"url": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf", "title": "令和８年第１回那珂川町議会定例会会議結果", "billNo": "議案第 28 号", "billName": "令和８年度那珂川町一般会計予算の議決について", "sessionLabel": "令和８年第１回那珂川町議会定例会", "decidedDate": "2026-03-16", "result": "可決"},
+    },
+  },
+  // ---- 第248巡ここまで ----
+  // ---- 第249巡（2026-12-31・docs/data-sources.md §6-62）埼玉の町 ----
+  {
+    // 鳩山町議会（埼玉県比企郡・団体コード 113484）。会派の記載が見つからない議会（not-found・議員名簿、議会だより、議会基本条例で確認）。会派が無いと書いた原文は無いので、画面は断定しない
+    // 名簿（生年月日・住所・電話つき）と議会だより第172号の全体（人権擁護委員の氏名など）は raw に入れない。賛否は、発行元が分けて載せている8ページだけの PDF を使う
+    // 議決: 審議結果一覧表 物理 p.4 の「17／3/13（金）／町長／令和8年度鳩山町一般会計予算の議定について／議決第19号 原案可決」（目視）。
+    //   ⚠ 番号の列は件名の前に「議決第19号」「原案可決」を挟むので farOk（議案番号と議決日は本文のどこかにあることだけを見る。「17」は短いので、番号の対応は目視で確かめた）
+    // ⚠ この PDF は令和8年の1年分をまとめたもので、定例会のたびに差し替わる見込み（作成日 2026-12-09）
+    // 賛否: 反対1（関根清隆）・賛成8・議長1（目視）。凡例「○は賛成 ●は反対 議は議長」。同じ表の「令和8年度国民健康保険特別会計予算」の行と取り違えない
+    // 定数12・欠員2は辞職のお知らせ（令和7年2月10日付のページ）の印字。定数条例は令和8年9月14日に改正されたが、附則は次の一般選挙から適用
+    id: "hatoyama-chogikai-r8",
+    title: "令和8年度 鳩山町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "鳩山町議会",
+    url: null,
+    urls: [
+      "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf",
+      "https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf",
+      "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html",
+      "https://www.town.hatoyama.saitama.jp/gyousei/gikai/news/page003712.html",
+    ],
+    landingPage: "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "鳩山町議会（定数12・現員10・団体コード113484）",
+    license: "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "鳩山町議会",
+      teisu: 12,
+      teisuText: "定員12名、うち欠員2名",
+      teisuUrl: "https://www.town.hatoyama.saitama.jp/gyousei/gikai/news/page003712.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "鳩山町議会 議員名簿（令和8年4月1日現在）", "outsideRaw": "住所・電話番号・生年月日つきの名簿なので raw に入れない。2026-12-31 に全文を検索し「会派」0回（欄は党派・常任委員会など）"}, {"kind": "議会だより", "title": "はとやま議会だより 第172号", "outsideRaw": "人権擁護委員の氏名と住所の地区があるので、全体は raw に入れない（賛否の8ページだけの PDF を入れた）。2026-12-31 に全16ページの文字を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "鳩山町議会基本条例", "url": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html"}]},
+      votes: {"url": "https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf", "title": "はとやま議会だより 第172号 8ページ（令和8年第1回定例会 審議結果）", "basis": "member", "legend": {"○": "賛成", "●": "反対", "議": "議長"}, "legendText": "○は賛成 ●は反対 議は議長", "anchor": "令和8年度一般会計予算", "headerBbox": true, "symbols": "●○○○○○○○○議", "columns": [{"label": "関根清隆"}, {"label": "石井徹"}, {"label": "中山明美"}, {"label": "日坂和久"}, {"label": "小鷹房義"}, {"label": "森利夫"}, {"label": "野田小百合"}, {"label": "石井計次"}, {"label": "清水秀幸"}, {"label": "松浪健一郎"}]},
+      resolution: {"url": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf", "title": "鳩山町議会 令和8年 審議結果一覧表", "billNo": "17", "billName": "令和8年度鳩山町一般会計予算の議定について", "sessionLabel": "令和8年第１回定例会", "decidedDate": "2026-03-13", "decidedDateText": "3/13 （金）", "farOk": ["decidedDate", "billNo"], "result": "原案可決"},
+      vacancies: 2,
+      vacanciesText: "うち欠員2名",
+    },
+  },
+  // ---- 第249巡ここまで ----
   // ---- 第252巡: 愛知の8町村の議会の構成（2026-12-31・docs §6-65）。収録は蟹江町だけ。発行元はボット判定なので、町のサイトの資料は WARP の写しから取る ----
   {
     // 蟹江町議会（愛知県・団体コード 234257）。会派は「会派の構成」のページ（更新日 2025年4月25日公開）。WARP の 2026-05-10 の写しなので、議決（3月24日）の前に公開した内容が議決の後も同じ

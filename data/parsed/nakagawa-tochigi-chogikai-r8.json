@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nakagawa-tochigi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:48:05.067Z",
+  "fiscalYear": "R8",
+  "body": "那珂川町議会",
+  "seats": 13,
+  "asOf": "2026-03-16",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "那珂川町議会議員一覧表（令和8年5月1日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "那珂川町議会だより 第83号（令和8年5月10日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "那珂川町議会基本条例（平成26年条例第11号）",
+        "url": "https://www1.g-reiki.net/nakagawa/reiki_honbun/r215RG00000844.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第 28 号",
+    "billName": "令和８年度那珂川町一般会計予算の議決について",
+    "sessionLabel": "令和８年第１回那珂川町議会定例会",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "可決",
+    "locator": {
+      "file": "69cb71a50a576.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和８年第１回那珂川町議会定例会会議結果",
+  "resultTitle": "令和８年第１回那珂川町議会定例会会議結果"
+}

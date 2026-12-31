@@ -8749,6 +8749,139 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "113484": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "鳩山町議会",
+      "seats": 10,
+      "teisu": 12,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 10,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "17",
+        "billName": "令和8年度鳩山町一般会計予算の議定について",
+        "sessionLabel": "令和8年第１回定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 鳩山町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "鳩山町議会 議員名簿（令和8年4月1日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "はとやま議会だより 第172号",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "鳩山町議会基本条例",
+            "source": {
+              "title": "鳩山町議会基本条例",
+              "localUrl": "/sources/hatoyama-chogikai-r8/H504901010007_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "鳩山町議会 令和8年 審議結果一覧表",
+        "localUrl": "/sources/hatoyama-chogikai-r8/1796803286_doc_63_0.pdf",
+        "originUrl": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf",
+        "archiveUrl": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "反対": 1,
+          "賛成": 8,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "反対": 1,
+              "賛成": 8,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "関根清隆",
+                "stance": "反対"
+              },
+              {
+                "name": "石井徹",
+                "stance": "賛成"
+              },
+              {
+                "name": "中山明美",
+                "stance": "賛成"
+              },
+              {
+                "name": "日坂和久",
+                "stance": "賛成"
+              },
+              {
+                "name": "小鷹房義",
+                "stance": "賛成"
+              },
+              {
+                "name": "森利夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "野田小百合",
+                "stance": "賛成"
+              },
+              {
+                "name": "石井計次",
+                "stance": "賛成"
+              },
+              {
+                "name": "清水秀幸",
+                "stance": "賛成"
+              },
+              {
+                "name": "松浪健一郎",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "はとやま議会だより 第172号 8ページ（令和8年第1回定例会 審議結果）",
+          "localUrl": "/sources/hatoyama-chogikai-r8/1777361747_doc_63_0.pdf",
+          "originUrl": "https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf",
+          "archiveUrl": "https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf"
+        }
+      }
+    }
+  ],
   "114642": [
     {
       "fy": "R8",
@@ -93306,6 +93439,118 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/nanbu-aomori-chogikai-r8/7337.pdf",
         "originUrl": "https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7337.pdf",
         "archiveUrl": "https://web.archive.org/web/20261230083736/https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7337.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "093840": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "塩谷町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-17",
+      "asOfLabel": "2026年3月17日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第２５号",
+        "billName": "令和８年度塩谷町一般会計予算について",
+        "sessionLabel": "令和8年第2回定例会",
+        "decidedDate": "2026-03-17",
+        "decidedDateLabel": "令和8年3月17日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 塩谷町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "塩谷町議会 議員名簿（令和8年4月12日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "しおや議会だより 第126号（令和8年5月発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "塩谷町議会基本条例（令和4年条例第20号）",
+            "source": {
+              "title": "塩谷町議会基本条例（令和4年条例第20号）",
+              "localUrl": "/sources/shioya-chogikai-r8/e136RG00000829.html",
+              "originUrl": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "審議結果一覧表 令和8年第2回定例会（3月17日議決分）",
+        "localUrl": "/sources/shioya-chogikai-r8/DR_R080317.pdf",
+        "originUrl": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf",
+        "archiveUrl": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "094111": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "那珂川町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-16",
+      "asOfLabel": "2026年3月16日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第 28 号",
+        "billName": "令和８年度那珂川町一般会計予算の議決について",
+        "sessionLabel": "令和８年第１回那珂川町議会定例会",
+        "decidedDate": "2026-03-16",
+        "decidedDateLabel": "令和8年3月16日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 那珂川町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "那珂川町議会議員一覧表（令和8年5月1日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "那珂川町議会だより 第83号（令和8年5月10日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "那珂川町議会基本条例（平成26年条例第11号）",
+            "source": {
+              "title": "那珂川町議会基本条例（平成26年条例第11号）",
+              "localUrl": "/sources/nakagawa-tochigi-chogikai-r8/r215RG00000844.html",
+              "originUrl": "https://www1.g-reiki.net/nakagawa/reiki_honbun/r215RG00000844.html",
+              "archiveUrl": "https://www1.g-reiki.net/nakagawa/reiki_honbun/r215RG00000844.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第１回那珂川町議会定例会会議結果",
+        "localUrl": "/sources/nakagawa-tochigi-chogikai-r8/69cb71a50a576.pdf",
+        "originUrl": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf",
+        "archiveUrl": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
