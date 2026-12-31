@@ -42779,6 +42779,164 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "234460": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "美浜町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-17",
+      "asOfLabel": "2026年3月17日",
+      "factions": [
+        {
+          "name": "創世会",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "チャレンジみはま",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "美浜みらい",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派（茶谷佳宏）",
+          "seats": 1,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第27号",
+        "billName": "令和８年度美浜町一般会計予算",
+        "sessionLabel": "令和8年 第1回 3月定例会",
+        "decidedDate": "2026-03-17",
+        "decidedDateLabel": "令和8年3月17日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 美浜町議会（愛知県）の構成（会派別議席数・賛否）と当初予算の議決",
+      "roster": {
+        "title": "あいち・みはま議会だより No.186（2026年5月1日）p.9 審議結果一覧表（令和8年第1回3月定例会）",
+        "localUrl": "/sources/mihama-aichi-chogikai-r8/186202605.p9.pdf",
+        "originUrl": "https://warp.ndl.go.jp/20260810/20260808193216id_/https://www.town.aichi-mihama.lg.jp/material/files/group/36/186202605.pdf",
+        "archiveUrl": "https://warp.ndl.go.jp/20260810/20260808193216id_/https://www.town.aichi-mihama.lg.jp/material/files/group/36/186202605.pdf"
+      },
+      "result": {
+        "title": "あいち・みはま議会だより No.186（2026年5月1日）p.9 審議結果一覧表",
+        "localUrl": "/sources/mihama-aichi-chogikai-r8/186202605.p9.pdf",
+        "originUrl": "https://warp.ndl.go.jp/20260810/20260808193216id_/https://www.town.aichi-mihama.lg.jp/material/files/group/36/186202605.pdf",
+        "archiveUrl": "https://warp.ndl.go.jp/20260810/20260808193216id_/https://www.town.aichi-mihama.lg.jp/material/files/group/36/186202605.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 10,
+          "議長": 1,
+          "反対": 1
+        },
+        "byFaction": [
+          {
+            "faction": "美浜みらい",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "都筑新悟",
+                "stance": "賛成"
+              },
+              {
+                "name": "大嵜暁美",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "チャレンジみはま",
+            "counts": {
+              "賛成": 4
+            },
+            "members": [
+              {
+                "name": "廣澤毅",
+                "stance": "賛成"
+              },
+              {
+                "name": "荒井勝彦",
+                "stance": "賛成"
+              },
+              {
+                "name": "大岩靖",
+                "stance": "賛成"
+              },
+              {
+                "name": "丸田博雅",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "創世会",
+            "counts": {
+              "賛成": 4,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "橋場友昭",
+                "stance": "賛成"
+              },
+              {
+                "name": "野田謙弥",
+                "stance": "賛成"
+              },
+              {
+                "name": "中須賀敬",
+                "stance": "賛成"
+              },
+              {
+                "name": "森川元晴",
+                "stance": "賛成"
+              },
+              {
+                "name": "野田増男",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "無会派（茶谷佳宏）",
+            "counts": {
+              "反対": 1
+            },
+            "members": [
+              {
+                "name": "茶谷佳宏",
+                "stance": "反対"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "あいち・みはま議会だより No.186（2026年5月1日）p.9 審議結果一覧表（令和8年第1回3月定例会）",
+          "localUrl": "/sources/mihama-aichi-chogikai-r8/186202605.p9.pdf",
+          "originUrl": "https://warp.ndl.go.jp/20260810/20260808193216id_/https://www.town.aichi-mihama.lg.jp/material/files/group/36/186202605.pdf",
+          "archiveUrl": "https://warp.ndl.go.jp/20260810/20260808193216id_/https://www.town.aichi-mihama.lg.jp/material/files/group/36/186202605.pdf"
+        }
+      }
+    }
+  ],
   "234478": [
     {
       "fy": "R8",
@@ -56182,6 +56340,82 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "localUrl": "/sources/tatsuno-shigikai-r8/tatsuno_9815.html",
         "originUrl": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
         "archiveUrl": "https://web.archive.org/web/20261029150739/https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "283011": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "猪名川町議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2025-12-17",
+      "asOfLabel": "2025年12月17日",
+      "factions": [
+        {
+          "name": "日本維新の会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "いながわ未来",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "希望の会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "ふるさといながわ",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "清流会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "フォレスト",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派（丸山純）",
+          "seats": 1,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第2号",
+        "billName": "令和8年度猪名川町一般会計予算",
+        "sessionLabel": "第430回町議会定例会",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 猪名川町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "いながわ議会だより No.198（2026年2月）p.4〜5 審議結果（令和7年12月定例会）",
+        "localUrl": "/sources/inagawa-chogikai-r8/gikaidayoriNo198Feb2026.p3.pdf",
+        "originUrl": "https://www.town.inagawa.lg.jp/material/files/group/29/gikaidayoriNo198Feb2026.pdf",
+        "archiveUrl": "https://www.town.inagawa.lg.jp/material/files/group/29/gikaidayoriNo198Feb2026.pdf"
+      },
+      "result": {
+        "title": "第430回猪名川町議会定例会（議案審議結果）",
+        "localUrl": "/sources/inagawa-chogikai-r8/9340.html",
+        "originUrl": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/3/reiwa8nen/9340.html",
+        "archiveUrl": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/3/reiwa8nen/9340.html"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -71646,6 +71880,185 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       },
       "minutesUrl": null,
       "newsletterUrl": null
+    }
+  ],
+  "403822": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "水巻町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-02-25",
+      "asOfLabel": "2026年2月25日",
+      "factions": [
+        {
+          "name": "水清会",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "光進会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派議員",
+          "seats": 2,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第15号",
+        "billName": "令和8年度水巻町一般会計予算",
+        "sessionLabel": "令和8年第1回水巻町議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 水巻町議会の構成（会派別議席数・賛否）と当初予算の議決",
+      "roster": {
+        "title": "みずまき議会だより No.242（2026年2月25日）p.6 会派表",
+        "localUrl": "/sources/mizumaki-chogikai-r8/gikaidayori242.p1,6.pdf",
+        "originUrl": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/010/gikaidayori242.pdf",
+        "archiveUrl": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/010/gikaidayori242.pdf"
+      },
+      "result": {
+        "title": "令和8年第1回水巻町議会定例会 第4回継続会 会議録（3月19日）",
+        "localUrl": "/sources/mizumaki-chogikai-r8/20260319kaigiroku.p1,19.pdf",
+        "originUrl": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/100/210/20260319kaigiroku.pdf",
+        "archiveUrl": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/100/210/20260319kaigiroku.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 11,
+          "議長": 1,
+          "反対": 2
+        },
+        "byFaction": [
+          {
+            "faction": "水清会",
+            "counts": {
+              "賛成": 4,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "山口秀信",
+                "stance": "賛成"
+              },
+              {
+                "name": "髙橋惠司",
+                "stance": "賛成"
+              },
+              {
+                "name": "中山恵",
+                "stance": "賛成"
+              },
+              {
+                "name": "垣内美由紀",
+                "stance": "賛成"
+              },
+              {
+                "name": "白石雄二",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "光進会",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "廣瀬猛",
+                "stance": "賛成"
+              },
+              {
+                "name": "名倉亮介",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "公明党",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "松野俊子",
+                "stance": "賛成"
+              },
+              {
+                "name": "水ノ江晴敏",
+                "stance": "賛成"
+              },
+              {
+                "name": "亀元公一",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "日本共産党",
+            "counts": {
+              "反対": 2
+            },
+            "members": [
+              {
+                "name": "岡田選子",
+                "stance": "反対"
+              },
+              {
+                "name": "井手幸子",
+                "stance": "反対"
+              }
+            ]
+          },
+          {
+            "faction": "無会派議員",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "住吉浩徳",
+                "stance": "賛成"
+              },
+              {
+                "name": "近藤進也",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "みずまき議会だより No.243（令和8年5月25日）p.8 議案等の審議結果［3月定例会］",
+          "localUrl": "/sources/mizumaki-chogikai-r8/gikaidayori243.p8.pdf",
+          "originUrl": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/010/gikaidayori243.pdf",
+          "archiveUrl": "https://www.town.mizumaki.lg.jp/s043/gyosei/040/010/gikaidayori243.pdf"
+        }
+      }
     }
   ],
   "403831": [
