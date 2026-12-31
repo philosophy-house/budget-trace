@@ -29807,7 +29807,7 @@
       "kind": "file",
       "waybackUrl": "https://web.archive.org/web/20261211221713/https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/4/3036.html",
       "waybackTimestamp": "20261211221713",
-      "checkedAt": "2026-12-31T08:29:28.725Z",
+      "checkedAt": "2026-12-31T10:56:05.652Z",
       "sha256Match": false,
       "waybackBytes": 58959,
       "rawSha256": "7db25686758b9a915e7ffc322e80979afdd2317bbae69c781b2ea32683457d64",
@@ -63285,7 +63285,7 @@
       "kind": "file",
       "waybackUrl": "https://web.archive.org/web/20261231082532/https://www.vill.miho.lg.jp/reiki_int/reiki_honbun/e057RG00000514.html",
       "waybackTimestamp": "20261231082532",
-      "checkedAt": "2026-12-31T10:53:58.807Z",
+      "checkedAt": "2026-12-31T10:55:35.269Z",
       "sha256Match": true,
       "waybackBytes": 51900,
       "rawSha256": "9188e57050a1e937a9717a7dc2b4e0b232a1f925ebff0ab0d4c64e675bc8c2ab"
@@ -65757,7 +65757,7 @@
       "kind": "file",
       "waybackUrl": "https://web.archive.org/web/20260808155123/https://www.town.minano.saitama.jp/section/gikai/573/",
       "waybackTimestamp": "20260808155123",
-      "checkedAt": "2026-12-31T08:27:12.036Z",
+      "checkedAt": "2026-12-31T10:55:48.593Z",
       "sha256Match": false,
       "waybackBytes": 108946,
       "rawSha256": "10b1f0007edabe57ed6911bf82defb80d6bd71beadbf4bf7a79a2c94e94591d4",
@@ -70498,6 +70498,29 @@
       "sha256Match": true,
       "waybackBytes": 990193,
       "rawSha256": "8db6d02eb881203f67c7a3467cb47c8beb25f85d6996e66a99abfa434f404504"
+    },
+    {
+      "sourceId": "miyoshimachi-chogikai-r8",
+      "url": "https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20260612014231/https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html",
+      "waybackTimestamp": "20260612014231",
+      "checkedAt": "2026-12-31T10:56:20.206Z",
+      "sha256Match": false,
+      "waybackBytes": 47246,
+      "rawSha256": "5ebf94403269b19df64e154fa4899e9eae83600e66ca357c447c06866cf1354d"
+    },
+    {
+      "sourceId": "miyoshimachi-chogikai-r8",
+      "url": "https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000578.html",
+      "kind": "file",
+      "waybackUrl": "https://web.archive.org/web/20240421010656/https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000578.html",
+      "waybackTimestamp": "20240421010656",
+      "checkedAt": "2026-12-31T10:56:22.169Z",
+      "sha256Match": false,
+      "waybackBytes": 10490,
+      "rawSha256": "b96fa077a952049e6b734c3659efdd7a006985a9f009b9776dc829c2402ff8bc",
+      "waybackPartial": true
     },
     {
       "sourceId": "miyoshimachi-yosansho-r2",
