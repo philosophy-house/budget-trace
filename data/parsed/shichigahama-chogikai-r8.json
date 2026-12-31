@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shichigahama-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T06:26:31.532Z",
+  "fiscalYear": "R8",
+  "body": "七ケ浜町議会",
+  "seats": 14,
+  "asOf": "2026-03-16",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "七ヶ浜町議会議員名簿（令和6年8月22日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "しちがはま議会だより 第167号（令和8年4月30日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "七ヶ浜町議会基本条例",
+        "url": "https://www.shichigahama.com/benricho/joho/assets/%E4%B8%83%E3%83%B6%E6%B5%9C%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第２０号",
+    "billName": "令和８年度七ヶ浜町一般会計予算",
+    "sessionLabel": "七ヶ浜町議会定例会３月会議",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "令和8年定例会3月会議.p227,229,238.pdf",
+      "page": 229
+    }
+  },
+  "rosterTitle": "令和8年七ヶ浜町議会定例会3月会議 会議録（第4日目）",
+  "resultTitle": "令和8年七ヶ浜町議会定例会3月会議 会議録（第4日目）"
+}

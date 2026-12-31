@@ -1,0 +1,36 @@
+{
+  "sourceId": "daigo-chogikai-r8",
+  "files": [
+    {
+      "filename": "1777627322_doc_48_0.p3,5.pdf",
+      "sha256": "8c1a19e2bc24e505f2c9df6eb5c5c12749e58418716b8ee3d4c1055a0b6cb6a2",
+      "bytes": 640515,
+      "fetchedAt": "2026-12-31T06:18:46.586Z",
+      "fetchedFrom": "https://www.town.daigo.ibaraki.jp/data/doc/1777627322_doc_48_0.pdf",
+      "excerpt": {
+        "pages": [
+          3,
+          5
+        ],
+        "originalPages": 18,
+        "originalSha256": "9946d54221c0bb97286ac385cca61410027a33ef7066891c6fb290cd721ebf79",
+        "originalBytes": 3643709,
+        "reason": "p.7 に行政委員、p.12 に中学生の氏名がある。残した p.3 に氏名は無く、p.5 は議員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "e044RG00000980.html",
+      "sha256": "725ed90c6407f9d69f9c622b8f81fc5096edc7cd0f3fea1c8b7da35bb4b60074",
+      "bytes": 54504,
+      "fetchedAt": "2026-12-31T06:18:46.968Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.daigo.ibaraki/reiki_honbun/e044RG00000980.html"
+    },
+    {
+      "filename": "e044RG00000432.html",
+      "sha256": "231e9a1baffbc342a216b74be4de19f24cfe09e810974ff66ca871cc01146a55",
+      "bytes": 10485,
+      "fetchedAt": "2026-12-31T06:18:47.387Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.daigo.ibaraki/reiki_honbun/e044RG00000432.html"
+    }
+  ]
+}

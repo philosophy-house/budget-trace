@@ -70717,6 +70717,90 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "茂木町ホームページから発信するコンテンツ（文章、写真、画像、PDF、そのほかのデータ）の著作権は茂木町に帰属します。また、一部画像などの著作権は原著作者が所有しています。掲載されている情報は、著作権法上で認められた「私的利用のための複製」や「引用」などの場合を除き、無断で使用・転載・引用することはできません。",
     "target": "page"
   },
+  "/sources/minamisanriku-chogikai-r8/r08-03t-06-0316_.p1,3,6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamisanriku.miyagi.jp/material/files/group/16/r08-03t-06-0316_.pdf",
+    "license": "南三陸町ホームページに掲載される個々の情報（文章、写真、イラストなど）は著作権の対象となっていますので、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/minamisanriku-chogikai-r8/r231RG00000878.html": {
+    "mode": "origin",
+    "href": "https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000878.html",
+    "license": "南三陸町ホームページに掲載される個々の情報（文章、写真、イラストなど）は著作権の対象となっていますので、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/minamisanriku-chogikai-r8/r231RG00000646.html": {
+    "mode": "origin",
+    "href": "https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000646.html",
+    "license": "南三陸町ホームページに掲載される個々の情報（文章、写真、イラストなど）は著作権の対象となっていますので、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/shichigahama-chogikai-r8/令和8年定例会3月会議.p227,229,238.pdf": {
+    "mode": "origin",
+    "href": "https://www.shichigahama.com/benricho/joho/assets/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A3%E6%9C%88%E4%BC%9A%E8%AD%B0.pdf",
+    "license": "「七ヶ浜町Web Site」に掲載されている文章、写真、イラスト、画像等の著作権は七ヶ浜町またはコンテンツ提供者の方にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾についてはお問い合わせフォームよりお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shichigahama-chogikai-r8/七ヶ浜町議会基本条例.pdf": {
+    "mode": "origin",
+    "href": "https://www.shichigahama.com/benricho/joho/assets/%E4%B8%83%E3%83%B6%E6%B5%9C%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B.pdf",
+    "license": "「七ヶ浜町Web Site」に掲載されている文章、写真、イラスト、画像等の著作権は七ヶ浜町またはコンテンツ提供者の方にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾についてはお問い合わせフォームよりお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/shichigahama-chogikai-r8/gikai2-010-9121.html": {
+    "mode": "origin",
+    "href": "https://www.shichigahama.com/benricho/otoiawase/gikai2-010-9121.html",
+    "license": "「七ヶ浜町Web Site」に掲載されている文章、写真、イラスト、画像等の著作権は七ヶ浜町またはコンテンツ提供者の方にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾についてはお問い合わせフォームよりお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/daigo-chogikai-r8/1777627322_doc_48_0.p3,5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.daigo.ibaraki.jp/data/doc/1777627322_doc_48_0.pdf",
+    "license": "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として大子町に帰属しています。ただし、外部委託先の制作による一部の著作物など、大子町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "file"
+  },
+  "/sources/daigo-chogikai-r8/e044RG00000980.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.daigo.ibaraki/reiki_honbun/e044RG00000980.html",
+    "license": "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として大子町に帰属しています。ただし、外部委託先の制作による一部の著作物など、大子町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/daigo-chogikai-r8/e044RG00000432.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.daigo.ibaraki/reiki_honbun/e044RG00000432.html",
+    "license": "本サイトに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として大子町に帰属しています。ただし、外部委託先の制作による一部の著作物など、大子町以外に著作者が存在する場合は、著作権は各著作者に帰属することになります。本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/miho-songikai-r8/1777247748_doc_165_0.p9,11.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.miho.lg.jp/gyousei/mihomura-annai/gikai/index.html",
+    "license": "本サイトの各ファイル、およびその内容に関しての諸権利は特記事項がない限り、美浦村に帰属します。美浦村の許可なく無断で使用、転載、加工することを禁止します。",
+    "target": "page"
+  },
+  "/sources/miho-songikai-r8/e057RG00000514.html": {
+    "mode": "origin",
+    "href": "https://www.vill.miho.lg.jp/gyousei/mihomura-annai/gikai/index.html",
+    "license": "本サイトの各ファイル、およびその内容に関しての諸権利は特記事項がない限り、美浦村に帰属します。美浦村の許可なく無断で使用、転載、加工することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yachiyo-ibaraki-chogikai-r8/1797986281_doc_62_0.p1,4,9.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1797986281_doc_62_0.pdf",
+    "license": "八千代町公式ホームページに記載される記事、画像、データ等の著作権は、八千代町に帰属します。その全てについて、「私的利用のための複製」や「引用」など、著作権法上認められる場合を除き、八千代町の許可を得ないまま転載することはお断りします。",
+    "target": "file"
+  },
+  "/sources/yachiyo-ibaraki-chogikai-r8/bunya_0020000.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html",
+    "license": "八千代町公式ホームページに記載される記事、画像、データ等の著作権は、八千代町に帰属します。その全てについて、「私的利用のための複製」や「引用」など、著作権法上認められる場合を除き、八千代町の許可を得ないまま転載することはお断りします。",
+    "target": "page"
+  },
+  "/sources/yachiyo-ibaraki-chogikai-r8/page000244.html": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html",
+    "license": "八千代町公式ホームページに記載される記事、画像、データ等の著作権は、八千代町に帰属します。その全てについて、「私的利用のための複製」や「引用」など、著作権法上認められる場合を除き、八千代町の許可を得ないまま転載することはお断りします。",
+    "target": "page"
+  },
   "/sources/ranzan-chogikai-r8/gikaidayori202.p11.pdf": {
     "mode": "origin",
     "href": "https://www.town.ranzan.saitama.jp/0000007894.html",
