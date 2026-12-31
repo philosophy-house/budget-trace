@@ -70998,5 +70998,113 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.saitama-miyoshi.lg.jp/",
     "license": "「三芳町ホームページ」のコンテンツの著作権は、三芳町または情報提供者に帰属しています。「三芳町ホームページ」の記事や写真等のコンテンツまたはデータ等については、著作権法上認められた私的利用の範囲を除き、無断転載、無断コピー等をすることはできません。",
     "target": "page"
+  },
+  "/sources/tokyo-mizuho-chogikai-r8/R7-6-13.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mizuho.tokyo.jp/gikai/member/p000387_d/fil/R7-6-13.pdf",
+    "license": "町が発信した個々の情報に関する著作権、意匠権または商標権は、町または原著作権者に帰属するものとします。利用者は、私的に使用するために複製する場合または著作権法（昭和45年法律第48号）の規定により認められた方法で転用する場合を除き、町に無断で複製することまたは転用することはできないものとします。",
+    "target": "file"
+  },
+  "/sources/tokyo-mizuho-chogikai-r8/p011439.html": {
+    "mode": "origin",
+    "href": "https://www.town.mizuho.tokyo.jp/gikai/result/001/r8/p011439.html",
+    "license": "町が発信した個々の情報に関する著作権、意匠権または商標権は、町または原著作権者に帰属するものとします。利用者は、私的に使用するために複製する場合または著作権法（昭和45年法律第48号）の規定により認められた方法で転用する場合を除き、町に無断で複製することまたは転用することはできないものとします。",
+    "target": "page"
+  },
+  "/sources/tokyo-mizuho-chogikai-r8/p006671.html": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260201/20260201000000id_/https://www.town.mizuho.tokyo.jp/gikai/schedule/001/p006671.html",
+    "license": "町が発信した個々の情報に関する著作権、意匠権または商標権は、町または原著作権者に帰属するものとします。利用者は、私的に使用するために複製する場合または著作権法（昭和45年法律第48号）の規定により認められた方法で転用する場合を除き、町に無断で複製することまたは転用することはできないものとします。",
+    "target": "page"
+  },
+  "/sources/hinode-tokyo-chogikai-r8/hinodegikai216web.p2,4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000004/4279/hinodegikai216web.pdf",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/hinode-tokyo-chogikai-r8/hinodegikai218web.p2-3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000004/4702/hinodegikai218web.pdf",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/hinode-tokyo-chogikai-r8/100000": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.dbsr.jp/100000?Template=document&Id=746",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "file"
+  },
+  "/sources/hinode-tokyo-chogikai-r8/0000004700.html": {
+    "mode": "origin",
+    "href": "https://www.town.hinode.tokyo.jp/0000004700.html",
+    "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
+    "target": "page"
+  },
+  "/sources/hinohara-songikai-r8/0000001913.html": {
+    "mode": "origin",
+    "href": "https://www.vill.hinohara.tokyo.jp/0000001913.html",
+    "license": "檜原村ホームページに掲載されている個々の情報（文字、写真、イラストなど）については、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/hinohara-songikai-r8/R8_gikaidayori_5_185.p8.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.hinohara.tokyo.jp/0000001913.html",
+    "license": "檜原村ホームページに掲載されている個々の情報（文字、写真、イラストなど）については、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/hinohara-songikai-r8/100000": {
+    "mode": "origin",
+    "href": "https://www.vill.hinohara.tokyo.jp/0000001913.html",
+    "license": "檜原村ホームページに掲載されている個々の情報（文字、写真、イラストなど）については、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/mutsuzawa-chogikai-r8/cf05ed0c76a10ea0d97449a57c0175c2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mutsuzawa.chiba.jp/wp-content/uploads/2025/02/cf05ed0c76a10ea0d97449a57c0175c2.pdf",
+    "license": "睦沢町ホームページに掲載されている文章、画像等の著作権は、睦沢町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/mutsuzawa-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_taikei/r_taikei_02.html",
+    "license": "睦沢町ホームページに掲載されている文章、画像等の著作権は、睦沢町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/mutsuzawa-chogikai-r8/g063RG00000475.html": {
+    "mode": "origin",
+    "href": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_honbun/g063RG00000475.html",
+    "license": "睦沢町ホームページに掲載されている文章、画像等の著作権は、睦沢町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/mutsuzawa-chogikai-r8/g063RG00000023.html": {
+    "mode": "origin",
+    "href": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_honbun/g063RG00000023.html",
+    "license": "睦沢町ホームページに掲載されている文章、画像等の著作権は、睦沢町または文章、画像等の提供者にあります。これらの著作物は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することはできません。利用許諾については各ページに記載されているお問い合わせ先へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/kyonan-chogikai-r8/7494.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kyonan.chiba.jp/site/machigikai/",
+    "license": "町ホームページに掲載されている情報（文章、写真、イラスト、画像などの各ファイル）や、その内容に関する諸権利は、原則として鋸南町に帰属し、国際条約・法律などによって保護されています（一部の画像などの著作権は、原著作者が所有しています）。また、当ページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、鋸南町の許可なく当ページに掲載されている文書・画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kyonan-chogikai-r8/6904.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kyonan.chiba.jp/site/machigikai/",
+    "license": "町ホームページに掲載されている情報（文章、写真、イラスト、画像などの各ファイル）や、その内容に関する諸権利は、原則として鋸南町に帰属し、国際条約・法律などによって保護されています（一部の画像などの著作権は、原著作者が所有しています）。また、当ページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、鋸南町の許可なく当ページに掲載されている文書・画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kyonan-chogikai-r8/bunya_0020000.html": {
+    "mode": "origin",
+    "href": "https://www.town.kyonan.chiba.jp/site/machigikai/",
+    "license": "町ホームページに掲載されている情報（文章、写真、イラスト、画像などの各ファイル）や、その内容に関する諸権利は、原則として鋸南町に帰属し、国際条約・法律などによって保護されています（一部の画像などの著作権は、原著作者が所有しています）。また、当ページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、鋸南町の許可なく当ページに掲載されている文書・画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kyonan-chogikai-r8/H340901010005_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.kyonan.chiba.jp/site/machigikai/",
+    "license": "町ホームページに掲載されている情報（文章、写真、イラスト、画像などの各ファイル）や、その内容に関する諸権利は、原則として鋸南町に帰属し、国際条約・法律などによって保護されています（一部の画像などの著作権は、原著作者が所有しています）。また、当ページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、鋸南町の許可なく当ページに掲載されている文書・画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
   }
 };

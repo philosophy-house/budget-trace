@@ -1,0 +1,33 @@
+{
+  "sourceId": "kyonan-chogikai-r8",
+  "files": [
+    {
+      "filename": "7494.pdf",
+      "sha256": "defe9e3dade43cac90964296a2dd1f6cc2a38dbbacd00ae40fed6b467125779f",
+      "bytes": 121364,
+      "fetchedAt": "2026-12-31T11:23:40.104Z",
+      "fetchedFrom": "https://www.town.kyonan.chiba.jp/uploaded/attachment/7494.pdf"
+    },
+    {
+      "filename": "6904.pdf",
+      "sha256": "3d371eae81055dd7608e4e85abc091cbaac7605e498d1a66797dc4648e8c87aa",
+      "bytes": 138973,
+      "fetchedAt": "2026-12-31T11:23:41.591Z",
+      "fetchedFrom": "https://www.town.kyonan.chiba.jp/uploaded/attachment/6904.pdf"
+    },
+    {
+      "filename": "bunya_0020000.html",
+      "sha256": "6f93e6130c8d0b4135d01c095dadee0567bd7bff22fe33e390f89e1f95ea67ee",
+      "bytes": 12268,
+      "fetchedAt": "2026-12-31T11:23:42.026Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/kyonan/d1w_reiki/bunya_0020000.html"
+    },
+    {
+      "filename": "H340901010005_j.html",
+      "sha256": "5cb6cd1250fdb26d38f5445c9b65017f4fb245c4a6775b3129ea5651d1a12406",
+      "bytes": 11875,
+      "fetchedAt": "2026-12-31T11:23:42.416Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/kyonan/d1w_reiki/H340901010005/H340901010005_j.html"
+    }
+  ]
+}

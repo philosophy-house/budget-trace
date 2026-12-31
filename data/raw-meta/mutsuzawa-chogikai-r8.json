@@ -1,0 +1,33 @@
+{
+  "sourceId": "mutsuzawa-chogikai-r8",
+  "files": [
+    {
+      "filename": "cf05ed0c76a10ea0d97449a57c0175c2.pdf",
+      "sha256": "d6fc179f5c083d021640c4a2dff402020f250c06f06e613e78e7b64a5ce26aba",
+      "bytes": 67538,
+      "fetchedAt": "2026-12-31T11:23:36.632Z",
+      "fetchedFrom": "https://www.town.mutsuzawa.chiba.jp/wp-content/uploads/2025/02/cf05ed0c76a10ea0d97449a57c0175c2.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "30d2cfde6195abf7c51a3d220146faec41470a604061316e5eeec71de4d4e114",
+      "bytes": 20722,
+      "fetchedAt": "2026-12-31T11:23:37.754Z",
+      "fetchedFrom": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "g063RG00000475.html",
+      "sha256": "9fd8500fb0b137e2b07a08d0f4785d241624c488260cfe478ed8d0bdfb8cfcaa",
+      "bytes": 9470,
+      "fetchedAt": "2026-12-31T11:23:38.217Z",
+      "fetchedFrom": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_honbun/g063RG00000475.html"
+    },
+    {
+      "filename": "g063RG00000023.html",
+      "sha256": "6ab699d21d61e8e1b160efb234427445bcf3964a7fbcf8514adc779c23601511",
+      "bytes": 37051,
+      "fetchedAt": "2026-12-31T11:23:38.681Z",
+      "fetchedFrom": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_honbun/g063RG00000023.html"
+    }
+  ]
+}

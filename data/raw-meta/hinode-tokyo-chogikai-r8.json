@@ -1,0 +1,53 @@
+{
+  "sourceId": "hinode-tokyo-chogikai-r8",
+  "files": [
+    {
+      "filename": "hinodegikai216web.p2,4.pdf",
+      "sha256": "4d7e5b3d7950a6fc37554c3bff954f48b321faffec3b6a67afcf67b4795b76ef",
+      "bytes": 411921,
+      "fetchedAt": "2026-12-31T11:23:24.728Z",
+      "fetchedFrom": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000004/4279/hinodegikai216web.pdf",
+      "excerpt": {
+        "pages": [
+          2,
+          4
+        ],
+        "originalPages": 14,
+        "originalSha256": "ad8b7730c1be3138b59ab98af7e51515b9d8a4671227b5deb60941c58428bf41",
+        "originalBytes": 1872016,
+        "reason": "p.14 に研修の講師やほかの市の議員などの氏名がある。残した2ページにある氏名と写真は議員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "hinodegikai218web.p2-3.pdf",
+      "sha256": "7a3464e01801baf5fa0fb65d44024df937bc1817dd26261af746742b0d749e5b",
+      "bytes": 205568,
+      "fetchedAt": "2026-12-31T11:23:28.028Z",
+      "fetchedFrom": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000004/4702/hinodegikai218web.pdf",
+      "excerpt": {
+        "pages": [
+          2,
+          3
+        ],
+        "originalPages": 12,
+        "originalSha256": "f55db941ce3953d8ab5af36eba5ad346fe28d524826322509a248bf31d632177",
+        "originalBytes": 2965322,
+        "reason": "p.12 に、行事に来た町民とみられる人の写った写真がある。残した2ページは議案の表と会派の表で、氏名は議員だけ、写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "100000",
+      "sha256": "2089c900862bed55a246c2eeb4dc1297cca237205753a12cad2d1305ce951c2d",
+      "bytes": 20345,
+      "fetchedAt": "2026-12-31T11:23:28.576Z",
+      "fetchedFrom": "https://www.town.hinode.tokyo.dbsr.jp/100000?Template=document&Id=746"
+    },
+    {
+      "filename": "0000004700.html",
+      "sha256": "c10fe2f3cc30249c9d117b192d5383b00e53c4ce26e70dc8c580db43a50fad56",
+      "bytes": 46421,
+      "fetchedAt": "2026-12-31T11:23:29.074Z",
+      "fetchedFrom": "https://www.town.hinode.tokyo.jp/0000004700.html"
+    }
+  ]
+}

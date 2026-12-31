@@ -14643,6 +14643,139 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "124222": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "睦沢町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-09",
+      "asOfLabel": "2026年3月9日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第１３号",
+        "billName": "令和８年度睦沢町一般会計予算",
+        "sessionLabel": "令和８年 第１回議会定例会",
+        "decidedDate": "2026-03-09",
+        "decidedDateLabel": "令和8年3月9日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 睦沢町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "睦沢町議会議員名簿（令和8年3月2日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "むつざわ議会だより 第188号（2026年5月15日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "睦沢町例規集 議会の編の目次",
+            "source": {
+              "title": "睦沢町例規集 議会の編の目次",
+              "localUrl": "/sources/mutsuzawa-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "睦沢町議会政務活動費の交付に関する条例",
+            "source": {
+              "title": "睦沢町議会政務活動費の交付に関する条例",
+              "localUrl": "/sources/mutsuzawa-chogikai-r8/g063RG00000023.html",
+              "originUrl": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_honbun/g063RG00000023.html",
+              "archiveUrl": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_honbun/g063RG00000023.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回議会定例会 審議結果",
+        "localUrl": "/sources/mutsuzawa-chogikai-r8/cf05ed0c76a10ea0d97449a57c0175c2.pdf",
+        "originUrl": "https://www.town.mutsuzawa.chiba.jp/wp-content/uploads/2025/02/cf05ed0c76a10ea0d97449a57c0175c2.pdf",
+        "archiveUrl": "https://www.town.mutsuzawa.chiba.jp/wp-content/uploads/2025/02/cf05ed0c76a10ea0d97449a57c0175c2.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "124630": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "鋸南町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第１４号",
+        "billName": "令和８年度鋸南町一般会計予算",
+        "sessionLabel": "令和８年第２回鋸南町議会定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 鋸南町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "鋸南町議会構成及び議員名簿（令和7年6月11日現在）",
+            "source": {
+              "title": "鋸南町議会構成及び議員名簿（令和7年6月11日現在）",
+              "localUrl": "/sources/kyonan-chogikai-r8/6904.pdf",
+              "originUrl": "https://www.town.kyonan.chiba.jp/uploaded/attachment/6904.pdf",
+              "archiveUrl": "https://www.town.kyonan.chiba.jp/uploaded/attachment/6904.pdf"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "きょなん議会だより 第157号（令和7年10月20日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "鋸南町例規集 第2編 議会・選挙・監査の目次",
+            "source": {
+              "title": "鋸南町例規集 第2編 議会・選挙・監査の目次",
+              "localUrl": "/sources/kyonan-chogikai-r8/bunya_0020000.html",
+              "originUrl": "https://en3-jg.d1-law.com/kyonan/d1w_reiki/bunya_0020000.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/kyonan/d1w_reiki/bunya_0020000.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和８年第２回鋸南町議会定例会 議決結果",
+        "localUrl": "/sources/kyonan-chogikai-r8/7494.pdf",
+        "originUrl": "https://www.town.kyonan.chiba.jp/uploaded/attachment/7494.pdf",
+        "archiveUrl": "https://www.town.kyonan.chiba.jp/uploaded/attachment/7494.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "130001": [
     {
       "fy": "R8",
@@ -22385,6 +22518,344 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "localUrl": "/sources/nishitokyo-shigikai-r8/no114all.pdf",
           "originUrl": "https://www.city.nishitokyo.lg.jp/sigikai/johokoukai/tayori/gikaihou114.files/no114all.pdf",
           "archiveUrl": "https://web.archive.org/web/20261009003429/https://www.city.nishitokyo.lg.jp/sigikai/johokoukai/tayori/gikaihou114.files/no114all.pdf"
+        }
+      }
+    }
+  ],
+  "133035": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "瑞穂町議会",
+      "seats": 14,
+      "asOf": "2025-06-13",
+      "asOfLabel": "2025年6月13日",
+      "factions": [
+        {
+          "name": "自民誠和会",
+          "seats": 8,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "もっと瑞穂に笑顔",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "立憲民主党",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第27号",
+        "billName": "令和8年度瑞穂町一般会計予算",
+        "sessionLabel": "令和8年第1回瑞穂町議会定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 瑞穂町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "瑞穂町議会 会派一覧（令和7年6月13日現在）",
+        "localUrl": "/sources/tokyo-mizuho-chogikai-r8/R7-6-13.pdf",
+        "originUrl": "https://www.town.mizuho.tokyo.jp/gikai/member/p000387_d/fil/R7-6-13.pdf",
+        "archiveUrl": "https://www.town.mizuho.tokyo.jp/gikai/member/p000387_d/fil/R7-6-13.pdf"
+      },
+      "result": {
+        "title": "令和8年第1回瑞穂町議会定例会 議案件名",
+        "localUrl": "/sources/tokyo-mizuho-chogikai-r8/p011439.html",
+        "originUrl": "https://www.town.mizuho.tokyo.jp/gikai/result/001/r8/p011439.html",
+        "archiveUrl": "https://www.town.mizuho.tokyo.jp/gikai/result/001/r8/p011439.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "133051": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "日の出町議会",
+      "seats": 14,
+      "asOf": "2025-11-01",
+      "asOfLabel": "2025年11月1日",
+      "factions": [
+        {
+          "name": "自民蒼政クラブ",
+          "seats": 7,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "レモンの会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "みどりの会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "立憲民主党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "都民ファーストの会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "黎明会",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "議案番号16",
+        "billName": "令和8年度日の出町一般会計予算",
+        "sessionLabel": "令和8年第1回定例会",
+        "decidedDate": "2026-03-17",
+        "decidedDateLabel": "令和8年3月17日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 日の出町議会の構成（会派別議席数・賛否）と当初予算の議決",
+      "roster": {
+        "title": "ひので議会だより 216号（令和7年11月1日発行）p.4 各会派の名称と所属議員",
+        "localUrl": "/sources/hinode-tokyo-chogikai-r8/hinodegikai216web.p2,4.pdf",
+        "originUrl": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000004/4279/hinodegikai216web.pdf",
+        "archiveUrl": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000004/4279/hinodegikai216web.pdf"
+      },
+      "result": {
+        "title": "令和8年第1回定例会 議案結果",
+        "localUrl": "/sources/hinode-tokyo-chogikai-r8/0000004700.html",
+        "originUrl": "https://www.town.hinode.tokyo.jp/0000004700.html",
+        "archiveUrl": "https://www.town.hinode.tokyo.jp/0000004700.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "faction",
+        "stances": [
+          "賛成",
+          "欠席",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "議長": 1,
+          "欠席": 1
+        },
+        "byFaction": [
+          {
+            "faction": "自民蒼政クラブ",
+            "counts": {
+              "賛成": 6,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "濵中映慈",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "公明党",
+            "counts": {
+              "賛成": 2
+            },
+            "members": []
+          },
+          {
+            "faction": "レモンの会",
+            "counts": {
+              "賛成": 1
+            },
+            "members": []
+          },
+          {
+            "faction": "みどりの会",
+            "counts": {
+              "賛成": 1
+            },
+            "members": []
+          },
+          {
+            "faction": "立憲民主党",
+            "counts": {
+              "賛成": 1
+            },
+            "members": []
+          },
+          {
+            "faction": "都民ファーストの会",
+            "counts": {
+              "賛成": 1
+            },
+            "members": []
+          },
+          {
+            "faction": "黎明会",
+            "counts": {
+              "欠席": 1
+            },
+            "members": [
+              {
+                "name": "塙康平",
+                "stance": "欠席"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "ひので議会だより 218号（令和8年5月1日発行）p.2 議案と結果",
+          "localUrl": "/sources/hinode-tokyo-chogikai-r8/hinodegikai218web.p2-3.pdf",
+          "originUrl": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000004/4702/hinodegikai218web.pdf",
+          "archiveUrl": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000004/4702/hinodegikai218web.pdf"
+        }
+      }
+    }
+  ],
+  "133078": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "檜原村議会",
+      "seats": 8,
+      "teisu": 8,
+      "asOf": "2025-05-10",
+      "asOfLabel": "2025年5月10日",
+      "factions": [
+        {
+          "name": "自由民主党檜原新政会",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "けやきの会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "無所属",
+          "seats": 2,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "第3号",
+        "billName": "令和８年度檜原村一般会計予算",
+        "sessionLabel": "令和８年第１回定例会",
+        "decidedDate": "2026-03-25",
+        "decidedDateLabel": "令和8年3月25日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 檜原村議会の構成（会派別議席数・賛否）と当初予算の議決",
+      "roster": {
+        "title": "檜原村議会 議員名簿（一覧）（令和7年5月10日現在）",
+        "localUrl": "/sources/hinohara-songikai-r8/0000001913.html",
+        "originUrl": "https://warp.ndl.go.jp/20260115/20260115000000id_/https://www.vill.hinohara.tokyo.jp/0000001913.html",
+        "archiveUrl": "https://warp.ndl.go.jp/20260115/20260115000000id_/https://www.vill.hinohara.tokyo.jp/0000001913.html"
+      },
+      "result": {
+        "title": "ひのはら議会だより No.185 p.8 令和8年第1回定例会で審議された議案と議決結果",
+        "localUrl": "/sources/hinohara-songikai-r8/R8_gikaidayori_5_185.p8.pdf",
+        "originUrl": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000002/2086/R8_gikaidayori_5_185.pdf",
+        "archiveUrl": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000002/2086/R8_gikaidayori_5_185.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 7,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "自由民主党檜原新政会",
+            "counts": {
+              "賛成": 4,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "山嵜源重",
+                "stance": "賛成"
+              },
+              {
+                "name": "田中惣一",
+                "stance": "賛成"
+              },
+              {
+                "name": "青木亮輔",
+                "stance": "賛成"
+              },
+              {
+                "name": "峰岸茂",
+                "stance": "賛成"
+              },
+              {
+                "name": "野村雅巳",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "けやきの会",
+            "counts": {
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "中村賢次",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "無所属",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "松岡賢二",
+                "stance": "賛成"
+              },
+              {
+                "name": "嶋﨑佐有理",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "ひのはら議会だより No.185（2026年5月1日）p.8 令和8年第1回定例会で審議された議案と議決結果",
+          "localUrl": "/sources/hinohara-songikai-r8/R8_gikaidayori_5_185.p8.pdf",
+          "originUrl": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000002/2086/R8_gikaidayori_5_185.pdf",
+          "archiveUrl": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000002/2086/R8_gikaidayori_5_185.pdf"
         }
       }
     }
