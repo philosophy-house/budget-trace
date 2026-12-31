@@ -42761,6 +42761,67 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "233617": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "大口町議会",
+      "seats": 15,
+      "teisu": 15,
+      "asOf": "2025-07-04",
+      "asOfLabel": "2025年7月4日",
+      "factions": [
+        {
+          "name": "大政クラブ",
+          "seats": 11,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "新郷クラブ",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党大口町議団",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "鈴和(れいわ)クラブ",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "20",
+        "billName": "令和８年度大口町一般会計予算",
+        "sessionLabel": "令和８年第１回大口町議会定例会",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 大口町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "大口町議会 会派別名簿（令和7年7月4日現在）",
+        "localUrl": "/sources/oguchi-chogikai-r8/2738.htm",
+        "originUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2738.htm",
+        "archiveUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2738.htm"
+      },
+      "result": {
+        "title": "令和8年第1回大口町議会定例会 議案、議決結果一覧",
+        "localUrl": "/sources/oguchi-chogikai-r8/2739.htm",
+        "originUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2739.htm",
+        "archiveUrl": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2739.htm"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "233625": [
     {
       "fy": "R8",
