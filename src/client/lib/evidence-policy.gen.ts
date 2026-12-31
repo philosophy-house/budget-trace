@@ -70086,5 +70086,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.tochigi-nakagawa.lg.jp/0009/info-0000001744-0.html",
     "license": "当ホームページに掲載されている文章、画像等については、原則として那珂川町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）著作権法上認められる場合を除き、権利者の許可なく使用（複製・転用・販売等）することを禁止します。",
     "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/1796803286_doc_63_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/1777361747_doc_63_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/H504901010007_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/page003712.html": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
   }
 };
