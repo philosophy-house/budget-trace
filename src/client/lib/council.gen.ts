@@ -35742,7 +35742,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           },
           {
             "kind": "議会だより",
-            "title": "輪之内町議会だより 141号（2024年2月。町のページにある最新の号）",
+            "title": "輪之内町議会だより 150号（2026年5月。3月定例会の号）",
             "source": null
           },
           {
