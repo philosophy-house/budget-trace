@@ -1,0 +1,134 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hatoyama-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:51:11.605Z",
+  "fiscalYear": "R8",
+  "body": "鳩山町議会",
+  "seats": 10,
+  "asOf": "2026-03-13",
+  "teisu": 12,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 10,
+      "isIndependent": true,
+      "members": [
+        "関根清隆",
+        "石井徹",
+        "中山明美",
+        "日坂和久",
+        "小鷹房義",
+        "森利夫",
+        "野田小百合",
+        "石井計次",
+        "清水秀幸",
+        "松浪健一郎"
+      ],
+      "locator": {
+        "file": "1777361747_doc_63_0.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "鳩山町議会 議員名簿（令和8年4月1日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "はとやま議会だより 第172号"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "鳩山町議会基本条例",
+        "url": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "17",
+    "billName": "令和 8 年度鳩山町一般会計予算の議定について",
+    "sessionLabel": "令和8年第１回定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "1796803286_doc_63_0.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "はとやま議会だより 第172号 8ページ（令和8年第1回定例会 審議結果）",
+  "resultTitle": "鳩山町議会 令和8年 審議結果一覧表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "はとやま議会だより 第172号 8ページ（令和8年第1回定例会 審議結果）",
+    "sourceFile": "1777361747_doc_63_0.pdf",
+    "columns": [
+      {
+        "label": "関根清隆",
+        "faction": "無会派",
+        "member": "関根清隆",
+        "stance": "反対"
+      },
+      {
+        "label": "石井徹",
+        "faction": "無会派",
+        "member": "石井徹",
+        "stance": "賛成"
+      },
+      {
+        "label": "中山明美",
+        "faction": "無会派",
+        "member": "中山明美",
+        "stance": "賛成"
+      },
+      {
+        "label": "日坂和久",
+        "faction": "無会派",
+        "member": "日坂和久",
+        "stance": "賛成"
+      },
+      {
+        "label": "小鷹房義",
+        "faction": "無会派",
+        "member": "小鷹房義",
+        "stance": "賛成"
+      },
+      {
+        "label": "森利夫",
+        "faction": "無会派",
+        "member": "森利夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "野田小百合",
+        "faction": "無会派",
+        "member": "野田小百合",
+        "stance": "賛成"
+      },
+      {
+        "label": "石井計次",
+        "faction": "無会派",
+        "member": "石井計次",
+        "stance": "賛成"
+      },
+      {
+        "label": "清水秀幸",
+        "faction": "無会派",
+        "member": "清水秀幸",
+        "stance": "賛成"
+      },
+      {
+        "label": "松浪健一郎",
+        "faction": "無会派",
+        "member": "松浪健一郎",
+        "stance": "議長"
+      }
+    ]
+  }
+}

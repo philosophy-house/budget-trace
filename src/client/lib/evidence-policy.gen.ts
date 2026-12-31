@@ -70050,5 +70050,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.shodoshima.lg.jp/gyousei/choseijoho/gikai/gaiyo/3518.html",
     "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
     "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/1796803286_doc_63_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/shingikekka.html",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/1777361747_doc_63_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/shingikekka.html",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/H504901010007_j.html": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/shingikekka.html",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
+  },
+  "/sources/hatoyama-chogikai-r8/page003712.html": {
+    "mode": "origin",
+    "href": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/shingikekka.html",
+    "license": "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    "target": "page"
   }
 };

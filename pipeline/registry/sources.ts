@@ -91777,6 +91777,45 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第245巡ここまで ----
+  // ---- 第249巡（2026-12-31・docs/data-sources.md §6-62）埼玉の町 ----
+  {
+    // 鳩山町議会（埼玉県比企郡・団体コード 113484）。会派の記載が見つからない議会（not-found・議員名簿、議会だより、議会基本条例で確認）。会派が無いと書いた原文は無いので、画面は断定しない
+    // 名簿（生年月日・住所・電話つき）と議会だより第172号の全体（人権擁護委員の氏名など）は raw に入れない。賛否は、発行元が分けて載せている8ページだけの PDF を使う
+    // 議決: 審議結果一覧表 物理 p.4 の「17／3/13（金）／町長／令和8年度鳩山町一般会計予算の議定について／議決第19号 原案可決」（目視）。
+    //   ⚠ 番号の列は件名の前に「議決第19号」「原案可決」を挟むので farOk（議案番号と議決日は本文のどこかにあることだけを見る。「17」は短いので、番号の対応は目視で確かめた）
+    // ⚠ この PDF は令和8年の1年分をまとめたもので、定例会のたびに差し替わる見込み（作成日 2026-12-09）
+    // 賛否: 反対1（関根清隆）・賛成8・議長1（目視）。凡例「○は賛成 ●は反対 議は議長」。同じ表の「令和8年度国民健康保険特別会計予算」の行と取り違えない
+    // 定数12・欠員2は辞職のお知らせ（令和7年2月10日付のページ）の印字。定数条例は令和8年9月14日に改正されたが、附則は次の一般選挙から適用
+    id: "hatoyama-chogikai-r8",
+    title: "令和8年度 鳩山町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+    publisher: "鳩山町議会",
+    url: null,
+    urls: [
+      "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf",
+      "https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf",
+      "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html",
+      "https://www.town.hatoyama.saitama.jp/gyousei/gikai/news/page003712.html",
+    ],
+    landingPage: "https://www.town.hatoyama.saitama.jp/gyousei/gikai/shingikekka.html",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "鳩山町議会（定数12・現員10・団体コード113484）",
+    license: "本サイト上の文書や画像等の各ファイル、及びその内容に関する諸権利は、原則として鳩山町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載は禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "鳩山町議会",
+      teisu: 12,
+      teisuText: "定員12名、うち欠員2名",
+      teisuUrl: "https://www.town.hatoyama.saitama.jp/gyousei/gikai/news/page003712.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "鳩山町議会 議員名簿（令和8年4月1日現在）", "outsideRaw": "住所・電話番号・生年月日つきの名簿なので raw に入れない。2026-12-31 に全文を検索し「会派」0回（欄は党派・常任委員会など）"}, {"kind": "議会だより", "title": "はとやま議会だより 第172号", "outsideRaw": "人権擁護委員の氏名と住所の地区があるので、全体は raw に入れない（賛否の8ページだけの PDF を入れた）。2026-12-31 に全16ページの文字を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "鳩山町議会基本条例", "url": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html"}]},
+      votes: {"url": "https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf", "title": "はとやま議会だより 第172号 8ページ（令和8年第1回定例会 審議結果）", "basis": "member", "legend": {"○": "賛成", "●": "反対", "議": "議長"}, "legendText": "○は賛成 ●は反対 議は議長", "anchor": "令和8年度一般会計予算", "headerBbox": true, "symbols": "●○○○○○○○○議", "columns": [{"label": "関根清隆"}, {"label": "石井徹"}, {"label": "中山明美"}, {"label": "日坂和久"}, {"label": "小鷹房義"}, {"label": "森利夫"}, {"label": "野田小百合"}, {"label": "石井計次"}, {"label": "清水秀幸"}, {"label": "松浪健一郎"}]},
+      resolution: {"url": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf", "title": "鳩山町議会 令和8年 審議結果一覧表", "billNo": "17", "billName": "令和 8 年度鳩山町一般会計予算の議定について", "sessionLabel": "令和8年第１回定例会", "decidedDate": "2026-03-13", "decidedDateText": "3/13 （金）", "farOk": ["decidedDate", "billNo"], "result": "原案可決"},
+      vacancies: 2,
+      vacanciesText: "うち欠員2名",
+    },
+  },
+  // ---- 第249巡ここまで ----
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）
