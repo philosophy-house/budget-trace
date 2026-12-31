@@ -3,7 +3,7 @@
   "sourceId": "nagomi-chogikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-31T11:24:31.431Z",
+  "parsedAt": "2026-12-31T11:42:15.601Z",
   "fiscalYear": "R8",
   "body": "和水町議会",
   "seats": 12,
@@ -19,7 +19,7 @@
       },
       {
         "kind": "議会だより",
-        "title": "和水町議会だより 第76号（2026年8月1日発行）"
+        "title": "和水町議会だより 第75号（2026年2月1日発行）"
       },
       {
         "kind": "議会基本条例",

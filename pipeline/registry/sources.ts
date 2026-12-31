@@ -93343,9 +93343,9 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // 和水町（熊本県玉名郡・団体コード 433691）。第269巡。docs §6-85
-  // 会派: 議員名簿・議会だより・議会基本条例のどれにも「会派」の記載が無い（not-found）。名簿の「党派」の欄は会派ではない
+  // 会派: 議員名簿・議会だより・議会基本条例のどれにも「会派」の記載が無い（not-found）。名簿の「党派」の欄は会派ではない。だよりは議決（3/6）の前の第75号で確かめた（次の第76号は3月22日の選挙のあとの議会の号）
   // 議決: 会議録の p.71（3/6 の開議）と p.87（採決）。結果の語は「議案第25号「令和８年度和水町一般会計予算」は原案のとおり決定することに…原案のとおり可決されました」で件名から離れるので afterWindow を広げた
-  // 賛否: 入れていない — 異議なしで可決され、議員ごとの賛否表が無い
+  // 賛否: 入れていない — 起立多数で可決されたが、議員ごとの賛否表が無い
   {
     id: "nagomi-chogikai-r8",
     title: "令和8年度 和水町議会の構成（会派の記載なし）と当初予算の議決",
@@ -93374,7 +93374,7 @@ export const SOURCES: SourceEntry[] = [
         "status": "not-found",
         "checked": [
           {"kind": "議員名簿", "title": "和水町議会議員名簿（令和5年3月9日現在）", "outsideRaw": "確認にだけ使った資料なので raw に入れない（議決時より古い名簿）。2026-12-31 に全文を確認して「会派」0回（欄は「党派」。会派の記載ではない）"},
-          {"kind": "議会だより", "title": "和水町議会だより 第76号（2026年8月1日発行）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全7ページの文字の層を検索して「会派」0回"},
+          {"kind": "議会だより", "title": "和水町議会だより 第75号（2026年2月1日発行）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全7ページの文字の層を検索して「会派」0回"},
           {"kind": "議会基本条例", "title": "和水町議会基本条例", "url": "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000725.html"},
         ],
       },
@@ -93395,7 +93395,7 @@ export const SOURCES: SourceEntry[] = [
       "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC6D5",
       "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC6D5&houcd=H412901010016",
     ],
-    landingPage: "https://www.town.minamioguni.lg.jp/gikai/outline.html",
+    landingPage: "https://www.town.minamioguni.lg.jp/gikai/post_1.html",
     kind: "pdf",
     fiscalYear: "R8",
     scope: "南小国町議会（定数9・団体コード434230）",
@@ -93453,7 +93453,7 @@ export const SOURCES: SourceEntry[] = [
       noFactions: {
         "status": "not-found",
         "checked": [
-          {"kind": "議員名簿", "title": "高森町議会 町議会名簿（2025年2月6日更新）", "outsideRaw": "議員の年齢が載っているので raw に入れない。2026-12-31 に全文を確認して「会派」0回"},
+          {"kind": "議員名簿", "title": "高森町議会 町議会名簿（2023年5月10日現在）", "outsideRaw": "議員の年齢が載っているので raw に入れない。2026-12-31 に全文を確認して「会派」0回"},
           {"kind": "議会だより", "title": "高森町議会だより「絆」第100号（令和8年5月発行）", "outsideRaw": "確認にだけ使った資料なので raw に入れない。2026-12-31 に全16ページの文字の層を検索して「会派」0回"},
           {"kind": "議会基本条例", "title": "高森町議会基本条例", "url": "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000708.html"},
         ],
@@ -93539,7 +93539,7 @@ export const SOURCES: SourceEntry[] = [
   // 益城町（熊本県上益城郡・団体コード 434434）。第269巡。docs §6-85
   // 会派: 議会基本条例が無い町なので、例規集の議会・選挙・監査の編（35件を全部開いた）と政務活動費（条例なし）で確かめた（not-found）。例規集の目次は画面の操作（POST）で出る応答
   // 議決: 会議録 p.108（3/17 の開議）と p.122（採決）。件名の後ろに「委員長報告のとおり可決されました」と続くので、採決の文を見出しにして照合する（resultBlock）。書いた結果は「可決」
-  // 賛否: だより No.99 p.8 の表（賛成10・反対7）。議長の列は「―」で、凡例に「―」の説明が無いので、会議録の「議長（榮 正敏君）」を根拠に blank で示す
+  // 賛否: だより No.99 p.8 の表（賛成10・反対7）。議長の列は「―」。見出しに「議長」とあり、表の下に「※議長は賛否同数の場合を除き、通常の採決には加わりません。」とあるが、「―」そのものの凡例は無いので、会議録の「議長（榮 正敏君）」を根拠に blank で示す
   {
     id: "mashiki-chogikai-r8",
     title: "令和8年度 益城町議会の構成（会派の記載なし・賛否）と当初予算の議決",
@@ -93592,7 +93592,7 @@ export const SOURCES: SourceEntry[] = [
       "https://www.town.kosa.lg.jp/reiki_int/reiki_taikei/r_taikei_03.html",
       "https://www.town.kosa.lg.jp/reiki_int/reiki_honbun/q457RG00000022.html",
     ],
-    landingPage: "https://www.town.kosa.lg.jp/q/aview/144/435.html",
+    landingPage: "https://www.town.kosa.lg.jp/q/aview/147/13022.html",
     kind: "pdf",
     fiscalYear: "R8",
     scope: "甲佐町議会（定数11・団体コード434442）",
@@ -93655,7 +93655,7 @@ export const SOURCES: SourceEntry[] = [
   // 会派: 議員名簿・議会だより・議会基本条例のどれにも「会派」の記載が無い（not-found）。名簿の「党派」の欄（全員無所属）は会派ではない
   // 定数: 議決の時点は10人。同じ 3/19 の会議で、予算の議決のあとに9人へ改める条例が可決された（公布のあと最初の一般選挙から）。いまの例規集は9人なので、会議録の改正の説明（p.100）を原文にした
   // 議決: 会議録 p.80（3/19 の開議）と p.97（採決）。結果は件名ではなく議案番号で述べるので、採決の文を見出しにして照合する（resultBlock）
-  // 賛否: 入れていない — 議員ごとの賛否表が無い（起立多数）
+  // 賛否: 入れていない — 議員ごとの賛否表が無い（挙手による採決で賛成多数）
   {
     id: "tsunagi-chogikai-r8",
     title: "令和8年度 津奈木町議会の構成（会派の記載なし）と当初予算の議決",
@@ -93665,7 +93665,7 @@ export const SOURCES: SourceEntry[] = [
       "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4682&set_doc=1&set_file_field=1",
       "https://www.town.tsunagi.lg.jp/reiki_int/reiki_honbun/q469RG00000724.html",
     ],
-    landingPage: "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=849",
+    landingPage: "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=620",
     kind: "pdf",
     fiscalYear: "R8",
     scope: "津奈木町議会（定数10・団体コード434841）",
@@ -93687,7 +93687,7 @@ export const SOURCES: SourceEntry[] = [
           {"kind": "議会基本条例", "title": "津奈木町議会基本条例", "url": "https://www.town.tsunagi.lg.jp/reiki_int/reiki_honbun/q469RG00000724.html"},
         ],
       },
-      resolution: {"url": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4682&set_doc=1&set_file_field=1", "title": "令和8年第1回（定例）津奈木町議会会議録（第3日）", "billNo": "議案第１３号", "billName": "令和８年度津奈木町一般会計予算", "sessionLabel": "令和８年第１回（定例）津奈木町議会会議録", "decidedDate": "2026-03-19", "decidedDateText": "令和８年３月19日（木曜日）", "farOk": ["decidedDate"], "afterWindow": 10, "resultBlock": {"heading": "賛成多数です。したがって、議案第１３号は原案のとおり可決されました"}, "result": "原案のとおり可決"},
+      resolution: {"url": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4682&set_doc=1&set_file_field=1", "title": "令和8年第1回（定例）津奈木町議会会議録（第3日）", "billNo": "議案第１３号", "billName": "令和８年度津奈木町一般会計予算", "sessionLabel": "令和８年第１回（定例）津奈木町議会", "decidedDate": "2026-03-19", "decidedDateText": "令和８年３月19日（木曜日）", "farOk": ["decidedDate"], "afterWindow": 10, "resultBlock": {"heading": "賛成多数です。したがって、議案第１３号は原案のとおり可決されました"}, "result": "原案のとおり可決"},
     },
   },
   // 錦町（熊本県球磨郡・団体コード 435015）。第269巡。docs §6-85
@@ -93704,7 +93704,7 @@ export const SOURCES: SourceEntry[] = [
       "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000620.html",
       "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000009.html",
     ],
-    landingPage: "https://www.town.kumamoto-nishiki.lg.jp/kiji003651/index.html",
+    landingPage: "https://www.town.kumamoto-nishiki.lg.jp/kiji0031174/index.html",
     kind: "pdf",
     fiscalYear: "R8",
     scope: "錦町議会（定数12・団体コード435015）",

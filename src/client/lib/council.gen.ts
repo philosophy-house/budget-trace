@@ -76579,7 +76579,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           },
           {
             "kind": "議会だより",
-            "title": "和水町議会だより 第76号（2026年8月1日発行）",
+            "title": "和水町議会だより 第75号（2026年2月1日発行）",
             "source": null
           },
           {
@@ -76692,7 +76692,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "checked": [
           {
             "kind": "議員名簿",
-            "title": "高森町議会 町議会名簿（2025年2月6日更新）",
+            "title": "高森町議会 町議会名簿（2023年5月10日現在）",
             "source": null
           },
           {
@@ -77143,7 +77143,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "resolution": {
         "billNo": "議案第１３号",
         "billName": "令和８年度津奈木町一般会計予算",
-        "sessionLabel": "令和８年第１回（定例）津奈木町議会会議録",
+        "sessionLabel": "令和８年第１回（定例）津奈木町議会",
         "decidedDate": "2026-03-19",
         "decidedDateLabel": "令和8年3月19日",
         "result": "原案のとおり可決"
