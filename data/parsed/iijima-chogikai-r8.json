@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "iijima-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:31:03.095Z",
+  "fiscalYear": "R8",
+  "body": "飯島町議会",
+  "seats": 12,
+  "asOf": "2026-03-19",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "飯島町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "いいじままち議会だより 第114号"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "飯島町議会基本条例（議決の時点のもの。令和8年度 議会要覧 44〜49ページ）",
+        "url": "https://www.town.iijima.lg.jp/assets/images/content/content_20260811_113614.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "第19号議案",
+    "billName": "令和８年度飯島町一般会計予算",
+    "sessionLabel": "令和８年３月飯島町議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "content_20260910_163139.p161,177.pdf",
+      "page": 161
+    }
+  },
+  "rosterTitle": "令和8年3月 飯島町議会定例会会議録",
+  "resultTitle": "令和8年3月 飯島町議会定例会会議録"
+}
