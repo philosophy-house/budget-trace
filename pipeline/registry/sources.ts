@@ -93253,6 +93253,52 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/3/reiwa8nen/9340.html", "title": "第430回猪名川町議会定例会（議案審議結果）", "billNo": "議案第2号", "billName": "令和8年度猪名川町一般会計予算", "sessionLabel": "第430回町議会定例会", "decidedDate": "2026-03-23", "result": "原案可決"},
     },
   },
+  // 三芳町（埼玉県入間郡・団体コード 113247）。第249・257巡で個人の情報のため見送り、2026-12-31 のユーザーの判断（議会の同意を得た公職の委員の氏名は、氏名と役職だけのページなら原本に入れてよい・docs §6-69）で収録。docs §6-74
+  // 会派・賛否: だより No.200 物理 p.11（紙面の p.20〜21）の定例会の表。表頭は縦書きで姓と名が離れているので枠で切る。1月の臨時会の表が上にあり、細田三恵の会派が違う（臨時会は三芳みらい）⇒ 枠は定例会の表だけに当てる
+  // 無会派の3人は表の会派の欄が空欄。一般質問の一覧（rokuga_R8-2.html）で3人とも「無会派」
+  // 議決日は同じ一覧の「令和8年3月23日　議案審議等」の「議案第21号から議案第26号 審議（…採決［会計ごと］）」。議案番号と件名は議案の一覧（gian_R8-2.html）
+  // ライセンス・noDeepLink は予算の行と同じ（リンクはトップページに限る条項なので landingPage はトップページ）
+  {
+    id: "miyoshimachi-chogikai-r8",
+    title: "令和8年度 三芳町議会の構成（会派別議席数・賛否）と当初予算の議決",
+    publisher: "三芳町議会",
+    url: null,
+    urls: [
+      "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf",
+      "https://www.town.saitama-miyoshi.lg.jp/gikai/rokuga_R8-2.html",
+      "https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html",
+      "https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000578.html",
+    ],
+    landingPage: "https://www.town.saitama-miyoshi.lg.jp/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "三芳町議会（定数15・団体コード113247）",
+    license: MIYOSHIMACHI_LICENSE,
+    noDeepLink: true,
+    excerpts: [
+      {"url": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf", "pages": [11], "originalSha256": "9c843a6b322236f5ef21ab713c26d14e8a84e59aa07b2a4b70bf6d9e9fb00a91", "reason": "表紙に住民の氏名と、その子どもの写真がある。残した p.11 は議員の氏名と、議会が同意した公職の委員など（公平委員・農業委員・教育長）の氏名と役職だけで、住所・年齢・人の写真は無い（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "三芳町議会",
+      asOf: "2026-03-23",
+      asOfText: "令和８年第２回定例会",
+      teisu: 15,
+      teisuText: "議会の議員の定数は、15人とする。",
+      teisuUrl: "https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000578.html",
+      vacancies: 0,
+      roster: {"url": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf", "title": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）"},
+      factions: [
+        {"name": "三芳みらい", "page": 11, "box": [994, 234, 45, 52], "members": ["池上義典", "細谷光弘", "長野真寿美", "林善美"], "noDeclaredCount": true},
+        {"name": "日本共産党", "page": 11, "box": [1041, 234, 34, 52], "members": ["光下重之", "増田磨美", "本名洋"], "noDeclaredCount": true},
+        {"name": "公明党", "page": 11, "box": [1075, 234, 34, 52], "members": ["内藤美佐子", "小松伸介", "桃園典子"], "noDeclaredCount": true},
+        {"name": "輝", "page": 11, "box": [1109, 234, 23, 52], "members": ["久保健二", "吉村美津子"], "noDeclaredCount": true},
+        {"name": "無会派", "page": 11, "box": [1132, 234, 40, 52], "members": ["細田三恵", "牛丸藍子", "菊地浩二"], "noDeclaredCount": true, "independent": true, "nameAbsentReason": "枠の本文は氏名だけ。賛否表の会派の欄が、この3人の列の上だけ空欄。町の「令和8年第2回定例会」の一般質問の一覧（rokuga_R8-2.html）では、3人とも氏名の下に「無会派」と印字されている"},
+      ],
+      votes: {"url": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf", "title": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）", "basis": "member", "legend": {"○": "賛成", "×": "反対", "議長": "議長"}, "legendText": "○賛成 ×反対", "anchor": "令和８年度三芳町一般会計予算", "symbolSep": ",", "symbols": "○,議長,○,○,×,×,×,○,○,○,×,×,○,×,○", "columns": [{"label": "池上義典"}, {"label": "細谷光弘"}, {"label": "長野真寿美"}, {"label": "林善美"}, {"label": "光下重之"}, {"label": "増田磨美"}, {"label": "本名洋"}, {"label": "内藤美佐子"}, {"label": "小松伸介"}, {"label": "桃園典子"}, {"label": "久保健二"}, {"label": "吉村美津子"}, {"label": "細田三恵"}, {"label": "牛丸藍子"}, {"label": "菊地浩二"}]},
+      resolution: {"url": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf", "title": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）", "billNo": "議案第21号", "billName": "令和８年度三芳町一般会計予算", "sessionLabel": "令和８年第２回定例会", "alsoUrls": ["https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html", "https://www.town.saitama-miyoshi.lg.jp/gikai/rokuga_R8-2.html"], "decidedDate": "2026-03-23", "decidedDateText": "令和8年3月23日　議案審議等", "farOk": ["decidedDate"], "result": "原案可決"},
+    },
+  },
 ];
 
 // 起動時にレジストリ自体を検証する（不正エントリの混入防止）

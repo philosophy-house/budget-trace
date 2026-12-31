@@ -70968,5 +70968,29 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.inagawa.lg.jp/material/files/group/29/r7seimukatsudohiseisan.pdf",
     "license": "「猪名川町ホームページ」に掲載されている個々の情報（文字・イラスト・写真等）に関する諸権利は、著作権の対象であり法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き、無断で複製・転用等をすることは法律で禁止されています。",
     "target": "file"
+  },
+  "/sources/miyoshimachi-chogikai-r8/gikaidayori_200.p11.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-miyoshi.lg.jp/",
+    "license": "「三芳町ホームページ」のコンテンツの著作権は、三芳町または情報提供者に帰属しています。「三芳町ホームページ」の記事や写真等のコンテンツまたはデータ等については、著作権法上認められた私的利用の範囲を除き、無断転載、無断コピー等をすることはできません。",
+    "target": "page"
+  },
+  "/sources/miyoshimachi-chogikai-r8/rokuga_R8-2.html": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-miyoshi.lg.jp/",
+    "license": "「三芳町ホームページ」のコンテンツの著作権は、三芳町または情報提供者に帰属しています。「三芳町ホームページ」の記事や写真等のコンテンツまたはデータ等については、著作権法上認められた私的利用の範囲を除き、無断転載、無断コピー等をすることはできません。",
+    "target": "page"
+  },
+  "/sources/miyoshimachi-chogikai-r8/gian_R8-2.html": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-miyoshi.lg.jp/",
+    "license": "「三芳町ホームページ」のコンテンツの著作権は、三芳町または情報提供者に帰属しています。「三芳町ホームページ」の記事や写真等のコンテンツまたはデータ等については、著作権法上認められた私的利用の範囲を除き、無断転載、無断コピー等をすることはできません。",
+    "target": "page"
+  },
+  "/sources/miyoshimachi-chogikai-r8/e348RG00000578.html": {
+    "mode": "origin",
+    "href": "https://www.town.saitama-miyoshi.lg.jp/",
+    "license": "「三芳町ホームページ」のコンテンツの著作権は、三芳町または情報提供者に帰属しています。「三芳町ホームページ」の記事や写真等のコンテンツまたはデータ等については、著作権法上認められた私的利用の範囲を除き、無断転載、無断コピー等をすることはできません。",
+    "target": "page"
   }
 };

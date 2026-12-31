@@ -1,0 +1,42 @@
+{
+  "sourceId": "miyoshimachi-chogikai-r8",
+  "files": [
+    {
+      "filename": "gikaidayori_200.p11.pdf",
+      "sha256": "1846473b93b028ad40813236491a2a70d905ff9f6a75753db6d9837fb2116a0c",
+      "bytes": 512450,
+      "fetchedAt": "2026-12-31T08:22:53.491Z",
+      "fetchedFrom": "https://www.town.saitama-miyoshi.lg.jp/gikai/gikaidayori/documents/gikaidayori_200.pdf",
+      "excerpt": {
+        "pages": [
+          11
+        ],
+        "originalPages": 13,
+        "originalSha256": "9c843a6b322236f5ef21ab713c26d14e8a84e59aa07b2a4b70bf6d9e9fb00a91",
+        "originalBytes": 3338977,
+        "reason": "表紙に住民の氏名と、その子どもの写真がある。残した p.11 は議員の氏名と、議会が同意した公職の委員など（公平委員・農業委員・教育長）の氏名と役職だけで、住所・年齢・人の写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "rokuga_R8-2.html",
+      "sha256": "29979b424d5b8266a10cbb942d5518aac7f94827759b461aed1f23cae8c34493",
+      "bytes": 30853,
+      "fetchedAt": "2026-12-31T08:22:53.887Z",
+      "fetchedFrom": "https://www.town.saitama-miyoshi.lg.jp/gikai/rokuga_R8-2.html"
+    },
+    {
+      "filename": "gian_R8-2.html",
+      "sha256": "5ebf94403269b19df64e154fa4899e9eae83600e66ca357c447c06866cf1354d",
+      "bytes": 46704,
+      "fetchedAt": "2026-12-31T08:22:54.374Z",
+      "fetchedFrom": "https://www.town.saitama-miyoshi.lg.jp/gikai/shiryo/gian_R8-2.html"
+    },
+    {
+      "filename": "e348RG00000578.html",
+      "sha256": "b96fa077a952049e6b734c3659efdd7a006985a9f009b9776dc829c2402ff8bc",
+      "bytes": 10559,
+      "fetchedAt": "2026-12-31T08:22:54.821Z",
+      "fetchedFrom": "https://www1.g-reiki.net/saitama-miyoshi/reiki_honbun/e348RG00000578.html"
+    }
+  ]
+}

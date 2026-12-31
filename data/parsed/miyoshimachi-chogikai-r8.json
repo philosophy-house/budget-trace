@@ -1,0 +1,195 @@
+{
+  "docType": "council-composition",
+  "sourceId": "miyoshimachi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T08:23:02.351Z",
+  "fiscalYear": "R8",
+  "body": "三芳町議会",
+  "seats": 15,
+  "asOf": "2026-03-23",
+  "teisu": 15,
+  "factions": [
+    {
+      "name": "三芳みらい",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "池上義典",
+        "細谷光弘",
+        "長野真寿美",
+        "林善美"
+      ],
+      "locator": {
+        "file": "gikaidayori_200.p11.pdf",
+        "page": 11
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "光下重之",
+        "増田磨美",
+        "本名洋"
+      ],
+      "locator": {
+        "file": "gikaidayori_200.p11.pdf",
+        "page": 11
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "内藤美佐子",
+        "小松伸介",
+        "桃園典子"
+      ],
+      "locator": {
+        "file": "gikaidayori_200.p11.pdf",
+        "page": 11
+      }
+    },
+    {
+      "name": "輝",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "久保健二",
+        "吉村美津子"
+      ],
+      "locator": {
+        "file": "gikaidayori_200.p11.pdf",
+        "page": 11
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "細田三恵",
+        "牛丸藍子",
+        "菊地浩二"
+      ],
+      "locator": {
+        "file": "gikaidayori_200.p11.pdf",
+        "page": 11
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第21号",
+    "billName": "令和８年度三芳町一般会計予算",
+    "sessionLabel": "令和８年第２回定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "gikaidayori_200.p11.pdf",
+      "page": 11
+    }
+  },
+  "rosterTitle": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）",
+  "resultTitle": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "議会だより 三芳町 No.200（2026年5月1日）p.20 議員の賛否を公開します（令和8年第2回定例会 審議結果）",
+    "sourceFile": "gikaidayori_200.p11.pdf",
+    "columns": [
+      {
+        "label": "池上義典",
+        "faction": "三芳みらい",
+        "member": "池上義典",
+        "stance": "賛成"
+      },
+      {
+        "label": "細谷光弘",
+        "faction": "三芳みらい",
+        "member": "細谷光弘",
+        "stance": "議長"
+      },
+      {
+        "label": "長野真寿美",
+        "faction": "三芳みらい",
+        "member": "長野真寿美",
+        "stance": "賛成"
+      },
+      {
+        "label": "林善美",
+        "faction": "三芳みらい",
+        "member": "林善美",
+        "stance": "賛成"
+      },
+      {
+        "label": "光下重之",
+        "faction": "日本共産党",
+        "member": "光下重之",
+        "stance": "反対"
+      },
+      {
+        "label": "増田磨美",
+        "faction": "日本共産党",
+        "member": "増田磨美",
+        "stance": "反対"
+      },
+      {
+        "label": "本名洋",
+        "faction": "日本共産党",
+        "member": "本名洋",
+        "stance": "反対"
+      },
+      {
+        "label": "内藤美佐子",
+        "faction": "公明党",
+        "member": "内藤美佐子",
+        "stance": "賛成"
+      },
+      {
+        "label": "小松伸介",
+        "faction": "公明党",
+        "member": "小松伸介",
+        "stance": "賛成"
+      },
+      {
+        "label": "桃園典子",
+        "faction": "公明党",
+        "member": "桃園典子",
+        "stance": "賛成"
+      },
+      {
+        "label": "久保健二",
+        "faction": "輝",
+        "member": "久保健二",
+        "stance": "反対"
+      },
+      {
+        "label": "吉村美津子",
+        "faction": "輝",
+        "member": "吉村美津子",
+        "stance": "反対"
+      },
+      {
+        "label": "細田三恵",
+        "faction": "無会派",
+        "member": "細田三恵",
+        "stance": "賛成"
+      },
+      {
+        "label": "牛丸藍子",
+        "faction": "無会派",
+        "member": "牛丸藍子",
+        "stance": "反対"
+      },
+      {
+        "label": "菊地浩二",
+        "faction": "無会派",
+        "member": "菊地浩二",
+        "stance": "賛成"
+      }
+    ]
+  }
+}
