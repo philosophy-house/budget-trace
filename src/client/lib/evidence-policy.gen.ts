@@ -71041,6 +71041,18 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "日の出町公式ホームページに掲載されている文字、写真、イラストなどの個々の情報に関する著作権は、日の出町に帰属、編集著作権があります。日の出町公式ホームページの内容の全部または一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、日の出町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用をすることはできません。",
     "target": "page"
   },
+  "/sources/kujukuri-chogikai-r8/R7gikainogaiyou.p6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000004/4475/R7gikainogaiyou.pdf",
+    "license": "本サイトに掲載されている情報については、原則として九十九里町が著作権を有しています。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/kujukuri-chogikai-r8/R8.3Tkekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf",
+    "license": "本サイトに掲載されている情報については、原則として九十九里町が著作権を有しています。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "file"
+  },
   "/sources/hinohara-songikai-r8/0000001913.html": {
     "mode": "origin",
     "href": "https://www.vill.hinohara.tokyo.jp/0000001913.html",
@@ -71485,7 +71497,7 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
     "target": "page"
   },
-  "/sources/ishikawa-fukushima-chogikai-r8/meibo.html": {
+  "/sources/ishikawa-fukushima-chogikai-r8/3875848969f654289768c368495a49ea.p5.pdf": {
     "mode": "origin",
     "href": "https://www.town.ishikawa.fukushima.jp/",
     "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",

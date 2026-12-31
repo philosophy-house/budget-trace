@@ -93371,6 +93371,34 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   {
+    // 九十九里町（千葉・124036）。第264巡で見送り、「会派なし」と明記した議会を明記どおり載せる決定（2026-12-31）で収録（docs §6-86）
+    id: "kujukuri-chogikai-r8",
+    title: "令和8年度 九十九里町議会の構成（会派なし）と当初予算の議決",
+    publisher: "九十九里町議会",
+    url: null,
+    urls: [
+      "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000004/4475/R7gikainogaiyou.pdf",
+      "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf",
+    ],
+    landingPage: "https://www.town.kujukuri.chiba.jp/0000000017.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "九十九里町議会（定数14・団体コード124036）",
+    license: "本サイトに掲載されている情報については、原則として九十九里町が著作権を有しています。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    excerpts: [
+      {"url": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000004/4475/R7gikainogaiyou.pdf", "pages": [6], "originalSha256": "3429a2fe13a704d100ff1a4ff498b0717212d3ae9f8e874c19eb45e62dcc910d", "reason": "別のページに議員の地区名つきの名簿がある。必要なのは、定数と「会派　なし」の表がある p.6 だけで、残したページに氏名も写真も無い（2026-12-31 に画像と文字で確認）"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "九十九里町議会",
+      teisu: 14,
+      teisuText: "九十九里町議会議員定数 14人",
+      teisuUrl: "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000004/4475/R7gikainogaiyou.pdf",
+      noFactions: {"status": "none", "url": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000004/4475/R7gikainogaiyou.pdf", "title": "令和7年度 九十九里町議会の概要 p.6 党派別議員数の表（令和7年4月1日現在）", "text": "なし", "tableCell": {"page": 6, "heading": "党派別議員数", "until": "年齢別議員数"}, "asOf": "2025-04-01", "asOfText": "令和 7 年 4 月 1 日現在"},
+      resolution: {"url": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf", "title": "令和8年第1回九十九里町議会定例会 審議結果", "billNo": "第2号", "billName": "令和８年度九十九里町一般会計予算", "sessionLabel": "令和８年第１回九十九里町議会定例会", "decidedDate": "2026-03-18", "decidedDateText": "3月18日", "farOk": ["billNo"], "result": "原案可決"},
+    },
+  },
+  {
     // 檜原村議会（東京都西多摩郡・団体コード133078）。2会派と無所属・定数8。議員ごとの賛否あり。docs §6-81
     // 名簿は「党派別」「会派別」の順に列が並ぶ。党派の「無所属」を会派と読み違えないよう、label は党派と会派をつないだ字にした
     // 無所属（会派別の欄）の2人のうち1人は、党派別の欄が都民ファーストの会
@@ -94003,12 +94031,12 @@ export const SOURCES: SourceEntry[] = [
     //   定数14は議会基本条例第17条。議決の日の出席は13人・欠席なし（議席11番は名簿に「欠員」）。id に fukushima を入れたのは予算の行（ishikawa-fukushima-yosan-setsumei）と同じ理由。
     //   ライセンス・リンク（トップページ以外は断る）は予算の行と同じ。確認日 2026-12-31
     id: "ishikawa-fukushima-chogikai-r8",
-    title: "令和8年度 石川町議会の構成（会派の記載なし）と当初予算の議決",
+    title: "令和8年度 石川町議会の構成（会派なし）と当初予算の議決",
     publisher: "石川町議会",
     url: null,
     urls: [
       "https://www.town.ishikawa.fukushima.jp/admin/files/h801gikai09.pdf",
-      "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html",
+      "https://www.town.ishikawa.fukushima.jp/admin/files/3875848969f654289768c368495a49ea.pdf",
       "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html",
       "https://www.town.ishikawa.fukushima.dbsr.jp/index.php/100000?Template=document&Id=396",
     ],
@@ -94019,6 +94047,7 @@ export const SOURCES: SourceEntry[] = [
     scope: "石川町議会（定数14・団体コード075019）",
     license: "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
     excerpts: [
+      {"url": "https://www.town.ishikawa.fukushima.jp/admin/files/3875848969f654289768c368495a49ea.pdf", "pages": [5], "originalSha256": "ab342cef73a0b91ff63b178c00f3882048804e2dcde4ae01a3c9ae59caa29996", "reason": "p.13〜14 などに歴代の議長・副議長（元議員）の氏名があるので除く。必要なのは「※会派はなし」とある p.5 だけで、残したページに氏名も写真も無い（2026-12-31 に画像と文字で確認）"},
       {"url": "https://www.town.ishikawa.fukushima.jp/admin/files/h801gikai09.pdf", "pages": [1, 2], "originalSha256": "1ff6036b6066e01b255872229d8da64dc5808ae5c8b17042f1dd7ae4127c6b1e", "reason": "p.3 に請願者の氏名がある。残した2ページは議案の件名と結果の表だけで、氏名も写真も無い（2026-12-31 に画像と文字で確認）"},
     ],
     parser: "council-transcribed",
@@ -94027,7 +94056,7 @@ export const SOURCES: SourceEntry[] = [
       teisu: 14,
       teisuText: "石川町議会の議員の定数は，14名とします",
       teisuUrl: "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "石川町議会 議員名簿（議席番号順・任期 令和5年9月15日〜令和9年9月14日）", "url": "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html"}, {"kind": "議会だより", "title": "石川町議会だより No.230（令和8年5月1日発行）", "outsideRaw": "人権擁護委員の候補者の氏名（印字 p.3）と、子どもや高校生の写真があるので raw に入れない。2026-12-31 に全20ページの文字を検索して「会派」0回"}, {"kind": "議会基本条例", "title": "石川町議会基本条例", "url": "https://www.town.ishikawa.fukushima.jp/reiki_int/reiki_honbun/a000RG00000919.html"}]},
+      noFactions: {"status": "none", "url": "https://www.town.ishikawa.fukushima.jp/admin/files/3875848969f654289768c368495a49ea.pdf", "title": "石川町議会 議会の概要【令和7年4月】p.5 党派別議員数の注記", "text": "会派はなし", "asOf": "2025-04", "asOfText": "議会の概要【令和 7 年４月】"},
       resolution: {"url": "https://www.town.ishikawa.fukushima.jp/admin/files/h801gikai09.pdf", "title": "石川町議会議決一覧表（令和8年第1回定例会）", "billNo": "議案第１２号", "billName": "令和８年度石川町一般会計予算", "sessionLabel": "令和８年 第１回 定例会", "decidedDate": "2026-03-17", "decidedDateText": "令和８年３月１７日（火曜日）", "alsoUrls": ["https://www.town.ishikawa.fukushima.dbsr.jp/index.php/100000?Template=document&Id=396"], "farOk": ["decidedDate"], "resultSide": "before", "result": "可決"},
     },
   },

@@ -19,11 +19,20 @@
       }
     },
     {
-      "filename": "meibo.html",
-      "sha256": "640a11c55386c7cbb754d18fedda01715671dfa1d65522cf616262b2eb5876bf",
-      "bytes": 19440,
-      "fetchedAt": "2026-12-31T11:40:17.816Z",
-      "fetchedFrom": "https://www.town.ishikawa.fukushima.jp/admin/parliament/meibo.html"
+      "filename": "3875848969f654289768c368495a49ea.p5.pdf",
+      "sha256": "c14901556e2dea00a097af31142d2dbd5d53c3c59e41e6ed41e39596f4bd9c40",
+      "bytes": 203396,
+      "fetchedAt": "2026-12-31T12:42:11.180Z",
+      "fetchedFrom": "https://www.town.ishikawa.fukushima.jp/admin/files/3875848969f654289768c368495a49ea.pdf",
+      "excerpt": {
+        "pages": [
+          5
+        ],
+        "originalPages": 20,
+        "originalSha256": "ab342cef73a0b91ff63b178c00f3882048804e2dcde4ae01a3c9ae59caa29996",
+        "originalBytes": 4526010,
+        "reason": "p.13〜14 などに歴代の議長・副議長（元議員）の氏名があるので除く。必要なのは「※会派はなし」とある p.5 だけで、残したページに氏名も写真も無い（2026-12-31 に画像と文字で確認）"
+      }
     },
     {
       "filename": "a000RG00000919.html",
