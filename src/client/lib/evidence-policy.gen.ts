@@ -70801,6 +70801,84 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "八千代町公式ホームページに記載される記事、画像、データ等の著作権は、八千代町に帰属します。その全てについて、「私的利用のための複製」や「引用」など、著作権法上認められる場合を除き、八千代町の許可を得ないまま転載することはお断りします。",
     "target": "page"
   },
+  "/sources/ranzan-chogikai-r8/gikaidayori202.p11.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ranzan.saitama.jp/0000007894.html",
+    "license": "下記の事項を守っていただければ、自由に掲載記事を転載していただいて結構です。　営利目的でないこと　内容が変更されていないこと　情報元が嵐山町のホームページであると記入してあること　なお、写真につきましては、嵐山町が版権を所有していないものもございますので、転載禁止とさせていただきます。",
+    "target": "page"
+  },
+  "/sources/ranzan-chogikai-r8/R0803T.p291-292,303.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ranzan.saitama.jp/0000007894.html",
+    "license": "下記の事項を守っていただければ、自由に掲載記事を転載していただいて結構です。　営利目的でないこと　内容が変更されていないこと　情報元が嵐山町のホームページであると記入してあること　なお、写真につきましては、嵐山町が版権を所有していないものもございますので、転載禁止とさせていただきます。",
+    "target": "page"
+  },
+  "/sources/ranzan-chogikai-r8/R7ha.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ranzan.saitama.jp/0000007894.html",
+    "license": "下記の事項を守っていただければ、自由に掲載記事を転載していただいて結構です。　営利目的でないこと　内容が変更されていないこと　情報元が嵐山町のホームページであると記入してあること　なお、写真につきましては、嵐山町が版権を所有していないものもございますので、転載禁止とさせていただきます。",
+    "target": "page"
+  },
+  "/sources/ranzan-chogikai-r8/R7.si.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ranzan.saitama.jp/0000007894.html",
+    "license": "下記の事項を守っていただければ、自由に掲載記事を転載していただいて結構です。　営利目的でないこと　内容が変更されていないこと　情報元が嵐山町のホームページであると記入してあること　なお、写真につきましては、嵐山町が版権を所有していないものもございますので、転載禁止とさせていただきます。",
+    "target": "page"
+  },
+  "/sources/ranzan-chogikai-r8/R7.Izu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ranzan.saitama.jp/0000007894.html",
+    "license": "下記の事項を守っていただければ、自由に掲載記事を転載していただいて結構です。　営利目的でないこと　内容が変更されていないこと　情報元が嵐山町のホームページであると記入してあること　なお、写真につきましては、嵐山町が版権を所有していないものもございますので、転載禁止とさせていただきます。",
+    "target": "page"
+  },
+  "/sources/minano-chogikai-r8/573": {
+    "mode": "origin",
+    "href": "https://www.town.minano.saitama.jp/section/gikai/573/",
+    "license": "皆野町ホームページに掲載される記事、写真、図画、その他のデータ類の著作権は、皆野町、またはその情報提供者に帰属します。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、皆野町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/minano-chogikai-r8/04259ec65dfdcf6b3718571b24020cd2-5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minano.saitama.jp/wp-content/uploads/2010/11/04259ec65dfdcf6b3718571b24020cd2-5.pdf",
+    "license": "皆野町ホームページに掲載される記事、写真、図画、その他のデータ類の著作権は、皆野町、またはその情報提供者に帰属します。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、皆野町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/minano-chogikai-r8/68f9ad31d1c5dd2728eff3a9d70cab1f.p109,151.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minano.saitama.jp/wp-content/uploads/2026/06/68f9ad31d1c5dd2728eff3a9d70cab1f.pdf",
+    "license": "皆野町ホームページに掲載される記事、写真、図画、その他のデータ類の著作権は、皆野町、またはその情報提供者に帰属します。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、皆野町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/minano-chogikai-r8/bf605710cdfc8e94a868a6f06af1bf9e.p5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minano.saitama.jp/wp-content/uploads/2012/05/bf605710cdfc8e94a868a6f06af1bf9e.pdf",
+    "license": "皆野町ホームページに掲載される記事、写真、図画、その他のデータ類の著作権は、皆野町、またはその情報提供者に帰属します。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、皆野町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/yokoze-chogikai-r8/８．３横瀬町表紙本文.p87,120.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yokoze-chogikai-r8/No.150.p5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yokoze-chogikai-r8/63100": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yokoze-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100",
+    "license": "横瀬町ホームページに掲載されている文書や画像等の情報及び内容に関しては著作権の対象になっています。著作権は横瀬町及びウェブ作成者、画像等提供者、撮影者等に帰属しており、日本国著作権法等により保護されています。また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、横瀬町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
   "/sources/fuso-chogikai-r8/268.p4-5,8.pdf": {
     "mode": "archive",
     "href": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/004/184/268.pdf",

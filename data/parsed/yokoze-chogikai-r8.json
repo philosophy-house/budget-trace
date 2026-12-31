@@ -1,0 +1,139 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yokoze-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T06:17:05.468Z",
+  "fiscalYear": "R8",
+  "body": "横瀬町議会",
+  "seats": 10,
+  "asOf": "2026-03-10",
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 10,
+      "isIndependent": true,
+      "members": [
+        "森沢望美",
+        "関貴志",
+        "向井芳文",
+        "黒澤克久",
+        "宮原みさ子",
+        "新井鼓次郎",
+        "内藤純夫",
+        "若林想一郎",
+        "関根修",
+        "小泉初男"
+      ],
+      "locator": {
+        "file": "No.150.p5.pdf",
+        "page": 5
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "横瀬町議会 議員名簿（任期 令和5年4月30日～令和9年4月29日）",
+        "url": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100"
+      },
+      {
+        "kind": "議会だより",
+        "title": "よこぜ議会ナビ No.150（令和8年3月定例会）"
+      },
+      {
+        "kind": "例規集",
+        "title": "横瀬町例規集 第2編 議会の目次",
+        "url": "https://www1.g-reiki.net/yokoze/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第18号",
+    "billName": "令和８年度横瀬町一般会計予算",
+    "sessionLabel": "令和８年第１回横瀬町議会定例会",
+    "decidedDate": "2026-03-10",
+    "decidedDateLabel": "令和8年3月10日",
+    "result": "可決",
+    "locator": {
+      "file": "No.150.p5.pdf",
+      "page": 5
+    }
+  },
+  "rosterTitle": "よこぜ議会ナビ No.150 p.5 令和8年3月定例会・3月臨時会 審議結果と議員の賛否",
+  "resultTitle": "よこぜ議会ナビ No.150 p.5 令和8年3月定例会・3月臨時会 審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "よこぜ議会ナビ No.150 p.5 令和8年3月定例会・3月臨時会 審議結果と議員の賛否",
+    "sourceFile": "No.150.p5.pdf",
+    "columns": [
+      {
+        "label": "森沢望美",
+        "faction": "無会派",
+        "member": "森沢望美",
+        "stance": "賛成"
+      },
+      {
+        "label": "関貴志",
+        "faction": "無会派",
+        "member": "関貴志",
+        "stance": "賛成"
+      },
+      {
+        "label": "向井芳文",
+        "faction": "無会派",
+        "member": "向井芳文",
+        "stance": "議長"
+      },
+      {
+        "label": "黒澤克久",
+        "faction": "無会派",
+        "member": "黒澤克久",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮原みさ子",
+        "faction": "無会派",
+        "member": "宮原みさ子",
+        "stance": "賛成"
+      },
+      {
+        "label": "新井鼓次郎",
+        "faction": "無会派",
+        "member": "新井鼓次郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "内藤純夫",
+        "faction": "無会派",
+        "member": "内藤純夫",
+        "stance": "反対"
+      },
+      {
+        "label": "若林想一郎",
+        "faction": "無会派",
+        "member": "若林想一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "関根修",
+        "faction": "無会派",
+        "member": "関根修",
+        "stance": "賛成"
+      },
+      {
+        "label": "小泉初男",
+        "faction": "無会派",
+        "member": "小泉初男",
+        "stance": "賛成"
+      }
+    ]
+  }
+}
