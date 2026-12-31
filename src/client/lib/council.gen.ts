@@ -8749,6 +8749,139 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "113484": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "鳩山町議会",
+      "seats": 10,
+      "teisu": 12,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 10,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "17",
+        "billName": "令和8年度鳩山町一般会計予算の議定について",
+        "sessionLabel": "令和8年第１回定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 鳩山町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "鳩山町議会 議員名簿（令和8年4月1日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "はとやま議会だより 第172号",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "鳩山町議会基本条例",
+            "source": {
+              "title": "鳩山町議会基本条例",
+              "localUrl": "/sources/hatoyama-chogikai-r8/H504901010007_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "鳩山町議会 令和8年 審議結果一覧表",
+        "localUrl": "/sources/hatoyama-chogikai-r8/1796803286_doc_63_0.pdf",
+        "originUrl": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf",
+        "archiveUrl": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "反対": 1,
+          "賛成": 8,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "反対": 1,
+              "賛成": 8,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "関根清隆",
+                "stance": "反対"
+              },
+              {
+                "name": "石井徹",
+                "stance": "賛成"
+              },
+              {
+                "name": "中山明美",
+                "stance": "賛成"
+              },
+              {
+                "name": "日坂和久",
+                "stance": "賛成"
+              },
+              {
+                "name": "小鷹房義",
+                "stance": "賛成"
+              },
+              {
+                "name": "森利夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "野田小百合",
+                "stance": "賛成"
+              },
+              {
+                "name": "石井計次",
+                "stance": "賛成"
+              },
+              {
+                "name": "清水秀幸",
+                "stance": "賛成"
+              },
+              {
+                "name": "松浪健一郎",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "はとやま議会だより 第172号 8ページ（令和8年第1回定例会 審議結果）",
+          "localUrl": "/sources/hatoyama-chogikai-r8/1777361747_doc_63_0.pdf",
+          "originUrl": "https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf",
+          "archiveUrl": "https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf"
+        }
+      }
+    }
+  ],
   "114642": [
     {
       "fy": "R8",
@@ -25349,6 +25482,67 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "143669": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "開成町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-12",
+      "asOfLabel": "2026年3月12日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第23号",
+        "billName": "令和８年度開成町一般会計予算",
+        "sessionLabel": "令和８年開成町議会３月定例会議",
+        "decidedDate": "2026-03-12",
+        "decidedDateLabel": "令和8年3月12日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 開成町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "開成町議会 議員の紹介（2026年12月31日に確認）",
+            "source": {
+              "title": "開成町議会 議員の紹介（2026年12月31日に確認）",
+              "localUrl": "/sources/kaisei-chogikai-r8/kaisei_giin_shokai.html",
+              "originUrl": "https://kaiseigikai.kanagawa.jp/representative/",
+              "archiveUrl": "https://kaiseigikai.kanagawa.jp/representative/"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "開成町議会 ギカイだより No.228（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "開成町議会基本条例（平成22年4月1日施行）",
+            "source": {
+              "title": "開成町議会基本条例（平成22年4月1日施行）",
+              "localUrl": "/sources/kaisei-chogikai-r8/402-1-20220825194443_b6307529b77a23.pdf",
+              "originUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf",
+              "archiveUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年開成町議会3月定例会議 会議録（第5号・3月12日）",
+        "localUrl": "/sources/kaisei-chogikai-r8/441176-1-20260513111351_b6a03de5f3214c.pdf",
+        "originUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf",
+        "archiveUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "144011": [
     {
       "fy": "R8",
@@ -41474,6 +41668,77 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "archiveUrl": "https://warp.ndl.go.jp/20260812/20260809191559id_/https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/011/109/64goutayori.pdf"
         }
       }
+    }
+  ],
+  "234257": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "蟹江町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2025-04-25",
+      "asOfLabel": "2025年4月25日",
+      "factions": [
+        {
+          "name": "新風",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "新政会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "新生クラブ",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "立憲民主党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派",
+          "seats": 3,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "第16号",
+        "billName": "令和８年度蟹江町一般会計予算",
+        "sessionLabel": "令和8年第1回蟹江町議会定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 蟹江町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "蟹江町議会 会派の構成（更新日 2025年4月25日公開）",
+        "localUrl": "/sources/kanie-chogikai-r8/kaihanokousei.html",
+        "originUrl": "https://warp.ndl.go.jp/20260810/20260510110903id_/https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html",
+        "archiveUrl": "https://warp.ndl.go.jp/20260810/20260510110903id_/https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html"
+      },
+      "result": {
+        "title": "令和8年第1回蟹江町議会定例会 議決結果一覧表",
+        "localUrl": "/sources/kanie-chogikai-r8/24568.pdf",
+        "originUrl": "https://warp.ndl.go.jp/20260810/20260808222054id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24568.pdf",
+        "archiveUrl": "https://warp.ndl.go.jp/20260810/20260808222054id_/https://www.town.kanie.aichi.jp/uploaded/attachment/24568.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
     }
   ],
   "234427": [

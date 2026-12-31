@@ -1,0 +1,33 @@
+{
+  "sourceId": "hatoyama-chogikai-r8",
+  "files": [
+    {
+      "filename": "1796803286_doc_63_0.pdf",
+      "sha256": "a584f3b12c73737ac948c1637ff968581b25d574455bd25e8fe759fa68e3ce5d",
+      "bytes": 314378,
+      "fetchedAt": "2026-12-31T02:51:03.737Z",
+      "fetchedFrom": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf"
+    },
+    {
+      "filename": "1777361747_doc_63_0.pdf",
+      "sha256": "d19a24bc0e1de306d677f60cb710bfa1a3172c3af21ba509b4603f68b59316ba",
+      "bytes": 571035,
+      "fetchedAt": "2026-12-31T02:51:07.855Z",
+      "fetchedFrom": "https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf"
+    },
+    {
+      "filename": "H504901010007_j.html",
+      "sha256": "deec26d05bdcb12548cd0a25871c558f8844807f9d876695bc9661f048ccddf6",
+      "bytes": 42499,
+      "fetchedAt": "2026-12-31T02:51:09.632Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html"
+    },
+    {
+      "filename": "page003712.html",
+      "sha256": "79dbf64fe9d3fa355f0d762ce38e3344cfea1055fa1a5c92b60347f78eab04e0",
+      "bytes": 17323,
+      "fetchedAt": "2026-12-31T02:51:10.541Z",
+      "fetchedFrom": "https://www.town.hatoyama.saitama.jp/gyousei/gikai/news/page003712.html"
+    }
+  ]
+}
