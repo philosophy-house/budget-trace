@@ -93404,7 +93404,7 @@ export const SOURCES: SourceEntry[] = [
       teisu: 13,
       teisuText: "第91条第1項の規定により13人とする",
       teisuUrl: "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110000010.htm",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "塙町議会 議員の紹介", "outsideRaw": "議員の住所があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は所属政党）"}, {"kind": "議会だより", "title": "塙町議会だより No.174", "outsideRaw": "議場にいる人が写った写真（p.5）があるので raw に入れない。2026-12-31 に全13ページの文字を検索して「会派」0回（No.175 も0回）"}, {"kind": "議会基本条例", "title": "塙町議会基本条例", "url": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110001241.htm"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "塙町議会 議員の紹介", "outsideRaw": "議員の住所があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は所属政党）"}, {"kind": "議会だより", "title": "塙町議会だより No.174", "outsideRaw": "町民の氏名と写真（p.1・p.13 など）があるので raw に入れない。2026-12-31 に全13ページを縦書きも読める文字認識で読んで検索し「会派」0回（No.175 も0回）"}, {"kind": "議会基本条例", "title": "塙町議会基本条例", "url": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110001241.htm"}]},
       votes: {"url": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf", "title": "塙町議会 会議結果（令和8年3月）p.1 賛否の状況", "basis": "member", "legend": {"○": "賛成", "●": "反対"}, "legendText": "賛否の状況（賛成○、反対●、欠席等△、その他－）", "anchor": "令和8年度塙町一般会計予算", "headerBbox": true, "maxGap": 60, "ignoreChars": "1", "symbols": "○○○○○○○○○○○○", "columns": [{"label": "堀江祐司"}, {"label": "金澤太郎"}, {"label": "菊地哲也"}, {"label": "鈴木元久"}, {"label": "吉村守広"}, {"label": "七宮広樹"}, {"label": "吉田広明"}, {"label": "青砥與藏"}, {"label": "吉田克則"}, {"label": "小林達信"}, {"label": "藤田一男"}, {"label": "下重義人"}], "blank": [{"label": "鈴木孝則", "stance": "議長", "evidence": "鈴木孝則議長", "evidenceUrl": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf"}]},
       resolution: {"url": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf", "title": "塙町議会 会議結果（令和8年3月）", "billNo": "議案第15号", "billName": "令和8年度塙町一般会計予算", "alsoUrls": ["https://www.town.hanawa.fukushima.jp/page/page002501.html"], "sessionLabel": "令和8年第2回塙町議会定例会", "decidedDate": "2026-03-17", "decidedDateText": "R8.3.17", "result": "原案可決", "farOk": ["billNo", "decidedDate"], "resultBlock": {"heading": "原案可決承認同意採択"}},
     },
@@ -93446,9 +93446,9 @@ export const SOURCES: SourceEntry[] = [
   {
     // 石川町議会（福島県石川郡・団体コード 075019 ＝ 総務省 R6.json から実引き）。会派の記載が見つからない議会（not-found）。議員ごとの賛否は見つからない（だよりは「全会一致」）。
     //   ⚠ 「議会の概要」（令和7年4月 /admin/files/3875848969f654289768c368495a49ea.pdf・令和8年4月 /admin/ea07030415235fe1f87396d070bbb4b0.pdf。どちらも印字 p.3）に「※会派はなし」とある。
-    //     パーサは「なし」を議員1人の会派欄と区別できず、status none の原文として受けない（docs §6-42）⇒ 3種の確認による not-found で載せる。
+    //     パーサは「なし」を議員1人の会派欄と区別できず、status none の原文として受けない（docs §6-42）⇒ 3種の確認による not-found で載せる。none には議決日以前の基準日も要るが、概要の表に日付が無い。
     //   議決は議決一覧表 p.2（議案第12号・可決）。結果は件名の前の欄。議決月日の欄は「３｜１７」と区切り線で分かれて「3月17日」と読めない ⇒ 会議録（第4号）の名簿・議事日程で補う。
-    //   定数14は議会基本条例第17条。議決の日の出席は13人・欠席なし（議席11番が空席）。id に fukushima を入れたのは予算の行（ishikawa-fukushima-yosan-setsumei）と同じ理由。
+    //   定数14は議会基本条例第17条。議決の日の出席は13人・欠席なし（議席11番は名簿に「欠員」）。id に fukushima を入れたのは予算の行（ishikawa-fukushima-yosan-setsumei）と同じ理由。
     //   ライセンス・リンク（トップページ以外は断る）は予算の行と同じ。確認日 2026-12-31
     id: "ishikawa-fukushima-chogikai-r8",
     title: "令和8年度 石川町議会の構成（会派の記載なし）と当初予算の議決",
