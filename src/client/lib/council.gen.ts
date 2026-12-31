@@ -51389,6 +51389,67 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "273015": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "島本町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2025-06-26",
+      "asOfLabel": "2025年6月26日",
+      "factions": [
+        {
+          "name": "大阪維新の会",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "人びとの新しい歩み",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "自由民主クラブ",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "会派に所属しない議員",
+          "seats": 4,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "第２２号議案",
+        "billName": "令和８年度島本町一般会計予算",
+        "sessionLabel": "令和８年島本町議会２月定例会議",
+        "decidedDate": "2026-03-26",
+        "decidedDateLabel": "令和8年3月26日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 島本町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "島本町議会 会派別一覧（会派届出順・更新日 2025年6月26日）",
+        "localUrl": "/sources/shimamoto-chogikai-r8/12043.html",
+        "originUrl": "https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html",
+        "archiveUrl": "https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html"
+      },
+      "result": {
+        "title": "令和８年島本町議会２月定例会議の結果",
+        "localUrl": "/sources/shimamoto-chogikai-r8/15491.pdf",
+        "originUrl": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf",
+        "archiveUrl": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "273619": [
     {
       "fy": "R8",
@@ -51571,6 +51632,342 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "archiveUrl": "https://web.archive.org/web/20261031183317/https://www.town.kumatori.lg.jp/material/files/group/30/gikaidayori-no73.pdf"
         }
       }
+    }
+  ],
+  "273660": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "岬町議会",
+      "seats": 10,
+      "teisu": 12,
+      "asOf": "2026-03-26",
+      "asOfLabel": "2026年3月26日",
+      "factions": [
+        {
+          "name": "大阪維新の会岬町議会議員団",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "自民 岬",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "会派に所属しない議員",
+          "seats": 6,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第７号",
+        "billName": "令和８年度岬町一般会計予算",
+        "sessionLabel": "令和8年第1回 定例会",
+        "decidedDate": "2026-03-26",
+        "decidedDateLabel": "令和8年3月26日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 岬町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "令和７年度 政務活動費 一覧表（会派名・議員名）",
+        "localUrl": "/sources/misaki-osaka-chogikai-r8/r07seimukatsudouhi.pdf",
+        "originUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf",
+        "archiveUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf"
+      },
+      "result": {
+        "title": "令和8年第1回 定例会 審議結果一覧",
+        "localUrl": "/sources/misaki-osaka-chogikai-r8/r0803kekka.pdf",
+        "originUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf",
+        "archiveUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 8,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "大阪維新の会岬町議会議員団",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "竹原伸晃",
+                "stance": "賛成"
+              },
+              {
+                "name": "谷﨑整史",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "自民 岬",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "奥野学",
+                "stance": "賛成"
+              },
+              {
+                "name": "道工晴久",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "会派に所属しない議員",
+            "counts": {
+              "賛成": 4,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "大里武智",
+                "stance": "賛成"
+              },
+              {
+                "name": "中原晶",
+                "stance": "反対"
+              },
+              {
+                "name": "谷地泰平",
+                "stance": "賛成"
+              },
+              {
+                "name": "出口実",
+                "stance": "賛成"
+              },
+              {
+                "name": "瀧見明彦",
+                "stance": "賛成"
+              },
+              {
+                "name": "坂原正勝",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和8年第1回 定例会 審議結果一覧",
+          "localUrl": "/sources/misaki-osaka-chogikai-r8/r0803kekka.pdf",
+          "originUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf",
+          "archiveUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf"
+        }
+      }
+    }
+  ],
+  "273813": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "太子町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [
+        {
+          "name": "自民クラブ",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "しなが会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "公明クラブ",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "自由民主党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "たいしにぎわう会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "なごみの会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "やわらかい",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第15号",
+        "billName": "令和８年度太子町一般会計予算",
+        "sessionLabel": "令和８年第１回 太子町議会定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 太子町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "令和７年度 政務活動費収支報告一覧表",
+        "localUrl": "/sources/taishi-osaka-chogikai-r8/R07seimukatsudou.pdf",
+        "originUrl": "https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf",
+        "archiveUrl": "https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf"
+      },
+      "result": {
+        "title": "令和８年第１回 太子町議会定例会 提出議案及び議決結果一覧",
+        "localUrl": "/sources/taishi-osaka-chogikai-r8/R0803kekka.pdf",
+        "originUrl": "https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf",
+        "archiveUrl": "https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "273821": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "河南町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2025-10-10",
+      "asOfLabel": "2025年10月10日",
+      "factions": [
+        {
+          "name": "暁",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "かなん希望の風",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "リベラルの会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第51号",
+        "billName": "令和８年度河南町一般会計予算",
+        "sessionLabel": "令和８年河南町議会３月定例会議",
+        "decidedDate": "2026-03-25",
+        "decidedDateLabel": "令和8年3月25日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 河南町議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "河南町議会 会派名簿（更新日 2025年10月10日・国立国会図書館 WARP の収集）",
+        "localUrl": "/sources/kanan-chogikai-r8/4520.html",
+        "originUrl": "https://warp.ndl.go.jp/20260518/20260511043455id_/https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4520.html",
+        "archiveUrl": "https://warp.ndl.go.jp/20260518/20260511043455id_/https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4520.html"
+      },
+      "result": {
+        "title": "令和８年河南町議会３月定例会議 提出議案・議決結果",
+        "localUrl": "/sources/kanan-chogikai-r8/R0803_teirei-kekka.pdf",
+        "originUrl": "https://www.town.kanan.osaka.jp/material/files/group/22/R0803_teirei-kekka.pdf",
+        "archiveUrl": "https://www.town.kanan.osaka.jp/material/files/group/22/R0803_teirei-kekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "273830": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "千早赤阪村議会",
+      "seats": 7,
+      "teisu": 7,
+      "asOf": "2025-06-01",
+      "asOfLabel": "2025年6月1日",
+      "factions": [
+        {
+          "name": "平政会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "信智会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "千早赤阪村げんき会議",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第 18 号",
+        "billName": "令和８年度千早赤阪村一般会計予算",
+        "sessionLabel": "令和８年第１回定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 千早赤阪村議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "議会だよりちはやあかさか 臨時号（2025年6月1日発行）会派構成",
+        "localUrl": "/sources/chihayaakasaka-songikai-r8/20250530gikai.pdf",
+        "originUrl": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf",
+        "archiveUrl": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf"
+      },
+      "result": {
+        "title": "令和８年第１回定例会 提出議案・議決結果",
+        "localUrl": "/sources/chihayaakasaka-songikai-r8/20260331gikai.pdf",
+        "originUrl": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20260331gikai.pdf",
+        "archiveUrl": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20260331gikai.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
     }
   ],
   "281000": [
