@@ -97382,7 +97382,13 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "teisu": 14,
       "asOf": "2026-03-13",
       "asOfLabel": "2026年3月13日",
-      "factions": [],
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 14,
+          "isIndependent": true
+        }
+      ],
       "resolution": {
         "billNo": "議案第21号",
         "billName": "令和８年度八千代町一般会計予算",
@@ -97391,8 +97397,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "decidedDateLabel": "令和8年3月13日",
         "result": "原案のとおり可決"
       },
-      "sourceTitle": "令和8年度 八千代町議会の構成（会派の記載なし）と当初予算の議決",
-      "membersKnown": false,
+      "sourceTitle": "令和8年度 八千代町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
       "noFactions": {
         "status": "not-found",
         "checked": [
@@ -97432,7 +97438,94 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "archiveUrl": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1797986281_doc_62_0.pdf"
       },
       "minutesUrl": null,
-      "newsletterUrl": null
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 12,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "赤荻妙子",
+                "stance": "賛成"
+              },
+              {
+                "name": "赤塚千夏",
+                "stance": "反対"
+              },
+              {
+                "name": "榎本哲朗",
+                "stance": "賛成"
+              },
+              {
+                "name": "𠮷田安夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "谷中理矩",
+                "stance": "賛成"
+              },
+              {
+                "name": "安田忠司",
+                "stance": "賛成"
+              },
+              {
+                "name": "増田光利",
+                "stance": "賛成"
+              },
+              {
+                "name": "大里岳史",
+                "stance": "賛成"
+              },
+              {
+                "name": "上野政男",
+                "stance": "賛成"
+              },
+              {
+                "name": "生井和巳",
+                "stance": "賛成"
+              },
+              {
+                "name": "大久保武",
+                "stance": "賛成"
+              },
+              {
+                "name": "水垣正弘",
+                "stance": "議長"
+              },
+              {
+                "name": "宮本直志",
+                "stance": "賛成"
+              },
+              {
+                "name": "大久保敏夫",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "広報やちよ・議会だより No.201（2026年5月号）p.4 令和8年3月（第1回）定例会 議案 審議結果",
+          "localUrl": "/sources/yachiyo-ibaraki-chogikai-r8/1778198657_doc_62_0.p4.pdf",
+          "originUrl": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf",
+          "archiveUrl": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf"
+        }
+      }
     }
   ]
 };

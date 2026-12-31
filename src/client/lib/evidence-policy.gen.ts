@@ -70801,6 +70801,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "八千代町公式ホームページに記載される記事、画像、データ等の著作権は、八千代町に帰属します。その全てについて、「私的利用のための複製」や「引用」など、著作権法上認められる場合を除き、八千代町の許可を得ないまま転載することはお断りします。",
     "target": "page"
   },
+  "/sources/yachiyo-ibaraki-chogikai-r8/1778198657_doc_62_0.p4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf",
+    "license": "八千代町公式ホームページに記載される記事、画像、データ等の著作権は、八千代町に帰属します。その全てについて、「私的利用のための複製」や「引用」など、著作権法上認められる場合を除き、八千代町の許可を得ないまま転載することはお断りします。",
+    "target": "file"
+  },
   "/sources/ranzan-chogikai-r8/gikaidayori202.p11.pdf": {
     "mode": "origin",
     "href": "https://www.town.ranzan.saitama.jp/0000007894.html",

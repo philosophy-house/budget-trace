@@ -92928,13 +92928,14 @@ export const SOURCES: SourceEntry[] = [
     // ⚠ 議員ごとの賛否は議会だより No.201 p.4 にあるが、誰か確かめられない人の顔が写り込んでいるので使っていない（docs §6-70）
     // ⚠ 定数は議決時14人。条例の現在の本文は12人（令和8年条例第12号・次の一般選挙から）なので、条例を定数の原典にしない
     id: "yachiyo-ibaraki-chogikai-r8",
-    title: "令和8年度 八千代町議会の構成（会派の記載なし）と当初予算の議決",
+    title: "令和8年度 八千代町議会の構成（会派の記載なし・賛否）と当初予算の議決",
     publisher: "八千代町議会",
     url: null,
     urls: [
       "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1797986281_doc_62_0.pdf",
       "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html",
       "https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html",
+      "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf",
     ],
     landingPage: "https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html",
     kind: "pdf",
@@ -92943,6 +92944,7 @@ export const SOURCES: SourceEntry[] = [
     license: "八千代町公式ホームページに記載される記事、画像、データ等の著作権は、八千代町に帰属します。その全てについて、「私的利用のための複製」や「引用」など、著作権法上認められる場合を除き、八千代町の許可を得ないまま転載することはお断りします。",
     excerpts: [
       {"url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1797986281_doc_62_0.pdf", "pages": [1, 4, 9], "originalSha256": "1eeb67d857df6bb0289a2c7ce21aafbf4849c5ca630b78ff6959e3e2c18318c4", "reason": "p.12〜15 に人権擁護委員の候補者の氏名と副町長の候補者の住所がある。残した3ページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"},
+      {"url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf", "pages": [4], "originalSha256": "805fd3741f80a009fa22a18eb2438fde4853e3a0aa33ddfa24079b59b83972d0", "reason": "ほかのページに町民の氏名と地区、町民とみられる人の顔写真がある。残した p.4 の氏名は議員だけ。議員の写真の後ろに、誰か確かめられない人の顔が写っているが、ユーザーの判断で残した（2026-12-31 に画像と文字で確認。写真に撮影情報は無い）"},
     ],
     parser: "council-transcribed",
     parserOptions: {
@@ -92950,7 +92952,8 @@ export const SOURCES: SourceEntry[] = [
       teisu: 14,
       teisuText: "議員定数を14人から12人に改正する",
       teisuUrl: "https://www.town.ibaraki-yachiyo.lg.jp/page/page000244.html",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "八千代町議会 議員紹介", "outsideRaw": "議員の住所の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は「所属政党」）"}, {"kind": "議会だより", "title": "広報やちよ・議会だより No.201（令和8年5月発行）", "outsideRaw": "町民の氏名と地区、町民とみられる人の顔写真があるので raw に入れない。2026-12-31 に全文の文字を検索して「会派」0回"}, {"kind": "例規集", "title": "八千代町例規集 第2編 議会の目次（令和8年10月1日現在）", "url": "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html", "reviewed": "議会の編の14件（定数・委員会条例・会議規則・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名に「議会基本」「政務」「会派」は無い"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名と、議会のページ・PDF 75件を探したが、政務活動費の条例も公開ページも見つからない（2026-12-31）"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "八千代町議会 議員紹介", "outsideRaw": "議員の住所の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は「所属政党」）"}, {"kind": "議会だより", "title": "広報やちよ・議会だより No.201（令和8年5月発行）", "outsideRaw": "町民の氏名と地区、町民とみられる人の顔写真があるので、丸ごとは raw に入れない（賛否表の p.4 だけを抜粋で入れた）。2026-12-31 に全文の文字を検索して「会派」0回"}, {"kind": "例規集", "title": "八千代町例規集 第2編 議会の目次（令和8年10月1日現在）", "url": "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html", "reviewed": "議会の編の14件（定数・委員会条例・会議規則・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名に「議会基本」「政務」「会派」は無い"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "例規集の全編の題名と、議会のページ・PDF 75件を探したが、政務活動費の条例も公開ページも見つからない（2026-12-31）"}]},
+      votes: {"url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1778198657_doc_62_0.pdf", "title": "広報やちよ・議会だより No.201（2026年5月号）p.4 令和8年3月（第1回）定例会 議案 審議結果", "basis": "member", "legend": {"○": "賛成", "×": "反対", "ー": "議長"}, "legendText": ["○ 賛成", "× 反対", "ー 議長は採決に加わらない。"], "anchor": "令和８年度八千代町一般会計予算", "symbols": "○×○○○○○○○○○ー○○", "headerBbox": true, "columns": [{"label": "赤荻妙子"}, {"label": "赤塚千夏"}, {"label": "榎本哲朗"}, {"label": "𠮷田安夫"}, {"label": "谷中理矩"}, {"label": "安田忠司"}, {"label": "増田光利"}, {"label": "大里岳史"}, {"label": "上野政男"}, {"label": "生井和巳"}, {"label": "大久保武"}, {"label": "水垣正弘"}, {"label": "宮本直志"}, {"label": "大久保敏夫"}]},
       resolution: {"url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1797986281_doc_62_0.pdf", "title": "令和8年第1回八千代町議会定例会 会議録（第5号）", "billNo": "議案第21号", "billName": "令和８年度八千代町一般会計予算", "sessionLabel": "令和８年第１回八千代町議会定例会", "decidedDate": "2026-03-13", "decidedDateText": "令和８年３月13日（金曜日）", "farOk": ["decidedDate"], "result": "原案のとおり可決"},
     },
   },
