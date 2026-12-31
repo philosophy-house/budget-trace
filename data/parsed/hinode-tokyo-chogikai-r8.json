@@ -1,0 +1,166 @@
+{
+  "docType": "council-composition",
+  "sourceId": "hinode-tokyo-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:23:50.820Z",
+  "fiscalYear": "R8",
+  "body": "日の出町議会",
+  "seats": 14,
+  "asOf": "2025-11-01",
+  "factions": [
+    {
+      "name": "自民蒼政クラブ",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "木住野智行",
+        "濵中映慈",
+        "平野隆史",
+        "川脇敏徳",
+        "濵中直樹",
+        "玉井大",
+        "野崎智経"
+      ],
+      "locator": {
+        "file": "hinodegikai216web.p2,4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "嘉倉治",
+        "縄井貴代子"
+      ],
+      "locator": {
+        "file": "hinodegikai216web.p2,4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "レモンの会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "大澤弘子"
+      ],
+      "locator": {
+        "file": "hinodegikai216web.p2,4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "みどりの会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "萩原隆旦"
+      ],
+      "locator": {
+        "file": "hinodegikai216web.p2,4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "立憲民主党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "下向辰法"
+      ],
+      "locator": {
+        "file": "hinodegikai216web.p2,4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "都民ファーストの会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "鈴木正彦"
+      ],
+      "locator": {
+        "file": "hinodegikai216web.p2,4.pdf",
+        "page": 4
+      }
+    },
+    {
+      "name": "黎明会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "塙康平"
+      ],
+      "locator": {
+        "file": "hinodegikai216web.p2,4.pdf",
+        "page": 4
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案番号16",
+    "billName": "令和8年度日の出町一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "0000004700.html"
+    }
+  },
+  "rosterTitle": "ひので議会だより 216号（令和7年11月1日発行）p.4 各会派の名称と所属議員",
+  "resultTitle": "令和8年第1回定例会 議案結果",
+  "votes": {
+    "basis": "faction",
+    "sourceTitle": "ひので議会だより 218号（令和8年5月1日発行）p.2 議案と結果",
+    "sourceFile": "hinodegikai218web.p2-3.pdf",
+    "columns": [
+      {
+        "label": "自",
+        "faction": "自民蒼政クラブ",
+        "stance": "賛成"
+      },
+      {
+        "label": "公",
+        "faction": "公明党",
+        "stance": "賛成"
+      },
+      {
+        "label": "み",
+        "faction": "みどりの会",
+        "stance": "賛成"
+      },
+      {
+        "label": "レ",
+        "faction": "レモンの会",
+        "stance": "賛成"
+      },
+      {
+        "label": "立",
+        "faction": "立憲民主党",
+        "stance": "賛成"
+      },
+      {
+        "label": "都",
+        "faction": "都民ファーストの会",
+        "stance": "賛成"
+      },
+      {
+        "label": "濵中映慈",
+        "faction": "自民蒼政クラブ",
+        "member": "濵中映慈",
+        "stance": "議長"
+      },
+      {
+        "label": "塙康平",
+        "faction": "黎明会",
+        "member": "塙康平",
+        "stance": "欠席"
+      }
+    ]
+  }
+}

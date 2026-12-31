@@ -1,0 +1,35 @@
+{
+  "sourceId": "hinohara-songikai-r8",
+  "files": [
+    {
+      "filename": "0000001913.html",
+      "sha256": "23a45c3325cef2291ec84bb576d12e46db67b444a4b630079f72872c2390b896",
+      "bytes": 33337,
+      "fetchedAt": "2026-12-31T11:23:30.368Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260115/20260115000000id_/https://www.vill.hinohara.tokyo.jp/0000001913.html"
+    },
+    {
+      "filename": "R8_gikaidayori_5_185.p8.pdf",
+      "sha256": "392d576098123c7b9bf98578c018e04bc8a8cd66d197abf86866b2531d5911ec",
+      "bytes": 371036,
+      "fetchedAt": "2026-12-31T11:23:33.715Z",
+      "fetchedFrom": "https://www.vill.hinohara.tokyo.jp/cmsfiles/contents/0000002/2086/R8_gikaidayori_5_185.pdf",
+      "excerpt": {
+        "pages": [
+          8
+        ],
+        "originalPages": 16,
+        "originalSha256": "7c4cdc54f5ba1b047b5fd79f26a3e5a596c4b3e626384d354bfc06925eb15c67",
+        "originalBytes": 3595538,
+        "reason": "p.2 に中学生の氏名がある。残した p.8 は議案と賛否の表で、氏名は議員だけ、写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "100000",
+      "sha256": "54fd4c7f89496d763fce6f9e5ee7bec12125dcdc30756c21cc7b0f3d0c840b0b",
+      "bytes": 19734,
+      "fetchedAt": "2026-12-31T11:23:34.246Z",
+      "fetchedFrom": "https://www.vill.hinohara.tokyo.dbsr.jp/100000?Template=document&Id=322"
+    }
+  ]
+}

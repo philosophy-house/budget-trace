@@ -1,0 +1,26 @@
+{
+  "sourceId": "tokyo-mizuho-chogikai-r8",
+  "files": [
+    {
+      "filename": "R7-6-13.pdf",
+      "sha256": "b8cf2df8d1e7a7de78dca2f96451a8e9242ce22930892ab559fb6657ebe90ec8",
+      "bytes": 80011,
+      "fetchedAt": "2026-12-31T11:23:19.258Z",
+      "fetchedFrom": "https://www.town.mizuho.tokyo.jp/gikai/member/p000387_d/fil/R7-6-13.pdf"
+    },
+    {
+      "filename": "p011439.html",
+      "sha256": "87cd9d6f8f7fd1a25be3b4cdf823ab1a104875eff92b55019f21eb8f7ce4b34e",
+      "bytes": 49427,
+      "fetchedAt": "2026-12-31T11:23:20.147Z",
+      "fetchedFrom": "https://www.town.mizuho.tokyo.jp/gikai/result/001/r8/p011439.html"
+    },
+    {
+      "filename": "p006671.html",
+      "sha256": "11849ce6360b3fd4a80bde4f2802677670c090640ecd36abbc669393424429da",
+      "bytes": 36896,
+      "fetchedAt": "2026-12-31T11:23:21.015Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260201/20260201000000id_/https://www.town.mizuho.tokyo.jp/gikai/schedule/001/p006671.html"
+    }
+  ]
+}
