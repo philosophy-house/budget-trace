@@ -1,0 +1,36 @@
+{
+  "sourceId": "chikuhoku-songikai-r8",
+  "files": [
+    {
+      "filename": "令和８年３月筑北村議会定例会会議録（第４号）.p4,9.pdf",
+      "sha256": "c4dffa2cad6d49372f12ba709719f3506f78a6bd579d00233b038e9b8fd42fd2",
+      "bytes": 287890,
+      "fetchedAt": "2026-12-31T11:23:07.995Z",
+      "fetchedFrom": "https://www.vill.chikuhoku.lg.jp/fs/1/5/0/4/8/_/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%EF%BC%93%E6%9C%88%E7%AD%91%E5%8C%97%E6%9D%91%E8%AD%B0%E4%BC%9A%E5%AE%9A%E4%BE%8B%E4%BC%9A%E4%BC%9A%E8%AD%B0%E9%8C%B2%EF%BC%88%E7%AC%AC%EF%BC%94%E5%8F%B7%EF%BC%89.pdf",
+      "excerpt": {
+        "pages": [
+          4,
+          9
+        ],
+        "originalPages": 28,
+        "originalSha256": "489f83ecaca1a1b40076c8134c2e6aa73c37fd25b2d34ee4cef1a5c399bef524",
+        "originalBytes": 566464,
+        "reason": "会議録（第4号）の全28ページのうち、議事日程（会期の名前と開議の日付）のページと、一般会計予算を採決したページだけを残す。議決の原典に要るのはこの2ページだけ"
+      }
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "5090c22280328a7b386d3d4b94fae1673cf34e68318590caf0438e0c04c222d1",
+      "bytes": 25193,
+      "fetchedAt": "2026-12-31T11:31:02.367Z",
+      "fetchedFrom": "https://www1.g-reiki.net/vill.chikuhoku/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "r408RG00000009.html",
+      "sha256": "cd97415554f935bf48bfcdfeea1cdcd62a8d100b6fdf8f070d4ba2d1ff2ee1a2",
+      "bytes": 6071,
+      "fetchedAt": "2026-12-31T11:31:02.930Z",
+      "fetchedFrom": "https://www1.g-reiki.net/vill.chikuhoku/reiki_honbun/r408RG00000009.html"
+    }
+  ]
+}

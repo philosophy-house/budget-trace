@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "chikuhoku-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:38:32.309Z",
+  "fiscalYear": "R8",
+  "body": "筑北村議会",
+  "seats": 12,
+  "asOf": "2026-03-13",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "筑北村議会議員名簿・委員会構成（令和7年11月）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "筑北村議会だより 第123号（令和8年5月発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "筑北村例規集 第2編の目次（内容現在 令和8年10月1日）",
+        "url": "https://www1.g-reiki.net/vill.chikuhoku/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第13号",
+    "billName": "令和８年度筑北村一般会計予算",
+    "sessionLabel": "令和８年３月筑北村議会定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "令和８年３月筑北村議会定例会会議録（第４号）.p4,9.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "令和8年3月筑北村議会定例会 会議録（第4号）p.4・p.9",
+  "resultTitle": "令和8年3月筑北村議会定例会 会議録（第4号）p.4・p.9"
+}

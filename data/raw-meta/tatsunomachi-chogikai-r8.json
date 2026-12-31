@@ -1,0 +1,38 @@
+{
+  "sourceId": "tatsunomachi-chogikai-r8",
+  "files": [
+    {
+      "filename": "2026-3heikai.p1,20.pdf",
+      "sha256": "a4ac33b98042c614dfc521d7f1493a5c38f3694187a21978cb03337921c49d7f",
+      "bytes": 428626,
+      "fetchedAt": "2026-12-31T11:30:39.307Z",
+      "fetchedFrom": "https://www.town.tatsuno.lg.jp/material/files/group/11/2026-3heikai.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          20
+        ],
+        "originalPages": 38,
+        "originalSha256": "aeaa7b40a9ec22fd0ef57a5f90a3df7bc8d545dfae6233a242c2fcf5ab9f1a5e",
+        "originalBytes": 722417,
+        "reason": "全38ページの会議録。陳情の提出者の氏名（p.26・30）があるので全体は入れない。残すのは出席議員と議事日程（p.1）と採決（p.20）で、画像と文字で見て、氏名は議員だけ"
+      }
+    },
+    {
+      "filename": "88gikai.p9.pdf",
+      "sha256": "0b25f16a518ec09419cc63dfc5de219e0449ccd15ddf710c7878ef93d2e41ba0",
+      "bytes": 651228,
+      "fetchedAt": "2026-12-31T11:30:41.562Z",
+      "fetchedFrom": "https://www.town.tatsuno.lg.jp/material/files/group/11/88gikai.pdf",
+      "excerpt": {
+        "pages": [
+          9
+        ],
+        "originalPages": 16,
+        "originalSha256": "09e8c03562613ab996e875bc3816b2a9a4661180171a5448e68ee812f0bd3020",
+        "originalBytes": 4299782,
+        "reason": "全16ページの議会だより。学校の先生と町民の氏名や写真（p.2・3・16）があるので全体は入れない。残すのは定数の住民アンケートの p.9 で、画像と文字で見て、氏名も写真も無い"
+      }
+    }
+  ]
+}

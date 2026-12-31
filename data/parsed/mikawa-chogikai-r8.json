@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "mikawa-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:30:43.257Z",
+  "fiscalYear": "R8",
+  "body": "三川町議会",
+  "seats": 10,
+  "asOf": "2026-03-19",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "三川町議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "みかわ議会だより No.173（令和8年4月15日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "三川町議会基本条例（平成23年条例第8号）",
+        "url": "https://www.town.mikawa.yamagata.jp/reiki_int/reiki_honbun/c439RG00000614.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議第９号",
+    "billName": "令和８年度三川町一般会計予算",
+    "sessionLabel": "令和８年第２回議会定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "giketsu0803.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第2回議会定例会 会議結果",
+  "resultTitle": "令和8年第2回議会定例会 会議結果"
+}

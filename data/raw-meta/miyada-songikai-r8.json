@@ -1,0 +1,43 @@
+{
+  "sourceId": "miyada-songikai-r8",
+  "files": [
+    {
+      "filename": "b62ebf04d48425cb9163893a027f842c4a930fc0-1781741523479.p5,27.pdf",
+      "sha256": "391e7b77d1040838bd29914e244af084fc9cd081d2804bd6829240d69cb4b065",
+      "bytes": 308551,
+      "fetchedAt": "2026-12-31T11:23:04.215Z",
+      "fetchedFrom": "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/b62ebf04d48425cb9163893a027f842c4a930fc0-1781741523479.pdf",
+      "excerpt": {
+        "pages": [
+          5,
+          27
+        ],
+        "originalPages": 37,
+        "originalSha256": "5b8558b5debb10415c87b5b1da11970e3ae7465fa7d7c841acf60de9b441ea9f",
+        "originalBytes": 720254,
+        "reason": "会議録（最終日）の全37ページのうち、開議の日付があるページと一般会計予算を採決したページだけを残す。ほかのページには陳情の審査や人事の議案など、議員・職員のほかの人の氏名が出るおそれがある"
+      }
+    },
+    {
+      "filename": "285b51c70b167846ab88d975fde235abcce9cc44-1743397646908.pdf",
+      "sha256": "89a2421e014d6bf65789d8295cadee82e379b8c98b4c75bc3965749351468f47",
+      "bytes": 104954,
+      "fetchedAt": "2026-12-31T11:30:59.946Z",
+      "fetchedFrom": "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/285b51c70b167846ab88d975fde235abcce9cc44-1743397646908.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "1f54a54870ecbefb846612386cfc4da6eca15941fc13181f42cd43b41352d180",
+      "bytes": 29447,
+      "fetchedAt": "2026-12-31T11:31:00.588Z",
+      "fetchedFrom": "https://www1.g-reiki.net/miyada/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "e750RG00000007.html",
+      "sha256": "9e2fb3136a2f601ea51f17d274cd0486222593cda7b793aa52616032365ae8b7",
+      "bytes": 7235,
+      "fetchedAt": "2026-12-31T11:31:00.983Z",
+      "fetchedFrom": "https://www1.g-reiki.net/miyada/reiki_honbun/e750RG00000007.html"
+    }
+  ]
+}
