@@ -1,0 +1,131 @@
+{
+  "docType": "council-composition",
+  "sourceId": "inagawa-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T07:10:25.305Z",
+  "fiscalYear": "R8",
+  "body": "猪名川町議会",
+  "seats": 16,
+  "asOf": "2025-12-17",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "日本維新の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "加藤郁子",
+        "横山辰哉",
+        "小林興登"
+      ],
+      "locator": {
+        "file": "gikaidayoriNo198Feb2026.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "阪本ひろ子",
+        "中井智子"
+      ],
+      "locator": {
+        "file": "gikaidayoriNo198Feb2026.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "いながわ未来",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "山田京子",
+        "岩木慶"
+      ],
+      "locator": {
+        "file": "gikaidayoriNo198Feb2026.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "希望の会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "井戸真樹",
+        "山下修"
+      ],
+      "locator": {
+        "file": "gikaidayoriNo198Feb2026.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "ふるさといながわ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "吉尾豊",
+        "車宏"
+      ],
+      "locator": {
+        "file": "gikaidayoriNo198Feb2026.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "清流会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "福井和夫",
+        "宮東豊一"
+      ],
+      "locator": {
+        "file": "gikaidayoriNo198Feb2026.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "フォレスト",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "福井澄榮",
+        "山下隆志"
+      ],
+      "locator": {
+        "file": "gikaidayoriNo198Feb2026.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "無会派（丸山純）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "丸山純"
+      ],
+      "locator": {
+        "file": "gikaidayoriNo198Feb2026.p3.pdf",
+        "page": 3
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第2号",
+    "billName": "令和8年度猪名川町一般会計予算",
+    "sessionLabel": "第430回町議会定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "9340.html"
+    }
+  },
+  "rosterTitle": "いながわ議会だより No.198（2026年2月）p.4〜5 審議結果（令和7年12月定例会）",
+  "resultTitle": "第430回猪名川町議会定例会（議案審議結果）"
+}

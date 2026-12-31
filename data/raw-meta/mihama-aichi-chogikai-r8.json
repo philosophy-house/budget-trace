@@ -1,0 +1,35 @@
+{
+  "sourceId": "mihama-aichi-chogikai-r8",
+  "files": [
+    {
+      "filename": "186202605.p9.pdf",
+      "sha256": "09f036429d0f6272ec0b7e803800aa5beb21027f57d44e094c023fc1fc1f2131",
+      "bytes": 405731,
+      "fetchedAt": "2026-12-31T07:10:03.294Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260808193216id_/https://www.town.aichi-mihama.lg.jp/material/files/group/36/186202605.pdf",
+      "excerpt": {
+        "pages": [
+          9
+        ],
+        "originalPages": 16,
+        "originalSha256": "c15472e5ced72502ca28a3179e25cd56050dd03a06f77227bedcabdd1db1c69f",
+        "originalBytes": 4303751,
+        "reason": "p.3 に児童生徒の氏名がある。残した p.9 は議員の氏名だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "R0803teireikai.pdf",
+      "sha256": "ab76576a3061b3a517aff6430ce04b67b3550ec076c8687e86470b043a66149b",
+      "bytes": 106862,
+      "fetchedAt": "2026-12-31T07:10:03.726Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260808193705id_/https://www.town.aichi-mihama.lg.jp/material/files/group/36/R0803teireikai.pdf"
+    },
+    {
+      "filename": "i562RG00000012.html",
+      "sha256": "caa0725c2fd45e4ccd278aad5c57b023b185f239687f718c6acf0b3664b9ece3",
+      "bytes": 10040,
+      "fetchedAt": "2026-12-31T07:10:04.222Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260808221834id_/https://www.town.aichi-mihama.lg.jp/section/reiki_int/reiki_honbun/i562RG00000012.html"
+    }
+  ]
+}
