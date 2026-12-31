@@ -1,0 +1,33 @@
+{
+  "sourceId": "misato-miyagi-chogikai-r8",
+  "files": [
+    {
+      "filename": "giketuzikou260318.pdf",
+      "sha256": "9436d964f4179e7eb010268001febbdd13ba0a68757728df3ddb18a599fa533e",
+      "bytes": 44252,
+      "fetchedAt": "2026-12-31T02:53:49.564Z",
+      "fetchedFrom": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf"
+    },
+    {
+      "filename": "2026-0318-1541-2.html",
+      "sha256": "05c26415ccac592ea1c1d6e2821f0e837c5f677f7cf38eff5610f0f7b22dc852",
+      "bytes": 24604,
+      "fetchedAt": "2026-12-31T02:53:51.718Z",
+      "fetchedFrom": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0318-1541-2.html"
+    },
+    {
+      "filename": "r272RG00000957.html",
+      "sha256": "a4c4d54a5fb5c886eeee713b7b4dff559f55554e640a4423bea6584b54aa852f",
+      "bytes": 14222,
+      "fetchedAt": "2026-12-31T02:53:53.023Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.misato.miyagi/reiki_honbun/r272RG00000957.html"
+    },
+    {
+      "filename": "r272RG00000519.html",
+      "sha256": "e40fc7406e18c35446b556eb5d147e8c93c874aeec1db1159161a9744b2e9cf0",
+      "bytes": 26174,
+      "fetchedAt": "2026-12-31T02:53:53.865Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.misato.miyagi/reiki_honbun/r272RG00000519.html"
+    }
+  ]
+}

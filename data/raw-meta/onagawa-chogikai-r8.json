@@ -1,0 +1,26 @@
+{
+  "sourceId": "onagawa-chogikai-r8",
+  "files": [
+    {
+      "filename": "r0802.html",
+      "sha256": "18f22632408cecaf66358a299861463497502abc78a91250aafc6a0760640856",
+      "bytes": 18543,
+      "fetchedAt": "2026-12-31T02:53:49.548Z",
+      "fetchedFrom": "https://gikai-town-onagawa.jp/shingi/r0802.html"
+    },
+    {
+      "filename": "H422901010031_j.html",
+      "sha256": "7244e1799df6375873c438ec76b0b8e646bac8e42bae64b9e23b8ebb990c88d5",
+      "bytes": 28837,
+      "fetchedAt": "2026-12-31T02:53:52.101Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H422901010031/H422901010031_j.html"
+    },
+    {
+      "filename": "H414901010014_j.html",
+      "sha256": "f237c3db28b741d9558a82eb05535c55b270a12aa37df853f768926556b13ce1",
+      "bytes": 12101,
+      "fetchedAt": "2026-12-31T02:53:52.843Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H414901010014/H414901010014_j.html"
+    }
+  ]
+}

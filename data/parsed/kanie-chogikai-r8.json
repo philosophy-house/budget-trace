@@ -1,0 +1,119 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kanie-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:51:52.083Z",
+  "fiscalYear": "R8",
+  "body": "蟹江町議会",
+  "seats": 14,
+  "asOf": "2025-04-25",
+  "teisu": 14,
+  "factions": [
+    {
+      "name": "新風",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "安藤洋一",
+        "佐藤茂",
+        "志治市義",
+        "石原裕介"
+      ],
+      "locator": {
+        "file": "kaihanokousei.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "新政会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "吉田正昭",
+        "三浦知将"
+      ],
+      "locator": {
+        "file": "kaihanokousei.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "新生クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "伊藤俊一",
+        "冨田さとみ"
+      ],
+      "locator": {
+        "file": "kaihanokousei.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "山岸美登利"
+      ],
+      "locator": {
+        "file": "kaihanokousei.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "立憲民主党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "飯田雅広"
+      ],
+      "locator": {
+        "file": "kaihanokousei.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "板倉浩幸"
+      ],
+      "locator": {
+        "file": "kaihanokousei.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "水野智見",
+        "多田陽子",
+        "武藤くるみ"
+      ],
+      "locator": {
+        "file": "kaihanokousei.html",
+        "row": 7
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第16号",
+    "billName": "令和８年度蟹江町一般会計予算",
+    "sessionLabel": "令和8年第1回蟹江町議会定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "24568.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "蟹江町議会 会派の構成（更新日 2025年4月25日公開）",
+  "resultTitle": "令和8年第1回蟹江町議会定例会 議決結果一覧表"
+}
