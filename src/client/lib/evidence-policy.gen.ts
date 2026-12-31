@@ -71017,6 +71017,546 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
     "target": "page"
   },
+  "/sources/yahaba-chogikai-r8/gikai237.p22.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/dayori/gikai237.pdf",
+    "license": "矢巾町ホームページ（https://www.town.yahaba.iwate.jp/以下『当サイト』）で公開されるテキスト、画像、イラスト、映像、音楽データ、プログラムなどすべての内容（以下、総称としてコンテンツと呼びます）に関する権利は、当方または原著作者に帰属します。これらコンテンツの私的複製などは、法律によって認められる範囲を超えての使用はできません。当方、原著作者の許諾を得ることなく複製、改変、転載、販売、出版など著作権法そのほか法律に触れる行為は禁止されております。",
+    "target": "file"
+  },
+  "/sources/yahaba-chogikai-r8/gikai236.p7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/dayori/gikai236.pdf",
+    "license": "矢巾町ホームページ（https://www.town.yahaba.iwate.jp/以下『当サイト』）で公開されるテキスト、画像、イラスト、映像、音楽データ、プログラムなどすべての内容（以下、総称としてコンテンツと呼びます）に関する権利は、当方または原著作者に帰属します。これらコンテンツの私的複製などは、法律によって認められる範囲を超えての使用はできません。当方、原著作者の許諾を得ることなく複製、改変、転載、販売、出版など著作権法そのほか法律に触れる行為は禁止されております。",
+    "target": "file"
+  },
+  "/sources/yahaba-chogikai-r8/R0803_14（議案一覧表）結果あり.p1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yahaba.iwate.jp/yahabatown/012_gikai/R0803/R0803_14（議案一覧表）結果あり.pdf",
+    "license": "矢巾町ホームページ（https://www.town.yahaba.iwate.jp/以下『当サイト』）で公開されるテキスト、画像、イラスト、映像、音楽データ、プログラムなどすべての内容（以下、総称としてコンテンツと呼びます）に関する権利は、当方または原著作者に帰属します。これらコンテンツの私的複製などは、法律によって認められる範囲を超えての使用はできません。当方、原著作者の許諾を得ることなく複製、改変、転載、販売、出版など著作権法そのほか法律に触れる行為は禁止されております。",
+    "target": "file"
+  },
+  "/sources/yahaba-chogikai-r8/r800RG00000563.html": {
+    "mode": "origin",
+    "href": "https://www.town.yahaba.iwate.jp/contents/18reiki/reiki_honbun/r800RG00000563.html",
+    "license": "矢巾町ホームページ（https://www.town.yahaba.iwate.jp/以下『当サイト』）で公開されるテキスト、画像、イラスト、映像、音楽データ、プログラムなどすべての内容（以下、総称としてコンテンツと呼びます）に関する権利は、当方または原著作者に帰属します。これらコンテンツの私的複製などは、法律によって認められる範囲を超えての使用はできません。当方、原著作者の許諾を得ることなく複製、改変、転載、販売、出版など著作権法そのほか法律に触れる行為は禁止されております。",
+    "target": "page"
+  },
+  "/sources/shiwa-chogikai-r8/R5～R9委員会等名簿1（R8.3.24).pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiwa.iwate.jp/chosei/1/",
+    "license": "本サイトに掲載されている情報は、明記されているものを除き、すべて紫波町が著作権を保有しています。紫波町の許可なく複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/shiwa-chogikai-r8/177192212528129": {
+    "mode": "origin",
+    "href": "https://www.town.shiwa.iwate.jp/chosei/1/",
+    "license": "本サイトに掲載されている情報は、明記されているものを除き、すべて紫波町が著作権を保有しています。紫波町の許可なく複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/shiwa-chogikai-r8/R8　議会要覧.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shiwa.iwate.jp/chosei/1/",
+    "license": "本サイトに掲載されている情報は、明記されているものを除き、すべて紫波町が著作権を保有しています。紫波町の許可なく複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/shizukuishi-chogikai-r8/080318giketsukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shizukuishi.iwate.jp/docs/2026011400040/file_contents/080318giketsukekka.pdf",
+    "license": "© SHIZUKUISHI TOWN OFFICE.",
+    "target": "file"
+  },
+  "/sources/shizukuishi-chogikai-r8/H426901010012_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/shizukuishi/d1w_reiki/H426901010012/H426901010012_j.html",
+    "license": "© SHIZUKUISHI TOWN OFFICE.",
+    "target": "page"
+  },
+  "/sources/shizukuishi-chogikai-r8/H414901010029_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/shizukuishi/d1w_reiki/H414901010029/H414901010029_j.html",
+    "license": "© SHIZUKUISHI TOWN OFFICE.",
+    "target": "page"
+  },
+  "/sources/sumita-chogikai-r8/20260313gijikekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sumita.iwate.jp/docs/2025062600010/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sumita-chogikai-r8/2015021700073": {
+    "mode": "origin",
+    "href": "https://www.town.sumita.iwate.jp/docs/2025062600010/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sumita-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.sumita.iwate.jp/docs/2025062600010/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sumita-chogikai-r8/c141RG00000020.html": {
+    "mode": "origin",
+    "href": "https://www.town.sumita.iwate.jp/docs/2025062600010/",
+    "license": "住田町ホームページに掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、住田町にあります。これらの情報については、「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/futaba-chogikai-r8/12672.htm": {
+    "mode": "origin",
+    "href": "https://www.town.fukushima-futaba.lg.jp/12672.htm",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/futaba-chogikai-r8/155.p5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.fukushima-futaba.lg.jp/secure/5274/155.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/futaba-chogikai-r8/2643.htm": {
+    "mode": "origin",
+    "href": "https://www.town.fukushima-futaba.lg.jp/2643.htm",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/futaba-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/futaba/reiki_taikei/r_taikei_02.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/futaba-chogikai-r8/c585RG00000014.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/futaba/reiki_honbun/c585RG00000014.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は双葉町に帰属します。 「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/hanawa-chogikai-r8/1773730197_doc_35_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "file"
+  },
+  "/sources/hanawa-chogikai-r8/page002501.html": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/page/page002501.html",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hanawa-chogikai-r8/content110001241.htm": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110001241.htm",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/hanawa-chogikai-r8/content110000010.htm": {
+    "mode": "origin",
+    "href": "https://www.town.hanawa.fukushima.jp/hanawa/reiki/act/content/content110000010.htm",
+    "license": "｢塙町ホームページ｣に掲載されている個々の情報（文章、写真、イラストなど）は、原則としてその著作権を塙町が保有します。｢私的使用のための複製｣や｢引用｣など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ページの内容を改変することもできません。",
+    "target": "page"
+  },
+  "/sources/samegawa-songikai-r8/1780040951_doc_1_0.p88,100.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/r8/page003054.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-songikai-r8/page000516.html": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/r8/page003054.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-songikai-r8/H431901010001_j.html": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/r8/page003054.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/samegawa-songikai-r8/H418901010025_j.html": {
+    "mode": "origin",
+    "href": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/r8/page003054.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-chogikai-r8/h801gikai09.p1-2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-chogikai-r8/meibo.html": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-chogikai-r8/a000RG00000919.html": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/ishikawa-fukushima-chogikai-r8/100000": {
+    "mode": "origin",
+    "href": "https://www.town.ishikawa.fukushima.jp/",
+    "license": "石川町ホームページのコンテンツ（文章・写真・画像等の情報）の著作権は、原則として石川町に属します（一部の写真やイラストなどは、外部に著作権のある場合があります）。このため、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、本サイトのコンテンツについて、無断で複製、転載、改変、編集、頒布、販売、印刷配布等を行うことは禁止します。",
+    "target": "page"
+  },
+  "/sources/miharu-chogikai-r8/提出議案（審議結果）_3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miharu.fukushima.jp/soshiki/13/r8_3teireikai.html",
+    "license": "三春町ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として三春町に帰属します。また、一部の画像等の著作権は、三春町以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/miharu-chogikai-r8/令和8年定例会3月会議.p58-59,68.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.miharu.fukushima.jp/soshiki/13/r8_3teireikai.html",
+    "license": "三春町ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として三春町に帰属します。また、一部の画像等の著作権は、三春町以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/miharu-chogikai-r8/giinmeibo_r5-9.html": {
+    "mode": "origin",
+    "href": "https://www.town.miharu.fukushima.jp/soshiki/13/r8_3teireikai.html",
+    "license": "三春町ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として三春町に帰属します。また、一部の画像等の著作権は、三春町以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/miharu-chogikai-r8/c573RG00000090.html": {
+    "mode": "origin",
+    "href": "https://www.town.miharu.fukushima.jp/soshiki/13/r8_3teireikai.html",
+    "license": "三春町ホームページ（以下、当ホームページ）に掲載している内容（文章、写真、図、イラスト等）に関する著作権は、原則として三春町に帰属します。また、一部の画像等の著作権は、三春町以外の原著作者が所有しています。当ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。使用許諾は、各ページ内に記載されたホームページ担当課へ、事前にご相談ください。",
+    "target": "page"
+  },
+  "/sources/namie-chogikai-r8/42962.html": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/site/gikai/42962.html",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "page"
+  },
+  "/sources/namie-chogikai-r8/24608.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/uploaded/attachment/24608.pdf",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "file"
+  },
+  "/sources/namie-chogikai-r8/giinkousei.html": {
+    "mode": "origin",
+    "href": "https://www.town.namie.fukushima.jp/site/gikai/giinkousei.html",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "page"
+  },
+  "/sources/namie-chogikai-r8/c586RG00000030.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.namie.fukushima/reiki_honbun/c586RG00000030.html",
+    "license": "本ホームページに掲載されている画像、文書その他すべてのコンテンツの著作権は原則として浪江町に帰属しています。ただし、外部委託先の制作による一部の著作物など、当町以外に著作者が存在する場合は、著作権は各著作者に帰属します。本ホームページをご覧いただいた方が、著作権法で認められている私的使用または引用などの範囲内において、本ホームページのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のウェブサイトや印刷媒体に転載したり、複製、翻訳を行うなどといった行為は違法となりますのでご遠慮ください。著作権法で認められている範囲外の利用を希望される場合は、メールにてご連絡くださいますよう、よろしくお願いします。",
+    "target": "page"
+  },
+  "/sources/shibayama-chogikai-r8/gikaidayori152.p4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/category/28-4-0-0-0-0-0-0-0-0.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shibayama-chogikai-r8/gikaidayori151.p2,8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/category/28-4-0-0-0-0-0-0-0-0.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shibayama-chogikai-r8/0000002564.html": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/category/28-4-0-0-0-0-0-0-0-0.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kozaki-chogikai-r8/26.3giziroku3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf",
+    "license": "神崎町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、神崎町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kozaki-chogikai-r8/g042RG00000006.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/kozaki/reiki_honbun/g042RG00000006.html",
+    "license": "神崎町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、神崎町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/kozaki-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/kozaki/reiki_taikei/r_taikei_02.html",
+    "license": "神崎町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、神崎町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/nasu-town-chogikai-r8/6a336f4041711.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、那須町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/nasu-town-chogikai-r8/e146RG00000019.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000019.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、那須町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nasu-town-chogikai-r8/e146RG00000020.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000020.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、那須町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/tohnosho-chogikai-r8/meibo0712.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260508/20260508091930id_/https://www.town.tohnosho.chiba.jp/material/files/group/9/meibo0712.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tohnosho-chogikai-r8/kaigi0803-2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tohnosho.chiba.jp/material/files/group/9/kaigi0803-2.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tohnosho-chogikai-r8/g049RG00000018.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/tohnosho/reiki_honbun/g049RG00000018.html",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/nagomi-chogikai-r8/和水町令和８年第１回定例会　結合済.p1,71,87.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/009_gikai-jimukyoku/%E5%92%8C%E6%B0%B4%E7%94%BA%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E7%B5%90%E5%90%88%E6%B8%88.pdf",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "file"
+  },
+  "/sources/nagomi-chogikai-r8/r309RG00000725.html": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000725.html",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "page"
+  },
+  "/sources/nagomi-chogikai-r8/r309RG00000501.html": {
+    "mode": "origin",
+    "href": "https://www.town.nagomi.lg.jp/nagomitown/reiki/reiki_honbun/r309RG00000501.html",
+    "license": "Copyright (C) Town Nagomi All rights reserved",
+    "target": "page"
+  },
+  "/sources/minamioguni-chogikai-r8/令和8年第1回3月定例会.p209,357.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.minamioguni.lg.jp/gikai/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E7%AC%AC1%E5%9B%9E3%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A.pdf",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り南小国町に帰属します。南小国町からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/minamioguni-chogikai-r8/reiki_mokuji_02.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC6D5",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り南小国町に帰属します。南小国町からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/minamioguni-chogikai-r8/reiki_H412901010016.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC6D5&houcd=H412901010016",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り南小国町に帰属します。南小国町からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-chogikai-r8/5737.p2,17.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5737.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-chogikai-r8/5536.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5536.pdf",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "file"
+  },
+  "/sources/takamori-kumamoto-chogikai-r8/r370RG00000708.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000708.html",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "page"
+  },
+  "/sources/takamori-kumamoto-chogikai-r8/r370RG00000422.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000422.html",
+    "license": "Copyrights© Town Takamori All rights reserved.",
+    "target": "page"
+  },
+  "/sources/nishihara-kumamoto-songikai-r8/3_1893_2921_up_t73engrx.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り西原村に帰属します。西原村からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/nishihara-kumamoto-songikai-r8/3_1914_3059_up_hhphs52s.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り西原村に帰属します。西原村からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "file"
+  },
+  "/sources/nishihara-kumamoto-songikai-r8/q453RG00000384.html": {
+    "mode": "origin",
+    "href": "https://www.vill.nishihara.kumamoto.jp/reiki/reiki_honbun/q453RG00000384.html",
+    "license": "当ウェブサイトで提供する情報やロゴマーク、商標、画像、映像、音声等に関する著作権、その他の権利は、特別の断り書きがない限り西原村に帰属します。西原村からの事前の書面による承諾を得ることなく、個人の私的利用を超えてこれらを使用することや、これらの一部または全部をそのまま、または改変して転用、複製等をすることは、メディア、手段の如何を問わず禁止します。",
+    "target": "page"
+  },
+  "/sources/minamiaso-songikai-r8/3_4471_10593_up_4xps54o1.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034471/3_4471_10593_up_4xps54o1.pdf",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/minamiaso-songikai-r8/3_4565_10872_up_xyo0edu3.p50,61.pdf": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034565/3_4565_10872_up_xyo0edu3.pdf",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/minamiaso-songikai-r8/r091RG00001180.html": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00001180.html",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "page"
+  },
+  "/sources/minamiaso-songikai-r8/r091RG00000630.html": {
+    "mode": "origin",
+    "href": "https://www.vill.minamiaso.lg.jp/reiki_int/reiki_honbun/r091RG00000630.html",
+    "license": "Copyright 2020 Minami Aso village. All rights reserved.",
+    "target": "page"
+  },
+  "/sources/mashiki-chogikai-r8/3_7967_shiryou1_4sah7wxp.p108,122.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mashiki.lg.jp/kiji0037967/3_7967_shiryou1_4sah7wxp.pdf",
+    "license": "©2024 Town Mashiki",
+    "target": "file"
+  },
+  "/sources/mashiki-chogikai-r8/3_7937_shiryou1_itx3518n.p8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.mashiki.lg.jp/kiji0037937/3_7937_shiryou1_itx3518n.pdf",
+    "license": "©2024 Town Mashiki",
+    "target": "file"
+  },
+  "/sources/mashiki-chogikai-r8/reiki_mokuji_02.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A918DC79F",
+    "license": "©2024 Town Mashiki",
+    "target": "file"
+  },
+  "/sources/mashiki-chogikai-r8/reiki_H414901010017.html": {
+    "mode": "origin",
+    "href": "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A918DC79F&houcd=H414901010017",
+    "license": "©2024 Town Mashiki",
+    "target": "file"
+  },
+  "/sources/kosa-chogikai-r8/kosa_gikai_kekka_R8_1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/dl?q=240936_filelib_32e0fd78059211e58703822e3d9d629e.pdf",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "file"
+  },
+  "/sources/kosa-chogikai-r8/r_taikei_03.html": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/reiki_int/reiki_taikei/r_taikei_03.html",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/kosa-chogikai-r8/q457RG00000022.html": {
+    "mode": "origin",
+    "href": "https://www.town.kosa.lg.jp/reiki_int/reiki_honbun/q457RG00000022.html",
+    "license": "「甲佐町ホームページ」に掲載されている文書や画像等の各ファイルおよびその内容に関する諸権利は、原則として甲佐町に帰属します。また、一部の画像等の著作権は、原著作者が所有しています。",
+    "target": "page"
+  },
+  "/sources/yamato-kumamoto-chogikai-r8/index.html": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/gikai/kiji00310425/index.html",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "page"
+  },
+  "/sources/yamato-kumamoto-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_taikei/r_taikei_02.html",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "page"
+  },
+  "/sources/yamato-kumamoto-chogikai-r8/r202RG00000005.html": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-yamato.lg.jp/reiki/reiki_honbun/r202RG00000005.html",
+    "license": "Copyrights(c)2019 Town-Yamato Allrights Reserved.",
+    "target": "page"
+  },
+  "/sources/tsunagi-chogikai-r8/tsunagi_kaigiroku_R8_1.p80,97,100.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/common/UploadFileOutput.ashx?c_id=3&id=4682&set_doc=1&set_file_field=1",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "file"
+  },
+  "/sources/tsunagi-chogikai-r8/q469RG00000724.html": {
+    "mode": "origin",
+    "href": "https://www.town.tsunagi.lg.jp/reiki_int/reiki_honbun/q469RG00000724.html",
+    "license": "CopyRights 2015 town tsunagi Allrights Reserved.",
+    "target": "page"
+  },
+  "/sources/nishiki-kumamoto-chogikai-r8/3_1174_3113_up_rowq861r.p47,93.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031174/3_1174_3113_up_rowq861r.pdf",
+    "license": "Copyrights(c)2023 Nishiki Town All Rights Reserved",
+    "target": "file"
+  },
+  "/sources/nishiki-kumamoto-chogikai-r8/q470RG00000620.html": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000620.html",
+    "license": "Copyrights(c)2023 Nishiki Town All Rights Reserved",
+    "target": "page"
+  },
+  "/sources/nishiki-kumamoto-chogikai-r8/q470RG00000009.html": {
+    "mode": "origin",
+    "href": "https://www.town.kumamoto-nishiki.lg.jp/reiki_menu/reiki_honbun/q470RG00000009.html",
+    "license": "Copyrights(c)2023 Nishiki Town All Rights Reserved",
+    "target": "page"
+  },
+  "/sources/kumamura-songikai-r8/3_2080_1554_up_ingcxqir.pdf": {
+    "mode": "origin",
+    "href": "https://www.kumamura.com/kiji0032080/3_2080_1554_up_ingcxqir.pdf",
+    "license": "©2025 Kuma Village",
+    "target": "file"
+  },
+  "/sources/kumamura-songikai-r8/3_2080_1600_up_8w06h5w5.p1,33.pdf": {
+    "mode": "origin",
+    "href": "https://www.kumamura.com/kiji0032080/3_2080_1600_up_8w06h5w5.pdf",
+    "license": "©2025 Kuma Village",
+    "target": "file"
+  },
+  "/sources/kumamura-songikai-r8/bunya_0020000.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/kuma/d1w_reiki/bunya_0020000.html",
+    "license": "©2025 Kuma Village",
+    "target": "page"
+  },
+  "/sources/kumamura-songikai-r8/H414901010021_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/kuma/d1w_reiki/H414901010021/H414901010021_j.html",
+    "license": "©2025 Kuma Village",
+    "target": "page"
+  },
+  "/sources/reihoku-chogikai-r8/3_676_3986_up_qtlvgdd3.p227,271.pdf": {
+    "mode": "origin",
+    "href": "https://reihoku-kumamoto.jp/kiji003676/3_676_3986_up_qtlvgdd3.pdf",
+    "license": "Copyright (c) Reihoku Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/reihoku-chogikai-r8/bunya_0020000.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/reihoku/d1w_reiki/bunya_0020000.html",
+    "license": "Copyright (c) Reihoku Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/reihoku-chogikai-r8/H414901010016_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/reihoku/d1w_reiki/H414901010016/H414901010016_j.html",
+    "license": "Copyright (c) Reihoku Town. All Rights Reserved.",
+    "target": "page"
+  },
   "/sources/matsukawa-nagano-chogikai-r8/R0803_gikaiteireikai_kaigiroku.p1,6.pdf": {
     "mode": "origin",
     "href": "https://www.town.matsukawa.lg.jp/choseijoho/matsukawamachigikai/teireikai_rinjikai/11728.html",

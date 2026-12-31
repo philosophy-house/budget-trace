@@ -1,0 +1,43 @@
+{
+  "sourceId": "takamori-kumamoto-chogikai-r8",
+  "files": [
+    {
+      "filename": "5737.p2,17.pdf",
+      "sha256": "436c2027256d8d3f8f239c8c84af6024245d5688c2fdcee2929baeef00f6593b",
+      "bytes": 203416,
+      "fetchedAt": "2026-12-31T11:23:55.839Z",
+      "fetchedFrom": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5737.pdf",
+      "excerpt": {
+        "pages": [
+          2,
+          17
+        ],
+        "originalPages": 21,
+        "originalSha256": "1d9b61e6229442886188696a35fed7ea9d6e1222ae895af5df355d28d903fbb7",
+        "originalBytes": 258922,
+        "reason": "会議録の発言に議員・職員のほかの人の氏名がありうるので、必要なページだけを残す。残したページにある氏名は、議員と、職名つきの町の役職者・職員だけ（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "5536.pdf",
+      "sha256": "e0c12b3a6e482b0469f79d5b9ca3a107ed2ffec0148766d5e1d2cdbb7c46bce3",
+      "bytes": 97803,
+      "fetchedAt": "2026-12-31T11:23:56.177Z",
+      "fetchedFrom": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5536.pdf"
+    },
+    {
+      "filename": "r370RG00000708.html",
+      "sha256": "5b9c723c118ba441ec9dbb6310bd866ea842c51b93276072d54afe977e8af2ea",
+      "bytes": 56339,
+      "fetchedAt": "2026-12-31T11:23:56.754Z",
+      "fetchedFrom": "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000708.html"
+    },
+    {
+      "filename": "r370RG00000422.html",
+      "sha256": "1f6fc4761eecb98f650d27f9aee5e82902de49a88da391dad0025a1d2f86a6fe",
+      "bytes": 8340,
+      "fetchedAt": "2026-12-31T11:23:57.214Z",
+      "fetchedFrom": "https://www1.g-reiki.net/takamori/reiki_honbun/r370RG00000422.html"
+    }
+  ]
+}

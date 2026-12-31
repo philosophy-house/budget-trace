@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "samegawa-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:40:34.167Z",
+  "fiscalYear": "R8",
+  "body": "鮫川村議会",
+  "seats": 10,
+  "asOf": "2026-03-17",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "鮫川村議会 議会の組織",
+        "url": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/page000516.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "さめがわ議会だより 第184号（令和8年5月発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "鮫川村議会基本条例",
+        "url": "https://en3-jg.d1-law.com/samegawa/d1w_reiki/H431901010001/H431901010001_j.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第22号",
+    "billName": "令和８年度鮫川村一般会計予算",
+    "sessionLabel": "令和８年第１回鮫川村議会定例会",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "1780040951_doc_1_0.p88,100.pdf",
+      "page": 100
+    }
+  },
+  "rosterTitle": "令和8年第1回鮫川村議会定例会 会議録（第2号）",
+  "resultTitle": "令和8年第1回鮫川村議会定例会 会議録（第2号）"
+}

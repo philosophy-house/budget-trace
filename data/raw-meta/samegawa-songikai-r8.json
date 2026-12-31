@@ -1,0 +1,43 @@
+{
+  "sourceId": "samegawa-songikai-r8",
+  "files": [
+    {
+      "filename": "1780040951_doc_1_0.p88,100.pdf",
+      "sha256": "54bc3dadb760c286aea2243d88e5e4709c9a9b7bc073a874c186addf8cf01c93",
+      "bytes": 219479,
+      "fetchedAt": "2026-12-31T11:40:11.340Z",
+      "fetchedFrom": "https://www.vill.samegawa.fukushima.jp/data/doc/1780040951_doc_1_0.pdf",
+      "excerpt": {
+        "pages": [
+          88,
+          100
+        ],
+        "originalPages": 114,
+        "originalSha256": "75b87dc21290eff632656f906f83c7cd3b370159d1a58977b7de7105f9507c43",
+        "originalBytes": 1015730,
+        "reason": "p.112〜113 に人権擁護委員の候補者の氏名・地区・経歴、p.111 に教育長の経歴がある。残した2ページにある氏名は議長だけで、写真は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "page000516.html",
+      "sha256": "5b9ea72989e62d22427a9ca3f5d60a550eb3d0bf0c455db86ad71e486ed5a9c4",
+      "bytes": 22607,
+      "fetchedAt": "2026-12-31T11:40:11.742Z",
+      "fetchedFrom": "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/page000516.html"
+    },
+    {
+      "filename": "H431901010001_j.html",
+      "sha256": "8d2f5ff770747b9499b3f7284fecd250a3bf6aa3c1c4654f3349231c9219b66b",
+      "bytes": 33264,
+      "fetchedAt": "2026-12-31T11:40:12.269Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/samegawa/d1w_reiki/H431901010001/H431901010001_j.html"
+    },
+    {
+      "filename": "H418901010025_j.html",
+      "sha256": "989b5fd4c4346368dd0ebf1c95f77908b8b44f87af1aae29998275288644b613",
+      "bytes": 11018,
+      "fetchedAt": "2026-12-31T11:40:12.726Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/samegawa/d1w_reiki/H418901010025/H418901010025_j.html"
+    }
+  ]
+}

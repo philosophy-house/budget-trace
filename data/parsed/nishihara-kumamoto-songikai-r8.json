@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nishihara-kumamoto-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:24:33.025Z",
+  "fiscalYear": "R8",
+  "body": "西原村議会",
+  "seats": 10,
+  "asOf": "2026-03-12",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "西原村議会 議員名簿（2024年9月27日更新）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "西原村議会広報だより 第141号"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "西原村議会基本条例（令和8年4月1日施行）",
+        "url": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第20号",
+    "billName": "令和8年度西原村一般会計予算",
+    "sessionLabel": "令和8年第1回西原村議会定例会",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "原案可決",
+    "locator": {
+      "file": "3_1893_2921_up_t73engrx.pdf",
+      "page": 3
+    }
+  },
+  "rosterTitle": "令和8年第1回西原村議会定例会 議決書",
+  "resultTitle": "令和8年第1回西原村議会定例会 議決書"
+}
