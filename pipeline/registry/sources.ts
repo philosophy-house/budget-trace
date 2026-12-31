@@ -93342,6 +93342,223 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/2739.htm", "title": "令和8年第1回大口町議会定例会 議案、議決結果一覧", "billNo": "20", "billName": "令和８年度大口町一般会計予算", "sessionLabel": "令和８年第１回大口町議会定例会", "decidedDate": "2026-03-23", "table": "row", "result": "原案可決"},
     },
   },
+  // ---- 第262巡（2026-12-31・docs §6-78）: 福島県の町村 ----
+  {
+    // 桑折町議会（福島県・団体コード 073016）。会派の記載が見つからない議会（not-found）。議員ごとの賛否は「賛否が分かれた議案の審議結果表」（賛成8・反対3）
+    // 賛否の表の最後の列は見出しが「議長」だけで氏名が無く、記号「－」の説明も無い。議長の氏名は、だより VOL.143 の2〜3ページだけの PDF（議員だけの紙面）で確かめた
+    // 議員の並びは、議決の日（3月17日・第9日）の会議録の出席議員名簿（12人・欠席なし・議席番号順）で照合した
+    id: "koori-chogikai-r8",
+    title: "令和8年度 桑折町議会の構成（会派の記載なし・議員ごとの賛否）と当初予算の議決",
+    publisher: "桑折町議会",
+    url: null,
+    urls: [
+      "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf",
+      "https://www.town.koori.fukushima.jp/site/gikai/5431.html",
+      "https://www.town.koori.fukushima.jp/uploaded/attachment/5895.pdf",
+      "https://www.town.koori.fukushima.dbsr.jp/index.php/100000?Template=document&Id=916",
+      "https://en3-jg.d1-law.com/koori/d1w_reiki/H423901010019/H423901010019_j.html",
+      "https://en3-jg.d1-law.com/koori/d1w_reiki/H413901010024/H413901010024_j.html",
+    ],
+    landingPage: "https://www.town.koori.fukushima.jp/site/gikai/5431.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "桑折町議会（定数12・団体コード073016）",
+    license: "当サイトに掲載されている個々の情報（文章、写真、イラストなど）は、著作権の対象となっております。また、当サイト全体も編集著作物としての日本国著作権法および国際条約により著作権の対象となっており、ともに著作権法により保護されています。当サイトの内容の全部または一部については、私的使用または引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行うことが出来ます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。また、当サイトの全部または一部について、桑折町に無断で内容を改変することもできません。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "桑折町議会",
+      teisu: 12,
+      teisuText: "桑折町議会議員の定数は、12名とする。",
+      teisuUrl: "https://en3-jg.d1-law.com/koori/d1w_reiki/H413901010024/H413901010024_j.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "桑折町議会議員（議員紹介）", "outsideRaw": "議員の住所の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回"}, {"kind": "議会だより", "title": "桑折町議会だより VOL.144 春号（令和8年5月8日発行）", "outsideRaw": "陳情を出した団体の代表者の氏名などがあるので raw に入れない。2026-12-31 に全ページの文字を検索して「会派」0回"}, {"kind": "議会基本条例", "title": "桑折町議会基本条例", "url": "https://en3-jg.d1-law.com/koori/d1w_reiki/H423901010019/H423901010019_j.html"}]},
+      votes: {"url": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf", "title": "令和8年第2回（3月）定例会 賛否が分かれた議案の審議結果表", "basis": "member", "legend": {"○": "賛成", "●": "反対", "欠": "欠席"}, "legendText": "○：賛成 ●：反対 欠：欠席", "anchor": "令和8年度桑折町一般会計予算", "headerUrl": "https://www.town.koori.fukushima.dbsr.jp/index.php/100000?Template=document&Id=916", "maxGap": 60, "symbols": "●●○○○○○○●○○", "columns": [{"label": "川村滋道"}, {"label": "齋藤松夫"}, {"label": "半沢正保"}, {"label": "羽根田ひとみ"}, {"label": "石幡政子"}, {"label": "岡本貴士"}, {"label": "鈴木隆志"}, {"label": "佐藤武朗"}, {"label": "斉藤謙"}, {"label": "半澤高"}, {"label": "川名靜子"}], "blank": [{"label": "原賢志", "stance": "議長", "evidence": "議長 原 賢志", "evidenceUrl": "https://www.town.koori.fukushima.jp/uploaded/attachment/5895.pdf"}]},
+      resolution: {"url": "https://www.town.koori.fukushima.jp/site/gikai/5431.html", "title": "令和8年第2回（3月）定例会審議結果", "billNo": "議案第18号", "billName": "令和8年度桑折町一般会計予算", "sessionLabel": "令和8年第2回（3月）定例会", "decidedDate": "2026-03-17", "result": "原案可決", "table": "row"},
+    },
+  },
+  {
+    // 会津坂下町議会（福島県・団体コード 074217）。会派の記載が見つからない議会（not-found）
+    // 議員ごとの賛否は、議会だよりの表にあるが、同じページに人権擁護委員の候補者の氏名があるので載せていない
+    id: "aizubange-chogikai-r8",
+    title: "令和8年度 会津坂下町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "会津坂下町議会",
+    url: null,
+    urls: [
+      "https://www.town.aizubange.fukushima.jp/uploaded/attachment/10452.pdf",
+      "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000017.html",
+      "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000018.html",
+    ],
+    landingPage: "https://www.town.aizubange.fukushima.jp/site/gikai/9700.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "会津坂下町議会（定数14・団体コード074217）",
+    license: "会津坂下町ホームページ上の写真、文章、写真、イラストは全て、会津坂下町に著作権があり、許可なく複製・公開すること禁じます。ただし、個人・組織内で閲覧する場合にはハードコピーが可能です。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "会津坂下町議会",
+      teisu: 14,
+      teisuText: "本町議会議員の定数は、14名とする。",
+      teisuUrl: "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000018.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "会津坂下町議会議員名簿（令和8年4月3日現在）", "outsideRaw": "議員の行政区（住所にあたる欄）があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回"}, {"kind": "議会だより", "title": "あいづばんげ議会だより 令和8年第1回定例会の号", "outsideRaw": "人権擁護委員の候補者や町民の氏名があるので raw に入れない。2026-12-31 に全ページの文字を検索して「会派」0回"}, {"kind": "議会基本条例", "title": "会津坂下町議会基本条例", "url": "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000017.html"}]},
+      resolution: {"url": "https://www.town.aizubange.fukushima.jp/uploaded/attachment/10452.pdf", "title": "令和8年第1回会津坂下町議会定例会議決結果", "billNo": "第14号", "billName": "令和８年度会津坂下町一般会計予算", "sessionLabel": "令和8年第1回会津坂下町議会定例会", "decidedDate": "2026-03-11", "result": "原案可決"},
+    },
+  },
+  {
+    // 下郷町議会（福島県・団体コード 073628）。会派の記載が見つからない議会（not-found）。議員ごとの賛否は無い
+    // 定数12: いまの条例は10人だが、次の一般選挙から適用（令和6年12月議決）。議決の時点の定数の原文は、だより第110号 p.2。現員は11人（議席4番が空席）
+    id: "shimogo-chogikai-r8",
+    title: "令和8年度 下郷町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "下郷町議会",
+    url: null,
+    urls: [
+      "https://www.town.shimogo.fukushima.jp/material/files/group/9/3801.pdf",
+      "https://www.town.shimogo.fukushima.jp/material/files/group/9/3750.pdf",
+      "https://www.town.shimogo.fukushima.jp/section/reiki/H503901010014/H503901010014_j.html",
+    ],
+    landingPage: "https://www.town.shimogo.fukushima.jp/shimogo/gikai/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "下郷町議会（定数12・団体コード073628）",
+    license: "原則、著作権は下郷町に帰属しており、一部の画像等の著作権は、原著作者が所有していますので、無断での使用や転載を禁じます。私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページ内で掲載しているコンテンツを複製・転用する際は、必ず事前に総務課にご相談ください。",
+    excerpts: [
+      {"url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3750.pdf", "pages": [2], "originalSha256": "e38a6a6914de8c030050cab52bf8850e3a31b031039a6b58b9e0586628dcface", "reason": "全体版には議員でない人の写る写真がある（p.16 など）。残すのは、議員定数の議決の記事がある p.2 だけ。このページの写真は公園と、人のいない議場で、人の氏名も無いことを目で確かめた"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "下郷町議会",
+      teisu: 12,
+      teisuText: "議員定数が12人から10人に決定",
+      teisuUrl: "https://www.town.shimogo.fukushima.jp/material/files/group/9/3750.pdf",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "下郷町議会 議員名簿", "outsideRaw": "議員の住所と年齢の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回"}, {"kind": "議会だより", "title": "下郷町議会だより 第115号（令和8年5月）", "outsideRaw": "議員でない人の氏名や写真があるので raw に入れない。2026-12-31 に全ページの文字を検索して「会派」0回"}, {"kind": "議会基本条例", "title": "下郷町議会基本条例", "url": "https://www.town.shimogo.fukushima.jp/section/reiki/H503901010014/H503901010014_j.html"}]},
+      resolution: {"url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3801.pdf", "title": "令和7年度下郷町議会3月会議における議決事項", "billNo": "議案第４７号", "billName": "令和８年度下郷町一般会計予算", "sessionLabel": "令和7年度下郷町議会3月会議", "decidedDate": "2026-03-19", "result": "可決"},
+    },
+  },
+  {
+    // 只見町議会（福島県・団体コード 073679）。会派の記載が見つからない議会（not-found）。採決は起立（多数）。だより No.183 p.6 に予算特別委員会に付託された議案の結果として「賛成９ 反対１ 欠席１」と、反対・欠席の議員の氏名がある。賛成の議員は名指しされていないので、議員ごとの賛否は載せていない
+    // 定数12: いまの条例は10人だが、次の一般選挙から適用（令和8年3月議決）。議決の時点の定数の原文は、だより No.183 p.8
+    // 議決日: 5日目の会議録には日付の見出しが無い。1日目「３月会議は３月１２日までの予定」と、5日目の町長あいさつ「去る３日から本日１２日まで」で確かめた
+    id: "tadami-chogikai-r8",
+    title: "令和8年度 只見町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "只見町議会",
+    url: null,
+    urls: [
+      "https://www.town.tadami.lg.jp/parliament/2026/07/13/6947ba427dac5ee67fb88a6f3bb6a312.pdf",
+      "https://www.town.tadami.lg.jp/parliament/2026/04/13/183.pdf",
+      "https://www.town.tadami.lg.jp/parliament/File/2014/02/28/kihonjourei.pdf",
+      "https://www.town.tadami.lg.jp/parliament/2026/07/13/e0003ec109222994595da90f86e74419.pdf",
+    ],
+    landingPage: "https://www.town.tadami.lg.jp/parliament/index.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "只見町議会（定数12・団体コード073679）",
+    license: "只見町のホームページに掲載されている、文章・写真画像・イラスト等のコンテンツの著作権は、すべて只見町に属します。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で転用・引用することはできません。また、当ホームページのコンテンツを改変することもできません。",
+    excerpts: [
+      {"url": "https://www.town.tadami.lg.jp/parliament/2026/07/13/6947ba427dac5ee67fb88a6f3bb6a312.pdf", "pages": [4, 18], "originalSha256": "ca5834d2a1178e2e124387ce2f2a0730e08d0bf3eeb45c4e27e02c26e9eaa35a", "reason": "全体版には、人権擁護委員の候補者の氏名と住所の一部がある（p.9）。残すのは、当初予算を採決した p.4 と、町長があいさつで会期と可決を述べた p.18 だけ。人は議員と職名つきの町長・職員だけで、目で確かめた"},
+      {"url": "https://www.town.tadami.lg.jp/parliament/2026/04/13/183.pdf", "pages": [8], "originalSha256": "204169604c24068dd72d3848767b47d4f0bdb39935e4a78a0058f4dc7a236b23", "reason": "全体版には、人権擁護委員の候補者の氏名（p.7）と、児童の氏名（p.24）がある。残すのは、議員定数の条例改正の記事がある p.8 だけ。議員でない人の氏名が無いことを目で確かめた"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "只見町議会",
+      teisu: 12,
+      teisuText: "定数12名が10名へ、2名削減する条例改正をしました",
+      teisuUrl: "https://www.town.tadami.lg.jp/parliament/2026/04/13/183.pdf",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "只見町議会議員名簿（令和8年4月20日現在）", "outsideRaw": "1ページに氏名と委員会だけの名簿で、文字が227字しか無い（パーサの照合の下限に届かない）。2026-12-31 に全文を読んで「会派」の欄も語も無いことを確かめた"}, {"kind": "議会だより", "title": "只見町議会だより No.183（令和8年4月10日発行）", "outsideRaw": "町民の氏名や写真があるので、丸ごとは raw に入れない（定数の記事がある p.8 だけを抜粋で入れた）。2026-12-31 に全ページの文字を検索して「会派」0回"}, {"kind": "議会基本条例", "title": "只見町議会基本条例", "url": "https://www.town.tadami.lg.jp/parliament/File/2014/02/28/kihonjourei.pdf"}]},
+      resolution: {"url": "https://www.town.tadami.lg.jp/parliament/2026/07/13/6947ba427dac5ee67fb88a6f3bb6a312.pdf", "title": "令和8年3月会議（5日目）会議録", "billNo": "議案第１６号", "billName": "令和８年度只見町一般会計予算", "sessionLabel": "令和8年只見町議会3月会議", "decidedDate": "2026-03-12", "decidedDateText": "３月会議は３月１２日までの予定としております。", "farOk": ["decidedDate"], "result": "可決", "alsoUrls": ["https://www.town.tadami.lg.jp/parliament/2026/07/13/e0003ec109222994595da90f86e74419.pdf"]},
+    },
+  },
+  {
+    // 南会津町議会（福島県・団体コード 073687）。会派の記載が見つからない議会（not-found）。議員ごとの賛否は無い
+    // 定数16: いまの条例は13人だが、次の一般選挙から適用（令和8年6月議決）。議決の時点の定数の原文は、だより第81号 p.2。議決の日は出席15人・欠席1人。名簿（4月19日現在）は、議席14番の議員が替わった後
+    // 議決: 会議録 p.277「一般会計予算の全ての質疑を終わります。…原案のとおり可決されました。」。議案番号と議決日は p.214 の議事日程で、採決とはページが分かれる
+    id: "minamiaizu-chogikai-r8",
+    title: "令和8年度 南会津町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "南会津町議会",
+    url: null,
+    urls: [
+      "https://www.town.minamiaizu.lg.jp/material/files/group/12/2026_01_teireikai.pdf",
+      "https://www.town.minamiaizu.lg.jp/material/files/group/12/20260826.pdf",
+      "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/4/776.html",
+      "https://www1.g-reiki.net/minamiaizu/reiki_honbun/r298RG00000850.html",
+    ],
+    landingPage: "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/2/3919.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "南会津町議会（定数16・団体コード073687）",
+    license: "Copyright (c) 2021 Minamiaizu Town. All Rights Reserved.",
+    noDeepLink: true,
+    excerpts: [
+      {"url": "https://www.town.minamiaizu.lg.jp/material/files/group/12/2026_01_teireikai.pdf", "pages": [214, 225, 277], "originalSha256": "0e4743ef9e9c95e3878bc7c3efee2b15f64942b671e93eafc8c055bc229b72a7", "reason": "全体版には、人権擁護委員の候補者の氏名（p.28）と、町民などの写る写真の資料（p.289〜296）がある。残すのは、第4日の議事日程の p.214、当初予算を議題にした p.225、採決の p.277 だけ。人は議員と職名つきの町長・職員だけで、目で確かめた"},
+      {"url": "https://www.town.minamiaizu.lg.jp/material/files/group/12/20260826.pdf", "pages": [2], "originalSha256": "fbb1eb86e6e71f7f38a18d3c93681aa790410f12bb71d6169fa6965912cf655e", "reason": "全体版には、議員でない人（研修の講師）の氏名がある（p.23）。残すのは、議員定数の条例改正の記事がある p.2 だけ。議員でない人の氏名や写真が無いことを目で確かめた"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "南会津町議会",
+      teisu: 16,
+      teisuText: "議員定数16人から13人へ",
+      teisuUrl: "https://www.town.minamiaizu.lg.jp/material/files/group/12/20260826.pdf",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "南会津町議会 議会構成（令和8年4月19日現在）", "url": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/4/776.html"}, {"kind": "議会だより", "title": "みなみあいづ議会だより 第80号（令和8年5月13日）", "outsideRaw": "議員でない人の氏名や写真があるので raw に入れない。2026-12-31 に全ページの文字を検索して「会派」0回"}, {"kind": "議会基本条例", "title": "南会津町議会基本条例", "url": "https://www1.g-reiki.net/minamiaizu/reiki_honbun/r298RG00000850.html"}]},
+      resolution: {"url": "https://www.town.minamiaizu.lg.jp/material/files/group/12/2026_01_teireikai.pdf", "title": "令和8年第1回南会津町議会定例会会議録（第4日）", "billNo": "議案第２９号", "billName": "一般会計予算", "sessionLabel": "令和8年第1回南会津町議会定例会", "decidedDate": "2026-03-12", "decidedDateText": "令和８年３月１２日（木曜日）午前１０時開議", "farOk": ["decidedDate", "billNo"], "result": "原案のとおり可決", "resultBlock": {"heading": "○山内政議長以上で、一般会計予算の全ての質疑を終わります。これから討論を行います。討論はありませんか。〔「なし」と言う者あり〕○山内政議長討論なしと認めます。これで討論を終わります。これから採決します。お諮りします。本案は原案のとおり決定することにご異議ありませんか。〔「異議なし」と言う者あり〕○山内政議長異議なしと認めます。よって、本案は原案のとおり可決されました。"}},
+    },
+  },
+  {
+    // 北塩原村議会（福島県・団体コード 074021）。会派の記載が見つからない議会（not-found）。議会基本条例が無いので、例規集と政務活動費で確かめた。議員ごとの賛否は無い
+    // 議会だよりの PDF は文字の層が壊れていて、そのまま検索すると必ず0回になる。画像から文字にして読み直した
+    id: "kitashiobara-songikai-r8",
+    title: "令和8年度 北塩原村議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "北塩原村議会",
+    url: null,
+    urls: [
+      "https://www.vill.kitashiobara.fukushima.jp/site/gikai/8645.html",
+      "https://en3-jg.d1-law.com/kitashiobara/d1w_reiki/H424901010026/H424901010026_j.html",
+      "https://en3-jg.d1-law.com/kitashiobara/d1w_reiki/bunya_00200000010000.html",
+    ],
+    landingPage: "https://www.vill.kitashiobara.fukushima.jp/site/gikai/8645.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "北塩原村議会（定数10・団体コード074021）",
+    license: "本ホームページに掲載されているデジタルコンテンツの著作権は北塩原村に帰属します。また、一部のデジタルコンテンツについては、その作者・撮影者が所有しているものを、北塩原村が許可を得て使用しています。したがって、本ホームページに掲載されている文書や画像等の各ファイルおよび内容の無断使用および転載はご遠慮ください。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "北塩原村議会",
+      teisu: 10,
+      teisuText: "第91条第１項の規定により、10人とする。",
+      teisuUrl: "https://en3-jg.d1-law.com/kitashiobara/d1w_reiki/H424901010026/H424901010026_j.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "北塩原村議会 議員名簿（令和7年5月13日更新）", "outsideRaw": "議員の住む集落の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "北塩原村議会だより 令和8年4月発行の号", "outsideRaw": "PDF の文字の層が壊れていて文字を取り出せない。村民の氏名や写真もあるので raw に入れない。2026-12-31 に全24ページを画像から文字にして検索し「会派」0回"}, {"kind": "例規集", "title": "北塩原村例規集 議会の章の目次", "url": "https://en3-jg.d1-law.com/kitashiobara/d1w_reiki/bunya_00200000010000.html", "reviewed": "議会の章の21件（定数・委員会条例・会議規則・全員協議会規程・傍聴規則など）の本文をすべて開いて「会派」0回（2026-12-31）。例規集の全編の題名に「議会基本」「政務」「会派」は無い"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "outsideRaw": "2026-12-31 に例規集の全編の目次の題名を検索し「政務」0件。村議会のページにも、交付のページや収支報告は無い", "absent": true}]},
+      resolution: {"url": "https://www.vill.kitashiobara.fukushima.jp/site/gikai/8645.html", "title": "2026年審議結果 第3回定例会（3月6日～3月11日）", "billNo": "議案第19号", "billName": "令和8年度北塩原村一般会計予算", "sessionLabel": "第3回定例会", "decidedDate": "2026-03-11", "result": "原案可決", "table": "row"},
+    },
+  },
+  {
+    // 川俣町議会（福島県・団体コード 073083）。会派の記載が見つからない議会（not-found）。議会基本条例が無いので、例規集と政務活動費で確かめた。議決は全会一致
+    // 議決: だより No.197 p.6「可決（全会一致）」。議決日は会議録検索システムの第4日（議長の発言だけのページ）
+    id: "kawamata-chogikai-r8",
+    title: "令和8年度 川俣町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "川俣町議会",
+    url: null,
+    urls: [
+      "https://www.town.kawamata.lg.jp/uploaded/attachment/24711.pdf",
+      "https://www.kensakusystem.jp/kawamata/cgi-bin3/GetText3.exe?q2w6vi30buug94v749/R080319A/32982/10/1//0/0",
+      "https://www1.g-reiki.net/kawamata/reiki_honbun/c519RG00000011.html",
+      "https://www1.g-reiki.net/kawamata/reiki_taikei/r_taikei_02.html",
+    ],
+    landingPage: "https://www.town.kawamata.lg.jp/site/gikai/",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "川俣町議会（定数12・団体コード073083）",
+    license: "掲載されている文章、写真、イラストなどの全部あるいは一部を無断で転載することは禁止します。",
+    noDeepLink: true,
+    excerpts: [
+      {"url": "https://www.town.kawamata.lg.jp/uploaded/attachment/24711.pdf", "pages": [6], "originalSha256": "bc9464cfed32443931c5406dc694925dc0dfae4818c59ed600f64d9385bc15b2", "reason": "全体版には、陳情を出した団体の代表者の氏名と住所（p.8）や、町民の氏名（p.20）がある。残すのは、議案の審議結果の p.6 だけ。表とイラストだけで、人の氏名が無いことを目で確かめた"},
+    ],
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "川俣町議会",
+      teisu: 12,
+      teisuText: "川俣町議会の議員の定数は、12人とする。",
+      teisuUrl: "https://www1.g-reiki.net/kawamata/reiki_honbun/c519RG00000011.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "川俣町議会 議員名簿", "outsideRaw": "議員の住所と電話番号の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回"}, {"kind": "議会だより", "title": "かわまた議会だより No.197（令和8年5月1日発行）", "outsideRaw": "町民の氏名や写真があるので、丸ごとは raw に入れない（審議結果の p.6 だけを抜粋で入れた）。2026-12-31 に全ページの文字を検索して「会派」0回"}, {"kind": "例規集", "title": "川俣町例規集 第2編 議会の目次", "url": "https://www1.g-reiki.net/kawamata/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の12件（定数・定例会・委員会条例・会議規則・傍聴規則・事務局など）の本文をすべて開いて「会派」0回（2026-12-31）。五十音の索引の「ぎ」「か」に、議会基本条例と会派の規程は無い"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "outsideRaw": "2026-12-31 に例規集の五十音の索引の「せ」を開き、政務活動費の条例が無いことを確かめた。町議会のページにも、交付のページや収支報告は無い", "absent": true}]},
+      resolution: {"url": "https://www.town.kawamata.lg.jp/uploaded/attachment/24711.pdf", "alsoUrls": ["https://www.kensakusystem.jp/kawamata/cgi-bin3/GetText3.exe?q2w6vi30buug94v749/R080319A/32982/10/1//0/0"], "title": "かわまた議会だより No.197 p.6 議案の審議結果", "billNo": "第27号", "billName": "令和８年度川俣町一般会計予算", "sessionLabel": "令和8年第2回定例会", "decidedDate": "2026-03-19", "decidedDateText": "令和 8年第2回定例会（第4日 3月19日）", "farOk": ["decidedDate"], "result": "可決（全会一致）"},
+    },
+  },
   {
     // 第260巡（2026-12-31・docs/data-sources.md §6-76）。会派の名簿は令和7年度の政務活動費の表（会派ごとの交付額は 年192,000円×人数 と合う）。asOf は議決日（印西と同じ型）。
     // 村松信一は、3月会議の一般質問では矢巾未来の会（236号 p.13）、237号 p.7 では別の会派名。議決のあとの異動なので、議決時の所属はこの表のとおりにした

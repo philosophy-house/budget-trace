@@ -1,0 +1,26 @@
+{
+  "sourceId": "aizubange-chogikai-r8",
+  "files": [
+    {
+      "filename": "10452.pdf",
+      "sha256": "558885a0edd32ff2683ab657e39bb08a9509e1436453e52b641c3a2c2e0b1a88",
+      "bytes": 129934,
+      "fetchedAt": "2026-12-31T11:42:47.297Z",
+      "fetchedFrom": "https://www.town.aizubange.fukushima.jp/uploaded/attachment/10452.pdf"
+    },
+    {
+      "filename": "c547RG00000017.html",
+      "sha256": "336042c25ff2388cc7002482770e88547b8709974358c1c5fec16fe64d212aba",
+      "bytes": 27025,
+      "fetchedAt": "2026-12-31T11:42:47.884Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000017.html"
+    },
+    {
+      "filename": "c547RG00000018.html",
+      "sha256": "0211c0202ce17c6a657fb16bbf663d367785e0514cc094a10605ed579d62c69e",
+      "bytes": 8243,
+      "fetchedAt": "2026-12-31T11:42:48.295Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000018.html"
+    }
+  ]
+}

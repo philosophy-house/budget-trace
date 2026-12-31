@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tadami-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:40:54.752Z",
+  "fiscalYear": "R8",
+  "body": "只見町議会",
+  "seats": 12,
+  "asOf": "2026-03-12",
+  "teisu": 12,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "只見町議会議員名簿（令和8年4月20日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "只見町議会だより No.183（令和8年4月10日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "只見町議会基本条例",
+        "url": "https://www.town.tadami.lg.jp/parliament/File/2014/02/28/kihonjourei.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第１６号",
+    "billName": "令和８年度只見町一般会計予算",
+    "sessionLabel": "令和8年只見町議会3月会議",
+    "decidedDate": "2026-03-12",
+    "decidedDateLabel": "令和8年3月12日",
+    "result": "可決",
+    "locator": {
+      "file": "6947ba427dac5ee67fb88a6f3bb6a312.p4,18.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "令和8年3月会議（5日目）会議録",
+  "resultTitle": "令和8年3月会議（5日目）会議録"
+}

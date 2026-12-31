@@ -1,0 +1,52 @@
+{
+  "sourceId": "tadami-chogikai-r8",
+  "files": [
+    {
+      "filename": "6947ba427dac5ee67fb88a6f3bb6a312.p4,18.pdf",
+      "sha256": "c21ef13520d731b1b818f4bafc0023aab63dff86df2a23203f7b4af4c9a43bb2",
+      "bytes": 323692,
+      "fetchedAt": "2026-12-31T11:40:41.879Z",
+      "fetchedFrom": "https://www.town.tadami.lg.jp/parliament/2026/07/13/6947ba427dac5ee67fb88a6f3bb6a312.pdf",
+      "excerpt": {
+        "pages": [
+          4,
+          18
+        ],
+        "originalPages": 20,
+        "originalSha256": "ca5834d2a1178e2e124387ce2f2a0730e08d0bf3eeb45c4e27e02c26e9eaa35a",
+        "originalBytes": 475366,
+        "reason": "全体版には、人権擁護委員の候補者の氏名と住所の一部がある（p.9）。残すのは、当初予算を採決した p.4 と、町長があいさつで会期と可決を述べた p.18 だけ。人は議員と職名つきの町長・職員だけで、目で確かめた"
+      }
+    },
+    {
+      "filename": "183.p8.pdf",
+      "sha256": "2fee402ef82cb9e970c81f9144780a6d762195d75017afe32555f3bcbd148c03",
+      "bytes": 578967,
+      "fetchedAt": "2026-12-31T11:40:43.287Z",
+      "fetchedFrom": "https://www.town.tadami.lg.jp/parliament/2026/04/13/183.pdf",
+      "excerpt": {
+        "pages": [
+          8
+        ],
+        "originalPages": 24,
+        "originalSha256": "204169604c24068dd72d3848767b47d4f0bdb39935e4a78a0058f4dc7a236b23",
+        "originalBytes": 5740336,
+        "reason": "全体版には、人権擁護委員の候補者の氏名（p.7）と、児童の氏名（p.24）がある。残すのは、議員定数の条例改正の記事がある p.8 だけ。議員でない人の氏名が無いことを目で確かめた"
+      }
+    },
+    {
+      "filename": "kihonjourei.pdf",
+      "sha256": "e44e1ab3031a2d18323555770ee6818f1623f3ac1bd04cda809031bff06b2339",
+      "bytes": 134759,
+      "fetchedAt": "2026-12-31T11:40:43.624Z",
+      "fetchedFrom": "https://www.town.tadami.lg.jp/parliament/File/2014/02/28/kihonjourei.pdf"
+    },
+    {
+      "filename": "e0003ec109222994595da90f86e74419.pdf",
+      "sha256": "d4861e79c155721e26e7c5955a1bcadf0569b1a3cc9624d788660aaac3d89498",
+      "bytes": 619297,
+      "fetchedAt": "2026-12-31T11:40:44.072Z",
+      "fetchedFrom": "https://www.town.tadami.lg.jp/parliament/2026/07/13/e0003ec109222994595da90f86e74419.pdf"
+    }
+  ]
+}

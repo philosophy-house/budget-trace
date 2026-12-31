@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "aizubange-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T11:43:29.688Z",
+  "fiscalYear": "R8",
+  "body": "会津坂下町議会",
+  "seats": 14,
+  "asOf": "2026-03-11",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "会津坂下町議会議員名簿（令和8年4月3日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "あいづばんげ議会だより 令和8年第1回定例会の号"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "会津坂下町議会基本条例",
+        "url": "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000017.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "第14号",
+    "billName": "令和８年度会津坂下町一般会計予算",
+    "sessionLabel": "令和8年第1回会津坂下町議会定例会",
+    "decidedDate": "2026-03-11",
+    "decidedDateLabel": "令和8年3月11日",
+    "result": "原案可決",
+    "locator": {
+      "file": "10452.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和8年第1回会津坂下町議会定例会議決結果",
+  "resultTitle": "令和8年第1回会津坂下町議会定例会議決結果"
+}

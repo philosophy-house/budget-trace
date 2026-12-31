@@ -1,0 +1,26 @@
+{
+  "sourceId": "kitashiobara-songikai-r8",
+  "files": [
+    {
+      "filename": "8645.html",
+      "sha256": "ed23f728a47985938ef5829118b070d455c712666b72f46396de31fc47019902",
+      "bytes": 48843,
+      "fetchedAt": "2026-12-31T11:40:45.665Z",
+      "fetchedFrom": "https://www.vill.kitashiobara.fukushima.jp/site/gikai/8645.html"
+    },
+    {
+      "filename": "H424901010026_j.html",
+      "sha256": "61f9b2c18da20f40787fc6b6005f721bba1d71ca51a16485b6053938833bc709",
+      "bytes": 10798,
+      "fetchedAt": "2026-12-31T11:40:46.223Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/kitashiobara/d1w_reiki/H424901010026/H424901010026_j.html"
+    },
+    {
+      "filename": "bunya_00200000010000.html",
+      "sha256": "bd517ffe5e9a9fd604822486bf659060a65c5b12030ca2caa124e541038e7107",
+      "bytes": 8331,
+      "fetchedAt": "2026-12-31T11:40:46.614Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/kitashiobara/d1w_reiki/bunya_00200000010000.html"
+    }
+  ]
+}

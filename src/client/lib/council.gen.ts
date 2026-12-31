@@ -100089,6 +100089,500 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "073016": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "桑折町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-17",
+      "asOfLabel": "2026年3月17日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 12,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第18号",
+        "billName": "令和8年度桑折町一般会計予算",
+        "sessionLabel": "令和8年第2回（3月）定例会",
+        "decidedDate": "2026-03-17",
+        "decidedDateLabel": "令和8年3月17日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 桑折町議会の構成（会派の記載なし・議員ごとの賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "桑折町議会議員（議員紹介）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "桑折町議会だより VOL.144 春号（令和8年5月8日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "桑折町議会基本条例",
+            "source": {
+              "title": "桑折町議会基本条例",
+              "localUrl": "/sources/koori-chogikai-r8/H423901010019_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/koori/d1w_reiki/H423901010019/H423901010019_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/koori/d1w_reiki/H423901010019/H423901010019_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第2回（3月）定例会審議結果",
+        "localUrl": "/sources/koori-chogikai-r8/5431.html",
+        "originUrl": "https://www.town.koori.fukushima.jp/site/gikai/5431.html",
+        "archiveUrl": "https://www.town.koori.fukushima.jp/site/gikai/5431.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "反対": 3,
+          "賛成": 8,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "反対": 3,
+              "賛成": 8,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "川村滋道",
+                "stance": "反対"
+              },
+              {
+                "name": "齋藤松夫",
+                "stance": "反対"
+              },
+              {
+                "name": "半沢正保",
+                "stance": "賛成"
+              },
+              {
+                "name": "羽根田ひとみ",
+                "stance": "賛成"
+              },
+              {
+                "name": "石幡政子",
+                "stance": "賛成"
+              },
+              {
+                "name": "岡本貴士",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木隆志",
+                "stance": "賛成"
+              },
+              {
+                "name": "佐藤武朗",
+                "stance": "賛成"
+              },
+              {
+                "name": "斉藤謙",
+                "stance": "反対"
+              },
+              {
+                "name": "半澤高",
+                "stance": "賛成"
+              },
+              {
+                "name": "川名靜子",
+                "stance": "賛成"
+              },
+              {
+                "name": "原賢志",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和8年第2回（3月）定例会 賛否が分かれた議案の審議結果表",
+          "localUrl": "/sources/koori-chogikai-r8/6184.pdf",
+          "originUrl": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf",
+          "archiveUrl": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf"
+        }
+      }
+    }
+  ],
+  "074217": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "会津坂下町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-11",
+      "asOfLabel": "2026年3月11日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第14号",
+        "billName": "令和８年度会津坂下町一般会計予算",
+        "sessionLabel": "令和8年第1回会津坂下町議会定例会",
+        "decidedDate": "2026-03-11",
+        "decidedDateLabel": "令和8年3月11日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 会津坂下町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "会津坂下町議会議員名簿（令和8年4月3日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "あいづばんげ議会だより 令和8年第1回定例会の号",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "会津坂下町議会基本条例",
+            "source": {
+              "title": "会津坂下町議会基本条例",
+              "localUrl": "/sources/aizubange-chogikai-r8/c547RG00000017.html",
+              "originUrl": "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000017.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.aizubange/reiki_honbun/c547RG00000017.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回会津坂下町議会定例会議決結果",
+        "localUrl": "/sources/aizubange-chogikai-r8/10452.pdf",
+        "originUrl": "https://www.town.aizubange.fukushima.jp/uploaded/attachment/10452.pdf",
+        "archiveUrl": "https://www.town.aizubange.fukushima.jp/uploaded/attachment/10452.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "073628": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "下郷町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第４７号",
+        "billName": "令和８年度下郷町一般会計予算",
+        "sessionLabel": "令和7年度下郷町議会3月会議",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 下郷町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "下郷町議会 議員名簿",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "下郷町議会だより 第115号（令和8年5月）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "下郷町議会基本条例",
+            "source": {
+              "title": "下郷町議会基本条例",
+              "localUrl": "/sources/shimogo-chogikai-r8/H503901010014_j.html",
+              "originUrl": "https://www.town.shimogo.fukushima.jp/section/reiki/H503901010014/H503901010014_j.html",
+              "archiveUrl": "https://www.town.shimogo.fukushima.jp/section/reiki/H503901010014/H503901010014_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和7年度下郷町議会3月会議における議決事項",
+        "localUrl": "/sources/shimogo-chogikai-r8/3801.pdf",
+        "originUrl": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3801.pdf",
+        "archiveUrl": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3801.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "073679": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "只見町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-12",
+      "asOfLabel": "2026年3月12日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第１６号",
+        "billName": "令和８年度只見町一般会計予算",
+        "sessionLabel": "令和8年只見町議会3月会議",
+        "decidedDate": "2026-03-12",
+        "decidedDateLabel": "令和8年3月12日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 只見町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "只見町議会議員名簿（令和8年4月20日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "只見町議会だより No.183（令和8年4月10日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "只見町議会基本条例",
+            "source": {
+              "title": "只見町議会基本条例",
+              "localUrl": "/sources/tadami-chogikai-r8/kihonjourei.pdf",
+              "originUrl": "https://www.town.tadami.lg.jp/parliament/File/2014/02/28/kihonjourei.pdf",
+              "archiveUrl": "https://www.town.tadami.lg.jp/parliament/File/2014/02/28/kihonjourei.pdf"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年3月会議（5日目）会議録",
+        "localUrl": "/sources/tadami-chogikai-r8/6947ba427dac5ee67fb88a6f3bb6a312.p4,18.pdf",
+        "originUrl": "https://www.town.tadami.lg.jp/parliament/2026/07/13/6947ba427dac5ee67fb88a6f3bb6a312.pdf",
+        "archiveUrl": "https://www.town.tadami.lg.jp/parliament/2026/07/13/6947ba427dac5ee67fb88a6f3bb6a312.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "073687": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "南会津町議会",
+      "seats": 16,
+      "teisu": 16,
+      "asOf": "2026-03-12",
+      "asOfLabel": "2026年3月12日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第２９号",
+        "billName": "一般会計予算",
+        "sessionLabel": "令和8年第1回南会津町議会定例会",
+        "decidedDate": "2026-03-12",
+        "decidedDateLabel": "令和8年3月12日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 南会津町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "南会津町議会 議会構成（令和8年4月19日現在）",
+            "source": {
+              "title": "南会津町議会 議会構成（令和8年4月19日現在）",
+              "localUrl": "/sources/minamiaizu-chogikai-r8/776.html",
+              "originUrl": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/4/776.html",
+              "archiveUrl": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/4/776.html"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "みなみあいづ議会だより 第80号（令和8年5月13日）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "南会津町議会基本条例",
+            "source": {
+              "title": "南会津町議会基本条例",
+              "localUrl": "/sources/minamiaizu-chogikai-r8/r298RG00000850.html",
+              "originUrl": "https://www1.g-reiki.net/minamiaizu/reiki_honbun/r298RG00000850.html",
+              "archiveUrl": "https://www1.g-reiki.net/minamiaizu/reiki_honbun/r298RG00000850.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回南会津町議会定例会会議録（第4日）",
+        "localUrl": "/sources/minamiaizu-chogikai-r8/2026_01_teireikai.p214,225,277.pdf",
+        "originUrl": "https://www.town.minamiaizu.lg.jp/material/files/group/12/2026_01_teireikai.pdf",
+        "archiveUrl": "https://www.town.minamiaizu.lg.jp/material/files/group/12/2026_01_teireikai.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "074021": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "北塩原村議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-11",
+      "asOfLabel": "2026年3月11日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第19号",
+        "billName": "令和8年度北塩原村一般会計予算",
+        "sessionLabel": "第3回定例会",
+        "decidedDate": "2026-03-11",
+        "decidedDateLabel": "令和8年3月11日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 北塩原村議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "北塩原村議会 議員名簿（令和7年5月13日更新）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "北塩原村議会だより 令和8年4月発行の号",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "北塩原村例規集 議会の章の目次",
+            "source": {
+              "title": "北塩原村例規集 議会の章の目次",
+              "localUrl": "/sources/kitashiobara-songikai-r8/bunya_00200000010000.html",
+              "originUrl": "https://en3-jg.d1-law.com/kitashiobara/d1w_reiki/bunya_00200000010000.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/kitashiobara/d1w_reiki/bunya_00200000010000.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "2026年審議結果 第3回定例会（3月6日～3月11日）",
+        "localUrl": "/sources/kitashiobara-songikai-r8/8645.html",
+        "originUrl": "https://www.vill.kitashiobara.fukushima.jp/site/gikai/8645.html",
+        "archiveUrl": "https://www.vill.kitashiobara.fukushima.jp/site/gikai/8645.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "073083": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "川俣町議会",
+      "seats": 12,
+      "teisu": 12,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [],
+      "resolution": {
+        "billNo": "第27号",
+        "billName": "令和８年度川俣町一般会計予算",
+        "sessionLabel": "令和8年第2回定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "可決（全会一致）"
+      },
+      "sourceTitle": "令和8年度 川俣町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "川俣町議会 議員名簿",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "かわまた議会だより No.197（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "川俣町例規集 第2編 議会の目次",
+            "source": {
+              "title": "川俣町例規集 第2編 議会の目次",
+              "localUrl": "/sources/kawamata-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/kawamata/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/kawamata/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "かわまた議会だより No.197 p.6 議案の審議結果",
+        "localUrl": "/sources/kawamata-chogikai-r8/24711.p6.pdf",
+        "originUrl": "https://www.town.kawamata.lg.jp/uploaded/attachment/24711.pdf",
+        "archiveUrl": "https://www.town.kawamata.lg.jp/uploaded/attachment/24711.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "033227": [
     {
       "fy": "R8",

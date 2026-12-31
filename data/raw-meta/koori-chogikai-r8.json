@@ -1,0 +1,47 @@
+{
+  "sourceId": "koori-chogikai-r8",
+  "files": [
+    {
+      "filename": "6184.pdf",
+      "sha256": "ed2c2bff59c697cf6a512bab718048628c7faa470b4a276ba4406bc1d9903d0f",
+      "bytes": 58482,
+      "fetchedAt": "2026-12-31T11:40:32.874Z",
+      "fetchedFrom": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf"
+    },
+    {
+      "filename": "5431.html",
+      "sha256": "c779a1de70ca840e80fe99f94576feb033f221d418cd8be808203097c0890e81",
+      "bytes": 39790,
+      "fetchedAt": "2026-12-31T11:40:33.490Z",
+      "fetchedFrom": "https://www.town.koori.fukushima.jp/site/gikai/5431.html"
+    },
+    {
+      "filename": "5895.pdf",
+      "sha256": "4764bcbd192d54971c918ef0127ce8f5a4ee46b7f971dfb394da0fe46821b83c",
+      "bytes": 4492449,
+      "fetchedAt": "2026-12-31T11:40:34.312Z",
+      "fetchedFrom": "https://www.town.koori.fukushima.jp/uploaded/attachment/5895.pdf"
+    },
+    {
+      "filename": "100000",
+      "sha256": "99aeb5e194eb856f6e16ade9cfd74cca8c85bb31a2d3eb761e96ce4e5face449",
+      "bytes": 16895,
+      "fetchedAt": "2026-12-31T11:40:35.210Z",
+      "fetchedFrom": "https://www.town.koori.fukushima.dbsr.jp/index.php/100000?Template=document&Id=916"
+    },
+    {
+      "filename": "H423901010019_j.html",
+      "sha256": "cf7cbf62794044b5ccee076638b32163cb4de78c21c0f582fae0e926a148ad5e",
+      "bytes": 39790,
+      "fetchedAt": "2026-12-31T11:40:35.643Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/koori/d1w_reiki/H423901010019/H423901010019_j.html"
+    },
+    {
+      "filename": "H413901010024_j.html",
+      "sha256": "62f1b0edf140fe223f18b3f4b345960b90426e9bde9f50f6fc74792d89519e9e",
+      "bytes": 12271,
+      "fetchedAt": "2026-12-31T11:40:36.027Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/koori/d1w_reiki/H413901010024/H413901010024_j.html"
+    }
+  ]
+}
