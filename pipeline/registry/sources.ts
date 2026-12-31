@@ -91777,6 +91777,67 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   // ---- 第245巡ここまで ----
+  // ---- 第248巡（栃木の町・2026-12-31・docs §6-61） ----
+  {
+    // 塩谷町議会（栃木県塩谷郡・団体コード 093840）。会派の記載が見つからない議会（not-found）。docs §6-61
+    // 議決: 審議結果一覧表（3月17日議決分）の表の行「議案第２５号 令和８年度塩谷町一般会計予算について R8.3.17 原案可決」
+    // 賛否はだより第126号 p.4 にあるが、表紙がこども園の卒園式の写真なので raw に入れず、賛否は載せていない（docs に記録）
+    // 定数12。議決時の現員も12人（だより第126号 p.4 の表の11人と、採決に加わらない議長）。例規集の g-reiki.net は 429 を返すことがある
+    id: "shioya-chogikai-r8",
+    title: "令和8年度 塩谷町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "塩谷町議会",
+    url: null,
+    urls: [
+      "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf",
+      "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html",
+      "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000012.html",
+    ],
+    landingPage: "https://www.town.shioya.tochigi.jp/info/2828",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "塩谷町議会（定数12・団体コード093840）",
+    license: "塩谷町ホームページにおいて提供している情報（文書や画像等の各ファイル及びその内容）の著作権は、原則として塩谷町に帰属します。",
+    noDeepLink: true,
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "塩谷町議会",
+      teisu: 12,
+      teisuText: "塩谷町議会の議員の定数は、12人とする",
+      teisuUrl: "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000012.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "塩谷町議会 議員名簿（令和8年4月12日現在）", "outsideRaw": "議員の住所（大字まで）があるので raw に入れない。2026-12-31 にページの全文を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "しおや議会だより 第126号（令和8年5月発行）", "outsideRaw": "表紙がこども園の卒園式の写真なので raw に入れない。2026-12-31 に全16ページの文字を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "塩谷町議会基本条例（令和4年条例第20号）", "url": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html"}]},
+      resolution: {"url": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf", "title": "審議結果一覧表 令和8年第2回定例会（3月17日議決分）", "billNo": "議案第２５号", "billName": "令和８年度塩谷町一般会計予算について", "sessionLabel": "令和8年第2回定例会", "decidedDate": "2026-03-17", "result": "原案可決"},
+    },
+  },
+  {
+    // 那珂川町議会（栃木県那須郡・団体コード 094111。福岡県那珂川市とは別）。会派の記載が見つからない議会（not-found）。docs §6-61
+    // 議決: 会議結果の表の行「議案第 28 号 令和８年度那珂川町一般会計予算の議決について R8.3.16 可 決」。賛否はだより第83号 p.6 にあるが raw に入れられないので載せていない（docs に記録）
+    // 定数は議決時13人（欠員2人。令和7年10月14日の自動失職のページ）。13人から11人への改正が可決され、令和8年4月の改選後は11人なので、例規集の定数条例は使わない（改正後の条文は未確認）
+    // 名簿は改選後の版。議決した議員は改選前の11人
+    id: "nakagawa-tochigi-chogikai-r8",
+    title: "令和8年度 那珂川町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "那珂川町議会",
+    url: null,
+    urls: [
+      "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf",
+      "https://www1.g-reiki.net/nakagawa/reiki_honbun/r215RG00000844.html",
+      "https://www.town.tochigi-nakagawa.lg.jp/0009/info-0000001744-0.html",
+    ],
+    landingPage: "https://www.town.tochigi-nakagawa.lg.jp/0080/info-0000000435-0.html",
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "那珂川町議会（定数13・団体コード094111）",
+    license: "当ホームページに掲載されている文章、画像等については、原則として那珂川町に帰属します。（一部の画像等の著作権は、原著作者が所有しています。）著作権法上認められる場合を除き、権利者の許可なく使用（複製・転用・販売等）することを禁止します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "那珂川町議会",
+      teisu: 13,
+      teisuText: "議員定数13人、うち欠員2人",
+      teisuUrl: "https://www.town.tochigi-nakagawa.lg.jp/0009/info-0000001744-0.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "那珂川町議会議員一覧表（令和8年5月1日現在）", "outsideRaw": "議員の住所と電話番号があるので raw に入れない。2026-12-31 に全1ページの文字を検索し「会派」0回（欄は「党派」）"}, {"kind": "議会だより", "title": "那珂川町議会だより 第83号（令和8年5月10日発行）", "outsideRaw": "人権擁護委員の氏名（p.5）と小学生の写真（表紙・p.16）があるので raw に入れない。2026-12-31 に全16ページの文字を検索し「会派」0回"}, {"kind": "議会基本条例", "title": "那珂川町議会基本条例（平成26年条例第11号）", "url": "https://www1.g-reiki.net/nakagawa/reiki_honbun/r215RG00000844.html"}]},
+      resolution: {"url": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf", "title": "令和８年第１回那珂川町議会定例会会議結果", "billNo": "議案第 28 号", "billName": "令和８年度那珂川町一般会計予算の議決について", "sessionLabel": "令和８年第１回那珂川町議会定例会", "decidedDate": "2026-03-16", "result": "可決"},
+    },
+  },
+  // ---- 第248巡ここまで ----
   // ---- 第250巡（2026-12-31・docs/data-sources.md §6-63）埼玉の町村議会 ----
   {
     // 美里町議会（埼玉県児玉郡・団体コード 113816。宮城県と熊本県の美里町とは別）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）。docs §6-63
