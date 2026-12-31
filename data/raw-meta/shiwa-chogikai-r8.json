@@ -2,34 +2,24 @@
   "sourceId": "shiwa-chogikai-r8",
   "files": [
     {
-      "filename": "R5～R9委員会等名簿1（R8.3.24).p1,3.pdf",
-      "sha256": "59728fbdf25b228fdb540de50ef74daefbd5c2b25a04699d947c5a22166b9deb",
-      "bytes": 126802,
-      "fetchedAt": "2026-12-31T11:28:09.503Z",
-      "fetchedFrom": "https://www.town.shiwa.iwate.jp/shiwatown/cms/chosei/1/2/R5～R9委員会等名簿1（R8.3.24).pdf",
-      "excerpt": {
-        "pages": [
-          1,
-          3
-        ],
-        "originalPages": 3,
-        "originalSha256": "90ecb1bc867664973ab304b950fd3e2df189c10ff75a0f693965d4f892c95a2f",
-        "originalBytes": 144271,
-        "reason": "PDF の文書情報に、議員でない作成者の氏名がある。残した p.1（委員会の名簿）と p.3（会派別の名簿）は議員の氏名だけ（2026-12-31 に画像と文字で確認）"
-      }
+      "filename": "R5～R9委員会等名簿1（R8.3.24).pdf",
+      "sha256": "90ecb1bc867664973ab304b950fd3e2df189c10ff75a0f693965d4f892c95a2f",
+      "bytes": 144271,
+      "fetchedAt": "2026-12-31T11:45:22.988Z",
+      "fetchedFrom": "https://www.town.shiwa.iwate.jp/shiwatown/cms/chosei/1/2/R5～R9委員会等名簿1（R8.3.24).pdf"
     },
     {
       "filename": "177192212528129",
       "sha256": "551b1be0ee28e706370643368f0f570d5a41949212cccca0fb8ac55e0aacc69d",
       "bytes": 53329,
-      "fetchedAt": "2026-12-31T11:28:11.200Z",
+      "fetchedAt": "2026-12-31T11:45:25.059Z",
       "fetchedFrom": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/177192212528129/"
     },
     {
       "filename": "R8　議会要覧.pdf",
       "sha256": "a4fc44c3d548af646035df5e2cff747fb9de5a100259ae2a1c43634777db06c3",
       "bytes": 1627698,
-      "fetchedAt": "2026-12-31T11:28:11.908Z",
+      "fetchedAt": "2026-12-31T11:45:25.886Z",
       "fetchedFrom": "https://www.town.shiwa.iwate.jp/shiwatown/cms/chosei/1/4/R8　議会要覧.pdf"
     }
   ]

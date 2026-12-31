@@ -3,7 +3,7 @@
   "sourceId": "shiwa-chogikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-31T11:34:20.184Z",
+  "parsedAt": "2026-12-31T11:45:27.483Z",
   "fiscalYear": "R8",
   "body": "紫波町議会",
   "seats": 18,
@@ -23,8 +23,8 @@
         "熊谷育子"
       ],
       "locator": {
-        "file": "R5～R9委員会等名簿1（R8.3.24).p1,3.pdf",
-        "page": 1
+        "file": "R5～R9委員会等名簿1（R8.3.24).pdf",
+        "page": 3
       }
     },
     {
@@ -38,8 +38,8 @@
         "細川久"
       ],
       "locator": {
-        "file": "R5～R9委員会等名簿1（R8.3.24).p1,3.pdf",
-        "page": 1
+        "file": "R5～R9委員会等名簿1（R8.3.24).pdf",
+        "page": 3
       }
     },
     {
@@ -52,8 +52,8 @@
         "根水康博"
       ],
       "locator": {
-        "file": "R5～R9委員会等名簿1（R8.3.24).p1,3.pdf",
-        "page": 1
+        "file": "R5～R9委員会等名簿1（R8.3.24).pdf",
+        "page": 3
       }
     },
     {
@@ -65,8 +65,8 @@
         "細川恵一"
       ],
       "locator": {
-        "file": "R5～R9委員会等名簿1（R8.3.24).p1,3.pdf",
-        "page": 1
+        "file": "R5～R9委員会等名簿1（R8.3.24).pdf",
+        "page": 3
       }
     },
     {
@@ -79,8 +79,8 @@
         "武田平八"
       ],
       "locator": {
-        "file": "R5～R9委員会等名簿1（R8.3.24).p1,3.pdf",
-        "page": 1
+        "file": "R5～R9委員会等名簿1（R8.3.24).pdf",
+        "page": 3
       }
     }
   ],

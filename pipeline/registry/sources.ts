@@ -93303,8 +93303,8 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   {
-    // 第260巡（2026-12-31・docs/data-sources.md §6-76）。会派の名簿は令和7年度の政務活動費の表（会派ごとの交付額は 年192,000円×人数 と合う）。
-    // 村松信一は6月には別の会派名で載る（237号 p.7）が、議決のあとの異動なので、議決時の所属はこの表のとおりにした
+    // 第260巡（2026-12-31・docs/data-sources.md §6-76）。会派の名簿は令和7年度の政務活動費の表（会派ごとの交付額は 年192,000円×人数 と合う）。asOf は議決日（印西と同じ型）。
+    // 村松信一は、3月会議の一般質問では矢巾未来の会（236号 p.13）、237号 p.7 では別の会派名。議決のあとの異動なので、議決時の所属はこの表のとおりにした
     id: "yahaba-chogikai-r8",
     title: "令和8年度 矢巾町議会の構成（会派別議席数・賛否）と当初予算の議決",
     publisher: "矢巾町議会",
@@ -93328,7 +93328,7 @@ export const SOURCES: SourceEntry[] = [
     parser: "council-transcribed",
     parserOptions: {
       body: "矢巾町議会",
-      asOf: "2025-04-01",
+      asOf: "2026-03-19",
       asOfText: "令和７年度政務活動費",
       teisu: 18,
       teisuText: "矢巾町議会の議員の定数は、18人とする。",
@@ -93365,9 +93365,6 @@ export const SOURCES: SourceEntry[] = [
     fiscalYear: "R8",
     scope: "紫波町議会（定数18・団体コード033219）",
     license: "本サイトに掲載されている情報は、明記されているものを除き、すべて紫波町が著作権を保有しています。紫波町の許可なく複製、転用することはできません。",
-    excerpts: [
-      {"url": "https://www.town.shiwa.iwate.jp/shiwatown/cms/chosei/1/2/R5～R9委員会等名簿1（R8.3.24).pdf", "pages": [1, 3], "originalSha256": "90ecb1bc867664973ab304b950fd3e2df189c10ff75a0f693965d4f892c95a2f", "reason": "PDF の文書情報に、議員でない作成者の氏名がある。残した p.1（委員会の名簿）と p.3（会派別の名簿）は議員の氏名だけ（2026-12-31 に画像と文字で確認）"},
-    ],
     parser: "council-transcribed",
     parserOptions: {
       body: "紫波町議会",
@@ -93379,17 +93376,17 @@ export const SOURCES: SourceEntry[] = [
       vacancies: 0,
       roster: {"url": "https://www.town.shiwa.iwate.jp/shiwatown/cms/chosei/1/2/R5～R9委員会等名簿1（R8.3.24).pdf", "title": "紫波町議会 委員会等名簿（令和8年3月24日現在）p.3 会派別"},
       factions: [
-        {"name": "チーム紫波", "label": "チーム紫波", "noDeclaredCount": true, "members": ["鈴木博", "佐藤光夫", "浅沼有朋", "北條聡", "阿部美佳子", "熊谷育子"]},
-        {"name": "新政会", "label": "新政会", "noDeclaredCount": true, "members": ["吉田和希", "阿部秀一", "佐々木純子", "細川久"]},
-        {"name": "しわ共生の会", "label": "しわ共生の会", "noDeclaredCount": true, "members": ["村上みさと", "髙橋敬子", "根水康博"]},
-        {"name": "日本共産党紫波町議団", "label": "日本共産党紫波町議団", "noDeclaredCount": true, "members": ["及川ひとみ", "細川恵一"]},
-        {"name": "無会派", "label": "無会派", "noDeclaredCount": true, "members": ["橋浦栄一", "藤原恵子", "武田平八"], "independent": true},
+        {"name": "チーム紫波", "label": "チーム紫波", "page": 3, "noDeclaredCount": true, "members": ["鈴木博", "佐藤光夫", "浅沼有朋", "北條聡", "阿部美佳子", "熊谷育子"]},
+        {"name": "新政会", "label": "新政会", "page": 3, "noDeclaredCount": true, "members": ["吉田和希", "阿部秀一", "佐々木純子", "細川久"]},
+        {"name": "しわ共生の会", "label": "しわ共生の会", "page": 3, "noDeclaredCount": true, "members": ["村上みさと", "髙橋敬子", "根水康博"]},
+        {"name": "日本共産党紫波町議団", "label": "日本共産党紫波町議団", "page": 3, "noDeclaredCount": true, "members": ["及川ひとみ", "細川恵一"]},
+        {"name": "無会派", "label": "無会派", "page": 3, "noDeclaredCount": true, "members": ["橋浦栄一", "藤原恵子", "武田平八"], "independent": true},
       ],
       resolution: {"url": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/177192212528129/", "title": "【本会議】【令和8年】3月会議（議案一覧）", "billNo": "議案第27号", "billName": "令和８年度紫波町一般会計予算", "sessionLabel": "【令和8年】3月会議", "decidedDate": "2026-03-27", "result": "原案可決", "table": "row"},
     },
   },
   {
-    // 第260巡（2026-12-31・docs/data-sources.md §6-76）。会派の記載は、議会の編の全件・名簿・だよりのどれにも見つからない。
+    // 第260巡（2026-12-31・docs/data-sources.md §6-76）。会派の記載は、例規集の議会の章の18件・名簿・だよりのどれにも見つからない。
     // 議員ごとの賛否は議会だより137号 p.10 に表があるが、議長の氏名を同じ号で示すには町民の写真のある p.21 が要るので載せていない。議決時の現員は14（欠員2）
     id: "shizukuishi-chogikai-r8",
     title: "令和8年度 雫石町議会の構成（会派の記載なし）と当初予算の議決",
