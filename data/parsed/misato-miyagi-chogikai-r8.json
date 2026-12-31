@@ -1,0 +1,45 @@
+{
+  "docType": "council-composition",
+  "sourceId": "misato-miyagi-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:54:03.460Z",
+  "fiscalYear": "R8",
+  "body": "美里町議会",
+  "seats": 13,
+  "asOf": "2026-03-18",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "美里町議会 議員名簿（令和8年2月5日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "美里町 議会だより No.87（令和8年5月1日発行）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "美里町議会基本条例",
+        "url": "https://www1.g-reiki.net/town.misato.miyagi/reiki_honbun/r272RG00000957.html"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第78号",
+    "billName": "令和８年度美里町一般会計予算",
+    "sessionLabel": "令和7年度美里町議会3月会議",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "giketuzikou260318.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "令和7年度美里町議会3月会議 議決事項一覧",
+  "resultTitle": "令和7年度美里町議会3月会議 議決事項一覧"
+}

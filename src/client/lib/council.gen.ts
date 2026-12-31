@@ -93239,5 +93239,325 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "minutesUrl": null,
       "newsletterUrl": null
     }
+  ],
+  "043613": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "亘理町議会",
+      "seats": 15,
+      "asOf": "2026-03-16",
+      "asOfLabel": "2026年3月16日",
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 15,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第２１号",
+        "billName": "令和８年度亘理町一般会計予算",
+        "sessionLabel": "令和8年3月第13回定例会",
+        "decidedDate": "2026-03-16",
+        "decidedDateLabel": "令和8年3月16日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 亘理町議会の構成（会派の記載なし・議員ごとの賛否）と当初予算の議決",
+      "membersKnown": true,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "亘理町議会議員名簿（令和8年7月15日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "亘理町 議会だより vol.171（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "亘理町議会基本条例",
+            "source": {
+              "title": "亘理町議会基本条例",
+              "localUrl": "/sources/watari-chogikai-r8/c219RG00000726.html",
+              "originUrl": "https://www.town.watari.miyagi.jp/reiki_int/reiki_honbun/c219RG00000726.html",
+              "archiveUrl": "https://www.town.watari.miyagi.jp/reiki_int/reiki_honbun/c219RG00000726.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年3月第13回定例会 議案等の審議結果",
+        "localUrl": "/sources/watari-chogikai-r8/content_20260403_170116.pdf",
+        "originUrl": "https://www.town.watari.miyagi.jp/common/img/content/content_20260403_170116.pdf",
+        "archiveUrl": "https://www.town.watari.miyagi.jp/common/img/content/content_20260403_170116.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "欠席",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 13,
+          "欠席": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 13,
+              "欠席": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "大槻和弘",
+                "stance": "賛成"
+              },
+              {
+                "name": "高野進",
+                "stance": "欠席"
+              },
+              {
+                "name": "結城喜和",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木高行",
+                "stance": "賛成"
+              },
+              {
+                "name": "増田勝郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "佐藤邦彦",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木秀一",
+                "stance": "賛成"
+              },
+              {
+                "name": "小野一雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木邦彦",
+                "stance": "賛成"
+              },
+              {
+                "name": "小野明子",
+                "stance": "賛成"
+              },
+              {
+                "name": "木村満",
+                "stance": "賛成"
+              },
+              {
+                "name": "佐藤正司",
+                "stance": "賛成"
+              },
+              {
+                "name": "清水谷結香",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木邦昭",
+                "stance": "賛成"
+              },
+              {
+                "name": "安藤美重子",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和8年3月第13回定例会 議案等の審議結果",
+          "localUrl": "/sources/watari-chogikai-r8/content_20260403_170116.pdf",
+          "originUrl": "https://www.town.watari.miyagi.jp/common/img/content/content_20260403_170116.pdf",
+          "archiveUrl": "https://www.town.watari.miyagi.jp/common/img/content/content_20260403_170116.pdf"
+        }
+      }
+    }
+  ],
+  "044458": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "加美町議会",
+      "seats": 15,
+      "teisu": 15,
+      "asOf": "2026-03-05",
+      "asOfLabel": "2026年3月5日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第２３号",
+        "billName": "令和８年度加美町一般会計予算",
+        "sessionLabel": "令和８年加美町議会 第１回定例会",
+        "decidedDate": "2026-03-05",
+        "decidedDateLabel": "令和8年3月5日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 加美町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "加美町議会 議員名簿（任期：令和7年4月～令和11年3月）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "かみまち議会だより 第93号（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "加美町議会基本条例",
+            "source": {
+              "title": "加美町議会基本条例",
+              "localUrl": "/sources/kami-miyagi-chogikai-r8/r004RG00000909.html",
+              "originUrl": "https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000909.html",
+              "archiveUrl": "https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000909.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会 議案等議決結果一覧表",
+        "localUrl": "/sources/kami-miyagi-chogikai-r8/r8-1t-hyouketu.pdf",
+        "originUrl": "https://www.town.kami.miyagi.jp/material/files/group/42/r8-1t-hyouketu.pdf",
+        "archiveUrl": "https://www.town.kami.miyagi.jp/material/files/group/42/r8-1t-hyouketu.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "045055": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "美里町議会",
+      "seats": 13,
+      "teisu": 13,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第78号",
+        "billName": "令和８年度美里町一般会計予算",
+        "sessionLabel": "令和7年度美里町議会3月会議",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 美里町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "美里町議会 議員名簿（令和8年2月5日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "美里町 議会だより No.87（令和8年5月1日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "美里町議会基本条例",
+            "source": {
+              "title": "美里町議会基本条例",
+              "localUrl": "/sources/misato-miyagi-chogikai-r8/r272RG00000957.html",
+              "originUrl": "https://www1.g-reiki.net/town.misato.miyagi/reiki_honbun/r272RG00000957.html",
+              "archiveUrl": "https://www1.g-reiki.net/town.misato.miyagi/reiki_honbun/r272RG00000957.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和7年度美里町議会3月会議 議決事項一覧",
+        "localUrl": "/sources/misato-miyagi-chogikai-r8/giketuzikou260318.pdf",
+        "originUrl": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+        "archiveUrl": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
+  "045811": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "女川町議会",
+      "seats": 11,
+      "teisu": 11,
+      "asOf": "2026-03-12",
+      "asOfLabel": "2026年3月12日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第38号",
+        "billName": "令和8年度女川町一般会計予算",
+        "sessionLabel": "令和8年第2回",
+        "decidedDate": "2026-03-12",
+        "decidedDateLabel": "令和8年3月12日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 女川町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "女川町議会議員・常任委員会等名簿（令和7年11月17日現在）",
+            "source": null
+          },
+          {
+            "kind": "議会だより",
+            "title": "議会だより おながわ No.184（令和8年4月15日発行）",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "女川町議会基本条例",
+            "source": {
+              "title": "女川町議会基本条例",
+              "localUrl": "/sources/onagawa-chogikai-r8/H422901010031_j.html",
+              "originUrl": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H422901010031/H422901010031_j.html",
+              "archiveUrl": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H422901010031/H422901010031_j.html"
+            }
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第2回臨時会審議結果",
+        "localUrl": "/sources/onagawa-chogikai-r8/r0802.html",
+        "originUrl": "https://gikai-town-onagawa.jp/shingi/r0802.html",
+        "archiveUrl": "https://gikai-town-onagawa.jp/shingi/r0802.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
   ]
 };
