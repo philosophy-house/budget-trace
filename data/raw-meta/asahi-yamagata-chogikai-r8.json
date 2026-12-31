@@ -1,0 +1,42 @@
+{
+  "sourceId": "asahi-yamagata-chogikai-r8",
+  "files": [
+    {
+      "filename": "10606.html",
+      "sha256": "31454a57d441842348d4db5ea91b5bf41714932a5c24038776c6ca282126774e",
+      "bytes": 63434,
+      "fetchedAt": "2026-12-31T11:30:35.032Z",
+      "fetchedFrom": "https://www.town.asahi.yamagata.jp/portal/administration/asahimachigikai/shingikekka/reiwa7nendo/10606.html"
+    },
+    {
+      "filename": "R6_gikaigaiyou.p7.pdf",
+      "sha256": "bd24423c94dfcb67ea78d3ea5ba415131ec92f3d47663e77de6c640f4e823922",
+      "bytes": 260782,
+      "fetchedAt": "2026-12-31T11:30:36.719Z",
+      "fetchedFrom": "https://www.town.asahi.yamagata.jp/material/files/group/12/R6_gikaigaiyou.pdf",
+      "excerpt": {
+        "pages": [
+          7
+        ],
+        "originalPages": 9,
+        "originalSha256": "9ce22644f5a5beb73bd8cd9a9267d06d435fa376eeaed91b0c281771bd4f8107",
+        "originalBytes": 785329,
+        "reason": "定数のページだけを使う。残した1ページに氏名は無い（2026-12-31 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "bunya_0020000.html",
+      "sha256": "ecfe91216aeeedfcc91e9ee9826531892a1c6d7bcfdcb57cb7b9e04cfa4aa4dc",
+      "bytes": 11720,
+      "fetchedAt": "2026-12-31T11:30:37.084Z",
+      "fetchedFrom": "https://www.town.asahi.yamagata.jp/section/d1w_reiki/bunya_0020000.html"
+    },
+    {
+      "filename": "H425901010022_j.html",
+      "sha256": "e314e772cd453ef7799a9e5b75d92572f5205de9d8a42800245151895f643544",
+      "bytes": 30065,
+      "fetchedAt": "2026-12-31T11:30:37.525Z",
+      "fetchedFrom": "https://www.town.asahi.yamagata.jp/section/d1w_reiki/H425901010022/H425901010022_j.html"
+    }
+  ]
+}
