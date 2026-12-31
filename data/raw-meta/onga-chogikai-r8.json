@@ -1,0 +1,33 @@
+{
+  "sourceId": "onga-chogikai-r8",
+  "files": [
+    {
+      "filename": "11669.pdf",
+      "sha256": "a5d605d57de1c26c40029243949f141511f20c320c651ca1b3e623ec53bfaaa2",
+      "bytes": 160662,
+      "fetchedAt": "2026-12-31T02:54:51.805Z",
+      "fetchedFrom": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf"
+    },
+    {
+      "filename": "7898.pdf",
+      "sha256": "4d03e8c6608c4833b2d510f82c6d9e94d07e7484e96fccb80210826240a56653",
+      "bytes": 239044,
+      "fetchedAt": "2026-12-31T02:54:57.344Z",
+      "fetchedFrom": "https://www.town.onga.lg.jp/uploaded/attachment/7898.pdf"
+    },
+    {
+      "filename": "1576.html",
+      "sha256": "cc4448e610f982bd68219414d7327674c3b28a71dd43894ff409360dcdd18032",
+      "bytes": 23930,
+      "fetchedAt": "2026-12-31T02:54:58.876Z",
+      "fetchedFrom": "https://www.town.onga.lg.jp/site/gikai/1576.html"
+    },
+    {
+      "filename": "1563.html",
+      "sha256": "d308ebac01db786d846c62c03c863d9a049e6a8235267db9e4a04c9a6c32678b",
+      "bytes": 26410,
+      "fetchedAt": "2026-12-31T02:55:00.075Z",
+      "fetchedFrom": "https://www.town.onga.lg.jp/site/gikai/1563.html"
+    }
+  ]
+}

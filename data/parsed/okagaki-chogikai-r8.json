@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "okagaki-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T03:42:40.974Z",
+  "fiscalYear": "R8",
+  "body": "岡垣町議会",
+  "seats": 13,
+  "asOf": "2026-03-23",
+  "teisu": 13,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "岡垣町議会議員名簿（令和8年4月1日現在）"
+      },
+      {
+        "kind": "議会だより",
+        "title": "議会だよりおかがき No.152（令和8年4月25日発行）"
+      },
+      {
+        "kind": "例規集",
+        "title": "岡垣町例規集 第2編の目次（令和8年10月23日現在。例規集の画面で「第２編 議会・選挙・監査」を選ぶと出る）",
+        "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第27号",
+    "billName": "令和８年度 岡垣町一般会計予算",
+    "sessionLabel": "令和8年 第1回岡垣町議会定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "可決",
+    "locator": {
+      "file": "R8.3gikaikekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "令和8年 第1回岡垣町議会定例会会議結果表",
+  "resultTitle": "令和8年 第1回岡垣町議会定例会会議結果表"
+}

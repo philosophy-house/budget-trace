@@ -1,0 +1,40 @@
+{
+  "sourceId": "sasaguri-chogikai-r8",
+  "files": [
+    {
+      "filename": "2026_3ke.pdf",
+      "sha256": "a00fe99726017a43ca77a9bace5816933a4afe6a578acded7a5fc969d3b83bf6",
+      "bytes": 108726,
+      "fetchedAt": "2026-12-31T02:54:51.222Z",
+      "fetchedFrom": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3ke.pdf"
+    },
+    {
+      "filename": "2026_3_vote.pdf",
+      "sha256": "4952b3e173797fffe62e30354c2b2df4aafa40bef466137c0738e93a67eb24ff",
+      "bytes": 491253,
+      "fetchedAt": "2026-12-31T02:54:56.255Z",
+      "fetchedFrom": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3_vote.pdf"
+    },
+    {
+      "filename": "r_taikei_02.html",
+      "sha256": "9dc328b1fb2b65a84163070486ca6b373a742d3310acb031feedf9df5fe2e79e",
+      "bytes": 18126,
+      "fetchedAt": "2026-12-31T02:54:58.015Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.sasaguri/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "q028RG00000373.html",
+      "sha256": "e9a516240fc9b45091749ae7336c44f70a177dd07248f4ad077131ec2801642d",
+      "bytes": 8553,
+      "fetchedAt": "2026-12-31T02:54:58.998Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.sasaguri/reiki_honbun/q028RG00000373.html"
+    },
+    {
+      "filename": "4753.html",
+      "sha256": "4ffbe062688214e1e82d53f166648db70733d6ebc59aa64faa9f9812b621e029",
+      "bytes": 56116,
+      "fetchedAt": "2026-12-31T02:54:59.950Z",
+      "fetchedFrom": "https://www.town.sasaguri.fukuoka.jp/chosei/gikai/4753.html"
+    }
+  ]
+}

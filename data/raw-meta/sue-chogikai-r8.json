@@ -1,0 +1,33 @@
+{
+  "sourceId": "sue-chogikai-r8",
+  "files": [
+    {
+      "filename": "saisyu.pdf",
+      "sha256": "b880e33ae436b75bdbe480b4f437b940000151084ab5e13b254afbf120e04e1b",
+      "bytes": 539885,
+      "fetchedAt": "2026-12-31T02:55:01.210Z",
+      "fetchedFrom": "https://www.town.sue.fukuoka.jp/material/files/group/46/saisyu.pdf"
+    },
+    {
+      "filename": "10103.pdf",
+      "sha256": "32f6859a6c0d4099251dc721660b8a9e4c7032d2dbe1dc753e1801874c3d9956",
+      "bytes": 445618,
+      "fetchedAt": "2026-12-31T02:55:08.155Z",
+      "fetchedFrom": "https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf"
+    },
+    {
+      "filename": "9022.html",
+      "sha256": "de41845cdaa0ed1fa377eed3e8ac2b5ce1e6a94fd93e89b2fffa00fadc4d4e83",
+      "bytes": 47690,
+      "fetchedAt": "2026-12-31T02:55:08.983Z",
+      "fetchedFrom": "https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html"
+    },
+    {
+      "filename": "q030RG00000011.html",
+      "sha256": "874ede0e18bfc8543a255f2901d446ceba83ed645977b038b86c731af6bdf49f",
+      "bytes": 11667,
+      "fetchedAt": "2026-12-31T02:55:10.071Z",
+      "fetchedFrom": "https://www1.g-reiki.net/sue/reiki_honbun/q030RG00000011.html"
+    }
+  ]
+}
