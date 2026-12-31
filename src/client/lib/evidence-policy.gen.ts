@@ -70998,5 +70998,113 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.saitama-miyoshi.lg.jp/",
     "license": "「三芳町ホームページ」のコンテンツの著作権は、三芳町または情報提供者に帰属しています。「三芳町ホームページ」の記事や写真等のコンテンツまたはデータ等については、著作権法上認められた私的利用の範囲を除き、無断転載、無断コピー等をすることはできません。",
     "target": "page"
+  },
+  "/sources/oguchi-chogikai-r8/2738.htm": {
+    "mode": "origin",
+    "href": "https://www.town.oguchi.lg.jp/",
+    "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/oguchi-chogikai-r8/2739.htm": {
+    "mode": "origin",
+    "href": "https://www.town.oguchi.lg.jp/",
+    "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/oguchi-chogikai-r8/i542RG00000011.html": {
+    "mode": "origin",
+    "href": "https://www.town.oguchi.lg.jp/",
+    "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/shibayama-chogikai-r8/gikaidayori152.p4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/0000006459.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shibayama-chogikai-r8/gikaidayori151.p2,8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/0000006459.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/shibayama-chogikai-r8/0000002564.html": {
+    "mode": "origin",
+    "href": "https://www.town.shibayama.lg.jp/0000006459.html",
+    "license": "このホームページ上に掲載されている情報（テキスト、画像、その他のデータ）は、原則として芝山町に帰属します。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kozaki-chogikai-r8/26.3giziroku3.p1,37.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf",
+    "license": "神崎町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、神崎町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kozaki-chogikai-r8/g042RG00000006.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/kozaki/reiki_honbun/g042RG00000006.html",
+    "license": "神崎町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、神崎町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/kozaki-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/kozaki/reiki_taikei/r_taikei_02.html",
+    "license": "神崎町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、神崎町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/nasu-town-chogikai-r8/6a336f4041711.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、那須町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/nasu-town-chogikai-r8/e146RG00000019.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000019.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、那須町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/nasu-town-chogikai-r8/e146RG00000020.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000020.html",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、那須町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/tohnosho-chogikai-r8/meibo0712.pdf": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260508/20260508091930id_/https://www.town.tohnosho.chiba.jp/material/files/group/9/meibo0712.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tohnosho-chogikai-r8/kaigi0803-2.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tohnosho.chiba.jp/material/files/group/9/kaigi0803-2.pdf",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/tohnosho-chogikai-r8/g049RG00000018.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/tohnosho/reiki_honbun/g049RG00000018.html",
+    "license": "東庄町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、東庄町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/kujukuri-chogikai-r8/R8.3Tkekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf",
+    "license": "本サイトに掲載されている情報については、原則として九十九里町が著作権を有しています。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/kujukuri-chogikai-r8/0000000017.html": {
+    "mode": "origin",
+    "href": "https://www.town.kujukuri.chiba.jp/0000000017.html",
+    "license": "本サイトに掲載されている情報については、原則として九十九里町が著作権を有しています。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/kujukuri-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/kujukuri/reiki_taikei/r_taikei_02.html",
+    "license": "本サイトに掲載されている情報については、原則として九十九里町が著作権を有しています。私的使用や引用など著作権法上認められた場合を除き、無断で複製・転写などをすることはできません。",
+    "target": "page"
   }
 };
