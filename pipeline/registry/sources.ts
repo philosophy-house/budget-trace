@@ -93330,7 +93330,7 @@ export const SOURCES: SourceEntry[] = [
       teisu: 12,
       teisuText: "桑折町議会議員の定数は、12名とする。",
       teisuUrl: "https://en3-jg.d1-law.com/koori/d1w_reiki/H413901010024/H413901010024_j.html",
-      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "桑折町議会の構成（議員紹介）", "outsideRaw": "議員の住所の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回"}, {"kind": "議会だより", "title": "桑折町議会だより VOL.144 春号（令和8年5月8日発行）", "outsideRaw": "陳情を出した団体の代表者の氏名などがあるので raw に入れない。2026-12-31 に全ページの文字を検索して「会派」0回"}, {"kind": "議会基本条例", "title": "桑折町議会基本条例", "url": "https://en3-jg.d1-law.com/koori/d1w_reiki/H423901010019/H423901010019_j.html"}]},
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "桑折町議会議員（議員紹介）", "outsideRaw": "議員の住所の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回"}, {"kind": "議会だより", "title": "桑折町議会だより VOL.144 春号（令和8年5月8日発行）", "outsideRaw": "陳情を出した団体の代表者の氏名などがあるので raw に入れない。2026-12-31 に全ページの文字を検索して「会派」0回"}, {"kind": "議会基本条例", "title": "桑折町議会基本条例", "url": "https://en3-jg.d1-law.com/koori/d1w_reiki/H423901010019/H423901010019_j.html"}]},
       votes: {"url": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf", "title": "令和8年第2回（3月）定例会 賛否が分かれた議案の審議結果表", "basis": "member", "legend": {"○": "賛成", "●": "反対", "欠": "欠席"}, "legendText": "○：賛成 ●：反対 欠：欠席", "anchor": "令和8年度桑折町一般会計予算", "headerUrl": "https://www.town.koori.fukushima.dbsr.jp/index.php/100000?Template=document&Id=916", "maxGap": 60, "symbols": "●●○○○○○○●○○", "columns": [{"label": "川村滋道"}, {"label": "齋藤松夫"}, {"label": "半沢正保"}, {"label": "羽根田ひとみ"}, {"label": "石幡政子"}, {"label": "岡本貴士"}, {"label": "鈴木隆志"}, {"label": "佐藤武朗"}, {"label": "斉藤謙"}, {"label": "半澤高"}, {"label": "川名靜子"}], "blank": [{"label": "原賢志", "stance": "議長", "evidence": "議長 原 賢志", "evidenceUrl": "https://www.town.koori.fukushima.jp/uploaded/attachment/5895.pdf"}]},
       resolution: {"url": "https://www.town.koori.fukushima.jp/site/gikai/5431.html", "title": "令和8年第2回（3月）定例会審議結果", "billNo": "議案第18号", "billName": "令和8年度桑折町一般会計予算", "sessionLabel": "令和8年第2回（3月）定例会", "decidedDate": "2026-03-17", "result": "原案可決", "table": "row"},
     },
@@ -93393,7 +93393,7 @@ export const SOURCES: SourceEntry[] = [
     },
   },
   {
-    // 只見町議会（福島県・団体コード 073679）。会派の記載が見つからない議会（not-found）。採決は起立で、議員ごとの賛否は無い
+    // 只見町議会（福島県・団体コード 073679）。会派の記載が見つからない議会（not-found）。採決は起立（多数）。だより No.183 p.6 に予算特別委員会の審議結果として「賛成９ 反対１ 欠席１」と、反対・欠席の議員の氏名がある。賛成の議員は名指しされていないので、議員ごとの賛否は載せていない
     // 定数12: いまの条例は10人だが、次の一般選挙から適用（令和8年3月議決）。議決の時点の定数の原文は、だより No.183 p.8
     // 議決日: 5日目の会議録には日付の見出しが無い。1日目「３月会議は３月１２日までの予定」と、5日目の町長あいさつ「去る３日から本日１２日まで」で確かめた
     id: "tadami-chogikai-r8",
@@ -93427,7 +93427,7 @@ export const SOURCES: SourceEntry[] = [
   },
   {
     // 南会津町議会（福島県・団体コード 073687）。会派の記載が見つからない議会（not-found）。議員ごとの賛否は無い
-    // 定数16: いまの条例は13人だが、次の一般選挙から適用（令和8年6月議決）。議決の時点の定数の原文は、だより第81号 p.2。議決の日の出席は15人。名簿（4月19日現在）は補欠選挙の後
+    // 定数16: いまの条例は13人だが、次の一般選挙から適用（令和8年6月議決）。議決の時点の定数の原文は、だより第81号 p.2。議決の日は出席15人・欠席1人。名簿（4月19日現在）は、議席14番の議員が替わった後
     // 議決: 会議録 p.277「一般会計予算の全ての質疑を終わります。…原案のとおり可決されました。」。議案番号と議決日は p.214 の議事日程で、採決とはページが分かれる
     id: "minamiaizu-chogikai-r8",
     title: "令和8年度 南会津町議会の構成（会派の記載なし）と当初予算の議決",
