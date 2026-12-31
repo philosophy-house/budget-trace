@@ -71142,5 +71142,95 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www1.g-reiki.net/kawabe/reiki_honbun/i363RG00000303.html",
     "license": "Copyright © KAWABE TOWN All Rights Reserved.",
     "target": "page"
+  },
+  "/sources/godo-chogikai-r8/r8_1.p85,91.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.godo.gifu.jp/contents/gikai/pdf/kaigiroku/r8_1.pdf",
+    "license": "Copyright © GODO TOWN All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/godo-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/godo/reiki_taikei/r_taikei_02.html",
+    "license": "Copyright © GODO TOWN All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/godo-chogikai-r8/i327RG00000405.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/godo/reiki_honbun/i327RG00000405.html",
+    "license": "Copyright © GODO TOWN All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/wanouchi-chogikai-r8/080304.p113,122.pdf": {
+    "mode": "origin",
+    "href": "https://town.wanouchi.gifu.jp/wp-content/uploads/080304.pdf",
+    "license": "© 2020 WANOUCHI TOWN. ALL RIGHTS RESERVED.",
+    "target": "file"
+  },
+  "/sources/wanouchi-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/wanouchi/reiki_taikei/r_taikei_02.html",
+    "license": "© 2020 WANOUCHI TOWN. ALL RIGHTS RESERVED.",
+    "target": "page"
+  },
+  "/sources/wanouchi-chogikai-r8/i328RG00000426.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/wanouchi/reiki_honbun/i328RG00000426.html",
+    "license": "© 2020 WANOUCHI TOWN. ALL RIGHTS RESERVED.",
+    "target": "page"
+  },
+  "/sources/anpachi-chogikai-r8/202603_.p1,67,96.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2557/202603_.pdf",
+    "license": "Copyright (C) Anpachi Town. All rights reserved.",
+    "target": "file"
+  },
+  "/sources/anpachi-chogikai-r8/i329RG00000478.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/anpachi/reiki_honbun/i329RG00000478.html",
+    "license": "Copyright (C) Anpachi Town. All rights reserved.",
+    "target": "page"
+  },
+  "/sources/anpachi-chogikai-r8/i329RG00000329.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/anpachi/reiki_honbun/i329RG00000329.html",
+    "license": "Copyright (C) Anpachi Town. All rights reserved.",
+    "target": "page"
+  },
+  "/sources/tomika-chogikai-r8/_____2026.5___No.201_.p4,9.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tomika.gifu.jp/fs/3/4/2/2/9/8/_/_____2026.5___No.201_.pdf",
+    "license": "Copyright © TOMIKA TOWN All rights Reserved.",
+    "target": "file"
+  },
+  "/sources/tomika-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/tomika/reiki_taikei/r_taikei_02.html",
+    "license": "Copyright © TOMIKA TOWN All rights Reserved.",
+    "target": "page"
+  },
+  "/sources/tomika-chogikai-r8/i362RG00000363.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/tomika/reiki_honbun/i362RG00000363.html",
+    "license": "Copyright © TOMIKA TOWN All rights Reserved.",
+    "target": "page"
+  },
+  "/sources/yaotsu-chogikai-r8/kaigirokuR080319.p1,9.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yaotsu.lg.jp/secure/12741/kaigirokuR080319.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は八百津町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/yaotsu-chogikai-r8/web_YaotsuGikai202.p7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.yaotsu.lg.jp/secure/12816/web_YaotsuGikai202.pdf",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は八百津町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/yaotsu-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www1.g-reiki.net/yaotsu/reiki_taikei/r_taikei_02.html",
+    "license": "当サイトに掲載されている文字、写真、イラスト、画像などの個々の情報に関する著作権は八百津町に帰属します。「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。",
+    "target": "page"
   }
 };
