@@ -54,6 +54,46 @@ error 0 / warning 0 で収録（data-sources.md §13）。budget 階層 99 → *
   パーサの穴**なので、直すなら既存全ソースの再 parse とセットで別 PR。
 - **川口は R8 しか無い**（R3〜R7 は非テキスト PDF・unrecordable）。
 
+### 議会の構成を町村へ広げる作業の区切り（2026-12-31・第246〜269巡・data-sources.md §6-59〜§6-86）
+
+町村の議会を第6〜8波で調べ、**議会の構成は723団体**になった（2026-12-31 の `public/coverage.json`）。ユーザーの指示でここで区切り、次の波は始めていない。
+
+**まだ議会を調べていない団体（R8 の当初予算は収録済み・162団体）**
+- 北海道（51）: 室蘭市・新篠津村・知内町・木古内町・七飯町・八雲町・厚沢部町・今金町・黒松内町・留寿都村・喜茂別町・倶知安町・余市町・赤井川村・南幌町・栗山町・月形町・新十津川町・鷹栖町・比布町・美瑛町・剣淵町・美深町・音威子府村・増毛町・羽幌町・天塩町・浜頓別町・幌延町・美幌町・津別町・斜里町・訓子府町・置戸町・遠軽町・豊浦町・厚真町・平取町・新冠町・新ひだか町・鹿追町・芽室町・更別村・大樹町・幕別町・本別町・浦幌町・浜中町・標茶町・弟子屈町・中標津町
+- 東京都（5）: 大島町・利島村・神津島村・八丈町・小笠原村
+- 新潟県（7）: 聖籠町・弥彦村・田上町・出雲崎町・津南町・刈羽村・粟島浦村
+- 福井県（1）: おおい町
+- 長野県（4）: 白馬村・坂城町・小布施町・信濃町
+- 愛知県（1）: 岩倉市
+- 京都府（7）: 大山崎町・井手町・宇治田原町・南山城村・京丹波町・伊根町・与謝野町
+- 奈良県（13）: 山添村・平群町・安堵町・三宅町・田原本町・御杖村・高取町・王寺町・広陵町・河合町・吉野町・下市町・黒滝村
+- 和歌山県（13）: 紀美野町・かつらぎ町・九度山町・高野町・有田川町・由良町・印南町・みなべ町・日高川町・白浜町・上富田町・那智勝浦町・串本町
+- 鳥取県（1）: 日吉津村
+- 岡山県（7）: 和気町・早島町・奈義町・西粟倉村・久米南町・美咲町・吉備中央町
+- 広島県（4）: 海田町・安芸太田町・大崎上島町・神石高原町
+- 山口県（3）: 周防大島町・平生町・阿武町
+- 高知県（4）: 田野町・芸西村・中土佐町・黒潮町
+- 福岡県（10）: 桂川町・筑前町・大刀洗町・大木町・広川町・香春町・添田町・福智町・苅田町・築上町
+- 佐賀県（1）: 江北町
+- 大分県（1）: 宇佐市
+- 宮崎県（2）: 国富町・綾町
+- 鹿児島県（12）: 錦江町・南大隅町・肝付町・中種子町・屋久島町・宇検村・喜界町・天城町・伊仙町・和泊町・知名町・与論町
+- 沖縄県（15）: 大宜味村・今帰仁村・恩納村・金武町・北谷町・北中城村・中城村・西原町・与那原町・渡嘉敷村・粟国村・久米島町・八重瀬町・多良間村・与那国町
+
+**魚拓の残り（archive.org の索引〔CDX〕が 2026-12-31 の夜に応答せず、登録を止めた）**
+- 索引が応答するようになったら、次の2つをまとめて渡す（`pipeline:archive <id...> --submit-only` のあと `--resolve-only`）。抜粋にした PDF は自動で除かれる
+- 第8波と九十九里（66件。1件も依頼していない）: aizubange-chogikai-r8 anpachi-chogikai-r8 asahi-nagano-songikai-r8 asahi-yamagata-chogikai-r8 chikuhoku-songikai-r8 chosei-songikai-r8 futaba-chogikai-r8 ginan-chogikai-r8 godo-chogikai-r8 hanawa-chogikai-r8 hinode-tokyo-chogikai-r8 hinohara-songikai-r8 ibigawa-chogikai-r8 iijima-chogikai-r8 ishikawa-fukushima-chogikai-r8 kawabe-gifu-chogikai-r8 kawamata-chogikai-r8 kiso-nagano-chogikai-r8 kitashiobara-songikai-r8 koori-chogikai-r8 kosa-chogikai-r8 kozaki-chogikai-r8 kujukuri-chogikai-r8 kumamura-songikai-r8 kyonan-chogikai-r8 mashiki-chogikai-r8 matsukawa-nagano-chogikai-r8 miharu-chogikai-r8 mikawa-chogikai-r8 minamiaizu-chogikai-r8 minamiaso-songikai-r8 minamiminowa-songikai-r8 minamioguni-chogikai-r8 minowa-chogikai-r8 mitake-gifu-chogikai-r8 miyada-songikai-r8 mutsuzawa-chogikai-r8 nagawa-chogikai-r8 nagomi-chogikai-r8 namie-chogikai-r8 nasu-town-chogikai-r8 nishihara-kumamoto-songikai-r8 nishiki-kumamoto-chogikai-r8 oe-chogikai-r8 reihoku-chogikai-r8 samegawa-songikai-r8 shibayama-chogikai-r8 shimogo-chogikai-r8 shiwa-chogikai-r8 shizukuishi-chogikai-r8 sumita-chogikai-r8 tadami-chogikai-r8 takahata-chogikai-r8 takamori-kumamoto-chogikai-r8 tarui-chogikai-r8 tatsunomachi-chogikai-r8 tohnosho-chogikai-r8 tokyo-mizuho-chogikai-r8 tomika-chogikai-r8 tsunagi-chogikai-r8 wanouchi-chogikai-r8 yahaba-chogikai-r8 yamato-kumamoto-chogikai-r8 yaotsu-chogikai-r8 yoro-chogikai-r8 yuza-chogikai-r8
+- 大口（未依頼）: oguchi-chogikai-r8
+- 捕捉は済んだが索引で確かめられていないもの（45ジョブ。控えは本体の `data/.archive-jobs.json`。26時間で控えから外れるので、その後は id を渡し直す）: ami-chogikai-r8 chihayaakasaka-songikai-r8 fuso-chogikai-r8 harima-chogikai-r8 hatoyama-chogikai-r8 higashichichibu-songikai-r8 inagawa-chogikai-r8 kamigori-chogikai-r8 kamikawa-hyogo-chogikai-r8 kawachi-ibaraki-chogikai-r8 minamisanriku-chogikai-r8 minano-chogikai-r8 misato-saitama-chogikai-r8 miyoshimachi-chogikai-r8 motegi-chogikai-r8 naganohara-chogikai-r8 okagaki-chogikai-r8 onagawa-chogikai-r8 onga-chogikai-r8 sasaguri-chogikai-r8 shichigahama-chogikai-r8 shingu-fukuoka-chogikai-r8 shodoshima-chogikai-r8 sue-chogikai-r8 taishi-osaka-chogikai-r8 taka-chogikai-r8 watari-chogikai-r8
+- 前に失敗して取り直していないもの: miho-songikai-r8 hoki-chogikai-r8 kiyama-chogikai-r8 itako-shigikai-r8 hino-tottori-chogikai-r8
+
+**判断待ち（どれも載せていない。勧めは「載せないまま」）**
+- 必要なページに個人の情報がある: 南小国の賛否（同意人事の2人の氏名と地区名・§6-85）、神崎の賛否（写真に写り込んだ人・§6-80）、那須の賛否（陳情者の氏名・§6-80）、朝日〔山形〕・睦沢の賛否（人権擁護委員の候補者・§6-77・§6-81）
+- 会派の扱い: 飯豊（名簿の全員が「会派：無所属」・§6-77）、下諏訪・御代田（§6-82）、長柄（§6-81）、条例などは会派を認めるが会派が見つからない議会（一戸・小野〔福島〕・酒々井など）、鞍手（§6-68）
+- パーサの変更が要る: 金山〔山形〕・最上・大江の賛否（§6-77）、野田（件名と採決がページをまたぐ・§6-76）、雫石の賛否（§6-76）
+
+会議録検索が 2027-01-04 の朝まで止まっていた団体（金ケ崎・佐久穂・軽井沢・矢祭など）は、再開後に調べ直せる。大子の議決日（§6-70）と瑞穂の議決日（§6-81）も、そのとき会議録で確かめる。
+
 ### R8 の当初予算が欠けていた20団体 — 6団体に R8（2026-11-12・第106巡・data-sources.md §13-118）
 
 議会の構成（R8 当初予算の議決時点）を載せられない原因だった「budget 階層にあるのに R8 が無い」20団体を見直した。

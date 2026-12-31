@@ -2053,7 +2053,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "長野原町議会 議員名簿（令和8年5月8日現在）",
               "localUrl": "/sources/naganohara-chogikai-r8/naganohara_meibo_320.html",
               "originUrl": "https://www.town.naganohara.gunma.jp/administration/?content=320",
-              "archiveUrl": "https://www.town.naganohara.gunma.jp/administration/?content=320"
+              "archiveUrl": "https://web.archive.org/web/20261231025631/https://www.town.naganohara.gunma.jp/administration/?content=320"
             }
           },
           {
@@ -2084,7 +2084,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第1回定例会 会議録（3月11日 第2号）",
         "localUrl": "/sources/naganohara-chogikai-r8/content_20260626_142525.pdf",
         "originUrl": "https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf",
-        "archiveUrl": "https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231021852/https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -9039,7 +9039,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "鳩山町議会基本条例",
               "localUrl": "/sources/hatoyama-chogikai-r8/H504901010007_j.html",
               "originUrl": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html",
-              "archiveUrl": "https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html"
+              "archiveUrl": "https://web.archive.org/web/20250703095132/https://en3-jg.d1-law.com/hatoyama/d1w_reiki/H504901010007/H504901010007_j.html"
             }
           }
         ]
@@ -9049,7 +9049,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "鳩山町議会 令和8年 審議結果一覧表",
         "localUrl": "/sources/hatoyama-chogikai-r8/1796803286_doc_63_0.pdf",
         "originUrl": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf",
-        "archiveUrl": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231053730/https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null,
@@ -9161,7 +9161,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "横瀬町議会 議員名簿（任期 令和5年4月30日～令和9年4月29日）",
               "localUrl": "/sources/yokoze-chogikai-r8/63100",
               "originUrl": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100",
-              "archiveUrl": "https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100"
+              "archiveUrl": "https://web.archive.org/web/20260831205817/https://www.town.yokoze.saitama.jp/yokoze/about-yokoze/63100"
             }
           },
           {
@@ -9308,7 +9308,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "皆野町議会議員名簿（令和6年3月1日現在）",
         "localUrl": "/sources/minano-chogikai-r8/573",
         "originUrl": "https://www.town.minano.saitama.jp/section/gikai/573/",
-        "archiveUrl": "https://www.town.minano.saitama.jp/section/gikai/573/"
+        "archiveUrl": "https://web.archive.org/web/20260808155123/https://www.town.minano.saitama.jp/section/gikai/573/"
       },
       "result": {
         "title": "令和８年皆野町議会第１回定例会議案等結果一覧",
@@ -9458,7 +9458,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "東秩父村例規集 第2類 議会、選挙の目次（令和8年9月16日現在）",
               "localUrl": "/sources/higashichichibu-songikai-r8/r_taikei_02.html",
               "originUrl": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html",
-              "archiveUrl": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html"
+              "archiveUrl": "https://web.archive.org/web/20260306084719/https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html"
             }
           },
           {
@@ -9535,7 +9535,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "title": "村議会だより 東ちちぶ 第33号（広報 東ちちぶ 令和8年6月号）審議した議案と議員の賛否",
           "localUrl": "/sources/higashichichibu-songikai-r8/6270.pdf",
           "originUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf",
-          "archiveUrl": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf"
+          "archiveUrl": "https://web.archive.org/web/20261231041703/https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf"
         }
       }
     }
@@ -9576,7 +9576,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "美里町議会 議員名簿（令和5年5月1日現在）",
               "localUrl": "/sources/misato-saitama-chogikai-r8/0000000407.html",
               "originUrl": "https://www.town.saitama-misato.lg.jp/0000000407.html",
-              "archiveUrl": "https://www.town.saitama-misato.lg.jp/0000000407.html"
+              "archiveUrl": "https://web.archive.org/web/20260610024609/https://www.town.saitama-misato.lg.jp/0000000407.html"
             }
           },
           {
@@ -9591,7 +9591,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "美里町例規集 第2編 議会の目次",
               "localUrl": "/sources/misato-saitama-chogikai-r8/bunya_0020000.html",
               "originUrl": "https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html",
-              "archiveUrl": "https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html"
+              "archiveUrl": "https://web.archive.org/web/20261231041518/https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html"
             }
           },
           {
@@ -9601,7 +9601,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "美里町議会政務活動費の交付に関する条例",
               "localUrl": "/sources/misato-saitama-chogikai-r8/H425901010001_j.html",
               "originUrl": "https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html",
-              "archiveUrl": "https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html"
+              "archiveUrl": "https://web.archive.org/web/20261231041726/https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html"
             }
           }
         ]
@@ -9683,7 +9683,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "title": "みさと議会だより No.153 3月定例会等の審議結果と議員の賛否内訳",
           "localUrl": "/sources/misato-saitama-chogikai-r8/No153_P08-09.pdf",
           "originUrl": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf",
-          "archiveUrl": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf"
+          "archiveUrl": "https://web.archive.org/web/20261231041453/https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf"
         }
       }
     }
@@ -27156,7 +27156,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "開成町議会 議員の紹介（2026年12月31日に確認）",
               "localUrl": "/sources/kaisei-chogikai-r8/kaisei_giin_shokai.html",
               "originUrl": "https://kaiseigikai.kanagawa.jp/representative/",
-              "archiveUrl": "https://kaiseigikai.kanagawa.jp/representative/"
+              "archiveUrl": "https://web.archive.org/web/20260618043059/https://kaiseigikai.kanagawa.jp/representative/"
             }
           },
           {
@@ -27171,7 +27171,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "開成町議会基本条例（平成22年4月1日施行）",
               "localUrl": "/sources/kaisei-chogikai-r8/402-1-20220825194443_b6307529b77a23.pdf",
               "originUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf",
-              "archiveUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf"
+              "archiveUrl": "https://web.archive.org/web/20240719205038/https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf"
             }
           }
         ]
@@ -27181,7 +27181,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年開成町議会3月定例会議 会議録（第5号・3月12日）",
         "localUrl": "/sources/kaisei-chogikai-r8/441176-1-20260513111351_b6a03de5f3214c.pdf",
         "originUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf",
-        "archiveUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf"
+        "archiveUrl": "https://web.archive.org/web/20260814123425/https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -55188,13 +55188,13 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "島本町議会 会派別一覧（会派届出順・更新日 2025年6月26日）",
         "localUrl": "/sources/shimamoto-chogikai-r8/12043.html",
         "originUrl": "https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html",
-        "archiveUrl": "https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html"
+        "archiveUrl": "https://web.archive.org/web/20260615180241/https://www.town.shimamoto.lg.jp/site/shimamotochogikai/12043.html"
       },
       "result": {
         "title": "令和８年島本町議会２月定例会議の結果",
         "localUrl": "/sources/shimamoto-chogikai-r8/15491.pdf",
         "originUrl": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf",
-        "archiveUrl": "https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231041917/https://www.town.shimamoto.lg.jp/uploaded/attachment/15491.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -55423,13 +55423,13 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和７年度 政務活動費 一覧表（会派名・議員名）",
         "localUrl": "/sources/misaki-osaka-chogikai-r8/r07seimukatsudouhi.pdf",
         "originUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf",
-        "archiveUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231042245/https://www.town.misaki.osaka.jp/material/files/group/29/r07seimukatsudouhi.pdf"
       },
       "result": {
         "title": "令和8年第1回 定例会 審議結果一覧",
         "localUrl": "/sources/misaki-osaka-chogikai-r8/r0803kekka.pdf",
         "originUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf",
-        "archiveUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231042231/https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null,
@@ -55517,7 +55517,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "title": "令和8年第1回 定例会 審議結果一覧",
           "localUrl": "/sources/misaki-osaka-chogikai-r8/r0803kekka.pdf",
           "originUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf",
-          "archiveUrl": "https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf"
+          "archiveUrl": "https://web.archive.org/web/20261231042231/https://www.town.misaki.osaka.jp/material/files/group/29/r0803kekka.pdf"
         }
       }
     }
@@ -55586,13 +55586,13 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和７年度 政務活動費収支報告一覧表",
         "localUrl": "/sources/taishi-osaka-chogikai-r8/R07seimukatsudou.pdf",
         "originUrl": "https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf",
-        "archiveUrl": "https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231042146/https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf"
       },
       "result": {
         "title": "令和８年第１回 太子町議会定例会 提出議案及び議決結果一覧",
         "localUrl": "/sources/taishi-osaka-chogikai-r8/R0803kekka.pdf",
         "originUrl": "https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf",
-        "archiveUrl": "https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf"
+        "archiveUrl": "https://web.archive.org/web/20260613123141/https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -55653,7 +55653,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和８年河南町議会３月定例会議 提出議案・議決結果",
         "localUrl": "/sources/kanan-chogikai-r8/R0803_teirei-kekka.pdf",
         "originUrl": "https://www.town.kanan.osaka.jp/material/files/group/22/R0803_teirei-kekka.pdf",
-        "archiveUrl": "https://www.town.kanan.osaka.jp/material/files/group/22/R0803_teirei-kekka.pdf"
+        "archiveUrl": "https://web.archive.org/web/20260722074300/https://www.town.kanan.osaka.jp/material/files/group/22/R0803_teirei-kekka.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -55708,7 +55708,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "議会だよりちはやあかさか 臨時号（2025年6月1日発行）会派構成",
         "localUrl": "/sources/chihayaakasaka-songikai-r8/20250530gikai.pdf",
         "originUrl": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf",
-        "archiveUrl": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231042008/https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf"
       },
       "result": {
         "title": "令和８年第１回定例会 提出議案・議決結果",
@@ -58979,7 +58979,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "第139回多可町議会定例会 賛否の公表",
         "localUrl": "/sources/taka-chogikai-r8/41936_ext_01_0.pdf",
         "originUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
-        "archiveUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231053845/https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null,
@@ -59067,7 +59067,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "title": "第139回多可町議会定例会 賛否の公表",
           "localUrl": "/sources/taka-chogikai-r8/41936_ext_01_0.pdf",
           "originUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
-          "archiveUrl": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf"
+          "archiveUrl": "https://web.archive.org/web/20261231053845/https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf"
         }
       }
     }
@@ -59131,7 +59131,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年3月播磨町議会定例会 議案の審議結果",
         "localUrl": "/sources/harima-chogikai-r8/giketu080319.pdf",
         "originUrl": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf",
-        "archiveUrl": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf"
+        "archiveUrl": "https://web.archive.org/web/20260608052721/https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -59238,7 +59238,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "和のまちをつくる太子町議会基本条例",
               "localUrl": "/sources/taishi-chogikai-r8/H507901010003_j.html",
               "originUrl": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html",
-              "archiveUrl": "https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html"
+              "archiveUrl": "https://web.archive.org/web/20261231054040/https://www.town.hyogo-taishi.lg.jp/section/reiki/H507901010003/H507901010003_j.html"
             }
           }
         ]
@@ -59248,7 +59248,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧",
         "localUrl": "/sources/taishi-chogikai-r8/8-3-2_3474010_marked.pdf",
         "originUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
-        "archiveUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf"
+        "archiveUrl": "https://web.archive.org/web/20260810021817/https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null,
@@ -59336,7 +59336,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "title": "令和８年第２回太子町議会定例会 提出議案等審議結果及び議員別賛否一覧",
           "localUrl": "/sources/taishi-chogikai-r8/8-3-2_3474010_marked.pdf",
           "originUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf",
-          "archiveUrl": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf"
+          "archiveUrl": "https://web.archive.org/web/20260810021817/https://www.town.hyogo-taishi.lg.jp/material/files/group/16/8-3-2_3474010_marked.pdf"
         }
       }
     }
@@ -59387,7 +59387,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "上郡町議会基本条例",
               "localUrl": "/sources/kamigori-chogikai-r8/k346RG00000568.html",
               "originUrl": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html",
-              "archiveUrl": "https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html"
+              "archiveUrl": "https://web.archive.org/web/20261231082140/https://www.town.kamigori.hyogo.jp/section/reiki_int/reiki_honbun/k346RG00000568.html"
             }
           }
         ]
@@ -69994,7 +69994,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "しょうどしま議会だより No.80（令和8年5月1日発行）",
               "localUrl": "/sources/shodoshima-chogikai-r8/gikaidayori2605.pdf",
               "originUrl": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
-              "archiveUrl": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf"
+              "archiveUrl": "https://web.archive.org/web/20261230104105/https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf"
             }
           },
           {
@@ -74236,7 +74236,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "須恵町議会 議員紹介（2026年4月20日更新）",
               "localUrl": "/sources/sue-chogikai-r8/9022.html",
               "originUrl": "https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html",
-              "archiveUrl": "https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html"
+              "archiveUrl": "https://web.archive.org/web/20260411144318/https://www.town.sue.fukuoka.jp/soshiki/gikaijimukyoku/suechogikai/chougikainogoannai/9022.html"
             }
           },
           {
@@ -74251,7 +74251,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "須恵町議会基本条例（解説つき）",
               "localUrl": "/sources/sue-chogikai-r8/10103.pdf",
               "originUrl": "https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf",
-              "archiveUrl": "https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf"
+              "archiveUrl": "https://web.archive.org/web/20261231054652/https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf"
             }
           }
         ]
@@ -74317,7 +74317,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和８年第１回新宮町議会定例会議事内容及び審議結果 ３月１８日（第３号）",
         "localUrl": "/sources/shingu-fukuoka-chogikai-r8/20260318_sinngikekka.pdf",
         "originUrl": "https://www.town.shingu.fukuoka.jp/material/files/group/14/20260318_sinngikekka.pdf",
-        "archiveUrl": "https://www.town.shingu.fukuoka.jp/material/files/group/14/20260318_sinngikekka.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231054723/https://www.town.shingu.fukuoka.jp/material/files/group/14/20260318_sinngikekka.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -74353,7 +74353,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "久山町議員名簿（2026年1月20日更新）",
               "localUrl": "/sources/hisayama-chogikai-r8/2441.html",
               "originUrl": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html",
-              "archiveUrl": "https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html"
+              "archiveUrl": "https://web.archive.org/web/20260710173813/https://www.town.hisayama.fukuoka.jp/gyosei/gyosei_joho/hisayama_gikai/2441.html"
             }
           },
           {
@@ -74368,7 +74368,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "久山町議会基本条例（解説つき）",
               "localUrl": "/sources/hisayama-chogikai-r8/gikaikihonjourei.pdf",
               "originUrl": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf",
-              "archiveUrl": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf"
+              "archiveUrl": "https://web.archive.org/web/20250219045930/https://www.town.hisayama.fukuoka.jp/material/files/group/12/gikaikihonjourei.pdf"
             }
           }
         ]
@@ -74378,7 +74378,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和８年第３回久山町議会３月定例会 会議録（第４号）",
         "localUrl": "/sources/hisayama-chogikai-r8/20260313.pdf",
         "originUrl": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf",
-        "archiveUrl": "https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231054909/https://www.town.hisayama.fukuoka.jp/material/files/group/12/20260313.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -74603,7 +74603,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "岡垣町例規集 第2編の目次（令和8年10月23日現在。例規集の画面で「第２編 議会・選挙・監査」を選ぶと出る）",
               "localUrl": "/sources/okagaki-chogikai-r8/reiki_mokuji_02.html",
               "originUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F",
-              "archiveUrl": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F"
+              "archiveUrl": "https://web.archive.org/web/20260117202729/https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A9160EC6F"
             }
           },
           {
@@ -74619,7 +74619,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年 第1回岡垣町議会定例会会議結果表",
         "localUrl": "/sources/okagaki-chogikai-r8/R8.3gikaikekka.pdf",
         "originUrl": "https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf",
-        "archiveUrl": "https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf"
+        "archiveUrl": "https://web.archive.org/web/20260904231101/http://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -74655,7 +74655,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "遠賀町議会 議員一覧（令和5年5月1日〜令和9年4月30日）",
               "localUrl": "/sources/onga-chogikai-r8/1563.html",
               "originUrl": "https://www.town.onga.lg.jp/site/gikai/1563.html",
-              "archiveUrl": "https://www.town.onga.lg.jp/site/gikai/1563.html"
+              "archiveUrl": "https://web.archive.org/web/20260311130117/https://www.town.onga.lg.jp/site/gikai/1563.html"
             }
           },
           {
@@ -74680,7 +74680,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和８年 第２回遠賀町議会 ３月定例会 審議案件・結果",
         "localUrl": "/sources/onga-chogikai-r8/11669.pdf",
         "originUrl": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf",
-        "archiveUrl": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231055108/https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -99420,7 +99420,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "亘理町議会基本条例",
               "localUrl": "/sources/watari-chogikai-r8/c219RG00000726.html",
               "originUrl": "https://www.town.watari.miyagi.jp/reiki_int/reiki_honbun/c219RG00000726.html",
-              "archiveUrl": "https://www.town.watari.miyagi.jp/reiki_int/reiki_honbun/c219RG00000726.html"
+              "archiveUrl": "https://web.archive.org/web/20250713234147/https://www.town.watari.miyagi.jp/reiki_int/reiki_honbun/c219RG00000726.html"
             }
           }
         ]
@@ -99567,7 +99567,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "加美町議会基本条例",
               "localUrl": "/sources/kami-miyagi-chogikai-r8/r004RG00000909.html",
               "originUrl": "https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000909.html",
-              "archiveUrl": "https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000909.html"
+              "archiveUrl": "https://web.archive.org/web/20261231040050/https://www.town.kami.miyagi.jp/section/reiki_int/reiki_honbun/r004RG00000909.html"
             }
           }
         ]
@@ -99577,7 +99577,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第1回定例会 議案等議決結果一覧表",
         "localUrl": "/sources/kami-miyagi-chogikai-r8/r8-1t-hyouketu.pdf",
         "originUrl": "https://www.town.kami.miyagi.jp/material/files/group/42/r8-1t-hyouketu.pdf",
-        "archiveUrl": "https://www.town.kami.miyagi.jp/material/files/group/42/r8-1t-hyouketu.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231040008/https://www.town.kami.miyagi.jp/material/files/group/42/r8-1t-hyouketu.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -99633,7 +99633,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和7年度美里町議会3月会議 議決事項一覧",
         "localUrl": "/sources/misato-miyagi-chogikai-r8/giketuzikou260318.pdf",
         "originUrl": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
-        "archiveUrl": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231040135/https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -99679,7 +99679,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "女川町議会基本条例",
               "localUrl": "/sources/onagawa-chogikai-r8/H422901010031_j.html",
               "originUrl": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H422901010031/H422901010031_j.html",
-              "archiveUrl": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H422901010031/H422901010031_j.html"
+              "archiveUrl": "https://web.archive.org/web/20261231053221/https://en3-jg.d1-law.com/onagawa/d1w_reiki/H422901010031/H422901010031_j.html"
             }
           }
         ]
@@ -99689,7 +99689,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第2回臨時会審議結果",
         "localUrl": "/sources/onagawa-chogikai-r8/r0802.html",
         "originUrl": "https://gikai-town-onagawa.jp/shingi/r0802.html",
-        "archiveUrl": "https://gikai-town-onagawa.jp/shingi/r0802.html"
+        "archiveUrl": "https://web.archive.org/web/20261231040317/https://gikai-town-onagawa.jp/shingi/r0802.html"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -99812,7 +99812,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第1回（3月）定例会 議決結果",
         "localUrl": "/sources/kawachi-ibaraki-chogikai-r8/page003084.html",
         "originUrl": "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html",
-        "archiveUrl": "https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html"
+        "archiveUrl": "https://web.archive.org/web/20261231053327/https://www.town.ibaraki-kawachi.lg.jp/page/page003084.html"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -99848,7 +99848,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "五霞町議会 役職構成（令和7年5月13日現在）",
               "localUrl": "/sources/goka-chogikai-r8/page001216.html",
               "originUrl": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html",
-              "archiveUrl": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html"
+              "archiveUrl": "https://web.archive.org/web/20261231053747/https://www.town.goka.lg.jp/kurashi-machi-shigoto/gyousei/gyousei-notice/gikai/gikai-gaiyou/page001216.html"
             }
           },
           {
@@ -99879,7 +99879,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第1回五霞町議会定例会 審議結果",
         "localUrl": "/sources/goka-chogikai-r8/1773385051_doc_88_0.pdf",
         "originUrl": "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf",
-        "archiveUrl": "https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231053509/https://www.town.goka.lg.jp/data/doc/1773385051_doc_88_0.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -99925,7 +99925,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "塩谷町議会基本条例（令和4年条例第20号）",
               "localUrl": "/sources/shioya-chogikai-r8/e136RG00000829.html",
               "originUrl": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html",
-              "archiveUrl": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html"
+              "archiveUrl": "https://web.archive.org/web/20250703100010/https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html"
             }
           }
         ]
@@ -99935,7 +99935,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "審議結果一覧表 令和8年第2回定例会（3月17日議決分）",
         "localUrl": "/sources/shioya-chogikai-r8/DR_R080317.pdf",
         "originUrl": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf",
-        "archiveUrl": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231040348/https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -99991,7 +99991,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和８年第１回那珂川町議会定例会会議結果",
         "localUrl": "/sources/nakagawa-tochigi-chogikai-r8/69cb71a50a576.pdf",
         "originUrl": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf",
-        "archiveUrl": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf"
+        "archiveUrl": "https://web.archive.org/web/20261231040519/https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/69cb71a50a576.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -100170,7 +100170,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "南三陸町議会基本条例",
               "localUrl": "/sources/minamisanriku-chogikai-r8/r231RG00000878.html",
               "originUrl": "https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000878.html",
-              "archiveUrl": "https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000878.html"
+              "archiveUrl": "https://web.archive.org/web/20261231082309/https://www.town.minamisanriku.miyagi.jp/section/reiki_int/reiki_honbun/r231RG00000878.html"
             }
           }
         ]
@@ -100424,7 +100424,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "美浦村議会基本条例（平成27年）",
               "localUrl": "/sources/miho-songikai-r8/e057RG00000514.html",
               "originUrl": "https://www.vill.miho.lg.jp/reiki_int/reiki_honbun/e057RG00000514.html",
-              "archiveUrl": "https://www.vill.miho.lg.jp/reiki_int/reiki_honbun/e057RG00000514.html"
+              "archiveUrl": "https://web.archive.org/web/20261231082532/https://www.vill.miho.lg.jp/reiki_int/reiki_honbun/e057RG00000514.html"
             }
           }
         ]
@@ -100554,7 +100554,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "八千代町例規集 第2編 議会の目次（令和8年10月1日現在）",
               "localUrl": "/sources/yachiyo-ibaraki-chogikai-r8/bunya_0020000.html",
               "originUrl": "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html",
-              "archiveUrl": "https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html"
+              "archiveUrl": "https://web.archive.org/web/20261231082651/https://en3-jg.d1-law.com/yachiyo/d1w_reiki/bunya_0020000.html"
             }
           },
           {
