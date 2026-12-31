@@ -70051,6 +70051,78 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当サイト内で提供されるすべての情報や映像・画像などの著作権、著作隣接権、肖像権、商標権等一切の権利、文字、グラフィック、ロゴ、イラスト、ボタンアイコン、画像、リソース、デジタル形式でダウンロードされたもの、データに編集を加えたもの、ソフトウェアなどは、小豆島町または著作権を有する第三者の財産であり、著作権によって保護されています。",
     "target": "page"
   },
+  "/sources/watari-chogikai-r8/content_20260403_170116.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.watari.miyagi.jp/council/",
+    "license": "「亘理町公式ホームページ」に掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町またはコンテンツ提供者にあります。これらの情報については、「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/watari-chogikai-r8/c219RG00000726.html": {
+    "mode": "origin",
+    "href": "https://www.town.watari.miyagi.jp/council/",
+    "license": "「亘理町公式ホームページ」に掲載されている写真、画像、イラスト、動画などの個々の情報についての著作権は、町またはコンテンツ提供者にあります。これらの情報については、「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/kami-miyagi-chogikai-r8/r8-1t-hyouketu.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/giketsukekka/5582.html",
+    "license": "加美町ホームページに掲載されている個々の情報（文字、イラスト、写真など）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き、無断で複製、転用などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/kami-miyagi-chogikai-r8/r004RG00000909.html": {
+    "mode": "origin",
+    "href": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/giketsukekka/5582.html",
+    "license": "加美町ホームページに掲載されている個々の情報（文字、イラスト、写真など）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き、無断で複製、転用などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/kami-miyagi-chogikai-r8/r004RG00000910.html": {
+    "mode": "origin",
+    "href": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/giketsukekka/5582.html",
+    "license": "加美町ホームページに掲載されている個々の情報（文字、イラスト、写真など）に関する諸権利は、著作権の対象であり、法律によって保護されています。これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き、無断で複製、転用などをすることは法律で禁止されています。",
+    "target": "page"
+  },
+  "/sources/misato-miyagi-chogikai-r8/giketuzikou260318.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0318-1541-2.html",
+    "license": "宮城県美里町公式ホームページ（以下「町ホームページ」という。）に掲載している文章、写真、画像、図表、動画、音声、イラスト、ロゴその他の情報は、著作権の対象となっています。また、「町ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/misato-miyagi-chogikai-r8/2026-0318-1541-2.html": {
+    "mode": "origin",
+    "href": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0318-1541-2.html",
+    "license": "宮城県美里町公式ホームページ（以下「町ホームページ」という。）に掲載している文章、写真、画像、図表、動画、音声、イラスト、ロゴその他の情報は、著作権の対象となっています。また、「町ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/misato-miyagi-chogikai-r8/r272RG00000957.html": {
+    "mode": "origin",
+    "href": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0318-1541-2.html",
+    "license": "宮城県美里町公式ホームページ（以下「町ホームページ」という。）に掲載している文章、写真、画像、図表、動画、音声、イラスト、ロゴその他の情報は、著作権の対象となっています。また、「町ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/misato-miyagi-chogikai-r8/r272RG00000519.html": {
+    "mode": "origin",
+    "href": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0318-1541-2.html",
+    "license": "宮城県美里町公式ホームページ（以下「町ホームページ」という。）に掲載している文章、写真、画像、図表、動画、音声、イラスト、ロゴその他の情報は、著作権の対象となっています。また、「町ホームページ」全体も、編集著作物として著作権の対象となっており、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/onagawa-chogikai-r8/r0802.html": {
+    "mode": "origin",
+    "href": "https://gikai-town-onagawa.jp/shingi/r0802.html",
+    "license": "女川町ホームページは利用目的を問わず自由に閲覧していただくことが可能ですが、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/onagawa-chogikai-r8/H422901010031_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H422901010031/H422901010031_j.html",
+    "license": "女川町ホームページは利用目的を問わず自由に閲覧していただくことが可能ですが、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/onagawa-chogikai-r8/H414901010014_j.html": {
+    "mode": "origin",
+    "href": "https://en3-jg.d1-law.com/onagawa/d1w_reiki/H414901010014/H414901010014_j.html",
+    "license": "女川町ホームページは利用目的を問わず自由に閲覧していただくことが可能ですが、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
   "/sources/shioya-chogikai-r8/DR_R080317.pdf": {
     "mode": "origin",
     "href": "https://www.town.shioya.tochigi.jp/info/2828",
