@@ -69763,6 +69763,30 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "南部町ホームページに掲載、利用されている文字、写真、イラストなどの情報に関しては、原則として南部町に著作権があります。ただし、原所有者は著作権を有している情報を利用している場合があります。南部町ホームページの内容の全部または一部は、著作権法上に認められた行為以外で、南部町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などの利用ができません。",
     "target": "page"
   },
+  "/sources/naganohara-chogikai-r8/content_20260626_142525.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=815",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
+  "/sources/naganohara-chogikai-r8/r_taikei_02.html": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=815",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
+  "/sources/naganohara-chogikai-r8/e245RG00000017.html": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=815",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
+  "/sources/naganohara-chogikai-r8/naganohara_meibo_320.html": {
+    "mode": "origin",
+    "href": "https://www.town.naganohara.gunma.jp/administration/?content=815",
+    "license": "© NAGANOHARA TOWN",
+    "target": "page"
+  },
   "/sources/nishikatsura-chogikai-r8/R0803giketsukekka.pdf": {
     "mode": "origin",
     "href": "https://www.town.nishikatsura.yamanashi.jp/div/0011/pdf/keiziban/R0803giketsukekka.pdf",

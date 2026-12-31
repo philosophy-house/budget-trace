@@ -2023,6 +2023,73 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "104248": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "長野原町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-11",
+      "asOfLabel": "2026年3月11日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第24号",
+        "billName": "令和８年度長野原町一般会計予算",
+        "sessionLabel": "令和8年第1回定例会",
+        "decidedDate": "2026-03-11",
+        "decidedDateLabel": "令和8年3月11日",
+        "result": "原案のとおり可決"
+      },
+      "sourceTitle": "令和8年度 長野原町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "長野原町議会 議員名簿（令和8年5月8日現在）",
+            "source": {
+              "title": "長野原町議会 議員名簿（令和8年5月8日現在）",
+              "localUrl": "/sources/naganohara-chogikai-r8/naganohara_meibo_320.html",
+              "originUrl": "https://www.town.naganohara.gunma.jp/administration/?content=320",
+              "archiveUrl": "https://www.town.naganohara.gunma.jp/administration/?content=320"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "長野原町議会だより 第147号（令和8年4月）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "長野原町例規集 議会の編の目次（令和8年9月9日現在）",
+            "source": {
+              "title": "長野原町例規集 議会の編の目次（令和8年9月9日現在）",
+              "localUrl": "/sources/naganohara-chogikai-r8/r_taikei_02.html",
+              "originUrl": "https://www1.g-reiki.net/naganohara/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "https://www1.g-reiki.net/naganohara/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回定例会 会議録（3月11日 第2号）",
+        "localUrl": "/sources/naganohara-chogikai-r8/content_20260626_142525.pdf",
+        "originUrl": "https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf",
+        "archiveUrl": "https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "104434": [
     {
       "fy": "R8",

@@ -84729,7 +84729,7 @@ export const SOURCES: SourceEntry[] = [
   //   R2 は ■ が無く全角の款番号つき（同じ指定で通る）。R2 の法人事業税交付金の前年度は原典が「-」（皆増）で 0。
   //   前年度列は当初（R8↔R7〜R3↔R2 の6組で全36款一致）。R2 の前年度（H31）15,318,038 は八ッ場ダム関連の大型予算（H31 の予算は4月号の別冊で照合していない）。
   //   ⚠ R8 は町長選（2026-04-19・新町長）の年。骨格予算かどうかは原典で確かめられていない（4月号〜8月号に「骨格」「肉付」は0件、例年の施政方針のページが R8 だけ無い。
-  //   議会だより・会議録はウェブに無い）⇒ skeleton-budgets.ts には書かない。R9 を足すときは前年度列が R8 の当初か補正後かを必ず確かめる。
+  //   2026-12-30 に見つかった令和8年3月定例会の会議録にも「骨格」「肉付」は0件）⇒ skeleton-budgets.ts には書かない。R9 を足すときは前年度列が R8 の当初か補正後かを必ず確かめる。
   // ライセンス: 町のサイトに著作権・利用条件のページが無く、フッターの「© NAGANOHARA TOWN」だけ（確認日 2026-12-11）⇒ license-no-grant.ts で要許可。
   //   オープンデータは群馬県のサイト（統計）に委ねていて本資料に及ばない。
   //   リンク: 「長野原町公式ホームページのリンクに関する基準」（/development/?content=214）は申込制で「リンク先は、原則として当サイトのトップページ…に設定してください。」⇒ `noDeepLink`。
@@ -91417,6 +91417,38 @@ export const SOURCES: SourceEntry[] = [
       teisuUrl: "https://ops-jg.d1-law.com/opensearch/SrJbF01/init?jctcd=8A7A0267D1&houcd=H423901010006",
       noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "南部町議会 議員名簿（令和5年10月13日現在）", "url": "https://www.town.aomori-nanbu.lg.jp/site/gikai/1223.html"}, {"kind": "議会だより", "title": "なんぶ議会だより 第84号（広報なんぶちょう 令和8年6月号に掲載）", "outsideRaw": "高校生の写真（p.17）と氏名（p.27）があるので raw に入れない。2026-12-30 に議会だよりの全ページ（p.17〜27）を目で読み、広報の全28ページの文字の層も検索して「会派」0回"}, {"kind": "例規集", "title": "南部町例規集 議会の編の目次（令和8年9月16日現在。例規集の画面で「第2編 議会」を選ぶと出る）", "url": "https://ops-jg.d1-law.com/opensearch/SrMjF01/init?jctcd=8A7A0267D1", "reviewed": "議会の編の17件（定数・委員会条例・会議規則・政治倫理条例・傍聴規則・議会広報発行規程など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の全12編の題名を検索し「政務活動費」「政務調査費」0件。町議会のページ16件と PDF 129件にも、交付している記載は無い"}]},
       resolution: {"url": "https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7337.pdf", "title": "第137回 南部町議会定例会 議案審議結果", "billNo": "議案第２号", "billName": "令和８年度南部町一般会計予算", "sessionLabel": "第137回南部町議会定例会", "decidedDate": "2026-03-13", "result": "原案可決"},
+    },
+  },
+  {
+    // 長野原町議会（群馬県吾妻郡・団体コード 104248）。議会基本条例の無い議会（not-found・例規集と政務活動費で確認）
+    // 議決: 会議録 物理 p.184（印字177）「よって、議案第24号は原案のとおり可決されました。」。⚠ パーサが当てる「原案のとおり可決」は直前の議長の問い「原案のとおり可決することにご異議ございませんか。」（可決は目視）。議員ごとの賛否は無い
+    // ⚠ 会議録 物理 p.202 の一般質問に、議員の親族のおおよその年齢に触れた発言が1つある（氏名・住所は無い）。raw に入れてよいと決めた（2026-12-31・ユーザーの判断・docs §6-55）。全224ページを保存の前に検索し、ほかに個人の情報は見つかっていない
+    // 名簿は議決の後の版（令和8年5月8日現在）。URL に拡張子が無いので naganohara_meibo_320.html と名前を付けた（pipeline:fetch では取り直さない）。議会だより第147号は入学式の写真が表紙なので raw に入れない
+    // ライセンス・リンクは予算の行（naganohara-koho-…）と同じ。リンクはトップページに限る基準なので noDeepLink
+    id: "naganohara-chogikai-r8",
+    title: "令和8年度 長野原町議会の構成（会派の記載なし）と当初予算の議決",
+    publisher: "長野原町議会",
+    url: null,
+    urls: [
+      "https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf",
+      "https://www1.g-reiki.net/naganohara/reiki_taikei/r_taikei_02.html",
+      "https://www1.g-reiki.net/naganohara/reiki_honbun/e245RG00000017.html",
+      "https://www.town.naganohara.gunma.jp/administration/?content=320",
+    ],
+    landingPage: "https://www.town.naganohara.gunma.jp/administration/?content=815",
+    noDeepLink: true,
+    kind: "pdf",
+    fiscalYear: "R8",
+    scope: "長野原町議会（定数10・団体コード104248）",
+    license: "© NAGANOHARA TOWN",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "長野原町議会",
+      teisu: 10,
+      teisuText: "長野原町議会議員の定数は、10人とする",
+      teisuUrl: "https://www1.g-reiki.net/naganohara/reiki_honbun/e245RG00000017.html",
+      noFactions: {"status": "not-found", "checked": [{"kind": "議員名簿", "title": "長野原町議会 議員名簿（令和8年5月8日現在）", "url": "https://www.town.naganohara.gunma.jp/administration/?content=320"}, {"kind": "議会だより", "title": "長野原町議会だより 第147号（令和8年4月）", "outsideRaw": "表紙が中学校の入学式の写真なので raw に入れない。2026-12-30 に全16ページの文字を検索し「会派」0回"}, {"kind": "例規集", "title": "長野原町例規集 議会の編の目次（令和8年9月9日現在）", "url": "https://www1.g-reiki.net/naganohara/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の11件（定数・委員会条例・会議規則・傍聴規則・個人情報の条例など）の本文をすべて開いて「会派」0回（2026-12-30）"}, {"kind": "政務活動費", "title": "政務活動費の条例・公開ページ", "absent": true, "outsideRaw": "2026-12-30 に例規集の体系目次81ページの全題名と、町議会のページを検索し「政務活動費」「政務調査費」の条例と公開ページ0件"}]},
+      resolution: {"url": "https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf", "title": "令和8年第1回定例会 会議録（3月11日 第2号）", "billNo": "議案第24号", "billName": "令和８年度長野原町一般会計予算", "sessionLabel": "令和8年第1回定例会", "decidedDate": "2026-03-11", "decidedDateText": "令和８年３月１１日（水曜日）午前１０時開議", "farOk": ["decidedDate"], "result": "原案のとおり可決"},
     },
   },
   // ---- 第243巡（議会基本条例の無い議会・中部・2026-12-30・docs §6-56） ----

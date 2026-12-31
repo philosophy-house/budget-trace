@@ -1,0 +1,51 @@
+{
+  "docType": "council-composition",
+  "sourceId": "naganohara-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T01:55:56.173Z",
+  "fiscalYear": "R8",
+  "body": "長野原町議会",
+  "seats": 10,
+  "asOf": "2026-03-11",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "長野原町議会 議員名簿（令和8年5月8日現在）",
+        "url": "https://www.town.naganohara.gunma.jp/administration/?content=320"
+      },
+      {
+        "kind": "議会だより",
+        "title": "長野原町議会だより 第147号（令和8年4月）"
+      },
+      {
+        "kind": "例規集",
+        "title": "長野原町例規集 議会の編の目次（令和8年9月9日現在）",
+        "url": "https://www1.g-reiki.net/naganohara/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第24号",
+    "billName": "令和８年度長野原町一般会計予算",
+    "sessionLabel": "令和8年第1回定例会",
+    "decidedDate": "2026-03-11",
+    "decidedDateLabel": "令和8年3月11日",
+    "result": "原案のとおり可決",
+    "locator": {
+      "file": "content_20260626_142525.pdf",
+      "page": 10
+    }
+  },
+  "rosterTitle": "令和8年第1回定例会 会議録（3月11日 第2号）",
+  "resultTitle": "令和8年第1回定例会 会議録（3月11日 第2号）"
+}
