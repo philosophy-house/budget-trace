@@ -1,0 +1,19 @@
+{
+  "sourceId": "watari-chogikai-r8",
+  "files": [
+    {
+      "filename": "content_20260403_170116.pdf",
+      "sha256": "1c12921844eb0633fff0c032456c400b9c126265c2ac69661009d4adef682eff",
+      "bytes": 79662,
+      "fetchedAt": "2026-12-31T02:53:49.733Z",
+      "fetchedFrom": "https://www.town.watari.miyagi.jp/common/img/content/content_20260403_170116.pdf"
+    },
+    {
+      "filename": "c219RG00000726.html",
+      "sha256": "584b41521b9f923dc998a0f095cb32635628dd5d11e8cefc7b4d259788f63b24",
+      "bytes": 52235,
+      "fetchedAt": "2026-12-31T02:53:51.673Z",
+      "fetchedFrom": "https://www.town.watari.miyagi.jp/reiki_int/reiki_honbun/c219RG00000726.html"
+    }
+  ]
+}

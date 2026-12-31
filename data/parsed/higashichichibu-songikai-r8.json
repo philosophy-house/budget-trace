@@ -1,0 +1,125 @@
+{
+  "docType": "council-composition",
+  "sourceId": "higashichichibu-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T03:07:20.029Z",
+  "fiscalYear": "R8",
+  "body": "東秩父村議会",
+  "seats": 8,
+  "asOf": "2026-03-09",
+  "teisu": 8,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 8,
+      "isIndependent": true,
+      "members": [
+        "渡辺絹代",
+        "吉野文泰",
+        "梅澤邦夫",
+        "吉田泰明",
+        "鷹野明",
+        "百瀬浩子",
+        "田中秀雄",
+        "野口勝則"
+      ],
+      "locator": {
+        "file": "6270.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "東秩父村議会 議員名簿"
+      },
+      {
+        "kind": "議会だより",
+        "title": "村議会だより 東ちちぶ（第35号まで。第26号からは広報 東ちちぶに掲載）・東秩父村議会だより タブレット版（No.148 まで）"
+      },
+      {
+        "kind": "例規集",
+        "title": "東秩父村例規集 第2類 議会、選挙の目次（令和8年9月16日現在）",
+        "url": "https://www.vill.higashichichibu.saitama.jp/reiki/reiki_taikei/r_taikei_02.html"
+      },
+      {
+        "kind": "政務活動費",
+        "title": "政務活動費の条例・公開ページ",
+        "absent": true
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第１２号",
+    "billName": "令和８年度東秩父村一般会計予算",
+    "sessionLabel": "令和８年第２回 東秩父村議会定例会",
+    "decidedDate": "2026-03-09",
+    "decidedDateLabel": "令和8年3月9日",
+    "result": "原案可決",
+    "locator": {
+      "file": "6060.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "村議会だより 東ちちぶ 第33号（広報 東ちちぶ 令和8年6月号）審議した議案と議員の賛否",
+  "resultTitle": "令和8年 村長提出議案一覧表（令和8年第2回 東秩父村議会定例会）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "村議会だより 東ちちぶ 第33号（広報 東ちちぶ 令和8年6月号）審議した議案と議員の賛否",
+    "sourceFile": "6270.pdf",
+    "columns": [
+      {
+        "label": "渡辺絹代",
+        "faction": "無会派",
+        "member": "渡辺絹代",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉野文泰",
+        "faction": "無会派",
+        "member": "吉野文泰",
+        "stance": "賛成"
+      },
+      {
+        "label": "梅澤邦夫",
+        "faction": "無会派",
+        "member": "梅澤邦夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉田泰明",
+        "faction": "無会派",
+        "member": "吉田泰明",
+        "stance": "賛成"
+      },
+      {
+        "label": "鷹野明",
+        "faction": "無会派",
+        "member": "鷹野明",
+        "stance": "賛成"
+      },
+      {
+        "label": "百瀬浩子",
+        "faction": "無会派",
+        "member": "百瀬浩子",
+        "stance": "賛成"
+      },
+      {
+        "label": "田中秀雄",
+        "faction": "無会派",
+        "member": "田中秀雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "野口勝則",
+        "faction": "無会派",
+        "member": "野口勝則",
+        "stance": "議長"
+      }
+    ]
+  }
+}

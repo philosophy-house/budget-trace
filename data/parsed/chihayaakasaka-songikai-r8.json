@@ -1,0 +1,90 @@
+{
+  "docType": "council-composition",
+  "sourceId": "chihayaakasaka-songikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.10.0",
+  "parsedAt": "2026-12-31T02:51:30.240Z",
+  "fiscalYear": "R8",
+  "body": "千早赤阪村議会",
+  "seats": 7,
+  "asOf": "2025-06-01",
+  "teisu": 7,
+  "factions": [
+    {
+      "name": "平政会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "田村陽",
+        "尾崎充宏",
+        "建石和則"
+      ],
+      "locator": {
+        "file": "20250530gikai.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "井上浩一"
+      ],
+      "locator": {
+        "file": "20250530gikai.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "信智会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "中野智子"
+      ],
+      "locator": {
+        "file": "20250530gikai.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "畑智惠美"
+      ],
+      "locator": {
+        "file": "20250530gikai.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "千早赤阪村げんき会議",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "南本斎"
+      ],
+      "locator": {
+        "file": "20250530gikai.pdf",
+        "page": 2
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第 18 号",
+    "billName": "令和８年度千早赤阪村一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "20260331gikai.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "議会だよりちはやあかさか 臨時号（2025年6月1日発行）会派構成",
+  "resultTitle": "令和８年第１回定例会 提出議案・議決結果"
+}

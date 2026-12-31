@@ -1,0 +1,54 @@
+{
+  "sourceId": "misato-saitama-chogikai-r8",
+  "files": [
+    {
+      "filename": "r8.3kekka.pdf",
+      "sha256": "750a1ee3d15547d0c06a314a75e81d49def303087f474954c9d28cc51db5a9da",
+      "bytes": 86286,
+      "fetchedAt": "2026-12-31T02:55:30.846Z",
+      "fetchedFrom": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000001/1225/r8.3kekka.pdf"
+    },
+    {
+      "filename": "No153_P08-09.pdf",
+      "sha256": "88440c118d5b385f31f60e9f326059b4b2561403113ab58c130b8ea33b7c48b6",
+      "bytes": 573797,
+      "fetchedAt": "2026-12-31T02:55:34.031Z",
+      "fetchedFrom": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf"
+    },
+    {
+      "filename": "0000000407.html",
+      "sha256": "c46ad57ea5da116daf6aa4212b51b65b6af25125867cbda6d64a2797d66684ad",
+      "bytes": 19548,
+      "fetchedAt": "2026-12-31T02:55:35.779Z",
+      "fetchedFrom": "https://www.town.saitama-misato.lg.jp/0000000407.html"
+    },
+    {
+      "filename": "bunya_0020000.html",
+      "sha256": "fde05ad7457be888ace19377724f4b35ad4579b38f61043628b06da5425962b5",
+      "bytes": 8026,
+      "fetchedAt": "2026-12-31T02:55:37.035Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/misato/d1w_reiki/bunya_0020000.html"
+    },
+    {
+      "filename": "H425901010001_j.html",
+      "sha256": "e81c63a53738f00d8ddacd787a440df58d04fa28cc5e9f43ffe5f295e2264141",
+      "bytes": 32310,
+      "fetchedAt": "2026-12-31T02:55:37.841Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/misato/d1w_reiki/H425901010001/H425901010001_j.html"
+    },
+    {
+      "filename": "H414901010016_j.html",
+      "sha256": "34b023623a2357c5b846b872dcebf6a2b5be331bfdaa85b43c7c8d89a2b59c5b",
+      "bytes": 12701,
+      "fetchedAt": "2026-12-31T02:55:38.508Z",
+      "fetchedFrom": "https://en3-jg.d1-law.com/misato/d1w_reiki/H414901010016/H414901010016_j.html"
+    },
+    {
+      "filename": "seisakuteigen(r7.12.19).pdf",
+      "sha256": "ca9cf98b732a124d6f4caab6be532461f4d3586846146e8e0e08247bb8279443",
+      "bytes": 168720,
+      "fetchedAt": "2026-12-31T02:55:39.325Z",
+      "fetchedFrom": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2512/seisakuteigen(r7.12.19).pdf"
+    }
+  ]
+}

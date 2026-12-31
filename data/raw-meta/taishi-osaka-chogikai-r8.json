@@ -1,0 +1,33 @@
+{
+  "sourceId": "taishi-osaka-chogikai-r8",
+  "files": [
+    {
+      "filename": "R07seimukatsudou.pdf",
+      "sha256": "5f9e9da9adf3d96989e574840bdcce7fe7d2f0d4bec7532dd0197a72d3ca54a3",
+      "bytes": 44470,
+      "fetchedAt": "2026-12-31T02:51:16.684Z",
+      "fetchedFrom": "https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf"
+    },
+    {
+      "filename": "R6-11-3seimukatsudouhi.pdf",
+      "sha256": "f7329c36d1a02a1e5caaf11751f9fc025e57b574247fbadb7ff09fbfa12a65b7",
+      "bytes": 61833,
+      "fetchedAt": "2026-12-31T02:51:19.462Z",
+      "fetchedFrom": "https://www.town.taishi.osaka.jp/material/files/group/6/R6-11-3seimukatsudouhi.pdf"
+    },
+    {
+      "filename": "R0803kekka.pdf",
+      "sha256": "b8211071cb2eb4cbebd0a29a9ea7ed574030b4c477650e47d05460bb0953f3fc",
+      "bytes": 56708,
+      "fetchedAt": "2026-12-31T02:51:20.852Z",
+      "fetchedFrom": "https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf"
+    },
+    {
+      "filename": "yakuwari.html",
+      "sha256": "fb361d3f762698a2a644d2012f2b95011b77c093734fe0f12fe2fdb62538c227",
+      "bytes": 38869,
+      "fetchedAt": "2026-12-31T02:51:22.348Z",
+      "fetchedFrom": "https://www.town.taishi.osaka.jp/busyo/gikai_jimu/taishichougikai/yakuwari.html"
+    }
+  ]
+}

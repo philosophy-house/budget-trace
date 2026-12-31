@@ -1,0 +1,36 @@
+{
+  "sourceId": "kaisei-chogikai-r8",
+  "files": [
+    {
+      "filename": "441176-1-20260513111351_b6a03de5f3214c.pdf",
+      "sha256": "9c697d63d4ac14c5329e35d19a8addbba83f4b9ce9681f9caef201eccc45fac9",
+      "bytes": 231507,
+      "fetchedAt": "2026-12-31T02:46:43.574Z",
+      "fetchedFrom": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441176-1-20260513111351_b6a03de5f3214c.pdf"
+    },
+    {
+      "filename": "402-1-20220825194443_b6307529b77a23.pdf",
+      "sha256": "db23117a5787a81eb011fd8a2a0bb0ae274e9f302d67d584ad1a70bd28cfc661",
+      "bytes": 121239,
+      "fetchedAt": "2026-12-31T02:46:47.360Z",
+      "fetchedFrom": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/402-1-20220825194443_b6307529b77a23.pdf"
+    },
+    {
+      "filename": "g229RG00000010.html",
+      "sha256": "7d56a7bb72a38390ff6413b8bc1301f10594c91fc0846dc6bc8145d241521b05",
+      "bytes": 8363,
+      "fetchedAt": "2026-12-31T02:46:48.660Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.kaisei.kanagawa/reiki_honbun/g229RG00000010.html"
+    },
+    {
+      "filename": "kaisei_giin_shokai.html",
+      "sha256": "6121ccadda61d3419b7a00c9c0fae6ccefb9dcdddc87739b78b7ed8dff45e0a6",
+      "bytes": 159562,
+      "fetchedAt": "2026-12-31T02:46:49.794Z",
+      "fetchedFrom": "https://kaiseigikai.kanagawa.jp/representative/",
+      "transform": [
+        "ext:.html"
+      ]
+    }
+  ]
+}

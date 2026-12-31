@@ -1,0 +1,26 @@
+{
+  "sourceId": "kanan-chogikai-r8",
+  "files": [
+    {
+      "filename": "4520.html",
+      "sha256": "2dcfa984e23c1be84d2b9d0cd818fc8b03f5ea74c1f580245af8e8e873b57588",
+      "bytes": 64192,
+      "fetchedAt": "2026-12-31T02:51:16.175Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260518/20260511043455id_/https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4520.html"
+    },
+    {
+      "filename": "R0803_teirei-kekka.pdf",
+      "sha256": "55951d2faba04a532edd815b63c433ff179a3260d2e17dbe8f24c2cbddfa8969",
+      "bytes": 99989,
+      "fetchedAt": "2026-12-31T02:51:20.008Z",
+      "fetchedFrom": "https://www.town.kanan.osaka.jp/material/files/group/22/R0803_teirei-kekka.pdf"
+    },
+    {
+      "filename": "4525.html",
+      "sha256": "37be21eb098ff2dff70a9ae3be7dcadb2c09b640e0769cf6e85a709a7e5703e4",
+      "bytes": 77544,
+      "fetchedAt": "2026-12-31T02:51:21.710Z",
+      "fetchedFrom": "https://www.town.kanan.osaka.jp/gyoseijoho/gikai/4525.html"
+    }
+  ]
+}
