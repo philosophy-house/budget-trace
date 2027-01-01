@@ -44,7 +44,7 @@ model: inherit
 リンクが発行元ディープリンクへ振り替わること（`evidence-policy.gen.ts`）、新導線が `openViewer` を
 通っていること（`/sources/...` の直接 href は違反）。
 
-**6. エビデンス3層** — raw コミット・`data/archives.json` に今回分の登録があるか（**成功報告は
+**6. エビデンス3層** — raw-meta のコミット（第三者の写しは後からまとめて取るので、`data/archives.json`・`data/warp.json` に今回分が無くても所見にしない）。登録したと書いてあるときは、本当にあるか（**成功報告は
 当てにならない** — 台帳を開いて確認）・sha256 照合済みか（§9o）。
 
 **7. アプリ配線の3点** — `BUDGET_SOURCES` / `MUNI_SLUGS` /（執行があれば）`MUNI_EXEC_SOURCES`。

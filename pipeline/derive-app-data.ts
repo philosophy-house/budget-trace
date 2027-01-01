@@ -27,6 +27,7 @@ import { ROADMAP } from "./registry/roadmap";
 import { UNRECORDABLE, UNRECORDABLE_CATEGORIES } from "./registry/unrecordable";
 import { SKELETON_BUDGETS, type SkeletonBudget } from "./registry/skeleton-budgets";
 import { assertNoArchiveRunning } from "./lib/archive-state";
+import { isUsableWarp, loadWarpLedger, warpKey } from "./lib/warp";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -71,13 +72,23 @@ function readMuniBudgetShards(): Record<string, MuniBudgetShardYear[]> {
 // 画面のエビデンスリンクは**発行元の直リンクではなく Wayback のコピー**を優先する。
 // 直リンクは中身だけ差し替えられ得るが、コピーはパース時点の版に固定されるため
 // 透明性が高い（ユーザー方針 2026-07-12）。未登録の URL は直リンクにフォールバック。
+/** いまの raw と一致している WARP の写し（data/warp.json） */
+const WARP_COPIES = new Map(
+  loadWarpLedger().flatMap((e) => {
+    const sha = readRawMeta(e.sourceId)?.files.find((f) => f.fetchedFrom === e.url)?.sha256;
+    return isUsableWarp(e, sha) ? [[warpKey(e.sourceId, e.url), e] as const] : [];
+  }),
+);
 const ARCHIVES = (() => {
   const p = join(DATA_DIR, "archives.json");
-  if (!existsSync(p)) return {} as Record<string, string>;
-  const entries = archivesLedgerSchema.parse(readJson(p)).entries;
-  return Object.fromEntries(entries.map((e) => [e.url, e.waybackUrl]));
+  const entries = existsSync(p) ? archivesLedgerSchema.parse(readJson(p)).entries : [];
+  const out: Record<string, string> = Object.fromEntries(entries.map((e) => [e.url, e.waybackUrl]));
+  // WARP の一致した写しは、Wayback の写しが無いか、raw と一致しないと分かっているときに使う（2027-01-01〜）
+  const bad = new Set(entries.filter((e) => e.sha256Match === false).map((e) => e.url));
+  for (const e of WARP_COPIES.values()) if (!out[e.url] || bad.has(e.url)) out[e.url] = e.warpUrl;
+  return out;
 })();
-/** URL → Wayback コピー（未登録なら元 URL のまま） */
+/** URL → 第三者の写し（Wayback、無ければ WARP。どちらも無ければ元 URL のまま） */
 const wayback = (url: string): string => ARCHIVES[url] ?? url;
 /** 魚拓サービスの URL か（＝この URL 自体が保存版で、発行元の生 URL ではない） */
 const isArchiveUrl = (url: string): boolean => /^https?:\/\/(web\.archive\.org|warp\.ndl\.go\.jp)\//.test(url);
@@ -8739,6 +8750,14 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       ...(f.excerpt ? { excerpt: `抜粋（全${f.excerpt.originalPages}ページのうち p.${f.excerpt.pages.join("・")}）・元の PDF の sha256 ${f.excerpt.originalSha256.slice(0, 12)}…` } : {}),
     }));
     const arch = archiveEntries.filter((a) => a.sourceId === s.id && a.kind === "file");
+    // WARP の写しは**カードが指す資料（先頭の URL）のもの**だけを出す。別のファイルの写しを、この資料の写しとして見せない
+    const warp = WARP_COPIES.get(warpKey(s.id, s.urls?.[0] ?? s.url ?? ""));
+    // 一覧の資料名は先頭のファイルを開くので、先頭のファイルの写しを優先する
+    const first = meta?.files[0]?.fetchedFrom;
+    const wb = arch.find((a) => a.sha256Match === true && a.url === first) ?? arch.find((a) => a.sha256Match === true);
+    const wbUnchecked = arch.find((a) => a.sha256Match !== false && a.url === first) ?? arch.find((a) => a.sha256Match !== false);
+    const copy = wb ? { href: wb.waybackUrl, url: wb.url } : warp ? { href: warp.warpUrl, url: warp.url } : wbUnchecked ? { href: wbUnchecked.waybackUrl, url: wbUnchecked.url } : undefined;
+    const hasCopy = (url: string) => WARP_COPIES.has(warpKey(s.id, url)) || arch.some((a) => a.url === url && a.sha256Match === true);
     // トップページを指定する発行元や、原案と修正書を一緒に掲載する年度では、
     // /sources・/coverage の補助リンクも同じ入口にそろえる。
     const linksToPublisherHome = s.url && s.landingPage && /^https?:\/\/[^/]+\/$/.test(s.landingPage);
@@ -8748,6 +8767,7 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
     const originUrl = cardLanding ?? sourceUrl;
     // 保存版を原典にした場合も、市指定の入口と原本の保存状況は独立している。
     const isArchiveOrigin = isArchiveUrl(sourceUrl);
+    const copyFile = meta?.files.find((f) => f.fetchedFrom === (copy?.url ?? sourceUrl))?.filename;
     // 会派の無い議会は会派別議席を持たないので、実際に載せているものを書く
     const usedDoc = s.parser === "council-transcribed" ? anyParsedDocSchema.parse(readJson(parsedPath(s.id))) : null;
     const used =
@@ -8766,7 +8786,7 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       license: s.license, licenseClass: sourceLicenseClass(s),
       originUrl, landingPage: s.landingPage ?? null, files,
       ...(amended && cardLanding ? { preferLandingPage: true } : {}),
-      archived: arch.length > 0 || isArchiveOrigin,
+      archived: arch.length > 0 || warp !== undefined || isArchiveOrigin,
       archiveOrigin: isArchiveOrigin,
       // ⚠ 魚拓リンクには **sha256 が不一致と分かっている捕捉を出さない**（2026-09-03・三鷹 R8）。
       //   `attach_37785_1.pdf` のような「今年度用に毎年上書きされる URL」では、台帳の捕捉が**同じ URL に置かれていた
@@ -8775,9 +8795,12 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       //   ⚠ `archived` のバッジは従来どおり「エントリがある」で点く（照合済みかは `shaVerified` が別に持つ）。
       archiveUrl:
         cardLanding ? ARCHIVES[cardLanding] ?? (isArchiveUrl(cardLanding) ? cardLanding : null) :
-          (arch.find((a) => a.sha256Match === true) ?? arch.find((a) => a.sha256Match !== false))?.waybackUrl ??
-          (isArchiveOrigin ? sourceUrl : null),
-      shaVerified: arch.some((a) => a.sha256Match === true),
+          copy?.href ?? (isArchiveOrigin ? sourceUrl : null),
+      // 複数ファイルの資料では、写しがどのファイルのものかを持たせる（別のファイルのドロワーに出さない）
+      // 掲載ページの写しは全部のファイルに共通なので付けない
+      ...(files.length > 1 && !cardLanding ? { archiveFile: copyFile ?? "" } : {}),
+      // WARP で照合✓を付けるのは、原本の全部に一致する写しがあるときだけ
+      shaVerified: arch.some((a) => a.sha256Match === true) || (warp !== undefined && (meta?.files ?? []).every((f) => hasCopy(f.fetchedFrom))),
     };
   };
 

@@ -39,6 +39,8 @@ export interface CoverageSource {
   archived: boolean;
   archiveOrigin: boolean;
   archiveUrl: string | null;
+  /** 複数ファイルの資料で、`archiveUrl` がどのファイルの写しか（掲載ページの写しなど、全部に共通なら無い） */
+  archiveFile?: string;
   shaVerified: boolean;
 }
 export interface CoverageEntity {

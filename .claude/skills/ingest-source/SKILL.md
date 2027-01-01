@@ -1,6 +1,6 @@
 ---
 name: ingest-source
-description: 一次資料を「予算トレース」に収録する手続き（registry 登録 → fetch → parse → validate → archive → derive → アプリ配線 → docs 追記）を最後まで通す。新しい自治体を budget 階層に追加するとき、既存自治体・資料の新年度版を追加するとき、発見済みの資料を実際にアプリへ載せるときに使う。資料がどこにあるか未確定なら、先に source-scout サブエージェントで発見フェーズを回す。
+description: 一次資料を「予算トレース」に収録する手続き（registry 登録 → fetch → parse → validate → derive → アプリ配線 → docs 追記）を最後まで通す。新しい自治体を budget 階層に追加するとき、既存自治体・資料の新年度版を追加するとき、発見済みの資料を実際にアプリへ載せるときに使う。資料がどこにあるか未確定なら、先に source-scout サブエージェントで発見フェーズを回す。
 ---
 
 # 一次資料の収録
@@ -113,32 +113,29 @@ git diff --unified=0 data/parsed/*.json | grep '^[-+]' | grep -v '^[-+][-+]' | g
 `status: needs_review` のまま先へ進まない。warning は内容を読んで、**原典側の誤り**なら
 docs に記録して許容（実例: 伊賀市の1千円不整合、統計書 R3 歳出の前年値コピー）。
 
-## 4. archive（Wayback へ即登録）
+## 4. 第三者の写し（巡の中では取らない）
+
+**先に国立国会図書館 WARP、足りない分だけ Wayback**（2027-01-01〜・docs/data-strategy.md「エビデンス3層」）。
+WARP は自治体のサイトを年4回集めるので、取得した直後に確かめても載っていない。**収録の PR では何もしなくてよい**。
 
 ```bash
-# fetch の直後に、その巡で足した資料を全部まとめて「要求だけ」出す（数分で終わる）
-bun run pipeline:archive <sourceId...> --submit-only
-# …parse・validate・derive・レビューは結果を待たずに進める…
-# PR を仕上げる最後の derive の直前に、結果をまとめて確かめて台帳に書く
-bun run pipeline:archive --resolve-only
+# 発行元がすぐ消しそうな資料（差し替え予告・期間限定の掲載）だけ、WARP を待たずに Wayback へ
+bun run pipeline:archive <sourceId...> --now
 ```
 
-**取得したら即座に要求する**。発行元の削除は現実に起きる（甲府市 R4・R5 予算資料が実例。削除後は
-登録もできない）。`sha256Match: false` は別版を指している印 → `--force` で再登録。
-同一パスへ上書きされる資料（財政事情）は版が変わるたび `--force`。
-`web.archive.org` / WARP 由来の URL は対象外（それ自体が恒久アーカイブ）。
+あとからまとめて揃える（親セッションか人が流す。どちらも1日の上限で止まるので、続きは日を改める）:
 
-**結果は待たない**（2026-11-12）。Wayback の保存は SPN2 の待ち行列で数分〜十数分かかり、資料ごとに完了を待つと
-巡の大半が待ち時間になっていた。要求は fetch の直後に出す（発行元が消す前に写しを頼むのが目的なので、それで足りる）。
-結果は、レビューなどで時間が経ったあとの `--resolve-only` で拾う。そのときに決まっていないジョブは次の実行が拾い、
-控え（`data/.archive-jobs.json`）が消えても CDX の既存の捕捉として見つかる（台帳は失われない）。
-`--submit-only` の実行中も archive のロックは生きているので、**終わってから derive する**。ロック中の derive は止まる。
-待つのは `bun run pipeline:archive --wait-only`（`pgrep` で待たない）。
-「✗ 未確認」には理由が付く。`SPN が3回続けて失敗` と出て残りが「省略」になったら、SPN が落ちている。
-戻ったかを台帳の捕捉日か `bun run pipeline:archive-attempts` で確かめてから流し直す。
-`3回続けて未確認` と出た URL は、発行元がクローラを弾いている疑いがある（UA を3通り当てる）。
-本体の `.env` に archive.org のキーがあれば認証つき SPN2 で要求する。最後に「結果待ちのジョブ N 件」と出ても台帳は壊れていない
-（derive・コミットしてよい。残りは次の実行の最初か `--resolve-only` で拾う）。
+```bash
+bun run pipeline:warp --limit 50        # 取得の古い順に、raw と sha256 が一致する写しを探す → data/warp.json
+bun run pipeline:archive --pending      # WARP で賄えないと決まったファイルと HTML だけを登録 → data/archives.json
+```
+
+- WARP で賄えないと決まるのは、館内限定か、取得から150日たっても無い・開けない・一致しないとき
+- 掲載ページ（landingPage）は登録しない（要るときは `--landing`）。抜粋を原本にした資料はどちらも対象外
+- 同一パスへ上書きされる資料（財政事情）は、版が変わるたび `--force`
+- **「web.archive.org に止められている」と出たら流さない**。3日たつまでは、コマンドも1回もアクセスしない。
+  回線や UA を変えて避けない
+- ロックの生きている間の derive は止まる。待つのは `bun run pipeline:archive --wait-only`（`pgrep` で待たない）
 
 ③自サーバー配信（`public/sources/`）は `pipeline/sync-public-sources.ts` が dev/build 前段で
 自動。**新しい形式を足したらドロワーの表示手段**（PDF=PdfViewer / HTML=HtmlViewer /

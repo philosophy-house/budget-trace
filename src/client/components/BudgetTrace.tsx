@@ -2203,7 +2203,7 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
                         open: () =>
                           openViewer({
                             url: f.localUrl, title: src.title, sub: `${f.filename} ・ ${f.fetchedAt} 取得`,
-                            originUrl: src.originUrl, archiveUrl: src.archiveUrl ?? src.originUrl,
+                            originUrl: src.originUrl, archiveUrl: D.archiveUrlForFile(src, f.filename) ?? src.originUrl,
                           }),
                       })),
                     })),
@@ -2497,7 +2497,7 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
                     title: c.title,
                     sub: `${c.publisher}・${c.fiscalYear}`,
                     originUrl: c.originUrl,
-                    archiveUrl: c.archiveUrl ?? c.originUrl,
+                    archiveUrl: D.archiveUrlForFile(c, f.filename) ?? c.originUrl,
                   })
               : null,
           };

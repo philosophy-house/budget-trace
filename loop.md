@@ -111,18 +111,14 @@
 
 ### 収録
 
-- `/ingest-source` を最後まで通す（registry 登録 → fetch → parse → validate → archive → derive →
+- `/ingest-source` を最後まで通す（registry 登録 → fetch → parse → validate → derive →
   アプリ配線 → docs 追記）。手順を省いて近道しない。
-- **`pipeline:archive` は直列**（複数プロセスを同時に走らせない。台帳を丸ごと上書きする）。
-  ワークツリーごとのロックがあり、2本目は止まる（`--wait` で待つ。待つだけなら `--wait-only`）。
-  SPN の要求の間隔は全ワークツリーで共有される。SPN が続けて落ちると、その実行は残りの要求を省いて終わる
-  （「省略」と出る）。戻ったかは台帳の捕捉日か `bun run pipeline:archive-attempts` で確かめてから流し直す。
-  本体のチェックアウトの `.env` に archive.org のキーがあれば**認証つき SPN2** で要求する（`--check-auth` で確かめる）。
-  要求を出し切ってから結果をまとめて確かめ、待ちきれなかったジョブは `data/.archive-jobs.json` に残る
-  （次の実行か `--resolve-only` で拾う。**残っていても台帳は壊れていないので derive・コミットしてよい**）。
-  **巡では結果を待たない**（2026-11-12）: fetch の直後に巡の資料を全部まとめて `pipeline:archive <id...> --submit-only`、
-  PR を仕上げる最後の derive の直前に `pipeline:archive --resolve-only`。資料ごとに実行しない（手順は ingest-source §4）。
-  Wayback のレート制限に当たったら残りは次巡へ回し、台帳を自分で開いて登録数を確認する（件数の報告を信じない）。
+- **第三者の写しは巡の中で取らない**（2027-01-01〜）。Wayback への一括登録が web.archive.org に「大量の自動アクセス」と
+  見なされ、回線ごと止められたため。先に国立国会図書館 WARP（`pipeline:warp`）を確かめ、足りない分だけ
+  `pipeline:archive --pending` で少しずつ登録する。どちらも親セッションか人が、1日の上限の中で流す。
+  例外は**発行元がすぐ消しそうな資料**（差し替え予告・期間限定の掲載）だけで、`pipeline:archive <id> --now`。
+- `pipeline:warp` と `pipeline:archive` は直列（ワークツリーごとのロックが共通。待つだけなら `--wait-only`）。
+  「止められている」「今日の上限」と出たら、その日は流さない。**見張りのために繰り返しアクセスしない**。
 - **団体コードは総務省の原本から引く**（偵察の申告もプロンプトの数字も根拠にしない）。
 - **款名・事業名は全件目視する**（validate は Σ しか見ない。表示専用フィールドのゲートは目視の代わりにならない）。
 - パーサ本体を触ったら**同じパーサの既存全ソースを再 parse し、`parsedAt` 以外の差分ゼロ**を確認する。

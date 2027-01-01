@@ -1,5 +1,12 @@
 // [1]→ 一次資料の外部アーカイブ（Wayback Machine）登録。
-// 使い方: bun run pipeline:archive [sourceId...] [--force] [--submit-only | --resolve-only]
+// 使い方: bun run pipeline:archive <sourceId...> [--now] [--landing] [--force] [--submit-only | --resolve-only]
+//         bun run pipeline:archive --captures <URL...>   （捕捉の一覧を見るだけ・偵察用）
+//         bun run pipeline:archive --pending   （WARP で賄えないと決まった資料だけ。1日の上限で止まる）
+//
+// ⚠ **第三者の写しは WARP が先**（2027-01-01〜・pipeline/warp.ts）。ここで登録するのは、WARP で賄えないと
+//   決まったファイルと HTML だけ。掲載ページは --landing、発行元がすぐ消しそうな資料は --now を付ける。
+//   web.archive.org への要求は waFetch に集め、1日の上限と停止の印を全ワークツリーで共有する
+//
 //   sourceId は複数並べられる（巡で足した資料を1回の実行にまとめる — 要求を出し切ってから結果をまとめて確かめるので、
 //   資料ごとに実行するより速い。2026-11-12）
 //
@@ -49,11 +56,13 @@ import {
   readJobs,
   recordAttempt,
   waitForArchiveLock,
-  waitForSpnSlot,
+  waitForSlot,
   writeJobs,
   type AttemptOutcome,
   type QueuedJob,
 } from "./lib/archive-state";
+import { waFetch } from "./lib/wayback-client";
+import { isHtmlFile, isUsableWarp, loadWarpLedger, warpKey, warpSettledWithout } from "./lib/warp";
 import { archivesLedgerSchema, type ArchiveEntry } from "./types";
 
 const ARCHIVES_PATH = join(DATA_DIR, "archives.json");
@@ -69,7 +78,7 @@ const AUTH = IA_KEYS ? `LOW ${IA_KEYS.access}:${IA_KEYS.secret}` : null;
 const SPN_INTERVAL_MS = Number(process.env.ARCHIVE_SPN_INTERVAL_MS ?? (AUTH ? 10_000 : 30_000));
 // ジョブの結果の確かめ方。要求を出し切った後、全部が決まるか待ち時間が尽きるまで問い合わせる
 const RESOLVE_WAIT_MS = Number(process.env.ARCHIVE_RESOLVE_WAIT_MS ?? 15 * 60_000);
-const RESOLVE_POLL_MS = 20_000;
+const RESOLVE_POLL_MS = 120_000; // 1回ごとに要求を使う（1日の上限がある）ので、細かく見に行かない
 // SPN2 の状態の照会が消えるまで（公開文書で約1時間）。これより古いジョブは CDX で決める
 const STATUS_TTL_MS = 50 * 60_000;
 // これより古いのに捕捉が見つからないジョブは諦めて控えから外す（次の実行で要求し直す）
@@ -123,7 +132,7 @@ async function snapshots200(url: string, retry = true): Promise<Snapshot[]> {
     if (attempt > 0) await sleep(BACKOFF_MS[attempt - 1]!);
     let res: Response;
     try {
-      res = await fetch(api, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(CDX_TIMEOUT_MS) });
+      res = await waFetch(api, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(CDX_TIMEOUT_MS) });
     } catch (e) {
       last = `接続できない（${e instanceof Error ? e.message : String(e)}）`;
       continue;
@@ -245,7 +254,7 @@ async function verifySnapshot(sourceId: string, url: string, timestamp: string):
   for (let attempt = 1; attempt <= VERIFY_TRIES; attempt++) {
     if (attempt > 1) await sleep(VERIFY_RETRY_MS);
     try {
-      const res = await fetch(`https://web.archive.org/web/${ts}id_/${url}`, {
+      const res = await waFetch(`https://web.archive.org/web/${ts}id_/${url}`, {
         headers: { "User-Agent": UA },
         signal: AbortSignal.timeout(VERIFY_TIMEOUT_MS),
       });
@@ -345,7 +354,7 @@ type SaveResult =
 /**
  * Save Page Now に登録を要求する（結果はジョブの照会か CDX で確認）。
  * **断られた理由を潰さない**（2026-10-31）— 以前は boolean で、520（SPN 全体の停止）も 429（回数の上限）も
- * 403（拒否）も同じ「未確認」になっていた。間隔は全ワークツリーで共有する（waitForSpnSlot）。
+ * 403（拒否）も同じ「未確認」になっていた。間隔は全ワークツリーで共有する（waitForSlot）。
  */
 const requestSave = (url: string): Promise<SaveResult> => (AUTH ? requestSaveAuth(url, AUTH) : requestSaveAnonymous(url));
 
@@ -367,7 +376,7 @@ async function waitForUserSession(auth: string): Promise<void> {
   const until = Date.now() + 5 * 60_000;
   while (Date.now() < until) {
     try {
-      const res = await fetch(`https://web.archive.org/save/status/user?_t=${Date.now()}`, {
+      const res = await waFetch(`https://web.archive.org/save/status/user?_t=${Date.now()}`, {
         headers: { "User-Agent": UA, Accept: "application/json", Authorization: auth },
         signal: AbortSignal.timeout(15_000),
       });
@@ -391,10 +400,10 @@ async function requestSaveAuth(url: string, auth: string): Promise<SaveResult> {
       console.log(`  … ${last.outcome === "rate-limited" ? "429" : "同時実行の上限"}。${BACKOFF_MS[attempt - 1]! / 1000}秒待って再要求`);
       await sleep(BACKOFF_MS[attempt - 1]!);
     }
-    await waitForSpnSlot(SPN_INTERVAL_MS);
+    await waitForSlot("spn", SPN_INTERVAL_MS);
     let res: Response;
     try {
-      res = await fetch("https://web.archive.org/save", {
+      res = await waFetch("https://web.archive.org/save", {
         method: "POST",
         headers: {
           "User-Agent": UA,
@@ -446,10 +455,10 @@ async function requestSaveAnonymous(url: string): Promise<SaveResult> {
       console.log(`  … 429。${BACKOFF_MS[attempt - 1]! / 1000}秒待って再要求`);
       await sleep(BACKOFF_MS[attempt - 1]!);
     }
-    await waitForSpnSlot(SPN_INTERVAL_MS);
+    await waitForSlot("spn", SPN_INTERVAL_MS);
     let res: Response;
     try {
-      res = await fetch(`https://web.archive.org/save/${url}`, {
+      res = await waFetch(`https://web.archive.org/save/${url}`, {
         headers: { "User-Agent": UA },
         redirect: "follow",
         signal: AbortSignal.timeout(SAVE_TIMEOUT_MS),
@@ -504,7 +513,7 @@ async function readHead(res: Response, limit: number): Promise<string> {
 /** SPN を止めたときに状態を添える（待ち行列が詰まっているのか、匿名だけ落ちているのかの手掛かり） */
 async function spnSystemStatus(): Promise<string> {
   try {
-    const res = await fetch("https://web.archive.org/save/status/system", {
+    const res = await waFetch("https://web.archive.org/save/status/system", {
       headers: { "User-Agent": UA },
       signal: AbortSignal.timeout(15_000),
     });
@@ -536,6 +545,16 @@ const cliArgs = process.argv.slice(2);
 const ids = cliArgs.filter((a) => !a.startsWith("--"));
 const force = cliArgs.includes("--force");
 
+// ある URL の捕捉の一覧を見る（偵察用）。curl で索引を直接引かない — 上限と停止の印を通らない
+if (cliArgs.includes("--captures")) {
+  for (const url of ids) {
+    const snaps = await snapshots200(url, false);
+    console.log(`${url}: ${snaps.length} 件`);
+    for (const x of snaps) console.log(`  ${x.waybackUrl}`);
+  }
+  process.exit(0);
+}
+
 // 待つだけ（derive の前などに）。`pgrep` の待ちループは自分のコマンドラインに当たる（メモリ wait-loop-matches-itself）
 if (cliArgs.includes("--wait-only")) {
   await waitForArchiveLock();
@@ -548,7 +567,7 @@ if (cliArgs.includes("--check-auth")) {
     console.log("キーが見つからない（IA_S3_ACCESS_KEY / IA_S3_SECRET_KEY。環境変数か本体のチェックアウトの .env）。匿名の SPN で動く");
     process.exit(1);
   }
-  const res = await fetch(`https://web.archive.org/save/status/user?_t=${Date.now()}`, {
+  const res = await waFetch(`https://web.archive.org/save/status/user?_t=${Date.now()}`, {
     headers: { "User-Agent": UA, Accept: "application/json", Authorization: AUTH },
     signal: AbortSignal.timeout(30_000),
   }).catch((e: unknown) => e as Error);
@@ -569,6 +588,17 @@ if (unknownIds.length > 0) {
 const targets = SOURCES.filter((s) => !s.fixture && (ids.length === 0 || ids.includes(s.id)));
 if (targets.length === 0) {
   console.error(`対象のソースがありません（fixture だけ）: ${ids.join(", ")}`);
+  process.exit(1);
+}
+
+// 全資料を一度に当てない（2027-01-01〜）。まだ写しの無い資料を拾うなら --pending（1日の上限で止まる）
+const pending = cliArgs.includes("--pending");
+if (ids.length === 0 && !pending && !cliArgs.includes("--resolve-only")) {
+  console.error("資料の id を渡すか、--pending（WARP で賄えないと決まった資料だけを登録）を付けてください");
+  process.exit(1);
+}
+if (pending && (ids.length || force)) {
+  console.error("--pending は id や --force と一緒に使えない");
   process.exit(1);
 }
 
@@ -741,7 +771,7 @@ async function fetchJobStatuses(ids: string[], auth: string): Promise<Map<string
   for (let i = 0; i < ids.length; i += 50) {
     const chunk = ids.slice(i, i + 50);
     try {
-      const res = await fetch("https://web.archive.org/save/status", {
+      const res = await waFetch("https://web.archive.org/save/status", {
         method: "POST",
         headers: {
           "User-Agent": UA,
@@ -768,6 +798,7 @@ async function fetchJobStatuses(ids: string[], auth: string): Promise<Map<string
  * `deadline` まで、全部が決まるか待ち時間が尽きるまで繰り返す（今すぐなら1回だけ）。
  */
 async function resolveJobs(deadline: number): Promise<void> {
+  const indexTries = new Map<string, number>();
   for (let round = 0; jobs.length > 0; round++) {
     if (round > 0) {
       if (Date.now() >= deadline) break;
@@ -780,6 +811,7 @@ async function resolveJobs(deadline: number): Promise<void> {
         const st = statuses.get(j.jobId);
         if (st?.status === "success" && st.timestamp) {
           j.capturedTs = st.timestamp;
+          writeJobs(jobs); // 途中で終えても、成功したことを失わない
         } else if (st?.status === "error" && !jobExpired(st)) {
           const type = classifyStatusExt(st.status_ext);
           const detail = `${st.status_ext ?? "error"}${st.message ? `（${st.message.slice(0, 160)}）` : ""}`;
@@ -795,6 +827,10 @@ async function resolveJobs(deadline: number): Promise<void> {
         }
       }
       // ここに来るのは「成功して捕捉の時刻が分かった」か「照会が消えた・返らなかった」ジョブ。CDX で決める
+      // 索引に載るまで数十分〜半日かかることがある。この実行では2回まで見て、残りは次の実行に回す
+      const tries = (indexTries.get(j.jobId) ?? 0) + 1;
+      if (tries > 2) continue;
+      indexTries.set(j.jobId, tries);
       let snaps: Snapshot[];
       try {
         snaps = await snapshots200(j.url, false);
@@ -828,6 +864,40 @@ if (jobs.length) {
   await resolveJobs(Date.now());
 }
 const resolveOnly = cliArgs.includes("--resolve-only");
+const warpLedger = new Map(loadWarpLedger().map((e) => [warpKey(e.sourceId, e.url), e]));
+const notNeeded = new Map<string, number>();
+/** Wayback に登録しない理由。登録するなら null */
+function waybackNotNeeded(sourceId: string, url: string, kind: "file" | "landing"): string | null {
+  const landing = cliArgs.includes("--landing");
+  if (kind === "landing" && !landing) return "掲載ページ。要るときは --landing";
+  if (force) return null;
+  const prior = ledger.find((x) => x.sourceId === sourceId && x.url === url);
+  if (pending && recentlyRefused.has(url)) return "2週間以内に断られた";
+  const raw = rawFileOf(sourceId, url);
+  if (kind === "landing" || !isVerifiable(sourceId, url) || (raw && isHtmlFile(raw.filename))) {
+    // HTML は WARP の写しと照合できないので、はじめから Wayback に登録する。使った版より古い捕捉しか無い行は、
+    // 資料を指定したときだけ取り直しを試す（全体を拾う --pending で一斉に動かさない）
+    const floor = versionFloor(sourceId, url);
+    const stale = prior !== undefined && floor !== null && prior.waybackTimestamp < floor;
+    return prior && (pending || !stale) ? "登録済み" : null;
+  }
+  if (prior?.sha256Match === true && prior.rawSha256 !== undefined && prior.rawSha256 === raw?.sha256) return "登録済み・照合済み";
+  const warp = warpLedger.get(warpKey(sourceId, url));
+  if (isUsableWarp(warp, raw?.sha256)) return "WARP に一致する写しがある";
+  // 別版しか無い URL は、索引と照合を毎回やり直しても変わらない（--pending の1日の枠を食いつぶす）
+  if (pending && prior?.sha256Match === false) return "別版・不完全な写しだけがある。取り直すなら id を指定して --force";
+  // 照合に失敗した写し（再生できない捕捉など）も、毎回やり直すと1日の枠を食いつぶす
+  if (pending && prior?.sha256Verified === false && Date.now() - Date.parse(prior.checkedAt) < 14 * 86_400_000) return "2週間以内に照合できなかった";
+  if (cliArgs.includes("--now")) return null;
+  if (!raw) return "手で投入した資料で、WARP と照合できない。登録するなら --now";
+  return warpSettledWithout(warp, raw) ? null : "先に WARP を確かめる（pipeline:warp）。急ぐときは --now";
+}
+/** 2週間以内に発行元か SPN に断られた URL（--pending で毎日同じものを頼み直さない） */
+const recentlyRefused = new Set(
+  readAttempts()
+    .filter((a) => a.outcome === "rejected" && Date.now() - Date.parse(a.at) < 14 * 86_400_000)
+    .map((a) => a.url),
+);
 outer: for (const source of resolveOnly ? [] : targets) {
   const urls: { url: string; kind: "file" | "landing" }[] = [
     // 抜粋だけを原本にした資料（registry の excerpts）は、全体版の写しを第三者のサーバーに増やさない
@@ -837,6 +907,15 @@ outer: for (const source of resolveOnly ? [] : targets) {
   for (const { url, kind } of urls) {
     // WARP（国立国会図書館）／Wayback 由来の URL はそれ自体が恒久アーカイブなので登録しない
     if (url.includes("warp.ndl.go.jp") || url.includes("web.archive.org")) continue;
+    // **WARP を先に使う**（2027-01-01〜・docs/data-strategy.md）。ここで決まるものは web.archive.org に触らない
+    {
+      const why = waybackNotNeeded(source.id, url, kind);
+      if (why) {
+        notNeeded.set(why, (notNeeded.get(why) ?? 0) + 1);
+        if (!pending) console.log(`- 登録しない ${source.id} ${kind}（${why}）`);
+        continue;
+      }
+    }
     const t0 = Date.now();
     const log = (outcome: AttemptOutcome, extra: { http?: number; detail?: string } = {}) => {
       outcomes.set(outcome, (outcomes.get(outcome) ?? 0) + 1);
@@ -1037,6 +1116,7 @@ console.log(`\n台帳: ${ARCHIVES_PATH}`);
 console.log(
   `新規登録 ${saved} / 登録済み ${already} / 未確認 ${failed}${skipped ? ` / 省略 ${skipped}` : ""}（計 ${final.length} 件）`,
 );
+if (notNeeded.size) console.log(`  登録しなかった: ${[...notNeeded].map(([k, v]) => `${k} ${v}`).join("・")}`);
 const breakdown = [...outcomes].map(([k, v]) => `${k} ${v}`).join("・");
 if (breakdown) console.log(`  結末の内訳: ${breakdown}（記録: bun run pipeline:archive-attempts）`);
 if (AUTH) console.log(`  認証つき SPN2: 受付 ${submitted} 件`);
