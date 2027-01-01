@@ -1959,7 +1959,7 @@ export default function BudgetTraceView({ v }: { v: any }) {
                             <a href={src.originUrl} target="_blank" rel="noopener noreferrer" style={S("font-size:11px; color:#5C6B77; text-decoration:none;")}>発行元 ↗</a>
                           )}
                           {src.archiveUrl && (
-                            <a href={src.archiveUrl} target="_blank" rel="noopener noreferrer" style={S("font-size:11px; color:#5C6B77; text-decoration:none;")}>魚拓 ↗</a>
+                            <a href={src.archiveUrl} target="_blank" rel="noopener noreferrer" style={S("font-size:11px; color:#5C6B77; text-decoration:none;")}>{src.archiveUrl.includes("warp.ndl.go.jp") ? "国立国会図書館 WARP ↗" : "魚拓 ↗"}</a>
                           )}
                           {src.licenseClass === "permission-required" && (
                             <span style={S("font-size:10px; color:#8A4B1F; border:1px solid #EFD4BE; border-radius:999px; padding:0 7px;")}>要許可</span>
@@ -1982,7 +1982,7 @@ export default function BudgetTraceView({ v }: { v: any }) {
                         style={S(`border:1px solid #C6D2DA; background:#FFFFFF; border-radius:999px; padding:5px 14px; font-size:12.5px; font-family:'IBM Plex Sans JP',sans-serif; ${v.src.page >= v.src.pages ? "color:#C6D2DA; cursor:default;" : "color:#3A4750; cursor:pointer;"}`)}>次へ →</button>
                     </div>
                   )}
-                  <p style={S("margin:12px 2px 0; font-size:12px; color:#5C6B77; line-height:1.8;")}>資料名をクリックすると<strong style={S("color:#14181C;")}>収録時点の原本コピー</strong>をその場で開きます（発行元の直リンクは中身だけ差し替えられ得るため、主リンクにしていません）。発行元の元ページと Wayback Machine の魚拓は補助リンクです。ただし<strong style={S("color:#8A4B1F;")}>「要許可」の資料はコピーを開かず、発行元（消えている資料は魚拓）へ直接つなぎます</strong>。原本はリポジトリにもアーカイブされ、取得時の SHA-256 ハッシュで来歴を検証できます。利用条件の区分は<button onClick={v.goCoverage} style={S("border:none; background:none; padding:0; color:#1798D0; font-size:12px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif;")}>データ整備状況</button>で全件公開しています。</p>
+                  <p style={S("margin:12px 2px 0; font-size:12px; color:#5C6B77; line-height:1.8;")}>資料名をクリックすると<strong style={S("color:#14181C;")}>収録時点の原本コピー</strong>をその場で開きます（発行元の直リンクは中身だけ差し替えられ得るため、主リンクにしていません）。発行元の元ページと、第三者の写し（Wayback Machine の魚拓か国立国会図書館 WARP）は補助リンクです。ただし<strong style={S("color:#8A4B1F;")}>「要許可」の資料はコピーを開かず、発行元（消えている資料は魚拓）へ直接つなぎます</strong>。原本はリポジトリにもアーカイブされ、取得時の SHA-256 ハッシュで来歴を検証できます。利用条件の区分は<button onClick={v.goCoverage} style={S("border:none; background:none; padding:0; color:#1798D0; font-size:12px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif;")}>データ整備状況</button>で全件公開しています。</p>
                 </section>
                 )}
 
@@ -2029,7 +2029,7 @@ export default function BudgetTraceView({ v }: { v: any }) {
                     発行元 URL がそのまま入る**ので、素で出すと「魚拓（Wayback）」というラベルの
                     リンクが発行元を指す（2026-07-25・北海道 R8 で発覚）。実際に魚拓の URL の
                     ときだけ出す。 */}
-                {/(?:web\.archive\.org|warp\.ndl\.go\.jp)/.test(v.viewer.archiveUrl ?? "") && <a href={v.viewer.archiveUrl} target="_blank" rel="noopener noreferrer" style={S("color:#5C6B77; text-decoration:none;")}>魚拓（Wayback）↗</a>}
+                {/(?:web\.archive\.org|warp\.ndl\.go\.jp)/.test(v.viewer.archiveUrl ?? "") && <a href={v.viewer.archiveUrl} target="_blank" rel="noopener noreferrer" style={S("color:#5C6B77; text-decoration:none;")}>{(v.viewer.archiveUrl ?? "").includes("warp.ndl.go.jp") ? "国立国会図書館 WARP の写し ↗" : "魚拓（Wayback）↗"}</a>}
                 {v.viewer.originUrl && <a href={v.viewer.originUrl} target="_blank" rel="noopener noreferrer" style={S("color:#5C6B77; text-decoration:none;")}>発行元 ↗</a>}
                 <HoverBox as="button" onClick={v.closeViewer} aria-label="閉じる" style={S("border:1px solid #C6D2DA; background:#FFFFFF; color:#5C6B77; border-radius:999px; padding:5px 14px; font-size:12px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif;")} hoverStyle={S("border-color:#1798D0; color:#1798D0;")}>閉じる ✕</HoverBox>
               </div>

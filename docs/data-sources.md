@@ -11642,6 +11642,7 @@ file 40件のうち **39件が sha256 一致**、1件（福山 H30）は **Wayba
 `digest` は **原本の SHA-1 を base32 化した値**なので、手元の raw から計算して突き合わせられる:
 
 ```bash
+# ⚠ 2027-01-01〜 web.archive.org を curl で直接引かない（1日の上限と停止の印を通らない）。止められていないときに1件だけ
 curl -s 'https://web.archive.org/cdx/search/cdx?url=<原本URL>&output=json&fl=timestamp,statuscode,mimetype,digest'
 python3 -c "import hashlib,base64,sys;print(base64.b32encode(hashlib.sha1(open(sys.argv[1],'rb').read()).digest()).decode())" data/raw/<id>/<file>
 ```

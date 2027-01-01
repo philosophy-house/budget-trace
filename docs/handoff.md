@@ -82,7 +82,7 @@ error 0 / warning 0 で収録（data-sources.md §13）。budget 階層 99 → *
 
 **魚拓の残り（web.archive.org がこの回線からのアクセスを止めている。2027-01-01 に確認）**
 - 2026-12-31 の夜から応答が無く、2027-01-01 の朝は 429 で「大量の自動アクセスの疑いで止めている」と返った（コード N3）。archive.org 本体は開ける。前の晩の無応答も同じ理由かは未確認。**解除を待つあいだ、確かめるためのアクセスも繰り返さない**。別の回線や UA の変更で避けない。誤判定として見直しを頼む窓口は info@archive.org（ユーザーが送る）
-- 解除されたら、次の2つを**何日かに分けて少しずつ**渡す（`pipeline:archive <id...> --submit-only` のあと `--resolve-only`）。抜粋にした PDF は自動で除かれる
+- **登録の進め方を変えた**（2027-01-01〜・docs/data-strategy.md「エビデンス3層」）: 先に `pipeline:warp --limit 50` を日を分けて流し、そのあと `pipeline:archive --pending`。止められている間（確認から3日）は、コマンドもアクセスしない。下の一覧は id を渡さなくても、どちらのコマンドも自分で拾う
 - 第8波と九十九里（66件。1件も依頼していない）: aizubange-chogikai-r8 anpachi-chogikai-r8 asahi-nagano-songikai-r8 asahi-yamagata-chogikai-r8 chikuhoku-songikai-r8 chosei-songikai-r8 futaba-chogikai-r8 ginan-chogikai-r8 godo-chogikai-r8 hanawa-chogikai-r8 hinode-tokyo-chogikai-r8 hinohara-songikai-r8 ibigawa-chogikai-r8 iijima-chogikai-r8 ishikawa-fukushima-chogikai-r8 kawabe-gifu-chogikai-r8 kawamata-chogikai-r8 kiso-nagano-chogikai-r8 kitashiobara-songikai-r8 koori-chogikai-r8 kosa-chogikai-r8 kozaki-chogikai-r8 kujukuri-chogikai-r8 kumamura-songikai-r8 kyonan-chogikai-r8 mashiki-chogikai-r8 matsukawa-nagano-chogikai-r8 miharu-chogikai-r8 mikawa-chogikai-r8 minamiaizu-chogikai-r8 minamiaso-songikai-r8 minamiminowa-songikai-r8 minamioguni-chogikai-r8 minowa-chogikai-r8 mitake-gifu-chogikai-r8 miyada-songikai-r8 mutsuzawa-chogikai-r8 nagawa-chogikai-r8 nagomi-chogikai-r8 namie-chogikai-r8 nasu-town-chogikai-r8 nishihara-kumamoto-songikai-r8 nishiki-kumamoto-chogikai-r8 oe-chogikai-r8 reihoku-chogikai-r8 samegawa-songikai-r8 shibayama-chogikai-r8 shimogo-chogikai-r8 shiwa-chogikai-r8 shizukuishi-chogikai-r8 sumita-chogikai-r8 tadami-chogikai-r8 takahata-chogikai-r8 takamori-kumamoto-chogikai-r8 tarui-chogikai-r8 tatsunomachi-chogikai-r8 tohnosho-chogikai-r8 tokyo-mizuho-chogikai-r8 tomika-chogikai-r8 tsunagi-chogikai-r8 wanouchi-chogikai-r8 yahaba-chogikai-r8 yamato-kumamoto-chogikai-r8 yaotsu-chogikai-r8 yoro-chogikai-r8 yuza-chogikai-r8
 - 大口（未依頼）: oguchi-chogikai-r8
 - 捕捉は済んだが索引で確かめられていないもの（45ジョブ。控えは本体の `data/.archive-jobs.json`。26時間で控えから外れるので、その後は id を渡し直す）: ami-chogikai-r8 chihayaakasaka-songikai-r8 fuso-chogikai-r8 harima-chogikai-r8 hatoyama-chogikai-r8 higashichichibu-songikai-r8 inagawa-chogikai-r8 kamigori-chogikai-r8 kamikawa-hyogo-chogikai-r8 kawachi-ibaraki-chogikai-r8 minamisanriku-chogikai-r8 minano-chogikai-r8 misato-saitama-chogikai-r8 miyoshimachi-chogikai-r8 motegi-chogikai-r8 naganohara-chogikai-r8 okagaki-chogikai-r8 onagawa-chogikai-r8 onga-chogikai-r8 sasaguri-chogikai-r8 shichigahama-chogikai-r8 shingu-fukuoka-chogikai-r8 shodoshima-chogikai-r8 sue-chogikai-r8 taishi-osaka-chogikai-r8 taka-chogikai-r8 watari-chogikai-r8
@@ -4428,6 +4428,8 @@ bun -e 'const r=await Bun.file("data/normalized/municipal-accounts/R6.json").jso
   （`resources` も空）のまま待たされ、20:41 に捕捉・20:42 に台帳へ書けた。⇒ **認証で枠は広がるが、IA が混んでいる日の待ちは消えない**。
   同じ試しで、積み残しに数えられていた PDF 2件（太田 R8・藤岡 R7）は **Wayback に sha256 一致の捕捉が既にあった**
   （archive を一度も流していなかっただけ）。積み残しの一部は、SPN が止まっていても archive を1回流せば片付く。
+- ⚠ **下の4本の curl は、いまは使わない**（2027-01-01〜）。web.archive.org への要求は `lib/wayback-client.ts` の1日の上限と停止の印を必ず通す。
+  止められているかは `pipeline:archive` が自分で確かめる。切り分けの考え方だけを残しておく。
 - **⚠⚠ 魚拓が通らないときは4つのエンドポイントを切り分ける**（2026-09-11 に判明）。
   `pipeline:archive` の「✗ 未確認（次回実行で再試行）」は**理由を区別しない**ので、そのまま再試行すると
   何時間でも空振りする。**IA の状態は次の4本を叩けば1回で分かる**:

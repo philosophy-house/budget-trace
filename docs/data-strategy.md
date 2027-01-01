@@ -134,7 +134,7 @@
    R4・R5 予算資料、R3 決算状況ページ）。探索は次の順で行い、見つかった階層を registry に記録する:
    1. **現行サイト** — インデックスページ→年度ページ→資料。リンク切れでも Google の
       インデックスに残る旧 URL を検索して直叩きする（実例あり）
-   2. **Wayback Machine** — CDX API（`web.archive.org/cdx/search/cdx?url=…`）で
+   2. **Wayback Machine** — `bun run pipeline:archive --captures <URL>`（curl で直接引かない・2027-01-01〜）で
       スナップショットを列挙。上書き型 URL は過去版の宝庫（財政事情 PDF の 2021/2024 年版）
    3. **WARP（国立国会図書館インターネット資料収集保存事業）** — 自治体サイトを
       **2005年から四半期ごと**に丸ごと保存している。甲府市は waid/4530。
@@ -149,6 +149,7 @@
       **引き方**: 公式の API `https://warp.ndl.go.jp/collections/timemap/<URL>` が捕捉の一覧を返す（手続き不要。記録が無くても 200）。
       中身は `https://warp.ndl.go.jp/<YYYYMMDD>/<14桁>/<URL>`。館内限定は 403。**直近（2026-12）の捕捉は一覧に載っても
       404 のことがある**ので、404 なら1つ前の捕捉を引く。大量アクセスは遮断される。継続して使うときは連絡を求められている。
+      **写しとして使うのは `pipeline:warp` が sha256 の一致を確かめたものだけ**（`data/warp.json`・判定は `pipeline/lib/warp.ts`）。
    4. **情報公開請求・図書館** — ウェブに一度も載らなかった資料
       （予算書本編・主要な施策の成果報告書・事務事業評価の全詳細票など）の最終手段
 5. **エビデンス3層コピーの原則（2026-07-13 正式化）**: 収録した一次資料は必ず**3つの写し**を持つ。
@@ -156,7 +157,7 @@
    | 層 | 実体 | 役割 |
    | --- | --- | --- |
    | ① 原本のバケット | GCS のバケット `phh-budget-trace-raw` の `raw/<sourceId>/`（2026-12-11〜。それまでは git の `data/raw/`）。sha256 は git の `data/raw-meta/` で固定 | 私たちの原本アーカイブ。パースの入力 |
-   | ② Wayback | `bun run pipeline:archive` → `data/archives.json` 台帳 | **第三者が検証できる**中立な写し。`id_` URL で raw と sha256 突合（`sha256Match`） |
+   | ② 第三者の写し | **先に WARP**: `bun run pipeline:warp` → `data/warp.json`。**足りない分だけ Wayback**: `bun run pipeline:archive --pending` → `data/archives.json`（2027-01-01〜） | **第三者が検証できる**中立な写し。raw と sha256 が一致したものだけを写しとして扱う（HTML は照合できないので Wayback の捕捉日で寄せる） |
    | ③ 自サーバー配信 | `/sources/<sourceId>/<ファイル名>` を関数がその場で①のバケットから返す（`src/app/sources/[...path]/route.ts`・許可リストは `src/server/served-sources.gen.ts`・2026-12-11〜。それまでは `public/sources/` へのコピー） | 画面のエビデンス表示（ドロワー）。**PDF・HTML・Excel の全形式**。⚠ **要許可の資料は配信しない**（下記の例外・2026-07-17） |
 
    **リンクのルール**:
@@ -272,8 +273,10 @@
    本プロジェクトは Git 連携なので当たらない（ビルド出力のサイズは「no upper limit」と明記）。
    ただし `bunx vercel` で CLI デプロイすると 100MB で落ちる。
 
-   **運用**: 新資料は取得（①）したら**即座に② Wayback 登録**（発行元の削除は現実に起きる —
-   甲府市 R4・R5 予算資料が実例。削除後は登録もできず、WARP に残っていたのは幸運）。
+   **運用**（2027-01-01 に改めた・ユーザー判断）: ②は巡の中では取らず、後からまとめて揃える。それまでは取得の直後に
+   全資料を Wayback へ登録していたが、web.archive.org に「大量の自動アクセス」と見なされて回線ごと止められた。
+   WARP の収集は年4回なので、収集の前に発行元から消えた資料は第三者の写しが残らない。**消えそうな資料だけ
+   `pipeline:archive <id> --now`** で先に登録する（甲府市 R4・R5 予算資料は、消えた後に WARP で見つかった）。
    ③は sync が自動。上書き型 URL は版が変わるたび `--force` で再登録。
    WARP 由来の URL は②の対象外（それ自体が国の恒久アーカイブ）
 

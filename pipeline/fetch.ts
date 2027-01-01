@@ -10,6 +10,7 @@ import { tmpdir } from "node:os";
 import { SOURCES, findSource } from "./registry/sources";
 import { rawDir, rawMetaPath, registerRawFile, readRawMeta, writeJson } from "./lib/store";
 import { uploadRawFile } from "./lib/raw-store";
+import { isWaybackUrl, waFetch } from "./lib/wayback-client";
 import { makeExcerpt, pagesLabel, refuseWhole, sha256Hex } from "./lib/excerpt";
 
 // 政府系サイトは既定 UA のプログラム的アクセスを弾くことがあるため、ブラウザ相当の UA を名乗る
@@ -96,7 +97,8 @@ async function registerExcerpt(id: string, url: string, buf: Buffer, ex: NonNull
 
 async function fetchOne(id: string, url: string): Promise<void> {
   console.log(`↓ ${id}: ${url}`);
-  const res = await fetch(url, { headers: FETCH_HEADERS });
+  // 魚拓から取る資料も、間隔・1日の上限・停止の印を通す（lib/wayback-client.ts）
+  const res = await (isWaybackUrl(url) ? waFetch(url, { headers: FETCH_HEADERS }) : fetch(url, { headers: FETCH_HEADERS }));
   if (!res.ok) {
     throw new Error(
       `${id}: HTTP ${res.status}。自動取得が拒否された場合は landingPage から手動取得 → pipeline:ingest してください。`,

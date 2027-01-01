@@ -53,11 +53,11 @@ bun run pipeline:validate <sourceId>            # 整合チェック（検証ゲ
 bun run pipeline:normalize <sourceId> [--force] # parsed → normalized（比較可能化）
 bun run pipeline:fixture                        # e2e 検証用フィクスチャ生成
 bun run pipeline:derive                         # normalized → アプリ用生成モジュール（*.gen.ts）＋ public/ の静的 JSON
-bun run pipeline:archive [sourceId...] [--force] [--wait]  # Wayback Machine へ登録（魚拓台帳 data/archives.json）。ワークツリーごとにロック。巡では資料をまとめて渡す
-bun run pipeline:archive --wait-only            # このワークツリーの archive が終わるまで待つ（pgrep で待たない）
-bun run pipeline:archive --check-auth           # archive.org のキー（本体の .env の IA_S3_ACCESS_KEY / IA_S3_SECRET_KEY）が通るか。捕捉の枠は使わない
-bun run pipeline:archive [id...] --submit-only  # 認証つき SPN2 に登録要求だけ投げる（巡では fetch の直後にこれ。結果は待たない）
-bun run pipeline:archive --resolve-only         # 控えたジョブの結果をまとめて確かめて台帳に書く（巡では最後の derive の直前）
+bun run pipeline:warp [id...] [--limit 50]      # 国立国会図書館 WARP に raw と同じ写しがあるか確かめる（台帳 data/warp.json）。**第三者の写しはこちらが先**
+bun run pipeline:archive --pending              # WARP で賄えないと決まった資料と HTML だけを Wayback へ登録（台帳 data/archives.json）。1日の上限で止まる
+bun run pipeline:archive <id...> [--now] [--landing] [--force]  # 資料を指定して登録。--now は WARP を待たない（発行元がすぐ消しそうなとき）
+bun run pipeline:archive --resolve-only         # 控えたジョブの結果をまとめて確かめて台帳に書く
+bun run pipeline:archive --wait-only            # このワークツリーの archive / warp が終わるまで待つ（pgrep で待たない）
 bun run pipeline:archive-attempts [--since YYYY-MM-DD]  # SPN の試行の結末を日・時間ごとに集計（全ワークツリー共通の記録）
 bun run pipeline:inflight [語...]               # 別セッションの仕掛かり（PR・ブランチ・他ワークツリー）と照合。当たれば exit 1
 bun run pipeline:reparse <id...> | --parser <p>  # まとめて parse → validate し直す（raw は1資料ずつバケットから取って消す。時刻だけの差分は戻す）
@@ -176,7 +176,7 @@ bun run pipeline:raw-check [--all] [--sha256 --sample N]  # raw-meta のファ�
 
 # UI デザイン
 
-**このプロジェクトの既存デザインを尊重する**（専用のデザインシステム文書は置かない。実装が仕様）。UI を追加・変更するときは既存画面の視覚言語に合わせること: IBM Plex Sans JP + IBM Plex Mono、白カード + `#DFE7EC` ボーダー、アクセント `#1798D0`、チャートは `PALETTE`（Okabe-Ito ベースの色覚多様性対応・`src/client/lib/data.ts`）以外の系列色を新設しない。**系列の色は必ず `D.seriesColor(i)` で引く**（`PALETTE[i % length]` を直接書かない）— PALETTE は12色しかなく、款が13以上ある団体（東京都の歳出は18款。**95エンティティ中73が該当**）で**同じチャート内に同色のスライスができる**。`seriesColor` は色相を増やさず**周ごとに明度を振って**これを避ける。**数値は必ず IBM Plex Mono**、金額整形は `fmtOku` / `fmtPerCap` を再利用する。出典チップ（エビデンス）を伴わない数値表示を新設しない。**エビデンス3層コピーの原則**（[docs/data-strategy.md](docs/data-strategy.md) に正式ルール）: 一次資料は ①原本のバケット（GCS。旧・git raw）②Wayback ③自サーバー配信（`/sources/…`。関数がバケットから返す。旧 `public/sources/`）の3つの写しを持ち、**画面のリンクは原則③をドロワーで開く**（PDF=PdfViewer、HTML=サンドボックス iframe、Excel=ダウンロードカード）。発行元・Wayback への直リンクを主リンクにしない — 両者はドロワー内の補助リンク。新しい資料を収録したら fetch → `pipeline:archive`（即時）→ sync（自動）の順で3層を揃える。**例外は「要許可」（`licenseClass === "permission-required"`）の資料**（2026-07-16）: 写しは残したまま**リンクだけ発行元へディープリンク**する（発行元から消えていて魚拓にしかない資料は魚拓へ）。宛先は取得元（raw-meta の `fetchedFrom`）から derive が決めて `evidence-policy.gen.ts` に書き出し、クライアントは `D.evidenceHref` / `D.evidenceAction` と `openViewer` の1か所で振り替える。**エビデンスを開く新しい導線を足すときは必ず `openViewer` を通す**（直接 `/sources/...` を href に置かない）。**歳入・歳出が別ファイルの資料がある**（東京都・練馬・日立 H26〜H24 など78年度分。#257）— `MuniBudget.sourceLocalUrl` は歳入側で、歳出側は `expenditureEvidence`（単一ファイルは null）。側が決まる場面（款別ドリル）では側のファイルを引くこと。derive は側のファイルを **parsed の locator から**決める（registry の `revenueFile` 等はパーサ固有の語彙なので、それで数えると別パーサの資料が漏れる）。アニメーションは `prefers-reduced-motion` に対応させる。
+**このプロジェクトの既存デザインを尊重する**（専用のデザインシステム文書は置かない。実装が仕様）。UI を追加・変更するときは既存画面の視覚言語に合わせること: IBM Plex Sans JP + IBM Plex Mono、白カード + `#DFE7EC` ボーダー、アクセント `#1798D0`、チャートは `PALETTE`（Okabe-Ito ベースの色覚多様性対応・`src/client/lib/data.ts`）以外の系列色を新設しない。**系列の色は必ず `D.seriesColor(i)` で引く**（`PALETTE[i % length]` を直接書かない）— PALETTE は12色しかなく、款が13以上ある団体（東京都の歳出は18款。**95エンティティ中73が該当**）で**同じチャート内に同色のスライスができる**。`seriesColor` は色相を増やさず**周ごとに明度を振って**これを避ける。**数値は必ず IBM Plex Mono**、金額整形は `fmtOku` / `fmtPerCap` を再利用する。出典チップ（エビデンス）を伴わない数値表示を新設しない。**エビデンス3層コピーの原則**（[docs/data-strategy.md](docs/data-strategy.md) に正式ルール）: 一次資料は ①原本のバケット（GCS。旧・git raw）②第三者の写し（国立国会図書館 WARP が先・足りない分だけ Wayback。2027-01-01〜）③自サーバー配信（`/sources/…`。関数がバケットから返す。旧 `public/sources/`）の3つの写しを持ち、**画面のリンクは原則③をドロワーで開く**（PDF=PdfViewer、HTML=サンドボックス iframe、Excel=ダウンロードカード）。発行元・Wayback への直リンクを主リンクにしない — 両者はドロワー内の補助リンク。新しい資料を収録したら fetch のあと、②は巡の中では取らず `pipeline:warp`・`pipeline:archive --pending` で後からまとめて揃える（消えそうな資料だけ `--now`）。**例外は「要許可」（`licenseClass === "permission-required"`）の資料**（2026-07-16）: 写しは残したまま**リンクだけ発行元へディープリンク**する（発行元から消えていて魚拓にしかない資料は魚拓へ）。宛先は取得元（raw-meta の `fetchedFrom`）から derive が決めて `evidence-policy.gen.ts` に書き出し、クライアントは `D.evidenceHref` / `D.evidenceAction` と `openViewer` の1か所で振り替える。**エビデンスを開く新しい導線を足すときは必ず `openViewer` を通す**（直接 `/sources/...` を href に置かない）。**歳入・歳出が別ファイルの資料がある**（東京都・練馬・日立 H26〜H24 など78年度分。#257）— `MuniBudget.sourceLocalUrl` は歳入側で、歳出側は `expenditureEvidence`（単一ファイルは null）。側が決まる場面（款別ドリル）では側のファイルを引くこと。derive は側のファイルを **parsed の locator から**決める（registry の `revenueFile` 等はパーサ固有の語彙なので、それで数えると別パーサの資料が漏れる）。アニメーションは `prefers-reduced-motion` に対応させる。
 
 ## Enter キーは IME 変換確定を無視する
 

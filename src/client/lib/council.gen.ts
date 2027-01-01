@@ -34800,7 +34800,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "箕輪町議会基本条例（平成27年3月19日改正）",
               "localUrl": "/sources/minowa-chogikai-r8/H27jourei.pdf",
               "originUrl": "https://www.town.minowa.lg.jp/material/files/group/21/H27jourei.pdf",
-              "archiveUrl": "https://www.town.minowa.lg.jp/material/files/group/21/H27jourei.pdf"
+              "archiveUrl": "https://warp.ndl.go.jp/20261107/20261107075850/https://www.town.minowa.lg.jp/material/files/group/21/H27jourei.pdf"
             }
           }
         ]
@@ -34810,7 +34810,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年箕輪町議会3月定例会 議決事件の送付について",
         "localUrl": "/sources/minowa-chogikai-r8/reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf",
         "originUrl": "https://www.town.minowa.lg.jp/material/files/group/21/reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf",
-        "archiveUrl": "https://www.town.minowa.lg.jp/material/files/group/21/reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf"
+        "archiveUrl": "https://warp.ndl.go.jp/20261107/20261107054100/https://www.town.minowa.lg.jp/material/files/group/21/reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -79020,7 +79020,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
               "title": "西原村議会基本条例（令和8年4月1日施行）",
               "localUrl": "/sources/nishihara-kumamoto-songikai-r8/3_1914_3059_up_hhphs52s.pdf",
               "originUrl": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf",
-              "archiveUrl": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf"
+              "archiveUrl": "https://warp.ndl.go.jp/20261030/20261030084753/https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf"
             }
           }
         ]
@@ -79030,7 +79030,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "title": "令和8年第1回西原村議会定例会 議決書",
         "localUrl": "/sources/nishihara-kumamoto-songikai-r8/3_1893_2921_up_t73engrx.pdf",
         "originUrl": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf",
-        "archiveUrl": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf"
+        "archiveUrl": "https://warp.ndl.go.jp/20261030/20261030084756/https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf"
       },
       "minutesUrl": null,
       "newsletterUrl": null
@@ -100799,7 +100799,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "title": "令和8年第2回（3月）定例会 賛否が分かれた議案の審議結果表",
           "localUrl": "/sources/koori-chogikai-r8/6184.pdf",
           "originUrl": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf",
-          "archiveUrl": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf"
+          "archiveUrl": "https://warp.ndl.go.jp/20261016/20261016193145/https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf"
         }
       }
     }

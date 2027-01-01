@@ -205,6 +205,10 @@ export interface RestrictedEvidence {
   openLabel: string;
 }
 
+/** 写しへのリンクの文言。WARP は「WARP であることが分かるように」と求めているので名前を出す */
+const archiveLabel = (href: string) =>
+  href.includes('warp.ndl.go.jp') ? '国立国会図書館 WARP の写しで開く ↗' : '魚拓で開く ↗';
+
 /**
  * 自サーバー配信コピーの URL（`/sources/...`。`#page=N` 付き可）→ 外部リンクの宛先。
  * null = 許諾の問題が無い資料なので、これまでどおりコピーをドロワーで開いてよい。
@@ -223,11 +227,11 @@ export function restrictedEvidence(localUrl: string | null | undefined): Restric
     href,
     license: e.license,
     target: e.target,
-    actionLabel: e.mode === 'archive' ? '魚拓で開く ↗' : '発行元で開く ↗',
+    actionLabel: e.mode === 'archive' ? archiveLabel(href) : '発行元で開く ↗',
     // 掲載ページ（HTML）へ振り替える資料は「掲載ページ」と言う — 資料そのものが開くと読ませない
     openLabel:
       e.mode === 'archive'
-        ? '魚拓で開く ↗'
+        ? archiveLabel(href)
         : e.target === 'page'
           ? '発行元の掲載ページを開く ↗'
           : '発行元で開く ↗',
@@ -343,4 +347,23 @@ export function donutBg(items: BudgetNode[], hi: number | null): string {
   let acc = 0; const stops: string[] = [];
   items.forEach((it,i)=>{ const from = acc/total*100; acc += it.v; const to = acc/total*100; const col = seriesColor(i); stops.push(`${(hi==null||hi===i)?col:fadeColor(col)} ${from.toFixed(2)}% ${to.toFixed(2)}%`); });
   return `conic-gradient(${stops.join(', ')})`;
+}
+
+/**
+ * 出典カードの写し（1資料に1つ）を、ファイルごとのドロワーに出してよいか。複数ファイルの資料では、
+ * その写しが**このファイルのもの**と分かるときだけ返す（別のファイルの写しを開かせない）。
+ */
+export function archiveUrlForFile(
+  card: { archiveUrl?: string | null; files: readonly { filename: string }[] },
+  filename: string,
+): string | null {
+  const url = card.archiveUrl ?? null;
+  if (!url || card.files.length <= 1) return url;
+  let tail = url;
+  try {
+    tail = decodeURIComponent(url);
+  } catch {
+    /* %XX が壊れた URL はそのまま比べる */
+  }
+  return tail.endsWith(`/${filename}`) ? url : null;
 }

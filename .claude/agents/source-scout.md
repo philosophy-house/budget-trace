@@ -100,10 +100,13 @@ XLSX に個別事業の「第2号様式 詳細票」が数枚だけ埋め込ま�
 
 資料が現行サイトに無い場合は**発見の4階層**を順に降りる（data-strategy.md）:
 1. 現行サイト（リンク切れでも検索エンジンに残る旧 URL を直叩きしてみる）
-2. Wayback Machine — CDX API: `curl -s 'https://web.archive.org/cdx/search/cdx?url=<URL>&output=json'`
-3. WARP（国立国会図書館・自治体サイトを四半期ごとに全保存。甲府市は waid/4530）—
+2. WARP（国立国会図書館・自治体サイトを四半期ごとに全保存。甲府市は waid/4530）。収集の一覧は公式の API
+   `curl -s 'https://warp.ndl.go.jp/collections/timemap/<URL>'`（1件ごとに6秒以上空ける）—
    **Wayback に無くても WARP にはあることが多い**。機械取得は pywb 実体 URL
    （`warp.ndl.go.jp/<収集日>/<ts>/<元URL>`）を使う
+3. Wayback Machine — `bun run pipeline:archive --captures <URL>`。⚠ **curl で web.archive.org を直接引かない**
+   （2027-01-01 に「大量の自動アクセス」で回線ごと止められた。このコマンドだけが1日の上限と停止の印を通る）。
+   「止められている」と出たら、そこで諦めて報告に書く
 4. 情報公開請求・図書館（＝ウェブでは入手不可という結論。ここに到達したらそう報告する）
 
 ### 2. 実体を取って確認する

@@ -1,0 +1,130 @@
+{
+  "note": "一次資料の国立国会図書館 WARP の写しの台帳。追記: bun run pipeline:warp",
+  "entries": [
+    {
+      "sourceId": "goshogawara-yosansho-r8",
+      "url": "https://www.city.goshogawara.lg.jp/jouhou/sosiki/files/R8_ippan.pdf",
+      "rawSha256": "7f3884abba4c0d6eaa11a8f7ae3dabb434963628c1619a20285170205ee3fa7d",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261015/20261015051243/https://www.city.goshogawara.lg.jp/jouhou/sosiki/files/R8_ippan.pdf",
+      "timestamp": "20261015051243",
+      "checkedAt": "2027-01-01T07:57:36.221Z"
+    },
+    {
+      "sourceId": "koori-chogikai-r8",
+      "url": "https://www.town.koori.fukushima.dbsr.jp/index.php/100000?Template=document&Id=916",
+      "rawSha256": "99aeb5e194eb856f6e16ade9cfd74cca8c85bb31a2d3eb761e96ce4e5face449",
+      "status": "absent",
+      "checkedAt": "2027-01-01T08:01:11.871Z"
+    },
+    {
+      "sourceId": "koori-chogikai-r8",
+      "url": "https://www.town.koori.fukushima.jp/uploaded/attachment/5895.pdf",
+      "rawSha256": "4764bcbd192d54971c918ef0127ce8f5a4ee46b7f971dfb394da0fe46821b83c",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016193100/https://www.town.koori.fukushima.jp/uploaded/attachment/5895.pdf",
+      "timestamp": "20261016193100",
+      "checkedAt": "2027-01-01T08:01:06.541Z"
+    },
+    {
+      "sourceId": "koori-chogikai-r8",
+      "url": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf",
+      "rawSha256": "ed2c2bff59c697cf6a512bab718048628c7faa470b4a276ba4406bc1d9903d0f",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016193145/https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf",
+      "timestamp": "20261016193145",
+      "checkedAt": "2027-01-01T08:00:30.096Z"
+    },
+    {
+      "sourceId": "minano-chogikai-r8",
+      "url": "https://www.town.minano.saitama.jp/section/gikai/573/",
+      "rawSha256": "10b1f0007edabe57ed6911bf82defb80d6bd71beadbf4bf7a79a2c94e94591d4",
+      "status": "in-library",
+      "checkedAt": "2027-01-01T07:58:36.091Z"
+    },
+    {
+      "sourceId": "minano-chogikai-r8",
+      "url": "https://www.town.minano.saitama.jp/wp-content/uploads/2010/11/04259ec65dfdcf6b3718571b24020cd2-5.pdf",
+      "rawSha256": "1e73ea063bdea5b3d4f08c4721d01c0fd68e595e5123010269dccc5334a26902",
+      "status": "absent",
+      "checkedAt": "2027-01-01T07:58:44.763Z"
+    },
+    {
+      "sourceId": "minowa-chogikai-r8",
+      "url": "https://www.town.minowa.lg.jp/material/files/group/21/gikainogaiyou8nendo.pdf",
+      "rawSha256": "77bad44b5ffc28c2a895d11e201e7371fbe97973132bd86b1ccac4cbbfcddde6",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107075814/https://www.town.minowa.lg.jp/material/files/group/21/gikainogaiyou8nendo.pdf",
+      "timestamp": "20261107075814",
+      "checkedAt": "2027-01-01T08:00:18.083Z"
+    },
+    {
+      "sourceId": "minowa-chogikai-r8",
+      "url": "https://www.town.minowa.lg.jp/material/files/group/21/H27jourei.pdf",
+      "rawSha256": "3600fd7d27174d60f4e28a3fc7d2236d90969ff601e3de46e21f363b440f451e",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107075850/https://www.town.minowa.lg.jp/material/files/group/21/H27jourei.pdf",
+      "timestamp": "20261107075850",
+      "checkedAt": "2027-01-01T08:00:06.168Z"
+    },
+    {
+      "sourceId": "minowa-chogikai-r8",
+      "url": "https://www.town.minowa.lg.jp/material/files/group/21/reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf",
+      "rawSha256": "9e4ce995d37292ab76f2db8459169afb0c516d04db0020b217824d8f2060289c",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107054100/https://www.town.minowa.lg.jp/material/files/group/21/reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf",
+      "timestamp": "20261107054100",
+      "checkedAt": "2027-01-01T07:59:54.125Z"
+    },
+    {
+      "sourceId": "nishihara-kumamoto-songikai-r8",
+      "url": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf",
+      "rawSha256": "73078b69752d309069e49384a8a65b01fcef3a2f753b2da4e6cab519b2f94987",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261030/20261030084756/https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf",
+      "timestamp": "20261030084756",
+      "checkedAt": "2027-01-01T07:59:00.177Z"
+    },
+    {
+      "sourceId": "nishihara-kumamoto-songikai-r8",
+      "url": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf",
+      "rawSha256": "1e445d7c40148a3e95f9963743f2266a7bf36752284858d98734ced8e0dc4b16",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261030/20261030084753/https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf",
+      "timestamp": "20261030084753",
+      "checkedAt": "2027-01-01T07:59:18.073Z"
+    },
+    {
+      "sourceId": "osaki-kagoshima-yosansho-r8",
+      "url": "https://www.town.kagoshima-osaki.lg.jp/so_zaisei/documents/r8_tousyo.pdf",
+      "rawSha256": "947c1fce169507fb83760ee524bca7ec9fbde83b652ccf48bafebe95cde7becf",
+      "status": "absent",
+      "checkedAt": "2027-01-01T07:58:08.990Z"
+    },
+    {
+      "sourceId": "uchiko-yosansho-r8",
+      "url": "https://www.town.uchiko.ehime.jp/uploaded/attachment/110229.pdf",
+      "rawSha256": "77ba405a4c3b55cdccaca657aa42f624c9c4993bbc2f7540c5be6791ce21715c",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20260613/20260613104532/https://www.town.uchiko.ehime.jp/uploaded/attachment/110229.pdf",
+      "timestamp": "20260613104532",
+      "checkedAt": "2027-01-01T07:58:00.114Z"
+    },
+    {
+      "sourceId": "wake-yosansho-r8",
+      "url": "https://www.town.wake.lg.jp/material/files/group/1/yosansyoR8.pdf",
+      "rawSha256": "cb9eb7753f0f82cf9e7588c912712971dc17a22e3f3173d1d7bde4cc723a41af",
+      "status": "in-library",
+      "checkedAt": "2027-01-01T07:58:23.949Z"
+    },
+    {
+      "sourceId": "zushi-yosansho-r8",
+      "url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/013/816/r8yosan.pdf",
+      "rawSha256": "5f32a0dfd5de41e0333b158b3e92f75426f51d1803085831284d7b361496fa1e",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261106/20261106131251/https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/013/816/r8yosan.pdf",
+      "timestamp": "20261106131251",
+      "checkedAt": "2027-01-01T07:57:24.377Z"
+    }
+  ]
+}

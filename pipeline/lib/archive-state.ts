@@ -7,7 +7,7 @@
 //   derive は、これが生きていたら止まる（途中の台帳が coverage に焼かれ CI だけ落ちる型・
 //   メモリ no-derive-during-archive）。待つ側は `pgrep` ではなくこのファイルを見る
 //   （`pgrep` の待ちループは自分のコマンドラインに当たる・メモリ wait-loop-matches-itself）。
-// - **SPN の間隔**（リポジトリ共通）… SPN の匿名の枠は **IP ごと**なので、同じ Mac のワークツリーを
+// - **要求の間隔と1日の上限**（リポジトリ共通）… SPN の匿名の枠は **IP ごと**なので、同じ Mac のワークツリーを
 //   いくつ並べても1つの枠を分け合っている（2026-10-31 17:47 に2セッションが同時に回し、
 //   1分に4件を投げた）。要求の時刻をワークツリーをまたいで予約し、間隔を空ける。
 // - **試行の記録**（リポジトリ共通・JSONL）… 「未確認」を型つきで残す。以前は画面に出すだけで、
@@ -151,17 +151,17 @@ export function sharedStateDir(): string {
   return (sharedDirCache = dir);
 }
 
-// ---- SPN の間隔（リポジトリ共通） --------------------------------------------
+// ---- 要求の間隔と1日の上限（リポジトリ共通） ----------------------------------
+
+/** 要求先。相手のサービスごとに、間隔と1日の数を別々に数える */
+export type PacedService = "spn" | "wayback" | "warp";
 
 /**
- * 次に SPN へ要求してよい時刻を、全ワークツリーで共有する予約表から取り、その時刻まで待つ。
- * 予約表の読み書きは `mkdir` の排他（原子的）で囲む。排他が10秒より古ければ、持ち主が
- * 死んだとみなして消す（予約表の読み書きは一瞬で終わる）。
+ * 共有の表の読み書きを `mkdir` の排他（原子的）で囲む。排他が10秒より古ければ、持ち主が
+ * 死んだとみなして消す（読み書きは一瞬で終わる）。
  */
-export async function waitForSpnSlot(intervalMs: number): Promise<void> {
-  const dir = sharedStateDir();
-  const mutex = join(dir, "spn-pace.lock");
-  const table = join(dir, "spn-pace.json");
+function withMutex<T>(name: string, fn: () => T): T {
+  const mutex = join(sharedStateDir(), `${name}.lock`);
   for (;;) {
     try {
       mkdirSync(mutex);
@@ -172,24 +172,84 @@ export async function waitForSpnSlot(intervalMs: number): Promise<void> {
       } catch {
         /* 消えた */
       }
-      await sleep(200);
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 200);
     }
   }
-  let slot: number;
   try {
+    return fn();
+  } finally {
+    rmSync(mutex, { recursive: true, force: true });
+  }
+}
+
+/** 次に要求してよい時刻を、全ワークツリーで共有する予約表から取り、その時刻まで待つ */
+export async function waitForSlot(service: PacedService, intervalMs: number): Promise<void> {
+  const table = join(sharedStateDir(), `${service}-pace.json`);
+  const slot = withMutex(`${service}-pace`, () => {
     let nextAt = 0;
     try {
       nextAt = (JSON.parse(readFileSync(table, "utf8")) as { nextAt: number }).nextAt ?? 0;
     } catch {
       /* 初回 */
     }
-    slot = Math.max(Date.now(), nextAt);
-    writeFileSync(table, JSON.stringify({ nextAt: slot + intervalMs, by: process.pid }) + "\n");
-  } finally {
-    rmSync(mutex, { recursive: true, force: true });
-  }
+    const at = Math.max(Date.now(), nextAt);
+    writeFileSync(table, JSON.stringify({ nextAt: at + intervalMs, by: process.pid }) + "\n");
+    return at;
+  });
   const wait = slot - Date.now();
   if (wait > 0) await sleep(wait);
+}
+
+/** 環境変数の正の整数。数でない値を黙って NaN にしない（上限が効かなくなる） */
+export function positiveEnv(name: string, fallback: number): number {
+  const v = process.env[name];
+  if (v === undefined || v === "") return fallback;
+  const n = Number(v);
+  if (!Number.isInteger(n) || n <= 0) throw new Error(`${name} は1以上の整数にする（いま: ${v}）`);
+  return n;
+}
+
+/** 今日（日本時間）の要求を1つ数える。上限に達していれば数えずに false */
+export function takeDailyRequest(service: PacedService, limit: number): boolean {
+  const table = join(sharedStateDir(), `${service}-daily.json`);
+  const day = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
+  return withMutex(`${service}-daily`, () => {
+    let used = 0;
+    try {
+      const t = JSON.parse(readFileSync(table, "utf8")) as { day: string; used: number };
+      if (t.day === day) used = t.used;
+    } catch {
+      /* 初回 */
+    }
+    if (used >= limit) return false;
+    writeFileSync(table, JSON.stringify({ day, used: used + 1 }) + "\n");
+    return true;
+  });
+}
+
+// ---- web.archive.org に止められている印（リポジトリ共通） ------------------------
+
+/**
+ * 2027-01-01、web.archive.org が「大量の自動アクセスの疑い」で回線ごと 429 を返した。止められている間に
+ * 叩くと解除が遅れかねないので、印を残し、`until` までは**1回もアクセスしない**（lib/wayback-client.ts）。
+ */
+export type WaybackBlock = { at: string; until: string; reason: string };
+const blockPath = () => join(sharedStateDir(), "wayback-blocked.json");
+
+export function readWaybackBlock(): WaybackBlock | null {
+  try {
+    return JSON.parse(readFileSync(blockPath(), "utf8")) as WaybackBlock;
+  } catch {
+    return null;
+  }
+}
+export function markWaybackBlocked(reason: string, forMs: number): void {
+  const now = Date.now();
+  const block: WaybackBlock = { at: new Date(now).toISOString(), until: new Date(now + forMs).toISOString(), reason };
+  writeFileSync(blockPath(), JSON.stringify(block) + "\n");
+}
+export function clearWaybackBlock(): void {
+  rmSync(blockPath(), { force: true });
 }
 
 // ---- 認証つき SPN2 のキー -------------------------------------------------------
