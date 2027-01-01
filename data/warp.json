@@ -2,128 +2,830 @@
   "note": "一次資料の国立国会図書館 WARP の写しの台帳。追記: bun run pipeline:warp",
   "entries": [
     {
+      "sourceId": "aizubange-chogikai-r8",
+      "url": "https://www.town.aizubange.fukushima.jp/uploaded/attachment/10452.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016181052/https://www.town.aizubange.fukushima.jp/uploaded/attachment/10452.pdf",
+      "timestamp": "20261016181052",
+      "rawSha256": "558885a0edd32ff2683ab657e39bb08a9509e1436453e52b641c3a2c2e0b1a88",
+      "checkedAt": "2027-01-01T08:25:15.107Z"
+    },
+    {
+      "sourceId": "ami-chogikai-r8",
+      "url": "https://www.town.ami.lg.jp/cmsfiles/contents/0000000/307/R08_1st_teirei_gian.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017154547/https://www.town.ami.lg.jp/cmsfiles/contents/0000000/307/R08_1st_teirei_gian.pdf",
+      "timestamp": "20261017154547",
+      "rawSha256": "4c6fd07353ede621ebc6249c2bb9abcade1112cb52f097c212fc2a9eb723a4c2",
+      "checkedAt": "2027-01-01T08:16:39.173Z"
+    },
+    {
+      "sourceId": "asahi-nagano-songikai-r8",
+      "url": "https://www.vill.asahi.nagano.jp/material/files/group/2/r8_giketsukekka_3t.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107072813/https://www.vill.asahi.nagano.jp/material/files/group/2/r8_giketsukekka_3t.pdf",
+      "timestamp": "20261107072813",
+      "rawSha256": "b08684afb42b8f52e976f0fbca448508e293389e4074a67393751f2a56ae6c9c",
+      "checkedAt": "2027-01-01T08:22:27.278Z"
+    },
+    {
+      "sourceId": "chihayaakasaka-songikai-r8",
+      "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261108/20261108060629/https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20250530gikai.pdf",
+      "timestamp": "20261108060629",
+      "rawSha256": "0da9a77a6d0bcebf416503e9d6a406987cccdc94934438bc79a1431078e88dff",
+      "checkedAt": "2027-01-01T08:12:57.317Z"
+    },
+    {
+      "sourceId": "chihayaakasaka-songikai-r8",
+      "url": "https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20260331gikai.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261108/20261108095611/https://www.vill.chihayaakasaka.osaka.jp/material/files/group/14/20260331gikai.pdf",
+      "timestamp": "20261108095611",
+      "rawSha256": "c6906f4da65e95b73df7b393ee503b0c81b0c06eb1cc41e69fa3b1a724c99dcd",
+      "checkedAt": "2027-01-01T08:13:21.080Z"
+    },
+    {
       "sourceId": "goshogawara-yosansho-r8",
       "url": "https://www.city.goshogawara.lg.jp/jouhou/sosiki/files/R8_ippan.pdf",
-      "rawSha256": "7f3884abba4c0d6eaa11a8f7ae3dabb434963628c1619a20285170205ee3fa7d",
       "status": "match",
       "warpUrl": "https://warp.ndl.go.jp/20261015/20261015051243/https://www.city.goshogawara.lg.jp/jouhou/sosiki/files/R8_ippan.pdf",
       "timestamp": "20261015051243",
+      "rawSha256": "7f3884abba4c0d6eaa11a8f7ae3dabb434963628c1619a20285170205ee3fa7d",
       "checkedAt": "2027-01-01T07:57:36.221Z"
+    },
+    {
+      "sourceId": "hanawa-chogikai-r8",
+      "url": "https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261015/20261015031628/https://www.town.hanawa.fukushima.jp/data/doc/1773730197_doc_35_0.pdf",
+      "timestamp": "20261015031628",
+      "rawSha256": "4b860735aaf1c6119380e4d77217ee38f6c54334ad4d4daa3c33db0e3a06b349",
+      "checkedAt": "2027-01-01T08:31:19.881Z"
+    },
+    {
+      "sourceId": "harima-chogikai-r8",
+      "url": "https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261204/20261204082600/https://www.town.harima.lg.jp/gikaijimukyoku/chosejoho/gikai/documents/giketu080319.pdf",
+      "timestamp": "20261204082600",
+      "rawSha256": "3a9debfc7aa47357479b121f14a3365d2d3c4ceb72f515863032d5c08a8ee29a",
+      "checkedAt": "2027-01-01T08:17:27.174Z"
+    },
+    {
+      "sourceId": "harima-chogikai-r8",
+      "url": "https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261204/20261204082544/https://www.town.harima.lg.jp/gikaijimukyoku/documents/itirannhyou07.pdf",
+      "timestamp": "20261204082544",
+      "rawSha256": "a6815b742581721876a9235c07779f9d356c9088255c8dd6b4ec775e3d8e1528",
+      "checkedAt": "2027-01-01T08:17:15.224Z"
+    },
+    {
+      "sourceId": "hatoyama-chogikai-r8",
+      "url": "https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017151638/https://www.town.hatoyama.saitama.jp/data/doc/1777361747_doc_63_0.pdf",
+      "timestamp": "20261017151638",
+      "rawSha256": "d19a24bc0e1de306d677f60cb710bfa1a3172c3af21ba509b4603f68b59316ba",
+      "checkedAt": "2027-01-01T08:12:45.117Z"
+    },
+    {
+      "sourceId": "hatoyama-chogikai-r8",
+      "url": "https://www.town.hatoyama.saitama.jp/data/doc/1796803286_doc_63_0.pdf",
+      "status": "absent",
+      "rawSha256": "a584f3b12c73737ac948c1637ff968581b25d574455bd25e8fe759fa68e3ce5d",
+      "checkedAt": "2027-01-01T08:29:22.169Z"
+    },
+    {
+      "sourceId": "higashichichibu-songikai-r8",
+      "url": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/5663.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017113755/https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/5663.pdf",
+      "timestamp": "20261017113755",
+      "rawSha256": "b0eb6c851cb58fb963e961ed7518c7e6c49b7b3549664a6964622db418f923c4",
+      "checkedAt": "2027-01-01T08:18:15.118Z"
+    },
+    {
+      "sourceId": "higashichichibu-songikai-r8",
+      "url": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6060.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017115827/https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6060.pdf",
+      "timestamp": "20261017115827",
+      "rawSha256": "798eabd264761833c67534ad9aec0caff90943c174391a541db6070f1b9fe103",
+      "checkedAt": "2027-01-01T08:17:51.105Z"
+    },
+    {
+      "sourceId": "higashichichibu-songikai-r8",
+      "url": "https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017093909/https://www.vill.higashichichibu.saitama.jp/uploaded/attachment/6270.pdf",
+      "timestamp": "20261017093909",
+      "rawSha256": "8f39bcab21e0e501089a04a687bfe416e5284e4b1534f58d47093c5054268bf6",
+      "checkedAt": "2027-01-01T08:18:03.229Z"
+    },
+    {
+      "sourceId": "hino-tottori-chogikai-r8",
+      "url": "https://www.town.hino.tottori.jp/secure/40821/R8_3giketukekkaitiran.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261204/20261204194802/https://www.town.hino.tottori.jp/secure/40821/R8_3giketukekkaitiran.pdf",
+      "timestamp": "20261204194802",
+      "rawSha256": "e00da931cd17d5bee0e3c1366d2aa99304c15c84247a576b675739b014158953",
+      "checkedAt": "2027-01-01T08:12:03.225Z"
+    },
+    {
+      "sourceId": "hinode-tokyo-chogikai-r8",
+      "url": "https://www.town.hinode.tokyo.dbsr.jp/100000?Template=document&Id=746",
+      "status": "absent",
+      "rawSha256": "2089c900862bed55a246c2eeb4dc1297cca237205753a12cad2d1305ce951c2d",
+      "checkedAt": "2027-01-01T08:30:25.632Z"
+    },
+    {
+      "sourceId": "hinohara-songikai-r8",
+      "url": "https://www.vill.hinohara.tokyo.dbsr.jp/100000?Template=document&Id=322",
+      "status": "absent",
+      "rawSha256": "54fd4c7f89496d763fce6f9e5ee7bec12125dcdc30756c21cc7b0f3d0c840b0b",
+      "checkedAt": "2027-01-01T08:30:31.627Z"
+    },
+    {
+      "sourceId": "hoki-chogikai-r8",
+      "url": "https://www.houki-town.jp/user/filer_public/7f/0d/7f0d6dd1-ce37-4808-bebd-47621b148e73/hpgong-biao-yong-bo-qi-ting-yi-hui-gou-cheng-yuan-ming-bo-r81218.pdf",
+      "status": "absent",
+      "rawSha256": "ecda1dc5a314852c51897864ded3532e6ad105ab35bb37b4ca5fa0a3423e0c02",
+      "checkedAt": "2027-01-01T08:28:27.343Z"
+    },
+    {
+      "sourceId": "hoki-chogikai-r8",
+      "url": "https://www.houki-town.jp/user/filer_public/a3/7e/a37e6508-7d51-4f5d-909b-6c91a9d7eb30/tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261207/20261207033207/https://www.houki-town.jp/user/filer_public/a3/7e/a37e6508-7d51-4f5d-909b-6c91a9d7eb30/tiao-li-yu-suan-shi-xiang-nosong-fu-shu-hpbao-gao-r76.pdf",
+      "timestamp": "20261207033207",
+      "rawSha256": "df37a74e0750f6b030c8a5f3f114ec4fcea09e70a333852ea4a1b70bbb447316",
+      "checkedAt": "2027-01-01T08:28:08.001Z"
+    },
+    {
+      "sourceId": "hoki-chogikai-r8",
+      "url": "https://www.houki-town.jp/user/filer_public/dc/d9/dcd938a2-a02a-4c51-9b32-0074ea4a5639/yi-an-nidui-suruyi-yuan-nozan-fou.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261207/20261207033208/https://www.houki-town.jp/user/filer_public/dc/d9/dcd938a2-a02a-4c51-9b32-0074ea4a5639/yi-an-nidui-suruyi-yuan-nozan-fou.pdf",
+      "timestamp": "20261207033208",
+      "rawSha256": "5c088115f94700bb90e092118ed9fe877798a986122327d055a02e5fc64560ac",
+      "checkedAt": "2027-01-01T08:28:20.013Z"
+    },
+    {
+      "sourceId": "inagawa-chogikai-r8",
+      "url": "https://www.town.inagawa.lg.jp/material/files/group/29/r7seimukatsudohiseisan.pdf",
+      "status": "in-library",
+      "rawSha256": "6f8688ff184069dfa10944c1a180b9616289db7c744a454ea138cfac266c5fa7",
+      "checkedAt": "2027-01-01T08:30:19.949Z"
+    },
+    {
+      "sourceId": "itako-shigikai-r8",
+      "url": "https://www.city.itako.lg.jp/data/doc/1774517939_doc_265_0.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017015640/https://www.city.itako.lg.jp/data/doc/1774517939_doc_265_0.pdf",
+      "timestamp": "20261017015640",
+      "rawSha256": "bb0657059f14a07f7ec36fef209aaf4edb1e61315b27cf34729294f7670a7ea1",
+      "checkedAt": "2027-01-01T08:12:15.085Z"
+    },
+    {
+      "sourceId": "kamigori-chogikai-r8",
+      "url": "https://www.town.kamigori.hyogo.jp/material/files/group/1/522-6.pdf",
+      "status": "in-library",
+      "rawSha256": "bdc67b3eb0cc5914c435939a5c0c3fa92cc5504665860c50557fd57323c6a8b0",
+      "checkedAt": "2027-01-01T08:29:31.938Z"
+    },
+    {
+      "sourceId": "kawamata-chogikai-r8",
+      "url": "https://www.kensakusystem.jp/kawamata/cgi-bin3/GetText3.exe?q2w6vi30buug94v749/R080319A/32982/10/1//0/0",
+      "status": "absent",
+      "rawSha256": "51acb52e02395c06eafeda94cbca7d343235a5a73a12641c317980befe3f0ad5",
+      "checkedAt": "2027-01-01T08:32:08.999Z"
+    },
+    {
+      "sourceId": "kiso-nagano-chogikai-r8",
+      "url": "https://www.town-kiso.com/files/file/box/14/14265021964545e3121ff0ad4747322d019b406a.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20260510/20260510024126/https://www.town-kiso.com/files/file/box/14/14265021964545e3121ff0ad4747322d019b406a.pdf",
+      "timestamp": "20260510024126",
+      "rawSha256": "f5352dea562aae8e28162324d1dc20be43d5d95d10e66f194a8da94bb933359c",
+      "checkedAt": "2027-01-01T08:19:51.150Z"
+    },
+    {
+      "sourceId": "kiso-nagano-chogikai-r8",
+      "url": "https://www.town-kiso.com/files/file/box/3e/3ece856ee7bcdfaa8be2d8e46fb2fe640f3a04a4.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107073015/https://www.town-kiso.com/files/file/box/3e/3ece856ee7bcdfaa8be2d8e46fb2fe640f3a04a4.pdf",
+      "timestamp": "20261107073015",
+      "rawSha256": "3f554a0cf58cf9cc035776c4ed42627087e1f220a3ea65e816344690407b1115",
+      "checkedAt": "2027-01-01T08:19:39.153Z"
+    },
+    {
+      "sourceId": "kiyama-chogikai-r8",
+      "url": "https://www.town.kiyama.lg.jp/gikai/kiji0034697/3_4697_29029_up_k0yr7rhz.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20260905/20260905214350/https://www.town.kiyama.lg.jp/gikai/kiji0034697/3_4697_29029_up_k0yr7rhz.pdf",
+      "timestamp": "20260905214350",
+      "rawSha256": "b003c24579c8441b0583256d6eae8ad74d3fcd4bf2a116892455453ca67146e0",
+      "checkedAt": "2027-01-01T08:28:55.881Z"
+    },
+    {
+      "sourceId": "kiyama-chogikai-r8",
+      "url": "https://www.town.kiyama.lg.jp/gikai/kiji0036783/3_6783_35965_up_67c5s68k.pdf",
+      "status": "unavailable",
+      "rawSha256": "3ece47b05c1c5423bb4bc78d2ef389dc21468e3dabac64807f11dca49cc0c35f",
+      "checkedAt": "2027-01-01T08:28:37.740Z"
     },
     {
       "sourceId": "koori-chogikai-r8",
       "url": "https://www.town.koori.fukushima.dbsr.jp/index.php/100000?Template=document&Id=916",
-      "rawSha256": "99aeb5e194eb856f6e16ade9cfd74cca8c85bb31a2d3eb761e96ce4e5face449",
       "status": "absent",
-      "checkedAt": "2027-01-01T08:01:11.871Z"
+      "rawSha256": "99aeb5e194eb856f6e16ade9cfd74cca8c85bb31a2d3eb761e96ce4e5face449",
+      "checkedAt": "2027-01-01T08:31:49.623Z"
     },
     {
       "sourceId": "koori-chogikai-r8",
       "url": "https://www.town.koori.fukushima.jp/uploaded/attachment/5895.pdf",
-      "rawSha256": "4764bcbd192d54971c918ef0127ce8f5a4ee46b7f971dfb394da0fe46821b83c",
       "status": "match",
       "warpUrl": "https://warp.ndl.go.jp/20261016/20261016193100/https://www.town.koori.fukushima.jp/uploaded/attachment/5895.pdf",
       "timestamp": "20261016193100",
+      "rawSha256": "4764bcbd192d54971c918ef0127ce8f5a4ee46b7f971dfb394da0fe46821b83c",
       "checkedAt": "2027-01-01T08:01:06.541Z"
     },
     {
       "sourceId": "koori-chogikai-r8",
       "url": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf",
-      "rawSha256": "ed2c2bff59c697cf6a512bab718048628c7faa470b4a276ba4406bc1d9903d0f",
       "status": "match",
       "warpUrl": "https://warp.ndl.go.jp/20261016/20261016193145/https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf",
       "timestamp": "20261016193145",
+      "rawSha256": "ed2c2bff59c697cf6a512bab718048628c7faa470b4a276ba4406bc1d9903d0f",
       "checkedAt": "2027-01-01T08:00:30.096Z"
+    },
+    {
+      "sourceId": "kosa-chogikai-r8",
+      "url": "https://www.town.kosa.lg.jp/dl?q=240936_filelib_32e0fd78059211e58703822e3d9d629e.pdf",
+      "status": "absent",
+      "rawSha256": "da8d0f3a2c15e81b0f8c9dd1beadb1bfacc609860f5cda2a8ee36743b51dbee5",
+      "checkedAt": "2027-01-01T08:30:39.188Z"
+    },
+    {
+      "sourceId": "kozaki-chogikai-r8",
+      "url": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf",
+      "status": "in-library",
+      "rawSha256": "ec178837a5e1534c25aab30ddcd6ea2fe3b2044af091c95b08486e47b2b538d1",
+      "checkedAt": "2027-01-01T08:32:37.870Z"
+    },
+    {
+      "sourceId": "kujukuri-chogikai-r8",
+      "url": "https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261105/20261105011039/https://www.town.kujukuri.chiba.jp/cmsfiles/contents/0000008/8895/R8.3Tkekka.pdf",
+      "timestamp": "20261105011039",
+      "rawSha256": "b6384d28bd3c935ca1aaab1278097cf1129410ebbe37515aec355dae40557daa",
+      "checkedAt": "2027-01-01T08:26:38.986Z"
+    },
+    {
+      "sourceId": "kumamura-songikai-r8",
+      "url": "https://www.kumamura.com/kiji0032080/3_2080_1554_up_ingcxqir.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261030/20261030065227/https://www.kumamura.com/kiji0032080/3_2080_1554_up_ingcxqir.pdf",
+      "timestamp": "20261030065227",
+      "rawSha256": "dd355960dc67a3137220337f141ee2097a64f84bdbb94f15f9b73967be9fff4c",
+      "checkedAt": "2027-01-01T08:21:51.005Z"
+    },
+    {
+      "sourceId": "kyonan-chogikai-r8",
+      "url": "https://www.town.kyonan.chiba.jp/uploaded/attachment/6904.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261105/20261105081503/https://www.town.kyonan.chiba.jp/uploaded/attachment/6904.pdf",
+      "timestamp": "20261105081503",
+      "rawSha256": "3d371eae81055dd7608e4e85abc091cbaac7605e498d1a66797dc4648e8c87aa",
+      "checkedAt": "2027-01-01T08:20:57.046Z"
+    },
+    {
+      "sourceId": "kyonan-chogikai-r8",
+      "url": "https://www.town.kyonan.chiba.jp/uploaded/attachment/7494.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261105/20261105075433/https://www.town.kyonan.chiba.jp/uploaded/attachment/7494.pdf",
+      "timestamp": "20261105075433",
+      "rawSha256": "defe9e3dade43cac90964296a2dd1f6cc2a38dbbacd00ae40fed6b467125779f",
+      "checkedAt": "2027-01-01T08:20:45.031Z"
+    },
+    {
+      "sourceId": "matsukawa-nagano-chogikai-r8",
+      "url": "https://www.town.matsukawa.lg.jp/material/files/group/11/0000003681.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107120541/https://www.town.matsukawa.lg.jp/material/files/group/11/0000003681.pdf",
+      "timestamp": "20261107120541",
+      "rawSha256": "0184c495c33a717b8e4881d901fe77591ddfb1db74e54a8e5429af889cad6044",
+      "checkedAt": "2027-01-01T08:19:27.103Z"
+    },
+    {
+      "sourceId": "matsukawa-nagano-chogikai-r8",
+      "url": "https://www.town.matsukawa.lg.jp/material/files/group/11/gikai_kouseiR6.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107065026/https://www.town.matsukawa.lg.jp/material/files/group/11/gikai_kouseiR6.pdf",
+      "timestamp": "20261107065026",
+      "rawSha256": "b54ebf660aa2c590c63793cf0483ab48e159092fd324b82c7f01c0ce4d6c7b2b",
+      "checkedAt": "2027-01-01T08:19:15.116Z"
+    },
+    {
+      "sourceId": "miharu-chogikai-r8",
+      "url": "https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E6%8F%90%E5%87%BA%E8%AD%B0%E6%A1%88%EF%BC%88%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%EF%BC%89_3.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016232212/https://www.town.miharu.fukushima.jp/soshiki/13/uploads/%E6%8F%90%E5%87%BA%E8%AD%B0%E6%A1%88%EF%BC%88%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%EF%BC%89_3.pdf",
+      "timestamp": "20261016232212",
+      "rawSha256": "cb46cec18ddca681e0fc118183e7dcacd91d94d4ed0fe24e336d1ab6c0e73d8c",
+      "checkedAt": "2027-01-01T08:31:43.876Z"
+    },
+    {
+      "sourceId": "mikawa-chogikai-r8",
+      "url": "https://www.town.mikawa.yamagata.jp/gikai/kekka.files/giketsu0803.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016144028/https://www.town.mikawa.yamagata.jp/gikai/kekka.files/giketsu0803.pdf",
+      "timestamp": "20261016144028",
+      "rawSha256": "35a51f494f2d42c4838ad9ccdda2f1aa684def07262d4b25021dd85076ca4dd8",
+      "checkedAt": "2027-01-01T08:22:51.150Z"
+    },
+    {
+      "sourceId": "minamiaso-songikai-r8",
+      "url": "https://www.vill.minamiaso.lg.jp/gikai/kiji0034471/3_4471_10593_up_4xps54o1.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261030/20261030123434/https://www.vill.minamiaso.lg.jp/gikai/kiji0034471/3_4471_10593_up_4xps54o1.pdf",
+      "timestamp": "20261030123434",
+      "rawSha256": "525ac864ac2c29ae8635877b008074550888be2357e8e6df254fa9b258c1c265",
+      "checkedAt": "2027-01-01T08:21:33.154Z"
+    },
+    {
+      "sourceId": "minamiminowa-songikai-r8",
+      "url": "https://www.vill.minamiminowa.lg.jp/uploaded/attachment/13891.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107024114/https://www.vill.minamiminowa.lg.jp/uploaded/attachment/13891.pdf",
+      "timestamp": "20261107024114",
+      "rawSha256": "434cafb3af0c230db287de2932ed0487cb3c2171356372141e8eefff4484856f",
+      "checkedAt": "2027-01-01T08:23:27.182Z"
+    },
+    {
+      "sourceId": "minamiminowa-songikai-r8",
+      "url": "https://www.vill.minamiminowa.lg.jp/uploaded/attachment/18953.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107064340/https://www.vill.minamiminowa.lg.jp/uploaded/attachment/18953.pdf",
+      "timestamp": "20261107064340",
+      "rawSha256": "5b7ad6f347ef6f933f6554a0cf1440fe1527cd5d4aec43e4b24805f33d193826",
+      "checkedAt": "2027-01-01T08:23:15.054Z"
+    },
+    {
+      "sourceId": "minamiminowa-songikai-r8",
+      "url": "https://www.vill.minamiminowa.lg.jp/uploaded/life/28266_75072_misc.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107043123/https://www.vill.minamiminowa.lg.jp/uploaded/life/28266_75072_misc.pdf",
+      "timestamp": "20261107043123",
+      "rawSha256": "bf03b8a633a15efaf1c629be45bec4f4eaa2677979a00fd14208a4f2e2f9dd20",
+      "checkedAt": "2027-01-01T08:23:39.362Z"
     },
     {
       "sourceId": "minano-chogikai-r8",
       "url": "https://www.town.minano.saitama.jp/section/gikai/573/",
-      "rawSha256": "10b1f0007edabe57ed6911bf82defb80d6bd71beadbf4bf7a79a2c94e94591d4",
       "status": "in-library",
-      "checkedAt": "2027-01-01T07:58:36.091Z"
+      "rawSha256": "10b1f0007edabe57ed6911bf82defb80d6bd71beadbf4bf7a79a2c94e94591d4",
+      "checkedAt": "2027-01-01T08:29:49.801Z"
     },
     {
       "sourceId": "minano-chogikai-r8",
       "url": "https://www.town.minano.saitama.jp/wp-content/uploads/2010/11/04259ec65dfdcf6b3718571b24020cd2-5.pdf",
-      "rawSha256": "1e73ea063bdea5b3d4f08c4721d01c0fd68e595e5123010269dccc5334a26902",
       "status": "absent",
-      "checkedAt": "2027-01-01T07:58:44.763Z"
+      "rawSha256": "1e73ea063bdea5b3d4f08c4721d01c0fd68e595e5123010269dccc5334a26902",
+      "checkedAt": "2027-01-01T08:29:57.846Z"
     },
     {
       "sourceId": "minowa-chogikai-r8",
       "url": "https://www.town.minowa.lg.jp/material/files/group/21/gikainogaiyou8nendo.pdf",
-      "rawSha256": "77bad44b5ffc28c2a895d11e201e7371fbe97973132bd86b1ccac4cbbfcddde6",
       "status": "match",
       "warpUrl": "https://warp.ndl.go.jp/20261107/20261107075814/https://www.town.minowa.lg.jp/material/files/group/21/gikainogaiyou8nendo.pdf",
       "timestamp": "20261107075814",
+      "rawSha256": "77bad44b5ffc28c2a895d11e201e7371fbe97973132bd86b1ccac4cbbfcddde6",
       "checkedAt": "2027-01-01T08:00:18.083Z"
     },
     {
       "sourceId": "minowa-chogikai-r8",
       "url": "https://www.town.minowa.lg.jp/material/files/group/21/H27jourei.pdf",
-      "rawSha256": "3600fd7d27174d60f4e28a3fc7d2236d90969ff601e3de46e21f363b440f451e",
       "status": "match",
       "warpUrl": "https://warp.ndl.go.jp/20261107/20261107075850/https://www.town.minowa.lg.jp/material/files/group/21/H27jourei.pdf",
       "timestamp": "20261107075850",
+      "rawSha256": "3600fd7d27174d60f4e28a3fc7d2236d90969ff601e3de46e21f363b440f451e",
       "checkedAt": "2027-01-01T08:00:06.168Z"
     },
     {
       "sourceId": "minowa-chogikai-r8",
       "url": "https://www.town.minowa.lg.jp/material/files/group/21/reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf",
-      "rawSha256": "9e4ce995d37292ab76f2db8459169afb0c516d04db0020b217824d8f2060289c",
       "status": "match",
       "warpUrl": "https://warp.ndl.go.jp/20261107/20261107054100/https://www.town.minowa.lg.jp/material/files/group/21/reiwa8nenn3gatsuteireikaigiketsujikennsouhuu.pdf",
       "timestamp": "20261107054100",
+      "rawSha256": "9e4ce995d37292ab76f2db8459169afb0c516d04db0020b217824d8f2060289c",
       "checkedAt": "2027-01-01T07:59:54.125Z"
+    },
+    {
+      "sourceId": "misato-saitama-chogikai-r8",
+      "url": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000001/1225/r8.3kekka.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017151749/https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000001/1225/r8.3kekka.pdf",
+      "timestamp": "20261017151749",
+      "rawSha256": "750a1ee3d15547d0c06a314a75e81d49def303087f474954c9d28cc51db5a9da",
+      "checkedAt": "2027-01-01T08:16:03.166Z"
+    },
+    {
+      "sourceId": "misato-saitama-chogikai-r8",
+      "url": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2512/seisakuteigen(r7.12.19).pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017145628/https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2512/seisakuteigen(r7.12.19).pdf",
+      "timestamp": "20261017145628",
+      "rawSha256": "ca9cf98b732a124d6f4caab6be532461f4d3586846146e8e0e08247bb8279443",
+      "checkedAt": "2027-01-01T08:16:27.137Z"
+    },
+    {
+      "sourceId": "misato-saitama-chogikai-r8",
+      "url": "https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017133143/https://www.town.saitama-misato.lg.jp/cmsfiles/contents/0000002/2629/No153_P08-09.pdf",
+      "timestamp": "20261017133143",
+      "rawSha256": "88440c118d5b385f31f60e9f326059b4b2561403113ab58c130b8ea33b7c48b6",
+      "checkedAt": "2027-01-01T08:16:15.142Z"
+    },
+    {
+      "sourceId": "miyada-songikai-r8",
+      "url": "https://mp.znote.jp/pF895ez/api/v1/files/zfiles/285b51c70b167846ab88d975fde235abcce9cc44-1743397646908.pdf",
+      "status": "absent",
+      "rawSha256": "89a2421e014d6bf65789d8295cadee82e379b8c98b4c75bc3965749351468f47",
+      "checkedAt": "2027-01-01T08:31:07.686Z"
+    },
+    {
+      "sourceId": "motegi-chogikai-r8",
+      "url": "https://www.town.motegi.tochigi.jp/motegi/download/27863.pdf",
+      "status": "absent",
+      "rawSha256": "f0961c506ba14af62371d6097fb2f4b01c44fcd4766b3668b295e32a1f861df2",
+      "checkedAt": "2027-01-01T08:29:40.171Z"
+    },
+    {
+      "sourceId": "mutsuzawa-chogikai-r8",
+      "url": "https://www.town.mutsuzawa.chiba.jp/wp-content/uploads/2025/02/cf05ed0c76a10ea0d97449a57c0175c2.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261105/20261105060436/https://www.town.mutsuzawa.chiba.jp/wp-content/uploads/2025/02/cf05ed0c76a10ea0d97449a57c0175c2.pdf",
+      "timestamp": "20261105060436",
+      "rawSha256": "d6fc179f5c083d021640c4a2dff402020f250c06f06e613e78e7b64a5ce26aba",
+      "checkedAt": "2027-01-01T08:20:27.017Z"
+    },
+    {
+      "sourceId": "naganohara-chogikai-r8",
+      "url": "https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017031813/https://www.town.naganohara.gunma.jp/assets/images/content/content_20260626_142525.pdf",
+      "timestamp": "20261017031813",
+      "rawSha256": "a335e98919b249ad62f0e145f2616070e3ca0f8d82e168fc1e7055067d33e644",
+      "checkedAt": "2027-01-01T08:12:27.391Z"
+    },
+    {
+      "sourceId": "namie-chogikai-r8",
+      "url": "https://www.town.namie.fukushima.jp/uploaded/attachment/24608.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016234052/https://www.town.namie.fukushima.jp/uploaded/attachment/24608.pdf",
+      "timestamp": "20261016234052",
+      "rawSha256": "183c3e3dc01e21510a1aa29e230105235d9842015aa11265e6be0e7b0f868ad1",
+      "checkedAt": "2027-01-01T08:31:31.879Z"
+    },
+    {
+      "sourceId": "nasu-town-chogikai-r8",
+      "url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261017/20261017220613/https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf",
+      "timestamp": "20261017220613",
+      "rawSha256": "c2eb35c248ca9f4c1478eb7dfc8b12da6aa489fef8eb93d40f4087ca995f7377",
+      "checkedAt": "2027-01-01T08:24:21.114Z"
     },
     {
       "sourceId": "nishihara-kumamoto-songikai-r8",
       "url": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf",
-      "rawSha256": "73078b69752d309069e49384a8a65b01fcef3a2f753b2da4e6cab519b2f94987",
       "status": "match",
       "warpUrl": "https://warp.ndl.go.jp/20261030/20261030084756/https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031893/3_1893_2921_up_t73engrx.pdf",
       "timestamp": "20261030084756",
+      "rawSha256": "73078b69752d309069e49384a8a65b01fcef3a2f753b2da4e6cab519b2f94987",
       "checkedAt": "2027-01-01T07:59:00.177Z"
     },
     {
       "sourceId": "nishihara-kumamoto-songikai-r8",
       "url": "https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf",
-      "rawSha256": "1e445d7c40148a3e95f9963743f2266a7bf36752284858d98734ced8e0dc4b16",
       "status": "match",
       "warpUrl": "https://warp.ndl.go.jp/20261030/20261030084753/https://www.vill.nishihara.kumamoto.jp/gikai/kiji0031914/3_1914_3059_up_hhphs52s.pdf",
       "timestamp": "20261030084753",
+      "rawSha256": "1e445d7c40148a3e95f9963743f2266a7bf36752284858d98734ced8e0dc4b16",
       "checkedAt": "2027-01-01T07:59:18.073Z"
+    },
+    {
+      "sourceId": "oe-chogikai-r8",
+      "url": "https://www.town.oe.yamagata.jp/government/chousei/council/115",
+      "status": "html",
+      "rawSha256": "f3fc0a20c99ea8b65eca3160565e4cfe46f95f093fc33291540338e9ba83ad69",
+      "checkedAt": "2027-01-01T08:30:49.628Z"
+    },
+    {
+      "sourceId": "okagaki-chogikai-r8",
+      "url": "https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261205/20261205164852/https://www.town.okagaki.lg.jp/s038/110/050/020/R8.3gikaikekka.pdf",
+      "timestamp": "20261205164852",
+      "rawSha256": "a0b555639c2ce3971c94aa1c7de0903dc94aa8254ae34420df60837cae4fa6aa",
+      "checkedAt": "2027-01-01T08:14:09.257Z"
+    },
+    {
+      "sourceId": "onga-chogikai-r8",
+      "url": "https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261205/20261205154636/https://www.town.onga.lg.jp/uploaded/attachment/11669.pdf",
+      "timestamp": "20261205154636",
+      "rawSha256": "a5d605d57de1c26c40029243949f141511f20c320c651ca1b3e623ec53bfaaa2",
+      "checkedAt": "2027-01-01T08:14:45.232Z"
+    },
+    {
+      "sourceId": "onga-chogikai-r8",
+      "url": "https://www.town.onga.lg.jp/uploaded/attachment/7898.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20260905/20260905215826/https://www.town.onga.lg.jp/uploaded/attachment/7898.pdf",
+      "timestamp": "20260905215826",
+      "rawSha256": "4d03e8c6608c4833b2d510f82c6d9e94d07e7484e96fccb80210826240a56653",
+      "checkedAt": "2027-01-01T08:15:27.069Z"
     },
     {
       "sourceId": "osaki-kagoshima-yosansho-r8",
       "url": "https://www.town.kagoshima-osaki.lg.jp/so_zaisei/documents/r8_tousyo.pdf",
-      "rawSha256": "947c1fce169507fb83760ee524bca7ec9fbde83b652ccf48bafebe95cde7becf",
       "status": "absent",
+      "rawSha256": "947c1fce169507fb83760ee524bca7ec9fbde83b652ccf48bafebe95cde7becf",
       "checkedAt": "2027-01-01T07:58:08.990Z"
+    },
+    {
+      "sourceId": "sasaguri-chogikai-r8",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3_vote.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261205/20261205132718/https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3_vote.pdf",
+      "timestamp": "20261205132718",
+      "rawSha256": "4952b3e173797fffe62e30354c2b2df4aafa40bef466137c0738e93a67eb24ff",
+      "checkedAt": "2027-01-01T08:15:09.183Z"
+    },
+    {
+      "sourceId": "sasaguri-chogikai-r8",
+      "url": "https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3ke.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261205/20261205132507/https://www.town.sasaguri.fukuoka.jp/material/files/group/41/2026_3ke.pdf",
+      "timestamp": "20261205132507",
+      "rawSha256": "a00fe99726017a43ca77a9bace5816933a4afe6a578acded7a5fc969d3b83bf6",
+      "checkedAt": "2027-01-01T08:14:21.358Z"
+    },
+    {
+      "sourceId": "shichigahama-chogikai-r8",
+      "url": "https://www.shichigahama.com/benricho/joho/assets/%E4%B8%83%E3%83%B6%E6%B5%9C%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B.pdf",
+      "status": "in-library",
+      "rawSha256": "459079fa4df24687bc712915a3d42a26c602dadaf749eb8f981570b76d3762d0",
+      "checkedAt": "2027-01-01T08:30:07.864Z"
+    },
+    {
+      "sourceId": "shimogo-chogikai-r8",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3801.pdf",
+      "status": "in-library",
+      "rawSha256": "c30222b1ea710a81c2bdc1bd4d376cd39ced9d5411d1e58fb73bfe734bedf5dd",
+      "checkedAt": "2027-01-01T08:32:01.852Z"
+    },
+    {
+      "sourceId": "shingu-fukuoka-chogikai-r8",
+      "url": "https://www.town.shingu.fukuoka.jp/material/files/group/14/1218.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261205/20261205163810/https://www.town.shingu.fukuoka.jp/material/files/group/14/1218.pdf",
+      "timestamp": "20261205163810",
+      "rawSha256": "7f94aab6b8aa00490c34fb79bc2cfaf1c230e6f8d80a2697932236d72ff7d9b0",
+      "checkedAt": "2027-01-01T08:14:57.197Z"
+    },
+    {
+      "sourceId": "shingu-fukuoka-chogikai-r8",
+      "url": "https://www.town.shingu.fukuoka.jp/material/files/group/14/20260318_sinngikekka.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261205/20261205210728/https://www.town.shingu.fukuoka.jp/material/files/group/14/20260318_sinngikekka.pdf",
+      "timestamp": "20261205210728",
+      "rawSha256": "aa3c94403be4909fac9fac1097eb3bd0ff088ec5f78c513cc6806517d48852ea",
+      "checkedAt": "2027-01-01T08:14:33.193Z"
+    },
+    {
+      "sourceId": "shiwa-chogikai-r8",
+      "url": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/177192212528129/",
+      "rawSha256": "551b1be0ee28e706370643368f0f570d5a41949212cccca0fb8ac55e0aacc69d",
+      "status": "html",
+      "checkedAt": "2027-01-01T08:34:08.330Z"
+    },
+    {
+      "sourceId": "shiwa-chogikai-r8",
+      "url": "https://www.town.shiwa.iwate.jp/shiwatown/cms/chosei/1/2/R5～R9委員会等名簿1（R8.3.24).pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016084936/https://www.town.shiwa.iwate.jp/shiwatown/cms/chosei/1/2/R5～R9委員会等名簿1（R8.3.24).pdf",
+      "timestamp": "20261016084936",
+      "rawSha256": "90ecb1bc867664973ab304b950fd3e2df189c10ff75a0f693965d4f892c95a2f",
+      "checkedAt": "2027-01-01T08:25:33.109Z"
+    },
+    {
+      "sourceId": "shizukuishi-chogikai-r8",
+      "url": "https://www.town.shizukuishi.iwate.jp/docs/2026011400040/file_contents/080318giketsukekka.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016061537/https://www.town.shizukuishi.iwate.jp/docs/2026011400040/file_contents/080318giketsukekka.pdf",
+      "timestamp": "20261016061537",
+      "rawSha256": "daef6a2bd998e7f66dc22054960ad98e4402b7377b67aabcc2971361979f1af7",
+      "checkedAt": "2027-01-01T08:23:57.099Z"
+    },
+    {
+      "sourceId": "shodoshima-chogikai-r8",
+      "url": "https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20260905/20260905061045/https://www.town.shodoshima.lg.jp/material/files/group/20/gikaidayori2605.pdf",
+      "timestamp": "20260905061045",
+      "rawSha256": "f24cb906ff31868346686b847f82de5f1f0fdc2b6e4e3886a723bdb7cfeca2b6",
+      "checkedAt": "2027-01-01T08:29:14.061Z"
+    },
+    {
+      "sourceId": "sue-chogikai-r8",
+      "url": "https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261205/20261205172336/https://www.town.sue.fukuoka.jp/material/files/group/46/10103.pdf",
+      "timestamp": "20261205172336",
+      "rawSha256": "32f6859a6c0d4099251dc721660b8a9e4c7032d2dbe1dc753e1801874c3d9956",
+      "checkedAt": "2027-01-01T08:15:51.178Z"
+    },
+    {
+      "sourceId": "sue-chogikai-r8",
+      "url": "https://www.town.sue.fukuoka.jp/material/files/group/46/saisyu.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261205/20261205162537/https://www.town.sue.fukuoka.jp/material/files/group/46/saisyu.pdf",
+      "timestamp": "20261205162537",
+      "rawSha256": "b880e33ae436b75bdbe480b4f437b940000151084ab5e13b254afbf120e04e1b",
+      "checkedAt": "2027-01-01T08:15:39.233Z"
+    },
+    {
+      "sourceId": "sumita-chogikai-r8",
+      "url": "https://www.town.sumita.iwate.jp/docs/2015021700073/",
+      "status": "html",
+      "rawSha256": "c766d6aa01a49dcc7138445c34675a3522cff4580182a246075016fcfb2fd2cd",
+      "checkedAt": "2027-01-01T08:32:49.637Z"
+    },
+    {
+      "sourceId": "sumita-chogikai-r8",
+      "url": "https://www.town.sumita.iwate.jp/docs/2025062600010/files/20260313gijikekka.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016033607/https://www.town.sumita.iwate.jp/docs/2025062600010/files/20260313gijikekka.pdf",
+      "timestamp": "20261016033607",
+      "rawSha256": "4d1aa096fab2f976c8f529016ecc4e859e1ba7c0fec46737b467b060b6f9a271",
+      "checkedAt": "2027-01-01T08:26:15.044Z"
+    },
+    {
+      "sourceId": "tadami-chogikai-r8",
+      "url": "https://www.town.tadami.lg.jp/parliament/2026/07/13/e0003ec109222994595da90f86e74419.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016182806/https://www.town.tadami.lg.jp/parliament/2026/07/13/e0003ec109222994595da90f86e74419.pdf",
+      "timestamp": "20261016182806",
+      "rawSha256": "d4861e79c155721e26e7c5955a1bcadf0569b1a3cc9624d788660aaac3d89498",
+      "checkedAt": "2027-01-01T08:25:03.154Z"
+    },
+    {
+      "sourceId": "tadami-chogikai-r8",
+      "url": "https://www.town.tadami.lg.jp/parliament/File/2014/02/28/kihonjourei.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016171558/https://www.town.tadami.lg.jp/parliament/File/2014/02/28/kihonjourei.pdf",
+      "timestamp": "20261016171558",
+      "rawSha256": "e44e1ab3031a2d18323555770ee6818f1623f3ac1bd04cda809031bff06b2339",
+      "checkedAt": "2027-01-01T08:24:51.118Z"
+    },
+    {
+      "sourceId": "taishi-osaka-chogikai-r8",
+      "url": "https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261108/20261108065223/https://www.town.taishi.osaka.jp/material/files/group/6/R07seimukatsudou.pdf",
+      "timestamp": "20261108065223",
+      "rawSha256": "5f9e9da9adf3d96989e574840bdcce7fe7d2f0d4bec7532dd0197a72d3ca54a3",
+      "checkedAt": "2027-01-01T08:13:09.054Z"
+    },
+    {
+      "sourceId": "taishi-osaka-chogikai-r8",
+      "url": "https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261108/20261108061031/https://www.town.taishi.osaka.jp/material/files/group/6/R0803kekka.pdf",
+      "timestamp": "20261108061031",
+      "rawSha256": "b8211071cb2eb4cbebd0a29a9ea7ed574030b4c477650e47d05460bb0953f3fc",
+      "checkedAt": "2027-01-01T08:13:45.159Z"
+    },
+    {
+      "sourceId": "taishi-osaka-chogikai-r8",
+      "url": "https://www.town.taishi.osaka.jp/material/files/group/6/R6-11-3seimukatsudouhi.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261108/20261108065305/https://www.town.taishi.osaka.jp/material/files/group/6/R6-11-3seimukatsudouhi.pdf",
+      "timestamp": "20261108065305",
+      "rawSha256": "f7329c36d1a02a1e5caaf11751f9fc025e57b574247fbadb7ff09fbfa12a65b7",
+      "checkedAt": "2027-01-01T08:13:33.138Z"
+    },
+    {
+      "sourceId": "taka-chogikai-r8",
+      "url": "https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261204/20261204135630/https://www.town.taka.lg.jp/files/topics/41936_ext_01_0.pdf",
+      "timestamp": "20261204135630",
+      "rawSha256": "2a3d77270659bfdbda646d2f8350c71f832b640152c44e721587628d2eb61700",
+      "checkedAt": "2027-01-01T08:16:51.130Z"
+    },
+    {
+      "sourceId": "taka-chogikai-r8",
+      "url": "https://www.town.taka.lg.jp/files/topics/41936_ext_09_61.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261204/20261204135816/https://www.town.taka.lg.jp/files/topics/41936_ext_09_61.pdf",
+      "timestamp": "20261204135816",
+      "rawSha256": "998fadf93a5fd10a63e48d9c1fb3cfa385039f38dc40b1de6f9365541ca261ae",
+      "checkedAt": "2027-01-01T08:17:03.281Z"
+    },
+    {
+      "sourceId": "takamori-kumamoto-chogikai-r8",
+      "url": "https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5536.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20260905/20260905204958/https://www.town.kumamoto-takamori.lg.jp/uploaded/attachment/5536.pdf",
+      "timestamp": "20260905204958",
+      "rawSha256": "e0c12b3a6e482b0469f79d5b9ca3a107ed2ffec0148766d5e1d2cdbb7c46bce3",
+      "checkedAt": "2027-01-01T08:21:15.065Z"
+    },
+    {
+      "sourceId": "tarui-chogikai-r8",
+      "url": "https://www.town.tarui.lg.jp/uploaded/attachment/13236.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107140537/https://www.town.tarui.lg.jp/uploaded/attachment/13236.pdf",
+      "timestamp": "20261107140537",
+      "rawSha256": "2b61503f5acbb35582743b732de529d507aee35452929c95c87420016bd143bb",
+      "checkedAt": "2027-01-01T08:22:15.225Z"
+    },
+    {
+      "sourceId": "tohnosho-chogikai-r8",
+      "url": "https://www.town.tohnosho.chiba.jp/material/files/group/9/kaigi0803-2.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261105/20261105061743/https://www.town.tohnosho.chiba.jp/material/files/group/9/kaigi0803-2.pdf",
+      "timestamp": "20261105061743",
+      "rawSha256": "eca68f3ef0a618cb829145783255290c8e80d91526ca1f227d7fc3ba4a2356d0",
+      "checkedAt": "2027-01-01T08:24:09.013Z"
+    },
+    {
+      "sourceId": "tokyo-mizuho-chogikai-r8",
+      "url": "https://www.town.mizuho.tokyo.jp/gikai/member/p000387_d/fil/R7-6-13.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261106/20261106033728/https://www.town.mizuho.tokyo.jp/gikai/member/p000387_d/fil/R7-6-13.pdf",
+      "timestamp": "20261106033728",
+      "rawSha256": "b8cf2df8d1e7a7de78dca2f96451a8e9242ce22930892ab559fb6657ebe90ec8",
+      "checkedAt": "2027-01-01T08:20:03.096Z"
     },
     {
       "sourceId": "uchiko-yosansho-r8",
       "url": "https://www.town.uchiko.ehime.jp/uploaded/attachment/110229.pdf",
-      "rawSha256": "77ba405a4c3b55cdccaca657aa42f624c9c4993bbc2f7540c5be6791ce21715c",
       "status": "match",
       "warpUrl": "https://warp.ndl.go.jp/20260613/20260613104532/https://www.town.uchiko.ehime.jp/uploaded/attachment/110229.pdf",
       "timestamp": "20260613104532",
+      "rawSha256": "77ba405a4c3b55cdccaca657aa42f624c9c4993bbc2f7540c5be6791ce21715c",
       "checkedAt": "2027-01-01T07:58:00.114Z"
     },
     {
       "sourceId": "wake-yosansho-r8",
       "url": "https://www.town.wake.lg.jp/material/files/group/1/yosansyoR8.pdf",
-      "rawSha256": "cb9eb7753f0f82cf9e7588c912712971dc17a22e3f3173d1d7bde4cc723a41af",
       "status": "in-library",
+      "rawSha256": "cb9eb7753f0f82cf9e7588c912712971dc17a22e3f3173d1d7bde4cc723a41af",
       "checkedAt": "2027-01-01T07:58:23.949Z"
+    },
+    {
+      "sourceId": "watari-chogikai-r8",
+      "url": "https://www.town.watari.miyagi.jp/common/img/content/content_20260403_170116.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261016/20261016105919/https://www.town.watari.miyagi.jp/common/img/content/content_20260403_170116.pdf",
+      "timestamp": "20261016105919",
+      "rawSha256": "1c12921844eb0633fff0c032456c400b9c126265c2ac69661009d4adef682eff",
+      "checkedAt": "2027-01-01T08:13:57.168Z"
+    },
+    {
+      "sourceId": "yoro-chogikai-r8",
+      "url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/8-3.pdf",
+      "status": "match",
+      "warpUrl": "https://warp.ndl.go.jp/20261107/20261107073334/https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/280/8-3.pdf",
+      "timestamp": "20261107073334",
+      "rawSha256": "66b7a55fed142858ceddf53711a94769d8df92b5f6448be615c80322b7a27f04",
+      "checkedAt": "2027-01-01T08:22:03.178Z"
+    },
+    {
+      "sourceId": "yuza-chogikai-r8",
+      "url": "https://www.town.yuza.yamagata.jp/archive/p20260312154033",
+      "status": "html",
+      "rawSha256": "10e4461bc82a78e5ec74c417716fa13e08001a39568c7e5f8d8b1e23f1c332e5",
+      "checkedAt": "2027-01-01T08:31:01.625Z"
     },
     {
       "sourceId": "zushi-yosansho-r8",
       "url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/013/816/r8yosan.pdf",
-      "rawSha256": "5f32a0dfd5de41e0333b158b3e92f75426f51d1803085831284d7b361496fa1e",
       "status": "match",
       "warpUrl": "https://warp.ndl.go.jp/20261106/20261106131251/https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/013/816/r8yosan.pdf",
       "timestamp": "20261106131251",
+      "rawSha256": "5f32a0dfd5de41e0333b158b3e92f75426f51d1803085831284d7b361496fa1e",
       "checkedAt": "2027-01-01T07:57:24.377Z"
     }
   ]

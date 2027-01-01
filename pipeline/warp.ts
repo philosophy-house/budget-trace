@@ -56,9 +56,11 @@ type Target = { sourceId: string; url: string; filename: string; sha256: string;
 const targets: Target[] = [];
 for (const s of SOURCES) {
   // HTML は WARP がリンクを書き換えるので照合できない。抜粋を原本にした資料は全体版を落とさない（§6-69）
-  if (s.fixture || s.kind === "page" || (ids.length && !ids.includes(s.id))) continue;
+  if (s.fixture || (ids.length && !ids.includes(s.id))) continue;
   for (const f of readRawMeta(s.id)?.files ?? []) {
     if (f.excerpt || isHtmlFile(f.filename) || !/^https?:/.test(f.fetchedFrom) || /^https?:\/\/(web\.archive\.org|warp\.ndl\.go\.jp)\//.test(f.fetchedFrom)) continue;
+    // 種別が page の資料にも PDF は混じる（議会の議決結果など）。拡張子の無いものは HTML とみて飛ばす
+    if (s.kind === "page" && !VERIFIABLE_RE.test(f.filename)) continue;
     const key = warpKey(s.id, f.fetchedFrom);
     if (ids.length === 0 && (verifiedOnWayback.has(`${key}\n${f.sha256}`) || !warpCheckDue(ledger.get(key), f))) continue;
     if (isUsableWarp(ledger.get(key), f.sha256)) continue;

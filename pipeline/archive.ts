@@ -879,7 +879,14 @@ function waybackNotNeeded(sourceId: string, url: string, kind: "file" | "landing
     // 資料を指定したときだけ取り直しを試す（全体を拾う --pending で一斉に動かさない）
     const floor = versionFloor(sourceId, url);
     const stale = prior !== undefined && floor !== null && prior.waybackTimestamp < floor;
-    return prior && (pending || !stale) ? "登録済み" : null;
+    if (prior && (pending || !stale)) return "登録済み";
+    // 種別が page の資料に混じる PDF は WARP と照合できるので、ほかの PDF と同じく WARP を先に見る
+    if (kind === "file" && !prior && raw && VERIFIABLE_RE.test(raw.filename)) {
+      const w = warpLedger.get(warpKey(sourceId, url));
+      if (isUsableWarp(w, raw.sha256)) return "WARP に一致する写しがある";
+      if (!cliArgs.includes("--now") && !warpSettledWithout(w, raw)) return "先に WARP を確かめる（pipeline:warp）。急ぐときは --now";
+    }
+    return null;
   }
   if (prior?.sha256Match === true && prior.rawSha256 !== undefined && prior.rawSha256 === raw?.sha256) return "登録済み・照合済み";
   const warp = warpLedger.get(warpKey(sourceId, url));
