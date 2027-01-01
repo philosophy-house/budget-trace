@@ -886,6 +886,8 @@ function waybackNotNeeded(sourceId: string, url: string, kind: "file" | "landing
   if (isUsableWarp(warp, raw?.sha256)) return "WARP に一致する写しがある";
   // 別版しか無い URL は、索引と照合を毎回やり直しても変わらない（--pending の1日の枠を食いつぶす）
   if (pending && prior?.sha256Match === false) return "別版・不完全な写しだけがある。取り直すなら id を指定して --force";
+  // 照合に失敗した写し（再生できない捕捉など）も、毎回やり直すと1日の枠を食いつぶす
+  if (pending && prior?.sha256Verified === false && Date.now() - Date.parse(prior.checkedAt) < 14 * 86_400_000) return "2週間以内に照合できなかった";
   if (cliArgs.includes("--now")) return null;
   if (!raw) return "手で投入した資料で、WARP と照合できない。登録するなら --now";
   return warpSettledWithout(warp, raw) ? null : "先に WARP を確かめる（pipeline:warp）。急ぐときは --now";

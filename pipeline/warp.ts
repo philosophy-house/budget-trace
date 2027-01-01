@@ -11,6 +11,7 @@ import { createHash } from "node:crypto";
 import { SOURCES } from "./registry/sources";
 import { DATA_DIR, readJson, readRawMeta } from "./lib/store";
 import { acquireArchiveLock, positiveEnv, takeDailyRequest, waitForSlot } from "./lib/archive-state";
+import { VERIFIABLE_RE } from "./lib/wayback";
 import { archivesLedgerSchema } from "./types";
 import { join } from "node:path";
 import {
@@ -51,7 +52,7 @@ const verifiedOnWayback = new Set(
     .map((e) => `${warpKey(e.sourceId, e.url)}\n${e.rawSha256 ?? ""}`),
 );
 
-type Target = { sourceId: string; url: string; sha256: string; fetchedAt: string };
+type Target = { sourceId: string; url: string; filename: string; sha256: string; fetchedAt: string };
 const targets: Target[] = [];
 for (const s of SOURCES) {
   // HTML は WARP がリンクを書き換えるので照合できない。抜粋を原本にした資料は全体版を落とさない（§6-69）
@@ -61,7 +62,7 @@ for (const s of SOURCES) {
     const key = warpKey(s.id, f.fetchedFrom);
     if (ids.length === 0 && (verifiedOnWayback.has(`${key}\n${f.sha256}`) || !warpCheckDue(ledger.get(key), f))) continue;
     if (isUsableWarp(ledger.get(key), f.sha256)) continue;
-    targets.push({ sourceId: s.id, url: f.fetchedFrom, sha256: f.sha256, fetchedAt: f.fetchedAt });
+    targets.push({ sourceId: s.id, url: f.fetchedFrom, filename: f.filename, sha256: f.sha256, fetchedAt: f.fetchedAt });
   }
 }
 targets.sort((a, b) => a.fetchedAt.localeCompare(b.fetchedAt));
@@ -89,6 +90,8 @@ async function check(t: Target): Promise<WarpEntry> {
     if (res.ok) {
       if (/^text\/html/i.test(res.headers.get("content-type") ?? "")) {
         res.body?.cancel();
+        // PDF や表計算のはずなのに HTML が返ったら、案内や「見つかりません」のページ。別の版を試す
+        if (VERIFIABLE_RE.test(t.filename)) continue;
         return done("html");
       }
       const buf = Buffer.from(await res.arrayBuffer());

@@ -354,16 +354,9 @@ export function donutBg(items: BudgetNode[], hi: number | null): string {
  * その写しが**このファイルのもの**と分かるときだけ返す（別のファイルの写しを開かせない）。
  */
 export function archiveUrlForFile(
-  card: { archiveUrl?: string | null; files: readonly { filename: string }[] },
+  card: { archiveUrl?: string | null; archiveFile?: string; files: readonly { filename: string }[] },
   filename: string,
 ): string | null {
   const url = card.archiveUrl ?? null;
-  if (!url || card.files.length <= 1) return url;
-  let tail = url;
-  try {
-    tail = decodeURIComponent(url);
-  } catch {
-    /* %XX が壊れた URL はそのまま比べる */
-  }
-  return tail.endsWith(`/${filename}`) ? url : null;
+  return card.archiveFile === undefined || card.archiveFile === filename ? url : null;
 }

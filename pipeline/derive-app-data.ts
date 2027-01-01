@@ -8752,6 +8752,11 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
     const arch = archiveEntries.filter((a) => a.sourceId === s.id && a.kind === "file");
     // WARP の写しは**カードが指す資料（先頭の URL）のもの**だけを出す。別のファイルの写しを、この資料の写しとして見せない
     const warp = WARP_COPIES.get(warpKey(s.id, s.urls?.[0] ?? s.url ?? ""));
+    // 一覧の資料名は先頭のファイルを開くので、先頭のファイルの写しを優先する
+    const first = meta?.files[0]?.fetchedFrom;
+    const wb = arch.find((a) => a.sha256Match === true && a.url === first) ?? arch.find((a) => a.sha256Match === true);
+    const wbUnchecked = arch.find((a) => a.sha256Match !== false && a.url === first) ?? arch.find((a) => a.sha256Match !== false);
+    const copy = wb ? { href: wb.waybackUrl, url: wb.url } : warp ? { href: warp.warpUrl, url: warp.url } : wbUnchecked ? { href: wbUnchecked.waybackUrl, url: wbUnchecked.url } : undefined;
     const hasCopy = (url: string) => WARP_COPIES.has(warpKey(s.id, url)) || arch.some((a) => a.url === url && a.sha256Match === true);
     // トップページを指定する発行元や、原案と修正書を一緒に掲載する年度では、
     // /sources・/coverage の補助リンクも同じ入口にそろえる。
@@ -8762,6 +8767,7 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
     const originUrl = cardLanding ?? sourceUrl;
     // 保存版を原典にした場合も、市指定の入口と原本の保存状況は独立している。
     const isArchiveOrigin = isArchiveUrl(sourceUrl);
+    const copyFile = meta?.files.find((f) => f.fetchedFrom === (copy?.url ?? sourceUrl))?.filename;
     // 会派の無い議会は会派別議席を持たないので、実際に載せているものを書く
     const usedDoc = s.parser === "council-transcribed" ? anyParsedDocSchema.parse(readJson(parsedPath(s.id))) : null;
     const used =
@@ -8789,10 +8795,10 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
       //   ⚠ `archived` のバッジは従来どおり「エントリがある」で点く（照合済みかは `shaVerified` が別に持つ）。
       archiveUrl:
         cardLanding ? ARCHIVES[cardLanding] ?? (isArchiveUrl(cardLanding) ? cardLanding : null) :
-          arch.find((a) => a.sha256Match === true)?.waybackUrl ??
-          warp?.warpUrl ??
-          arch.find((a) => a.sha256Match !== false)?.waybackUrl ??
-          (isArchiveOrigin ? sourceUrl : null),
+          copy?.href ?? (isArchiveOrigin ? sourceUrl : null),
+      // 複数ファイルの資料では、写しがどのファイルのものかを持たせる（別のファイルのドロワーに出さない）
+      // 掲載ページの写しは全部のファイルに共通なので付けない
+      ...(files.length > 1 && !cardLanding ? { archiveFile: copyFile ?? "" } : {}),
       // WARP で照合✓を付けるのは、原本の全部に一致する写しがあるときだけ
       shaVerified: arch.some((a) => a.sha256Match === true) || (warp !== undefined && (meta?.files ?? []).every((f) => hasCopy(f.fetchedFrom))),
     };
