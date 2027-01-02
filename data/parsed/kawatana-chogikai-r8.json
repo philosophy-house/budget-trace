@@ -2,14 +2,40 @@
   "docType": "council-composition",
   "sourceId": "kawatana-chogikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.9.0",
-  "parsedAt": "2026-12-26T11:37:43.755Z",
+  "parserVersion": "0.13.0",
+  "parsedAt": "2027-01-02T11:04:51.882Z",
   "fiscalYear": "R8",
   "body": "川棚町議会",
   "seats": 14,
   "asOf": "2026-03-19",
   "teisu": 14,
-  "factions": [],
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 14,
+      "isIndependent": true,
+      "members": [
+        "堀田一德",
+        "増山真理",
+        "山口隆",
+        "坂中信浩",
+        "炭谷猛",
+        "辻清人",
+        "毛利喜信",
+        "小牟田一紀",
+        "堀池浩",
+        "田口一信",
+        "小田成実",
+        "山中美由紀",
+        "小谷龍一郎",
+        "村井達己"
+      ],
+      "locator": {
+        "file": "af2cd3a1dac43ba4bf07030fa6d30b7c_1.p8,16.pdf",
+        "page": 8
+      }
+    }
+  ],
   "noFactions": {
     "status": "not-found",
     "checked": [
@@ -40,6 +66,97 @@
       "page": 1
     }
   },
-  "rosterTitle": "令和8年3月川棚町議会定例会 議決結果",
-  "resultTitle": "令和8年3月川棚町議会定例会 議決結果"
+  "rosterTitle": "かわたな町議会だより No.172（令和8年4月27日発行）p.8 賛否表",
+  "resultTitle": "令和8年3月川棚町議会定例会 議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "かわたな町議会だより No.172（令和8年4月27日発行）p.8 賛否表",
+    "sourceFile": "af2cd3a1dac43ba4bf07030fa6d30b7c_1.p8,16.pdf",
+    "columns": [
+      {
+        "label": "堀田一德",
+        "faction": "無会派",
+        "member": "堀田一德",
+        "stance": "賛成"
+      },
+      {
+        "label": "増山真理",
+        "faction": "無会派",
+        "member": "増山真理",
+        "stance": "賛成"
+      },
+      {
+        "label": "山口隆",
+        "faction": "無会派",
+        "member": "山口隆",
+        "stance": "欠席"
+      },
+      {
+        "label": "坂中信浩",
+        "faction": "無会派",
+        "member": "坂中信浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "炭谷猛",
+        "faction": "無会派",
+        "member": "炭谷猛",
+        "stance": "賛成"
+      },
+      {
+        "label": "辻清人",
+        "faction": "無会派",
+        "member": "辻清人",
+        "stance": "賛成"
+      },
+      {
+        "label": "毛利喜信",
+        "faction": "無会派",
+        "member": "毛利喜信",
+        "stance": "賛成"
+      },
+      {
+        "label": "小牟田一紀",
+        "faction": "無会派",
+        "member": "小牟田一紀",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀池浩",
+        "faction": "無会派",
+        "member": "堀池浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "田口一信",
+        "faction": "無会派",
+        "member": "田口一信",
+        "stance": "賛成"
+      },
+      {
+        "label": "小田成実",
+        "faction": "無会派",
+        "member": "小田成実",
+        "stance": "賛成"
+      },
+      {
+        "label": "山中美由紀",
+        "faction": "無会派",
+        "member": "山中美由紀",
+        "stance": "欠席"
+      },
+      {
+        "label": "小谷龍一郎",
+        "faction": "無会派",
+        "member": "小谷龍一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "村井達己",
+        "faction": "無会派",
+        "member": "村井達己",
+        "stance": "議長"
+      }
+    ]
+  }
 }

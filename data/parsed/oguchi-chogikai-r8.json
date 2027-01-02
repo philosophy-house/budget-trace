@@ -2,8 +2,8 @@
   "docType": "council-composition",
   "sourceId": "oguchi-chogikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-31T11:02:36.835Z",
+  "parserVersion": "0.13.0",
+  "parsedAt": "2027-01-02T11:04:51.777Z",
   "fiscalYear": "R8",
   "body": "大口町議会",
   "seats": 15,
@@ -93,5 +93,102 @@
     }
   },
   "rosterTitle": "大口町議会 会派別名簿（令和7年7月4日現在）",
-  "resultTitle": "令和8年第1回大口町議会定例会 議案、議決結果一覧"
+  "resultTitle": "令和8年第1回大口町議会定例会 議案、議決結果一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "おおぐち議会だより No.248（令和8年4月23日発行）p.6 審議結果",
+    "sourceFile": "gikaidayori248web.p6.pdf",
+    "columns": [
+      {
+        "label": "卓美",
+        "faction": "大政クラブ",
+        "member": "山﨑卓美",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐名かよ子",
+        "faction": "公明党",
+        "member": "佐名かよ子",
+        "stance": "賛成"
+      },
+      {
+        "label": "酒井一平",
+        "faction": "大政クラブ",
+        "member": "酒井一平",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮川基英",
+        "faction": "新郷クラブ",
+        "member": "宮川基英",
+        "stance": "賛成"
+      },
+      {
+        "label": "飯田正志",
+        "faction": "大政クラブ",
+        "member": "飯田正志",
+        "stance": "賛成"
+      },
+      {
+        "label": "社本與七",
+        "faction": "大政クラブ",
+        "member": "社本與七",
+        "stance": "賛成"
+      },
+      {
+        "label": "松本佳子",
+        "faction": "大政クラブ",
+        "member": "松本佳子",
+        "stance": "賛成"
+      },
+      {
+        "label": "江幡満世志",
+        "faction": "日本共産党大口町議団",
+        "member": "江幡満世志",
+        "stance": "賛成"
+      },
+      {
+        "label": "丹羽勉",
+        "faction": "鈴和(れいわ)クラブ",
+        "member": "丹羽勉",
+        "stance": "賛成"
+      },
+      {
+        "label": "仙田王一",
+        "faction": "大政クラブ",
+        "member": "仙田王一",
+        "stance": "賛成"
+      },
+      {
+        "label": "藤田敏英",
+        "faction": "大政クラブ",
+        "member": "藤田敏英",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木和江",
+        "faction": "大政クラブ",
+        "member": "鈴木和江",
+        "stance": "賛成"
+      },
+      {
+        "label": "江口昌史",
+        "faction": "大政クラブ",
+        "member": "江口昌史",
+        "stance": "賛成"
+      },
+      {
+        "label": "大竹伸一",
+        "faction": "大政クラブ",
+        "member": "大竹伸一",
+        "stance": "賛成"
+      },
+      {
+        "label": "齊木一三",
+        "faction": "大政クラブ",
+        "member": "齊木一三",
+        "stance": "議長"
+      }
+    ]
+  }
 }

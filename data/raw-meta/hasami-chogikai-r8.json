@@ -28,6 +28,22 @@
       "bytes": 130680,
       "fetchedAt": "2026-12-26T11:37:45.992Z",
       "fetchedFrom": "https://www.town.hasami.lg.jp/kiji003859/index.html"
+    },
+    {
+      "filename": "3_900_up_b21u55at.p18.pdf",
+      "sha256": "93b25c1d1dcfdd444ae22d7e5ade0ba7d712263fa4603d78b8aef8a484c17be9",
+      "bytes": 663647,
+      "fetchedAt": "2027-01-02T11:04:10.676Z",
+      "fetchedFrom": "https://www.town.hasami.lg.jp/kiji003900/3_900_up_b21u55at.pdf",
+      "excerpt": {
+        "pages": [
+          18
+        ],
+        "originalPages": 18,
+        "originalSha256": "817e133ecd17d5585d2d04a672cff20f35f000f5383eb80c9cfdf749cb0889e3",
+        "originalBytes": 4709632,
+        "reason": "表紙に高校生の氏名・学校名・顔写真がある。賛否表の p.18 の編集後記にプロ野球選手の氏名があるが、ユーザーの判断で残した（2027-01-02 に画像と文字で確認）。紙面の外に残る文字は無い"
+      }
     }
   ]
 }

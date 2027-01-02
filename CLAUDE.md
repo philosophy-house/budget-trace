@@ -44,7 +44,7 @@ bun run start      # 本番サーバ
 bun run typecheck  # tsc --noEmit
 
 # データパイプライン（一次資料の収集。詳細は docs/architecture.md §10）
-bun run pipeline:fetch [sourceId]               # レジストリのURLから raw を取得
+bun run pipeline:fetch [sourceId] [--missing]   # レジストリのURLから raw を取得（--missing は未登録の URL だけ）
 bun run pipeline:ingest <sourceId> <file>       # 手動取得ファイルの投入
 bun run pipeline:excerpt <PDF> --pages 4 --out <フォルダ>  # 原本の抜粋を試作して目で確かめる（登録はしない・§6-69）
 bun run pipeline:parse <sourceId>               # raw → parsed（locator 付き抽出）

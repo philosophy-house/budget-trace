@@ -2,14 +2,36 @@
   "docType": "council-composition",
   "sourceId": "misasa-chogikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.11.3",
-  "parsedAt": "2027-01-02T05:25:54.500Z",
+  "parserVersion": "0.13.0",
+  "parsedAt": "2027-01-02T11:04:51.842Z",
   "fiscalYear": "R8",
   "body": "三朝町議会",
   "seats": 10,
   "asOf": "2026-03-23",
   "teisu": 10,
-  "factions": [],
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 10,
+      "isIndependent": true,
+      "members": [
+        "伊藤博文",
+        "石谷正",
+        "森貴美子",
+        "小椋泰志",
+        "河村明浩",
+        "吉村美穂子",
+        "山口博",
+        "藤井克孝",
+        "遠藤勝太郎",
+        "松原成利"
+      ],
+      "locator": {
+        "file": "67871.p4,14.pdf",
+        "page": 14
+      }
+    }
+  ],
   "noFactions": {
     "status": "not-found",
     "checked": [
@@ -42,10 +64,77 @@
     "decidedDateLabel": "令和8年3月23日",
     "result": "可決",
     "locator": {
-      "file": "67871.p4.pdf",
+      "file": "67871.p4,14.pdf",
       "page": 4
     }
   },
-  "rosterTitle": "みささ議会だより 第146号（令和8年4月）p.4 令和８年度 一般会計予算を可決",
-  "resultTitle": "みささ議会だより 第146号（令和8年4月）p.4 令和８年度 一般会計予算を可決"
+  "rosterTitle": "みささ議会だより 第146号（令和8年4月）p.14 議案に対する賛否",
+  "resultTitle": "みささ議会だより 第146号（令和8年4月）p.4 令和８年度 一般会計予算を可決",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "みささ議会だより 第146号（令和8年4月）p.14 議案に対する賛否",
+    "sourceFile": "67871.p4,14.pdf",
+    "columns": [
+      {
+        "label": "伊藤博文",
+        "faction": "無会派",
+        "member": "伊藤博文",
+        "stance": "賛成"
+      },
+      {
+        "label": "石谷正",
+        "faction": "無会派",
+        "member": "石谷正",
+        "stance": "賛成"
+      },
+      {
+        "label": "森貴美子",
+        "faction": "無会派",
+        "member": "森貴美子",
+        "stance": "賛成"
+      },
+      {
+        "label": "小椋泰志",
+        "faction": "無会派",
+        "member": "小椋泰志",
+        "stance": "賛成"
+      },
+      {
+        "label": "河村明浩",
+        "faction": "無会派",
+        "member": "河村明浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉村美穂子",
+        "faction": "無会派",
+        "member": "吉村美穂子",
+        "stance": "賛成"
+      },
+      {
+        "label": "山口博",
+        "faction": "無会派",
+        "member": "山口博",
+        "stance": "賛成"
+      },
+      {
+        "label": "藤井克孝",
+        "faction": "無会派",
+        "member": "藤井克孝",
+        "stance": "賛成"
+      },
+      {
+        "label": "遠藤勝太郎",
+        "faction": "無会派",
+        "member": "遠藤勝太郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "松原成利",
+        "faction": "無会派",
+        "member": "松原成利",
+        "stance": "議長"
+      }
+    ]
+  }
 }

@@ -2,22 +2,6 @@
   "sourceId": "misasa-chogikai-r8",
   "files": [
     {
-      "filename": "67871.p4.pdf",
-      "sha256": "b73f2a657d48bc0d0da6de53a844bfd28049b5df2a728cd2b887aeaa69f79863",
-      "bytes": 457120,
-      "fetchedAt": "2027-01-02T05:25:51.263Z",
-      "fetchedFrom": "https://www.town.misasa.tottori.jp/files/67871.pdf",
-      "excerpt": {
-        "pages": [
-          4
-        ],
-        "originalPages": 16,
-        "originalSha256": "8cd3cfa864269a4d7f07db6cce2aa036cec947282ba4b52da583a28ad17eab5e",
-        "originalBytes": 2184215,
-        "reason": "ほかのページに、町民と陳情者の氏名がある。残した p.4（一般会計予算の可決の記事）は、氏名が議員だけで、人の写真は無い（2027-01-02 に画像と文字で確認）"
-      }
-    },
-    {
       "filename": "68434.p1,5-6.pdf",
       "sha256": "c26772b66b57ce6c2129f9b2d9f7dd8331a5bd9062bc632b9d87608f5795d895",
       "bytes": 194746,
@@ -48,6 +32,23 @@
       "bytes": 19134,
       "fetchedAt": "2027-01-02T05:25:53.598Z",
       "fetchedFrom": "http://www.town.misasa.tottori.jp/~misasa01/NewReiki/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "67871.p4,14.pdf",
+      "sha256": "8b06ceb434ff1c494ebe3c9c517901dc8c495d6f1b192d62dffc7e4b55468dc7",
+      "bytes": 573192,
+      "fetchedAt": "2027-01-02T11:04:16.208Z",
+      "fetchedFrom": "https://www.town.misasa.tottori.jp/files/67871.pdf",
+      "excerpt": {
+        "pages": [
+          4,
+          14
+        ],
+        "originalPages": 16,
+        "originalSha256": "8cd3cfa864269a4d7f07db6cce2aa036cec947282ba4b52da583a28ad17eab5e",
+        "originalBytes": 2184215,
+        "reason": "ほかのページに、町民と陳情者の氏名がある。残した p.4（一般会計予算の可決の記事）は、氏名が議員だけで、人の写真は無い。賛否表の p.14 に陳情の提出者の氏名があるが、ユーザーの判断で残した（2027-01-02 に画像と文字で確認）"
+      }
     }
   ]
 }

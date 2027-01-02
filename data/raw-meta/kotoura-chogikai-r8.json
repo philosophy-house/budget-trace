@@ -24,6 +24,22 @@
       "bytes": 58956,
       "fetchedAt": "2026-12-26T11:41:24.020Z",
       "fetchedFrom": "https://www1.g-reiki.net/kotoura/reiki_honbun/r040RG00000894.html"
+    },
+    {
+      "filename": "gikaidayori88.p5.pdf",
+      "sha256": "9fafa7425a5360c54c4e8dbf7d5e0cab51c08c068acc9aad8a8bf69f34bcc633",
+      "bytes": 516788,
+      "fetchedAt": "2027-01-02T11:04:13.410Z",
+      "fetchedFrom": "https://www.town.kotoura.tottori.jp/docs/2026111800030/file_contents/gikaidayori88.pdf",
+      "excerpt": {
+        "pages": [
+          5
+        ],
+        "originalPages": 20,
+        "originalSha256": "d5ebfca4baaf425549786cf378bb31e56892ebc9fece8c261ee501af97428fd6",
+        "originalBytes": 5095227,
+        "reason": "同じ号に議員の年齢（p.18〜19）と町民の氏名・顔写真（p.20）がある。賛否表の p.5 に請願・陳情の提出者の氏名と市町村名があるが、ユーザーの判断で残した（2027-01-02 に画像と文字で確認）。紙面の外に残る文字は無い"
+      }
     }
   ]
 }

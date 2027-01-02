@@ -2,14 +2,42 @@
   "docType": "council-composition",
   "sourceId": "kotoura-chogikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.9.0",
-  "parsedAt": "2026-12-26T11:42:01.172Z",
+  "parserVersion": "0.13.0",
+  "parsedAt": "2027-01-02T11:04:51.847Z",
   "fiscalYear": "R8",
   "body": "琴浦町議会",
   "seats": 16,
   "asOf": "2026-03-25",
   "teisu": 16,
-  "factions": [],
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 16,
+      "isIndependent": true,
+      "members": [
+        "渡辺一匡",
+        "小倉典子",
+        "田口友香",
+        "中原大輔",
+        "米田靖生",
+        "川上強志",
+        "金光敦",
+        "小椋憲浩",
+        "谷田順子",
+        "田中肇",
+        "川本善孝",
+        "押本昌幸",
+        "大平高志",
+        "小椋正和",
+        "桑本始",
+        "前田智章"
+      ],
+      "locator": {
+        "file": "gikaidayori88.p5.pdf",
+        "page": 5
+      }
+    }
+  ],
   "noFactions": {
     "status": "not-found",
     "checked": [
@@ -41,6 +69,109 @@
       "page": 2
     }
   },
-  "rosterTitle": "令和8年第3回琴浦町議会（3月）定例会 付議議案議決結果一覧",
-  "resultTitle": "令和8年第3回琴浦町議会（3月）定例会 付議議案議決結果一覧"
+  "rosterTitle": "ことうら議会だより 第88号（2026年5月1日発行）p.5 賛否が分かれた議案等の起立採決による審議の結果",
+  "resultTitle": "令和8年第3回琴浦町議会（3月）定例会 付議議案議決結果一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "ことうら議会だより 第88号（2026年5月1日発行）p.5 賛否が分かれた議案等の起立採決による審議の結果",
+    "sourceFile": "gikaidayori88.p5.pdf",
+    "columns": [
+      {
+        "label": "渡辺一匡",
+        "faction": "無会派",
+        "member": "渡辺一匡",
+        "stance": "賛成"
+      },
+      {
+        "label": "小倉典子",
+        "faction": "無会派",
+        "member": "小倉典子",
+        "stance": "賛成"
+      },
+      {
+        "label": "田口友香",
+        "faction": "無会派",
+        "member": "田口友香",
+        "stance": "賛成"
+      },
+      {
+        "label": "中原大輔",
+        "faction": "無会派",
+        "member": "中原大輔",
+        "stance": "賛成"
+      },
+      {
+        "label": "米田靖生",
+        "faction": "無会派",
+        "member": "米田靖生",
+        "stance": "賛成"
+      },
+      {
+        "label": "川上強志",
+        "faction": "無会派",
+        "member": "川上強志",
+        "stance": "反対"
+      },
+      {
+        "label": "金光敦",
+        "faction": "無会派",
+        "member": "金光敦",
+        "stance": "反対"
+      },
+      {
+        "label": "小椋憲浩",
+        "faction": "無会派",
+        "member": "小椋憲浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "谷田順子",
+        "faction": "無会派",
+        "member": "谷田順子",
+        "stance": "反対"
+      },
+      {
+        "label": "田中肇",
+        "faction": "無会派",
+        "member": "田中肇",
+        "stance": "反対"
+      },
+      {
+        "label": "川本善孝",
+        "faction": "無会派",
+        "member": "川本善孝",
+        "stance": "反対"
+      },
+      {
+        "label": "押本昌幸",
+        "faction": "無会派",
+        "member": "押本昌幸",
+        "stance": "反対"
+      },
+      {
+        "label": "大平高志",
+        "faction": "無会派",
+        "member": "大平高志",
+        "stance": "反対"
+      },
+      {
+        "label": "小椋正和",
+        "faction": "無会派",
+        "member": "小椋正和",
+        "stance": "賛成"
+      },
+      {
+        "label": "桑本始",
+        "faction": "無会派",
+        "member": "桑本始",
+        "stance": "賛成"
+      },
+      {
+        "label": "前田智章",
+        "faction": "無会派",
+        "member": "前田智章",
+        "stance": "議長"
+      }
+    ]
+  }
 }

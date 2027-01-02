@@ -69391,6 +69391,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
     "target": "page"
   },
+  "/sources/kotoura-chogikai-r8/gikaidayori88.p5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kotoura.tottori.jp/docs/2026032400012/",
+    "license": "琴浦町ホームページで提供するすべての情報（文章・写真・イラストなど）について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、琴浦町の許可なく複製・転用・販売することはできません。",
+    "target": "page"
+  },
   "/sources/hokuei-chogikai-r8/6707.pdf": {
     "mode": "origin",
     "href": "https://www.e-hokuei.net/site/gikai/2202.html",
@@ -69649,6 +69655,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "© 2021 Kawatana Town.",
     "target": "page"
   },
+  "/sources/kawatana-chogikai-r8/af2cd3a1dac43ba4bf07030fa6d30b7c_1.p8,16.pdf": {
+    "mode": "origin",
+    "href": "https://www.kawatana.jp/item/af2cd3a1dac43ba4bf07030fa6d30b7c_1.pdf",
+    "license": "© 2021 Kawatana Town.",
+    "target": "file"
+  },
   "/sources/hasami-chogikai-r8/3_872_2589_up_j82czd5q.pdf": {
     "mode": "origin",
     "href": "https://www.town.hasami.lg.jp/kiji003872/3_872_2589_up_j82czd5q.pdf",
@@ -69672,6 +69684,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www.town.hasami.lg.jp/kiji003859/index.html",
     "license": "©2025 Hasami Town",
     "target": "page"
+  },
+  "/sources/hasami-chogikai-r8/3_900_up_b21u55at.p18.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.hasami.lg.jp/kiji003900/3_900_up_b21u55at.pdf",
+    "license": "©2025 Hasami Town",
+    "target": "file"
   },
   "/sources/mori-shizuoka-chogikai-r8/R080325sungi.pdf": {
     "mode": "origin",
@@ -71209,6 +71227,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
     "target": "page"
   },
+  "/sources/oguchi-chogikai-r8/gikaidayori248web.p6.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.oguchi.lg.jp/",
+    "license": "大口町公式Webサイトに掲載されている情報（文章・写真・画像等）の著作権は、原則として大口町に帰属します。大口町公式Webサイトの内容の全部又は一部は、「私的使用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、大口町に無断で転載、複製、改変、放送、送信、翻訳、販売、貸与などをすることは法律で禁止されています。",
+    "target": "page"
+  },
   "/sources/koori-chogikai-r8/6184.pdf": {
     "mode": "origin",
     "href": "https://www.town.koori.fukushima.jp/uploaded/attachment/6184.pdf",
@@ -71833,12 +71857,6 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "当ホームページに掲載されている文章や画像等の各ファイル及びその内容に関する諸権利は、原則として有田市またはコンテンツ提供者に帰属し、国際条約・法律等によって保護されています。また、当ホームページに掲載された社名・商品名などの名称は、一般に関係各社の商標・登録商標です。",
     "target": "page"
   },
-  "/sources/misasa-chogikai-r8/67871.p4.pdf": {
-    "mode": "origin",
-    "href": "https://www.town.misasa.tottori.jp/files/67871.pdf",
-    "license": "Copyright © 2016 三朝町役場. All Rights Reserved.",
-    "target": "file"
-  },
   "/sources/misasa-chogikai-r8/68434.p1,5-6.pdf": {
     "mode": "origin",
     "href": "https://www.town.misasa.tottori.jp/files/68434.pdf",
@@ -71856,6 +71874,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "http://www.town.misasa.tottori.jp/~misasa01/NewReiki/reiki_taikei/r_taikei_02.html",
     "license": "Copyright © 2016 三朝町役場. All Rights Reserved.",
     "target": "page"
+  },
+  "/sources/misasa-chogikai-r8/67871.p4,14.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.misasa.tottori.jp/files/67871.pdf",
+    "license": "Copyright © 2016 三朝町役場. All Rights Reserved.",
+    "target": "file"
   },
   "/sources/shinkamigoto-chogikai-r8/R08.03　令和８年第１回新上五島町議会定例会（副本）R8.3.3-11.p1,7,170.pdf": {
     "mode": "origin",
@@ -72037,6 +72061,18 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "葛飾区公式サイト上の文書や画像等のコンテンツ、及び内容に関する諸権利は葛飾区に帰属します。一部の画像等の著作権は原著作者が所有しています。本サイト上の文書・画像等の各ファイルは、「私的使用のための複製」や「引用」など著作権法上認められている場合を除き、無断で転載・改変することを禁じます。",
     "target": "page"
   },
+  "/sources/katsushika-kugikai-r8/20100.html": {
+    "mode": "origin",
+    "href": "https://www.katsushika-kugikai.jp/20100.html",
+    "license": "葛飾区公式サイト上の文書や画像等のコンテンツ、及び内容に関する諸権利は葛飾区に帰属します。一部の画像等の著作権は原著作者が所有しています。本サイト上の文書・画像等の各ファイルは、「私的使用のための複製」や「引用」など著作権法上認められている場合を除き、無断で転載・改変することを禁じます。",
+    "target": "page"
+  },
+  "/sources/katsushika-kugikai-r8/20202.html": {
+    "mode": "origin",
+    "href": "https://www.katsushika-kugikai.jp/20202.html",
+    "license": "葛飾区公式サイト上の文書や画像等のコンテンツ、及び内容に関する諸権利は葛飾区に帰属します。一部の画像等の著作権は原著作者が所有しています。本サイト上の文書・画像等の各ファイルは、「私的使用のための複製」や「引用」など著作権法上認められている場合を除き、無断で転載・改変することを禁じます。",
+    "target": "page"
+  },
   "/sources/fussa-shigikai-r8/1008641.html": {
     "mode": "origin",
     "href": "https://www.city.fussa.tokyo.jp/assembly/1008639/1008641.html",
@@ -72065,6 +72101,18 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "mode": "origin",
     "href": "https://www.town.okutama.tokyo.jp/material/files/group/11/honnkaigiyotukamereiwahatinennsanngatujiyuuhatiniti.pdf",
     "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/higashikagawa-shigikai-r8/4649.html": {
+    "mode": "origin",
+    "href": "https://www.higashikagawa.jp/shiseijoho/gikai/giimmeibo/4649.html",
+    "license": "東かがわ市公式webサイト上の文書や画像等の各ファイル及びその内容に関する諸権利は、原則として東かがわ市に帰属します。一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載を禁止します。",
+    "target": "page"
+  },
+  "/sources/higashikagawa-shigikai-r8/sanpi080323.pdf": {
+    "mode": "origin",
+    "href": "https://www.higashikagawa.jp/material/files/group/2/sanpi080323.pdf",
+    "license": "東かがわ市公式webサイト上の文書や画像等の各ファイル及びその内容に関する諸権利は、原則として東かがわ市に帰属します。一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載を禁止します。",
     "target": "file"
   },
   "/sources/tohnosho-chogikai-r8/meibo0712.pdf": {

@@ -3,11 +3,12 @@
   "sourceId": "katsushika-kugikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.13.0",
-  "parsedAt": "2027-01-02T10:55:16.751Z",
+  "parsedAt": "2027-01-02T11:04:51.745Z",
   "fiscalYear": "R8",
   "body": "葛飾区議会",
   "seats": 40,
   "asOf": "2026-03-27",
+  "teisu": 40,
   "factions": [
     {
       "name": "自由民主党議員団",
@@ -316,6 +317,12 @@
         "faction": "無所属（むらまつ勝康）",
         "member": "むらまつ勝康",
         "stance": "賛成"
+      },
+      {
+        "label": "梅沢とよかず",
+        "faction": "自由民主党議員団",
+        "member": "梅沢とよかず",
+        "stance": "議長"
       }
     ]
   }

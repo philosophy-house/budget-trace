@@ -21,6 +21,22 @@
       "bytes": 6811,
       "fetchedAt": "2026-12-31T10:58:10.320Z",
       "fetchedFrom": "https://warp.ndl.go.jp/20260811/20260809114452id_/https://www.town.oguchi.lg.jp/FTPdirect/reiki_int/reiki_honbun/i542RG00000011.html"
+    },
+    {
+      "filename": "gikaidayori248web.p6.pdf",
+      "sha256": "4c51f84ee7abae3b95a759b6d3a738016b6471af79c82d1ae1d6551308955f9c",
+      "bytes": 702561,
+      "fetchedAt": "2027-01-02T11:04:18.804Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260810/20260810000000id_/https://www.town.oguchi.lg.jp/secure/16682/gikaidayori248web.pdf",
+      "excerpt": {
+        "pages": [
+          6
+        ],
+        "originalPages": 16,
+        "originalSha256": "335bec9fdf3b3d5effb584992173956b81b2831e0f275871935f35c1a540cb16",
+        "originalBytes": 5050369,
+        "reason": "同じ号に陳情の代表者の氏名（p.7）と町民のインタビュー（p.16）がある。賛否表の p.6 の紙面は議員の氏名だけだが、紙面の外に p.7 の陳情の代表者の氏名が文字で残る。ユーザーの判断で残した（2027-01-02 に画像と文字で確認）"
+      }
     }
   ]
 }

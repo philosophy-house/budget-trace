@@ -14,6 +14,20 @@
       "bytes": 96707,
       "fetchedAt": "2027-01-02T10:55:01.392Z",
       "fetchedFrom": "https://www.katsushika-kugikai.jp/30303.html"
+    },
+    {
+      "filename": "20100.html",
+      "sha256": "27812472d8267546daf657363f3cd7b09cb4a23e3c54014773e57554279a59e2",
+      "bytes": 10626,
+      "fetchedAt": "2027-01-02T11:04:03.927Z",
+      "fetchedFrom": "https://www.katsushika-kugikai.jp/20100.html"
+    },
+    {
+      "filename": "20202.html",
+      "sha256": "0ea85e1807d26710cdb15759ed77f387c926886a6374130893ca352e95c2a279",
+      "bytes": 12004,
+      "fetchedAt": "2027-01-02T11:04:04.462Z",
+      "fetchedFrom": "https://www.katsushika-kugikai.jp/20202.html"
     }
   ]
 }
