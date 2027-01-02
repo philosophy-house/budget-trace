@@ -1,0 +1,19 @@
+{
+  "sourceId": "higashikagawa-shigikai-r8",
+  "files": [
+    {
+      "filename": "4649.html",
+      "sha256": "0225b870cd38214a759bfca81e01285d1b687f807647babbdac6100be11d5886",
+      "bytes": 62495,
+      "fetchedAt": "2027-01-02T11:04:20.582Z",
+      "fetchedFrom": "https://www.higashikagawa.jp/shiseijoho/gikai/giimmeibo/4649.html"
+    },
+    {
+      "filename": "sanpi080323.pdf",
+      "sha256": "6acf2f51a8fd29960d646748d5871cb68e91bb3516f46b92d3546fd193b5a8bf",
+      "bytes": 150254,
+      "fetchedAt": "2027-01-02T11:04:21.331Z",
+      "fetchedFrom": "https://www.higashikagawa.jp/material/files/group/2/sanpi080323.pdf"
+    }
+  ]
+}

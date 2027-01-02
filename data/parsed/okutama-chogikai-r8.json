@@ -1,0 +1,181 @@
+{
+  "docType": "council-composition",
+  "sourceId": "okutama-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.13.0",
+  "parsedAt": "2027-01-02T10:55:16.337Z",
+  "fiscalYear": "R8",
+  "body": "奥多摩町議会",
+  "seats": 10,
+  "asOf": "2025-12-01",
+  "factions": [
+    {
+      "name": "自民党清新会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "榎戸雄一",
+        "澤本幹男",
+        "小峰陽一",
+        "原島幸次"
+      ],
+      "locator": {
+        "file": "1269.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "どんぐり",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "伊藤英人"
+      ],
+      "locator": {
+        "file": "1269.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "宇宙会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "森田紀子"
+      ],
+      "locator": {
+        "file": "1269.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "ガジュマルの会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "相田恵美子"
+      ],
+      "locator": {
+        "file": "1269.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "大澤由香里"
+      ],
+      "locator": {
+        "file": "1269.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "宮野亨"
+      ],
+      "locator": {
+        "file": "1269.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "山なみ会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "高橋邦男"
+      ],
+      "locator": {
+        "file": "1269.html",
+        "row": 7
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第30号",
+    "billName": "令和８年度奥多摩町一般会計予算",
+    "sessionLabel": "令和８年第１回奥多摩町議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "honnkaigiyotukamereiwahatinennsanngatujiyuuhatiniti.p5.pdf",
+      "page": 5
+    }
+  },
+  "rosterTitle": "議員名簿（令和7年12月1日現在）",
+  "resultTitle": "令和8年第1回奥多摩町議会定例会 会議録（3月18日）p.5 議事日程［第4号］",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "奥多摩町議会だより No.217（令和8年5月5日号）p.7「審議された議案と議決結果」",
+    "sourceFile": "reiwahatinenngogatuitukagou.p7.pdf",
+    "columns": [
+      {
+        "label": "榎戸雄一",
+        "faction": "自民党清新会",
+        "member": "榎戸雄一",
+        "stance": "賛成"
+      },
+      {
+        "label": "伊藤英人",
+        "faction": "どんぐり",
+        "member": "伊藤英人",
+        "stance": "賛成"
+      },
+      {
+        "label": "森田紀子",
+        "faction": "宇宙会",
+        "member": "森田紀子",
+        "stance": "賛成"
+      },
+      {
+        "label": "相田恵美子",
+        "faction": "ガジュマルの会",
+        "member": "相田恵美子",
+        "stance": "賛成"
+      },
+      {
+        "label": "大澤由香里",
+        "faction": "日本共産党",
+        "member": "大澤由香里",
+        "stance": "賛成"
+      },
+      {
+        "label": "小峰陽一",
+        "faction": "自民党清新会",
+        "member": "小峰陽一",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮野亨",
+        "faction": "公明党",
+        "member": "宮野亨",
+        "stance": "賛成"
+      },
+      {
+        "label": "高橋邦男",
+        "faction": "山なみ会",
+        "member": "高橋邦男",
+        "stance": "賛成"
+      },
+      {
+        "label": "原島幸次",
+        "faction": "自民党清新会",
+        "member": "原島幸次",
+        "stance": "賛成"
+      },
+      {
+        "label": "澤本幹男",
+        "faction": "自民党清新会",
+        "member": "澤本幹男",
+        "stance": "議長"
+      }
+    ]
+  }
+}

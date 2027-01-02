@@ -1,0 +1,329 @@
+{
+  "docType": "council-composition",
+  "sourceId": "katsushika-kugikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.13.0",
+  "parsedAt": "2027-01-02T11:04:51.745Z",
+  "fiscalYear": "R8",
+  "body": "葛飾区議会",
+  "seats": 40,
+  "asOf": "2026-03-27",
+  "teisu": 40,
+  "factions": [
+    {
+      "name": "自由民主党議員団",
+      "seats": 10,
+      "isIndependent": false,
+      "members": [
+        "秋本とよえ",
+        "伊藤よしのり",
+        "竹本としあき",
+        "秋家聡明",
+        "梅沢とよかず",
+        "筒井たかひさ",
+        "安西まさのぶ",
+        "大森ゆきこ",
+        "池田ひさよし",
+        "高木信明"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "葛飾区議会公明党",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "岩田よしかず",
+        "清水こういち",
+        "おおやけい子",
+        "下山しんいち",
+        "かくお誠一",
+        "早川はるよ",
+        "小山たつや",
+        "細木まこと"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "かつしか区民連合",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "うてな英明",
+        "大高拓",
+        "鈴木たつし",
+        "中村けいこ"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日本共産党葛飾区議会議員団",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "片岡ちとせ",
+        "木村ひでこ",
+        "中江秀夫",
+        "中村しんご"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "かつしか立憲",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "かわごえ誠一",
+        "鬼頭すみ",
+        "土田あきら"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "みらい葛飾（生活者ネット・無所属）",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "小林ひとし",
+        "沼田たか子"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（岩見なつよ）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "岩見なつよ"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（大西じゅんこ）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "大西じゅんこ"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（菅野勇人）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "菅野勇人"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（鈴木信行）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "鈴木信行"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（つたえりな）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "つたえりな"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（広田さくら）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "広田さくら"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（舟坂とも）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "舟坂とも"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（みずま雪絵）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "みずま雪絵"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無所属（むらまつ勝康）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "むらまつ勝康"
+      ],
+      "locator": {
+        "file": "gikaidayori_R0801_P8.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１号",
+    "billName": "令和８年度葛飾区一般会計予算",
+    "sessionLabel": "令和８年 第１回定例会",
+    "decidedDate": "2026-03-27",
+    "decidedDateLabel": "令和8年3月27日",
+    "result": "原案可決",
+    "locator": {
+      "file": "30303.html"
+    }
+  },
+  "rosterTitle": "かつしか区議会だより No.270（令和8年4月25日発行）p.8「区議会だよりに記載の会派等の構成議員」（令和8年3月27日現在）",
+  "resultTitle": "議決結果・賛否一覧 令和8年 第1回定例会",
+  "votes": {
+    "basis": "faction",
+    "sourceTitle": "議決結果・賛否一覧 令和8年 第1回定例会",
+    "sourceFile": "30303.html",
+    "columns": [
+      {
+        "label": "自民",
+        "faction": "自由民主党議員団",
+        "stance": "賛成"
+      },
+      {
+        "label": "公明",
+        "faction": "葛飾区議会公明党",
+        "stance": "賛成"
+      },
+      {
+        "label": "区民",
+        "faction": "かつしか区民連合",
+        "stance": "賛成"
+      },
+      {
+        "label": "共産",
+        "faction": "日本共産党葛飾区議会議員団",
+        "stance": "反対"
+      },
+      {
+        "label": "立憲",
+        "faction": "かつしか立憲",
+        "stance": "賛成"
+      },
+      {
+        "label": "みら",
+        "faction": "みらい葛飾（生活者ネット・無所属）",
+        "stance": "賛成"
+      },
+      {
+        "label": "※１",
+        "faction": "無所属（岩見なつよ）",
+        "member": "岩見なつよ",
+        "stance": "賛成"
+      },
+      {
+        "label": "※２",
+        "faction": "無所属（大西じゅんこ）",
+        "member": "大西じゅんこ",
+        "stance": "賛成"
+      },
+      {
+        "label": "※３",
+        "faction": "無所属（菅野勇人）",
+        "member": "菅野勇人",
+        "stance": "賛成"
+      },
+      {
+        "label": "※４",
+        "faction": "無所属（鈴木信行）",
+        "member": "鈴木信行",
+        "stance": "賛成"
+      },
+      {
+        "label": "※５",
+        "faction": "無所属（つたえりな）",
+        "member": "つたえりな",
+        "stance": "賛成"
+      },
+      {
+        "label": "※６",
+        "faction": "無所属（広田さくら）",
+        "member": "広田さくら",
+        "stance": "賛成"
+      },
+      {
+        "label": "※７",
+        "faction": "無所属（舟坂とも）",
+        "member": "舟坂とも",
+        "stance": "賛成"
+      },
+      {
+        "label": "※８",
+        "faction": "無所属（みずま雪絵）",
+        "member": "みずま雪絵",
+        "stance": "反対"
+      },
+      {
+        "label": "※９",
+        "faction": "無所属（むらまつ勝康）",
+        "member": "むらまつ勝康",
+        "stance": "賛成"
+      },
+      {
+        "label": "梅沢とよかず",
+        "faction": "自由民主党議員団",
+        "member": "梅沢とよかず",
+        "stance": "議長"
+      }
+    ]
+  }
+}

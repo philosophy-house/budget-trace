@@ -1,0 +1,201 @@
+{
+  "docType": "council-composition",
+  "sourceId": "higashikagawa-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.13.0",
+  "parsedAt": "2027-01-02T11:04:51.326Z",
+  "fiscalYear": "R8",
+  "body": "東かがわ市議会",
+  "seats": 16,
+  "asOf": "2025-11-25",
+  "factions": [
+    {
+      "name": "同友志会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "堤弘行",
+        "工藤正和",
+        "大田稔子",
+        "田中貞男",
+        "橋本守"
+      ],
+      "locator": {
+        "file": "4649.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "市民の会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "淀紀清",
+        "安倍正典",
+        "山口大輔",
+        "大藪雅史"
+      ],
+      "locator": {
+        "file": "4649.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "公明党議員会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "小松千樹",
+        "久米潤子"
+      ],
+      "locator": {
+        "file": "4649.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "令和会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "田中久司",
+        "工藤潔香"
+      ],
+      "locator": {
+        "file": "4649.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "無所属",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "宮脇美智子",
+        "渡邉堅次",
+        "東本政行"
+      ],
+      "locator": {
+        "file": "4649.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第11号",
+    "billName": "令和８年度東かがわ市一般会計予算について",
+    "sessionLabel": "令和８年東かがわ市議会 第２回（３月）定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "可決",
+    "locator": {
+      "file": "sanpi080323.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "議員紹介（令和7年11月25日現在）",
+  "resultTitle": "令和8年東かがわ市議会 第2回（3月）定例会 議員の賛否表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年東かがわ市議会 第2回（3月）定例会 議員の賛否表",
+    "sourceFile": "sanpi080323.pdf",
+    "columns": [
+      {
+        "label": "小松千樹",
+        "faction": "公明党議員会",
+        "member": "小松千樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "弘行",
+        "faction": "同友志会",
+        "member": "堤弘行",
+        "stance": "賛成"
+      },
+      {
+        "label": "紀清",
+        "faction": "市民の会",
+        "member": "淀紀清",
+        "stance": "賛成"
+      },
+      {
+        "label": "安倍正典",
+        "faction": "市民の会",
+        "member": "安倍正典",
+        "stance": "賛成"
+      },
+      {
+        "label": "久米潤子",
+        "faction": "公明党議員会",
+        "member": "久米潤子",
+        "stance": "賛成"
+      },
+      {
+        "label": "田中久司",
+        "faction": "令和会",
+        "member": "田中久司",
+        "stance": "賛成"
+      },
+      {
+        "label": "工藤潔香",
+        "faction": "令和会",
+        "member": "工藤潔香",
+        "stance": "賛成"
+      },
+      {
+        "label": "宮脇美智子",
+        "faction": "無所属",
+        "member": "宮脇美智子",
+        "stance": "反対"
+      },
+      {
+        "label": "山口大輔",
+        "faction": "市民の会",
+        "member": "山口大輔",
+        "stance": "賛成"
+      },
+      {
+        "label": "大田稔子",
+        "faction": "同友志会",
+        "member": "大田稔子",
+        "stance": "賛成"
+      },
+      {
+        "label": "田中貞男",
+        "faction": "同友志会",
+        "member": "田中貞男",
+        "stance": "賛成"
+      },
+      {
+        "label": "橋本",
+        "faction": "同友志会",
+        "member": "橋本守",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡邉堅次",
+        "faction": "無所属",
+        "member": "渡邉堅次",
+        "stance": "反対"
+      },
+      {
+        "label": "東本政行",
+        "faction": "無所属",
+        "member": "東本政行",
+        "stance": "反対"
+      },
+      {
+        "label": "大藪雅史",
+        "faction": "市民の会",
+        "member": "大藪雅史",
+        "stance": "反対"
+      },
+      {
+        "label": "工藤正和",
+        "faction": "同友志会",
+        "member": "工藤正和",
+        "stance": "議長"
+      }
+    ]
+  }
+}

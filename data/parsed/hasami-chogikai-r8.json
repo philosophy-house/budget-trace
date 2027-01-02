@@ -2,14 +2,38 @@
   "docType": "council-composition",
   "sourceId": "hasami-chogikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.9.0",
-  "parsedAt": "2026-12-26T11:37:46.602Z",
+  "parserVersion": "0.13.0",
+  "parsedAt": "2027-01-02T11:04:51.917Z",
   "fiscalYear": "R8",
   "body": "波佐見町議会",
   "seats": 12,
   "asOf": "2026-03-19",
   "teisu": 12,
-  "factions": [],
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 12,
+      "isIndependent": true,
+      "members": [
+        "前田博司",
+        "脇坂正孝",
+        "澤田昭則",
+        "横山聖代",
+        "岡村真由美",
+        "岡村達馬",
+        "三石孝",
+        "城後光",
+        "福田勝也",
+        "田添有喜",
+        "北村清美",
+        "尾上和孝"
+      ],
+      "locator": {
+        "file": "3_900_up_b21u55at.p18.pdf",
+        "page": 18
+      }
+    }
+  ],
   "noFactions": {
     "status": "not-found",
     "checked": [
@@ -40,6 +64,85 @@
       "page": 1
     }
   },
-  "rosterTitle": "令和8年 波佐見町議会 議決結果等一覧",
-  "resultTitle": "令和8年 波佐見町議会 議決結果等一覧"
+  "rosterTitle": "はさみ議会だより 第175号（令和8年4月30日発行）p.18 賛否表",
+  "resultTitle": "令和8年 波佐見町議会 議決結果等一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "はさみ議会だより 第175号（令和8年4月30日発行）p.18 賛否表",
+    "sourceFile": "3_900_up_b21u55at.p18.pdf",
+    "columns": [
+      {
+        "label": "前田博司",
+        "faction": "無会派",
+        "member": "前田博司",
+        "stance": "賛成"
+      },
+      {
+        "label": "脇坂正孝",
+        "faction": "無会派",
+        "member": "脇坂正孝",
+        "stance": "賛成"
+      },
+      {
+        "label": "澤田昭則",
+        "faction": "無会派",
+        "member": "澤田昭則",
+        "stance": "賛成"
+      },
+      {
+        "label": "横山聖代",
+        "faction": "無会派",
+        "member": "横山聖代",
+        "stance": "賛成"
+      },
+      {
+        "label": "岡村真由美",
+        "faction": "無会派",
+        "member": "岡村真由美",
+        "stance": "賛成"
+      },
+      {
+        "label": "岡村達馬",
+        "faction": "無会派",
+        "member": "岡村達馬",
+        "stance": "賛成"
+      },
+      {
+        "label": "三石孝",
+        "faction": "無会派",
+        "member": "三石孝",
+        "stance": "反対"
+      },
+      {
+        "label": "城後光",
+        "faction": "無会派",
+        "member": "城後光",
+        "stance": "賛成"
+      },
+      {
+        "label": "福田勝也",
+        "faction": "無会派",
+        "member": "福田勝也",
+        "stance": "賛成"
+      },
+      {
+        "label": "田添有喜",
+        "faction": "無会派",
+        "member": "田添有喜",
+        "stance": "賛成"
+      },
+      {
+        "label": "北村清美",
+        "faction": "無会派",
+        "member": "北村清美",
+        "stance": "賛成"
+      },
+      {
+        "label": "尾上和孝",
+        "faction": "無会派",
+        "member": "尾上和孝",
+        "stance": "議長"
+      }
+    ]
+  }
 }

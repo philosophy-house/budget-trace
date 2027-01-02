@@ -21,6 +21,23 @@
       "bytes": 26132,
       "fetchedAt": "2026-12-26T11:37:43.117Z",
       "fetchedFrom": "https://www.kawatana.jp/cat05/c5-11/post_434/index.html"
+    },
+    {
+      "filename": "af2cd3a1dac43ba4bf07030fa6d30b7c_1.p8,16.pdf",
+      "sha256": "f3dddae73bb7b63b368147b29bc50fec033d9e5330701227984e416d6deb3f49",
+      "bytes": 1455789,
+      "fetchedAt": "2027-01-02T11:04:07.234Z",
+      "fetchedFrom": "https://www.kawatana.jp/item/af2cd3a1dac43ba4bf07030fa6d30b7c_1.pdf",
+      "excerpt": {
+        "pages": [
+          8,
+          16
+        ],
+        "originalPages": 16,
+        "originalSha256": "72fdbbf98e6f5df5f795316ff9ae04263741de0416b182ac2fa469b04dcd4691",
+        "originalBytes": 6335628,
+        "reason": "同じ号に町民の顔写真（p.14）と、固定資産評価審査委員の氏名・顔写真（p.7）がある。賛否表の p.8 には視察に来た他町の議員らが写った写真があるが、ユーザーの判断で残した（2027-01-02 に画像と文字で確認）。p.8 の紙面の外には、隣のページの一般質問の文字と議員1人の顔写真が残る。議長の氏名がある p.16 に、議員でない人の氏名と写真は無い"
+      }
     }
   ]
 }
