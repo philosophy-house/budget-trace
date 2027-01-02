@@ -613,6 +613,7 @@ export default function BudgetTraceView({ v }: { v: any }) {
                                               <span style={S(`font-size:9.5px; font-weight:700; border-radius:5px; padding:1px 6px; white-space:nowrap; color:${src.licenseClass === "permission-required" ? "#8A4B1F" : src.licenseClass === "open" ? "#0F76A3" : "#5C6B77"}; border:1px solid ${src.licenseClass === "permission-required" ? "#EFD4BE" : src.licenseClass === "open" ? "#B9E0F2" : "#DFE7EC"};`)}>
                                                 {src.licenseClass === "permission-required" ? "要許可" : src.licenseClass === "open" ? "再配布可" : "条件未確認"}
                                               </span>
+                                              {src.privateRaw && <span style={S("font-size:9.5px; color:#5C6B77; border:1px solid #DFE7EC; border-radius:5px; padding:1px 6px; white-space:nowrap;")}>原本は非公開</span>}
                                               {src.archived && <span style={S("font-size:9.5px; color:#5C6B77; border:1px solid #DFE7EC; border-radius:5px; padding:1px 6px; white-space:nowrap;")}>{src.archiveOrigin ? "原本が魚拓" : "魚拓済"}{src.shaVerified ? "・照合✓" : ""}</span>}
                                             </span>
                                           </div>
@@ -1961,6 +1962,7 @@ export default function BudgetTraceView({ v }: { v: any }) {
                           {src.archiveUrl && (
                             <a href={src.archiveUrl} target="_blank" rel="noopener noreferrer" style={S("font-size:11px; color:#5C6B77; text-decoration:none;")}>{src.archiveUrl.includes("warp.ndl.go.jp") ? "国立国会図書館 WARP ↗" : "魚拓 ↗"}</a>
                           )}
+                          {src.privateRaw && <span style={S("font-size:10px; color:#5C6B77; border:1px solid #DFE7EC; border-radius:999px; padding:0 7px; white-space:nowrap;")}>原本は非公開</span>}
                           {src.licenseClass === "permission-required" && (
                             <span style={S("font-size:10px; color:#8A4B1F; border:1px solid #EFD4BE; border-radius:999px; padding:0 7px;")}>要許可</span>
                           )}
@@ -1982,7 +1984,7 @@ export default function BudgetTraceView({ v }: { v: any }) {
                         style={S(`border:1px solid #C6D2DA; background:#FFFFFF; border-radius:999px; padding:5px 14px; font-size:12.5px; font-family:'IBM Plex Sans JP',sans-serif; ${v.src.page >= v.src.pages ? "color:#C6D2DA; cursor:default;" : "color:#3A4750; cursor:pointer;"}`)}>次へ →</button>
                     </div>
                   )}
-                  <p style={S("margin:12px 2px 0; font-size:12px; color:#5C6B77; line-height:1.8;")}>資料名をクリックすると<strong style={S("color:#14181C;")}>収録時点の原本コピー</strong>をその場で開きます（発行元の直リンクは中身だけ差し替えられ得るため、主リンクにしていません）。発行元の元ページと、第三者の写し（Wayback Machine の魚拓か国立国会図書館 WARP）は補助リンクです。ただし<strong style={S("color:#8A4B1F;")}>「要許可」の資料はコピーを開かず、発行元（消えている資料は魚拓）へ直接つなぎます</strong>。原本はリポジトリにもアーカイブされ、取得時の SHA-256 ハッシュで来歴を検証できます。利用条件の区分は<button onClick={v.goCoverage} style={S("border:none; background:none; padding:0; color:#1798D0; font-size:12px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif;")}>データ整備状況</button>で全件公開しています。</p>
+                  <p style={S("margin:12px 2px 0; font-size:12px; color:#5C6B77; line-height:1.8;")}>資料名をクリックすると<strong style={S("color:#14181C;")}>収録時点の原本コピー</strong>をその場で開きます（発行元の直リンクは中身だけ差し替えられ得るため、主リンクにしていません）。発行元の元ページと、第三者の写し（Wayback Machine の魚拓か国立国会図書館 WARP）は補助リンクです。ただし<strong style={S("color:#8A4B1F;")}>「要許可」の資料はコピーを開かず、発行元（消えている資料は魚拓）へ直接つなぎます</strong>。議員の住所などを含む「原本は非公開」の資料も、コピーを公開せず発行元へつなぎます。原本はリポジトリにもアーカイブされ、取得時の SHA-256 ハッシュで来歴を検証できます。利用条件の区分は<button onClick={v.goCoverage} style={S("border:none; background:none; padding:0; color:#1798D0; font-size:12px; cursor:pointer; font-family:'IBM Plex Sans JP',sans-serif;")}>データ整備状況</button>で全件公開しています。</p>
                 </section>
                 )}
 

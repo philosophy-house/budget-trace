@@ -12,6 +12,7 @@ import { rawDir, rawMetaPath, registerRawFile, readRawMeta, writeJson } from "./
 import { uploadRawFile } from "./lib/raw-store";
 import { isWaybackUrl, waFetch } from "./lib/wayback-client";
 import { makeExcerpt, pagesLabel, refuseWhole, sha256Hex } from "./lib/excerpt";
+import { refusePrivate } from "./lib/private-raw";
 
 // 政府系サイトは既定 UA のプログラム的アクセスを弾くことがあるため、ブラウザ相当の UA を名乗る
 const FETCH_HEADERS = {
@@ -108,6 +109,7 @@ async function fetchOne(id: string, url: string): Promise<void> {
   const ex = findSource(id).excerpts?.find((e) => e.url === url);
   if (ex) return await registerExcerpt(id, url, buf, ex);
   refuseWhole(id, buf);
+  refusePrivate(findSource(id), buf, SOURCES);
   const filename = uniqueFilename(id, url);
   const tmp = join(tmpdir(), filename);
   mkdirSync(tmpdir(), { recursive: true });

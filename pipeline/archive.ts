@@ -46,7 +46,7 @@
 import { existsSync, renameSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
-import { SOURCES } from "./registry/sources";
+import { isPrivateUrl, SOURCES } from "./registry/sources";
 import { DATA_DIR, readJson, readRawMeta } from "./lib/store";
 import { MIB, VERIFIABLE_RE, classifyVerify } from "./lib/wayback";
 import {
@@ -751,7 +751,9 @@ async function recordSaved(sourceId: string, url: string, kind: "file" | "landin
 
 // ---- 認証つき SPN2 のジョブ（要求と結果の確認を分ける） ------------------------
 // 控え（data/.archive-jobs.json）はこのワークツリーの持ち物。前の実行の残りもここで確かめる
-let jobs: QueuedJob[] = readJobs();
+// 公開しない資料（privateRaw）の印を後から付けたときは、控えも捨てる（台帳に写しの所在を載せない）
+let jobs: QueuedJob[] = readJobs().filter((j) => !SOURCES.some((s) => s.id === j.sourceId && s.privateRaw) && !isPrivateUrl(j.url));
+if (jobs.length !== readJobs().length) writeJobs(jobs);
 let submitted = 0;
 const ageMs = (j: QueuedJob) => Date.now() - Date.parse(j.requestedAt);
 const logJob = (j: QueuedJob, outcome: AttemptOutcome, extra: { http?: number; detail?: string } = {}) => {
@@ -918,6 +920,10 @@ outer: for (const source of resolveOnly ? [] : targets) {
     ...(source.landingPage ? [{ url: source.landingPage, kind: "landing" as const }] : []),
   ];
   for (const { url, kind } of urls) {
+    if (isPrivateUrl(url)) {
+      console.log(`- 登録しない ${source.id} ${kind}（公開しない資料と同じ URL）`);
+      continue;
+    }
     // WARP（国立国会図書館）／Wayback 由来の URL はそれ自体が恒久アーカイブなので登録しない
     if (url.includes("warp.ndl.go.jp") || url.includes("web.archive.org")) continue;
     // **WARP を先に使う**（2027-01-01〜・docs/data-strategy.md）。ここで決まるものは web.archive.org に触らない

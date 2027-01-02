@@ -2,10 +2,11 @@
 // 使い方: bun run pipeline:ingest <sourceId> <ファイルパス>
 import { basename, join } from "node:path";
 import { existsSync, readFileSync } from "node:fs";
-import { findSource } from "./registry/sources";
+import { findSource, SOURCES } from "./registry/sources";
 import { rawDir, registerRawFile } from "./lib/store";
 import { uploadRawFile } from "./lib/raw-store";
 import { refuseWhole } from "./lib/excerpt";
+import { refusePrivate } from "./lib/private-raw";
 
 const [sourceId, filePath] = process.argv.slice(2);
 if (!sourceId || !filePath) {
@@ -23,6 +24,7 @@ if (!existsSync(filePath)) {
   process.exit(1);
 }
 refuseWhole(sourceId, readFileSync(filePath));
+refusePrivate(source, readFileSync(filePath), SOURCES);
 const { meta } = registerRawFile(sourceId, filePath, `manual:${basename(filePath)}`);
 const f = meta.files.find((x) => x.filename === basename(filePath))!;
 // 原本の置き場は GCS のバケット（git には raw-meta だけが載る）。送れなければ throw して止める
