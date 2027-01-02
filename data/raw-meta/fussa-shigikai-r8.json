@@ -1,0 +1,19 @@
+{
+  "sourceId": "fussa-shigikai-r8",
+  "files": [
+    {
+      "filename": "1008641.html",
+      "sha256": "2059739d98aecb7524a021667944977bffdba49e98ead251d946e2f7b5627a23",
+      "bytes": 24484,
+      "fetchedAt": "2027-01-02T10:55:02.205Z",
+      "fetchedFrom": "https://www.city.fussa.tokyo.jp/assembly/1008639/1008641.html"
+    },
+    {
+      "filename": "1020984.html",
+      "sha256": "d9f46368939de9f8902ecf168636f2b6910a83da2d4bdf9f6863abcf1156c0ab",
+      "bytes": 29906,
+      "fetchedAt": "2027-01-02T10:55:02.803Z",
+      "fetchedFrom": "https://www.city.fussa.tokyo.jp/assembly/meeting/bill/1020868/1020984.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sourceId": "okutama-chogikai-r8",
+  "files": [
+    {
+      "filename": "1269.html",
+      "sha256": "ef2a330860c2931b2ea8aecbc206c712e7aef7fdd5a06e8fd416746af0e0b540",
+      "bytes": 60625,
+      "fetchedAt": "2027-01-02T10:55:03.636Z",
+      "fetchedFrom": "https://www.town.okutama.tokyo.jp/gyosei/8/okutamachogikai/1269.html"
+    },
+    {
+      "filename": "reiwahatinenngogatuitukagou.p7.pdf",
+      "sha256": "48874dfffdb9d9b60d3bb298cef3a444065cdf5033f7147dfdb15b162c806dc9",
+      "bytes": 957563,
+      "fetchedAt": "2027-01-02T10:55:05.835Z",
+      "fetchedFrom": "https://www.town.okutama.tokyo.jp/material/files/group/11/reiwahatinenngogatuitukagou.pdf",
+      "excerpt": {
+        "pages": [
+          7
+        ],
+        "originalPages": 14,
+        "originalSha256": "1d6829a118a459caefe58aecbe5eaa4731de3e6b4ab5282f523fc5487b0c940d",
+        "originalBytes": 3053188,
+        "reason": "議員ごとの賛否の表がある p.7 だけを使う。p.7 の氏名は議員だけで、写真は建物だけ、紙面の外に残る字も無い（2027-01-02 に画像と文字で確認）。ほかのページは議員でない人の情報の有無を確かめていないので入れない"
+      }
+    },
+    {
+      "filename": "honnkaigiyotukamereiwahatinennsanngatujiyuuhatiniti.p5.pdf",
+      "sha256": "e00c14800c2ff51f8581b313a3cba4fd0711afbabae75aa6673b0aacddd707ed",
+      "bytes": 32185,
+      "fetchedAt": "2027-01-02T10:55:06.762Z",
+      "fetchedFrom": "https://www.town.okutama.tokyo.jp/material/files/group/11/honnkaigiyotukamereiwahatinennsanngatujiyuuhatiniti.pdf",
+      "excerpt": {
+        "pages": [
+          5
+        ],
+        "originalPages": 33,
+        "originalSha256": "6aefaeca0d7cc8dfa6b9d3791fc88c3f3cf564e503554d0629dcc874554ceb66",
+        "originalBytes": 339329,
+        "reason": "議決日と結果が載る議事日程の p.5 だけを使う。p.5 に氏名は無く、紙面の外に残る字も無い（2027-01-02 に画像と文字で確認）。ほかのページに、職員と契約の相手方の代表者の氏名がある"
+      }
+    }
+  ]
+}

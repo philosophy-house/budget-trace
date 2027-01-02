@@ -72025,6 +72025,48 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "矢板市ホームページに掲載している個々の情報（文章、写真、イラストなど）に関する著作権は、原則として矢板市に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。矢板市ホームページは利用目的を問わず自由に閲覧していただくことが可能ですが、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。ただし、矢板市ホームページ内の各ページに特段の定めがある場合には、その取り扱いが優先されます。",
     "target": "page"
   },
+  "/sources/katsushika-kugikai-r8/gikaidayori_R0801_P8.pdf": {
+    "mode": "origin",
+    "href": "https://www.katsushika-kugikai.jp/dayori.pdf/gikaidayori_R0801_P8.pdf",
+    "license": "葛飾区公式サイト上の文書や画像等のコンテンツ、及び内容に関する諸権利は葛飾区に帰属します。一部の画像等の著作権は原著作者が所有しています。本サイト上の文書・画像等の各ファイルは、「私的使用のための複製」や「引用」など著作権法上認められている場合を除き、無断で転載・改変することを禁じます。",
+    "target": "file"
+  },
+  "/sources/katsushika-kugikai-r8/30303.html": {
+    "mode": "origin",
+    "href": "https://www.katsushika-kugikai.jp/30303.html",
+    "license": "葛飾区公式サイト上の文書や画像等のコンテンツ、及び内容に関する諸権利は葛飾区に帰属します。一部の画像等の著作権は原著作者が所有しています。本サイト上の文書・画像等の各ファイルは、「私的使用のための複製」や「引用」など著作権法上認められている場合を除き、無断で転載・改変することを禁じます。",
+    "target": "page"
+  },
+  "/sources/fussa-shigikai-r8/1008641.html": {
+    "mode": "origin",
+    "href": "https://www.city.fussa.tokyo.jp/assembly/1008639/1008641.html",
+    "license": "当サイト上の各ファイル、内容に関する諸権利は、原則として福生市に帰属します。文書・画像などの無断転載はご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/fussa-shigikai-r8/1020984.html": {
+    "mode": "origin",
+    "href": "https://www.city.fussa.tokyo.jp/assembly/meeting/bill/1020868/1020984.html",
+    "license": "当サイト上の各ファイル、内容に関する諸権利は、原則として福生市に帰属します。文書・画像などの無断転載はご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/okutama-chogikai-r8/1269.html": {
+    "mode": "origin",
+    "href": "https://www.town.okutama.tokyo.jp/gyosei/8/okutamachogikai/1269.html",
+    "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/okutama-chogikai-r8/reiwahatinenngogatuitukagou.p7.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okutama.tokyo.jp/material/files/group/11/reiwahatinenngogatuitukagou.pdf",
+    "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/okutama-chogikai-r8/honnkaigiyotukamereiwahatinennsanngatujiyuuhatiniti.p5.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.okutama.tokyo.jp/material/files/group/11/honnkaigiyotukamereiwahatinennsanngatujiyuuhatiniti.pdf",
+    "license": "奥多摩町ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
   "/sources/tohnosho-chogikai-r8/meibo0712.pdf": {
     "mode": "archive",
     "href": "https://warp.ndl.go.jp/20260508/20260508091930id_/https://www.town.tohnosho.chiba.jp/material/files/group/9/meibo0712.pdf",

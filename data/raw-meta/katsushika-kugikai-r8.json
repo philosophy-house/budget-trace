@@ -1,0 +1,19 @@
+{
+  "sourceId": "katsushika-kugikai-r8",
+  "files": [
+    {
+      "filename": "gikaidayori_R0801_P8.pdf",
+      "sha256": "163729f301e5b1965df5dcf4571074be4c97561fd8685dc277b59b79b29fa22b",
+      "bytes": 442469,
+      "fetchedAt": "2027-01-02T10:55:00.810Z",
+      "fetchedFrom": "https://www.katsushika-kugikai.jp/dayori.pdf/gikaidayori_R0801_P8.pdf"
+    },
+    {
+      "filename": "30303.html",
+      "sha256": "c9d7c5d37cc5e323bfa93ab57717149d03a3fe87c25344367a298250545446a2",
+      "bytes": 96707,
+      "fetchedAt": "2027-01-02T10:55:01.392Z",
+      "fetchedFrom": "https://www.katsushika-kugikai.jp/30303.html"
+    }
+  ]
+}
