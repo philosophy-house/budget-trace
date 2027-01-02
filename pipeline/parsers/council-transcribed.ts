@@ -24,7 +24,7 @@ import { z } from "zod";
 import { readRawMeta } from "../lib/store";
 import type { CouncilCompositionDoc, CouncilFactionFact, SourceEntry } from "../types";
 
-export const PARSER_VERSION = "0.11.0";
+export const PARSER_VERSION = "0.11.1";
 
 /** 名前の字が原典に無くても書ける、会派に属さない議員の呼び名（`nameAbsentReason`） */
 const INDEPENDENT_NAMES = ["無所属", "無所属議員", "無会派", "会派に属さない議員", "会派に所属しない議員", "会派に所属していない議員", "会派を構成しない議員"];
@@ -172,6 +172,17 @@ const votesSchema = z.object({
      * のように見出しの行が列ごとに違う表（甲府）は、本文の並びでは照合できないため
      */
     headerBbox: z.literal(true).optional(),
+    /**
+     * 予算の行の記号が、件名と縦にずれて組まれ、本文の抽出でも件名の直後に並ばない表（那須町: ○の行が件名より約10pt 上・0.11.1）の、
+     * 縦のずれの許容（pt）。行の間隔の半分より小さくする。これを書いた表は、**行の記号も座標だけで照合する**
+     * （許容の中の記号を x の順に読んだものが symbols と過不足なく一致すること）。件名と記号の間に「原案可決」などの欄がある表には使えない（凡例に無い字として止まる）。anchor は件名（billName）を含むこと
+     */
+    bboxRowTol: z.number().positive().max(12).optional(),
+    /**
+     * 会派の無い議会で、賛否の表の見出しが姓だけのとき、氏名の全体がある原典（那須町・0.11.1）。columns の member と blank の氏名を
+     * ここで照合する。議決に近い時点の資料にすること
+     */
+    memberSource: z.object({ url: z.string().url(), title: z.string().min(1) }).optional(),
     /** 列見出し。member: label＝議員名（名簿の表記）。faction: label＝原典の会派の表記、faction＝registry の会派名 */
     /**
      * 見出しが会派名・氏名と一致しない（含まれない）列（「無所属２」「共産」以外の略称など）は、対応を示す原文 evidence が要る
@@ -512,7 +523,7 @@ function bboxWords(path: string): BboxWord[] {
  * symbols と一致すること、かつ各記号の真上の語（中心が ±4pt、または語の幅に記号の中心が入る）を上から順につないだ本文に
  * その列の見出しが含まれること。いずれかの行で満たせば null、満たさなければ理由を返す
  */
-function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: string[], labelsN: string[]): string | null {
+function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: string[], labelsN: string[], rowTol?: number, blanks = 0): string | null {
   const words = bboxWords(path);
   const cx = (w: BboxWord) => (w.x0 + w.x1) / 2;
   let reason = `予算の行（「${anchorN}」）が座標の読みで見つかりません`;
@@ -522,7 +533,7 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
     // anchor は1語に収まるか、同じ行の続く語をつないで現れること
     // 同じ行: 縦の中心の差が文字の高さの6割（最低4pt）以内。上端で比べると、記号だけ数pt高く組まれた列（江東の新時代）を落とした
     const cy = (o: BboxWord) => (o.y0 + o.y1) / 2;
-    const tol = Math.max(4, (w.y1 - w.y0) * 0.6);
+    const tol = rowTol ?? Math.max(4, (w.y1 - w.y0) * 0.6);
     const line = words.filter((o) => o.page === w.page && Math.abs(cy(o) - cy(w)) <= tol).sort((a, b) => a.x0 - b.x0);
     const from = line.indexOf(w);
     let acc = "";
@@ -539,6 +550,15 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
       if (isAmendTail(anchorN, joined.slice(joined.indexOf(anchorN) + anchorN.length))) continue;
     }
     const symWords = line.slice(end + 1).filter((o) => keys.includes(norm(o.text)));
+    // 座標だけで行を読むとき（rowTol）は、凡例に無い字を黙って捨てない。凡例から記号を外して議員を落とす書き写しが通った（#672 のレビュー）。
+    // 余る字は、記号の無い列（blank。議長の「−」など）の数と同じであること
+    if (rowTol != null) {
+      const rest = line.slice(end + 1).filter((o) => !keys.includes(norm(o.text)) && norm(o.text).length > 0);
+      if (rest.length !== blanks) {
+        reason = `座標で読んだ予算の行に、凡例に無い字が ${rest.length} 個あります（${rest.map((o) => o.text).join("")}）。blank は ${blanks} 人です`;
+        continue;
+      }
+    }
     if (symWords.map((o) => norm(o.text)).join("|") !== sym.join("|")) {
       reason = `座標で読んだ予算の行の記号（${symWords.map((o) => o.text).join("")}）が symbols と一致しません`;
       continue;
@@ -551,7 +571,9 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
         .filter((o) => Math.abs(cx(o) - x) <= 4 || (o.x0 - 2 <= x && x <= o.x1 + 2))
         .sort((a, b) => a.y0 - b.y0 || a.x0 - b.x0);
       const text = norm(col.map((o) => o.text).join(""));
-      if (!text.includes(labelsN[i]!)) bad.push(`${i + 1}列目（x=${x.toFixed(1)}）の真上は「${text}」で、見出し「${labelsN[i]}」を含みません`);
+      // 1字の見出しは、上にある文の中の字にも当たるので、記号を除いて真上のいちばん近い語がその1字であることまで求める（0.11.1）
+      const nearest = norm(col.filter((o) => !keys.includes(norm(o.text))).at(-1)?.text ?? "");
+      if (!text.includes(labelsN[i]!) || (rowTol != null && labelsN[i]!.length < 2 && nearest !== labelsN[i])) bad.push(`${i + 1}列目（x=${x.toFixed(1)}）の真上は「${text}」で、見出し「${labelsN[i]}」を含みません`);
     });
     if (!bad.length) return null;
     headerReason = bad.join(" / ");
@@ -1385,19 +1407,44 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
       }
     }
   }
-  if (!rowOk) missing.push(`${vf.filename}: 予算の行（「${vo.anchor}」の${vo.table ? "表" : "直後"}）の記号の並びが symbols と一致しません`);
   if (vo.headerUrl) headerOk = readDoc(fileFor(vo.headerUrl)).views.some((v) => inOrder(v.text));
   if (vo.headerBbox) {
     if (!isPdf(vf) || vo.table || vo.headerUrl) missing.push(`headerBbox は PDF の本文（table・headerUrl なし）にだけ使えます`);
     else {
-      const err = bboxHeaderError(vf.path, anchorN, keys, sym, labelsN);
+      const err = bboxHeaderError(vf.path, anchorN, keys, sym, labelsN, vo.bboxRowTol, vo.blank?.length ?? 0);
       headerOk = err == null;
+      if (vo.bboxRowTol != null) {
+        if (vo.anchorEvidence || vo.anchorWeakReason || !anchorN.includes(norm(ctx.bill.billName))) missing.push(`bboxRowTol の anchor は件名（billName）を含むこと`);
+        else if (err == null) rowOk = true;
+      }
       if (err) missing.push(`${vf.filename}: 列見出しの座標の照合 — ${err}`);
     }
   }
+  if (vo.memberSource) {
+    // 氏名の全体であること。部分一致だと、末尾の1字を落とした氏名や姓だけでも通った（#672 のレビュー）ので、続く語をつないだものと一致させる
+    const mf = fileFor(vo.memberSource.url);
+    if (!isPdf(mf)) missing.push(`memberSource は PDF にだけ使えます`);
+    else {
+      const ws = bboxWords(mf.path);
+      const midY = (w: BboxWord) => (w.y0 + w.y1) / 2;
+      // 姓と名が離れて組まれるので、同じ行の右隣の語をつないだものを氏名の候補にする。右に語が続く語は単独では候補にしない（姓だけの議長が通った・2巡目）
+      const full = new Set(
+        ws.flatMap((w) => {
+          const right = ws.filter((o) => o.page === w.page && o.x0 >= w.x1 - 1 && Math.abs(midY(o) - midY(w)) < (w.y1 - w.y0) / 2).sort((a, b) => a.x0 - b.x0)[0];
+          return [norm(w.text) + norm(right?.text ?? "")];
+        }),
+      );
+      for (const [label, name] of [...vo.columns.map((c) => [c.label, c.member ?? c.label] as const), ...(vo.blank ?? []).map((b) => ["", b.label] as const)]) {
+        if (!full.has(norm(name)) || norm(name) === norm(label)) missing.push(`${mf.filename}: 「${name}」が氏名の全体として見つかりません（姓だけ・字の欠け）`);
+      }
+    }
+  }
+  if (vo.bboxRowTol != null && !vo.headerBbox) missing.push(`bboxRowTol は headerBbox と一緒に書きます`);
+  if (!rowOk) missing.push(`${vf.filename}: 予算の行（「${vo.anchor}」の${vo.table ? "表" : "直後"}）の記号の並びが symbols と一致しません`);
   // 1字の見出し（縦組みで姓の頭の字だけ）は、本文全体だと氏名の2字目以降の行の字に当たって入れ替えが通る（倉敷で実測）。
   // **-layout の同じ1行の中に**その順で並ぶことまで求める
-  if (headerOk && vo.columns.some((c) => norm(c.label).length < 2) && isPdf(vf)) {
+  // bboxRowTol の表は、上の座標の照合で1字の見出しを列ごとに確かめてある
+  if (headerOk && vo.bboxRowTol == null && vo.columns.some((c) => norm(c.label).length < 2) && isPdf(vf)) {
     const lines = pdftotext(vf.path, ["-layout"]).split(/\r?\n/).map(norm);
     if (!lines.some((ln) => inOrder(ln))) {
       headerOk = false;
@@ -1552,7 +1599,10 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
  */
 function withNoFactionDefaults(source: SourceEntry): unknown {
   const po = source.parserOptions as Record<string, unknown> | undefined;
-  if (po?.noFactions == null) return po;
+  if (po?.noFactions == null) {
+    if ((po?.votes as { memberSource?: unknown } | undefined)?.memberSource) throw new Error(`${source.id}: memberSource は noFactions の議会にだけ書けます（名簿のある議会は roster で照合する）`);
+    return po;
+  }
   for (const k of ["factions", "roster", "asOf", "asOfText", "departures", "votesParts"]) {
     if (po[k] != null) throw new Error(`${source.id}: noFactions の議会に ${k} は書きません`);
   }
@@ -1561,6 +1611,7 @@ function withNoFactionDefaults(source: SourceEntry): unknown {
   const votes = po.votes as z.input<typeof votesSchema> | undefined;
   if (votes && votes.basis !== "member") throw new Error(`${source.id}: noFactions の議会の votes は basis: "member" だけです`);
   // 名簿との突き合わせが無いので、議長を書き落とすと現員がそのまま1人減る
+  if (votes?.memberSource && votes.headerUrl) throw new Error(`${source.id}: memberSource と headerUrl は一緒に書きません`);
   if (votes?.noChairReason) throw new Error(`${source.id}: noFactions の議会に noChairReason は使えません（議長を blank か列で示す）`);
   if (po.vacancies != null && po.teisu == null) throw new Error(`${source.id}: vacancies には teisu が要ります`);
   if (votes?.unanimousText) throw new Error(`${source.id}: noFactions の議会に unanimousText は使えません（議員ごとの記号の無い賛否は出さない）`);
@@ -1571,7 +1622,7 @@ function withNoFactionDefaults(source: SourceEntry): unknown {
     asOf: res.decidedDate,
     asOfText: res.billName,
     ...(votes && po.teisu == null ? { noTotalReason: "会派の無い議会は議員を賛否表の列から取り、記号の並びと列見出しで照合する" } : {}),
-    roster: votes ? { url: votes.headerUrl ?? votes.url, title: votes.title } : { url: res.url, title: res.title },
+    roster: votes?.memberSource ? votes.memberSource : votes ? { url: votes.headerUrl ?? votes.url, title: votes.title } : { url: res.url, title: res.title },
     factions: [{ name: "無会派", members, independent: true, noDeclaredCount: true, noCountReason: "会派の無い議会は議員を賛否表の列から取る（記号の並びと列見出しで照合）" }],
     ...(votes ? { votes: { ...votes, columns: (votes.columns ?? []).map((c) => ({ ...c, faction: "無会派", member: c.member ?? c.label })) } } : {}),
   };

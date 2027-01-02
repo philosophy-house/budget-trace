@@ -14648,11 +14648,16 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "fy": "R8",
       "fyLabel": "令和8年度 当初予算",
       "body": "神崎町議会",
-      "seats": 10,
-      "teisu": 10,
+      "seats": 9,
       "asOf": "2026-03-13",
       "asOfLabel": "2026年3月13日",
-      "factions": [],
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 9,
+          "isIndependent": true
+        }
+      ],
       "resolution": {
         "billNo": "議案第９号",
         "billName": "令和８年度神崎町一般会計予算",
@@ -14661,8 +14666,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "decidedDateLabel": "令和8年3月13日",
         "result": "原案のとおり可決"
       },
-      "sourceTitle": "令和8年度 神崎町議会の構成（会派の記載なし）と当初予算の議決",
-      "membersKnown": false,
+      "sourceTitle": "令和8年度 神崎町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
       "noFactions": {
         "status": "not-found",
         "checked": [
@@ -14702,7 +14707,71 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "archiveUrl": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf"
       },
       "minutesUrl": null,
-      "newsletterUrl": null
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 8,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 8,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "池田孝幸",
+                "stance": "賛成"
+              },
+              {
+                "name": "椿浩一",
+                "stance": "賛成"
+              },
+              {
+                "name": "大原秀雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "髙柳智",
+                "stance": "賛成"
+              },
+              {
+                "name": "荒井葉一",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木節子",
+                "stance": "賛成"
+              },
+              {
+                "name": "石橋伸一",
+                "stance": "賛成"
+              },
+              {
+                "name": "宝田久元",
+                "stance": "賛成"
+              },
+              {
+                "name": "髙橋正剛",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "こうざき議会だより 第146号（令和8年5月1日発行）p.8 第２回（３月）定例会 審議結果",
+          "localUrl": "/sources/kozaki-chogikai-r8/gikaidayori146.p8.pdf",
+          "originUrl": "https://www.town.kozaki.chiba.jp/profile/gikai/files/gikaidayori146.pdf",
+          "archiveUrl": "https://www.town.kozaki.chiba.jp/profile/gikai/files/gikaidayori146.pdf"
+        }
+      }
     }
   ],
   "123498": [
@@ -102052,11 +102121,16 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "fy": "R8",
       "fyLabel": "令和8年度 当初予算",
       "body": "那須町議会",
-      "seats": 13,
-      "teisu": 13,
+      "seats": 12,
       "asOf": "2026-03-13",
       "asOfLabel": "2026年3月13日",
-      "factions": [],
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 12,
+          "isIndependent": true
+        }
+      ],
       "resolution": {
         "billNo": "議案第２３号",
         "billName": "令和８年度那須町一般会計予算",
@@ -102065,8 +102139,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "decidedDateLabel": "令和8年3月13日",
         "result": "原案可決"
       },
-      "sourceTitle": "令和8年度 那須町議会の構成（会派の記載なし）と当初予算の議決",
-      "membersKnown": false,
+      "sourceTitle": "令和8年度 那須町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
       "noFactions": {
         "status": "not-found",
         "checked": [
@@ -102100,7 +102174,86 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "archiveUrl": "https://warp.ndl.go.jp/20261017/20261017220613/https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf"
       },
       "minutesUrl": null,
-      "newsletterUrl": null
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 10,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 10,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "増山このみ",
+                "stance": "賛成"
+              },
+              {
+                "name": "三浦陽子",
+                "stance": "賛成"
+              },
+              {
+                "name": "平山輝貴",
+                "stance": "賛成"
+              },
+              {
+                "name": "田村浪行",
+                "stance": "賛成"
+              },
+              {
+                "name": "関幸夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "木村秀一",
+                "stance": "賛成"
+              },
+              {
+                "name": "井上豊",
+                "stance": "賛成"
+              },
+              {
+                "name": "薄井博光",
+                "stance": "賛成"
+              },
+              {
+                "name": "室井髙男",
+                "stance": "賛成"
+              },
+              {
+                "name": "池澤昇秋",
+                "stance": "賛成"
+              },
+              {
+                "name": "小野曜子",
+                "stance": "反対"
+              },
+              {
+                "name": "齋藤則人",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "なすまち議会だより 180号（令和8年5月1日発行）p.3 賛否が分かれた議案",
+          "localUrl": "/sources/nasu-town-chogikai-r8/69eecdb5e3611.p3.pdf",
+          "originUrl": "https://www.town.nasu.lg.jp/manage/contents/upload/69eecdb5e3611.pdf",
+          "archiveUrl": "https://www.town.nasu.lg.jp/manage/contents/upload/69eecdb5e3611.pdf"
+        }
+      }
     }
   ],
   "063240": [
