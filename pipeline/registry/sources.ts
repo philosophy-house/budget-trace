@@ -94171,16 +94171,21 @@ export const SOURCES: SourceEntry[] = [
   },
   // 神崎町議会（千葉県香取郡・定数10・123421）。docs §6-80。会派の記載は見つからない（名簿・議会だより146号・議会の編の10件の本文・例規集の目次）。議会基本条例は無い。
   // 議決は会議録（第３号）の物理 p.1（日付・議事日程）と p.37（起立全員・可決）。全38ページは文字だけで、議員と職名つきの職員のほかに氏名は無い。
-  // 賛否の表は議会だより146号 p.8 にあるが、同じページの議場の写真に、誰か確かめられない人の顔があるので raw に入れていない。議決の日の議員は9人（2番が欠員）。
+  // 賛否は議会だより146号 p.8 だけの抜粋（§6-69）。同じページの議場の写真に、誰か確かめられない人の顔が写っている。この1件だけ、ユーザーの判断で入れた（2027-01-02・§6-87）。
+  // 議決の日の議員は9人（2番が欠員）。欠員の原文が無いので、定数（10）は書かず、賛否の表の列で照合する。
   {
     id: "kozaki-chogikai-r8",
-    title: "令和8年度 神崎町議会の構成（会派の記載なし）と当初予算の議決",
+    title: "令和8年度 神崎町議会の構成（会派の記載なし・賛否）と当初予算の議決",
     publisher: "神崎町議会",
     url: "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf",
     urls: [
       "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf",
       "https://www1.g-reiki.net/kozaki/reiki_honbun/g042RG00000006.html",
       "https://www1.g-reiki.net/kozaki/reiki_taikei/r_taikei_02.html",
+      "https://www.town.kozaki.chiba.jp/profile/gikai/files/gikaidayori146.pdf",
+    ],
+    excerpts: [
+      {"url": "https://www.town.kozaki.chiba.jp/profile/gikai/files/gikaidayori146.pdf", "pages": [8], "originalSha256": "fb57d7f8919734a35c44b861625ed28bb56795cdc3e7f32ac3267cd15be76638", "reason": "ほかのページに児童と生徒の顔写真がある。残した p.8 の氏名は議員だけ。議場の写真に、誰か確かめられない人の顔が写っているが、ユーザーの判断で残した（2027-01-02 に画像と文字で確認。写真に撮影情報は無い）"},
     ],
     landingPage: "https://www.town.kozaki.chiba.jp/profile/gikai/about-gikai.html",
     kind: "pdf",
@@ -94190,32 +94195,37 @@ export const SOURCES: SourceEntry[] = [
     parser: "council-transcribed",
     parserOptions: {
       body: "神崎町議会",
-      teisu: 10,
-      teisuText: "神崎町議会議員の定数は、10人とする。",
-      teisuUrl: "https://www1.g-reiki.net/kozaki/reiki_honbun/g042RG00000006.html",
       noFactions: {
         "status": "not-found",
         "checked": [
           {"kind": "議員名簿", "title": "神崎町議会 議員名簿", "outsideRaw": "議員の住所・電話番号・生年月日の欄があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回"},
-          {"kind": "議会だより", "title": "こうざき議会だより 第146号（令和8年5月1日発行）", "outsideRaw": "児童と生徒の顔写真があるので raw に入れない。2026-12-31 に全14ページの文字を検索して「会派」0回。画像でも確かめた"},
+          {"kind": "議会だより", "title": "こうざき議会だより 第146号（令和8年5月1日発行）", "outsideRaw": "児童と生徒の顔写真があるので、丸ごとは raw に入れない（賛否の表の p.8 だけを抜粋で入れた）。2026-12-31 に全14ページの文字を検索して「会派」0回。画像でも確かめた"},
           {"kind": "例規集", "title": "神崎町例規集 第2編 議会の目次", "url": "https://www1.g-reiki.net/kozaki/reiki_taikei/r_taikei_02.html", "reviewed": "議会の編の10件（定数・議決すべき事件・定例会・委員会条例・会議規則・傍聴規則・議案等の順序・事務局設置条例・個人情報の保護の条例と施行規程）の本文を2026-12-31 にすべて開き、「会派」0回。議会基本条例は無い"},
           {"kind": "政務活動費", "title": "神崎町議会 政務活動費", "absent": true, "outsideRaw": "例規集の全61ページの目次に「政務活動費」「政務調査費」の題名が0件。町議会のページにも公開が見つからない（2026-12-31）"},
         ],
       },
+      votes: {"url": "https://www.town.kozaki.chiba.jp/profile/gikai/files/gikaidayori146.pdf", "title": "こうざき議会だより 第146号（令和8年5月1日発行）p.8 第２回（３月）定例会 審議結果", "basis": "member", "legend": {"〇": "賛成", "×": "反対", "―": "議長"}, "legendText": ["賛成＝〇反対＝×議長＝―", "（議長は、採決に加わりません）"], "anchor": "令和８年度神崎町一般会計予算", "headerBbox": true, "maxGap": 20, "symbols": "〇〇〇〇〇〇〇〇―", "columns": [{"label": "池田孝幸"}, {"label": "椿浩一"}, {"label": "大原秀雄"}, {"label": "髙柳智"}, {"label": "荒井葉一"}, {"label": "鈴木節子"}, {"label": "石橋伸一"}, {"label": "宝田久元"}, {"label": "髙橋正剛"}]},
       resolution: {"url": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf", "title": "令和８年第２回神崎町議会定例会 会議録（第３号）", "billNo": "議案第９号", "billName": "令和８年度神崎町一般会計予算", "sessionLabel": "令和８年第２回神崎町議会定例会", "decidedDate": "2026-03-13", "decidedDateText": "令和８年３月13日（金曜日）", "farOk": ["decidedDate"], "result": "原案のとおり可決", "afterWindow": 120},
     },
   },
   // 那須町議会（栃木県那須郡・定数13・094072）。docs §6-80。会派の記載は見つからない（名簿・議会だより180号・議会基本条例）。
-  // 賛否の表は議会だより180号 p.3 にあるが、同じページに陳情者の氏名があるので raw に入れていない。議決結果の「賛成多数」だけを原典にした。
+  // 賛否は議会だより180号 p.3 だけの抜粋（§6-69）。同じページに陳情者の氏名がある。この1件だけ、ユーザーの判断で入れた（2027-01-02・§6-87）。
+  // 表の見出しは姓だけなので、氏名は「議会の構成」（令和８年３月２５日現在）で照合する（memberSource）。○の行が件名より約10pt 上に組まれ、座標だけで読む（bboxRowTol）。
+  // 議決の日の議員は12人（1番は3月22日の補欠選挙で決まった）。欠員の原文が無いので、定数（13）は書かず、賛否の表の列で照合する。
   {
     id: "nasu-town-chogikai-r8",
-    title: "令和8年度 那須町議会の構成（会派の記載なし）と当初予算の議決",
+    title: "令和8年度 那須町議会の構成（会派の記載なし・賛否）と当初予算の議決",
     publisher: "那須町議会",
     url: "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf",
     urls: [
       "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf",
       "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000019.html",
       "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000020.html",
+      "https://www.town.nasu.lg.jp/manage/contents/upload/69eecdb5e3611.pdf",
+      "https://www.town.nasu.lg.jp/manage/contents/upload/69c4db301be20.pdf",
+    ],
+    excerpts: [
+      {"url": "https://www.town.nasu.lg.jp/manage/contents/upload/69eecdb5e3611.pdf", "pages": [3], "originalSha256": "875a8ca74b6d352ec24c90eaeda44664889c88993fbdf90cdf387bc10c43690e", "reason": "ほかのページに町民の氏名と顔写真がある。残した p.3 にも陳情者1人の氏名と団体名があるが、ユーザーの判断で残した。住所・電話・写真は無い（2027-01-02 に画像と文字で確認）"},
     ],
     landingPage: "https://www.town.nasu.lg.jp/0044/genre1-1-001.html",
     kind: "pdf",
@@ -94225,17 +94235,15 @@ export const SOURCES: SourceEntry[] = [
     parser: "council-transcribed",
     parserOptions: {
       body: "那須町議会",
-      teisu: 13,
-      teisuText: "那須町議会議員の定数は、13人とする。",
-      teisuUrl: "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000020.html",
       noFactions: {
         "status": "not-found",
         "checked": [
           {"kind": "議員名簿", "title": "那須町議会 議員名簿", "outsideRaw": "議員の連絡先・メールアドレス・写真があるので raw に入れない。2026-12-31 に全文を検索して「会派」0回（欄は「党派」）"},
-          {"kind": "議会だより", "title": "なすまち議会だより 180号（令和8年5月1日発行）", "outsideRaw": "陳情者と町民の氏名・顔写真があるので raw に入れない。2026-12-31 に全12ページの文字を検索して「会派」0回。画像でも確かめた"},
+          {"kind": "議会だより", "title": "なすまち議会だより 180号（令和8年5月1日発行）", "outsideRaw": "陳情者と町民の氏名・顔写真があるので、丸ごとは raw に入れない（賛否の表の p.3 だけを抜粋で入れた）。2026-12-31 に全12ページの文字を検索して「会派」0回。画像でも確かめた"},
           {"kind": "議会基本条例", "title": "那須町議会基本条例", "url": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000019.html"},
         ],
       },
+      votes: {"url": "https://www.town.nasu.lg.jp/manage/contents/upload/69eecdb5e3611.pdf", "title": "なすまち議会だより 180号（令和8年5月1日発行）p.3 賛否が分かれた議案", "basis": "member", "legend": {"○": "賛成", "×": "反対"}, "legendText": "○…賛成　×…反対　欠…欠席", "anchor": "令和8年度那須町一般会計予算について", "headerBbox": true, "symbols": "○○○○○○○○○○×", "columns": [{"label": "増山", "member": "増山このみ"}, {"label": "三浦", "member": "三浦陽子"}, {"label": "平山", "member": "平山輝貴"}, {"label": "田村", "member": "田村浪行"}, {"label": "関", "member": "関幸夫"}, {"label": "木村", "member": "木村秀一"}, {"label": "井上", "member": "井上豊"}, {"label": "薄井", "member": "薄井博光"}, {"label": "室井", "member": "室井髙男"}, {"label": "池澤", "member": "池澤昇秋"}, {"label": "小野", "member": "小野曜子"}], "headerWeakReason": "姓が1字の議員（関）の列があるため。1字の見出しは、真上のいちばん近い語がその1字であることまで座標で照合した", "blank": [{"label": "齋藤則人", "stance": "議長", "evidence": "議長 齋藤 則人", "evidenceUrl": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4db301be20.pdf"}], "bboxRowTol": 11, "memberSource": {"url": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4db301be20.pdf", "title": "那須町議会の構成（令和8年3月25日現在）"}},
       resolution: {"url": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf", "title": "令和８年第２回那須町議会定例会議決結果", "billNo": "議案第２３号", "billName": "令和８年度那須町一般会計予算", "sessionLabel": "令和８年第２回那須町議会定例会", "decidedDate": "2026-03-13", "result": "原案可決"},
     },
   },

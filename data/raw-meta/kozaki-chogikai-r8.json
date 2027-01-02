@@ -5,22 +5,38 @@
       "filename": "26.3giziroku3.pdf",
       "sha256": "ec178837a5e1534c25aab30ddcd6ea2fe3b2044af091c95b08486e47b2b538d1",
       "bytes": 833290,
-      "fetchedAt": "2026-12-31T11:46:36.215Z",
+      "fetchedAt": "2027-01-02T03:50:19.288Z",
       "fetchedFrom": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/26.3giziroku3.pdf"
     },
     {
       "filename": "g042RG00000006.html",
       "sha256": "357e5b6f5ad48c10d037c87522b7d85590f271add909a4af17ed429ea2011b51",
       "bytes": 8520,
-      "fetchedAt": "2026-12-31T11:46:36.856Z",
+      "fetchedAt": "2027-01-02T03:50:20.273Z",
       "fetchedFrom": "https://www1.g-reiki.net/kozaki/reiki_honbun/g042RG00000006.html"
     },
     {
       "filename": "r_taikei_02.html",
       "sha256": "6cd91cd742ee6e3cb7b280567353a4ee93129bea62e1d43c50c4ab6c59dfd809",
       "bytes": 14347,
-      "fetchedAt": "2026-12-31T11:46:37.313Z",
+      "fetchedAt": "2027-01-02T03:50:20.984Z",
       "fetchedFrom": "https://www1.g-reiki.net/kozaki/reiki_taikei/r_taikei_02.html"
+    },
+    {
+      "filename": "gikaidayori146.p8.pdf",
+      "sha256": "50fbd2415f3e34e51427fb3a4c4f3f0f91c3aad18ac93a69085c4bb195bebdd1",
+      "bytes": 575082,
+      "fetchedAt": "2027-01-02T03:50:22.932Z",
+      "fetchedFrom": "https://www.town.kozaki.chiba.jp/profile/gikai/files/gikaidayori146.pdf",
+      "excerpt": {
+        "pages": [
+          8
+        ],
+        "originalPages": 14,
+        "originalSha256": "fb57d7f8919734a35c44b861625ed28bb56795cdc3e7f32ac3267cd15be76638",
+        "originalBytes": 2656963,
+        "reason": "ほかのページに児童と生徒の顔写真がある。残した p.8 の氏名は議員だけ。議場の写真に、誰か確かめられない人の顔が写っているが、ユーザーの判断で残した（2027-01-02 に画像と文字で確認。写真に撮影情報は無い）"
+      }
     }
   ]
 }

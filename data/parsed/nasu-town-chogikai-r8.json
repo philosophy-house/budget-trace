@@ -2,14 +2,37 @@
   "docType": "council-composition",
   "sourceId": "nasu-town-chogikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-31T11:35:57.310Z",
+  "parserVersion": "0.11.1",
+  "parsedAt": "2027-01-02T03:58:09.807Z",
   "fiscalYear": "R8",
   "body": "那須町議会",
-  "seats": 13,
+  "seats": 12,
   "asOf": "2026-03-13",
-  "teisu": 13,
-  "factions": [],
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 12,
+      "isIndependent": true,
+      "members": [
+        "増山このみ",
+        "三浦陽子",
+        "平山輝貴",
+        "田村浪行",
+        "関幸夫",
+        "木村秀一",
+        "井上豊",
+        "薄井博光",
+        "室井髙男",
+        "池澤昇秋",
+        "小野曜子",
+        "齋藤則人"
+      ],
+      "locator": {
+        "file": "69c4db301be20.pdf",
+        "page": 1
+      }
+    }
+  ],
   "noFactions": {
     "status": "not-found",
     "checked": [
@@ -40,6 +63,85 @@
       "page": 2
     }
   },
-  "rosterTitle": "令和８年第２回那須町議会定例会議決結果",
-  "resultTitle": "令和８年第２回那須町議会定例会議決結果"
+  "rosterTitle": "那須町議会の構成（令和8年3月25日現在）",
+  "resultTitle": "令和８年第２回那須町議会定例会議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "なすまち議会だより 180号（令和8年5月1日発行）p.3 賛否が分かれた議案",
+    "sourceFile": "69eecdb5e3611.p3.pdf",
+    "columns": [
+      {
+        "label": "増山",
+        "faction": "無会派",
+        "member": "増山このみ",
+        "stance": "賛成"
+      },
+      {
+        "label": "三浦",
+        "faction": "無会派",
+        "member": "三浦陽子",
+        "stance": "賛成"
+      },
+      {
+        "label": "平山",
+        "faction": "無会派",
+        "member": "平山輝貴",
+        "stance": "賛成"
+      },
+      {
+        "label": "田村",
+        "faction": "無会派",
+        "member": "田村浪行",
+        "stance": "賛成"
+      },
+      {
+        "label": "関",
+        "faction": "無会派",
+        "member": "関幸夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "木村",
+        "faction": "無会派",
+        "member": "木村秀一",
+        "stance": "賛成"
+      },
+      {
+        "label": "井上",
+        "faction": "無会派",
+        "member": "井上豊",
+        "stance": "賛成"
+      },
+      {
+        "label": "薄井",
+        "faction": "無会派",
+        "member": "薄井博光",
+        "stance": "賛成"
+      },
+      {
+        "label": "室井",
+        "faction": "無会派",
+        "member": "室井髙男",
+        "stance": "賛成"
+      },
+      {
+        "label": "池澤",
+        "faction": "無会派",
+        "member": "池澤昇秋",
+        "stance": "賛成"
+      },
+      {
+        "label": "小野",
+        "faction": "無会派",
+        "member": "小野曜子",
+        "stance": "反対"
+      },
+      {
+        "label": "齋藤則人",
+        "faction": "無会派",
+        "member": "齋藤則人",
+        "stance": "議長"
+      }
+    ]
+  }
 }
