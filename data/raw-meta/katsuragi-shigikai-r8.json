@@ -1,0 +1,28 @@
+{
+  "sourceId": "katsuragi-shigikai-r8",
+  "files": [
+    {
+      "filename": "gikaidayorivol59.p2.pdf",
+      "sha256": "0cf76eaba7cb55a6fa84c864f23310861e7359232d43456a158b617d9a209f62",
+      "bytes": 703787,
+      "fetchedAt": "2027-01-02T05:53:50.619Z",
+      "fetchedFrom": "https://www.city.katsuragi.nara.jp/material/files/group/39/gikaidayorivol59.pdf",
+      "excerpt": {
+        "pages": [
+          2
+        ],
+        "originalPages": 16,
+        "originalSha256": "2ab660b60c70d0e393c96141c1bdf58b54399c430f1200bfe71814e3872d60e3",
+        "originalBytes": 5973624,
+        "reason": "議員紹介のページだけを使う。残した p.2 は、氏名と写真が議員だけ。紙面の外に隣のページの字（議会の役員構成）が残るが、氏名は議員だけ（2027-01-02 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "10384.html",
+      "sha256": "66fdebba7e70d4f53c792f3d80f5c93e970dba32d80b63a869f5f93ba718e364",
+      "bytes": 57644,
+      "fetchedAt": "2027-01-02T05:53:51.156Z",
+      "fetchedFrom": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/10384.html"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sourceId": "owani-chogikai-r8",
+  "files": [
+    {
+      "filename": "meibo.html",
+      "sha256": "02319a131d13c29f6bb1c3b5339f23860389d677af1a8194797d553bc734f9c9",
+      "bytes": 20861,
+      "fetchedAt": "2027-01-02T05:52:22.050Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260406/20260406203827id_/http://www.town.owani.lg.jp/gyousei/gikai/meibo/meibo.html"
+    },
+    {
+      "filename": "83kaigikekka.pdf",
+      "sha256": "61f6871a949bd651e5b23c9869e0cc0f1a71e87642bade47abe71f1b353a7785",
+      "bytes": 79320,
+      "fetchedAt": "2027-01-02T05:52:23.565Z",
+      "fetchedFrom": "http://www.town.owani.lg.jp/gyousei/gikai/teireikairinjikai/files/83kaigikekka.pdf"
+    }
+  ]
+}

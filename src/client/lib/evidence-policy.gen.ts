@@ -71881,6 +71881,114 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、当サイトの情報を無断で複製・転載・改変することはできません。引用される場合は、出典（新上五島町公式ホームページであること及びページのURL）を明記してください。",
     "target": "file"
   },
+  "/sources/tateyama-toyama-chogikai-r8/11851.html": {
+    "mode": "origin",
+    "href": "https://www.town.tateyama.toyama.jp/choseijoho/tateyamamachigikai/giimmeibo/11851.html",
+    "license": "立山町ホームページに掲載されている個々の情報（文字、写真、広報紙など）の著作権は、立山町にあります。立山町ホームページの内容は、「私的使用のための複製」や「引用」等の著作権法上認められた場合に限り、出所を明示することで複製・引用・転載できます。なお、「私的使用のための複製」でない場合は、立山町ホームページ管理担当（DX推進室076-462-9969）まで届け出を行ってください。",
+    "target": "page"
+  },
+  "/sources/tateyama-toyama-chogikai-r8/08031.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tateyama.toyama.jp/material/files/group/13/08031.pdf",
+    "license": "立山町ホームページに掲載されている個々の情報（文字、写真、広報紙など）の著作権は、立山町にあります。立山町ホームページの内容は、「私的使用のための複製」や「引用」等の著作権法上認められた場合に限り、出所を明示することで複製・引用・転載できます。なお、「私的使用のための複製」でない場合は、立山町ホームページ管理担当（DX推進室076-462-9969）まで届け出を行ってください。",
+    "target": "file"
+  },
+  "/sources/tateyama-toyama-chogikai-r8/139081": {
+    "mode": "origin",
+    "href": "https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1127",
+    "license": "立山町ホームページに掲載されている個々の情報（文字、写真、広報紙など）の著作権は、立山町にあります。立山町ホームページの内容は、「私的使用のための複製」や「引用」等の著作権法上認められた場合に限り、出所を明示することで複製・引用・転載できます。なお、「私的使用のための複製」でない場合は、立山町ホームページ管理担当（DX推進室076-462-9969）まで届け出を行ってください。",
+    "target": "file"
+  },
+  "/sources/tajiri-chogikai-r8/2364.html": {
+    "mode": "origin",
+    "href": "https://www.town.tajiri.osaka.jp/gikai/giinshokai/giimmeibo/2364.html",
+    "license": "Copyright (c) 2022 Tajiri Town. All Rights Reserved.",
+    "target": "page"
+  },
+  "/sources/tajiri-chogikai-r8/kaigikekkaR8-1.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.tajiri.osaka.jp/material/files/group/6/kaigikekkaR8-1.pdf",
+    "license": "Copyright (c) 2022 Tajiri Town. All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/owani-chogikai-r8/meibo.html": {
+    "mode": "origin",
+    "href": "http://www.town.owani.lg.jp/gyousei/gikai/meibo/meibo.html",
+    "license": "「大鰐町ホームページ」に掲載されている情報（文章、画像、イラストなど）は、著作権の対象となっています。また、「大鰐町ホームページ」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/owani-chogikai-r8/83kaigikekka.pdf": {
+    "mode": "origin",
+    "href": "http://www.town.owani.lg.jp/gyousei/gikai/teireikairinjikai/files/83kaigikekka.pdf",
+    "license": "「大鰐町ホームページ」に掲載されている情報（文章、画像、イラストなど）は、著作権の対象となっています。また、「大鰐町ホームページ」全体も編集著作物として著作権の対象となり、ともに著作権法により保護されています。「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/shibushi-shigikai-r8/32874.html": {
+    "mode": "origin",
+    "href": "https://www.city.shibushi.lg.jp/site/gikai/32874.html",
+    "license": "志布志市公式ホームページに掲載しているすべてのコンテンツは、特別の断りがない限り原則として志布志市が保有します。　私的使用のための複製など著作権法上で認められている場合を除き、権利者の許可なく複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/shibushi-shigikai-r8/2310.html": {
+    "mode": "origin",
+    "href": "https://www.city.shibushi.lg.jp/site/gikai/2310.html",
+    "license": "志布志市公式ホームページに掲載しているすべてのコンテンツは、特別の断りがない限り原則として志布志市が保有します。　私的使用のための複製など著作権法上で認められている場合を除き、権利者の許可なく複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/shibushi-shigikai-r8/16184.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.shibushi.lg.jp/uploaded/attachment/16184.pdf",
+    "license": "志布志市公式ホームページに掲載しているすべてのコンテンツは、特別の断りがない限り原則として志布志市が保有します。　私的使用のための複製など著作権法上で認められている場合を除き、権利者の許可なく複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/shibushi-shigikai-r8/16600.p7.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.shibushi.lg.jp/uploaded/attachment/16600.pdf",
+    "license": "志布志市公式ホームページに掲載しているすべてのコンテンツは、特別の断りがない限り原則として志布志市が保有します。　私的使用のための複製など著作権法上で認められている場合を除き、権利者の許可なく複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/abashiri-shigikai-r8/1559.html": {
+    "mode": "origin",
+    "href": "https://www.city.abashiri.hokkaido.jp/site/gikai/1559.html",
+    "license": "網走市ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "page"
+  },
+  "/sources/abashiri-shigikai-r8/14725.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.abashiri.hokkaido.jp/uploaded/attachment/14725.pdf",
+    "license": "網走市ホームページに掲載されている記事、画像、データ類は、すべて著作権の対象になっています。また、ホームページ全体も、編集著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法上認められた場合を除き、無断で複製、転用することはできません。",
+    "target": "file"
+  },
+  "/sources/sodegaura-shigikai-r8/45606.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sodegaura.lg.jp/site/shigikai/giinnsyoukai.html",
+    "license": "袖ケ浦市ホームページに掲載されている情報（文章、画像、音声データなど）の著作権は、原則として袖ケ浦市に帰属します。また、一部の画像などの著作権は、原著作者が所有しています。袖ケ浦市ホームページの情報は、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転用などをすることはできません。",
+    "target": "page"
+  },
+  "/sources/sodegaura-shigikai-r8/46034.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sodegaura.lg.jp/uploaded/attachment/46034.pdf",
+    "license": "袖ケ浦市ホームページに掲載されている情報（文章、画像、音声データなど）の著作権は、原則として袖ケ浦市に帰属します。また、一部の画像などの著作権は、原著作者が所有しています。袖ケ浦市ホームページの情報は、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/sodegaura-shigikai-r8/46723.p8.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.sodegaura.lg.jp/uploaded/attachment/46723.pdf",
+    "license": "袖ケ浦市ホームページに掲載されている情報（文章、画像、音声データなど）の著作権は、原則として袖ケ浦市に帰属します。また、一部の画像などの著作権は、原著作者が所有しています。袖ケ浦市ホームページの情報は、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転用などをすることはできません。",
+    "target": "file"
+  },
+  "/sources/katsuragi-shigikai-r8/gikaidayorivol59.p2.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.katsuragi.nara.jp/material/files/group/39/gikaidayorivol59.pdf",
+    "license": "「葛城市ホームページ」に掲載されている個々の情報（文字・写真・イラスト等）は著作権の対象となっています。また、「葛城市ホームページ」全体も編集著作物として著作権の対象となっており、ともに日本国著作権法及び国際条例により保護されています。 当ホームページの内容の全部又は一部については、私的使用又は引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行う事ができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。 当ホームページの内容の全部又は一部について、葛城市に無断で改変を行うことはできません。",
+    "target": "file"
+  },
+  "/sources/katsuragi-shigikai-r8/10384.html": {
+    "mode": "origin",
+    "href": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/10384.html",
+    "license": "「葛城市ホームページ」に掲載されている個々の情報（文字・写真・イラスト等）は著作権の対象となっています。また、「葛城市ホームページ」全体も編集著作物として著作権の対象となっており、ともに日本国著作権法及び国際条例により保護されています。 当ホームページの内容の全部又は一部については、私的使用又は引用等著作権法上認められた行為として、適宜の方法により出所を明示することにより、引用・転載複製を行う事ができます。ただし、「無断転載を禁じます」等の注記があるものについては、それに従ってください。 当ホームページの内容の全部又は一部について、葛城市に無断で改変を行うことはできません。",
+    "target": "page"
+  },
   "/sources/tohnosho-chogikai-r8/meibo0712.pdf": {
     "mode": "archive",
     "href": "https://warp.ndl.go.jp/20260508/20260508091930id_/https://www.town.tohnosho.chiba.jp/material/files/group/9/meibo0712.pdf",

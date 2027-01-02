@@ -1,0 +1,19 @@
+{
+  "sourceId": "abashiri-shigikai-r8",
+  "files": [
+    {
+      "filename": "1559.html",
+      "sha256": "30bb7623ec7f1460ce2a454b90db7cf03e762fdd37362ce00f31fd2ac800ef47",
+      "bytes": 44183,
+      "fetchedAt": "2027-01-02T05:52:22.101Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260406/20260406020855id_/https://www.city.abashiri.hokkaido.jp/site/gikai/1559.html"
+    },
+    {
+      "filename": "14725.pdf",
+      "sha256": "38fd4bca4834de540535656967a63e88ce4d4c8d57602af09639c3fd8dbe2f53",
+      "bytes": 322047,
+      "fetchedAt": "2027-01-02T05:52:23.741Z",
+      "fetchedFrom": "https://www.city.abashiri.hokkaido.jp/uploaded/attachment/14725.pdf"
+    }
+  ]
+}
