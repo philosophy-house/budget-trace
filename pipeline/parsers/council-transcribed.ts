@@ -175,7 +175,7 @@ const votesSchema = z.object({
     /**
      * 予算の行の記号が、件名と縦にずれて組まれ、本文の抽出でも件名の直後に並ばない表（那須町: ○の行が件名より約10pt 上・0.11.1）の、
      * 縦のずれの許容（pt）。行の間隔の半分より小さくする。これを書いた表は、**行の記号も座標だけで照合する**
-     * （許容の中の記号を x の順に読んだものが symbols と過不足なく一致すること）。anchor は件名（billName）を含むこと
+     * （許容の中の記号を x の順に読んだものが symbols と過不足なく一致すること）。件名と記号の間に「原案可決」などの欄がある表には使えない（凡例に無い字として止まる）。anchor は件名（billName）を含むこと
      */
     bboxRowTol: z.number().positive().max(12).optional(),
     /**
@@ -1427,11 +1427,11 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
     else {
       const ws = bboxWords(mf.path);
       const midY = (w: BboxWord) => (w.y0 + w.y1) / 2;
-      // 姓と名が離れて組まれるので、語そのものと、同じ行の右隣の語をつないだものを氏名の候補にする
+      // 姓と名が離れて組まれるので、同じ行の右隣の語をつないだものを氏名の候補にする。右に語が続く語は単独では候補にしない（姓だけの議長が通った・2巡目）
       const full = new Set(
         ws.flatMap((w) => {
           const right = ws.filter((o) => o.page === w.page && o.x0 >= w.x1 - 1 && Math.abs(midY(o) - midY(w)) < (w.y1 - w.y0) / 2).sort((a, b) => a.x0 - b.x0)[0];
-          return [norm(w.text), norm(w.text) + norm(right?.text ?? "")];
+          return [norm(w.text) + norm(right?.text ?? "")];
         }),
       );
       for (const [label, name] of [...vo.columns.map((c) => [c.label, c.member ?? c.label] as const), ...(vo.blank ?? []).map((b) => ["", b.label] as const)]) {
