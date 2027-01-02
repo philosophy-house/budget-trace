@@ -1,0 +1,42 @@
+{
+  "sourceId": "yashio-shigikai-r8",
+  "files": [
+    {
+      "filename": "giinmeibo.html",
+      "sha256": "1fc5fc3fd5a7c5133f8f6feb62bb2896ffc1d4ac76d57f110ee782cbeeb7b00d",
+      "bytes": 31427,
+      "fetchedAt": "2027-01-02T11:58:41.505Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260420/20260408005524id_/https://www.city.yashio.lg.jp/gikai/giinmeibo.html"
+    },
+    {
+      "filename": "R8-1kai-giketsukekka.pdf",
+      "sha256": "695ec393ab73e756d6c03a1c812fd1b31045085873b882eb79507c028b633375",
+      "bytes": 150390,
+      "fetchedAt": "2027-01-02T11:58:46.086Z",
+      "fetchedFrom": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.files/R8-1kai-giketsukekka.pdf"
+    },
+    {
+      "filename": "125yashioshig_p01-08.p3.pdf",
+      "sha256": "0bd06253c4b2ffa7cee4baf8f71a4574b7f193b32f97d30512d47bcc7979d1bf",
+      "bytes": 89251,
+      "fetchedAt": "2027-01-02T11:58:46.922Z",
+      "fetchedFrom": "https://www.city.yashio.lg.jp/gikai/gikaidayori/backnumber/r8/reiwa8nenndaiikai.files/125yashioshig_p01-08.pdf",
+      "excerpt": {
+        "pages": [
+          3
+        ],
+        "originalPages": 8,
+        "originalSha256": "da9d584e51ad0012118c7a3a1ebd2e84038e0fcf6a8968a28e320a6b50b114d0",
+        "originalBytes": 2394965,
+        "reason": "賛否の表がある p.3 だけを使う。p.3 に人の氏名と写真は無く、紙面の外に残る字も無い（2027-01-02 に画像と文字で確認）。同じ号の p.8 に陳情者の記載がある"
+      }
+    },
+    {
+      "filename": "gicho_fukugicho.html",
+      "sha256": "81db85617fb0eb243f5f22a0179e756a40d09f42b529be71a983825933cab128",
+      "bytes": 12596,
+      "fetchedAt": "2027-01-02T11:58:47.331Z",
+      "fetchedFrom": "https://www.city.yashio.lg.jp/gikai/gicho_fukugicho.html"
+    }
+  ]
+}

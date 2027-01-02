@@ -72115,6 +72115,228 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "東かがわ市公式webサイト上の文書や画像等の各ファイル及びその内容に関する諸権利は、原則として東かがわ市に帰属します。一部の画像等の著作権は、原著作者が所有しています。本サイト上の文書・画像等の無断使用・転載を禁止します。",
     "target": "file"
   },
+  "/sources/numata-shigikai-r8/1002861.html": {
+    "mode": "origin",
+    "href": "https://www.city.numata.gunma.jp/gikai/honkaigi/houkoku/1017661/1017666.html",
+    "license": "本サイトに掲載されている文章、写真、イラスト、画像等のファイルおよびその内容に関する著作権は、原則沼田市にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。",
+    "target": "page"
+  },
+  "/sources/numata-shigikai-r8/0801_honkaigihoukoku.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/666/0801gian/0801_honkaigihoukoku.pdf",
+    "license": "本サイトに掲載されている文章、写真、イラスト、画像等のファイルおよびその内容に関する著作権は、原則沼田市にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。",
+    "target": "file"
+  },
+  "/sources/numata-shigikai-r8/0801sanpi.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/668/0801sanpi.pdf",
+    "license": "本サイトに掲載されている文章、写真、イラスト、画像等のファイルおよびその内容に関する著作権は、原則沼田市にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。",
+    "target": "file"
+  },
+  "/sources/numata-shigikai-r8/1002072.html": {
+    "mode": "origin",
+    "href": "https://www.city.numata.gunma.jp/gikai/giin/1002072.html",
+    "license": "本サイトに掲載されている文章、写真、イラスト、画像等のファイルおよびその内容に関する著作権は、原則沼田市にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。",
+    "target": "page"
+  },
+  "/sources/higashimatsuyama-shigikai-r8/2925.html": {
+    "mode": "origin",
+    "href": "https://www.city.higashimatsuyama.lg.jp/site/shigikai/50841.html",
+    "license": "東松山市ホームページに掲載している個々の情報(文章、写真、イラストなど)は、著作権の対象となっています。また、東松山市ホームページ全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されています。また、一部の画像等の著作権は原著作者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/higashimatsuyama-shigikai-r8/20260408010937id___2925.html": {
+    "mode": "origin",
+    "href": "https://www.city.higashimatsuyama.lg.jp/site/shigikai/50841.html",
+    "license": "東松山市ホームページに掲載している個々の情報(文章、写真、イラストなど)は、著作権の対象となっています。また、東松山市ホームページ全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されています。また、一部の画像等の著作権は原著作者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/higashimatsuyama-shigikai-r8/50841.html": {
+    "mode": "origin",
+    "href": "https://www.city.higashimatsuyama.lg.jp/site/shigikai/50841.html",
+    "license": "東松山市ホームページに掲載している個々の情報(文章、写真、イラストなど)は、著作権の対象となっています。また、東松山市ホームページ全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されています。また、一部の画像等の著作権は原著作者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/higashimatsuyama-shigikai-r8/17971.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/17971.pdf",
+    "license": "東松山市ホームページに掲載している個々の情報(文章、写真、イラストなど)は、著作権の対象となっています。また、東松山市ホームページ全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されています。また、一部の画像等の著作権は原著作者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/higashimatsuyama-shigikai-r8/19043.p4.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/19043.pdf",
+    "license": "東松山市ホームページに掲載している個々の情報(文章、写真、イラストなど)は、著作権の対象となっています。また、東松山市ホームページ全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されています。また、一部の画像等の著作権は原著作者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "file"
+  },
+  "/sources/higashimatsuyama-shigikai-r8/23450.html": {
+    "mode": "origin",
+    "href": "https://www.city.higashimatsuyama.lg.jp/site/shigikai/23450.html",
+    "license": "東松山市ホームページに掲載している個々の情報(文章、写真、イラストなど)は、著作権の対象となっています。また、東松山市ホームページ全体についても編集著作物として著作権の対象となっており、ともに著作権法により保護されています。また、一部の画像等の著作権は原著作者が所有しています。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    "target": "page"
+  },
+  "/sources/yashio-shigikai-r8/giinmeibo.html": {
+    "mode": "origin",
+    "href": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.html",
+    "license": "当サイト上の文書や画像などの各ファイル、およびその内容に関する諸権利は、原則として八潮市に帰属します（一部の画像等の著作権は、原著作者が所有しています）。 また、当サイト内にて掲載された会社名・製品名などの名称は、一般に各社の商標あるいは登録商標です。 著作権法上認められる場合を除き、八潮市の許可なく当サイト上に掲載されている文書や画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yashio-shigikai-r8/R8-1kai-giketsukekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.html",
+    "license": "当サイト上の文書や画像などの各ファイル、およびその内容に関する諸権利は、原則として八潮市に帰属します（一部の画像等の著作権は、原著作者が所有しています）。 また、当サイト内にて掲載された会社名・製品名などの名称は、一般に各社の商標あるいは登録商標です。 著作権法上認められる場合を除き、八潮市の許可なく当サイト上に掲載されている文書や画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yashio-shigikai-r8/125yashioshig_p01-08.p3.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.html",
+    "license": "当サイト上の文書や画像などの各ファイル、およびその内容に関する諸権利は、原則として八潮市に帰属します（一部の画像等の著作権は、原著作者が所有しています）。 また、当サイト内にて掲載された会社名・製品名などの名称は、一般に各社の商標あるいは登録商標です。 著作権法上認められる場合を除き、八潮市の許可なく当サイト上に掲載されている文書や画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/yashio-shigikai-r8/gicho_fukugicho.html": {
+    "mode": "origin",
+    "href": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.html",
+    "license": "当サイト上の文書や画像などの各ファイル、およびその内容に関する諸権利は、原則として八潮市に帰属します（一部の画像等の著作権は、原著作者が所有しています）。 また、当サイト内にて掲載された会社名・製品名などの名称は、一般に各社の商標あるいは登録商標です。 著作権法上認められる場合を除き、八潮市の許可なく当サイト上に掲載されている文書や画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014337.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014338.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014339.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014340.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014341.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014342.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014343.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014344.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014345.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014346.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014347.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014348.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014349.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014350.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014351.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page014352.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/1774249173_doc_106_0.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/1779332396_doc_106_0.p2.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/kasumigaura-shigikai-r8/page003220.html": {
+    "mode": "origin",
+    "href": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+    "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/ome-shigikai-r8/50392.html": {
+    "mode": "origin",
+    "href": "https://www.city.ome.tokyo.jp/site/gikai/50392.html",
+    "license": "本ホームページのご利用は、非営利目的の利用に限定させていただきます。この資料の営利目的による複製、あるいは翻訳、有線送信等、上記以外の著作権法上の利用はできませんのでご注意願います。本ホームページのコンテンツ（テキスト、画像、PDF、その他データ）の著作権は、特別の断りがない限り青梅市に帰属します。",
+    "target": "page"
+  },
+  "/sources/ome-shigikai-r8/78963.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ome.tokyo.jp/uploaded/attachment/78963.pdf",
+    "license": "本ホームページのご利用は、非営利目的の利用に限定させていただきます。この資料の営利目的による複製、あるいは翻訳、有線送信等、上記以外の著作権法上の利用はできませんのでご注意願います。本ホームページのコンテンツ（テキスト、画像、PDF、その他データ）の著作権は、特別の断りがない限り青梅市に帰属します。",
+    "target": "file"
+  },
+  "/sources/ome-shigikai-r8/115363.html": {
+    "mode": "origin",
+    "href": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+    "license": "本ホームページのご利用は、非営利目的の利用に限定させていただきます。この資料の営利目的による複製、あるいは翻訳、有線送信等、上記以外の著作権法上の利用はできませんのでご注意願います。本ホームページのコンテンツ（テキスト、画像、PDF、その他データ）の著作権は、特別の断りがない限り青梅市に帰属します。",
+    "target": "page"
+  },
+  "/sources/ome-shigikai-r8/50390.html": {
+    "mode": "origin",
+    "href": "https://www.city.ome.tokyo.jp/site/gikai/50390.html",
+    "license": "本ホームページのご利用は、非営利目的の利用に限定させていただきます。この資料の営利目的による複製、あるいは翻訳、有線送信等、上記以外の著作権法上の利用はできませんのでご注意願います。本ホームページのコンテンツ（テキスト、画像、PDF、その他データ）の著作権は、特別の断りがない限り青梅市に帰属します。",
+    "target": "page"
+  },
   "/sources/tohnosho-chogikai-r8/meibo0712.pdf": {
     "mode": "archive",
     "href": "https://warp.ndl.go.jp/20260508/20260508091930id_/https://www.town.tohnosho.chiba.jp/material/files/group/9/meibo0712.pdf",

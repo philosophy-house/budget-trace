@@ -1,0 +1,56 @@
+{
+  "sourceId": "higashimatsuyama-shigikai-r8",
+  "files": [
+    {
+      "filename": "2925.html",
+      "sha256": "7d6a60d88c76c41164f831098f2e3b202e334090582f436f0c3a11c3361b3565",
+      "bytes": 42597,
+      "fetchedAt": "2027-01-02T11:58:25.773Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260110/20260110014609id_/https://www.city.higashimatsuyama.lg.jp/site/shigikai/2925.html"
+    },
+    {
+      "filename": "20260408010937id___2925.html",
+      "sha256": "a84735801f2d12247140efc44c59aa389cbdee98ec5ad951c7466d5545717fbd",
+      "bytes": 42714,
+      "fetchedAt": "2027-01-02T11:58:30.081Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260408010937id_/https://www.city.higashimatsuyama.lg.jp/site/shigikai/2925.html"
+    },
+    {
+      "filename": "50841.html",
+      "sha256": "3e27322f72414761958bb8d13cbe29a719c3bbf8bf9375eaa11287f721369687",
+      "bytes": 40591,
+      "fetchedAt": "2027-01-02T11:58:34.269Z",
+      "fetchedFrom": "https://www.city.higashimatsuyama.lg.jp/site/shigikai/50841.html"
+    },
+    {
+      "filename": "17971.pdf",
+      "sha256": "9f0ebdfaab1c70f26cc9c8b53505ad6436a8e9fdb58857c63bc555c431b435c1",
+      "bytes": 100827,
+      "fetchedAt": "2027-01-02T11:58:34.728Z",
+      "fetchedFrom": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/17971.pdf"
+    },
+    {
+      "filename": "19043.p4.pdf",
+      "sha256": "bdc7b7404dff0ac8543eaa998384cd919ee52ca4f1a54e729a791848a7042377",
+      "bytes": 293692,
+      "fetchedAt": "2027-01-02T11:58:36.314Z",
+      "fetchedFrom": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/19043.pdf",
+      "excerpt": {
+        "pages": [
+          4
+        ],
+        "originalPages": 16,
+        "originalSha256": "9a65ece1a08e5569c73286dd1863d3a30771b5e739fd2d0f4a0422a05549e42c",
+        "originalBytes": 13384229,
+        "reason": "賛否の表がある p.4 だけを使う。p.4 の氏名は議員だけで、写真は無く、紙面の外に残る字も無い（2027-01-02 に画像と文字で確認）。ほかのページに議員でない人の情報があるかは確かめていない"
+      }
+    },
+    {
+      "filename": "23450.html",
+      "sha256": "3054f873c3860caf0ec15fd34f9dde2c72ee5d3fb2e80ed010762c789ada7873",
+      "bytes": 35132,
+      "fetchedAt": "2027-01-02T11:58:36.668Z",
+      "fetchedFrom": "https://www.city.higashimatsuyama.lg.jp/site/shigikai/23450.html"
+    }
+  ]
+}

@@ -1422,6 +1422,158 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "102067": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "沼田市議会",
+      "seats": 17,
+      "asOf": "2025-11-17",
+      "asOfLabel": "2025年11月17日",
+      "factions": [
+        {
+          "name": "沼田創生会",
+          "seats": 7,
+          "isIndependent": false
+        },
+        {
+          "name": "所属なし",
+          "seats": 10,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第２６号",
+        "billName": "令和８年度沼田市一般会計予算",
+        "sessionLabel": "令和８年第１回沼田市議会定例会",
+        "decidedDate": "2026-03-16",
+        "decidedDateLabel": "令和8年3月16日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 沼田市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "沼田市議会議員名簿（令和7年11月17日現在）",
+        "localUrl": "/sources/numata-shigikai-r8/1002861.html",
+        "originUrl": "https://www.city.numata.gunma.jp/gikai/honkaigi/houkoku/1017661/1017666.html",
+        "archiveUrl": "https://www.city.numata.gunma.jp/gikai/honkaigi/houkoku/1017661/1017666.html"
+      },
+      "result": {
+        "title": "令和８年第１回沼田市議会定例会 本会議報告",
+        "localUrl": "/sources/numata-shigikai-r8/0801_honkaigihoukoku.pdf",
+        "originUrl": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/666/0801gian/0801_honkaigihoukoku.pdf",
+        "archiveUrl": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/666/0801gian/0801_honkaigihoukoku.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 15,
+          "議長": 1,
+          "反対": 1
+        },
+        "byFaction": [
+          {
+            "faction": "沼田創生会",
+            "counts": {
+              "賛成": 6,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "齋藤育子",
+                "stance": "賛成"
+              },
+              {
+                "name": "相澤宗利",
+                "stance": "賛成"
+              },
+              {
+                "name": "木内修一",
+                "stance": "賛成"
+              },
+              {
+                "name": "小野塚正樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "戸部博",
+                "stance": "賛成"
+              },
+              {
+                "name": "中村浩二",
+                "stance": "賛成"
+              },
+              {
+                "name": "桑原敏彦",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "所属なし",
+            "counts": {
+              "賛成": 9,
+              "反対": 1
+            },
+            "members": [
+              {
+                "name": "齋藤智",
+                "stance": "賛成"
+              },
+              {
+                "name": "今成敦子",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木誠",
+                "stance": "賛成"
+              },
+              {
+                "name": "星野妙子",
+                "stance": "賛成"
+              },
+              {
+                "name": "山宮敏夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "高柳勝巳",
+                "stance": "賛成"
+              },
+              {
+                "name": "大東宣之",
+                "stance": "反対"
+              },
+              {
+                "name": "野村洋一",
+                "stance": "賛成"
+              },
+              {
+                "name": "茂木清七",
+                "stance": "賛成"
+              },
+              {
+                "name": "井上弘",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "令和８年第１回沼田市議会定例会賛否状況",
+          "localUrl": "/sources/numata-shigikai-r8/0801sanpi.pdf",
+          "originUrl": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/668/0801sanpi.pdf",
+          "archiveUrl": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/668/0801sanpi.pdf"
+        }
+      }
+    }
+  ],
   "102075": [
     {
       "fy": "R8",
@@ -3891,6 +4043,238 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "localUrl": "/sources/honjo-shigikai-r8/sanpi0325.pdf",
           "originUrl": "https://www.city.honjo.lg.jp/material/files/group/30/sanpi0325.pdf",
           "archiveUrl": "https://web.archive.org/web/20261103133831/https://www.city.honjo.lg.jp/material/files/group/30/sanpi0325.pdf"
+        }
+      }
+    }
+  ],
+  "112127": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "東松山市議会",
+      "seats": 21,
+      "asOf": "2025-12-26",
+      "asOfLabel": "2025年12月26日",
+      "factions": [
+        {
+          "name": "きらめき市民クラブ",
+          "seats": 6,
+          "isIndependent": false
+        },
+        {
+          "name": "明和会",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "公明",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "清和会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "黎明大和クラブ",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派（鈴木健一）",
+          "seats": 1,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第15号",
+        "billName": "令和8年度東松山市一般会計予算の議定について",
+        "sessionLabel": "令和8年3月定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 東松山市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "会派紹介（会派名簿・2025年12月26日更新）",
+        "localUrl": "/sources/higashimatsuyama-shigikai-r8/2925.html",
+        "originUrl": "https://www.city.higashimatsuyama.lg.jp/site/shigikai/50841.html",
+        "archiveUrl": "https://www.city.higashimatsuyama.lg.jp/site/shigikai/50841.html"
+      },
+      "result": {
+        "title": "令和8年3月定例会議案一覧・議決結果",
+        "localUrl": "/sources/higashimatsuyama-shigikai-r8/50841.html",
+        "originUrl": "https://www.city.higashimatsuyama.lg.jp/site/shigikai/50841.html",
+        "archiveUrl": "https://www.city.higashimatsuyama.lg.jp/site/shigikai/50841.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 18,
+          "反対": 2,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "きらめき市民クラブ",
+            "counts": {
+              "賛成": 6
+            },
+            "members": [
+              {
+                "name": "坂本俊夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "関口武雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "高田正人",
+                "stance": "賛成"
+              },
+              {
+                "name": "福田武彦",
+                "stance": "賛成"
+              },
+              {
+                "name": "堀内真理子",
+                "stance": "賛成"
+              },
+              {
+                "name": "横田正芳",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "明和会",
+            "counts": {
+              "賛成": 4
+            },
+            "members": [
+              {
+                "name": "安藤和俊",
+                "stance": "賛成"
+              },
+              {
+                "name": "斎藤雅男",
+                "stance": "賛成"
+              },
+              {
+                "name": "中島慎一郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "堀越博文",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "公明",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "石川和良",
+                "stance": "賛成"
+              },
+              {
+                "name": "大山義一",
+                "stance": "賛成"
+              },
+              {
+                "name": "田中二美江",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "清和会",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "井上聖子",
+                "stance": "賛成"
+              },
+              {
+                "name": "平澤牧子",
+                "stance": "賛成"
+              },
+              {
+                "name": "米山真澄",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "日本共産党",
+            "counts": {
+              "反対": 2
+            },
+            "members": [
+              {
+                "name": "蓮見節",
+                "stance": "反対"
+              },
+              {
+                "name": "浜田敦子",
+                "stance": "反対"
+              }
+            ]
+          },
+          {
+            "faction": "黎明大和クラブ",
+            "counts": {
+              "賛成": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "佐藤恵一",
+                "stance": "賛成"
+              },
+              {
+                "name": "藤倉憲",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "無会派（鈴木健一）",
+            "counts": {
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "鈴木健一",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "東松山市議会だより 2026年5月1日号 p.4「賛否が分かれた議案」",
+          "localUrl": "/sources/higashimatsuyama-shigikai-r8/19043.p4.pdf",
+          "originUrl": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/19043.pdf",
+          "archiveUrl": "https://www.city.higashimatsuyama.lg.jp/uploaded/attachment/19043.pdf"
         }
       }
     }
@@ -6550,6 +6934,152 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       },
       "minutesUrl": null,
       "newsletterUrl": null
+    }
+  ],
+  "112348": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "八潮市議会",
+      "seats": 21,
+      "asOf": "2026-03-03",
+      "asOfLabel": "2026年3月3日",
+      "factions": [
+        {
+          "name": "民政クラブ",
+          "seats": 7,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "みらい会議840",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "ミモザの会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "やしおファイトの会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "りっけん八潮の会",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第13号",
+        "billName": "令和８年度八潮市一般会計予算",
+        "sessionLabel": "令和８年第１回定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 八潮市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "議員名簿（2026年3月3日更新）",
+        "localUrl": "/sources/yashio-shigikai-r8/giinmeibo.html",
+        "originUrl": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.html",
+        "archiveUrl": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.html"
+      },
+      "result": {
+        "title": "令和８年第１回八潮市議会定例会 審議結果",
+        "localUrl": "/sources/yashio-shigikai-r8/R8-1kai-giketsukekka.pdf",
+        "originUrl": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.files/R8-1kai-giketsukekka.pdf",
+        "archiveUrl": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.files/R8-1kai-giketsukekka.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "faction",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 15,
+          "議長": 1,
+          "反対": 5
+        },
+        "byFaction": [
+          {
+            "faction": "民政クラブ",
+            "counts": {
+              "賛成": 6,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "林雄一",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "公明党",
+            "counts": {
+              "賛成": 4
+            },
+            "members": []
+          },
+          {
+            "faction": "日本共産党",
+            "counts": {
+              "反対": 3
+            },
+            "members": []
+          },
+          {
+            "faction": "みらい会議840",
+            "counts": {
+              "賛成": 3
+            },
+            "members": []
+          },
+          {
+            "faction": "ミモザの会",
+            "counts": {
+              "賛成": 2
+            },
+            "members": []
+          },
+          {
+            "faction": "やしおファイトの会",
+            "counts": {
+              "反対": 1
+            },
+            "members": []
+          },
+          {
+            "faction": "りっけん八潮の会",
+            "counts": {
+              "反対": 1
+            },
+            "members": []
+          }
+        ],
+        "source": {
+          "title": "やしお市議会だより 第125号（令和8年5月発行）p.3「議案の処理結果」",
+          "localUrl": "/sources/yashio-shigikai-r8/125yashioshig_p01-08.p3.pdf",
+          "originUrl": "https://www.city.yashio.lg.jp/gikai/gikaidayori/backnumber/r8/reiwa8nenndaiikai.files/125yashioshig_p01-08.pdf",
+          "archiveUrl": "https://www.city.yashio.lg.jp/gikai/gikaidayori/backnumber/r8/reiwa8nenndaiikai.files/125yashioshig_p01-08.pdf"
+        }
+      }
     }
   ],
   "112356": [
@@ -20531,6 +21061,235 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "localUrl": "/sources/mitaka-shigikai-r8/2026custom1giantou_saiketu.pdf",
           "originUrl": "https://www.gikai.city.mitaka.tokyo.jp/activity/pdf/2026custom1giantou_saiketu.pdf",
           "archiveUrl": "https://web.archive.org/web/20261009013938/https://www.gikai.city.mitaka.tokyo.jp/activity/pdf/2026custom1giantou_saiketu.pdf"
+        }
+      }
+    }
+  ],
+  "132055": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "青梅市議会",
+      "seats": 24,
+      "asOf": "2026-01-13",
+      "asOfLabel": "2026年1月13日",
+      "factions": [
+        {
+          "name": "自民クラブ",
+          "seats": 11,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "市民フォーラム青梅・都民ファーストの会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党青梅市議団",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "立憲民主党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "日本維新の会",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "議75",
+        "billName": "令和8年度青梅市一般会計予算",
+        "sessionLabel": "令和8年2月定例議会",
+        "decidedDate": "2026-03-26",
+        "decidedDateLabel": "令和8年3月26日",
+        "result": "原案可決 全員賛成"
+      },
+      "sourceTitle": "令和8年度 青梅市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "会派名簿（2026年1月13日更新）",
+        "localUrl": "/sources/ome-shigikai-r8/50392.html",
+        "originUrl": "https://www.city.ome.tokyo.jp/site/gikai/50392.html",
+        "archiveUrl": "https://www.city.ome.tokyo.jp/site/gikai/50392.html"
+      },
+      "result": {
+        "title": "議案審議結果一覧（令和7年市議会定例会令和8年2月定例議会）",
+        "localUrl": "/sources/ome-shigikai-r8/115363.html",
+        "originUrl": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+        "archiveUrl": "https://www.city.ome.tokyo.jp/site/gikai/115363.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 23,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "自民クラブ",
+            "counts": {
+              "賛成": 10,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "中野芳則",
+                "stance": "賛成"
+              },
+              {
+                "name": "山田紀之",
+                "stance": "賛成"
+              },
+              {
+                "name": "寺島和成",
+                "stance": "賛成"
+              },
+              {
+                "name": "山﨑哲男",
+                "stance": "賛成"
+              },
+              {
+                "name": "阿部悦博",
+                "stance": "賛成"
+              },
+              {
+                "name": "迫田晃樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "山田敏夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "島﨑実",
+                "stance": "賛成"
+              },
+              {
+                "name": "鴨居たかやす",
+                "stance": "賛成"
+              },
+              {
+                "name": "久保富弘",
+                "stance": "賛成"
+              },
+              {
+                "name": "山﨑勝",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "公明党",
+            "counts": {
+              "賛成": 5
+            },
+            "members": [
+              {
+                "name": "長谷川真弓",
+                "stance": "賛成"
+              },
+              {
+                "name": "湖城宣子",
+                "stance": "賛成"
+              },
+              {
+                "name": "山内公美子",
+                "stance": "賛成"
+              },
+              {
+                "name": "鴻井伸二",
+                "stance": "賛成"
+              },
+              {
+                "name": "野島資雄",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "市民フォーラム青梅・都民ファーストの会",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "目黒えり",
+                "stance": "賛成"
+              },
+              {
+                "name": "山﨑善信",
+                "stance": "賛成"
+              },
+              {
+                "name": "片谷洋夫",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "日本共産党青梅市議団",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "井上たかし",
+                "stance": "賛成"
+              },
+              {
+                "name": "みねざき拓実",
+                "stance": "賛成"
+              },
+              {
+                "name": "藤野ひろえ",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "立憲民主党",
+            "counts": {
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "ぬのや和代",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "日本維新の会",
+            "counts": {
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "茂木亮輔",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "各議員の表決結果（令和7年市議会定例会令和8年2月定例議会）",
+          "localUrl": "/sources/ome-shigikai-r8/78963.pdf",
+          "originUrl": "https://www.city.ome.tokyo.jp/uploaded/attachment/78963.pdf",
+          "archiveUrl": "https://www.city.ome.tokyo.jp/uploaded/attachment/78963.pdf"
         }
       }
     }
@@ -106025,6 +106784,191 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       },
       "minutesUrl": null,
       "newsletterUrl": null
+    }
+  ],
+  "082309": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "かすみがうら市議会",
+      "seats": 16,
+      "asOf": "2026-03-11",
+      "asOfLabel": "2026年3月11日",
+      "factions": [
+        {
+          "name": "活政会",
+          "seats": 8,
+          "isIndependent": false
+        },
+        {
+          "name": "知新会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "未来政策クラブ",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派",
+          "seats": 3,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第26号",
+        "billName": "令和8年度かすみがうら市一般会計予算",
+        "sessionLabel": "第1回定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "原案可決（賛成多数）"
+      },
+      "sourceTitle": "令和8年度 かすみがうら市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "議員名簿（議員ごとのページ・最も新しい更新日 2026年3月11日）",
+        "localUrl": "/sources/kasumigaura-shigikai-r8/page014340.html",
+        "originUrl": "https://www.city.kasumigaura.lg.jp/page/page019431.html",
+        "archiveUrl": "https://www.city.kasumigaura.lg.jp/page/page019431.html"
+      },
+      "result": {
+        "title": "令和8年第1回定例会 会議結果一覧",
+        "localUrl": "/sources/kasumigaura-shigikai-r8/1774249173_doc_106_0.pdf",
+        "originUrl": "https://www.city.kasumigaura.lg.jp/data/doc/1774249173_doc_106_0.pdf",
+        "archiveUrl": "https://www.city.kasumigaura.lg.jp/data/doc/1774249173_doc_106_0.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 14,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "活政会",
+            "counts": {
+              "賛成": 8
+            },
+            "members": [
+              {
+                "name": "井出有史",
+                "stance": "賛成"
+              },
+              {
+                "name": "塚本直樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木更司",
+                "stance": "賛成"
+              },
+              {
+                "name": "服部栄一",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木貞行",
+                "stance": "賛成"
+              },
+              {
+                "name": "久松公生",
+                "stance": "賛成"
+              },
+              {
+                "name": "小倉博",
+                "stance": "賛成"
+              },
+              {
+                "name": "櫻井繁行",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "知新会",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "櫻井健一",
+                "stance": "賛成"
+              },
+              {
+                "name": "設楽健夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "岡﨑勉",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "日本共産党",
+            "counts": {
+              "反対": 1
+            },
+            "members": [
+              {
+                "name": "佐藤文雄",
+                "stance": "反対"
+              }
+            ]
+          },
+          {
+            "faction": "未来政策クラブ",
+            "counts": {
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "来栖丈治",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "石澤正広",
+                "stance": "賛成"
+              },
+              {
+                "name": "小座野定信",
+                "stance": "賛成"
+              },
+              {
+                "name": "矢口龍人",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "かすみがうら市議会だより No.85（2026年5月20日発行）p.3「賛否が分かれた議案等」",
+          "localUrl": "/sources/kasumigaura-shigikai-r8/1779332396_doc_106_0.p2.pdf",
+          "originUrl": "https://www.city.kasumigaura.lg.jp/data/doc/1779332396_doc_106_0.pdf",
+          "archiveUrl": "https://www.city.kasumigaura.lg.jp/data/doc/1779332396_doc_106_0.pdf"
+        }
+      }
     }
   ],
   "063240": [

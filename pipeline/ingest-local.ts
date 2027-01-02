@@ -1,10 +1,9 @@
 // 手動ダウンロードしたファイルを raw 層に登録する（fetch の代替経路）。
 // 使い方: bun run pipeline:ingest <sourceId> <ファイルパス>
-import { basename, join } from "node:path";
+import { basename } from "node:path";
 import { existsSync, readFileSync } from "node:fs";
 import { findSource, SOURCES } from "./registry/sources";
-import { rawDir, registerRawFile } from "./lib/store";
-import { uploadRawFile } from "./lib/raw-store";
+import { registerAndUpload } from "./lib/raw-register";
 import { refuseWhole } from "./lib/excerpt";
 import { refusePrivate } from "./lib/private-raw";
 
@@ -25,10 +24,7 @@ if (!existsSync(filePath)) {
 }
 refuseWhole(sourceId, readFileSync(filePath));
 refusePrivate(source, readFileSync(filePath), SOURCES);
-const { meta } = registerRawFile(sourceId, filePath, `manual:${basename(filePath)}`);
-const f = meta.files.find((x) => x.filename === basename(filePath))!;
-// 原本の置き場は GCS のバケット（git には raw-meta だけが載る）。送れなければ throw して止める
-const sent = await uploadRawFile(sourceId, f.filename, join(rawDir(sourceId), f.filename));
+const { file: f, sent } = await registerAndUpload(sourceId, filePath, basename(filePath), `manual:${basename(filePath)}`);
 console.log(
   `✓ ${sourceId}/${f.filename} を登録 (${f.bytes.toLocaleString()} bytes, sha256=${f.sha256.slice(0, 12)}…)` +
     (sent === "same" ? "・バケットに同じものがある" : "・バケットへ送った"),

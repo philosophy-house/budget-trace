@@ -24,7 +24,7 @@ import { z } from "zod";
 import { readRawMeta } from "../lib/store";
 import type { CouncilCompositionDoc, CouncilFactionFact, SourceEntry } from "../types";
 
-export const PARSER_VERSION = "0.13.0";
+export const PARSER_VERSION = "0.15.0";
 
 /** 名前の字が原典に無くても書ける、会派に属さない議員の呼び名（`nameAbsentReason`） */
 const INDEPENDENT_NAMES = ["無所属", "無所属議員", "無会派", "会派に属さない議員", "会派に所属しない議員", "会派に所属していない議員", "会派を構成しない議員"];
@@ -64,6 +64,11 @@ const factionSchema = z
      * `labelWindow` 字で**最初に出る会派の略称**がこの会派の `label` であることを見る（区間・枠の代わり）
      */
     label: z.string().optional(),
+    /**
+     * 同じ会派の欄を、原典が別の字でも書いているときの、もう1つの書き方（かすみがうら: 会派の無い議員の欄が「―」のページと「ー」のページ）。
+     * 無所属のまとまり（independent）にだけ書ける。会派名の言い換えには使わない（0.14.0）
+     */
+    labelAlts: z.array(z.string().min(1)).optional(),
     /** `declared` を名簿ではなく別の原典（議決当日の会派別賛否の「（14）」など）で照合する。その URL */
     declaredIn: z.string().url().optional(),
     /** declaredIn の原典での会派の略称（広島「自民党・市民クラブ」）。declared はこの略称か会派名を含むこと */
@@ -100,6 +105,12 @@ const factionSchema = z
   .refine((f) => !f.independent || f.members.length < 2 || isIndependentGroupName(f.name) || f.independentReason != null, {
     message: `2人以上の会派を independent にできるのは、名前が無所属の呼び名（${INDEPENDENT_GROUP_NAMES.join("・")}）のときか independentReason を書いたときだけです`,
   })
+  .refine((f) => !f.labelAlts || (f.independent === true && f.label != null), { message: "labelAlts は label 方式の independent にだけ書けます" })
+  // ほかの会派の欄（「会派活政会」）を書くと、会派の議員を無会派へ移した書き写しが通る（#678 のレビューで実測）。末尾の横線の字だけが違うものに限る
+  .refine((f) => {
+    const stem = (l: string) => /^(.*?)[―ー]+$/u.exec(norm(l))?.[1];
+    return !f.labelAlts || (stem(f.label!) != null && f.labelAlts.every((l) => stem(l) === stem(f.label!)));
+  }, { message: "labelAlts は label と末尾の横線の字（「―」「ー」）だけが違うものにします" })
   .refine((f) => (f.declared != null) !== (f.noDeclaredCount === true), {
     message: "declared（印字された人数）か noDeclaredCount: true のどちらか一方が要ります",
   })
@@ -367,6 +378,11 @@ const optionsSchema = z.object({
   roster: z.object({
     url: z.string().url(),
     title: z.string().min(1),
+    /**
+     * 名簿が議員1人に1ページのとき、url のほかのページ（かすみがうら: 16ページ・0.14.0）。本文を1つにつないで名簿として読む。
+     * HTML だけ。`asOfText` はこのうち最も新しい更新日にし、どのページの更新日も議決日より前であることを目視する
+     */
+    moreUrls: z.array(z.string().url()).min(1).optional(),
     /** 議決当日の資料（賛否一覧など）。**全議員の氏名がここにも出ること**を確かめる（議決時点の在籍の裏付け） */
     confirmUrls: z.array(z.string().url()).optional(),
     /**
@@ -571,7 +587,9 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
     if (rowTol != null) {
       // 議決結果と、賛成・反対の数の欄（阿見: 「可決」「12」「5」・0.11.3）は余る字に数えない。1番目の記号より左にあり、数は書き写しから数えた数と同じものだけ
       const firstSym = Math.min(...line.slice(end + 1).filter((o) => keys.includes(norm(o.text))).map((o) => o.x0));
-      const rest = line.slice(end + 1).filter((o) => !keys.includes(norm(o.text)) && norm(o.text).length > 0 && !(o.x1 <= firstSym && printed.includes(norm(o.text))));
+      const lastSym = Math.max(...line.slice(end + 1).filter((o) => keys.includes(norm(o.text))).map((o) => o.x1));
+      // 賛成・反対の数の欄が最後の記号より右にある表（青梅: 「23」「0」）も同じ扱い（0.15.0）
+      const rest = line.slice(end + 1).filter((o) => !keys.includes(norm(o.text)) && norm(o.text).length > 0 && !((o.x1 <= firstSym || o.x0 >= lastSym) && printed.includes(norm(o.text))));
       if (rest.length !== blanks) {
         reason = `座標で読んだ予算の行に、凡例に無い字が ${rest.length} 個あります（${rest.map((o) => o.text).join("")}）。${blanks} 個であること`;
         continue;
@@ -1679,6 +1697,27 @@ export function parseCouncilTranscribed(
   // ---- 名簿 ----
   const rosterFile = fileFor(opt.roster.url);
   const roster = readDoc(rosterFile);
+  if (opt.roster.moreUrls) {
+    const more = opt.roster.moreUrls.map(fileFor);
+    if ([rosterFile, ...more].some(isPdf)) throw new Error(`${source.id}: roster.moreUrls は HTML の名簿にだけ書けます`);
+    if (new Set([opt.roster.url, ...opt.roster.moreUrls]).size !== more.length + 1) throw new Error(`${source.id}: roster.moreUrls に同じ URL があります`);
+    const docs = [roster, ...more.map(readDoc)];
+    // ページごとに、議員の印がただ1つあることと、更新日（西暦の年月日）が議決日以前であることを見る。最も新しい更新日が名簿の基準日になる
+    let latest = "";
+    for (const [i, d] of docs.entries()) {
+      const name = [rosterFile, ...more][i]!.filename;
+      const text = d.views[0]!.text;
+      const marks = opt.memberMarker ? [...text.matchAll(new RegExp(opt.memberMarker, "g"))].length : 0;
+      if (marks !== 1) missing.push(`${name}: 1人1ページの名簿に、議員の印（memberMarker）が ${marks} 回あります（1回であること）`);
+      const dates = [...text.matchAll(/(?<!\d)(20\d{2})年(\d{1,2})月(\d{1,2})日/g)].map((m) => `${m[1]}-${m[2]!.padStart(2, "0")}-${m[3]!.padStart(2, "0")}`).sort();
+      const last = dates.at(-1);
+      if (!last) missing.push(`${name}: 更新日（YYYY年M月D日）がありません`);
+      else if (last > opt.resolution.decidedDate) missing.push(`${name}: 日付 ${last} が議決日 ${opt.resolution.decidedDate} より後です（議決時点の名簿ではない）`);
+      if (last && last > latest) latest = last;
+    }
+    if (latest !== opt.asOf) missing.push(`名簿の基準日 ${opt.asOf} が、最も新しいページの更新日 ${latest || "なし"} と違います`);
+    roster.views = [{ page: 1, text: docs.map((d) => d.views[0]!.text).join("\n"), spaced: docs.map((d) => d.views[0]!.spaced ?? "").join("\n") }];
+  }
   {
     const pools = [roster.views, ...opt.factions.filter((f) => f.url).map((f) => readDoc(fileFor(f.url!)).views)];
     if (!opt.noFactions && !pools.some((v) => has(v, opt.asOfText))) missing.push(`${rosterFile.filename}: 基準日「${opt.asOfText}」が本文に見つかりません`);
@@ -1899,7 +1938,7 @@ export function parseCouncilTranscribed(
       seen.set(key, f.name);
       if (f.label != null) {
         // 氏名の直後で最初に出る会派の略称がこの会派のものであること（略称どうしの部分一致は長い方を優先）
-        const labels = opt.factions.filter((g) => g.label).map((g) => norm(g.label!)).sort((x, y) => y.length - x.length);
+        const labels = opt.factions.filter((g) => g.label).flatMap((g) => [g.label!, ...(g.labelAlts ?? [])].map(norm)).sort((x, y) => y.length - x.length);
         const LW = opt.labelWindow ?? 20;
         const labelViews = opt.labelUrl ? readDoc(fileFor(opt.labelUrl)).views : roster.views;
         const ok = labelViews.some((v) => {
@@ -1921,7 +1960,7 @@ export function parseCouncilTranscribed(
                 if (!opt.labelLastReason) break;
               }
             }
-            if (best?.lab === norm(f.label!)) return true;
+            if (best && [f.label!, ...(f.labelAlts ?? [])].some((l) => norm(l) === best!.lab)) return true;
           }
           return false;
         });
