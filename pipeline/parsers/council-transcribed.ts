@@ -2416,7 +2416,8 @@ export function parseCouncilTranscribed(
     if (key === "decidedDate" && r.farOk?.includes(key)) {
       if (!r.decidedDateText) throw new Error(`${source.id}: farOk の decidedDate には decidedDateText（原典の前後の字ごと）が要ります`);
       // 月日が**ちょうど1つ**の原文に限る（「2月20日〜3月23日開催」なら会期の初日でも通ってしまう）
-      const dates = dateTokens(r.decidedDateText);
+      // 罫線素片の表で「３月」と「24日」が上下の行に分かれる一覧（立山・0.12.0）は、罫線だけを外して日付を読む。本文との照合は罫線つきの原文のまま
+      const dates = dateTokens(r.decidedDateText.replace(/│/g, ""));
       if (dates.length !== 1 || dates[0] !== n) {
         missing.push(`decidedDateText「${r.decidedDateText}」は議決月日「${needle}」をただ1つ含む原文にする（含む月日: ${dates.join("・") || "なし"}）`);
       }

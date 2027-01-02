@@ -94602,7 +94602,7 @@ export const SOURCES: SourceEntry[] = [
   {
     // 立山町議会（富山県・団体コード163236）。会派は議会議員名簿（2026年2月10日更新）の1人ずつの「所属会派」。WARP の 2026-05-09 の収集でも同じ更新日の版
     // 氏名と会派の間に委員会などが並ぶので labelWindow を広げた（次の議員の氏名で窓を切る）
-    // 議決の日と結果は会議録検索の「議案等の件名」の一覧。一覧は「令和８年３月」と「24日原案可決」が別の行なので、日付の照合は第4号の会議録の末尾の「令和８年３月24日」を使う
+    // 議決の日と結果は会議録検索の「議案等の件名」の一覧。「令和８年３月」と「24日原案可決」が罫線をはさんで上下に分かれるので、件名から結果までを続けて照合する
     // 賛否: 一覧表の議長の列は「－」で、凡例に「－」が無い。議長の氏名は名簿の「議長 平井久秋」
     id: "tateyama-toyama-chogikai-r8",
     title: "令和8年度 立山町議会の構成（会派別議席数）と当初予算の議決",
@@ -94613,7 +94613,6 @@ export const SOURCES: SourceEntry[] = [
       "https://www.town.tateyama.toyama.jp/choseijoho/tateyamamachigikai/giimmeibo/11851.html",
       "https://www.town.tateyama.toyama.jp/material/files/group/13/08031.pdf",
       "https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1127",
-      "https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1135",
     ],
     landingPage: "https://www.town.tateyama.toyama.jp/choseijoho/tateyamamachigikai/giimmeibo/11851.html",
     kind: "page",
@@ -94638,7 +94637,7 @@ export const SOURCES: SourceEntry[] = [
         {"name": "自民クラブ", "label": "会派：自民クラブ", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は名簿の印の数で照合する", "members": ["坂井立朗"]},
       ],
       votes: {"url": "https://www.town.tateyama.toyama.jp/material/files/group/13/08031.pdf", "title": "令和8年3月立山町議会定例会 議員別賛否一覧表", "basis": "member", "legend": {"○": "賛成", "×": "反対", "欠": "欠席", "退": "退席"}, "ignoreChars": "-", "blank": [{"label": "平井久秋", "stance": "議長", "evidence": "議長 平井久秋"}], "legendText": "○：賛成 ×：反対 欠:欠席 退：退席", "anchor": "令和８年度立山町一般会計予算について", "symbols": "○○○○○○○○○○○", "headerBbox": true, "columns": [{"label": "村井一仁", "member": "村井一仁"}, {"label": "松原幹昌", "member": "松原幹昌"}, {"label": "経明純", "member": "経明純"}, {"label": "宇佐美淳", "member": "宇佐美淳"}, {"label": "堀田努", "member": "堀田努"}, {"label": "松倉勝実", "member": "松倉勝実"}, {"label": "髪口清隆", "member": "髪口清隆"}, {"label": "澤井峰子", "member": "澤井峰子"}, {"label": "佐藤康弘", "member": "佐藤康弘"}, {"label": "後藤智文", "member": "後藤智文"}, {"label": "坂井立朗", "member": "坂井立朗"}]},
-      resolution: {"url": "https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1127", "alsoUrls": ["https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1135"], "title": "令和8年3月定例会 会議録「議案等の件名」", "billNo": "議案第５号", "billName": "令和８年度立山町一般会計予算について", "sessionLabel": "令和８年３月定例会", "decidedDate": "2026-03-24", "farOk": ["decidedDate"], "decidedDateText": "令和８年３月24日", "result": "原案可決"},
+      resolution: {"url": "https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1127", "title": "令和8年3月定例会 会議録「議案等の件名」", "billNo": "議案第５号", "billName": "令和８年度立山町一般会計予算について", "sessionLabel": "令和８年３月定例会", "decidedDate": "2026-03-24", "farOk": ["decidedDate"], "decidedDateText": "令和８年度立山町一般会計予算について│令和８年３月││││24日原案可決", "result": "原案可決"},
     },
   },
   {
@@ -94823,13 +94822,13 @@ export const SOURCES: SourceEntry[] = [
       roster: {"url": "https://warp.ndl.go.jp/20260514/20260508112829id_/https://www.city.sodegaura.lg.jp/uploaded/attachment/45606.pdf", "title": "袖ケ浦市議会議員名簿（令和6年11月14日現在）"},
       noTotalReason: "名簿の議員の数を数えられる印（議席番号だけの列）が無い。22人は目視",
       factions: [
-        {"name": "清風会", "label": "清風会", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は名簿の印の数で照合する", "members": ["髙橋大志", "伊東章良", "稲毛茂徳", "湯浅榮", "根本駿輔", "在原直樹", "小国勇", "佐藤麗子"]},
-        {"name": "啓政会", "label": "啓政会", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は名簿の印の数で照合する", "members": ["鈴木嵩人", "佐藤博文", "榎本雅司"]},
-        {"name": "無会派の会", "label": "無会派の会", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は名簿の印の数で照合する", "members": ["山本浩太郎", "渡辺あゆみ", "塚本幸子"]},
-        {"name": "創袖クラブ", "label": "創袖クラブ", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は名簿の印の数で照合する", "members": ["山口進", "笹生猛"]},
-        {"name": "公明党", "label": "公明党", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は名簿の印の数で照合する", "members": ["木村淑子", "緒方妙子"]},
-        {"name": "日本共産党袖ケ浦市議団", "label": "袖ケ浦市議団", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は名簿の印の数で照合する", "members": ["励波久子", "篠﨑典之"]},
-        {"name": "新袖の友", "label": "新袖の友", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は名簿の印の数で照合する", "members": ["小島仁美", "田丸有輝子"]},
+        {"name": "清風会", "label": "清風会", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は目視で確かめ、賛否の表の列の数とも合う", "members": ["髙橋大志", "伊東章良", "稲毛茂徳", "湯浅榮", "根本駿輔", "在原直樹", "小国勇", "佐藤麗子"]},
+        {"name": "啓政会", "label": "啓政会", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は目視で確かめ、賛否の表の列の数とも合う", "members": ["鈴木嵩人", "佐藤博文", "榎本雅司"]},
+        {"name": "無会派の会", "label": "無会派の会", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は目視で確かめ、賛否の表の列の数とも合う", "members": ["山本浩太郎", "渡辺あゆみ", "塚本幸子"]},
+        {"name": "創袖クラブ", "label": "創袖クラブ", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は目視で確かめ、賛否の表の列の数とも合う", "members": ["山口進", "笹生猛"]},
+        {"name": "公明党", "label": "公明党", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は目視で確かめ、賛否の表の列の数とも合う", "members": ["木村淑子", "緒方妙子"]},
+        {"name": "日本共産党袖ケ浦市議団", "label": "袖ケ浦市議団", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は目視で確かめ、賛否の表の列の数とも合う", "members": ["励波久子", "篠﨑典之"]},
+        {"name": "新袖の友", "label": "新袖の友", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は目視で確かめ、賛否の表の列の数とも合う", "members": ["小島仁美", "田丸有輝子"]},
       ],
       resolution: {"url": "https://www.city.sodegaura.lg.jp/uploaded/attachment/46034.pdf", "title": "議案等処理結果一覧（令和8年第2回2月招集定例会）", "billNo": "第２１号", "farOk": ["billNo"], "billName": "令和８年度袖ケ浦市一般会計予算", "sessionLabel": "令和８年第２回２月招集定例会", "decidedDate": "2026-03-25", "result": "原案可決"},
       votes: {"url": "https://www.city.sodegaura.lg.jp/uploaded/attachment/46723.pdf", "title": "議会だよりそでがうら 206号 p.8「賛否が分かれた案件」", "basis": "member", "legend": {"○": "賛成", "●": "反対"}, "legendText": "○＝賛成 ●＝反対", "ignoreChars": "-－ー―", "anchor": "令和8年度一般会計予算", "maxGap": 6, "symbols": "○○○○○○○○○○○○○○○●○○○○●", "headerBbox": true, "columns": [{"label": "山本浩太郎", "member": "山本浩太郎"}, {"label": "鈴木嵩人", "member": "鈴木嵩人"}, {"label": "小島仁美", "member": "小島仁美"}, {"label": "髙橋大志", "member": "髙橋大志"}, {"label": "田丸有輝子", "member": "田丸有輝子"}, {"label": "渡辺あゆみ", "member": "渡辺あゆみ"}, {"label": "佐藤博文", "member": "佐藤博文"}, {"label": "伊東章良", "member": "伊東章良"}, {"label": "木村淑子", "member": "木村淑子"}, {"label": "稲毛茂徳", "member": "稲毛茂徳"}, {"label": "湯浅榮", "member": "湯浅榮"}, {"label": "根本駿輔", "member": "根本駿輔"}, {"label": "山口進", "member": "山口進"}, {"label": "在原直樹", "member": "在原直樹"}, {"label": "緒方妙子", "member": "緒方妙子"}, {"label": "励波久子", "member": "励波久子"}, {"label": "佐藤麗子", "member": "佐藤麗子"}, {"label": "笹生猛", "member": "笹生猛"}, {"label": "榎本雅司", "member": "榎本雅司"}, {"label": "塚本幸子", "member": "塚本幸子"}, {"label": "篠﨑典之", "member": "篠﨑典之"}], "blank": [{"label": "小国勇", "stance": "議長", "evidence": "小国勇（議長）"}]},
@@ -94864,7 +94863,7 @@ export const SOURCES: SourceEntry[] = [
       asOfText: "令和７年11月11日現在",
       teisu: 13,
       teisuText: "新議員13名の顔ぶれ",
-      labelWindow: 20,
+      labelWindow: 10,
       roster: {"url": "https://www.city.katsuragi.nara.jp/material/files/group/39/gikaidayorivol59.pdf", "title": "葛城市議会だより第59号 p.2「新議員13名の顔ぶれ」"},
       factions: [
         {"name": "日本維新の会", "label": "日本維新の会・同上", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの「党派・会派」の欄で、全体の人数は「新議員13名の顔ぶれ」で照合する", "members": ["速水一生", "杉本訓規"]},

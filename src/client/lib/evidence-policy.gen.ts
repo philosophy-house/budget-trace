@@ -71899,12 +71899,6 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "立山町ホームページに掲載されている個々の情報（文字、写真、広報紙など）の著作権は、立山町にあります。立山町ホームページの内容は、「私的使用のための複製」や「引用」等の著作権法上認められた場合に限り、出所を明示することで複製・引用・転載できます。なお、「私的使用のための複製」でない場合は、立山町ホームページ管理担当（DX推進室076-462-9969）まで届け出を行ってください。",
     "target": "file"
   },
-  "/sources/tateyama-toyama-chogikai-r8/1135__139081": {
-    "mode": "origin",
-    "href": "https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1135",
-    "license": "立山町ホームページに掲載されている個々の情報（文字、写真、広報紙など）の著作権は、立山町にあります。立山町ホームページの内容は、「私的使用のための複製」や「引用」等の著作権法上認められた場合に限り、出所を明示することで複製・引用・転載できます。なお、「私的使用のための複製」でない場合は、立山町ホームページ管理担当（DX推進室076-462-9969）まで届け出を行ってください。",
-    "target": "file"
-  },
   "/sources/tajiri-chogikai-r8/2364.html": {
     "mode": "origin",
     "href": "https://www.town.tajiri.osaka.jp/gikai/giinshokai/giimmeibo/2364.html",

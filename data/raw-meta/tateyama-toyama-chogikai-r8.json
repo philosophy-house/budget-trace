@@ -21,13 +21,6 @@
       "bytes": 31247,
       "fetchedAt": "2027-01-02T05:52:24.954Z",
       "fetchedFrom": "https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1127"
-    },
-    {
-      "filename": "1135__139081",
-      "sha256": "0e5c33a15a7654e5abfa0829ae813cec86d4a05ce3d44697ae4edfcb8c677dbb",
-      "bytes": 163250,
-      "fetchedAt": "2027-01-02T05:52:30.910Z",
-      "fetchedFrom": "https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1135"
     }
   ]
 }
