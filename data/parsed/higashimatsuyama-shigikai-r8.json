@@ -1,0 +1,257 @@
+{
+  "docType": "council-composition",
+  "sourceId": "higashimatsuyama-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.14.0",
+  "parsedAt": "2027-01-02T12:00:04.669Z",
+  "fiscalYear": "R8",
+  "body": "東松山市議会",
+  "seats": 21,
+  "asOf": "2025-12-26",
+  "factions": [
+    {
+      "name": "きらめき市民クラブ",
+      "seats": 6,
+      "isIndependent": false,
+      "members": [
+        "坂本俊夫",
+        "関口武雄",
+        "高田正人",
+        "福田武彦",
+        "堀内真理子",
+        "横田正芳"
+      ],
+      "locator": {
+        "file": "2925.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "明和会",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "安藤和俊",
+        "斎藤雅男",
+        "中島慎一郎",
+        "堀越博文"
+      ],
+      "locator": {
+        "file": "2925.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "公明",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "石川和良",
+        "大山義一",
+        "田中二美江"
+      ],
+      "locator": {
+        "file": "2925.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "清和会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "井上聖子",
+        "平澤牧子",
+        "米山真澄"
+      ],
+      "locator": {
+        "file": "2925.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "蓮見節",
+        "浜田敦子"
+      ],
+      "locator": {
+        "file": "2925.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "黎明大和クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "佐藤恵一",
+        "藤倉憲"
+      ],
+      "locator": {
+        "file": "2925.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "無会派（鈴木健一）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "鈴木健一"
+      ],
+      "locator": {
+        "file": "2925.html",
+        "row": 7
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第15号",
+    "billName": "令和8年度東松山市一般会計予算の議定について",
+    "sessionLabel": "令和8年3月定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "50841.html"
+    }
+  },
+  "rosterTitle": "会派紹介（会派名簿・2025年12月26日更新）",
+  "resultTitle": "令和8年3月定例会議案一覧・議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "東松山市議会だより 2026年5月1日号 p.4「賛否が分かれた議案」",
+    "sourceFile": "19043.p4.pdf",
+    "columns": [
+      {
+        "label": "坂本",
+        "faction": "きらめき市民クラブ",
+        "member": "坂本俊夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "関口",
+        "faction": "きらめき市民クラブ",
+        "member": "関口武雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "高田",
+        "faction": "きらめき市民クラブ",
+        "member": "高田正人",
+        "stance": "賛成"
+      },
+      {
+        "label": "福田",
+        "faction": "きらめき市民クラブ",
+        "member": "福田武彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀内",
+        "faction": "きらめき市民クラブ",
+        "member": "堀内真理子",
+        "stance": "賛成"
+      },
+      {
+        "label": "横田",
+        "faction": "きらめき市民クラブ",
+        "member": "横田正芳",
+        "stance": "賛成"
+      },
+      {
+        "label": "安藤",
+        "faction": "明和会",
+        "member": "安藤和俊",
+        "stance": "賛成"
+      },
+      {
+        "label": "斎藤",
+        "faction": "明和会",
+        "member": "斎藤雅男",
+        "stance": "賛成"
+      },
+      {
+        "label": "中島",
+        "faction": "明和会",
+        "member": "中島慎一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀越",
+        "faction": "明和会",
+        "member": "堀越博文",
+        "stance": "賛成"
+      },
+      {
+        "label": "石川",
+        "faction": "公明",
+        "member": "石川和良",
+        "stance": "賛成"
+      },
+      {
+        "label": "大山",
+        "faction": "公明",
+        "member": "大山義一",
+        "stance": "賛成"
+      },
+      {
+        "label": "田中",
+        "faction": "公明",
+        "member": "田中二美江",
+        "stance": "賛成"
+      },
+      {
+        "label": "井上",
+        "faction": "清和会",
+        "member": "井上聖子",
+        "stance": "賛成"
+      },
+      {
+        "label": "平澤",
+        "faction": "清和会",
+        "member": "平澤牧子",
+        "stance": "賛成"
+      },
+      {
+        "label": "米山",
+        "faction": "清和会",
+        "member": "米山真澄",
+        "stance": "賛成"
+      },
+      {
+        "label": "蓮見",
+        "faction": "日本共産党",
+        "member": "蓮見節",
+        "stance": "反対"
+      },
+      {
+        "label": "浜田",
+        "faction": "日本共産党",
+        "member": "浜田敦子",
+        "stance": "反対"
+      },
+      {
+        "label": "佐藤",
+        "faction": "黎明大和クラブ",
+        "member": "佐藤恵一",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木",
+        "faction": "無会派（鈴木健一）",
+        "member": "鈴木健一",
+        "stance": "賛成"
+      },
+      {
+        "label": "藤倉憲",
+        "faction": "黎明大和クラブ",
+        "member": "藤倉憲",
+        "stance": "議長"
+      }
+    ]
+  }
+}

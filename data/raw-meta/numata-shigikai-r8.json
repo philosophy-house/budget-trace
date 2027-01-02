@@ -1,0 +1,33 @@
+{
+  "sourceId": "numata-shigikai-r8",
+  "files": [
+    {
+      "filename": "1002861.html",
+      "sha256": "62338bce7dabf61ba74323b0255c1e315af48cf1b63e41c8b347fd2bc488acb2",
+      "bytes": 33204,
+      "fetchedAt": "2027-01-02T11:58:15.692Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260415/20260406004314id_/https://www.city.numata.gunma.jp/gikai/giin/1002861.html"
+    },
+    {
+      "filename": "0801_honkaigihoukoku.pdf",
+      "sha256": "f367339c9cfcda28e9ecad6b117209994bd39fa2c1191baf15088c97bd7cba3c",
+      "bytes": 149480,
+      "fetchedAt": "2027-01-02T11:58:20.050Z",
+      "fetchedFrom": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/666/0801gian/0801_honkaigihoukoku.pdf"
+    },
+    {
+      "filename": "0801sanpi.pdf",
+      "sha256": "7a7bdb0022f2da99e120944d4cab0889ddfb377ec85d62011609be2b36005d1a",
+      "bytes": 102266,
+      "fetchedAt": "2027-01-02T11:58:20.518Z",
+      "fetchedFrom": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/668/0801sanpi.pdf"
+    },
+    {
+      "filename": "1002072.html",
+      "sha256": "6cbf3b4fe215484db88d46dac0693a6e73c62ee1b1bbdd254140703229b291ec",
+      "bytes": 23990,
+      "fetchedAt": "2027-01-02T11:58:20.953Z",
+      "fetchedFrom": "https://www.city.numata.gunma.jp/gikai/giin/1002072.html"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "sourceId": "kasumigaura-shigikai-r8",
+  "files": [
+    {
+      "filename": "page014337.html",
+      "sha256": "3ee271048d6cf4343d36e0a90a2c8b96f466c9458d3c3ceb36d4adf4929a4278",
+      "bytes": 10678,
+      "fetchedAt": "2027-01-02T11:58:52.190Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202931id_/https://www.city.kasumigaura.lg.jp/page/page014337.html"
+    },
+    {
+      "filename": "page014338.html",
+      "sha256": "bbe19118eb19b0976b17425994a829bbd10c37e4a4004dc5d385bdd04a3b21f7",
+      "bytes": 10686,
+      "fetchedAt": "2027-01-02T11:58:56.506Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202928id_/https://www.city.kasumigaura.lg.jp/page/page014338.html"
+    },
+    {
+      "filename": "page014339.html",
+      "sha256": "31a8df3ffe44d1be4f434afd509ec62da61cb6b53f5e72f1795b1c78ce6ae6d4",
+      "bytes": 10410,
+      "fetchedAt": "2027-01-02T11:59:00.687Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202924id_/https://www.city.kasumigaura.lg.jp/page/page014339.html"
+    },
+    {
+      "filename": "page014340.html",
+      "sha256": "f2d2717ff08f9fc1fbf0b4ebb98f8919f45e158abc88830e843fea7a2c8348b3",
+      "bytes": 10488,
+      "fetchedAt": "2027-01-02T11:59:04.869Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202921id_/https://www.city.kasumigaura.lg.jp/page/page014340.html"
+    },
+    {
+      "filename": "page014341.html",
+      "sha256": "ce2a32109bcfde689f794764eec692943ee20a22e4f8446d518113f1a3bb53db",
+      "bytes": 10631,
+      "fetchedAt": "2027-01-02T11:59:09.044Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202918id_/https://www.city.kasumigaura.lg.jp/page/page014341.html"
+    },
+    {
+      "filename": "page014342.html",
+      "sha256": "0a6f2faeb9be9eba89e7afac242e9bfac17b8bcb8fa1ed39fb0e4058960b22d8",
+      "bytes": 10669,
+      "fetchedAt": "2027-01-02T11:59:13.189Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202915id_/https://www.city.kasumigaura.lg.jp/page/page014342.html"
+    },
+    {
+      "filename": "page014343.html",
+      "sha256": "d9a29e0970dd195453fe0a498cd895f154a6ee64f58faa5a94c320f5eab31a8e",
+      "bytes": 10621,
+      "fetchedAt": "2027-01-02T11:59:17.383Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202912id_/https://www.city.kasumigaura.lg.jp/page/page014343.html"
+    },
+    {
+      "filename": "page014344.html",
+      "sha256": "75eeb991171b849bcc012e657e09f0d912aee24033ce6f27dc879d42533d7e80",
+      "bytes": 10408,
+      "fetchedAt": "2027-01-02T11:59:21.566Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202909id_/https://www.city.kasumigaura.lg.jp/page/page014344.html"
+    },
+    {
+      "filename": "page014345.html",
+      "sha256": "b2e34af6f5a0d413880ffbf5e77d029f87b1d7c3787dc1660973e174f8bdea57",
+      "bytes": 10681,
+      "fetchedAt": "2027-01-02T11:59:25.763Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202906id_/https://www.city.kasumigaura.lg.jp/page/page014345.html"
+    },
+    {
+      "filename": "page014346.html",
+      "sha256": "49790c2163c4238c5ba71024b44f10b3a45e31e0eb12e5e1f1d5b2c632470eb1",
+      "bytes": 10741,
+      "fetchedAt": "2027-01-02T11:59:29.915Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202903id_/https://www.city.kasumigaura.lg.jp/page/page014346.html"
+    },
+    {
+      "filename": "page014347.html",
+      "sha256": "90350158a480adb2200918cb83542757c58a402c55674e2577e2ee3625936c88",
+      "bytes": 10636,
+      "fetchedAt": "2027-01-02T11:59:34.113Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202900id_/https://www.city.kasumigaura.lg.jp/page/page014347.html"
+    },
+    {
+      "filename": "page014348.html",
+      "sha256": "5eaf53eb3dd047c04d2d611fb8265d31dc5b056c6489d0e9fa8e462574743b7c",
+      "bytes": 10604,
+      "fetchedAt": "2027-01-02T11:59:38.272Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202857id_/https://www.city.kasumigaura.lg.jp/page/page014348.html"
+    },
+    {
+      "filename": "page014349.html",
+      "sha256": "6e7a63da13c6984b7de03a9bf58c6812dcbc34eaeb7bfcbca70b1a5920b5e2d0",
+      "bytes": 10550,
+      "fetchedAt": "2027-01-02T11:59:42.449Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202853id_/https://www.city.kasumigaura.lg.jp/page/page014349.html"
+    },
+    {
+      "filename": "page014350.html",
+      "sha256": "c16c9fa866257add96a2b38afbd27f4d09542bd6a949335f153c5fee5d3815b7",
+      "bytes": 10490,
+      "fetchedAt": "2027-01-02T11:59:46.660Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202850id_/https://www.city.kasumigaura.lg.jp/page/page014350.html"
+    },
+    {
+      "filename": "page014351.html",
+      "sha256": "f6b2700c1edb7aaffae45f7283d8c0e409b47839d31cec074d2be2088baa5c3e",
+      "bytes": 10461,
+      "fetchedAt": "2027-01-02T11:59:50.846Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202847id_/https://www.city.kasumigaura.lg.jp/page/page014351.html"
+    },
+    {
+      "filename": "page014352.html",
+      "sha256": "26575c848134c2eaad1166e52d97b0449ecdb28bbc4fd433dc1ff248abc65075",
+      "bytes": 10582,
+      "fetchedAt": "2027-01-02T11:59:55.044Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260417/20260407202844id_/https://www.city.kasumigaura.lg.jp/page/page014352.html"
+    },
+    {
+      "filename": "1774249173_doc_106_0.pdf",
+      "sha256": "a4243239affe8e7c77e7397c05069fc8d13a1232508905d076160238dce1ac28",
+      "bytes": 200079,
+      "fetchedAt": "2027-01-02T11:59:59.262Z",
+      "fetchedFrom": "https://www.city.kasumigaura.lg.jp/data/doc/1774249173_doc_106_0.pdf"
+    },
+    {
+      "filename": "1779332396_doc_106_0.p2.pdf",
+      "sha256": "dfe30bc61066662dd1fd2cddee86121fe5461d6c30cce56fe36bade5bb361b9e",
+      "bytes": 970831,
+      "fetchedAt": "2027-01-02T12:00:00.093Z",
+      "fetchedFrom": "https://www.city.kasumigaura.lg.jp/data/doc/1779332396_doc_106_0.pdf",
+      "excerpt": {
+        "pages": [
+          2
+        ],
+        "originalPages": 3,
+        "originalSha256": "bd8e4acd8fb43a4a4c4cfd6bab7c6159a170f9467d56eda2f76327e1cfc510b7",
+        "originalBytes": 1153932,
+        "reason": "賛否の表がある物理 p.2（だよりの p.3）だけを使う。p.2 の氏名は議員だけで、写真は無く、紙面の外に残る字も無い（2027-01-02 に画像と文字で確認）。物理 p.1 と p.3 は使わない"
+      }
+    },
+    {
+      "filename": "page003220.html",
+      "sha256": "f2c6fcc9b4ce300b3c4cd30bfdab31bb55938721b18a39dc2f32448d58ab6319",
+      "bytes": 19837,
+      "fetchedAt": "2027-01-02T12:00:00.428Z",
+      "fetchedFrom": "https://www.city.kasumigaura.lg.jp/page/page003220.html"
+    }
+  ]
+}

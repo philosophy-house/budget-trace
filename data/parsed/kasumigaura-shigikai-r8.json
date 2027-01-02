@@ -1,0 +1,201 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kasumigaura-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.14.0",
+  "parsedAt": "2027-01-02T12:00:04.681Z",
+  "fiscalYear": "R8",
+  "body": "かすみがうら市議会",
+  "seats": 16,
+  "asOf": "2026-03-11",
+  "factions": [
+    {
+      "name": "活政会",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "井出有史",
+        "塚本直樹",
+        "鈴木更司",
+        "服部栄一",
+        "鈴木貞行",
+        "久松公生",
+        "小倉博",
+        "櫻井繁行"
+      ],
+      "locator": {
+        "file": "page014340.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "知新会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "櫻井健一",
+        "設楽健夫",
+        "岡﨑勉"
+      ],
+      "locator": {
+        "file": "page014340.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "佐藤文雄"
+      ],
+      "locator": {
+        "file": "page014340.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "未来政策クラブ",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "来栖丈治"
+      ],
+      "locator": {
+        "file": "page014340.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "石澤正広",
+        "小座野定信",
+        "矢口龍人"
+      ],
+      "locator": {
+        "file": "page014340.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第26号",
+    "billName": "令和8年度かすみがうら市一般会計予算",
+    "sessionLabel": "第1回定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決（賛成多数）",
+    "locator": {
+      "file": "1774249173_doc_106_0.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "議員名簿（議員ごとのページ・最も新しい更新日 2026年3月11日）",
+  "resultTitle": "令和8年第1回定例会 会議結果一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "かすみがうら市議会だより No.85（2026年5月20日発行）p.3「賛否が分かれた議案等」",
+    "sourceFile": "1779332396_doc_106_0.p2.pdf",
+    "columns": [
+      {
+        "label": "井出有史",
+        "faction": "活政会",
+        "member": "井出有史",
+        "stance": "賛成"
+      },
+      {
+        "label": "塚本直樹",
+        "faction": "活政会",
+        "member": "塚本直樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木更司",
+        "faction": "活政会",
+        "member": "鈴木更司",
+        "stance": "賛成"
+      },
+      {
+        "label": "石澤正広",
+        "faction": "無会派",
+        "member": "石澤正広",
+        "stance": "賛成"
+      },
+      {
+        "label": "服部栄一",
+        "faction": "活政会",
+        "member": "服部栄一",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木貞行",
+        "faction": "活政会",
+        "member": "鈴木貞行",
+        "stance": "賛成"
+      },
+      {
+        "label": "櫻井健一",
+        "faction": "知新会",
+        "member": "櫻井健一",
+        "stance": "賛成"
+      },
+      {
+        "label": "久松公生",
+        "faction": "活政会",
+        "member": "久松公生",
+        "stance": "賛成"
+      },
+      {
+        "label": "小倉博",
+        "faction": "活政会",
+        "member": "小倉博",
+        "stance": "賛成"
+      },
+      {
+        "label": "櫻井繁行",
+        "faction": "活政会",
+        "member": "櫻井繁行",
+        "stance": "賛成"
+      },
+      {
+        "label": "設楽健夫",
+        "faction": "知新会",
+        "member": "設楽健夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "岡﨑勉",
+        "faction": "知新会",
+        "member": "岡﨑勉",
+        "stance": "賛成"
+      },
+      {
+        "label": "小座野定信",
+        "faction": "無会派",
+        "member": "小座野定信",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤文雄",
+        "faction": "日本共産党",
+        "member": "佐藤文雄",
+        "stance": "反対"
+      },
+      {
+        "label": "矢口龍人",
+        "faction": "無会派",
+        "member": "矢口龍人",
+        "stance": "賛成"
+      },
+      {
+        "label": "来栖丈治",
+        "faction": "未来政策クラブ",
+        "member": "来栖丈治",
+        "stance": "議長"
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "docType": "council-composition",
+  "sourceId": "numata-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.14.0",
+  "parsedAt": "2027-01-02T12:00:04.704Z",
+  "fiscalYear": "R8",
+  "body": "沼田市議会",
+  "seats": 17,
+  "asOf": "2025-11-17",
+  "factions": [
+    {
+      "name": "沼田創生会",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "齋藤育子",
+        "相澤宗利",
+        "木内修一",
+        "小野塚正樹",
+        "桑原敏彦",
+        "戸部博",
+        "中村浩二"
+      ],
+      "locator": {
+        "file": "1002861.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "所属なし",
+      "seats": 10,
+      "isIndependent": true,
+      "members": [
+        "齋藤智",
+        "今成敦子",
+        "鈴木誠",
+        "星野妙子",
+        "山宮敏夫",
+        "高柳勝巳",
+        "大東宣之",
+        "野村洋一",
+        "茂木清七",
+        "井上弘"
+      ],
+      "locator": {
+        "file": "1002861.html",
+        "row": 2
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第２６号",
+    "billName": "令和８年度沼田市一般会計予算",
+    "sessionLabel": "第１回",
+    "decidedDate": "2026-03-16",
+    "decidedDateLabel": "令和8年3月16日",
+    "result": "原案可決",
+    "locator": {
+      "file": "0801_honkaigihoukoku.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "沼田市議会議員名簿（令和7年11月17日現在）",
+  "resultTitle": "令和８年第１回沼田市議会定例会 本会議報告",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和８年第１回沼田市議会定例会賛否状況",
+    "sourceFile": "0801sanpi.pdf",
+    "columns": [
+      {
+        "label": "齋藤智",
+        "faction": "所属なし",
+        "member": "齋藤智",
+        "stance": "賛成"
+      },
+      {
+        "label": "今成敦子",
+        "faction": "所属なし",
+        "member": "今成敦子",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木誠",
+        "faction": "所属なし",
+        "member": "鈴木誠",
+        "stance": "賛成"
+      },
+      {
+        "label": "星野妙子",
+        "faction": "所属なし",
+        "member": "星野妙子",
+        "stance": "賛成"
+      },
+      {
+        "label": "山宮敏夫",
+        "faction": "所属なし",
+        "member": "山宮敏夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "高柳勝巳",
+        "faction": "所属なし",
+        "member": "高柳勝巳",
+        "stance": "賛成"
+      },
+      {
+        "label": "齋藤育子",
+        "faction": "沼田創生会",
+        "member": "齋藤育子",
+        "stance": "賛成"
+      },
+      {
+        "label": "相澤宗利",
+        "faction": "沼田創生会",
+        "member": "相澤宗利",
+        "stance": "賛成"
+      },
+      {
+        "label": "木内修一",
+        "faction": "沼田創生会",
+        "member": "木内修一",
+        "stance": "賛成"
+      },
+      {
+        "label": "小野塚正樹",
+        "faction": "沼田創生会",
+        "member": "小野塚正樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "大東宣之",
+        "faction": "所属なし",
+        "member": "大東宣之",
+        "stance": "反対"
+      },
+      {
+        "label": "野村洋一",
+        "faction": "所属なし",
+        "member": "野村洋一",
+        "stance": "賛成"
+      },
+      {
+        "label": "茂木清七",
+        "faction": "所属なし",
+        "member": "茂木清七",
+        "stance": "賛成"
+      },
+      {
+        "label": "井上弘",
+        "faction": "所属なし",
+        "member": "井上弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "戸部博",
+        "faction": "沼田創生会",
+        "member": "戸部博",
+        "stance": "賛成"
+      },
+      {
+        "label": "中村浩二",
+        "faction": "沼田創生会",
+        "member": "中村浩二",
+        "stance": "賛成"
+      },
+      {
+        "label": "桑原敏彦",
+        "faction": "沼田創生会",
+        "member": "桑原敏彦",
+        "stance": "議長"
+      }
+    ]
+  }
+}

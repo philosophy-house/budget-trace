@@ -159,7 +159,8 @@ async function fetchSource(id: string): Promise<void> {
     }
     await fetchOne(id, url);
     // 多ファイル資料（札幌の事業評価調書は634本）で発行元へ連続アクセスしない
-    if (urls.length > 1) await new Promise((r) => setTimeout(r, 300));
+    // 国立国会図書館 WARP は続けて問い合わせない（1人1ページの名簿を16本取る、かすみがうらの型・2027-01-02）
+    if (urls.length > 1) await new Promise((r) => setTimeout(r, new URL(url).hostname === "warp.ndl.go.jp" ? 4000 : 300));
   }
 }
 

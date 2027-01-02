@@ -1,0 +1,173 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yashio-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.14.0",
+  "parsedAt": "2027-01-02T12:00:04.698Z",
+  "fiscalYear": "R8",
+  "body": "八潮市議会",
+  "seats": 21,
+  "asOf": "2026-03-03",
+  "factions": [
+    {
+      "name": "民政クラブ",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "林雄一",
+        "中江友哉",
+        "吉野雄喜",
+        "平山貴博",
+        "佐藤寛美",
+        "前原鮎美",
+        "篠原亮太"
+      ],
+      "locator": {
+        "file": "giinmeibo.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "土屋茂樹",
+        "二木和枝",
+        "鈴木貞夫",
+        "岡部一正"
+      ],
+      "locator": {
+        "file": "giinmeibo.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "小宮弘子",
+        "池谷正",
+        "鹿野泰司"
+      ],
+      "locator": {
+        "file": "giinmeibo.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "みらい会議840",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "小倉聖彦",
+        "金子壮一",
+        "朝田和宏"
+      ],
+      "locator": {
+        "file": "giinmeibo.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "ミモザの会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "内田亜希子",
+        "福野未知留"
+      ],
+      "locator": {
+        "file": "giinmeibo.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "やしおファイトの会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "大島愛音"
+      ],
+      "locator": {
+        "file": "giinmeibo.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "りっけん八潮の会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "大泉芳行"
+      ],
+      "locator": {
+        "file": "giinmeibo.html",
+        "row": 7
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第13号",
+    "billName": "令和８年度八潮市一般会計予算",
+    "sessionLabel": "審議結果",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R8-1kai-giketsukekka.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "議員名簿（2026年3月3日更新）",
+  "resultTitle": "令和８年第１回八潮市議会定例会 審議結果",
+  "votes": {
+    "basis": "faction",
+    "sourceTitle": "やしお市議会だより 第125号（令和8年5月発行）p.3「議案の処理結果」",
+    "sourceFile": "125yashioshig_p01-08.p3.pdf",
+    "columns": [
+      {
+        "label": "民政",
+        "faction": "民政クラブ",
+        "stance": "賛成"
+      },
+      {
+        "label": "公明",
+        "faction": "公明党",
+        "stance": "賛成"
+      },
+      {
+        "label": "共産",
+        "faction": "日本共産党",
+        "stance": "反対"
+      },
+      {
+        "label": "みらい",
+        "faction": "みらい会議840",
+        "stance": "賛成"
+      },
+      {
+        "label": "ミモザ",
+        "faction": "ミモザの会",
+        "stance": "賛成"
+      },
+      {
+        "label": "やしお",
+        "faction": "やしおファイトの会",
+        "stance": "反対"
+      },
+      {
+        "label": "りっけん",
+        "faction": "りっけん八潮の会",
+        "stance": "反対"
+      },
+      {
+        "label": "林雄一",
+        "faction": "民政クラブ",
+        "member": "林雄一",
+        "stance": "議長"
+      }
+    ]
+  }
+}
