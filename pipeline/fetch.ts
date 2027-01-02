@@ -1,7 +1,7 @@
 // [0]→[1] 資料レジストリの URL から raw 層へダウンロードする。
 // 使い方: bun run pipeline:fetch [sourceId] [--missing]（省略時は url を持つ全ソース）
 //   --missing: raw-meta にまだ無い URL（と、残すページを変えた抜粋）だけを取る。登録済みの議会に1本足すとき、
-//   発行元が書き換えたページや、止められている web.archive.org に触れないため
+//   発行元が書き換えたページや、止められている web.archive.org に触れないため。originalSha256 や reason だけを直したときは取らないので、--missing なしで流す
 //
 // 注: 政府系サイトはデータセンターIPからの自動取得を弾くことがある。
 //     403 等で取れない場合は landingPage から手動ダウンロードして
@@ -163,6 +163,9 @@ async function fetchSource(id: string): Promise<void> {
   }
 }
 
+// 知らない指定（打ち間違い）を捨てると、id なしと同じ＝全資料の取得が始まってしまう
+const unknown = process.argv.slice(2).filter((a) => a.startsWith("--") && a !== "--missing");
+if (unknown.length) throw new Error(`知らない指定です: ${unknown.join(" ")}（使えるのは --missing だけ）`);
 const missingOnly = process.argv.includes("--missing");
 const arg = process.argv.slice(2).find((a) => !a.startsWith("--"));
 if (missingOnly && !arg) throw new Error("--missing は sourceId と一緒に使います");
