@@ -94872,6 +94872,77 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.city.katsuragi.nara.jp/soshiki/gikaijimukyoku/3/25_1/10384.html", "title": "令和8年第1回葛城市議会定例会 審議結果", "billNo": "議第27号", "billName": "令和8年度葛城市一般会計予算", "sessionLabel": "令和8年第1回", "decidedDate": "2026-03-27", "result": "原案可決"},
     },
   },
+  {
+    // 長井市議会（山形県・団体コード062090）。会派は議員名簿（2025年5月19日更新。2027-01-02 にも同じ版が掲載中）の1人ずつの「所属会派」の欄
+    // 所属会派の欄が「―」の2人（鈴木英則・今泉春江）を「無会派」とした【解釈】。名簿に「無会派」の字は無いので、nameParts で原文の「所属会派―」を照合する
+    id: "nagai-shigikai-r8",
+    title: "令和8年度 長井市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "長井市議会",
+    privateRaw: "議員名簿に、全議員の住所・電話番号・生年月日がある",
+    url: null,
+    urls: [
+      "https://www.city.nagai.yamagata.jp/shigikai/1/12415.html",
+      "https://www.city.nagai.yamagata.jp/soshiki/gikai/106/203/1/7/87_15/15768.html",
+      "https://www.city.nagai.yamagata.jp/material/files/group/19/nagaigikai_No153_2026_05.pdf",
+    ],
+    excerpts: [
+      {"url": "https://www.city.nagai.yamagata.jp/material/files/group/19/nagaigikai_No153_2026_05.pdf", "pages": [2], "originalSha256": "f575d5dd71c8a34de98c74e7d46821a5e42258aa3cb4a9494d9fb7a61866f3d1", "reason": "賛否の表がある p.2 だけを使う。p.2 の氏名は議員だけで、写真は無く、紙面の外に残る字も無い（2027-01-02 に画像と文字で確認）。ほかのページに議員でない人の情報があるかは確かめていない"},
+    ],
+    landingPage: "https://www.city.nagai.yamagata.jp/shigikai/1/12415.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "長井市議会（団体コード062090）",
+    license: "長井市公式ホームページ([http://www.city.nagai.yamagata.jp/]、以下「当ホームページ」という。)に掲載している文章、写真、イラスト、画像等の著作権は、当市またはコンテンツ提供者の方にあります。これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転載することはできません。「引用」を行う際は、必ず出典を明示してください。また、利用許諾については各ページの担当課へお問い合わせください。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "長井市議会",
+      asOf: "2025-05-19",
+      asOfText: "更新日：2025年05月19日",
+      memberMarker: "氏名[^0-9]{2,12}[(]",
+      labelWindow: 250,
+      roster: {"url": "https://www.city.nagai.yamagata.jp/shigikai/1/12415.html", "title": "議員名簿（議席番号順・更新日 2025年5月19日）"},
+      factions: [
+        {"name": "共創長井", "label": "所属会派共創長井", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は別の印で照合する", "members": ["竹田陽一", "浅野敏明", "金子豊美", "平進介"]},
+        {"name": "21爽風会", "label": "所属会派21爽風会", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は別の印で照合する", "members": ["平井直之", "渡部秀樹", "梅津善之"]},
+        {"name": "清和長井", "label": "所属会派清和長井", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は別の印で照合する", "members": ["鈴木裕", "鈴木悟司", "渡部正之"]},
+        {"name": "ともに長井", "label": "所属会派ともに長井", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は別の印で照合する", "members": ["勝見英一朗", "鈴木富美子"]},
+        {"name": "政新長井", "label": "所属会派政新長井", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は別の印で照合する", "members": ["鈴木一則", "内谷邦彦"]},
+        {"name": "無会派", "label": "所属会派―", "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。所属は氏名ごとの会派の欄で、全体の人数は別の印で照合する", "members": ["鈴木英則", "今泉春江"], "independent": true, "nameParts": ["所属会派―"]},
+      ],
+      votes: {"url": "https://www.city.nagai.yamagata.jp/material/files/group/19/nagaigikai_No153_2026_05.pdf", "title": "ながい市議会だより第153号 p.2「議案等に対する賛否一覧表」", "basis": "member", "legend": {"○": "賛成", "●": "反対"}, "legendText": "○は賛成、●は反対、－は退席。", "anchor": "令和8年度長井市一般会計予算", "maxGap": 12, "symbols": "○○○○○○○○○○○○○○●", "headerBbox": true, "columns": [{"label": "平井直之", "member": "平井直之"}, {"label": "鈴木英則", "member": "鈴木英則"}, {"label": "勝見英一朗", "member": "勝見英一朗"}, {"label": "鈴木裕", "member": "鈴木裕"}, {"label": "鈴木悟司", "member": "鈴木悟司"}, {"label": "鈴木一則", "member": "鈴木一則"}, {"label": "渡部正之", "member": "渡部正之"}, {"label": "竹田陽一", "member": "竹田陽一"}, {"label": "鈴木富美子", "member": "鈴木富美子"}, {"label": "渡部秀樹", "member": "渡部秀樹"}, {"label": "浅野敏明", "member": "浅野敏明"}, {"label": "金子豊美", "member": "金子豊美"}, {"label": "平進介", "member": "平進介"}, {"label": "梅津善之", "member": "梅津善之"}, {"label": "今泉春江", "member": "今泉春江"}], "blank": [{"label": "内谷邦彦", "stance": "議長", "evidence": "議長(内谷邦彦）は採決に加わらない"}]},
+      resolution: {"url": "https://www.city.nagai.yamagata.jp/soshiki/gikai/106/203/1/7/87_15/15768.html", "title": "令和8年3月市議会定例会 議決結果", "billNo": "議案第1号", "billName": "令和8年度長井市一般会計予算", "sessionLabel": "令和8年3月市議会定例会", "decidedDate": "2026-03-24", "result": "原案可決"},
+    },
+  },
+  {
+    // 矢板市議会（栃木県・団体コード092118）。議員名簿（令和7年5月20日現在。2027-01-02 にも同じ版が掲載中）の会派の欄が14人とも「無会派」
+    // 会派の無い議会（noFactions・none・everyMember）。定数15・現員14（欠員1）で、賛否表が無いので、名簿の「現員14名」を totalText で照合する（0.13.0）
+    // 賛否: 議会だより第233号 p.6 は議決結果と「全会一致」だけで、一般会計予算の行に議員ごとの表は無い
+    id: "yaita-shigikai-r8",
+    title: "令和8年度 矢板市議会の構成（全員が無会派）と当初予算の議決",
+    publisher: "矢板市議会",
+    privateRaw: "議員名簿に、全議員の住所・電話番号・生年月日がある",
+    url: null,
+    urls: [
+      "https://www.city.yaita.tochigi.jp/site/gikai/gikai00005.html",
+      "https://www.city.yaita.tochigi.jp/uploaded/attachment/24065.pdf",
+      "https://www.city.yaita.tochigi.jp/site/gikai/gikai00001-2026.html",
+    ],
+    landingPage: "https://www.city.yaita.tochigi.jp/site/gikai/gikai00001-2026.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "矢板市議会（団体コード092118）",
+    license: "矢板市ホームページに掲載している個々の情報（文章、写真、イラストなど）に関する著作権は、原則として矢板市に帰属します。ただし、一部の画像等の著作権は、原著作者が所有しています。矢板市ホームページは利用目的を問わず自由に閲覧していただくことが可能ですが、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。ただし、矢板市ホームページ内の各ページに特段の定めがある場合には、その取り扱いが優先されます。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "矢板市議会",
+      teisu: 15,
+      teisuText: "定数15名、現員14名",
+      teisuUrl: "https://www.city.yaita.tochigi.jp/site/gikai/gikai00005.html",
+      totalText: {"text": "現員14名", "url": "https://www.city.yaita.tochigi.jp/site/gikai/gikai00005.html"},
+      noFactions: {"status": "none", "url": "https://www.city.yaita.tochigi.jp/site/gikai/gikai00005.html", "title": "議員名簿（令和7年5月20日現在）", "text": "無会派", "everyMember": true, "asOf": "2025-05-20", "asOfText": "令和7年5月20日現在"},
+      resolution: {"url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/24065.pdf", "alsoUrls": ["https://www.city.yaita.tochigi.jp/site/gikai/gikai00001-2026.html"], "title": "審議結果一覧表（3月定例会議）", "billNo": "議案第1号", "billName": "令和８年度矢板市一般会計予算", "sessionLabel": "3月定例会議", "decidedDate": "2026-03-18", "result": "原案可決"},
+    },
+  },
   // 東庄町議会（千葉県香取郡・定数14・123498）。docs §6-80。会派は議員名簿（令和７年１２月１日現在）の「会派」欄（公明党1・無所属13）。
   // 今の町のページにあるのは議決の後の版なので、国立国会図書館 WARP の写しを使う。2026-02-05 と 2026-05-08 の収集が同じファイル（sha256 一致）で、議決日の3月13日はその間。
   // 議決の日の会議録の出席議員14人と、名簿の14人が一致する。会議録では起立多数で、議員ごとの賛否の表は見つからない。

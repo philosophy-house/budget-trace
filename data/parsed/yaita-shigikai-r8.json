@@ -1,0 +1,34 @@
+{
+  "docType": "council-composition",
+  "sourceId": "yaita-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.13.0",
+  "parsedAt": "2027-01-02T07:12:18.618Z",
+  "fiscalYear": "R8",
+  "body": "矢板市議会",
+  "seats": 14,
+  "asOf": "2026-03-18",
+  "teisu": 15,
+  "factions": [],
+  "noFactions": {
+    "status": "none",
+    "title": "議員名簿（令和7年5月20日現在）",
+    "url": "https://www.city.yaita.tochigi.jp/site/gikai/gikai00005.html",
+    "asOf": "2025-05-20",
+    "allIndependent": true
+  },
+  "resolution": {
+    "billNo": "議案第1号",
+    "billName": "令和８年度矢板市一般会計予算",
+    "sessionLabel": "3月定例会議",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "原案可決",
+    "locator": {
+      "file": "24065.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "審議結果一覧表（3月定例会議）",
+  "resultTitle": "審議結果一覧表（3月定例会議）"
+}

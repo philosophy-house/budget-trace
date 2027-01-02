@@ -104581,6 +104581,248 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "062090": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "長井市議会",
+      "seats": 16,
+      "asOf": "2025-05-19",
+      "asOfLabel": "2025年5月19日",
+      "factions": [
+        {
+          "name": "共創長井",
+          "seats": 4,
+          "isIndependent": false
+        },
+        {
+          "name": "21爽風会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "清和長井",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "ともに長井",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "政新長井",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "無会派",
+          "seats": 2,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第1号",
+        "billName": "令和8年度長井市一般会計予算",
+        "sessionLabel": "令和8年3月市議会定例会",
+        "decidedDate": "2026-03-24",
+        "decidedDateLabel": "令和8年3月24日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 長井市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "議員名簿（議席番号順・更新日 2025年5月19日）",
+        "localUrl": "/sources/nagai-shigikai-r8/12415.html",
+        "originUrl": "https://www.city.nagai.yamagata.jp/shigikai/1/12415.html",
+        "archiveUrl": "https://www.city.nagai.yamagata.jp/shigikai/1/12415.html"
+      },
+      "result": {
+        "title": "令和8年3月市議会定例会 議決結果",
+        "localUrl": "/sources/nagai-shigikai-r8/15768.html",
+        "originUrl": "https://www.city.nagai.yamagata.jp/soshiki/gikai/106/203/1/7/87_15/15768.html",
+        "archiveUrl": "https://www.city.nagai.yamagata.jp/soshiki/gikai/106/203/1/7/87_15/15768.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 14,
+          "議長": 1,
+          "反対": 1
+        },
+        "byFaction": [
+          {
+            "faction": "共創長井",
+            "counts": {
+              "賛成": 4
+            },
+            "members": [
+              {
+                "name": "竹田陽一",
+                "stance": "賛成"
+              },
+              {
+                "name": "浅野敏明",
+                "stance": "賛成"
+              },
+              {
+                "name": "金子豊美",
+                "stance": "賛成"
+              },
+              {
+                "name": "平進介",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "21爽風会",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "平井直之",
+                "stance": "賛成"
+              },
+              {
+                "name": "渡部秀樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "梅津善之",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "清和長井",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "鈴木裕",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木悟司",
+                "stance": "賛成"
+              },
+              {
+                "name": "渡部正之",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "ともに長井",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "勝見英一朗",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木富美子",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "政新長井",
+            "counts": {
+              "賛成": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "鈴木一則",
+                "stance": "賛成"
+              },
+              {
+                "name": "内谷邦彦",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 1,
+              "反対": 1
+            },
+            "members": [
+              {
+                "name": "鈴木英則",
+                "stance": "賛成"
+              },
+              {
+                "name": "今泉春江",
+                "stance": "反対"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "ながい市議会だより第153号 p.2「議案等に対する賛否一覧表」",
+          "localUrl": "/sources/nagai-shigikai-r8/nagaigikai_No153_2026_05.p2.pdf",
+          "originUrl": "https://www.city.nagai.yamagata.jp/material/files/group/19/nagaigikai_No153_2026_05.pdf",
+          "archiveUrl": "https://www.city.nagai.yamagata.jp/material/files/group/19/nagaigikai_No153_2026_05.pdf"
+        }
+      }
+    }
+  ],
+  "092118": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "矢板市議会",
+      "seats": 14,
+      "teisu": 15,
+      "asOf": "2026-03-18",
+      "asOfLabel": "2026年3月18日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第1号",
+        "billName": "令和８年度矢板市一般会計予算",
+        "sessionLabel": "3月定例会議",
+        "decidedDate": "2026-03-18",
+        "decidedDateLabel": "令和8年3月18日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 矢板市議会の構成（全員が無会派）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "none",
+        "asOfLabel": "2025年5月20日",
+        "allIndependent": true,
+        "source": {
+          "title": "議員名簿（令和7年5月20日現在）",
+          "localUrl": "/sources/yaita-shigikai-r8/gikai00005.html",
+          "originUrl": "https://www.city.yaita.tochigi.jp/site/gikai/gikai00005.html",
+          "archiveUrl": "https://www.city.yaita.tochigi.jp/site/gikai/gikai00005.html"
+        }
+      },
+      "roster": null,
+      "result": {
+        "title": "審議結果一覧表（3月定例会議）",
+        "localUrl": "/sources/yaita-shigikai-r8/24065.pdf",
+        "originUrl": "https://www.city.yaita.tochigi.jp/uploaded/attachment/24065.pdf",
+        "archiveUrl": "https://www.city.yaita.tochigi.jp/uploaded/attachment/24065.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "063240": [
     {
       "fy": "R8",
