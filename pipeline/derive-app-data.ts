@@ -1085,8 +1085,10 @@ function buildCouncilVotes(
     const ev = (url: string, title: string) => ({
       title,
       localUrl: `/sources/${srcId}/${fileOf(url).filename}`,
-      originUrl: url,
-      archiveUrl: url.startsWith("https://web.archive.org/") ? url : wayback(url),
+      // 公開しない資料（privateRaw）は、写しの所在を書き出さない（写しが無いときと同じく発行元の URL を入れる）
+      ...(src.privateRaw
+        ? { originUrl: privateOrigin(src, url) ?? "", archiveUrl: privateOrigin(src, url) ?? "" }
+        : { originUrl: url, archiveUrl: url.startsWith("https://web.archive.org/") ? url : wayback(url) }),
     });
     const asOfLabel = doc.asOf.replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_m, y, mo, d) => `${y}年${Number(mo)}月${Number(d)}日`);
     (muniCouncils[muniCode] ??= []).push({
