@@ -127,6 +127,8 @@ bun run pipeline:raw-check [--all] [--sha256 --sample N]  # raw-meta のファ�
 - **個人の情報が別のページにある PDF は、必要なページだけの抜粋を原本にする**（2026-12-31・ユーザー判断）。registry の `excerpts` に
   書くと fetch が抜粋を作る。**書く前に fetch しない**（全体版がバケットに入り、消せない）。出典は発行元の全体版へ向き、魚拓は取らない。
   決まりと手順は docs/data-sources.md §6-69
+- **議員の住所・電話が載った名簿などは、registry に `privateRaw`（理由）を書いてから fetch する**（2027-01-02・ユーザー判断）。
+  許諾の区分によらず配信せず、魚拓にも登録しない。住所や電話は registry・parsed・docs に書き写さない。決まりは docs/data-sources.md §6-88
 - **CI の `pipeline:raw-check` が「raw-meta だけコミットされて原本がどこにも無い」を止める**（変わった raw-meta だけを見る。全件は手元で `--all`）
 - **画面の出典（`/sources/<sourceId>/<ファイル名>`）は、関数がその場でバケットから読んで返す**（`src/app/sources/[...path]/route.ts`・
   2026-12-11〜）。**配信コピーをビルドに含めない**（public/sources は作らない）。返してよいのは derive が作る許可リスト

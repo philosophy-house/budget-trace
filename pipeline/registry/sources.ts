@@ -8,6 +8,7 @@
 // - 直リンクが取れない/自動取得が禁止されている資料は url: null にして
 //   `bun run pipeline:ingest <sourceId> <ファイルパス>` で手動投入する
 // ============================================================================
+import { personalContact, registryText, sameDoc } from "../lib/private-raw";
 import { sourceEntrySchema, type SourceEntry } from "../types";
 import { eraYear } from "../lib/fy";
 // 札幌の事業評価調書は1事業1PDF（一般会計634件）。URL 台帳は収集器が生成する（#127）
@@ -95589,20 +95590,21 @@ for (const s of SOURCES) sourceEntrySchema.parse(s);
 // どちらも消せないので、書き間違いは**登録や取得の前**にここで止める（2026-12-31・レビュー）:
 // ① excerpts の URL は、同じ資料の urls に完全に同じ字で1回だけある ② ほかの資料の url / urls / landingPage に、同じ PDF が無い
 {
-  // 書き方の違い（http と https・www・ポート・余分な /・% 表記・? の後ろ・魚拓の URL）をそろえる。
+  // URL は書き方の違いをそろえて比べる（lib/private-raw.ts の sameDoc）。
   // 別の場所に置かれた同じ PDF は URL では分からないので、fetch と ingest が中身でも止める（lib/excerpt.ts の refuseWhole）
-  const sameDoc = (u: string) => {
-    let t = u;
-    try { t = decodeURIComponent(t); } catch { /* 壊れた % はそのまま比べる */ }
-    t = t.slice(Math.max(0, t.search(/https?:\/\/(?!.*https?:\/\/)/i)));
-    try {
-      const x = new URL(t);
-      const path = decodeURIComponent(x.pathname).replace(/\/{2,}/g, "/").replace(/\/+$/, "");
-      t = x.hostname.replace(/^www\./, "") + path + (/\.pdf$/i.test(path) ? "" : x.search);
-    } catch { /* URL として読めなければ、そのまま比べる */ }
-    return t.normalize("NFC").toLowerCase();
-  };
   const owner = new Map<string, { id: string; url: string }>();
+  // 公開しない資料（privateRaw）のファイルを、印の無い資料も原本に持っていると、そちらから配信される。
+  // 電話番号や住所を書き写すと、公開リポジトリに載る（parsed の側は parse と derive が見る）
+  const priv = new Map<string, string>();
+  for (const s of SOURCES) if (s.privateRaw) {
+    for (const u of [...(s.urls ?? []), s.url]) if (u) priv.set(sameDoc(u), s.id);
+    const hit = personalContact(registryText(s));
+    if (hit) throw new Error(`${s.id}: 公開しない資料の${hit}らしいものが registry に書かれています`);
+  }
+  if (priv.size > 0) for (const s of SOURCES) if (!s.privateRaw) for (const u of [...(s.urls ?? []), s.url]) {
+    const id = u && priv.get(sameDoc(u));
+    if (id) throw new Error(`${s.id}: ${u} は ${id} が公開しない資料（privateRaw）です。この資料にも privateRaw を書いてください`);
+  }
   for (const s of SOURCES) for (const e of s.excerpts ?? []) {
     if ((s.urls ?? [s.url]).filter((u) => u === e.url).length !== 1) throw new Error(`${s.id}: excerpts の ${e.url} が urls に（同じ字で1回だけ）ありません`);
     if (owner.has(sameDoc(e.url)) && owner.get(sameDoc(e.url))!.id === s.id) throw new Error(`${s.id}: excerpts に ${e.url} が2回あります`);
@@ -95614,6 +95616,10 @@ for (const s of SOURCES) sourceEntrySchema.parse(s);
     if (o && !(s.excerpts ?? []).some((e) => e.url === u && u !== s.landingPage)) throw new Error(`${s.id}: ${u} は ${o.id} が抜粋で持つ PDF です。全体版を保存しないよう、この資料にも excerpts を書いてください`);
   }
 }
+
+/** 公開しない資料（privateRaw）の URL。掲載ページも含む。**どの資料から来ても**、魚拓に登録しない */
+const PRIVATE_URLS = new Set(SOURCES.filter((s) => s.privateRaw).flatMap((s) => [...(s.urls ?? []), s.url, s.landingPage]).filter((u) => u != null).map(sameDoc));
+export const isPrivateUrl = (u: string): boolean => PRIVATE_URLS.size > 0 && PRIVATE_URLS.has(sameDoc(u));
 
 export function findSource(id: string): SourceEntry {
   const s = SOURCES.find((x) => x.id === id);

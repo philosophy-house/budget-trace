@@ -2483,6 +2483,7 @@ export default function BudgetTrace({ initial, consentEnabled }: { initial?: Par
             date: f?.fetchedAt ?? "",
             used: c.used,
             licenseClass: c.licenseClass,
+            privateRaw: c.privateRaw ?? false,
             localUrl: f?.localUrl ?? null,
             href: f?.localUrl ? evHref(f.localUrl) : null,
             action: evAction(f?.localUrl),

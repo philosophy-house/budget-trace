@@ -22,6 +22,8 @@ export interface CoverageFile {
   excerpt?: string;
 }
 export interface CoverageSource {
+  /** 原本のコピーを公開していない資料（議員の住所などを含む）。リンクは発行元へ向く */
+  privateRaw?: boolean;
   /** 原案・修正書の両方を掲載する発行元ページを資料名のリンクに使う。 */
   preferLandingPage?: boolean;
   sourceId: string;
