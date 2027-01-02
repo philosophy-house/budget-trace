@@ -1,0 +1,42 @@
+{
+  "sourceId": "omachi-shigikai-r8",
+  "files": [
+    {
+      "filename": "gikaidayori202_ae78ba1145.p8.pdf",
+      "sha256": "a8649ef930b5216a0d203ab66117e308724a7eb279da83969a84955db836e9d2",
+      "bytes": 568294,
+      "fetchedAt": "2027-01-02T05:03:35.343Z",
+      "fetchedFrom": "https://omachi-cms-media.s3.isk01.sakurastorage.jp/uploads/gikaidayori202_ae78ba1145.pdf",
+      "excerpt": {
+        "pages": [
+          8
+        ],
+        "originalPages": 9,
+        "originalSha256": "d2adb6b1bb029e30154a1b9d5ba5229eecfbde8a7e5324ea58f9d04816179e8c",
+        "originalBytes": 2485346,
+        "reason": "ほかのページに取材を受けた市民の氏名と年齢がある。残した p.8（印刷の14・15ページ。賛否の表と討論）は、氏名が議員だけで、絵はイラストだけ（2027-01-02 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "R8_3shingi_10a8af6bb3.pdf",
+      "sha256": "759c71e2caee2969e7c9dcfe267313b565c95a09719c0979a1314f934bec4eb7",
+      "bytes": 134761,
+      "fetchedAt": "2027-01-02T05:03:35.698Z",
+      "fetchedFrom": "https://omachi-cms-media.s3.isk01.sakurastorage.jp/uploads/R8_3shingi_10a8af6bb3.pdf"
+    },
+    {
+      "filename": "ttbjga8p9pq890df631x7f5t",
+      "sha256": "3a812dd0700221e98e327617d1369e1787a5904ae67a45dde4f62f6b19e34c29",
+      "bytes": 60574,
+      "fetchedAt": "2027-01-02T05:03:36.320Z",
+      "fetchedFrom": "https://www.city.omachi.nagano.jp/shigikai/shokai/shokai/ttbjga8p9pq890df631x7f5t"
+    },
+    {
+      "filename": "_a0743ffaae.pdf",
+      "sha256": "58d0af3e50612ae774ffaa5d8a9f94815e62f1baf51a82d335b997e0af1a5e50",
+      "bytes": 110364,
+      "fetchedAt": "2027-01-02T05:03:36.730Z",
+      "fetchedFrom": "https://omachi-cms-media.s3.isk01.sakurastorage.jp/uploads/_a0743ffaae.pdf"
+    }
+  ]
+}

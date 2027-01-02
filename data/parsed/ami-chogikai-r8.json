@@ -2,14 +2,44 @@
   "docType": "council-composition",
   "sourceId": "ami-chogikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-31T02:56:57.053Z",
+  "parserVersion": "0.11.3",
+  "parsedAt": "2027-01-02T05:16:08.363Z",
   "fiscalYear": "R8",
   "body": "阿見町議会",
   "seats": 18,
   "asOf": "2026-03-18",
   "teisu": 18,
-  "factions": [],
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 18,
+      "isIndependent": true,
+      "members": [
+        "筧田聡",
+        "前田一輝",
+        "小川秀和",
+        "紙井和美",
+        "武井浩",
+        "武藤次男",
+        "佐々木芳江",
+        "落合剛",
+        "栗田敏昌",
+        "石引大介",
+        "倉重千晶",
+        "栗原宜行",
+        "海野隆",
+        "久保谷充",
+        "久保谷実",
+        "吉田憲市",
+        "細田正幸",
+        "野口雅弘"
+      ],
+      "locator": {
+        "file": "gikai_188.p6.pdf",
+        "page": 6
+      }
+    }
+  ],
   "noFactions": {
     "status": "not-found",
     "checked": [
@@ -40,6 +70,121 @@
       "page": 2
     }
   },
-  "rosterTitle": "令和8年第1回定例会 議案・審議結果一覧",
-  "resultTitle": "令和8年第1回定例会 議案・審議結果一覧"
+  "rosterTitle": "あみ議会だより 第188号（令和8年5月8日発行）p.10 賛否が分かれた議案等",
+  "resultTitle": "令和8年第1回定例会 議案・審議結果一覧",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "あみ議会だより 第188号（令和8年5月8日発行）p.10 賛否が分かれた議案等",
+    "sourceFile": "gikai_188.p6.pdf",
+    "columns": [
+      {
+        "label": "筧田聡",
+        "faction": "無会派",
+        "member": "筧田聡",
+        "stance": "賛成"
+      },
+      {
+        "label": "前田一輝",
+        "faction": "無会派",
+        "member": "前田一輝",
+        "stance": "賛成"
+      },
+      {
+        "label": "小川秀和",
+        "faction": "無会派",
+        "member": "小川秀和",
+        "stance": "賛成"
+      },
+      {
+        "label": "紙井和美",
+        "faction": "無会派",
+        "member": "紙井和美",
+        "stance": "賛成"
+      },
+      {
+        "label": "武井浩",
+        "faction": "無会派",
+        "member": "武井浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "武藤次男",
+        "faction": "無会派",
+        "member": "武藤次男",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐々木芳江",
+        "faction": "無会派",
+        "member": "佐々木芳江",
+        "stance": "賛成"
+      },
+      {
+        "label": "落合剛",
+        "faction": "無会派",
+        "member": "落合剛",
+        "stance": "反対"
+      },
+      {
+        "label": "栗田敏昌",
+        "faction": "無会派",
+        "member": "栗田敏昌",
+        "stance": "賛成"
+      },
+      {
+        "label": "石引大介",
+        "faction": "無会派",
+        "member": "石引大介",
+        "stance": "賛成"
+      },
+      {
+        "label": "倉重千晶",
+        "faction": "無会派",
+        "member": "倉重千晶",
+        "stance": "賛成"
+      },
+      {
+        "label": "栗原宜行",
+        "faction": "無会派",
+        "member": "栗原宜行",
+        "stance": "反対"
+      },
+      {
+        "label": "海野隆",
+        "faction": "無会派",
+        "member": "海野隆",
+        "stance": "反対"
+      },
+      {
+        "label": "久保谷充",
+        "faction": "無会派",
+        "member": "久保谷充",
+        "stance": "賛成"
+      },
+      {
+        "label": "久保谷実",
+        "faction": "無会派",
+        "member": "久保谷実",
+        "stance": "賛成"
+      },
+      {
+        "label": "吉田憲市",
+        "faction": "無会派",
+        "member": "吉田憲市",
+        "stance": "反対"
+      },
+      {
+        "label": "細田正幸",
+        "faction": "無会派",
+        "member": "細田正幸",
+        "stance": "反対"
+      },
+      {
+        "label": "野口雅弘",
+        "faction": "無会派",
+        "member": "野口雅弘",
+        "stance": "議長"
+      }
+    ]
+  }
 }

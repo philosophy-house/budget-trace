@@ -2,14 +2,43 @@
   "docType": "council-composition",
   "sourceId": "kikuchi-shigikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.9.0",
-  "parsedAt": "2026-12-26T11:49:25.505Z",
+  "parserVersion": "0.11.3",
+  "parsedAt": "2027-01-02T05:16:08.937Z",
   "fiscalYear": "R8",
   "body": "菊池市議会",
-  "seats": 20,
+  "seats": 18,
   "asOf": "2026-03-19",
-  "teisu": 20,
-  "factions": [],
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 18,
+      "isIndependent": true,
+      "members": [
+        "城太志郎",
+        "安武睦夫",
+        "稲継智康",
+        "古田浩敏",
+        "島春代",
+        "大山宝治",
+        "田中教之",
+        "福島英德",
+        "緒方哲郎",
+        "後藤英夫",
+        "猿渡美智子",
+        "荒木崇之",
+        "工藤圭一郎",
+        "二ノ文伸元",
+        "泉田栄一朗",
+        "木下雄二",
+        "山瀬義也",
+        "水上隆光"
+      ],
+      "locator": {
+        "file": "0e884bf245c8f5b0f97202938b9c0e39.p2.pdf",
+        "page": 2
+      }
+    }
+  ],
   "noFactions": {
     "status": "not-found",
     "checked": [
@@ -40,6 +69,121 @@
       "page": 2
     }
   },
-  "rosterTitle": "令和８年定例会・臨時会付議事件一覧及び審議結果表",
-  "resultTitle": "令和８年定例会・臨時会付議事件一覧及び審議結果表"
+  "rosterTitle": "菊池市議会だより Vol.85（令和8年6月1日号）p.2 賛否表",
+  "resultTitle": "令和８年定例会・臨時会付議事件一覧及び審議結果表",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "菊池市議会だより Vol.85（令和8年6月1日号）p.2 賛否表",
+    "sourceFile": "0e884bf245c8f5b0f97202938b9c0e39.p2.pdf",
+    "columns": [
+      {
+        "label": "城太志郎",
+        "faction": "無会派",
+        "member": "城太志郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "安武睦夫",
+        "faction": "無会派",
+        "member": "安武睦夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "稲継智康",
+        "faction": "無会派",
+        "member": "稲継智康",
+        "stance": "賛成"
+      },
+      {
+        "label": "古田浩敏",
+        "faction": "無会派",
+        "member": "古田浩敏",
+        "stance": "賛成"
+      },
+      {
+        "label": "島春代",
+        "faction": "無会派",
+        "member": "島春代",
+        "stance": "賛成"
+      },
+      {
+        "label": "大山宝治",
+        "faction": "無会派",
+        "member": "大山宝治",
+        "stance": "反対"
+      },
+      {
+        "label": "田中教之",
+        "faction": "無会派",
+        "member": "田中教之",
+        "stance": "賛成"
+      },
+      {
+        "label": "福島英德",
+        "faction": "無会派",
+        "member": "福島英德",
+        "stance": "反対"
+      },
+      {
+        "label": "緒方哲郎",
+        "faction": "無会派",
+        "member": "緒方哲郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "後藤英夫",
+        "faction": "無会派",
+        "member": "後藤英夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "猿渡美智子",
+        "faction": "無会派",
+        "member": "猿渡美智子",
+        "stance": "賛成"
+      },
+      {
+        "label": "荒木崇之",
+        "faction": "無会派",
+        "member": "荒木崇之",
+        "stance": "反対"
+      },
+      {
+        "label": "工藤圭一郎",
+        "faction": "無会派",
+        "member": "工藤圭一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "二ノ文伸元",
+        "faction": "無会派",
+        "member": "二ノ文伸元",
+        "stance": "賛成"
+      },
+      {
+        "label": "泉田栄一朗",
+        "faction": "無会派",
+        "member": "泉田栄一朗",
+        "stance": "賛成"
+      },
+      {
+        "label": "木下雄二",
+        "faction": "無会派",
+        "member": "木下雄二",
+        "stance": "反対"
+      },
+      {
+        "label": "山瀬義也",
+        "faction": "無会派",
+        "member": "山瀬義也",
+        "stance": "賛成"
+      },
+      {
+        "label": "水上隆光",
+        "faction": "無会派",
+        "member": "水上隆光",
+        "stance": "議長"
+      }
+    ]
+  }
 }

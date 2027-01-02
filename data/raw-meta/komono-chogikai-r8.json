@@ -1,0 +1,42 @@
+{
+  "sourceId": "komono-chogikai-r8",
+  "files": [
+    {
+      "filename": "gikaitayori192.p13.pdf",
+      "sha256": "facf228ca9a077f8f8dc3e54a01974238bfdefe2784880b909bb199da21c2022",
+      "bytes": 761616,
+      "fetchedAt": "2027-01-02T05:03:38.924Z",
+      "fetchedFrom": "https://gikai-town-komono.com/wp-content/uploads/2026/07/gikaitayori192.pdf",
+      "excerpt": {
+        "pages": [
+          13
+        ],
+        "originalPages": 16,
+        "originalSha256": "043a069ea1ba87d19ff2def9afdbb6ad70507c6cd4c4937a272e42fe3ab5d68e",
+        "originalBytes": 6569674,
+        "reason": "ほかのページに町民の氏名・地区名・顔写真がある。残した p.13（政務活動費の表）は、氏名が議員だけで、写真は手元だけ（顔は写っていない）。電話は議会事務局の番号（2027-01-02 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "令和8年3月定例会　議決事件一覧",
+      "sha256": "67d8a231ba2b5cf28a03d9f7f8f6cf14fa9cfafd938a50f3b553309a5aacb2fc",
+      "bytes": 58707,
+      "fetchedAt": "2027-01-02T05:04:20.752Z",
+      "fetchedFrom": "https://gikai-town-komono.com/votelist/%e4%bb%a4%e5%92%8c8%e5%b9%b43%e6%9c%88%e5%ae%9a%e4%be%8b%e4%bc%9a%e3%80%80%e8%ad%b0%e6%b1%ba%e4%ba%8b%e4%bb%b6%e4%b8%80%e8%a6%a7/"
+    },
+    {
+      "filename": "GetText3.exe",
+      "sha256": "14d9fb3084d297ba1caa93b52f7ad6d2d76b083cfeb715697ce5c78faac1c52c",
+      "bytes": 739,
+      "fetchedAt": "2027-01-02T05:04:21.414Z",
+      "fetchedFrom": "http://www.kensakusystem.jp/komono/cgi-bin3/GetText3.exe?eevpi9uh0ta3nxyo4d/R080325A/6422/10/1//0/0"
+    },
+    {
+      "filename": "46050__GetText3.exe",
+      "sha256": "ef69cb43dbf9bbf6a72e45657525b29fa73fbe1daf08b74d9ef4a50efaab5daf",
+      "bytes": 644,
+      "fetchedAt": "2027-01-02T05:04:21.909Z",
+      "fetchedFrom": "http://www.kensakusystem.jp/komono/cgi-bin3/GetText3.exe?eevpi9uh0ta3nxyo4d/R080325A/46050/10/1//0/0"
+    }
+  ]
+}

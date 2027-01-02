@@ -40,8 +40,12 @@ function uniqueFilename(id: string, url: string, rename: (name: string) => strin
     ? [...parsed.searchParams].find(([key, value]) => value === "" && /^\/[^/\\\x00-\x1f]+\.pdf$/i.test(key))?.[0].slice(1)
     : undefined;
   // 抜粋は「p4」を付けた名前で置くので、衝突もその名前で見る
-  const base = rename(queryPdf ?? (segs[segs.length - 1] || `${id}.bin`));
   const meta = readRawMeta(id);
+  // 例規集（ops-jg.d1-law.com の `SrJbF01/init?jctcd=…&houcd=H…`）は、どの条例も末尾が `init` なので、条例の番号で名付ける（新上五島）。
+  // `init` のまま登録済みの URL（南伊豆・水巻）は、取り直しても名前を変えない
+  const houcd = segs.at(-1) === "init" ? parsed.searchParams.get("houcd") : null;
+  const reiki = houcd && /^H\d{12}$/.test(houcd) && !meta?.files.some((f) => f.filename === "init" && f.fetchedFrom === url) ? `reiki_${houcd}.html` : undefined;
+  const base = rename(queryPdf ?? reiki ?? (segs[segs.length - 1] || `${id}.bin`));
   const clash = meta?.files.find((f) => f.filename === base && f.fetchedFrom !== url);
   if (!clash) return base;
   // ⚠ **「一意になる最短の名前」ではなく「実際に違うセグメント」を採る** — 直上の
@@ -58,6 +62,15 @@ function uniqueFilename(id: string, url: string, rename: (name: string) => strin
       console.log(`  ⚠ ファイル名の衝突: ${base} → ${cand}（別の URL に同名がある）`);
       return cand;
     }
+  }
+  // パスが同じで引数だけ違う CGI（菰野町の会議録 `GetText3.exe?…/R080325A/6422/…` と `…/46050/…`）は、食い違う最初の引数を前置する
+  // 復号はしない（Shift_JIS の引数で落ちる）。候補にするのは英数字の引数だけなので、% を含むものは自然に外れる
+  const args = (u: string) => new URL(u).search.slice(1).split(/[/&=]/);
+  const theirArgs = args(clash.fetchedFrom);
+  const arg = args(url).find((a, i) => a !== theirArgs[i] && /^[\w.-]{1,40}$/.test(a));
+  if (arg && !meta!.files.some((f) => f.filename === `${arg}__${base}` && f.fetchedFrom !== url)) {
+    console.log(`  ⚠ ファイル名の衝突: ${base} → ${arg}__${base}（引数だけが違う URL）`);
+    return `${arg}__${base}`;
   }
   throw new Error(`${id}: ${base} のファイル名衝突を解消できません（${url}）`);
 }

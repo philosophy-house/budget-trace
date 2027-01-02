@@ -2,14 +2,40 @@
   "docType": "council-composition",
   "sourceId": "nishinoomote-shigikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.9.0",
-  "parsedAt": "2026-12-26T11:49:24.928Z",
+  "parserVersion": "0.11.3",
+  "parsedAt": "2027-01-02T05:16:08.398Z",
   "fiscalYear": "R8",
   "body": "西之表市議会",
   "seats": 14,
   "asOf": "2026-03-25",
   "teisu": 14,
-  "factions": [],
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 14,
+      "isIndependent": true,
+      "members": [
+        "田添辰郎",
+        "和田香穂里",
+        "橋口美幸",
+        "杉為昭",
+        "宇野裕未",
+        "丸田健次",
+        "濱島明人",
+        "小坂圭吾",
+        "河本幸男",
+        "橋口好文",
+        "長野広美",
+        "遠藤建次郎",
+        "松元秀樹",
+        "下川和博"
+      ],
+      "locator": {
+        "file": "gikaidayori148.p12,14.pdf",
+        "page": 12
+      }
+    }
+  ],
   "noFactions": {
     "status": "not-found",
     "checked": [
@@ -41,6 +67,97 @@
       "page": 2
     }
   },
-  "rosterTitle": "令和8年第1回定例会 議案整理簿",
-  "resultTitle": "令和8年第1回定例会 議案整理簿"
+  "rosterTitle": "西之表市議会だより 第148号（令和8年5月11日発行）p.12 審議議案と議員の賛否",
+  "resultTitle": "令和8年第1回定例会 議案整理簿",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "西之表市議会だより 第148号（令和8年5月11日発行）p.12 審議議案と議員の賛否",
+    "sourceFile": "gikaidayori148.p12,14.pdf",
+    "columns": [
+      {
+        "label": "田添辰郎",
+        "faction": "無会派",
+        "member": "田添辰郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "和田香穂里",
+        "faction": "無会派",
+        "member": "和田香穂里",
+        "stance": "反対"
+      },
+      {
+        "label": "橋口美幸",
+        "faction": "無会派",
+        "member": "橋口美幸",
+        "stance": "反対"
+      },
+      {
+        "label": "杉為昭",
+        "faction": "無会派",
+        "member": "杉為昭",
+        "stance": "賛成"
+      },
+      {
+        "label": "宇野裕未",
+        "faction": "無会派",
+        "member": "宇野裕未",
+        "stance": "賛成"
+      },
+      {
+        "label": "丸田健次",
+        "faction": "無会派",
+        "member": "丸田健次",
+        "stance": "賛成"
+      },
+      {
+        "label": "濱島明人",
+        "faction": "無会派",
+        "member": "濱島明人",
+        "stance": "賛成"
+      },
+      {
+        "label": "小坂圭吾",
+        "faction": "無会派",
+        "member": "小坂圭吾",
+        "stance": "賛成"
+      },
+      {
+        "label": "河本幸男",
+        "faction": "無会派",
+        "member": "河本幸男",
+        "stance": "賛成"
+      },
+      {
+        "label": "橋口好文",
+        "faction": "無会派",
+        "member": "橋口好文",
+        "stance": "反対"
+      },
+      {
+        "label": "長野広美",
+        "faction": "無会派",
+        "member": "長野広美",
+        "stance": "賛成"
+      },
+      {
+        "label": "遠藤建次郎",
+        "faction": "無会派",
+        "member": "遠藤建次郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "松元秀樹",
+        "faction": "無会派",
+        "member": "松元秀樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "下川和博",
+        "faction": "無会派",
+        "member": "下川和博",
+        "stance": "議長"
+      }
+    ]
+  }
 }

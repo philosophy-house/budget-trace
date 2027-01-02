@@ -5,22 +5,38 @@
       "filename": "DR_R080317.pdf",
       "sha256": "0fddf1766a779c495bcf5e6a365a4596e6b113788361e3c60f8ed58c5292ba0e",
       "bytes": 63946,
-      "fetchedAt": "2026-12-31T02:47:42.857Z",
+      "fetchedAt": "2027-01-02T05:15:23.693Z",
       "fetchedFrom": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf"
     },
     {
       "filename": "e136RG00000829.html",
       "sha256": "f958b8accf09429e01408baf12f375783f4943951efc9c09184ecf816f20785b",
       "bytes": 59965,
-      "fetchedAt": "2026-12-31T02:47:48.329Z",
+      "fetchedAt": "2027-01-02T05:15:25.819Z",
       "fetchedFrom": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000829.html"
     },
     {
       "filename": "e136RG00000012.html",
       "sha256": "142dfd944cfc66290c44b9b86ddb189aaac6671363cf05dcb2268985c1a699e3",
       "bytes": 8244,
-      "fetchedAt": "2026-12-31T02:47:50.718Z",
+      "fetchedAt": "2027-01-02T05:15:28.553Z",
       "fetchedFrom": "https://www1.g-reiki.net/town.shioya/reiki_honbun/e136RG00000012.html"
+    },
+    {
+      "filename": "gikaidayori126.p4.pdf",
+      "sha256": "94991c873ee9893ecfa5770a3e8619ef21e969a27a2f871ea39d02b27392341f",
+      "bytes": 166000,
+      "fetchedAt": "2027-01-02T05:15:36.527Z",
+      "fetchedFrom": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/gikaidayori126.pdf",
+      "excerpt": {
+        "pages": [
+          4
+        ],
+        "originalPages": 16,
+        "originalSha256": "5fa4b21c9fe3f66bcfcdd718ca3cb17c38d08477ea361907c0747bf4ea1c6c32",
+        "originalBytes": 4396340,
+        "reason": "表紙がこども園の卒園式の写真。残した p.4（採決結果の一覧）は、氏名が議員だけで、写真は無い（2027-01-02 に画像と文字で確認）"
+      }
     }
   ]
 }

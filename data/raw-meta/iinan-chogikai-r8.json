@@ -1,0 +1,43 @@
+{
+  "sourceId": "iinan-chogikai-r8",
+  "files": [
+    {
+      "filename": "8416.p1,17.pdf",
+      "sha256": "83b6c553e0f6a000e5deac0bea6b0dfd8f0f6bf0639be88e198010e2cbd28db7",
+      "bytes": 375894,
+      "fetchedAt": "2027-01-02T05:03:41.649Z",
+      "fetchedFrom": "https://www.iinan.jp/uploaded/attachment/8416.pdf",
+      "excerpt": {
+        "pages": [
+          1,
+          17
+        ],
+        "originalPages": 31,
+        "originalSha256": "c88f4b3ddd11cca220840e45b7848edb70f7c5bd09fb64e39f018f4dffd40f99",
+        "originalBytes": 565549,
+        "reason": "ほかのページに人権擁護委員の候補者の氏名がある。残した p.1（日程と出席議員）と p.17（当初予算の採決）は、氏名が議員だけ（2027-01-02 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "3934.html",
+      "sha256": "e8d546335bfd2cc90f06a8365b4bdfdf83108e805555024f9a34ebba99cce36a",
+      "bytes": 25608,
+      "fetchedAt": "2027-01-02T05:04:26.014Z",
+      "fetchedFrom": "https://www.iinan.jp/site/gikai/3934.html"
+    },
+    {
+      "filename": "r120RG00000990.html",
+      "sha256": "607d4c487986825583b51ca638481791aceddc6e88e4f585cc83046dfd29b157",
+      "bytes": 56212,
+      "fetchedAt": "2027-01-02T05:04:26.557Z",
+      "fetchedFrom": "https://www.iinan.jp/reiki/reiki_int/reiki_honbun/r120RG00000990.html"
+    },
+    {
+      "filename": "r120RG00000023.html",
+      "sha256": "937bd52c91054dcad66043bad0ef4f6f1b5b92370e3f6b0c9df5257d7260dc60",
+      "bytes": 6010,
+      "fetchedAt": "2027-01-02T05:04:26.948Z",
+      "fetchedFrom": "https://www.iinan.jp/reiki/reiki_int/reiki_honbun/r120RG00000023.html"
+    }
+  ]
+}

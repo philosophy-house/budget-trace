@@ -24,7 +24,7 @@ import { z } from "zod";
 import { readRawMeta } from "../lib/store";
 import type { CouncilCompositionDoc, CouncilFactionFact, SourceEntry } from "../types";
 
-export const PARSER_VERSION = "0.11.1";
+export const PARSER_VERSION = "0.11.3";
 
 /** 名前の字が原典に無くても書ける、会派に属さない議員の呼び名（`nameAbsentReason`） */
 const INDEPENDENT_NAMES = ["無所属", "無所属議員", "無会派", "会派に属さない議員", "会派に所属しない議員", "会派に所属していない議員", "会派を構成しない議員"];
@@ -178,6 +178,8 @@ const votesSchema = z.object({
      * （許容の中の記号を x の順に読んだものが symbols と過不足なく一致すること）。件名と記号の間に「原案可決」などの欄がある表には使えない（凡例に無い字として止まる）。anchor は件名（billName）を含むこと
      */
     bboxRowTol: z.number().positive().max(12).optional(),
+    /** bboxRowTol の表で、記号の無い列（blank）が塗りつぶしなどで字を持たないとき true。余る字が0であることを求める（阿見の議長の列・0.11.3） */
+    bboxBlankEmpty: z.literal(true).optional(),
     /**
      * 会派の無い議会で、賛否の表の見出しが姓だけのとき、氏名の全体がある原典（那須町・0.11.1）。columns の member と blank の氏名を
      * ここで照合する。議決に近い時点の資料にすること
@@ -523,7 +525,7 @@ function bboxWords(path: string): BboxWord[] {
  * symbols と一致すること、かつ各記号の真上の語（中心が ±4pt、または語の幅に記号の中心が入る）を上から順につないだ本文に
  * その列の見出しが含まれること。いずれかの行で満たせば null、満たさなければ理由を返す
  */
-function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: string[], labelsN: string[], rowTol?: number, blanks = 0): string | null {
+function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: string[], labelsN: string[], rowTol?: number, blanks = 0, printed: string[] = []): string | null {
   const words = bboxWords(path);
   const cx = (w: BboxWord) => (w.x0 + w.x1) / 2;
   let reason = `予算の行（「${anchorN}」）が座標の読みで見つかりません`;
@@ -549,13 +551,24 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
       const joined = line.slice(from).map((o) => norm(o.text)).join("");
       if (isAmendTail(anchorN, joined.slice(joined.indexOf(anchorN) + anchorN.length))) continue;
     }
+    // 記号が1語に連なって組まれる表（大町: 13人ぶんの「●●●〇…」が1語・0.11.2）は、語の幅を字数で等分して1字ずつの列に直す。
+    // 直すのは、全部の字が凡例の1字の記号である語だけ（凡例に無い字が混ざる語はそのまま残す。その語の数は、rowTol のときだけ下の検査で数える）
+    for (let k = line.length - 1; k > end; k--) {
+      const o = line[k]!;
+      const cs = [...norm(o.text)];
+      if (cs.length < 2 || keys.includes(norm(o.text)) || !cs.every((c) => keys.includes(c))) continue;
+      const step = (o.x1 - o.x0) / cs.length;
+      line.splice(k, 1, ...cs.map((c, j) => ({ ...o, x0: o.x0 + step * j, x1: o.x0 + step * (j + 1), text: c })));
+    }
     const symWords = line.slice(end + 1).filter((o) => keys.includes(norm(o.text)));
     // 座標だけで行を読むとき（rowTol）は、凡例に無い字を黙って捨てない。凡例から記号を外して議員を落とす書き写しが通った（#672 のレビュー）。
     // 余る字は、記号の無い列（blank。議長の「−」など）の数と同じであること
     if (rowTol != null) {
-      const rest = line.slice(end + 1).filter((o) => !keys.includes(norm(o.text)) && norm(o.text).length > 0);
+      // 議決結果と、賛成・反対の数の欄（阿見: 「可決」「12」「5」・0.11.3）は余る字に数えない。1番目の記号より左にあり、数は書き写しから数えた数と同じものだけ
+      const firstSym = Math.min(...line.slice(end + 1).filter((o) => keys.includes(norm(o.text))).map((o) => o.x0));
+      const rest = line.slice(end + 1).filter((o) => !keys.includes(norm(o.text)) && norm(o.text).length > 0 && !(o.x1 <= firstSym && printed.includes(norm(o.text))));
       if (rest.length !== blanks) {
-        reason = `座標で読んだ予算の行に、凡例に無い字が ${rest.length} 個あります（${rest.map((o) => o.text).join("")}）。blank は ${blanks} 人です`;
+        reason = `座標で読んだ予算の行に、凡例に無い字が ${rest.length} 個あります（${rest.map((o) => o.text).join("")}）。${blanks} 個であること`;
         continue;
       }
     }
@@ -1251,6 +1264,7 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
   const symTokens = vo.symbolSep ? vo.symbols.split(vo.symbolSep).map(norm) : tokenize(norm(vo.symbols));
   if (!symTokens || symTokens.some((x) => !legend.has(x))) missing.push(`symbols「${vo.symbols}」を凡例の語で区切れません`);
   const sym = symTokens ?? [];
+  const count = (st: string) => String(sym.filter((k) => legend.get(k) === st).length);
   if (sym.length !== vo.columns.length) missing.push(`symbols は ${sym.length}個、列見出しは ${vo.columns.length}列`);
   // 1字の列見出しは順の照合が弱い（同じ頭の字の議員の入れ替えが通る）ので理由を要求する
   if (vo.columns.some((c) => norm(c.label).length < 2) && !vo.headerWeakReason) missing.push(`1字の列見出しがあります — headerWeakReason に理由を書く`);
@@ -1382,7 +1396,9 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
         let st = 0;
         while (st < rest.length && st <= gap && !keys.some((k) => rest.startsWith(k, st))) st++;
         if (st > gap || (weakTight && st !== 0)) continue;
-        if (noTight && (st !== 0 || /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}A-Za-z(（]/u.test(v.text[i - 1] ?? ""))) counts = false;
+        // 議案番号と記号の間に「可決 13 対 4」の欄がある表（菊池・0.11.3）。数が書き写しの賛成・反対の数と同じときだけ、間に何も無いのと同じに扱う（番号の直前の字の検査も免除する。菊池は直前に表頭の「反対」が来る）
+        const tallyHead = [`可決${count("賛成")}対${count("反対")}`, `原案可決${count("賛成")}対${count("反対")}`];
+        if (noTight && !tallyHead.includes(rest.slice(0, st)) && (st !== 0 || /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}A-Za-z(（]/u.test(v.text[i - 1] ?? ""))) counts = false;
         if (keyTight && st !== 0) counts = false;
         if (nameCtx || keyTight) {
           let b = i;
@@ -1411,7 +1427,8 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
   if (vo.headerBbox) {
     if (!isPdf(vf) || vo.table || vo.headerUrl) missing.push(`headerBbox は PDF の本文（table・headerUrl なし）にだけ使えます`);
     else {
-      const err = bboxHeaderError(vf.path, anchorN, keys, sym, labelsN, vo.bboxRowTol, vo.blank?.length ?? 0);
+      const printed = ["可決", "原案可決", count("賛成"), count("反対")];
+      const err = bboxHeaderError(vf.path, anchorN, keys, sym, labelsN, vo.bboxRowTol, vo.bboxBlankEmpty ? 0 : (vo.blank?.length ?? 0), printed);
       headerOk = err == null;
       if (vo.bboxRowTol != null) {
         if (vo.anchorEvidence || vo.anchorWeakReason || !anchorN.includes(norm(ctx.bill.billName))) missing.push(`bboxRowTol の anchor は件名（billName）を含むこと`);
@@ -1439,6 +1456,7 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
       }
     }
   }
+  if (vo.bboxBlankEmpty && (vo.bboxRowTol == null || !vo.blank?.length)) missing.push(`bboxBlankEmpty は bboxRowTol と blank のある表にだけ書きます`);
   if (vo.bboxRowTol != null && !vo.headerBbox) missing.push(`bboxRowTol は headerBbox と一緒に書きます`);
   if (!rowOk) missing.push(`${vf.filename}: 予算の行（「${vo.anchor}」の${vo.table ? "表" : "直後"}）の記号の並びが symbols と一致しません`);
   // 1字の見出し（縦組みで姓の頭の字だけ）は、本文全体だと氏名の2字目以降の行の字に当たって入れ替えが通る（倉敷で実測）。

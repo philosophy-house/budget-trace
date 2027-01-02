@@ -2,14 +2,38 @@
   "docType": "council-composition",
   "sourceId": "shioya-chogikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.10.0",
-  "parsedAt": "2026-12-31T02:48:04.607Z",
+  "parserVersion": "0.11.3",
+  "parsedAt": "2027-01-02T05:16:08.370Z",
   "fiscalYear": "R8",
   "body": "塩谷町議会",
   "seats": 12,
   "asOf": "2026-03-17",
   "teisu": 12,
-  "factions": [],
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 12,
+      "isIndependent": true,
+      "members": [
+        "和氣剛",
+        "鈴木達也",
+        "水野雅章",
+        "五十嵐仁",
+        "鈴木惠美",
+        "増渕健一",
+        "増渕裕",
+        "冨田達雄",
+        "手塚功一",
+        "橋本巖",
+        "君島勝美",
+        "直井美紀男"
+      ],
+      "locator": {
+        "file": "gikaidayori126.p4.pdf",
+        "page": 4
+      }
+    }
+  ],
   "noFactions": {
     "status": "not-found",
     "checked": [
@@ -40,6 +64,85 @@
       "page": 2
     }
   },
-  "rosterTitle": "審議結果一覧表 令和8年第2回定例会（3月17日議決分）",
-  "resultTitle": "審議結果一覧表 令和8年第2回定例会（3月17日議決分）"
+  "rosterTitle": "しおや議会だより 第126号（令和8年5月発行）p.4 3月定例会議案及び採決結果一覧",
+  "resultTitle": "審議結果一覧表 令和8年第2回定例会（3月17日議決分）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "しおや議会だより 第126号（令和8年5月発行）p.4 3月定例会議案及び採決結果一覧",
+    "sourceFile": "gikaidayori126.p4.pdf",
+    "columns": [
+      {
+        "label": "和氣剛",
+        "faction": "無会派",
+        "member": "和氣剛",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木達也",
+        "faction": "無会派",
+        "member": "鈴木達也",
+        "stance": "賛成"
+      },
+      {
+        "label": "水野雅章",
+        "faction": "無会派",
+        "member": "水野雅章",
+        "stance": "賛成"
+      },
+      {
+        "label": "五十嵐仁",
+        "faction": "無会派",
+        "member": "五十嵐仁",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木惠美",
+        "faction": "無会派",
+        "member": "鈴木惠美",
+        "stance": "賛成"
+      },
+      {
+        "label": "増渕健一",
+        "faction": "無会派",
+        "member": "増渕健一",
+        "stance": "欠席"
+      },
+      {
+        "label": "増渕裕",
+        "faction": "無会派",
+        "member": "増渕裕",
+        "stance": "賛成"
+      },
+      {
+        "label": "冨田達雄",
+        "faction": "無会派",
+        "member": "冨田達雄",
+        "stance": "賛成"
+      },
+      {
+        "label": "手塚功一",
+        "faction": "無会派",
+        "member": "手塚功一",
+        "stance": "賛成"
+      },
+      {
+        "label": "橋本巖",
+        "faction": "無会派",
+        "member": "橋本巖",
+        "stance": "反対"
+      },
+      {
+        "label": "君島勝美",
+        "faction": "無会派",
+        "member": "君島勝美",
+        "stance": "賛成"
+      },
+      {
+        "label": "直井美紀男",
+        "faction": "無会派",
+        "member": "直井美紀男",
+        "stance": "議長"
+      }
+    ]
+  }
 }

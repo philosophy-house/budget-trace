@@ -5,15 +5,38 @@
       "filename": "21522.pdf",
       "sha256": "1f2a83058d592ba05df6061f86a368897640817583e3a5d9c3f62b1b2cbeaa1a",
       "bytes": 2641947,
-      "fetchedAt": "2026-12-25T08:40:16.117Z",
+      "fetchedAt": "2027-01-02T05:15:25.688Z",
       "fetchedFrom": "https://www.city.gotsu.lg.jp/uploaded/attachment/21522.pdf"
     },
     {
       "filename": "20760.pdf",
       "sha256": "36c0ab8a403987a8e6d14f5c05e1c3535287fa439d1f6d3a9c9f39456b6666da",
       "bytes": 125017,
-      "fetchedAt": "2026-12-25T08:40:16.929Z",
+      "fetchedAt": "2027-01-02T05:15:35.481Z",
       "fetchedFrom": "https://www.city.gotsu.lg.jp/uploaded/attachment/20760.pdf"
+    },
+    {
+      "filename": "20991.p9.pdf",
+      "sha256": "653cf66dfd6b773d263ba202d6c2c80aff4456e3c19ac9e028ef2c88cfc73872",
+      "bytes": 221236,
+      "fetchedAt": "2027-01-02T05:15:41.830Z",
+      "fetchedFrom": "https://www.city.gotsu.lg.jp/uploaded/attachment/20991.pdf",
+      "excerpt": {
+        "pages": [
+          9
+        ],
+        "originalPages": 18,
+        "originalSha256": "60435bf53960890523cf43e3fa3f4a6f60af5cb2098094d1fb7fc1a05b43ceda",
+        "originalBytes": 9256188,
+        "reason": "表紙に、題字を書いた生徒とみられる人の氏名と学校名がある。残した p.9（議決結果の表）は、氏名が議員だけ。紙面の外に残る隣のページの字（討論）も、氏名は議員だけ（2027-01-02 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "1880.html",
+      "sha256": "fe4bfe84e92b05076de2653c6725de7dc60a1b879dd93523503f7f4362740686",
+      "bytes": 29369,
+      "fetchedAt": "2027-01-02T05:15:42.805Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260304/20260304004510id_/https://www.city.gotsu.lg.jp/site/gikai/1880.html"
     }
   ]
 }

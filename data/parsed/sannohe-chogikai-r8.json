@@ -1,0 +1,46 @@
+{
+  "docType": "council-composition",
+  "sourceId": "sannohe-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.11.2",
+  "parsedAt": "2027-01-02T05:05:30.587Z",
+  "fiscalYear": "R8",
+  "body": "三戸町議会",
+  "seats": 14,
+  "asOf": "2026-03-17",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "三戸町議会 議員一覧（2026年11月26日更新）",
+        "url": "https://www.town.sannohe.aomori.jp/choseijoho/gikai/aramashi/752.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "さんのへ議会だより 第208号（令和8年3月議会号）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "三戸町議会基本条例（令和5年1月1日施行）",
+        "url": "https://www.town.sannohe.aomori.jp/material/files/group/13/sannohemachigikaikihonjyourei.pdf"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第22号",
+    "billName": "令和８年度三戸町一般会計予算",
+    "sessionLabel": "第529回",
+    "decidedDate": "2026-03-17",
+    "decidedDateLabel": "令和8年3月17日",
+    "result": "原案可決",
+    "locator": {
+      "file": "SannoheGikai_v208_PDF.p4.pdf",
+      "page": 4
+    }
+  },
+  "rosterTitle": "さんのへ議会だより 第208号 p.4 第529回 三戸町議会 議決結果一覧",
+  "resultTitle": "さんのへ議会だより 第208号 p.4 第529回 三戸町議会 議決結果一覧"
+}

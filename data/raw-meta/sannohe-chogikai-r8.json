@@ -1,0 +1,42 @@
+{
+  "sourceId": "sannohe-chogikai-r8",
+  "files": [
+    {
+      "filename": "SannoheGikai_v208_PDF.p4.pdf",
+      "sha256": "dc4d0c82305765fc227875792532e346749019d1e61b964a2ebc9e3dee4c2331",
+      "bytes": 133753,
+      "fetchedAt": "2027-01-02T05:03:43.143Z",
+      "fetchedFrom": "https://www.town.sannohe.aomori.jp/material/files/group/13/SannoheGikai_v208_PDF.pdf",
+      "excerpt": {
+        "pages": [
+          4
+        ],
+        "originalPages": 16,
+        "originalSha256": "86cceb7c50cfa05fae3eab3142dfab326f9eaaa2ddce4bff6895d605ef712a56",
+        "originalBytes": 4392861,
+        "reason": "表紙などに子どもの写真がある。残した p.4（議決結果一覧）に、氏名と写真は無い（2027-01-02 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "sannohemachigikaikihonjyourei.pdf",
+      "sha256": "938e1cec47af4966b2b8c194da55cfa608def5a13469159e73a8b01ce1293c81",
+      "bytes": 225054,
+      "fetchedAt": "2027-01-02T05:03:43.517Z",
+      "fetchedFrom": "https://www.town.sannohe.aomori.jp/material/files/group/13/sannohemachigikaikihonjyourei.pdf"
+    },
+    {
+      "filename": "752.html",
+      "sha256": "b67f06edeee43441e34596b576f0daff2e3770d2239ec5b2ac8050b7dd7d8797",
+      "bytes": 37000,
+      "fetchedAt": "2027-01-02T05:03:43.947Z",
+      "fetchedFrom": "https://www.town.sannohe.aomori.jp/choseijoho/gikai/aramashi/752.html"
+    },
+    {
+      "filename": "737.html",
+      "sha256": "a090029c7f81ca89eee42aebf1c747ef3a8b1839806513d98fea623bd466df5a",
+      "bytes": 35157,
+      "fetchedAt": "2027-01-02T05:03:44.363Z",
+      "fetchedFrom": "https://www.town.sannohe.aomori.jp/choseijoho/gikai/aramashi/737.html"
+    }
+  ]
+}
