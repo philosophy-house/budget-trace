@@ -550,7 +550,7 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
       if (isAmendTail(anchorN, joined.slice(joined.indexOf(anchorN) + anchorN.length))) continue;
     }
     // 記号が1語に連なって組まれる表（大町: 13人ぶんの「●●●〇…」が1語・0.11.2）は、語の幅を字数で等分して1字ずつの列に直す。
-    // 直すのは、全部の字が凡例の1字の記号である語だけ（凡例に無い字が混ざる語はそのまま残し、下の検査に掛ける）
+    // 直すのは、全部の字が凡例の1字の記号である語だけ（凡例に無い字が混ざる語はそのまま残す。その語の数は、rowTol のときだけ下の検査で数える）
     for (let k = line.length - 1; k > end; k--) {
       const o = line[k]!;
       const cs = [...norm(o.text)];

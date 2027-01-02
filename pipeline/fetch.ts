@@ -60,7 +60,8 @@ function uniqueFilename(id: string, url: string, rename: (name: string) => strin
     }
   }
   // パスが同じで引数だけ違う CGI（菰野町の会議録 `GetText3.exe?…/R080325A/6422/…` と `…/46050/…`）は、食い違う最初の引数を前置する
-  const args = (u: string) => new URL(u).search.slice(1).split(/[/&=]/).map(decodeURIComponent);
+  // 復号はしない（Shift_JIS の引数で落ちる）。候補にするのは英数字の引数だけなので、% を含むものは自然に外れる
+  const args = (u: string) => new URL(u).search.slice(1).split(/[/&=]/);
   const theirArgs = args(clash.fetchedFrom);
   const arg = args(url).find((a, i) => a !== theirArgs[i] && /^[\w.-]{1,40}$/.test(a));
   if (arg && !meta!.files.some((f) => f.filename === `${arg}__${base}` && f.fetchedFrom !== url)) {
