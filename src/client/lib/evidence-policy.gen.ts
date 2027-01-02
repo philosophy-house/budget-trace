@@ -71635,6 +71635,144 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、那須町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "file"
   },
+  "/sources/kitaakita-shigikai-r8/№90.p3.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000020223_00/%E2%84%9690.pdf",
+    "license": "北秋田市のホームページに掲載されている文章や画像等は、北秋田市に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。 利用許諾については、お問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kitaakita-shigikai-r8/R8_T03_Kekka.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000019965_00/R8_T03_Kekka.pdf",
+    "license": "北秋田市のホームページに掲載されている文章や画像等は、北秋田市に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。 利用許諾については、お問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kitaakita-shigikai-r8/p11346": {
+    "mode": "archive",
+    "href": "https://warp.ndl.go.jp/20260206/20260204222601id_/https://www.city.kitaakita.akita.jp/archive/p11346",
+    "license": "北秋田市のホームページに掲載されている文章や画像等は、北秋田市に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。 利用許諾については、お問い合わせください。",
+    "target": "file"
+  },
+  "/sources/kitaakita-shigikai-r8/contents-17": {
+    "mode": "origin",
+    "href": "https://www.city.kitaakita.akita.jp/archive/contents-17",
+    "license": "北秋田市のホームページに掲載されている文章や画像等は、北秋田市に著作権があります。「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、掲載内容について無断で複製、転用などをすることはできません。 利用許諾については、お問い合わせください。",
+    "target": "file"
+  },
+  "/sources/omachi-shigikai-r8/gikaidayori202_ae78ba1145.p8.pdf": {
+    "mode": "origin",
+    "href": "https://omachi-cms-media.s3.isk01.sakurastorage.jp/uploads/gikaidayori202_ae78ba1145.pdf",
+    "license": "大町市公式ホームページに掲載されている文章、写真、イラスト、画像、動画などの著作権は、大町市または原著作者に帰属します。これらの情報は、著作権法上認められる場合を除き、無断で転載、複製、改変、配布、販売等を行うことはできません。本サイトの内容を引用する場合は、著作権法に定められた範囲内で行うとともに、出典を明記してください。",
+    "target": "file"
+  },
+  "/sources/omachi-shigikai-r8/R8_3shingi_10a8af6bb3.pdf": {
+    "mode": "origin",
+    "href": "https://omachi-cms-media.s3.isk01.sakurastorage.jp/uploads/R8_3shingi_10a8af6bb3.pdf",
+    "license": "大町市公式ホームページに掲載されている文章、写真、イラスト、画像、動画などの著作権は、大町市または原著作者に帰属します。これらの情報は、著作権法上認められる場合を除き、無断で転載、複製、改変、配布、販売等を行うことはできません。本サイトの内容を引用する場合は、著作権法に定められた範囲内で行うとともに、出典を明記してください。",
+    "target": "file"
+  },
+  "/sources/omachi-shigikai-r8/ttbjga8p9pq890df631x7f5t": {
+    "mode": "origin",
+    "href": "https://www.city.omachi.nagano.jp/shigikai/shokai/shokai/ttbjga8p9pq890df631x7f5t",
+    "license": "大町市公式ホームページに掲載されている文章、写真、イラスト、画像、動画などの著作権は、大町市または原著作者に帰属します。これらの情報は、著作権法上認められる場合を除き、無断で転載、複製、改変、配布、販売等を行うことはできません。本サイトの内容を引用する場合は、著作権法に定められた範囲内で行うとともに、出典を明記してください。",
+    "target": "file"
+  },
+  "/sources/omachi-shigikai-r8/_a0743ffaae.pdf": {
+    "mode": "origin",
+    "href": "https://omachi-cms-media.s3.isk01.sakurastorage.jp/uploads/_a0743ffaae.pdf",
+    "license": "大町市公式ホームページに掲載されている文章、写真、イラスト、画像、動画などの著作権は、大町市または原著作者に帰属します。これらの情報は、著作権法上認められる場合を除き、無断で転載、複製、改変、配布、販売等を行うことはできません。本サイトの内容を引用する場合は、著作権法に定められた範囲内で行うとともに、出典を明記してください。",
+    "target": "file"
+  },
+  "/sources/higashiyamato-shigikai-r8/1005388.html": {
+    "mode": "origin",
+    "href": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1005385/1005388.html",
+    "license": "本ホームページに掲載されているデジタルコンテンツの著作権は東大和市に帰属します。また、一部のデジタルコンテンツについては、その作者・撮影者が所有しているものを、東大和市が許可を得て使用しています。したがって、本ホームページに掲載されている文書や画像等の各ファイル及び内容の無断使用及び転載はご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/higashiyamato-shigikai-r8/1011965.html": {
+    "mode": "origin",
+    "href": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1011960/1011965.html",
+    "license": "本ホームページに掲載されているデジタルコンテンツの著作権は東大和市に帰属します。また、一部のデジタルコンテンツについては、その作者・撮影者が所有しているものを、東大和市が許可を得て使用しています。したがって、本ホームページに掲載されている文書や画像等の各ファイル及び内容の無断使用及び転載はご遠慮ください。",
+    "target": "page"
+  },
+  "/sources/higashiyamato-shigikai-r8/296_r8.5.1.p12.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.higashiyamato.lg.jp/_res/projects/default_project/_page_/001/005/804/296_r8.5.1.pdf",
+    "license": "本ホームページに掲載されているデジタルコンテンツの著作権は東大和市に帰属します。また、一部のデジタルコンテンツについては、その作者・撮影者が所有しているものを、東大和市が許可を得て使用しています。したがって、本ホームページに掲載されている文書や画像等の各ファイル及び内容の無断使用及び転載はご遠慮ください。",
+    "target": "file"
+  },
+  "/sources/komono-chogikai-r8/gikaitayori192.p13.pdf": {
+    "mode": "origin",
+    "href": "https://gikai-town-komono.com/wp-content/uploads/2026/07/gikaitayori192.pdf",
+    "license": "Copyright © 2018 Komono town council All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/komono-chogikai-r8/令和8年3月定例会　議決事件一覧": {
+    "mode": "origin",
+    "href": "https://gikai-town-komono.com/votelist/%e4%bb%a4%e5%92%8c8%e5%b9%b43%e6%9c%88%e5%ae%9a%e4%be%8b%e4%bc%9a%e3%80%80%e8%ad%b0%e6%b1%ba%e4%ba%8b%e4%bb%b6%e4%b8%80%e8%a6%a7/",
+    "license": "Copyright © 2018 Komono town council All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/komono-chogikai-r8/GetText3.exe": {
+    "mode": "origin",
+    "href": "http://www.kensakusystem.jp/komono/cgi-bin3/GetText3.exe?eevpi9uh0ta3nxyo4d/R080325A/6422/10/1//0/0",
+    "license": "Copyright © 2018 Komono town council All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/komono-chogikai-r8/46050__GetText3.exe": {
+    "mode": "origin",
+    "href": "http://www.kensakusystem.jp/komono/cgi-bin3/GetText3.exe?eevpi9uh0ta3nxyo4d/R080325A/46050/10/1//0/0",
+    "license": "Copyright © 2018 Komono town council All Rights Reserved.",
+    "target": "file"
+  },
+  "/sources/iinan-chogikai-r8/8416.p1,17.pdf": {
+    "mode": "origin",
+    "href": "https://www.iinan.jp/uploaded/attachment/8416.pdf",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "file"
+  },
+  "/sources/iinan-chogikai-r8/3934.html": {
+    "mode": "origin",
+    "href": "https://www.iinan.jp/site/gikai/3934.html",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/iinan-chogikai-r8/r120RG00000990.html": {
+    "mode": "origin",
+    "href": "https://www.iinan.jp/reiki/reiki_int/reiki_honbun/r120RG00000990.html",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/iinan-chogikai-r8/r120RG00000023.html": {
+    "mode": "origin",
+    "href": "https://www.iinan.jp/reiki/reiki_int/reiki_honbun/r120RG00000023.html",
+    "license": "本サイトに掲載している情報（文章、写真、イラスト、動画など）は、著作権の対象となっています。「私的使用のための複製」や「引用」など、著作権法で認められた場合を除き、無断で複製・転用することはできません。",
+    "target": "page"
+  },
+  "/sources/sannohe-chogikai-r8/SannoheGikai_v208_PDF.p4.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sannohe.aomori.jp/material/files/group/13/SannoheGikai_v208_PDF.pdf",
+    "license": "※本サイトに掲載している馬場のぼるのイラスト、写真等の無断転載を禁じます。 © 2018 Sannohe Town",
+    "target": "file"
+  },
+  "/sources/sannohe-chogikai-r8/sannohemachigikaikihonjyourei.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.sannohe.aomori.jp/material/files/group/13/sannohemachigikaikihonjyourei.pdf",
+    "license": "※本サイトに掲載している馬場のぼるのイラスト、写真等の無断転載を禁じます。 © 2018 Sannohe Town",
+    "target": "file"
+  },
+  "/sources/sannohe-chogikai-r8/752.html": {
+    "mode": "origin",
+    "href": "https://www.town.sannohe.aomori.jp/choseijoho/gikai/aramashi/752.html",
+    "license": "※本サイトに掲載している馬場のぼるのイラスト、写真等の無断転載を禁じます。 © 2018 Sannohe Town",
+    "target": "page"
+  },
+  "/sources/sannohe-chogikai-r8/737.html": {
+    "mode": "origin",
+    "href": "https://www.town.sannohe.aomori.jp/choseijoho/gikai/aramashi/737.html",
+    "license": "※本サイトに掲載している馬場のぼるのイラスト、写真等の無断転載を禁じます。 © 2018 Sannohe Town",
+    "target": "page"
+  },
   "/sources/tohnosho-chogikai-r8/meibo0712.pdf": {
     "mode": "archive",
     "href": "https://warp.ndl.go.jp/20260508/20260508091930id_/https://www.town.tohnosho.chiba.jp/material/files/group/9/meibo0712.pdf",

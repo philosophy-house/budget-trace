@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "iinan-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.11.2",
+  "parsedAt": "2027-01-02T05:05:14.012Z",
+  "fiscalYear": "R8",
+  "body": "飯南町議会",
+  "seats": 10,
+  "asOf": "2026-03-18",
+  "teisu": 10,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "飯南町議会議員名簿（2026年6月12日更新）",
+        "url": "https://www.iinan.jp/site/gikai/3934.html"
+      },
+      {
+        "kind": "議会だより",
+        "title": "議会報「飯南」第85号（令和8年4月20日）"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "飯南町議会基本条例",
+        "url": "https://www.iinan.jp/reiki/reiki_int/reiki_honbun/r120RG00000990.html"
+      },
+      {
+        "kind": "会議録",
+        "title": "令和8年第2回定例会 会議録（第4日・3月18日）"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案第33号",
+    "billName": "令和８年度飯南町一般会計予算",
+    "sessionLabel": "第２回 飯南町議会定例会",
+    "decidedDate": "2026-03-18",
+    "decidedDateLabel": "令和8年3月18日",
+    "result": "可決",
+    "locator": {
+      "file": "8416.p1,17.pdf",
+      "page": 17
+    }
+  },
+  "rosterTitle": "令和8年第2回飯南町議会定例会 会議録（第4日）",
+  "resultTitle": "令和8年第2回飯南町議会定例会 会議録（第4日）"
+}

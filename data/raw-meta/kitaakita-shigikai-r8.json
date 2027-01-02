@@ -1,0 +1,42 @@
+{
+  "sourceId": "kitaakita-shigikai-r8",
+  "files": [
+    {
+      "filename": "№90.p3.pdf",
+      "sha256": "c4a410c8651746a87822924985c08312e5f473c4bbe1c79ae9adf8dd1801d24b",
+      "bytes": 607857,
+      "fetchedAt": "2027-01-02T05:03:32.836Z",
+      "fetchedFrom": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000020223_00/%E2%84%9690.pdf",
+      "excerpt": {
+        "pages": [
+          3
+        ],
+        "originalPages": 12,
+        "originalSha256": "9fac0096d4e225dcaedd713c5757421238d04891a12447ea2700b6320e1fa47a",
+        "originalBytes": 1544064,
+        "reason": "ほかのページに、陳情者などの市民の氏名がある。残した p.3（賛否の表と討論）は、氏名が議員だけで、写真は無い（2027-01-02 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "R8_T03_Kekka.pdf",
+      "sha256": "969638a448f453f849ca3f72e51549c09b97e5cf65dd53fcd434e5815339c8a9",
+      "bytes": 102936,
+      "fetchedAt": "2027-01-02T05:05:28.431Z",
+      "fetchedFrom": "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000019965_00/R8_T03_Kekka.pdf"
+    },
+    {
+      "filename": "p11346",
+      "sha256": "1b22107b07d35dbb96bae575e7a535b30fa39e532d102819ef89b0a5e6737288",
+      "bytes": 303994,
+      "fetchedAt": "2027-01-02T05:05:29.156Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260206/20260204222601id_/https://www.city.kitaakita.akita.jp/archive/p11346"
+    },
+    {
+      "filename": "contents-17",
+      "sha256": "862e444689cd7a57066546b4d10d053d59adc80a79a85037e3aaea4ec310f297",
+      "bytes": 302052,
+      "fetchedAt": "2027-01-02T05:05:29.613Z",
+      "fetchedFrom": "https://www.city.kitaakita.akita.jp/archive/contents-17"
+    }
+  ]
+}

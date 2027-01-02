@@ -1,0 +1,35 @@
+{
+  "sourceId": "higashiyamato-shigikai-r8",
+  "files": [
+    {
+      "filename": "1005388.html",
+      "sha256": "3fe41c60363cdf8c663914c7b40445601423b9e0b89de1ccebd5adac87eb52f3",
+      "bytes": 36540,
+      "fetchedAt": "2027-01-02T05:04:22.802Z",
+      "fetchedFrom": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1005385/1005388.html"
+    },
+    {
+      "filename": "1011965.html",
+      "sha256": "79afb78b8b08536e580882260e27fe8c5a418edb4ef184dc993a45aa914a8e4e",
+      "bytes": 50858,
+      "fetchedAt": "2027-01-02T05:04:23.405Z",
+      "fetchedFrom": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1011960/1011965.html"
+    },
+    {
+      "filename": "296_r8.5.1.p12.pdf",
+      "sha256": "9a929b920342a0ebf2443048f2e68bc63d17f6a71d7c46ff4870a9aeb643c36f",
+      "bytes": 784358,
+      "fetchedAt": "2027-01-02T05:04:24.895Z",
+      "fetchedFrom": "https://www.city.higashiyamato.lg.jp/_res/projects/default_project/_page_/001/005/804/296_r8.5.1.pdf",
+      "excerpt": {
+        "pages": [
+          12
+        ],
+        "originalPages": 12,
+        "originalSha256": "a97aa67ed22425750130f109eec092941952deceabccba180881e33e6d9c05dc",
+        "originalBytes": 3823299,
+        "reason": "表紙に写真の撮影者の氏名と地区名がある。残した p.12（議案等の結果）は、氏名が議員の姓だけで、写真は無い。電話は市の窓口の番号（2027-01-02 に画像と文字で確認）"
+      }
+    }
+  ]
+}

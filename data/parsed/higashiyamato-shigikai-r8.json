@@ -1,0 +1,124 @@
+{
+  "docType": "council-composition",
+  "sourceId": "higashiyamato-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.11.2",
+  "parsedAt": "2027-01-02T05:05:13.231Z",
+  "fiscalYear": "R8",
+  "body": "東大和市議会",
+  "seats": 21,
+  "asOf": "2025-05-30",
+  "factions": [
+    {
+      "name": "公明党",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "佐竹康彦",
+        "荒幡伸一",
+        "東口正美",
+        "中間建二",
+        "木戸岡秀彦"
+      ],
+      "locator": {
+        "file": "1005388.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "自由民主党新政会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "森田博之",
+        "木下富雄",
+        "中村庄一郎"
+      ],
+      "locator": {
+        "file": "1005388.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "やまとみどり",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "床鍋義博",
+        "中野志乃夫",
+        "金井康哲"
+      ],
+      "locator": {
+        "file": "1005388.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "立憲国民クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "大后治雄",
+        "二宮由子",
+        "石田昭太朗"
+      ],
+      "locator": {
+        "file": "1005388.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "自由民主党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "蜂須賀千雅",
+        "押本修"
+      ],
+      "locator": {
+        "file": "1005388.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "共につくる東大和",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "尾崎利一",
+        "上林真佐恵"
+      ],
+      "locator": {
+        "file": "1005388.html",
+        "row": 6
+      }
+    },
+    {
+      "name": "無所属",
+      "seats": 3,
+      "isIndependent": true,
+      "members": [
+        "髙峰章",
+        "関綾子",
+        "大川元"
+      ],
+      "locator": {
+        "file": "1005388.html",
+        "row": 7
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第1号議案",
+    "billName": "令和8年度東大和市一般会計予算",
+    "sessionLabel": "令和8年第1回",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "1011965.html"
+    }
+  },
+  "rosterTitle": "東大和市議会 所属会派名簿（令和7年5月30日現在）",
+  "resultTitle": "令和8年第1回定例会 議案等審議結果"
+}

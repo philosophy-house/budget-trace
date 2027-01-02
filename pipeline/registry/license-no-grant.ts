@@ -44,6 +44,7 @@ export const NO_GRANT_LICENSES: NoGrantLicense[] = [
   { who: "野田市", license: "Copyright © City Noda, All Rights Reserved." },
   { who: "富山市", license: "本サイトに掲載している著作物（文章・画像・映像・音声・イラストなど）及び、プログラムにかかわる著作権は、富山市または原著作者に帰属します。" },
   { who: "北杜市", license: "Copyright(C) Hokuto City All Rights Reserved." },
+  { who: "菰野町議会", license: "Copyright © 2018 Komono town council All Rights Reserved." },
   { who: "笛吹市", license: "このウェブサイトに掲載または表示されている写真・図面、動画等の表現物などの全部または一部を（「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き）引用又は転載しようとする者は、引用転載許可申請書（ワード：24KB）を市長へ提出していただきます。" },
   { who: "豊橋市", license: "豊橋市ホームページ(http://www.city.toyohashi.lg.jp/　以下本サイト)で提供する内容の著作権は、豊橋市が所有しております。本サイトの内容を転載・掲載する場合は、どのような形式・媒体を利用する場合でも本市ホームページ管理者（広報広聴課）宛てに届け出をお願いします。" },
   { who: "豊橋市", license: "豊橋市ホームページ( http://www.city.toyohashi.lg.jp/ 以下本サイト)で提供する内容の著作権は、豊橋市が所有しております。各ページの編集著作権中、ＣＧＩプログラム等の譲渡不可能な権利は、豊橋市からの委託により作成した業者が有しております。本サイトの内容を転載・掲載する場合は、どのような形式・媒体を利用する場合でも本市ホームページ管理者（ 広報広聴課 ）宛てに届け出をお願いします。" },

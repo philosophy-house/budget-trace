@@ -24,7 +24,7 @@ import { z } from "zod";
 import { readRawMeta } from "../lib/store";
 import type { CouncilCompositionDoc, CouncilFactionFact, SourceEntry } from "../types";
 
-export const PARSER_VERSION = "0.11.1";
+export const PARSER_VERSION = "0.11.2";
 
 /** 名前の字が原典に無くても書ける、会派に属さない議員の呼び名（`nameAbsentReason`） */
 const INDEPENDENT_NAMES = ["無所属", "無所属議員", "無会派", "会派に属さない議員", "会派に所属しない議員", "会派に所属していない議員", "会派を構成しない議員"];
@@ -548,6 +548,15 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
     {
       const joined = line.slice(from).map((o) => norm(o.text)).join("");
       if (isAmendTail(anchorN, joined.slice(joined.indexOf(anchorN) + anchorN.length))) continue;
+    }
+    // 記号が1語に連なって組まれる表（大町: 13人ぶんの「●●●〇…」が1語・0.11.2）は、語の幅を字数で等分して1字ずつの列に直す。
+    // 直すのは、全部の字が凡例の1字の記号である語だけ（凡例に無い字が混ざる語はそのまま残し、下の検査に掛ける）
+    for (let k = line.length - 1; k > end; k--) {
+      const o = line[k]!;
+      const cs = [...norm(o.text)];
+      if (cs.length < 2 || keys.includes(norm(o.text)) || !cs.every((c) => keys.includes(c))) continue;
+      const step = (o.x1 - o.x0) / cs.length;
+      line.splice(k, 1, ...cs.map((c, j) => ({ ...o, x0: o.x0 + step * j, x1: o.x0 + step * (j + 1), text: c })));
     }
     const symWords = line.slice(end + 1).filter((o) => keys.includes(norm(o.text)));
     // 座標だけで行を読むとき（rowTol）は、凡例に無い字を黙って捨てない。凡例から記号を外して議員を落とす書き写しが通った（#672 のレビュー）。

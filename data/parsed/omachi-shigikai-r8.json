@@ -1,0 +1,224 @@
+{
+  "docType": "council-composition",
+  "sourceId": "omachi-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.11.2",
+  "parsedAt": "2027-01-02T05:05:12.908Z",
+  "fiscalYear": "R8",
+  "body": "大町市議会",
+  "seats": 16,
+  "asOf": "2026-03-19",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "日本共産党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "宮田一男",
+        "栗林陽一"
+      ],
+      "locator": {
+        "file": "gikaidayori202_ae78ba1145.p8.pdf",
+        "page": 8
+      }
+    },
+    {
+      "name": "無所属クラブ",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "大和幸久",
+        "髙橋正",
+        "植松悠一郎"
+      ],
+      "locator": {
+        "file": "gikaidayori202_ae78ba1145.p8.pdf",
+        "page": 8
+      }
+    },
+    {
+      "name": "市民クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "中牧盛登",
+        "小澤悟"
+      ],
+      "locator": {
+        "file": "gikaidayori202_ae78ba1145.p8.pdf",
+        "page": 8
+      }
+    },
+    {
+      "name": "政友クラブ",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "山本みゆき",
+        "大竹真千子",
+        "中村直人",
+        "西澤和保",
+        "二條孝夫"
+      ],
+      "locator": {
+        "file": "gikaidayori202_ae78ba1145.p8.pdf",
+        "page": 8
+      }
+    },
+    {
+      "name": "峻嶺会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "一本木秀章",
+        "傳刀健"
+      ],
+      "locator": {
+        "file": "gikaidayori202_ae78ba1145.p8.pdf",
+        "page": 8
+      }
+    },
+    {
+      "name": "公明",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "太田昭司"
+      ],
+      "locator": {
+        "file": "gikaidayori202_ae78ba1145.p8.pdf",
+        "page": 8
+      }
+    },
+    {
+      "name": "無会派（堀堅一）",
+      "seats": 1,
+      "isIndependent": true,
+      "members": [
+        "堀堅一"
+      ],
+      "locator": {
+        "file": "gikaidayori202_ae78ba1145.p8.pdf",
+        "page": 8
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第３６号",
+    "billName": "令和８年度大町市一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-19",
+    "decidedDateLabel": "令和8年3月19日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R8_3shingi_10a8af6bb3.pdf",
+      "page": 3
+    }
+  },
+  "rosterTitle": "市議会だより おおまち 202号（2026年5月）p.15 賛否が分かれた案件（会派・議員名）",
+  "resultTitle": "令和８年３月定例会 付議案件及び審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "市議会だより おおまち 202号（2026年5月）p.15 賛否が分かれた案件",
+    "sourceFile": "gikaidayori202_ae78ba1145.p8.pdf",
+    "columns": [
+      {
+        "label": "宮田一男",
+        "faction": "日本共産党",
+        "member": "宮田一男",
+        "stance": "反対"
+      },
+      {
+        "label": "栗林陽一",
+        "faction": "日本共産党",
+        "member": "栗林陽一",
+        "stance": "反対"
+      },
+      {
+        "label": "大和幸久",
+        "faction": "無所属クラブ",
+        "member": "大和幸久",
+        "stance": "反対"
+      },
+      {
+        "label": "髙橋正",
+        "faction": "無所属クラブ",
+        "member": "髙橋正",
+        "stance": "賛成"
+      },
+      {
+        "label": "植松悠一郎",
+        "faction": "無所属クラブ",
+        "member": "植松悠一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "中牧盛登",
+        "faction": "市民クラブ",
+        "member": "中牧盛登",
+        "stance": "賛成"
+      },
+      {
+        "label": "小澤悟",
+        "faction": "市民クラブ",
+        "member": "小澤悟",
+        "stance": "賛成"
+      },
+      {
+        "label": "山本みゆき",
+        "faction": "政友クラブ",
+        "member": "山本みゆき",
+        "stance": "賛成"
+      },
+      {
+        "label": "大竹真千子",
+        "faction": "政友クラブ",
+        "member": "大竹真千子",
+        "stance": "賛成"
+      },
+      {
+        "label": "中村直人",
+        "faction": "政友クラブ",
+        "member": "中村直人",
+        "stance": "賛成"
+      },
+      {
+        "label": "西澤和保",
+        "faction": "政友クラブ",
+        "member": "西澤和保",
+        "stance": "賛成"
+      },
+      {
+        "label": "二條孝夫",
+        "faction": "政友クラブ",
+        "member": "二條孝夫",
+        "stance": "賛成"
+      },
+      {
+        "label": "一本木秀章",
+        "faction": "峻嶺会",
+        "member": "一本木秀章",
+        "stance": "賛成"
+      },
+      {
+        "label": "太田昭司",
+        "faction": "公明",
+        "member": "太田昭司",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀堅一",
+        "faction": "無会派（堀堅一）",
+        "member": "堀堅一",
+        "stance": "賛成"
+      },
+      {
+        "label": "傳刀健",
+        "faction": "峻嶺会",
+        "member": "傳刀健",
+        "stance": "議長"
+      }
+    ]
+  }
+}

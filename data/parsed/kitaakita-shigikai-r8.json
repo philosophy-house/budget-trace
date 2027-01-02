@@ -1,0 +1,216 @@
+{
+  "docType": "council-composition",
+  "sourceId": "kitaakita-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.11.2",
+  "parsedAt": "2027-01-02T05:05:30.241Z",
+  "fiscalYear": "R8",
+  "body": "北秋田市議会",
+  "seats": 18,
+  "asOf": "2026-02-26",
+  "teisu": 18,
+  "factions": [
+    {
+      "name": "清明会",
+      "seats": 7,
+      "isIndependent": false,
+      "members": [
+        "小笠原寿",
+        "永井昌孝",
+        "佐々木正史",
+        "松橋久敏",
+        "中嶋洋子",
+        "長崎克彦",
+        "堀部壽"
+      ],
+      "locator": {
+        "file": "№90.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "新創会",
+      "seats": 5,
+      "isIndependent": false,
+      "members": [
+        "佐藤文信",
+        "松橋史尚",
+        "杉渕一弘",
+        "五代儀義富",
+        "佐藤重光"
+      ],
+      "locator": {
+        "file": "№90.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "日本共産党議員団",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "板垣淳",
+        "三浦倫美",
+        "久留嶋範子"
+      ],
+      "locator": {
+        "file": "№90.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "福田牧子"
+      ],
+      "locator": {
+        "file": "№90.p3.pdf",
+        "page": 3
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "木村謙一",
+        "福岡由巳"
+      ],
+      "locator": {
+        "file": "№90.p3.pdf",
+        "page": 3
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第26号",
+    "billName": "令和８年度北秋田市一般会計予算",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-02-26",
+    "decidedDateLabel": "令和8年2月26日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R8_T03_Kekka.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "北秋田市議会だより ぎかいの杜 No.90 p.3 賛否が分かれた議案等の表決状況（所属会派・議員氏名）",
+  "resultTitle": "令和８年３月定例会 審議結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "北秋田市議会だより ぎかいの杜 No.90 p.3 賛否が分かれた議案等の表決状況",
+    "sourceFile": "№90.p3.pdf",
+    "columns": [
+      {
+        "label": "小笠原寿",
+        "faction": "清明会",
+        "member": "小笠原寿",
+        "stance": "賛成"
+      },
+      {
+        "label": "永井昌孝",
+        "faction": "清明会",
+        "member": "永井昌孝",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐々木正史",
+        "faction": "清明会",
+        "member": "佐々木正史",
+        "stance": "賛成"
+      },
+      {
+        "label": "松橋久敏",
+        "faction": "清明会",
+        "member": "松橋久敏",
+        "stance": "賛成"
+      },
+      {
+        "label": "中嶋洋子",
+        "faction": "清明会",
+        "member": "中嶋洋子",
+        "stance": "賛成"
+      },
+      {
+        "label": "長崎克彦",
+        "faction": "清明会",
+        "member": "長崎克彦",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤文信",
+        "faction": "新創会",
+        "member": "佐藤文信",
+        "stance": "賛成"
+      },
+      {
+        "label": "松橋史尚",
+        "faction": "新創会",
+        "member": "松橋史尚",
+        "stance": "賛成"
+      },
+      {
+        "label": "杉渕一弘",
+        "faction": "新創会",
+        "member": "杉渕一弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "五代儀義富",
+        "faction": "新創会",
+        "member": "五代儀義富",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤重光",
+        "faction": "新創会",
+        "member": "佐藤重光",
+        "stance": "賛成"
+      },
+      {
+        "label": "板垣淳",
+        "faction": "日本共産党議員団",
+        "member": "板垣淳",
+        "stance": "反対"
+      },
+      {
+        "label": "三浦倫美",
+        "faction": "日本共産党議員団",
+        "member": "三浦倫美",
+        "stance": "反対"
+      },
+      {
+        "label": "久留嶋範子",
+        "faction": "日本共産党議員団",
+        "member": "久留嶋範子",
+        "stance": "反対"
+      },
+      {
+        "label": "福田牧子",
+        "faction": "公明党",
+        "member": "福田牧子",
+        "stance": "賛成"
+      },
+      {
+        "label": "木村謙一",
+        "faction": "無会派",
+        "member": "木村謙一",
+        "stance": "賛成"
+      },
+      {
+        "label": "福岡由巳",
+        "faction": "無会派",
+        "member": "福岡由巳",
+        "stance": "反対"
+      },
+      {
+        "label": "堀部壽",
+        "faction": "清明会",
+        "member": "堀部壽",
+        "stance": "議長"
+      }
+    ]
+  }
+}
