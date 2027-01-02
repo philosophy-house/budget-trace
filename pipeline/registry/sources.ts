@@ -94225,7 +94225,7 @@ export const SOURCES: SourceEntry[] = [
       "https://www.town.nasu.lg.jp/manage/contents/upload/69c4db301be20.pdf",
     ],
     excerpts: [
-      {"url": "https://www.town.nasu.lg.jp/manage/contents/upload/69eecdb5e3611.pdf", "pages": [3], "originalSha256": "875a8ca74b6d352ec24c90eaeda44664889c88993fbdf90cdf387bc10c43690e", "reason": "ほかのページに町民の氏名と顔写真がある。残した p.3 にも陳情者1人の氏名があるが、ユーザーの判断で残した。住所・電話・写真は無い（2027-01-02 に画像と文字で確認）"},
+      {"url": "https://www.town.nasu.lg.jp/manage/contents/upload/69eecdb5e3611.pdf", "pages": [3], "originalSha256": "875a8ca74b6d352ec24c90eaeda44664889c88993fbdf90cdf387bc10c43690e", "reason": "ほかのページに町民の氏名と顔写真がある。残した p.3 にも陳情者1人の氏名と団体名があるが、ユーザーの判断で残した。住所・電話・写真は無い（2027-01-02 に画像と文字で確認）"},
     ],
     landingPage: "https://www.town.nasu.lg.jp/0044/genre1-1-001.html",
     kind: "pdf",

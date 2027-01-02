@@ -2,27 +2,6 @@
   "sourceId": "nasu-town-chogikai-r8",
   "files": [
     {
-      "filename": "6a336f4041711.pdf",
-      "sha256": "c2eb35c248ca9f4c1478eb7dfc8b12da6aa489fef8eb93d40f4087ca995f7377",
-      "bytes": 91881,
-      "fetchedAt": "2027-01-02T03:50:23.618Z",
-      "fetchedFrom": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf"
-    },
-    {
-      "filename": "e146RG00000019.html",
-      "sha256": "ffb3fc8deb5a6d906c82b9acee662386063d6b2536a749b3a301230a9e2fe648",
-      "bytes": 52031,
-      "fetchedAt": "2027-01-02T03:50:24.291Z",
-      "fetchedFrom": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000019.html"
-    },
-    {
-      "filename": "e146RG00000020.html",
-      "sha256": "018667d1c5272db801babb9d60cf95ba932499c951080a6c7107ba089e8b1902",
-      "bytes": 10379,
-      "fetchedAt": "2027-01-02T03:50:24.768Z",
-      "fetchedFrom": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000020.html"
-    },
-    {
       "filename": "69eecdb5e3611.p3.pdf",
       "sha256": "47a2eafc0d3a87cad7212bb5713577fc30d57fae41c1c8cc90b5d00a1f0fe8ec",
       "bytes": 355405,
@@ -35,14 +14,35 @@
         "originalPages": 12,
         "originalSha256": "875a8ca74b6d352ec24c90eaeda44664889c88993fbdf90cdf387bc10c43690e",
         "originalBytes": 4417963,
-        "reason": "ほかのページに町民の氏名と顔写真がある。残した p.3 にも陳情者1人の氏名があるが、ユーザーの判断で残した。住所・電話・写真は無い（2027-01-02 に画像と文字で確認）"
+        "reason": "ほかのページに町民の氏名と顔写真がある。残した p.3 にも陳情者1人の氏名と団体名があるが、ユーザーの判断で残した。住所・電話・写真は無い（2027-01-02 に画像と文字で確認）"
       }
+    },
+    {
+      "filename": "6a336f4041711.pdf",
+      "sha256": "c2eb35c248ca9f4c1478eb7dfc8b12da6aa489fef8eb93d40f4087ca995f7377",
+      "bytes": 91881,
+      "fetchedAt": "2027-01-02T03:58:06.558Z",
+      "fetchedFrom": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf"
+    },
+    {
+      "filename": "e146RG00000019.html",
+      "sha256": "ffb3fc8deb5a6d906c82b9acee662386063d6b2536a749b3a301230a9e2fe648",
+      "bytes": 52031,
+      "fetchedAt": "2027-01-02T03:58:07.236Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000019.html"
+    },
+    {
+      "filename": "e146RG00000020.html",
+      "sha256": "018667d1c5272db801babb9d60cf95ba932499c951080a6c7107ba089e8b1902",
+      "bytes": 10379,
+      "fetchedAt": "2027-01-02T03:58:07.737Z",
+      "fetchedFrom": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000020.html"
     },
     {
       "filename": "69c4db301be20.pdf",
       "sha256": "40a07b03b00356163b8c0d11bcffef92bd0f885c4c17a82cf760f2e1e65e5740",
       "bytes": 191211,
-      "fetchedAt": "2027-01-02T03:50:26.210Z",
+      "fetchedAt": "2027-01-02T03:58:08.957Z",
       "fetchedFrom": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4db301be20.pdf"
     }
   ]

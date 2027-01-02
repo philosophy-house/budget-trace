@@ -523,7 +523,7 @@ function bboxWords(path: string): BboxWord[] {
  * symbols と一致すること、かつ各記号の真上の語（中心が ±4pt、または語の幅に記号の中心が入る）を上から順につないだ本文に
  * その列の見出しが含まれること。いずれかの行で満たせば null、満たさなければ理由を返す
  */
-function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: string[], labelsN: string[], rowTol?: number): string | null {
+function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: string[], labelsN: string[], rowTol?: number, blanks = 0): string | null {
   const words = bboxWords(path);
   const cx = (w: BboxWord) => (w.x0 + w.x1) / 2;
   let reason = `予算の行（「${anchorN}」）が座標の読みで見つかりません`;
@@ -550,6 +550,15 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
       if (isAmendTail(anchorN, joined.slice(joined.indexOf(anchorN) + anchorN.length))) continue;
     }
     const symWords = line.slice(end + 1).filter((o) => keys.includes(norm(o.text)));
+    // 座標だけで行を読むとき（rowTol）は、凡例に無い字を黙って捨てない。凡例から記号を外して議員を落とす書き写しが通った（#672 のレビュー）。
+    // 余る字は、記号の無い列（blank。議長の「−」など）の数と同じであること
+    if (rowTol != null) {
+      const rest = line.slice(end + 1).filter((o) => !keys.includes(norm(o.text)) && norm(o.text).length > 0);
+      if (rest.length !== blanks) {
+        reason = `座標で読んだ予算の行に、凡例に無い字が ${rest.length} 個あります（${rest.map((o) => o.text).join("")}）。blank は ${blanks} 人です`;
+        continue;
+      }
+    }
     if (symWords.map((o) => norm(o.text)).join("|") !== sym.join("|")) {
       reason = `座標で読んだ予算の行の記号（${symWords.map((o) => o.text).join("")}）が symbols と一致しません`;
       continue;
@@ -1402,13 +1411,32 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
   if (vo.headerBbox) {
     if (!isPdf(vf) || vo.table || vo.headerUrl) missing.push(`headerBbox は PDF の本文（table・headerUrl なし）にだけ使えます`);
     else {
-      const err = bboxHeaderError(vf.path, anchorN, keys, sym, labelsN, vo.bboxRowTol);
+      const err = bboxHeaderError(vf.path, anchorN, keys, sym, labelsN, vo.bboxRowTol, vo.blank?.length ?? 0);
       headerOk = err == null;
       if (vo.bboxRowTol != null) {
         if (vo.anchorEvidence || vo.anchorWeakReason || !anchorN.includes(norm(ctx.bill.billName))) missing.push(`bboxRowTol の anchor は件名（billName）を含むこと`);
         else if (err == null) rowOk = true;
       }
       if (err) missing.push(`${vf.filename}: 列見出しの座標の照合 — ${err}`);
+    }
+  }
+  if (vo.memberSource) {
+    // 氏名の全体であること。部分一致だと、末尾の1字を落とした氏名や姓だけでも通った（#672 のレビュー）ので、続く語をつないだものと一致させる
+    const mf = fileFor(vo.memberSource.url);
+    if (!isPdf(mf)) missing.push(`memberSource は PDF にだけ使えます`);
+    else {
+      const ws = bboxWords(mf.path);
+      const midY = (w: BboxWord) => (w.y0 + w.y1) / 2;
+      // 姓と名が離れて組まれるので、語そのものと、同じ行の右隣の語をつないだものを氏名の候補にする
+      const full = new Set(
+        ws.flatMap((w) => {
+          const right = ws.filter((o) => o.page === w.page && o.x0 >= w.x1 - 1 && Math.abs(midY(o) - midY(w)) < (w.y1 - w.y0) / 2).sort((a, b) => a.x0 - b.x0)[0];
+          return [norm(w.text), norm(w.text) + norm(right?.text ?? "")];
+        }),
+      );
+      for (const [label, name] of [...vo.columns.map((c) => [c.label, c.member ?? c.label] as const), ...(vo.blank ?? []).map((b) => ["", b.label] as const)]) {
+        if (!full.has(norm(name)) || norm(name) === norm(label)) missing.push(`${mf.filename}: 「${name}」が氏名の全体として見つかりません（姓だけ・字の欠け）`);
+      }
     }
   }
   if (vo.bboxRowTol != null && !vo.headerBbox) missing.push(`bboxRowTol は headerBbox と一緒に書きます`);
