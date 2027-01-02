@@ -1,0 +1,168 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shibushi-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.12.0",
+  "parsedAt": "2027-01-02T05:52:42.043Z",
+  "fiscalYear": "R8",
+  "body": "志布志市議会",
+  "seats": 16,
+  "asOf": "2026-02-12",
+  "factions": [
+    {
+      "name": "志みらい",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "枦山晋司",
+        "野村広志",
+        "八代誠",
+        "平野栄作"
+      ],
+      "locator": {
+        "file": "32874.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "無所属",
+      "seats": 12,
+      "isIndependent": true,
+      "members": [
+        "川崎桃子",
+        "年見明浩",
+        "永田梓",
+        "稲付洋平",
+        "青山浩二",
+        "小辻󠄀一海",
+        "持留忠義",
+        "鶴迫京子",
+        "小野広嗣",
+        "東宏二",
+        "小園義行",
+        "福重彰史"
+      ],
+      "locator": {
+        "file": "32874.html",
+        "row": 2
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第23号",
+    "billName": "令和８年度志布志市一般会計予算",
+    "sessionLabel": "令和８年第１回定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "16184.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "議員紹介（更新日 2026年2月12日）",
+  "resultTitle": "令和8年第1回定例会 議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "志布志市議会だより第81号 p.7「賛否が分かれた議案」",
+    "sourceFile": "16600.p7.pdf",
+    "columns": [
+      {
+        "label": "川崎桃子",
+        "faction": "無所属",
+        "member": "川崎桃子",
+        "stance": "賛成"
+      },
+      {
+        "label": "年見明浩",
+        "faction": "無所属",
+        "member": "年見明浩",
+        "stance": "賛成"
+      },
+      {
+        "label": "永田梓",
+        "faction": "無所属",
+        "member": "永田梓",
+        "stance": "賛成"
+      },
+      {
+        "label": "枦山晋司",
+        "faction": "志みらい",
+        "member": "枦山晋司",
+        "stance": "賛成"
+      },
+      {
+        "label": "稲付洋平",
+        "faction": "無所属",
+        "member": "稲付洋平",
+        "stance": "賛成"
+      },
+      {
+        "label": "青山浩二",
+        "faction": "無所属",
+        "member": "青山浩二",
+        "stance": "賛成"
+      },
+      {
+        "label": "野村広志",
+        "faction": "志みらい",
+        "member": "野村広志",
+        "stance": "賛成"
+      },
+      {
+        "label": "八代誠",
+        "faction": "志みらい",
+        "member": "八代誠",
+        "stance": "賛成"
+      },
+      {
+        "label": "小辻一海",
+        "faction": "無所属",
+        "member": "小辻󠄀一海",
+        "stance": "賛成"
+      },
+      {
+        "label": "持留忠義",
+        "faction": "無所属",
+        "member": "持留忠義",
+        "stance": "賛成"
+      },
+      {
+        "label": "平野栄作",
+        "faction": "志みらい",
+        "member": "平野栄作",
+        "stance": "賛成"
+      },
+      {
+        "label": "鶴迫京子",
+        "faction": "無所属",
+        "member": "鶴迫京子",
+        "stance": "賛成"
+      },
+      {
+        "label": "東宏二",
+        "faction": "無所属",
+        "member": "東宏二",
+        "stance": "賛成"
+      },
+      {
+        "label": "小園義行",
+        "faction": "無所属",
+        "member": "小園義行",
+        "stance": "反対"
+      },
+      {
+        "label": "福重彰史",
+        "faction": "無所属",
+        "member": "福重彰史",
+        "stance": "賛成"
+      },
+      {
+        "label": "小野広嗣",
+        "faction": "無所属",
+        "member": "小野広嗣",
+        "stance": "議長"
+      }
+    ]
+  }
+}

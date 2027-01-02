@@ -1,0 +1,173 @@
+{
+  "docType": "council-composition",
+  "sourceId": "tateyama-toyama-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.12.0",
+  "parsedAt": "2027-01-02T05:52:41.992Z",
+  "fiscalYear": "R8",
+  "body": "立山町議会",
+  "seats": 12,
+  "asOf": "2026-02-10",
+  "teisu": 12,
+  "factions": [
+    {
+      "name": "自民党議員会",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "村井一仁",
+        "松原幹昌",
+        "経明純",
+        "堀田努",
+        "松倉勝実",
+        "髪口清隆",
+        "平井久秋",
+        "佐藤康弘"
+      ],
+      "locator": {
+        "file": "11851.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "自治新賛会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "宇佐美淳"
+      ],
+      "locator": {
+        "file": "11851.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "公明の会",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "澤井峰子"
+      ],
+      "locator": {
+        "file": "11851.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "日本共産党",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "後藤智文"
+      ],
+      "locator": {
+        "file": "11851.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "自民クラブ",
+      "seats": 1,
+      "isIndependent": false,
+      "members": [
+        "坂井立朗"
+      ],
+      "locator": {
+        "file": "11851.html",
+        "row": 5
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第５号",
+    "billName": "令和８年度立山町一般会計予算について",
+    "sessionLabel": "令和８年３月定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "139081"
+    }
+  },
+  "rosterTitle": "議会議員名簿（令和8年2月10日）",
+  "resultTitle": "令和8年3月定例会 会議録「議案等の件名」",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "令和8年3月立山町議会定例会 議員別賛否一覧表",
+    "sourceFile": "08031.pdf",
+    "columns": [
+      {
+        "label": "村井一仁",
+        "faction": "自民党議員会",
+        "member": "村井一仁",
+        "stance": "賛成"
+      },
+      {
+        "label": "松原幹昌",
+        "faction": "自民党議員会",
+        "member": "松原幹昌",
+        "stance": "賛成"
+      },
+      {
+        "label": "経明純",
+        "faction": "自民党議員会",
+        "member": "経明純",
+        "stance": "賛成"
+      },
+      {
+        "label": "宇佐美淳",
+        "faction": "自治新賛会",
+        "member": "宇佐美淳",
+        "stance": "賛成"
+      },
+      {
+        "label": "堀田努",
+        "faction": "自民党議員会",
+        "member": "堀田努",
+        "stance": "賛成"
+      },
+      {
+        "label": "松倉勝実",
+        "faction": "自民党議員会",
+        "member": "松倉勝実",
+        "stance": "賛成"
+      },
+      {
+        "label": "髪口清隆",
+        "faction": "自民党議員会",
+        "member": "髪口清隆",
+        "stance": "賛成"
+      },
+      {
+        "label": "澤井峰子",
+        "faction": "公明の会",
+        "member": "澤井峰子",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤康弘",
+        "faction": "自民党議員会",
+        "member": "佐藤康弘",
+        "stance": "賛成"
+      },
+      {
+        "label": "後藤智文",
+        "faction": "日本共産党",
+        "member": "後藤智文",
+        "stance": "賛成"
+      },
+      {
+        "label": "坂井立朗",
+        "faction": "自民クラブ",
+        "member": "坂井立朗",
+        "stance": "賛成"
+      },
+      {
+        "label": "平井久秋",
+        "faction": "自民党議員会",
+        "member": "平井久秋",
+        "stance": "議長"
+      }
+    ]
+  }
+}

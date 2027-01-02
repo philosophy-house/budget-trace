@@ -1,0 +1,19 @@
+{
+  "sourceId": "tajiri-chogikai-r8",
+  "files": [
+    {
+      "filename": "2364.html",
+      "sha256": "8f691f35f0aaee9c65caa79358d4ddaa7c06e194510b7a50d0b6e6a4655a1aba",
+      "bytes": 32790,
+      "fetchedAt": "2027-01-02T05:52:22.065Z",
+      "fetchedFrom": "https://www.town.tajiri.osaka.jp/gikai/giinshokai/giimmeibo/2364.html"
+    },
+    {
+      "filename": "kaigikekkaR8-1.pdf",
+      "sha256": "48782c17189b9f81c4a55bf6f825c2994c80ae8dab7fa35547258733da9aff5e",
+      "bytes": 144099,
+      "fetchedAt": "2027-01-02T05:52:23.493Z",
+      "fetchedFrom": "https://www.town.tajiri.osaka.jp/material/files/group/6/kaigikekkaR8-1.pdf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "sourceId": "sodegaura-shigikai-r8",
+  "files": [
+    {
+      "filename": "45606.pdf",
+      "sha256": "69905e7322d5bed545e3cfd2ded46ef4df7b68b2d74606823f7d2d9dc94dfa69",
+      "bytes": 53304,
+      "fetchedAt": "2027-01-02T05:52:21.994Z",
+      "fetchedFrom": "https://warp.ndl.go.jp/20260514/20260508112829id_/https://www.city.sodegaura.lg.jp/uploaded/attachment/45606.pdf"
+    },
+    {
+      "filename": "46034.pdf",
+      "sha256": "8cd26615de470d40eaddbbea53d58d1fcaab8df4e60331f60790bf1e9dc3f702",
+      "bytes": 68543,
+      "fetchedAt": "2027-01-02T05:52:23.589Z",
+      "fetchedFrom": "https://www.city.sodegaura.lg.jp/uploaded/attachment/46034.pdf"
+    },
+    {
+      "filename": "46723.p8.pdf",
+      "sha256": "86cbbe969e13d793a5627f5303c48d12648cd5391e09fdc74fd4a4b8b10c0024",
+      "bytes": 732397,
+      "fetchedAt": "2027-01-02T05:52:27.538Z",
+      "fetchedFrom": "https://www.city.sodegaura.lg.jp/uploaded/attachment/46723.pdf",
+      "excerpt": {
+        "pages": [
+          8
+        ],
+        "originalPages": 16,
+        "originalSha256": "51ffee6cb28df9198a79e7d78c0425c37c79f374195162504dcdcbe517c2bd37",
+        "originalBytes": 3830258,
+        "reason": "賛否の表があるページだけを使う。残した p.8 は、氏名が議員だけで、人の写真は無い（2027-01-02 に画像と文字で確認）"
+      }
+    }
+  ]
+}

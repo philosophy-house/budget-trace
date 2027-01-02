@@ -1,0 +1,62 @@
+{
+  "docType": "council-composition",
+  "sourceId": "katsuragi-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.12.0",
+  "parsedAt": "2027-01-02T05:53:52.037Z",
+  "fiscalYear": "R8",
+  "body": "葛城市議会",
+  "seats": 13,
+  "asOf": "2025-11-11",
+  "teisu": 13,
+  "factions": [
+    {
+      "name": "日本維新の会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "速水一生",
+        "杉本訓規"
+      ],
+      "locator": {
+        "file": "gikaidayorivol59.p2.pdf",
+        "page": 2
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 11,
+      "isIndependent": true,
+      "members": [
+        "福本善之",
+        "木村公",
+        "靏本義明",
+        "西川善浩",
+        "梨本洪珪",
+        "𠮷村始",
+        "奥本佳史",
+        "谷原一安",
+        "川村優子",
+        "増田順弘",
+        "藤井本浩"
+      ],
+      "locator": {
+        "file": "gikaidayorivol59.p2.pdf",
+        "page": 2
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議第27号",
+    "billName": "令和8年度葛城市一般会計予算",
+    "sessionLabel": "令和8年第1回",
+    "decidedDate": "2026-03-27",
+    "decidedDateLabel": "令和8年3月27日",
+    "result": "原案可決",
+    "locator": {
+      "file": "10384.html"
+    }
+  },
+  "rosterTitle": "葛城市議会だより第59号 p.2「新議員13名の顔ぶれ」",
+  "resultTitle": "令和8年第1回葛城市議会定例会 審議結果"
+}

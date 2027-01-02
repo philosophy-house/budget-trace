@@ -1,0 +1,33 @@
+{
+  "sourceId": "tateyama-toyama-chogikai-r8",
+  "files": [
+    {
+      "filename": "11851.html",
+      "sha256": "62d706d4103e639a98dc57e37a303cbaf1efe72c6ed334213ba703a43875f399",
+      "bytes": 52819,
+      "fetchedAt": "2027-01-02T05:52:22.149Z",
+      "fetchedFrom": "https://www.town.tateyama.toyama.jp/choseijoho/tateyamamachigikai/giimmeibo/11851.html"
+    },
+    {
+      "filename": "08031.pdf",
+      "sha256": "d75778ae9ac4dfe2a2d50db8b62b2b7426cc9e4ee6a09b47afa0c1b81003847e",
+      "bytes": 291185,
+      "fetchedAt": "2027-01-02T05:52:23.633Z",
+      "fetchedFrom": "https://www.town.tateyama.toyama.jp/material/files/group/13/08031.pdf"
+    },
+    {
+      "filename": "139081",
+      "sha256": "ffbc9b3975ee663faf44306cdbe469fbf0b9a4ded7e040ef369606f3357ace6c",
+      "bytes": 31247,
+      "fetchedAt": "2027-01-02T05:52:24.954Z",
+      "fetchedFrom": "https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1127"
+    },
+    {
+      "filename": "1135__139081",
+      "sha256": "0e5c33a15a7654e5abfa0829ae813cec86d4a05ce3d44697ae4edfcb8c677dbb",
+      "bytes": 163250,
+      "fetchedAt": "2027-01-02T05:52:30.910Z",
+      "fetchedFrom": "https://www.town.tateyama.toyama.dbsr.jp/139081?Template=document&Id=1135"
+    }
+  ]
+}

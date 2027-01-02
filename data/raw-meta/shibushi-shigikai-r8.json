@@ -1,0 +1,42 @@
+{
+  "sourceId": "shibushi-shigikai-r8",
+  "files": [
+    {
+      "filename": "32874.html",
+      "sha256": "bac2de221c2fa36dfbe48ad09e297c5ed09a3fb9742a8dd054dc484ebbdce325",
+      "bytes": 33755,
+      "fetchedAt": "2027-01-02T05:52:21.950Z",
+      "fetchedFrom": "https://www.city.shibushi.lg.jp/site/gikai/32874.html"
+    },
+    {
+      "filename": "2310.html",
+      "sha256": "234ffc263821daec3929e4a4fe436d86d3164e8160131ae09a31c271f731c0fe",
+      "bytes": 41463,
+      "fetchedAt": "2027-01-02T05:52:23.034Z",
+      "fetchedFrom": "https://www.city.shibushi.lg.jp/site/gikai/2310.html"
+    },
+    {
+      "filename": "16184.pdf",
+      "sha256": "d24d7c5f4720a36d7919e210f2dc5452d7eeeaa886c511ceaaa013b52a620a79",
+      "bytes": 111279,
+      "fetchedAt": "2027-01-02T05:52:23.758Z",
+      "fetchedFrom": "https://www.city.shibushi.lg.jp/uploaded/attachment/16184.pdf"
+    },
+    {
+      "filename": "16600.p7.pdf",
+      "sha256": "03d068e324203a42c0b12da0e350cc6785d95a87a4037a29ba9f20b2501ff0d0",
+      "bytes": 180816,
+      "fetchedAt": "2027-01-02T05:52:26.884Z",
+      "fetchedFrom": "https://www.city.shibushi.lg.jp/uploaded/attachment/16600.pdf",
+      "excerpt": {
+        "pages": [
+          7
+        ],
+        "originalPages": 14,
+        "originalSha256": "7bb05f908fd65fe9c4fac4a69db3ea8d4db524b415b9b082e98cb845811d8394",
+        "originalBytes": 2571431,
+        "reason": "別のページ（p.14）に、新人議員の居住地とみられる記載がある。残した p.7（議決結果と賛否の表）は、氏名が議員だけで、写真は無い（2027-01-02 に画像と文字で確認）"
+      }
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "docType": "council-composition",
+  "sourceId": "sodegaura-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.12.0",
+  "parsedAt": "2027-01-02T05:52:42.044Z",
+  "fiscalYear": "R8",
+  "body": "袖ケ浦市議会",
+  "seats": 22,
+  "asOf": "2024-11-14",
+  "factions": [
+    {
+      "name": "清風会",
+      "seats": 8,
+      "isIndependent": false,
+      "members": [
+        "髙橋大志",
+        "伊東章良",
+        "稲毛茂徳",
+        "湯浅榮",
+        "根本駿輔",
+        "在原直樹",
+        "小国勇",
+        "佐藤麗子"
+      ],
+      "locator": {
+        "file": "45606.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "啓政会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "鈴木嵩人",
+        "佐藤博文",
+        "榎本雅司"
+      ],
+      "locator": {
+        "file": "45606.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "無会派の会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "山本浩太郎",
+        "渡辺あゆみ",
+        "塚本幸子"
+      ],
+      "locator": {
+        "file": "45606.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "創袖クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "山口進",
+        "笹生猛"
+      ],
+      "locator": {
+        "file": "45606.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "公明党",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "木村淑子",
+        "緒方妙子"
+      ],
+      "locator": {
+        "file": "45606.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "日本共産党袖ケ浦市議団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "励波久子",
+        "篠﨑典之"
+      ],
+      "locator": {
+        "file": "45606.pdf",
+        "page": 1
+      }
+    },
+    {
+      "name": "新袖の友",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "小島仁美",
+        "田丸有輝子"
+      ],
+      "locator": {
+        "file": "45606.pdf",
+        "page": 1
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "第２１号",
+    "billName": "令和８年度袖ケ浦市一般会計予算",
+    "sessionLabel": "令和８年第２回２月招集定例会",
+    "decidedDate": "2026-03-25",
+    "decidedDateLabel": "令和8年3月25日",
+    "result": "原案可決",
+    "locator": {
+      "file": "46034.pdf",
+      "page": 2
+    }
+  },
+  "rosterTitle": "袖ケ浦市議会議員名簿（令和6年11月14日現在）",
+  "resultTitle": "議案等処理結果一覧（令和8年第2回2月招集定例会）",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "議会だよりそでがうら 206号 p.8「賛否が分かれた案件」",
+    "sourceFile": "46723.p8.pdf",
+    "columns": [
+      {
+        "label": "山本浩太郎",
+        "faction": "無会派の会",
+        "member": "山本浩太郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木嵩人",
+        "faction": "啓政会",
+        "member": "鈴木嵩人",
+        "stance": "賛成"
+      },
+      {
+        "label": "小島仁美",
+        "faction": "新袖の友",
+        "member": "小島仁美",
+        "stance": "賛成"
+      },
+      {
+        "label": "髙橋大志",
+        "faction": "清風会",
+        "member": "髙橋大志",
+        "stance": "賛成"
+      },
+      {
+        "label": "田丸有輝子",
+        "faction": "新袖の友",
+        "member": "田丸有輝子",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡辺あゆみ",
+        "faction": "無会派の会",
+        "member": "渡辺あゆみ",
+        "stance": "賛成"
+      },
+      {
+        "label": "佐藤博文",
+        "faction": "啓政会",
+        "member": "佐藤博文",
+        "stance": "賛成"
+      },
+      {
+        "label": "伊東章良",
+        "faction": "清風会",
+        "member": "伊東章良",
+        "stance": "賛成"
+      },
+      {
+        "label": "木村淑子",
+        "faction": "公明党",
+        "member": "木村淑子",
+        "stance": "賛成"
+      },
+      {
+        "label": "稲毛茂徳",
+        "faction": "清風会",
+        "member": "稲毛茂徳",
+        "stance": "賛成"
+      },
+      {
+        "label": "湯浅榮",
+        "faction": "清風会",
+        "member": "湯浅榮",
+        "stance": "賛成"
+      },
+      {
+        "label": "根本駿輔",
+        "faction": "清風会",
+        "member": "根本駿輔",
+        "stance": "賛成"
+      },
+      {
+        "label": "山口進",
+        "faction": "創袖クラブ",
+        "member": "山口進",
+        "stance": "賛成"
+      },
+      {
+        "label": "在原直樹",
+        "faction": "清風会",
+        "member": "在原直樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "緒方妙子",
+        "faction": "公明党",
+        "member": "緒方妙子",
+        "stance": "賛成"
+      },
+      {
+        "label": "励波久子",
+        "faction": "日本共産党袖ケ浦市議団",
+        "member": "励波久子",
+        "stance": "反対"
+      },
+      {
+        "label": "佐藤麗子",
+        "faction": "清風会",
+        "member": "佐藤麗子",
+        "stance": "賛成"
+      },
+      {
+        "label": "笹生猛",
+        "faction": "創袖クラブ",
+        "member": "笹生猛",
+        "stance": "賛成"
+      },
+      {
+        "label": "榎本雅司",
+        "faction": "啓政会",
+        "member": "榎本雅司",
+        "stance": "賛成"
+      },
+      {
+        "label": "塚本幸子",
+        "faction": "無会派の会",
+        "member": "塚本幸子",
+        "stance": "賛成"
+      },
+      {
+        "label": "篠﨑典之",
+        "faction": "日本共産党袖ケ浦市議団",
+        "member": "篠﨑典之",
+        "stance": "反対"
+      },
+      {
+        "label": "小国勇",
+        "faction": "清風会",
+        "member": "小国勇",
+        "stance": "議長"
+      }
+    ]
+  }
+}

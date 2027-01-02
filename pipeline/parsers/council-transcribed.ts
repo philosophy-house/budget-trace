@@ -24,7 +24,7 @@ import { z } from "zod";
 import { readRawMeta } from "../lib/store";
 import type { CouncilCompositionDoc, CouncilFactionFact, SourceEntry } from "../types";
 
-export const PARSER_VERSION = "0.11.3";
+export const PARSER_VERSION = "0.12.0";
 
 /** 名前の字が原典に無くても書ける、会派に属さない議員の呼び名（`nameAbsentReason`） */
 const INDEPENDENT_NAMES = ["無所属", "無所属議員", "無会派", "会派に属さない議員", "会派に所属しない議員", "会派に所属していない議員", "会派を構成しない議員"];
@@ -396,8 +396,13 @@ const optionsSchema = z.object({
     .array(votesSchema.extend({ part: z.enum(["修正案", "修正部分を除く原案"]), partText: z.string().min(1) }))
     .length(2)
     .optional(),
-  /** label 方式の窓（字数・既定20） */
-  labelWindow: z.number().int().positive().max(60).optional(),
+  /** label 方式の窓（字数・既定20）。氏名と会派の間に委員会などが並ぶ名簿（立山・0.12.0）は60を超えてよく、そのときは次の議員の氏名で窓を切る */
+  labelWindow: z.number().int().positive().max(250).optional(),
+  /**
+   * 氏名のあとに党派の欄と会派の欄が見出しなしで並び、同じ語（「無所属」）が両方に出る名簿（志布志・0.12.0）で、**最後に出る略称**を会派とする理由。
+   * labelWindow は60を超えること（次の議員の氏名までを範囲にするため）。⚠ 会派の欄が空だと党派を会派と読むので、全員の欄に字があることを目視する
+   */
+  labelLastReason: z.string().min(20).optional(),
   /**
    * label 方式の人数の照合。名簿の本文（-layout）で「略称＋labelSuffix」（熊本「熊本自民期数」）の出現数が
    * その会派の人数と一致すること（凡例の略称は suffix が付かないので数えない）
@@ -1899,7 +1904,9 @@ export function parseCouncilTranscribed(
         const labelViews = opt.labelUrl ? readDoc(fileFor(opt.labelUrl)).views : roster.views;
         const ok = labelViews.some((v) => {
           for (let at = v.text.indexOf(key); at >= 0; at = v.text.indexOf(key, at + 1)) {
-            const w = v.text.slice(at + key.length, at + key.length + LW);
+            let w = v.text.slice(at + key.length, at + key.length + LW);
+            // 広い窓は、隣の議員の会派を拾わないように、次に出る議員の氏名（自分の2回目も含む）で切る
+            if (LW > 60) for (const o of opt.factions.flatMap((g) => g.members)) { const e = w.indexOf(norm(o)); if (e >= 0) w = w.slice(0, e); }
             let best: { pos: number; lab: string } | null = null;
             for (const lab of labels) {
               // 原典で直前に「会派」以外の欄見出し（「政党：」）が付いた出現は略称に数えない（0.8.13）。書き写しの略称から
@@ -1910,8 +1917,8 @@ export function parseCouncilTranscribed(
                 const abs = at + key.length + pos;
                 const field = v.text.slice(Math.max(0, abs - 30), abs).match(/(会派名?|政党|党派|所属)[：:]([^：:]*)$/);
                 if (field && !/^(会派名?|政党|党派|所属)[：:]/.test(lab) && (field[2] !== "" || !field[1].startsWith("会派"))) continue;
-                if (best == null || pos < best.pos) best = { pos, lab };
-                break;
+                if (best == null || (opt.labelLastReason ? pos > best.pos : pos < best.pos)) best = { pos, lab };
+                if (!opt.labelLastReason) break;
               }
             }
             if (best?.lab === norm(f.label!)) return true;
@@ -2258,6 +2265,7 @@ export function parseCouncilTranscribed(
       missing.push(`総数の原文「${opt.totalText.text}」の数が現員 ${seats}${dep ? `＋議決前に離れた ${dep}人` : ""} と合いません`);
     }
   }
+  if (opt.labelLastReason && (opt.labelWindow ?? 20) <= 60) missing.push("labelLastReason は labelWindow が60を超えるときだけ書けます");
   if (opt.teisu == null && !opt.memberMarker && !opt.factionMarker && !opt.totalText && !opt.noTotalReason) {
     missing.push(`議会全体の人数の網がありません — teisu・memberMarker・factionMarker・totalText のどれか（無理なら noTotalReason）`);
   }

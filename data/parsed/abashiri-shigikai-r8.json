@@ -1,0 +1,110 @@
+{
+  "docType": "council-composition",
+  "sourceId": "abashiri-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.12.0",
+  "parsedAt": "2027-01-02T05:52:42.016Z",
+  "fiscalYear": "R8",
+  "body": "網走市議会",
+  "seats": 16,
+  "asOf": "2026-01-01",
+  "teisu": 16,
+  "factions": [
+    {
+      "name": "無会派",
+      "seats": 5,
+      "isIndependent": true,
+      "members": [
+        "金兵智則",
+        "平賀貴幸",
+        "深津晴江",
+        "古都宣裕",
+        "山田庫司郎"
+      ],
+      "locator": {
+        "file": "1559.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "研政会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "井戸達也",
+        "立崎聡一",
+        "古田純也"
+      ],
+      "locator": {
+        "file": "1559.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "希政会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "石垣直樹",
+        "里見哲也"
+      ],
+      "locator": {
+        "file": "1559.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "公明クラブ",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "澤谷淳子",
+        "永本浩子"
+      ],
+      "locator": {
+        "file": "1559.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "同志会",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "小田部照",
+        "栗田政男"
+      ],
+      "locator": {
+        "file": "1559.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "日本共産党議員団",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "松浦敏司",
+        "村椿敏章"
+      ],
+      "locator": {
+        "file": "1559.html",
+        "row": 6
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第１号",
+    "billName": "令和８年度網走市一般会計予算",
+    "sessionLabel": "令和８年網走市議会第１回定例会",
+    "decidedDate": "2026-03-23",
+    "decidedDateLabel": "令和8年3月23日",
+    "result": "原案可決",
+    "locator": {
+      "file": "14725.pdf",
+      "page": 1
+    }
+  },
+  "rosterTitle": "網走市議会議員紹介（令和8年1月1日現在）",
+  "resultTitle": "令和8年網走市議会第1回定例会 議決結果表"
+}
