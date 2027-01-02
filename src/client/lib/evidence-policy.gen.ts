@@ -71599,6 +71599,12 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "神崎町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、神崎町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
     "target": "page"
   },
+  "/sources/kozaki-chogikai-r8/gikaidayori146.p8.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.kozaki.chiba.jp/profile/gikai/files/gikaidayori146.pdf",
+    "license": "神崎町ウェブサイトに掲載されている文章、写真、イラスト、画像等の著作権は、神崎町またはコンテンツ提供者にあります。これらの情報は、通常「私的使用のための複製」や「引用」など、著作権法の定めにより認められた場合を除き、無断で転用することはできません。利用許諾については各ページに記載されている担当係までお問い合わせください。",
+    "target": "file"
+  },
   "/sources/nasu-town-chogikai-r8/6a336f4041711.pdf": {
     "mode": "origin",
     "href": "https://www.town.nasu.lg.jp/manage/contents/upload/6a336f4041711.pdf",
@@ -71616,6 +71622,18 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "href": "https://www1.g-reiki.net/town.nasu/reiki_honbun/e146RG00000020.html",
     "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、那須町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "page"
+  },
+  "/sources/nasu-town-chogikai-r8/69eecdb5e3611.p3.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nasu.lg.jp/manage/contents/upload/69eecdb5e3611.pdf",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、那須町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
+  },
+  "/sources/nasu-town-chogikai-r8/69c4db301be20.pdf": {
+    "mode": "origin",
+    "href": "https://www.town.nasu.lg.jp/manage/contents/upload/69c4db301be20.pdf",
+    "license": "「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、那須町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    "target": "file"
   },
   "/sources/tohnosho-chogikai-r8/meibo0712.pdf": {
     "mode": "archive",
