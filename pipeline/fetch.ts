@@ -13,6 +13,7 @@ import { SOURCES, findSource } from "./registry/sources";
 import { rawDir, rawMetaPath, registerRawFile, readRawMeta, writeJson } from "./lib/store";
 import { uploadRawFile } from "./lib/raw-store";
 import { isWaybackUrl, waFetch } from "./lib/wayback-client";
+import { takeWarpSlot, WARP_DAILY_REQUESTS } from "./lib/archive-state";
 import { makeExcerpt, pagesLabel, refuseWhole, sha256Hex } from "./lib/excerpt";
 import { refusePrivate } from "./lib/private-raw";
 
@@ -113,7 +114,8 @@ async function registerExcerpt(id: string, url: string, buf: Buffer, ex: NonNull
 
 async function fetchOne(id: string, url: string): Promise<void> {
   console.log(`↓ ${id}: ${url}`);
-  // 魚拓から取る資料も、間隔・1日の上限・停止の印を通す（lib/wayback-client.ts）
+  // 魚拓から取る資料も、間隔・1日の上限・停止の印を通す（lib/wayback-client.ts）。国立国会図書館 WARP も pipeline:warp と同じ枠を通す
+  if (new URL(url).hostname === "warp.ndl.go.jp" && !(await takeWarpSlot())) throw new Error(`${id}: WARP への今日の上限（${WARP_DAILY_REQUESTS} 要求）に達した`);
   const res = await (isWaybackUrl(url) ? waFetch(url, { headers: FETCH_HEADERS }) : fetch(url, { headers: FETCH_HEADERS }));
   if (!res.ok) {
     throw new Error(
@@ -129,11 +131,17 @@ async function fetchOne(id: string, url: string): Promise<void> {
   const tmp = join(tmpdir(), filename);
   mkdirSync(tmpdir(), { recursive: true });
   writeFileSync(tmp, buf);
+  const before = readRawMeta(id);
   const { meta } = registerRawFile(id, tmp, url);
   const f = meta.files.find((x) => x.filename === filename)!;
   // 原本の置き場は GCS のバケット（git には raw-meta だけが載る）。送れなければ throw して止める — 送らずに進むと
   // 「raw-meta だけコミットされて原本がどこにも無い」になる（CI の raw-store-check が落とす）
-  const sent = await uploadRawFile(id, filename, join(rawDir(id), filename));
+  // 送れなかったとき（「中身が違う」など）は raw-meta を元に戻す。戻さないと、置き場にあるものと違う来歴が残る（北秋田で実害・2027-01-02）
+  const sent = await uploadRawFile(id, filename, join(rawDir(id), filename)).catch((e: unknown) => {
+    if (before) writeJson(rawMetaPath(id), before);
+    else rmSync(rawMetaPath(id), { force: true });
+    throw e;
+  });
   console.log(
     `✓ ${id}/${filename} (${f.bytes.toLocaleString()} bytes, sha256=${f.sha256.slice(0, 12)}…)` +
       (sent === "same" ? "・バケットに同じものがある" : "・バケットへ送った"),
@@ -159,8 +167,7 @@ async function fetchSource(id: string): Promise<void> {
     }
     await fetchOne(id, url);
     // 多ファイル資料（札幌の事業評価調書は634本）で発行元へ連続アクセスしない
-    // 国立国会図書館 WARP は続けて問い合わせない（1人1ページの名簿を16本取る、かすみがうらの型・2027-01-02）
-    if (urls.length > 1) await new Promise((r) => setTimeout(r, new URL(url).hostname === "warp.ndl.go.jp" ? 4000 : 300));
+    if (urls.length > 1) await new Promise((r) => setTimeout(r, 300));
   }
 }
 

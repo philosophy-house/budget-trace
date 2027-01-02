@@ -227,6 +227,18 @@ export function takeDailyRequest(service: PacedService, limit: number): boolean 
   });
 }
 
+const WARP_INTERVAL_MS = 6_000;
+export const WARP_DAILY_REQUESTS = positiveEnv("WARP_DAILY_REQUESTS", 400);
+/**
+ * 国立国会図書館 WARP への要求を1つ始める前に必ず通す。1件ずつ間隔を空け、1日の要求数に上限を置く（どちらも全ワークツリーで共有）。
+ * pipeline:warp と pipeline:fetch が同じ枠を使う（2027-01-02）。上限に達していれば false
+ */
+export async function takeWarpSlot(): Promise<boolean> {
+  if (!takeDailyRequest("warp", WARP_DAILY_REQUESTS)) return false;
+  await waitForSlot("warp", WARP_INTERVAL_MS);
+  return true;
+}
+
 // ---- web.archive.org に止められている印（リポジトリ共通） ------------------------
 
 /**

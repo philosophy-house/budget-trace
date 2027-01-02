@@ -1445,7 +1445,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "resolution": {
         "billNo": "議案第２６号",
         "billName": "令和８年度沼田市一般会計予算",
-        "sessionLabel": "第１回",
+        "sessionLabel": "令和８年第１回沼田市議会定例会",
         "decidedDate": "2026-03-16",
         "decidedDateLabel": "令和8年3月16日",
         "result": "原案可決"
@@ -6984,7 +6984,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "resolution": {
         "billNo": "議案第13号",
         "billName": "令和８年度八潮市一般会計予算",
-        "sessionLabel": "審議結果",
+        "sessionLabel": "令和８年第１回定例会",
         "decidedDate": "2026-03-19",
         "decidedDateLabel": "令和8年3月19日",
         "result": "原案可決"
