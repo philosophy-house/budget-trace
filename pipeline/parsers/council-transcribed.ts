@@ -106,6 +106,11 @@ const factionSchema = z
     message: `2人以上の会派を independent にできるのは、名前が無所属の呼び名（${INDEPENDENT_GROUP_NAMES.join("・")}）のときか independentReason を書いたときだけです`,
   })
   .refine((f) => !f.labelAlts || (f.independent === true && f.label != null), { message: "labelAlts は label 方式の independent にだけ書けます" })
+  // ほかの会派の欄（「会派活政会」）を書くと、会派の議員を無会派へ移した書き写しが通る（#678 のレビューで実測）。末尾の横線の字だけが違うものに限る
+  .refine((f) => {
+    const stem = (l: string) => /^(.*?)[―ー]+$/u.exec(norm(l))?.[1];
+    return !f.labelAlts || (stem(f.label!) != null && f.labelAlts.every((l) => stem(l) === stem(f.label!)));
+  }, { message: "labelAlts は label と末尾の横線の字（「―」「ー」）だけが違うものにします" })
   .refine((f) => (f.declared != null) !== (f.noDeclaredCount === true), {
     message: "declared（印字された人数）か noDeclaredCount: true のどちらか一方が要ります",
   })
@@ -1695,6 +1700,20 @@ export function parseCouncilTranscribed(
     if ([rosterFile, ...more].some(isPdf)) throw new Error(`${source.id}: roster.moreUrls は HTML の名簿にだけ書けます`);
     if (new Set([opt.roster.url, ...opt.roster.moreUrls]).size !== more.length + 1) throw new Error(`${source.id}: roster.moreUrls に同じ URL があります`);
     const docs = [roster, ...more.map(readDoc)];
+    // ページごとに、議員の印がただ1つあることと、更新日（西暦の年月日）が議決日以前であることを見る。最も新しい更新日が名簿の基準日になる
+    let latest = "";
+    for (const [i, d] of docs.entries()) {
+      const name = [rosterFile, ...more][i]!.filename;
+      const text = d.views[0]!.text;
+      const marks = opt.memberMarker ? [...text.matchAll(new RegExp(opt.memberMarker, "g"))].length : 0;
+      if (marks !== 1) missing.push(`${name}: 1人1ページの名簿に、議員の印（memberMarker）が ${marks} 回あります（1回であること）`);
+      const dates = [...text.matchAll(/(?<!\d)(20\d{2})年(\d{1,2})月(\d{1,2})日/g)].map((m) => `${m[1]}-${m[2]!.padStart(2, "0")}-${m[3]!.padStart(2, "0")}`).sort();
+      const last = dates.at(-1);
+      if (!last) missing.push(`${name}: 更新日（YYYY年M月D日）がありません`);
+      else if (last > opt.resolution.decidedDate) missing.push(`${name}: 日付 ${last} が議決日 ${opt.resolution.decidedDate} より後です（議決時点の名簿ではない）`);
+      if (last && last > latest) latest = last;
+    }
+    if (latest !== opt.asOf) missing.push(`名簿の基準日 ${opt.asOf} が、最も新しいページの更新日 ${latest || "なし"} と違います`);
     roster.views = [{ page: 1, text: docs.map((d) => d.views[0]!.text).join("\n"), spaced: docs.map((d) => d.views[0]!.spaced ?? "").join("\n") }];
   }
   {

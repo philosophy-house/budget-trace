@@ -3,7 +3,7 @@
   "sourceId": "yashio-shigikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.14.0",
-  "parsedAt": "2027-01-02T12:00:04.698Z",
+  "parsedAt": "2027-01-02T12:08:31.176Z",
   "fiscalYear": "R8",
   "body": "八潮市議会",
   "seats": 21,
@@ -111,7 +111,7 @@
   "resolution": {
     "billNo": "議案第13号",
     "billName": "令和８年度八潮市一般会計予算",
-    "sessionLabel": "審議結果",
+    "sessionLabel": "令和８年第１回定例会",
     "decidedDate": "2026-03-19",
     "decidedDateLabel": "令和8年3月19日",
     "result": "原案可決",

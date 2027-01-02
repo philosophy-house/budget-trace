@@ -95142,7 +95142,7 @@ export const SOURCES: SourceEntry[] = [
     id: "numata-shigikai-r8",
     title: "令和8年度 沼田市議会の構成（会派別議席数）と当初予算の議決",
     publisher: "沼田市議会",
-    privateRaw: "議員名簿に、全議員の住所・電話番号・メールアドレスがある",
+    privateRaw: "議員名簿に、全議員の住所・電話番号と、一部の議員のメールアドレスがある",
     url: null,
     urls: [
       "https://warp.ndl.go.jp/20260415/20260406004314id_/https://www.city.numata.gunma.jp/gikai/giin/1002861.html",
@@ -95168,7 +95168,7 @@ export const SOURCES: SourceEntry[] = [
         {"name": "所属なし", "label": "会派所属なし", "independent": true, "independentReason": "名簿の会派の欄の「所属なし」は、会派に入っていない議員の印で、会派の名前ではない", "members": ["齋藤智", "今成敦子", "鈴木誠", "星野妙子", "山宮敏夫", "高柳勝巳", "大東宣之", "野村洋一", "茂木清七", "井上弘"], "noDeclaredCount": true, "noCountReason": "名簿に会派ごとの人数の印字が無い。全体の人数は別の印で照合する"},
       ],
       votes: {"url": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/668/0801sanpi.pdf", "title": "令和８年第１回沼田市議会定例会賛否状況", "basis": "member", "headerBbox": true, "legend": {"○": "賛成", "×": "反対"}, "legendText": "○…賛成の者、×…反対の者", "anchor": "令和８年度沼田市一般会計予算", "symbols": "○○○○○○○○○○×○○○○○", "columns": [{"label": "齋藤智"}, {"label": "今成敦子"}, {"label": "鈴木誠"}, {"label": "星野妙子"}, {"label": "山宮敏夫"}, {"label": "高柳勝巳"}, {"label": "齋藤育子"}, {"label": "相澤宗利"}, {"label": "木内修一"}, {"label": "小野塚正樹"}, {"label": "大東宣之"}, {"label": "野村洋一"}, {"label": "茂木清七"}, {"label": "井上弘"}, {"label": "戸部博"}, {"label": "中村浩二"}], "blank": [{"label": "桑原敏彦", "stance": "議長", "evidence": "議 長 桑原 敏彦", "evidenceUrl": "https://www.city.numata.gunma.jp/gikai/giin/1002072.html"}]},
-      resolution: {"url": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/666/0801gian/0801_honkaigihoukoku.pdf", "title": "令和８年第１回沼田市議会定例会 本会議報告", "billNo": "議案第２６号", "billName": "令和８年度沼田市一般会計予算", "sessionLabel": "第１回", "decidedDate": "2026-03-16", "result": "原案可決"},
+      resolution: {"url": "https://www.city.numata.gunma.jp/_res/projects/default_project/_page_/001/017/666/0801gian/0801_honkaigihoukoku.pdf", "title": "令和８年第１回沼田市議会定例会 本会議報告", "billNo": "議案第２６号", "billName": "令和８年度沼田市一般会計予算", "sessionLabel": "令和８年第１回沼田市議会定例会", "decidedDate": "2026-03-16", "result": "原案可決"},
     },
   },
   {
@@ -95238,6 +95238,7 @@ export const SOURCES: SourceEntry[] = [
     fiscalYear: "R8",
     scope: "八潮市議会（団体コード112348）",
     license: "当サイト上の文書や画像などの各ファイル、およびその内容に関する諸権利は、原則として八潮市に帰属します（一部の画像等の著作権は、原著作者が所有しています）。 また、当サイト内にて掲載された会社名・製品名などの名称は、一般に各社の商標あるいは登録商標です。 著作権法上認められる場合を除き、八潮市の許可なく当サイト上に掲載されている文書や画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
+    noDeepLink: true,
     parser: "council-transcribed",
     parserOptions: {
       body: "八潮市議会",
@@ -95256,7 +95257,7 @@ export const SOURCES: SourceEntry[] = [
         {"name": "りっけん八潮の会", "label": "会派りっけん八潮の会", "members": ["大泉芳行"], "declared": "1名"},
       ],
       votes: {"url": "https://www.city.yashio.lg.jp/gikai/gikaidayori/backnumber/r8/reiwa8nenndaiikai.files/125yashioshig_p01-08.pdf", "title": "やしお市議会だより 第125号（令和8年5月発行）p.3「議案の処理結果」", "basis": "faction", "headerBbox": true, "legend": {"○": "賛成", "×": "反対"}, "legendText": "○は賛成、×は反対", "anchor": "令和８年度八潮市一般会計予算", "symbols": "○○×○○××", "columns": [{"label": "民政", "faction": "民政クラブ", "evidence": "民政…民政クラブ"}, {"label": "公明", "faction": "公明党", "evidence": "公明…公明党"}, {"label": "共産", "faction": "日本共産党", "evidence": "共産…日本共産党"}, {"label": "みらい", "faction": "みらい会議840", "evidence": "みらい…みらい会議840"}, {"label": "ミモザ", "faction": "ミモザの会", "evidence": "ミモザ…ミモザの会"}, {"label": "やしお", "faction": "やしおファイトの会", "evidence": "やしお…やしおファイトの会"}, {"label": "りっけん", "faction": "りっけん八潮の会", "evidence": "りっけん…りっけん八潮の会"}], "blank": [{"label": "林雄一", "stance": "議長", "evidence": "議長 林 雄一", "evidenceUrl": "https://www.city.yashio.lg.jp/gikai/gicho_fukugicho.html"}]},
-      resolution: {"url": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.files/R8-1kai-giketsukekka.pdf", "title": "令和８年第１回八潮市議会定例会 審議結果", "billNo": "議案第13号", "billName": "令和８年度八潮市一般会計予算", "sessionLabel": "審議結果", "decidedDate": "2026-03-19", "result": "原案可決"},
+      resolution: {"url": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.files/R8-1kai-giketsukekka.pdf", "title": "令和８年第１回八潮市議会定例会 審議結果", "billNo": "議案第13号", "billName": "令和８年度八潮市一般会計予算", "sessionLabel": "令和８年第１回定例会", "alsoUrls": ["https://www.city.yashio.lg.jp/gikai/gikaidayori/backnumber/r8/reiwa8nenndaiikai.files/125yashioshig_p01-08.pdf"], "decidedDate": "2026-03-19", "result": "原案可決"},
     },
   },
   {
@@ -95267,7 +95268,7 @@ export const SOURCES: SourceEntry[] = [
     id: "kasumigaura-shigikai-r8",
     title: "令和8年度 かすみがうら市議会の構成（会派別議席数）と当初予算の議決",
     publisher: "かすみがうら市議会",
-    privateRaw: "議員ごとのページに、議員の住所・電話番号がある",
+    privateRaw: "議員ごとのページに、議員の住所・電話番号と、一部の議員のメールアドレスがある",
     url: null,
     urls: [
       "https://warp.ndl.go.jp/20260417/20260407202931id_/https://www.city.kasumigaura.lg.jp/page/page014337.html",

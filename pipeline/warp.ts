@@ -10,7 +10,7 @@
 import { createHash } from "node:crypto";
 import { SOURCES } from "./registry/sources";
 import { DATA_DIR, readJson, readRawMeta } from "./lib/store";
-import { acquireArchiveLock, positiveEnv, takeDailyRequest, waitForSlot } from "./lib/archive-state";
+import { acquireArchiveLock, takeWarpSlot, WARP_DAILY_REQUESTS } from "./lib/archive-state";
 import { VERIFIABLE_RE } from "./lib/wayback";
 import { archivesLedgerSchema } from "./types";
 import { join } from "node:path";
@@ -20,8 +20,6 @@ import {
 } from "./lib/warp";
 
 const UA = "budget-trace warp check (github.com/philosophy-house/budget-trace)";
-const INTERVAL_MS = 6_000;
-const DAILY_REQUESTS = positiveEnv("WARP_DAILY_REQUESTS", 400);
 const TRY_CAPTURES = 3;
 
 const args = process.argv.slice(2);
@@ -40,8 +38,7 @@ await acquireArchiveLock(args, args.includes("--wait"));
 class StopRun extends Error {}
 
 async function get(url: string): Promise<Response> {
-  if (!takeDailyRequest("warp", DAILY_REQUESTS)) throw new StopRun(`今日の上限（${DAILY_REQUESTS} 要求）に達した`);
-  await waitForSlot("warp", INTERVAL_MS);
+  if (!(await takeWarpSlot())) throw new StopRun(`今日の上限（${WARP_DAILY_REQUESTS} 要求）に達した`);
   return fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(180_000) });
 }
 

@@ -72183,19 +72183,19 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
   },
   "/sources/yashio-shigikai-r8/R8-1kai-giketsukekka.pdf": {
     "mode": "origin",
-    "href": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.files/R8-1kai-giketsukekka.pdf",
+    "href": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.html",
     "license": "当サイト上の文書や画像などの各ファイル、およびその内容に関する諸権利は、原則として八潮市に帰属します（一部の画像等の著作権は、原著作者が所有しています）。 また、当サイト内にて掲載された会社名・製品名などの名称は、一般に各社の商標あるいは登録商標です。 著作権法上認められる場合を除き、八潮市の許可なく当サイト上に掲載されている文書や画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
-    "target": "file"
+    "target": "page"
   },
   "/sources/yashio-shigikai-r8/125yashioshig_p01-08.p3.pdf": {
     "mode": "origin",
-    "href": "https://www.city.yashio.lg.jp/gikai/gikaidayori/backnumber/r8/reiwa8nenndaiikai.files/125yashioshig_p01-08.pdf",
+    "href": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.html",
     "license": "当サイト上の文書や画像などの各ファイル、およびその内容に関する諸権利は、原則として八潮市に帰属します（一部の画像等の著作権は、原著作者が所有しています）。 また、当サイト内にて掲載された会社名・製品名などの名称は、一般に各社の商標あるいは登録商標です。 著作権法上認められる場合を除き、八潮市の許可なく当サイト上に掲載されている文書や画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
-    "target": "file"
+    "target": "page"
   },
   "/sources/yashio-shigikai-r8/gicho_fukugicho.html": {
     "mode": "origin",
-    "href": "https://www.city.yashio.lg.jp/gikai/gicho_fukugicho.html",
+    "href": "https://www.city.yashio.lg.jp/gikai/jokyo/gian-seigan/index.html",
     "license": "当サイト上の文書や画像などの各ファイル、およびその内容に関する諸権利は、原則として八潮市に帰属します（一部の画像等の著作権は、原著作者が所有しています）。 また、当サイト内にて掲載された会社名・製品名などの名称は、一般に各社の商標あるいは登録商標です。 著作権法上認められる場合を除き、八潮市の許可なく当サイト上に掲載されている文書や画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。",
     "target": "page"
   },

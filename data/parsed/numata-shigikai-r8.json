@@ -3,7 +3,7 @@
   "sourceId": "numata-shigikai-r8",
   "parser": "council-transcribed",
   "parserVersion": "0.14.0",
-  "parsedAt": "2027-01-02T12:00:04.704Z",
+  "parsedAt": "2027-01-02T12:08:07.813Z",
   "fiscalYear": "R8",
   "body": "沼田市議会",
   "seats": 17,
@@ -52,7 +52,7 @@
   "resolution": {
     "billNo": "議案第２６号",
     "billName": "令和８年度沼田市一般会計予算",
-    "sessionLabel": "第１回",
+    "sessionLabel": "令和８年第１回沼田市議会定例会",
     "decidedDate": "2026-03-16",
     "decidedDateLabel": "令和8年3月16日",
     "result": "原案可決",
