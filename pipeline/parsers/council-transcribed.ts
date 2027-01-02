@@ -1396,7 +1396,7 @@ export function verifyVotes(ctx: VotesCtx, vo: VotesInput): VotesOut {
         let st = 0;
         while (st < rest.length && st <= gap && !keys.some((k) => rest.startsWith(k, st))) st++;
         if (st > gap || (weakTight && st !== 0)) continue;
-        // 議案番号と記号の間に「可決 13 対 4」の欄がある表（菊池・0.11.3）。数が書き写しの賛成・反対の数と同じときだけ、間に何も無いのと同じに扱う
+        // 議案番号と記号の間に「可決 13 対 4」の欄がある表（菊池・0.11.3）。数が書き写しの賛成・反対の数と同じときだけ、間に何も無いのと同じに扱う（番号の直前の字の検査も免除する。菊池は直前に表頭の「反対」が来る）
         const tallyHead = [`可決${count("賛成")}対${count("反対")}`, `原案可決${count("賛成")}対${count("反対")}`];
         if (noTight && !tallyHead.includes(rest.slice(0, st)) && (st !== 0 || /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}A-Za-z(（]/u.test(v.text[i - 1] ?? ""))) counts = false;
         if (keyTight && st !== 0) counts = false;
