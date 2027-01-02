@@ -1,0 +1,35 @@
+{
+  "sourceId": "nagai-shigikai-r8",
+  "files": [
+    {
+      "filename": "12415.html",
+      "sha256": "729289bdb127530b4b55245d9fb104d231c1f6e25a443800c559718ce146bb81",
+      "bytes": 81832,
+      "fetchedAt": "2027-01-02T07:09:19.311Z",
+      "fetchedFrom": "https://www.city.nagai.yamagata.jp/shigikai/1/12415.html"
+    },
+    {
+      "filename": "15768.html",
+      "sha256": "dbff97d0d7363dc856e02511c6b1ec3a3b8f304ebf2be3a71888ec8cb2754e0e",
+      "bytes": 73046,
+      "fetchedAt": "2027-01-02T07:09:21.487Z",
+      "fetchedFrom": "https://www.city.nagai.yamagata.jp/soshiki/gikai/106/203/1/7/87_15/15768.html"
+    },
+    {
+      "filename": "nagaigikai_No153_2026_05.p2.pdf",
+      "sha256": "85d86d85ff1a3567fbc553a6a22736e24a68222979cd9ba62bae4e864a89a222",
+      "bytes": 521763,
+      "fetchedAt": "2027-01-02T07:09:29.328Z",
+      "fetchedFrom": "https://www.city.nagai.yamagata.jp/material/files/group/19/nagaigikai_No153_2026_05.pdf",
+      "excerpt": {
+        "pages": [
+          2
+        ],
+        "originalPages": 10,
+        "originalSha256": "f575d5dd71c8a34de98c74e7d46821a5e42258aa3cb4a9494d9fb7a61866f3d1",
+        "originalBytes": 2462197,
+        "reason": "賛否の表がある p.2 だけを使う。p.2 の氏名は議員だけで、写真は無く、紙面の外に残る字も無い（2027-01-02 に画像と文字で確認）。ほかのページに議員でない人の情報があるかは確かめていない"
+      }
+    }
+  ]
+}

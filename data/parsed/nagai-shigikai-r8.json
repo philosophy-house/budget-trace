@@ -1,0 +1,211 @@
+{
+  "docType": "council-composition",
+  "sourceId": "nagai-shigikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.13.0",
+  "parsedAt": "2027-01-02T07:13:20.713Z",
+  "fiscalYear": "R8",
+  "body": "長井市議会",
+  "seats": 16,
+  "asOf": "2025-05-19",
+  "factions": [
+    {
+      "name": "共創長井",
+      "seats": 4,
+      "isIndependent": false,
+      "members": [
+        "竹田陽一",
+        "浅野敏明",
+        "金子豊美",
+        "平進介"
+      ],
+      "locator": {
+        "file": "12415.html",
+        "row": 1
+      }
+    },
+    {
+      "name": "21爽風会",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "平井直之",
+        "渡部秀樹",
+        "梅津善之"
+      ],
+      "locator": {
+        "file": "12415.html",
+        "row": 2
+      }
+    },
+    {
+      "name": "清和長井",
+      "seats": 3,
+      "isIndependent": false,
+      "members": [
+        "鈴木裕",
+        "鈴木悟司",
+        "渡部正之"
+      ],
+      "locator": {
+        "file": "12415.html",
+        "row": 3
+      }
+    },
+    {
+      "name": "ともに長井",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "勝見英一朗",
+        "鈴木富美子"
+      ],
+      "locator": {
+        "file": "12415.html",
+        "row": 4
+      }
+    },
+    {
+      "name": "政新長井",
+      "seats": 2,
+      "isIndependent": false,
+      "members": [
+        "鈴木一則",
+        "内谷邦彦"
+      ],
+      "locator": {
+        "file": "12415.html",
+        "row": 5
+      }
+    },
+    {
+      "name": "無会派",
+      "seats": 2,
+      "isIndependent": true,
+      "members": [
+        "鈴木英則",
+        "今泉春江"
+      ],
+      "locator": {
+        "file": "12415.html",
+        "row": 6
+      }
+    }
+  ],
+  "resolution": {
+    "billNo": "議案第1号",
+    "billName": "令和8年度長井市一般会計予算",
+    "sessionLabel": "令和8年3月市議会定例会",
+    "decidedDate": "2026-03-24",
+    "decidedDateLabel": "令和8年3月24日",
+    "result": "原案可決",
+    "locator": {
+      "file": "15768.html"
+    }
+  },
+  "rosterTitle": "議員名簿（議席番号順・更新日 2025年5月19日）",
+  "resultTitle": "令和8年3月市議会定例会 議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "ながい市議会だより第153号 p.2「議案等に対する賛否一覧表」",
+    "sourceFile": "nagaigikai_No153_2026_05.p2.pdf",
+    "columns": [
+      {
+        "label": "平井直之",
+        "faction": "21爽風会",
+        "member": "平井直之",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木英則",
+        "faction": "無会派",
+        "member": "鈴木英則",
+        "stance": "賛成"
+      },
+      {
+        "label": "勝見英一朗",
+        "faction": "ともに長井",
+        "member": "勝見英一朗",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木裕",
+        "faction": "清和長井",
+        "member": "鈴木裕",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木悟司",
+        "faction": "清和長井",
+        "member": "鈴木悟司",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木一則",
+        "faction": "政新長井",
+        "member": "鈴木一則",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡部正之",
+        "faction": "清和長井",
+        "member": "渡部正之",
+        "stance": "賛成"
+      },
+      {
+        "label": "竹田陽一",
+        "faction": "共創長井",
+        "member": "竹田陽一",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木富美子",
+        "faction": "ともに長井",
+        "member": "鈴木富美子",
+        "stance": "賛成"
+      },
+      {
+        "label": "渡部秀樹",
+        "faction": "21爽風会",
+        "member": "渡部秀樹",
+        "stance": "賛成"
+      },
+      {
+        "label": "浅野敏明",
+        "faction": "共創長井",
+        "member": "浅野敏明",
+        "stance": "賛成"
+      },
+      {
+        "label": "金子豊美",
+        "faction": "共創長井",
+        "member": "金子豊美",
+        "stance": "賛成"
+      },
+      {
+        "label": "平進介",
+        "faction": "共創長井",
+        "member": "平進介",
+        "stance": "賛成"
+      },
+      {
+        "label": "梅津善之",
+        "faction": "21爽風会",
+        "member": "梅津善之",
+        "stance": "賛成"
+      },
+      {
+        "label": "今泉春江",
+        "faction": "無会派",
+        "member": "今泉春江",
+        "stance": "反対"
+      },
+      {
+        "label": "内谷邦彦",
+        "faction": "政新長井",
+        "member": "内谷邦彦",
+        "stance": "議長"
+      }
+    ]
+  }
+}

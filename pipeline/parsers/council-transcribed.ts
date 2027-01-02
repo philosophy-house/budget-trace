@@ -24,7 +24,7 @@ import { z } from "zod";
 import { readRawMeta } from "../lib/store";
 import type { CouncilCompositionDoc, CouncilFactionFact, SourceEntry } from "../types";
 
-export const PARSER_VERSION = "0.12.0";
+export const PARSER_VERSION = "0.13.0";
 
 /** 名前の字が原典に無くても書ける、会派に属さない議員の呼び名（`nameAbsentReason`） */
 const INDEPENDENT_NAMES = ["無所属", "無所属議員", "無会派", "会派に属さない議員", "会派に所属しない議員", "会派に所属していない議員", "会派を構成しない議員"];
@@ -244,7 +244,7 @@ const noFactionsSchema = z.discriminatedUnion("status", [
     text: z.string().min(2),
     /**
      * 名簿の議員1人ごとに「無会派」と書いてある議会（雲仙）。text（「無会派」）の出現数が定数（欠員を除く）と同じことを見る。
-     * 賛否表の無い議会で欠員があると数を決められないので使えない
+     * 賛否表の無い議会で欠員があるときは、同じ名簿の「現員14名」を totalText に書く（矢板・0.13.0）。現員 = 「無会派」の数で照合する
      */
     everyMember: z.literal(true).optional(),
     /**
@@ -2005,7 +2005,14 @@ export function parseCouncilTranscribed(
   // 賛否表の無い、会派の無い議会は、議員を1人も書き写していないので議席は定数で持つ（現員とは言わない。画面も定数だけを出す）
   const membersUnknown = opt.noFactions != null && factions.length === 0;
   if (membersUnknown && (opt.vacancies ?? 0) > 0) missing.push(`賛否表の無い noFactions の議会に vacancies は書きません（現員を出さない）`);
-  const seats = membersUnknown ? opt.teisu! : factions.reduce((s, f) => s + f.seats, 0);
+  // 全員が「無会派」の名簿に「現員N名」の印字があれば、欠員のある議会でも現員が分かる（矢板・0.13.0）。数は checkNoFactions の出現数と照合する
+  const everyMember = opt.noFactions?.status === "none" && opt.noFactions.everyMember === true;
+  const printedSeats = membersUnknown && everyMember && opt.totalText ? declaredNumber(opt.totalText.text) : null;
+  if (membersUnknown && opt.totalText) {
+    if (!everyMember || printedSeats == null || !/^現員数?\d+[人名]$/.test(norm(opt.totalText.text))) missing.push(`賛否表の無い noFactions の議会の totalText は、everyMember のときの「現員N名」だけです`);
+    if (opt.noFactions?.status === "none" && opt.totalText.url !== opt.noFactions.url) missing.push(`totalText の url は、「無会派」を数える名簿（${opt.noFactions.url}）にします`);
+  }
+  const seats = membersUnknown ? (printedSeats ?? opt.teisu!) : factions.reduce((s, f) => s + f.seats, 0);
   if (opt.noFactions) checkNoFactions(opt.noFactions);
   function checkNoFactions(nf: NonNullable<CouncilTranscribedOptions["noFactions"]>) {
     if (nf.status === "none") {
@@ -2373,7 +2380,8 @@ export function parseCouncilTranscribed(
         missing.push(`vacanciesText「${opt.vacanciesText}」${places.length ? `× ${places.length}か所` : ""}が欠員 ${opt.vacancies} と合いません`);
       }
     }
-    const expect = opt.teisu - (opt.vacancies ?? 0);
+    if (printedSeats != null && printedSeats < opt.teisu && !tv.some((v) => v.text.includes("欠員"))) missing.push(`現員 ${printedSeats} が定数 ${opt.teisu} より少ないのに、原典に「欠員」がありません`);
+    const expect = printedSeats != null && printedSeats <= opt.teisu ? printedSeats : opt.teisu - (opt.vacancies ?? 0);
     if (seats !== expect) missing.push(`現員 ${seats} が 定数 ${opt.teisu} − 欠員 ${opt.vacancies ?? 0} = ${expect} と合いません（書き落とし？）`);
   }
 

@@ -1,0 +1,26 @@
+{
+  "sourceId": "yaita-shigikai-r8",
+  "files": [
+    {
+      "filename": "gikai00005.html",
+      "sha256": "0b8efe432fd1db8de60e5e35519e3d21355ac728cf429f50a76f0049d93cb408",
+      "bytes": 46853,
+      "fetchedAt": "2027-01-02T07:09:30.835Z",
+      "fetchedFrom": "https://www.city.yaita.tochigi.jp/site/gikai/gikai00005.html"
+    },
+    {
+      "filename": "24065.pdf",
+      "sha256": "9c2721119b51d65df392ce3b39a3390b92992e014ffbec35a17dd92db42f6f08",
+      "bytes": 104856,
+      "fetchedAt": "2027-01-02T07:09:32.198Z",
+      "fetchedFrom": "https://www.city.yaita.tochigi.jp/uploaded/attachment/24065.pdf"
+    },
+    {
+      "filename": "gikai00001-2026.html",
+      "sha256": "16174c533b31ba2a233221bc206174db2692eaaef462b4428db613ab5e121b05",
+      "bytes": 26529,
+      "fetchedAt": "2027-01-02T07:09:32.858Z",
+      "fetchedFrom": "https://www.city.yaita.tochigi.jp/site/gikai/gikai00001-2026.html"
+    }
+  ]
+}
