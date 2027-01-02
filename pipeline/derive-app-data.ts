@@ -3,6 +3,7 @@
 // 巨大な normalized JSON をクライアントに import せず、必要な断面だけを
 // 決定的（タイムスタンプなし）に生成してコミットする。
 // 使い方: bun run pipeline:derive
+import { personalContact } from "./lib/private-raw";
 import {
   anyParsedDocSchema,
   archivesLedgerSchema,
@@ -73,15 +74,18 @@ function readMuniBudgetShards(): Record<string, MuniBudgetShardYear[]> {
 // 直リンクは中身だけ差し替えられ得るが、コピーはパース時点の版に固定されるため
 // 透明性が高い（ユーザー方針 2026-07-12）。未登録の URL は直リンクにフォールバック。
 /** いまの raw と一致している WARP の写し（data/warp.json） */
+/** 公開しない資料（registry の privateRaw）。写しは配らず、第三者の写しへのリンクも出さない */
+const PRIVATE_RAW = new Set(SOURCES.filter((s) => s.privateRaw).map((s) => s.id));
 const WARP_COPIES = new Map(
   loadWarpLedger().flatMap((e) => {
+    if (PRIVATE_RAW.has(e.sourceId)) return [];
     const sha = readRawMeta(e.sourceId)?.files.find((f) => f.fetchedFrom === e.url)?.sha256;
     return isUsableWarp(e, sha) ? [[warpKey(e.sourceId, e.url), e] as const] : [];
   }),
 );
 const ARCHIVES = (() => {
   const p = join(DATA_DIR, "archives.json");
-  const entries = existsSync(p) ? archivesLedgerSchema.parse(readJson(p)).entries : [];
+  const entries = (existsSync(p) ? archivesLedgerSchema.parse(readJson(p)).entries : []).filter((e) => !PRIVATE_RAW.has(e.sourceId));
   const out: Record<string, string> = Object.fromEntries(entries.map((e) => [e.url, e.waybackUrl]));
   // WARP の一致した写しは、Wayback の写しが無いか、raw と一致しないと分かっているときに使う（2027-01-01〜）
   const bad = new Set(entries.filter((e) => e.sha256Match === false).map((e) => e.url));
@@ -1884,7 +1888,8 @@ export const WAYBACK_BY_URL: Record<string, string> = ${JSON.stringify(byUrl, nu
     // 抜粋だけを原本にした資料（lib/excerpt.ts）は、許諾の区分によらず発行元の全体版へ向ける
     const meta = readRawMeta(s.id);
     excerptIssues.push(...excerptProblems(s, meta));
-    if (!restricted && !s.excerpts) continue;
+    // 公開しない資料（privateRaw）も、許諾の区分によらず全ファイルを発行元へ向ける
+    if (!restricted && !s.excerpts && !s.privateRaw) continue;
     if (restricted) sourceCount++;
     // registry 側の宛先（ファイル直リンク → ランディングページ）。fetchedFrom が使えないときの控え
     const registryUrl = s.urls?.[0] ?? s.url ?? s.landingPage ?? null;
@@ -1898,7 +1903,7 @@ export const WAYBACK_BY_URL: Record<string, string> = ${JSON.stringify(byUrl, nu
       );
     }
     for (const f of meta?.files ?? []) {
-      if (!restricted && !f.excerpt) continue;
+      if (!restricted && !f.excerpt && !s.privateRaw) continue;
       const from = f.fetchedFrom;
       const link: Omit<Link, "target"> | null = s.noDeepLink
         ? // ⚠ **`noDeepLink` でも mode は宛先で決める**（2026-08-23・レビュー指摘）— ここだけ `origin` を
@@ -1935,7 +1940,7 @@ export const WAYBACK_BY_URL: Record<string, string> = ${JSON.stringify(byUrl, nu
   const archiveOnly = Object.values(links).filter((l) => l.mode === "archive").length;
   const policyOut = `// このファイルは自動生成です。手で編集しないこと。
 // 再生成: bun run pipeline:derive
-// 発行元が二次利用を許諾していない一次資料（/coverage の「要許可」）と、必要なページだけの抜粋を原本にした資料の
+// 発行元が二次利用を許諾していない一次資料（/coverage の「要許可」）と、必要なページだけの抜粋を原本にした資料・公開しない資料の
 // 自サーバー配信コピー → 発行元（消えている資料は魚拓）のディープリンク。
 // 画面はこのキーに載っている資料だけ、ドロワーではなく外部リンクで開く。
 
@@ -1967,16 +1972,26 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = ${JSO
   // ここで列挙する**（載っていなければ 404）。判定は sync 時代と同じ: 配信の対象の種類で、フィクスチャでなく、
   // **いま作った `links`（要許可）に載っていないもの**。キーは NFC（バケットの置き場所と同じ）
   const served: Record<string, number> = {};
+  // 公開しない資料の出口の検査: 同じ中身が別の資料から配られない・書き写した値に住所や電話が無い
+  const privateSha = new Map([...PRIVATE_RAW].flatMap((id) => (readRawMeta(id)?.files ?? []).map((f) => [f.sha256, id] as const)));
+  for (const id of PRIVATE_RAW) {
+    const hit = existsSync(parsedPath(id)) ? personalContact(readJson(parsedPath(id))) : null;
+    if (hit) throw new Error(`${id}: 公開しない資料の${hit}らしいものが parsed に入っています（data/parsed は公開リポジトリに載ります）`);
+  }
   for (const metaFile of readdirSync(join(process.cwd(), "data", "raw-meta")).sort()) {
     if (!metaFile.endsWith(".json")) continue;
     const meta = JSON.parse(readFileSync(join(process.cwd(), "data", "raw-meta", metaFile), "utf8")) as {
       sourceId: string;
-      files: { filename: string; bytes: number }[];
+      files: { filename: string; bytes: number; sha256: string }[];
     };
     if (meta.sourceId.startsWith("fixture-")) continue;
+    // 登録の無い資料は、公開しない印も許諾の区分も分からないので配らない
+    if (!SOURCES.some((s) => s.id === meta.sourceId)) throw new Error(`${meta.sourceId}: raw-meta があるのに registry にありません（配ってよいか判断できない）`);
     for (const f of meta.files) {
       if (!/\.(pdf|html?|xlsx?|csv)$/i.test(f.filename)) continue;
       if (links[`/sources/${meta.sourceId}/${f.filename}`]) continue;
+      const owner = privateSha.get(f.sha256);
+      if (owner) throw new Error(`${meta.sourceId}/${f.filename}: ${owner} が公開しない資料（privateRaw）と同じ中身です。この資料にも privateRaw を書いてください`);
       served[`${meta.sourceId}/${f.filename}`.normalize("NFC")] = f.bytes;
     }
   }
@@ -8680,7 +8695,7 @@ export const BUDGET_DETAIL: Record<string, BudgetDetailYear[]> = ${JSON.stringif
   const archiveEntries = (() => {
     const p = join(DATA_DIR, "archives.json");
     if (!existsSync(p)) return [];
-    return archivesLedgerSchema.parse(readJson(p)).entries;
+    return archivesLedgerSchema.parse(readJson(p)).entries.filter((e) => !PRIVATE_RAW.has(e.sourceId));
   })();
   // ライセンス区分（licenseClassOf）はファイル冒頭に置いてある — この区分は /coverage の
   // 表示だけでなく、画面のエビデンスリンクを自サーバーのコピーから発行元へ切り替える

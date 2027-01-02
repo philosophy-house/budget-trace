@@ -585,7 +585,13 @@ if (unknownIds.length > 0) {
   console.error(`ソースが見つかりません: ${unknownIds.join(", ")}`);
   process.exit(1);
 }
-const targets = SOURCES.filter((s) => !s.fixture && (ids.length === 0 || ids.includes(s.id)));
+// 公開しない資料（registry の privateRaw）は、掲載ページも含めて第三者のサーバーに写しを作らない
+const privateIds = ids.filter((id) => SOURCES.some((s) => s.id === id && s.privateRaw));
+if (privateIds.length > 0) {
+  console.error(`公開しない資料（privateRaw）は魚拓に登録しません: ${privateIds.join(", ")}`);
+  process.exit(1);
+}
+const targets = SOURCES.filter((s) => !s.fixture && !s.privateRaw && (ids.length === 0 || ids.includes(s.id)));
 if (targets.length === 0) {
   console.error(`対象のソースがありません（fixture だけ）: ${ids.join(", ")}`);
   process.exit(1);

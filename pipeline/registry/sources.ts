@@ -8,6 +8,7 @@
 // - 直リンクが取れない/自動取得が禁止されている資料は url: null にして
 //   `bun run pipeline:ingest <sourceId> <ファイルパス>` で手動投入する
 // ============================================================================
+import { personalContact } from "../lib/private-raw";
 import { sourceEntrySchema, type SourceEntry } from "../types";
 import { eraYear } from "../lib/fy";
 // 札幌の事業評価調書は1事業1PDF（一般会計634件）。URL 台帳は収集器が生成する（#127）
@@ -95595,6 +95596,18 @@ for (const s of SOURCES) sourceEntrySchema.parse(s);
     return t.normalize("NFC").toLowerCase();
   };
   const owner = new Map<string, { id: string; url: string }>();
+  // 公開しない資料（privateRaw）の URL を、印の無い資料が持っていると、そちらから配信・登録される。
+  // 電話番号や住所を書き写すと、公開リポジトリに載る（parsed の側は derive が見る）
+  const priv = new Map<string, string>();
+  for (const s of SOURCES) if (s.privateRaw) {
+    for (const u of s.urls ?? [s.url]) if (u) priv.set(sameDoc(u), s.id);
+    const hit = personalContact({ o: s.parserOptions, t: s.title, r: s.privateRaw });
+    if (hit) throw new Error(`${s.id}: 公開しない資料の住所か電話番号らしいもの（${hit}）が registry に書かれています`);
+  }
+  if (priv.size > 0) for (const s of SOURCES) if (!s.privateRaw) for (const u of [...(s.urls ?? []), s.url, s.landingPage]) {
+    const id = u && priv.get(sameDoc(u));
+    if (id) throw new Error(`${s.id}: ${u} は ${id} が公開しない資料（privateRaw）です。この資料にも privateRaw を書いてください`);
+  }
   for (const s of SOURCES) for (const e of s.excerpts ?? []) {
     if ((s.urls ?? [s.url]).filter((u) => u === e.url).length !== 1) throw new Error(`${s.id}: excerpts の ${e.url} が urls に（同じ字で1回だけ）ありません`);
     if (owner.has(sameDoc(e.url)) && owner.get(sameDoc(e.url))!.id === s.id) throw new Error(`${s.id}: excerpts に ${e.url} が2回あります`);
