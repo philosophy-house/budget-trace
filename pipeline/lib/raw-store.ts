@@ -138,7 +138,8 @@ export async function uploadRawFile(sourceId: string, filename: string, localPat
       throw new Error(
         `バケットの ${name} は中身が違います（発行元が資料を差し替えた可能性）。パイプラインからは上書きできません。\n` +
           `  前の版と見比べたうえで、人が置き換えてください: gcloud storage cp '${localPath}' 'gs://${RAW_BUCKET}/${name}' --configuration=budget-trace\n` +
-          "  （バケットはバージョニングつきなので、前の版は残ります）",
+          "  （バケットはバージョニングつきなので、前の版は残ります）\n" +
+          `  置き換えたら、もう一度 pipeline:fetch / pipeline:ingest を流してください（raw-meta は前の版に戻っています）。置き換えないなら手元の ${localPath} を消してください`,
       );
     }
     lastError = `HTTP ${res.status} ${(await res.text()).slice(0, 200)}`;

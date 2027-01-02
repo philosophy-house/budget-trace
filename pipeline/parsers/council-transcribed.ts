@@ -590,8 +590,7 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
       const lastSym = Math.max(...line.slice(end + 1).filter((o) => keys.includes(norm(o.text))).map((o) => o.x1));
       // 賛成・反対の数の欄が最後の記号より右にある表（青梅: 「23」「0」）も同じ扱い（0.15.0）
       const rest = line.slice(end + 1).filter((o) => !keys.includes(norm(o.text)) && norm(o.text).length > 0 && !((o.x1 <= firstSym || o.x0 >= lastSym) && printed.includes(norm(o.text))));
-      // 記号の無い列が縦に結合され、予算の行に何も印字が無い表（青梅の「議長」）は余る字が0個になる。0個なら捨てた字は無い（0.15.0）
-      if (rest.length !== blanks && rest.length !== 0) {
+      if (rest.length !== blanks) {
         reason = `座標で読んだ予算の行に、凡例に無い字が ${rest.length} 個あります（${rest.map((o) => o.text).join("")}）。${blanks} 個であること`;
         continue;
       }

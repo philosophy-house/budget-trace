@@ -12,6 +12,7 @@ import { tmpdir } from "node:os";
 import { SOURCES, findSource } from "./registry/sources";
 import { rawDir, rawMetaPath, registerRawFile, readRawMeta, writeJson } from "./lib/store";
 import { uploadRawFile } from "./lib/raw-store";
+import { registerAndUpload } from "./lib/raw-register";
 import { isWaybackUrl, waFetch } from "./lib/wayback-client";
 import { takeWarpSlot, WARP_DAILY_REQUESTS } from "./lib/archive-state";
 import { makeExcerpt, pagesLabel, refuseWhole, sha256Hex } from "./lib/excerpt";
@@ -131,17 +132,7 @@ async function fetchOne(id: string, url: string): Promise<void> {
   const tmp = join(tmpdir(), filename);
   mkdirSync(tmpdir(), { recursive: true });
   writeFileSync(tmp, buf);
-  const before = readRawMeta(id);
-  const { meta } = registerRawFile(id, tmp, url);
-  const f = meta.files.find((x) => x.filename === filename)!;
-  // 原本の置き場は GCS のバケット（git には raw-meta だけが載る）。送れなければ throw して止める — 送らずに進むと
-  // 「raw-meta だけコミットされて原本がどこにも無い」になる（CI の raw-store-check が落とす）
-  // 送れなかったとき（「中身が違う」など）は raw-meta を元に戻す。戻さないと、置き場にあるものと違う来歴が残る（北秋田で実害・2027-01-02）
-  const sent = await uploadRawFile(id, filename, join(rawDir(id), filename)).catch((e: unknown) => {
-    if (before) writeJson(rawMetaPath(id), before);
-    else rmSync(rawMetaPath(id), { force: true });
-    throw e;
-  });
+  const { file: f, sent } = await registerAndUpload(id, tmp, filename, url);
   console.log(
     `✓ ${id}/${filename} (${f.bytes.toLocaleString()} bytes, sha256=${f.sha256.slice(0, 12)}…)` +
       (sent === "same" ? "・バケットに同じものがある" : "・バケットへ送った"),
