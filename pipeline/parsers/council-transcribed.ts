@@ -2002,7 +2002,8 @@ export function parseCouncilTranscribed(
   // 議員が全員離れた会派（members が空）は議決時の構成に出さない。賛否の照合もこの並びで行う
   const factions = factionsAll.filter((f) => f.seats > 0);
   const factionsLive = opt.factions.filter((f) => f.members.length > 0);
-  // 賛否表の無い、会派の無い議会は、議員を1人も書き写していないので議席は定数で持つ（現員とは言わない。画面も定数だけを出す）
+  // 賛否表の無い、会派の無い議会は、議員を1人も書き写していないので議席は定数で持つ（現員とは言わない。画面も定数だけを出す）。
+  // 例外は、everyMember の名簿に「現員N名」の印字があるとき（下の printedSeats）
   const membersUnknown = opt.noFactions != null && factions.length === 0;
   if (membersUnknown && (opt.vacancies ?? 0) > 0) missing.push(`賛否表の無い noFactions の議会に vacancies は書きません（現員を出さない）`);
   // 全員が「無会派」の名簿に「現員N名」の印字があれば、欠員のある議会でも現員が分かる（矢板・0.13.0）。数は checkNoFactions の出現数と照合する
