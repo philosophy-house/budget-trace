@@ -1,0 +1,44 @@
+{
+  "sourceId": "arida-shigikai-r8",
+  "files": [
+    {
+      "filename": "gikaidayori91.p3.pdf",
+      "sha256": "f1c031eab3ef017d8d10cda6acb9d873f2591eedc5bb9780c93ca24c200aa48e",
+      "bytes": 478490,
+      "fetchedAt": "2027-01-02T05:25:52.310Z",
+      "fetchedFrom": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/001/787/gikaidayori91.pdf",
+      "excerpt": {
+        "pages": [
+          3
+        ],
+        "originalPages": 12,
+        "originalSha256": "fa36e1dd88d493ae5190926c58322ac3d913c80e981a88173ac4a52c792825ea",
+        "originalBytes": 4504225,
+        "reason": "表紙に子どもの写真、別のページに高校生の氏名・学校名・顔写真がある。残した p.3（議会構成一覧表と会派構成）は、氏名が議員だけで、写真は無い（2027-01-02 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "gikaidayori93.p9.pdf",
+      "sha256": "6b7e54c73bac1e0b4c52bebf752f2144fbc10e71a894eb8ad43debd1cb64fae5",
+      "bytes": 543304,
+      "fetchedAt": "2027-01-02T05:25:57.096Z",
+      "fetchedFrom": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/001/787/gikaidayori93.pdf",
+      "excerpt": {
+        "pages": [
+          9
+        ],
+        "originalPages": 12,
+        "originalSha256": "3ebee6c6786aa8ca02eb39e1bfee0df806cb9e86701d6ccd6b089604fadbe832",
+        "originalBytes": 4921321,
+        "reason": "ほかのページに、高校生の活動と中学校の入学式の記事がある。残した p.9（議案審議結果表）に、氏名と写真は無い（2027-01-02 に画像と文字で確認）"
+      }
+    },
+    {
+      "filename": "4_r08_02_giansingi.pdf",
+      "sha256": "1f8264d7819a4afc2d081aa7f027053ff293e9f94f7bd3589cd5db44d158c96d",
+      "bytes": 369765,
+      "fetchedAt": "2027-01-02T05:25:57.895Z",
+      "fetchedFrom": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/005/615/4_r08_02_giansingi.pdf"
+    }
+  ]
+}

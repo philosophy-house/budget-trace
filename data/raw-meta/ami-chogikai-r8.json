@@ -5,22 +5,38 @@
       "filename": "R08_1st_teirei_gian.pdf",
       "sha256": "4c6fd07353ede621ebc6249c2bb9abcade1112cb52f097c212fc2a9eb723a4c2",
       "bytes": 171104,
-      "fetchedAt": "2026-12-31T02:56:34.995Z",
+      "fetchedAt": "2027-01-02T05:15:23.758Z",
       "fetchedFrom": "https://www.town.ami.lg.jp/cmsfiles/contents/0000000/307/R08_1st_teirei_gian.pdf"
     },
     {
       "filename": "e058RG00000011.html",
       "sha256": "af40fd76b77fe8375bf9c0db9bcac8218f78b84fb78b1586e2805762beb32569",
       "bytes": 59059,
-      "fetchedAt": "2026-12-31T02:56:37.745Z",
+      "fetchedAt": "2027-01-02T05:15:26.343Z",
       "fetchedFrom": "https://www1.g-reiki.net/town.ami/reiki_honbun/e058RG00000011.html"
     },
     {
       "filename": "e058RG00000012.html",
       "sha256": "54dbb590a93805c86222e3263cb0ba5213f61fdd21071527e37949adf6c9e00c",
       "bytes": 9302,
-      "fetchedAt": "2026-12-31T02:56:38.730Z",
+      "fetchedAt": "2027-01-02T05:15:28.553Z",
       "fetchedFrom": "https://www1.g-reiki.net/town.ami/reiki_honbun/e058RG00000012.html"
+    },
+    {
+      "filename": "gikai_188.p6.pdf",
+      "sha256": "ea744c6488efb518eeb009579fb3462b272845269480c4b8deab1a31f49ad389",
+      "bytes": 925590,
+      "fetchedAt": "2027-01-02T05:15:36.169Z",
+      "fetchedFrom": "https://www.town.ami.lg.jp/cmsfiles/contents/0000000/243/gikai_188.pdf",
+      "excerpt": {
+        "pages": [
+          6
+        ],
+        "originalPages": 15,
+        "originalSha256": "aef68e8e6b1c4e36b990d8973dd18e657c01e1934a91a2d944141988fc7351c0",
+        "originalBytes": 5482188,
+        "reason": "ほかのページに、研修の外部講師の氏名などがある。残した p.6（印刷の10・11ページ。討論と賛否の表）は、氏名と顔写真が議員だけ（2027-01-02 に画像と文字で確認）"
+      }
     }
   ]
 }

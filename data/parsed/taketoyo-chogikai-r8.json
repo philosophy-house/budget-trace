@@ -2,8 +2,8 @@
   "docType": "council-composition",
   "sourceId": "taketoyo-chogikai-r8",
   "parser": "council-transcribed",
-  "parserVersion": "0.8.23",
-  "parsedAt": "2026-11-03T16:29:19.666Z",
+  "parserVersion": "0.11.3",
+  "parsedAt": "2027-01-02T05:16:08.955Z",
   "fiscalYear": "R8",
   "body": "武豊町議会",
   "seats": 16,
@@ -106,5 +106,108 @@
     }
   },
   "rosterTitle": "会派結成状況（会派結成状況一覧表・更新日 2026年1月8日）国立国会図書館 WARP 2026-02-08 収集",
-  "resultTitle": "令和８年 第１回武豊町議会定例会議決結果"
+  "resultTitle": "令和８年 第１回武豊町議会定例会議決結果",
+  "votes": {
+    "basis": "member",
+    "sourceTitle": "議会たけとよ No.195（2026年5月1日発行）p.8 採決結果で意見が分かれた議案（3月定例会）",
+    "sourceFile": "195all.p5.pdf",
+    "columns": [
+      {
+        "label": "石原壽朗",
+        "faction": "あさひ",
+        "member": "石原壽朗",
+        "stance": "賛成"
+      },
+      {
+        "label": "谷川健一郎",
+        "faction": "あさひ",
+        "member": "谷川健一郎",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木絢賀",
+        "faction": "あさひ",
+        "member": "鈴木絢賀",
+        "stance": "賛成"
+      },
+      {
+        "label": "石川喜次",
+        "faction": "あさひ",
+        "member": "石川喜次",
+        "stance": "賛成"
+      },
+      {
+        "label": "青木信哉",
+        "faction": "きずな",
+        "member": "青木信哉",
+        "stance": "賛成"
+      },
+      {
+        "label": "鈴木一也",
+        "faction": "きずな",
+        "member": "鈴木一也",
+        "stance": "反対"
+      },
+      {
+        "label": "鳥居美和",
+        "faction": "公明党議員団",
+        "member": "鳥居美和",
+        "stance": "賛成"
+      },
+      {
+        "label": "甲斐百合子",
+        "faction": "公明党議員団",
+        "member": "甲斐百合子",
+        "stance": "賛成"
+      },
+      {
+        "label": "南賢治",
+        "faction": "政和クラブ",
+        "member": "南賢治",
+        "stance": "反対"
+      },
+      {
+        "label": "福本貴久",
+        "faction": "たけとよ",
+        "member": "福本貴久",
+        "stance": "賛成"
+      },
+      {
+        "label": "久野勇",
+        "faction": "たけとよ",
+        "member": "久野勇",
+        "stance": "賛成"
+      },
+      {
+        "label": "櫻井雅美",
+        "faction": "無会派",
+        "member": "櫻井雅美",
+        "stance": "賛成"
+      },
+      {
+        "label": "梶田進",
+        "faction": "無会派",
+        "member": "梶田進",
+        "stance": "反対"
+      },
+      {
+        "label": "松本万之",
+        "faction": "無会派",
+        "member": "松本万之",
+        "stance": "賛成"
+      },
+      {
+        "label": "本村強",
+        "faction": "無会派",
+        "member": "本村強",
+        "stance": "賛成"
+      },
+      {
+        "label": "石川よしはる",
+        "faction": "政和クラブ",
+        "member": "石川よしはる",
+        "stance": "議長"
+      }
+    ]
+  }
 }

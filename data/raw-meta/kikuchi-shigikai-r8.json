@@ -5,22 +5,38 @@
       "filename": "3a4aa97aa8669de6f050552bd8e80486.pdf",
       "sha256": "2fad6213310eae65b6f5f6036d805abc34bc3d5f10949101881a6da494a842b0",
       "bytes": 56845,
-      "fetchedAt": "2026-12-26T11:49:21.934Z",
+      "fetchedAt": "2027-01-02T05:15:23.866Z",
       "fetchedFrom": "https://www.city.kikuchi.lg.jp/dl/3a4aa97aa8669de6f050552bd8e80486.pdf"
     },
     {
       "filename": "r190RG00000020.html",
       "sha256": "f9a17964d6f77b79b1e410c832fb2c49b90d9a8fe44aa0a46b84b49b73af87d8",
       "bytes": 55079,
-      "fetchedAt": "2026-12-26T11:49:22.619Z",
+      "fetchedAt": "2027-01-02T05:15:25.820Z",
       "fetchedFrom": "https://www1.g-reiki.net/city.kikuchi/reiki_honbun/r190RG00000020.html"
     },
     {
       "filename": "2e89950c4c97a35ed0a83e7ca113454d.pdf",
       "sha256": "358cdc3fbfb302d5f50cfc7a5fdb86ec6cd89bc30e5787dc5f1d8fe2e8e9113d",
       "bytes": 2931830,
-      "fetchedAt": "2026-12-26T11:49:23.645Z",
+      "fetchedAt": "2027-01-02T05:15:35.604Z",
       "fetchedFrom": "https://www.city.kikuchi.lg.jp/dl/2e89950c4c97a35ed0a83e7ca113454d.pdf"
+    },
+    {
+      "filename": "0e884bf245c8f5b0f97202938b9c0e39.p2.pdf",
+      "sha256": "2ea9a180aba921e5a85875985cd468cf15289db3484bb0cc4b7881f8a8d28778",
+      "bytes": 118479,
+      "fetchedAt": "2027-01-02T05:15:45.274Z",
+      "fetchedFrom": "https://www.city.kikuchi.lg.jp/dl/0e884bf245c8f5b0f97202938b9c0e39.pdf",
+      "excerpt": {
+        "pages": [
+          2
+        ],
+        "originalPages": 16,
+        "originalSha256": "70d8dfd309907f65f87160949e92438e542cf50a616d39d08fb1ba23c3e144de",
+        "originalBytes": 11187019,
+        "reason": "表紙に、題字を書いた児童の氏名・学校・学年がある。残した p.2（議決結果と賛否の表）は、氏名が議員だけで、写真は無い（2027-01-02 に画像と文字で確認）"
+      }
     }
   ]
 }

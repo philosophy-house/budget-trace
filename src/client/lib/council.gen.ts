@@ -45841,7 +45841,7 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "decidedDateLabel": "令和8年3月24日",
         "result": "原案可決"
       },
-      "sourceTitle": "令和8年度 武豊町議会の構成（会派別議席数）と当初予算の議決",
+      "sourceTitle": "令和8年度 武豊町議会の構成（会派別議席数・賛否）と当初予算の議決",
       "roster": {
         "title": "会派結成状況（会派結成状況一覧表・更新日 2026年1月8日）国立国会図書館 WARP 2026-02-08 収集",
         "localUrl": "/sources/taketoyo-chogikai-r8/1002820_warp20260208.html",
@@ -45855,7 +45855,143 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "archiveUrl": "https://web.archive.org/web/20261103130218/https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/300/r8_1giketsukekka.pdf"
       },
       "minutesUrl": null,
-      "newsletterUrl": null
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "反対": 3,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "あさひ",
+            "counts": {
+              "賛成": 4
+            },
+            "members": [
+              {
+                "name": "石原壽朗",
+                "stance": "賛成"
+              },
+              {
+                "name": "谷川健一郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木絢賀",
+                "stance": "賛成"
+              },
+              {
+                "name": "石川喜次",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "きずな",
+            "counts": {
+              "賛成": 1,
+              "反対": 1
+            },
+            "members": [
+              {
+                "name": "青木信哉",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木一也",
+                "stance": "反対"
+              }
+            ]
+          },
+          {
+            "faction": "公明党議員団",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "鳥居美和",
+                "stance": "賛成"
+              },
+              {
+                "name": "甲斐百合子",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "政和クラブ",
+            "counts": {
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "南賢治",
+                "stance": "反対"
+              },
+              {
+                "name": "石川よしはる",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "たけとよ",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "福本貴久",
+                "stance": "賛成"
+              },
+              {
+                "name": "久野勇",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 3,
+              "反対": 1
+            },
+            "members": [
+              {
+                "name": "櫻井雅美",
+                "stance": "賛成"
+              },
+              {
+                "name": "梶田進",
+                "stance": "反対"
+              },
+              {
+                "name": "松本万之",
+                "stance": "賛成"
+              },
+              {
+                "name": "本村強",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "議会たけとよ No.195（2026年5月1日発行）p.8 採決結果で意見が分かれた議案（3月定例会）",
+          "localUrl": "/sources/taketoyo-chogikai-r8/195all.p5.pdf",
+          "originUrl": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/683/195all.pdf",
+          "archiveUrl": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/683/195all.pdf"
+        }
+      }
     }
   ],
   "240001": [
@@ -62012,6 +62148,81 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "302040": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "有田市議会",
+      "seats": 14,
+      "asOf": "2026-03-19",
+      "asOfLabel": "2026年3月19日",
+      "factions": [
+        {
+          "name": "友和クラブ",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "政有会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "有志会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "未来共創",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "仁政会",
+          "seats": 2,
+          "isIndependent": false
+        },
+        {
+          "name": "日本維新の会",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "無所属（西口正助）",
+          "seats": 1,
+          "isIndependent": true
+        }
+      ],
+      "resolution": {
+        "billNo": "議案第21号",
+        "billName": "令和8年度有田市一般会計予算",
+        "sessionLabel": "令和８年有田市議会２月定例会",
+        "decidedDate": "2026-03-19",
+        "decidedDateLabel": "令和8年3月19日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 有田市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "ありだ市議会だより第91号（2025年12月）会派構成",
+        "localUrl": "/sources/arida-shigikai-r8/gikaidayori91.p3.pdf",
+        "originUrl": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/001/787/gikaidayori91.pdf",
+        "archiveUrl": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/001/787/gikaidayori91.pdf"
+      },
+      "result": {
+        "title": "ありだ市議会だより第93号（2026年5月）2月定例会 議案審議結果表",
+        "localUrl": "/sources/arida-shigikai-r8/gikaidayori93.p9.pdf",
+        "originUrl": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/001/787/gikaidayori93.pdf",
+        "archiveUrl": "https://www.city.arida.lg.jp/_res/projects/default_project/_page_/001/001/787/gikaidayori93.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "302066": [
     {
       "fy": "R8",
@@ -63177,6 +63388,73 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
           "archiveUrl": "https://web.archive.org/web/20261225103526/https://www.city.sakaiminato.lg.jp/upload/user/00114697-uCnuyn.pdf"
         }
       }
+    }
+  ],
+  "313645": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "三朝町議会",
+      "seats": 10,
+      "teisu": 10,
+      "asOf": "2026-03-23",
+      "asOfLabel": "2026年3月23日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案第8号",
+        "billName": "令和８年度一般会計予算",
+        "sessionLabel": "第２回 三朝町議会定例会",
+        "decidedDate": "2026-03-23",
+        "decidedDateLabel": "令和8年3月23日",
+        "result": "可決"
+      },
+      "sourceTitle": "令和8年度 三朝町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "三朝町議会構成（令和7年11月18日現在）",
+            "source": {
+              "title": "三朝町議会構成（令和7年11月18日現在）",
+              "localUrl": "/sources/misasa-chogikai-r8/66372.pdf",
+              "originUrl": "https://www.town.misasa.tottori.jp/files/66372.pdf",
+              "archiveUrl": "https://www.town.misasa.tottori.jp/files/66372.pdf"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "みささ議会だより 第146号（令和8年4月）",
+            "source": null
+          },
+          {
+            "kind": "例規集",
+            "title": "三朝町例規集 議会の編の目次（令和8年9月30日現在）",
+            "source": {
+              "title": "三朝町例規集 議会の編の目次（令和8年9月30日現在）",
+              "localUrl": "/sources/misasa-chogikai-r8/r_taikei_02.html",
+              "originUrl": "http://www.town.misasa.tottori.jp/~misasa01/NewReiki/reiki_taikei/r_taikei_02.html",
+              "archiveUrl": "http://www.town.misasa.tottori.jp/~misasa01/NewReiki/reiki_taikei/r_taikei_02.html"
+            }
+          },
+          {
+            "kind": "政務活動費",
+            "title": "政務活動費の条例・公開ページ",
+            "source": null,
+            "absent": true
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "みささ議会だより 第146号（令和8年4月）p.4 令和８年度 一般会計予算を可決",
+        "localUrl": "/sources/misasa-chogikai-r8/67871.p4.pdf",
+        "originUrl": "https://www.town.misasa.tottori.jp/files/67871.pdf",
+        "archiveUrl": "https://www.town.misasa.tottori.jp/files/67871.pdf"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
     }
   ],
   "313718": [
@@ -64638,13 +64916,13 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       ],
       "resolution": {
         "billNo": "議案第22号",
-        "billName": "令和8年度島根県江津市一般会計予算を定めることについて",
+        "billName": "令和8年度島根県江津市一般会計予算",
         "sessionLabel": "令和８年 第１回 議会定例会",
         "decidedDate": "2026-03-18",
         "decidedDateLabel": "令和8年3月18日",
         "result": "原案可決"
       },
-      "sourceTitle": "令和8年度 江津市議会の構成（会派別議席数）と当初予算の議決",
+      "sourceTitle": "令和8年度 江津市議会の構成（会派別議席数・賛否）と当初予算の議決",
       "roster": {
         "title": "市政と議会の概要 令和8年版 p.9「（３）会派別議員」",
         "localUrl": "/sources/gotsu-shigikai-r8/21522.pdf",
@@ -64658,7 +64936,133 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "archiveUrl": "https://web.archive.org/web/20261225103501/https://www.city.gotsu.lg.jp/uploaded/attachment/20760.pdf"
       },
       "minutesUrl": null,
-      "newsletterUrl": null
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 13,
+          "反対": 2,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "新政クラブ",
+            "counts": {
+              "賛成": 9
+            },
+            "members": [
+              {
+                "name": "森元健二",
+                "stance": "賛成"
+              },
+              {
+                "name": "渡辺信明",
+                "stance": "賛成"
+              },
+              {
+                "name": "坂田優美",
+                "stance": "賛成"
+              },
+              {
+                "name": "寺前克宏",
+                "stance": "賛成"
+              },
+              {
+                "name": "下谷忠広",
+                "stance": "賛成"
+              },
+              {
+                "name": "坂手洋介",
+                "stance": "賛成"
+              },
+              {
+                "name": "鍛治恵巳子",
+                "stance": "賛成"
+              },
+              {
+                "name": "藤間義明",
+                "stance": "賛成"
+              },
+              {
+                "name": "河野正行",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "市民クラブ",
+            "counts": {
+              "賛成": 2
+            },
+            "members": [
+              {
+                "name": "植田圭介",
+                "stance": "賛成"
+              },
+              {
+                "name": "植田好雄",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "日本共産党江津市議会議員団",
+            "counts": {
+              "反対": 2
+            },
+            "members": [
+              {
+                "name": "多田伸治",
+                "stance": "反対"
+              },
+              {
+                "name": "森川佳英",
+                "stance": "反対"
+              }
+            ]
+          },
+          {
+            "faction": "創政クラブ",
+            "counts": {
+              "賛成": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "森脇悦朗",
+                "stance": "賛成"
+              },
+              {
+                "name": "石橋孝義",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "会派に属しない議員（山根兼三郎）",
+            "counts": {
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "山根兼三郎",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "江津市議会だより 第167号（令和8年5月1日発行）p.9 議決結果【第1回議会定例会】",
+          "localUrl": "/sources/gotsu-shigikai-r8/20991.p9.pdf",
+          "originUrl": "https://www.city.gotsu.lg.jp/uploaded/attachment/20991.pdf",
+          "archiveUrl": "https://www.city.gotsu.lg.jp/uploaded/attachment/20991.pdf"
+        }
+      }
     }
   ],
   "323861": [
@@ -77865,6 +78269,72 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "newsletterUrl": null
     }
   ],
+  "424111": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "新上五島町議会",
+      "seats": 14,
+      "teisu": 14,
+      "asOf": "2026-03-13",
+      "asOfLabel": "2026年3月13日",
+      "factions": [],
+      "resolution": {
+        "billNo": "議案13",
+        "billName": "令和８年度新上五島町一般会計予算",
+        "sessionLabel": "令和８年 第１回定例会",
+        "decidedDate": "2026-03-13",
+        "decidedDateLabel": "令和8年3月13日",
+        "result": "原案可決"
+      },
+      "sourceTitle": "令和8年度 新上五島町議会の構成（会派の記載なし）と当初予算の議決",
+      "membersKnown": false,
+      "noFactions": {
+        "status": "not-found",
+        "checked": [
+          {
+            "kind": "議員名簿",
+            "title": "新上五島町議会議員名簿（令和7年5月1日現在）",
+            "source": {
+              "title": "新上五島町議会議員名簿（令和7年5月1日現在）",
+              "localUrl": "/sources/shinkamigoto-chogikai-r8/議員名簿_ＨＰ用-写真付（編集用）.pdf",
+              "originUrl": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=00239&fileid=00000016&/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF_%EF%BC%A8%EF%BC%B0%E7%94%A8-%E5%86%99%E7%9C%9F%E4%BB%98%EF%BC%88%E7%B7%A8%E9%9B%86%E7%94%A8%EF%BC%89.pdf&disp=inline",
+              "archiveUrl": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=00239&fileid=00000016&/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF_%EF%BC%A8%EF%BC%B0%E7%94%A8-%E5%86%99%E7%9C%9F%E4%BB%98%EF%BC%88%E7%B7%A8%E9%9B%86%E7%94%A8%EF%BC%89.pdf&disp=inline"
+            }
+          },
+          {
+            "kind": "議会だより",
+            "title": "しんかみごとう議会だより 第88号",
+            "source": null
+          },
+          {
+            "kind": "議会基本条例",
+            "title": "新上五島町議会基本条例（平成24年条例第20号）",
+            "source": {
+              "title": "新上五島町議会基本条例（平成24年条例第20号）",
+              "localUrl": "/sources/shinkamigoto-chogikai-r8/議会基本条例.pdf",
+              "originUrl": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=00591&fileid=00000016&/%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B.pdf&disp=inline",
+              "archiveUrl": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=00591&fileid=00000016&/%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B.pdf&disp=inline"
+            }
+          },
+          {
+            "kind": "会議録",
+            "title": "令和8年第1回定例会 会議録（3月3日〜13日）",
+            "source": null
+          }
+        ]
+      },
+      "roster": null,
+      "result": {
+        "title": "令和8年第1回新上五島町議会定例会 会議録 上程案件及び処理結果",
+        "localUrl": "/sources/shinkamigoto-chogikai-r8/R08.03　令和８年第１回新上五島町議会定例会（副本）R8.3.3-11.p1,7,170.pdf",
+        "originUrl": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=07833&fileid=00000017&/R08.03%E3%80%80%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%96%B0%E4%B8%8A%E4%BA%94%E5%B3%B6%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%88%E5%89%AF%E6%9C%AC%EF%BC%89R8.3.3-11.pdf&disp=inline",
+        "archiveUrl": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=07833&fileid=00000017&/R08.03%E3%80%80%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%96%B0%E4%B8%8A%E4%BA%94%E5%B3%B6%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%88%E5%89%AF%E6%9C%AC%EF%BC%89R8.3.3-11.pdf&disp=inline"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null
+    }
+  ],
   "430005": [
     {
       "fy": "R8",
@@ -78960,11 +79430,16 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "fy": "R8",
       "fyLabel": "令和8年度 当初予算",
       "body": "菊池市議会",
-      "seats": 20,
-      "teisu": 20,
+      "seats": 18,
       "asOf": "2026-03-19",
       "asOfLabel": "2026年3月19日",
-      "factions": [],
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 18,
+          "isIndependent": true
+        }
+      ],
       "resolution": {
         "billNo": "議案第26号",
         "billName": "令和８年度菊池市一般会計予算",
@@ -78973,8 +79448,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "decidedDateLabel": "令和8年3月19日",
         "result": "原案可決"
       },
-      "sourceTitle": "令和8年度 菊池市議会の構成（会派の記載なし）と当初予算の議決",
-      "membersKnown": false,
+      "sourceTitle": "令和8年度 菊池市議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
       "noFactions": {
         "status": "not-found",
         "checked": [
@@ -79008,7 +79483,110 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "archiveUrl": "https://web.archive.org/web/20260810203954/https://www.city.kikuchi.lg.jp/dl/3a4aa97aa8669de6f050552bd8e80486.pdf"
       },
       "minutesUrl": null,
-      "newsletterUrl": null
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 13,
+          "反対": 4,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 13,
+              "反対": 4,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "城太志郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "安武睦夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "稲継智康",
+                "stance": "賛成"
+              },
+              {
+                "name": "古田浩敏",
+                "stance": "賛成"
+              },
+              {
+                "name": "島春代",
+                "stance": "賛成"
+              },
+              {
+                "name": "大山宝治",
+                "stance": "反対"
+              },
+              {
+                "name": "田中教之",
+                "stance": "賛成"
+              },
+              {
+                "name": "福島英德",
+                "stance": "反対"
+              },
+              {
+                "name": "緒方哲郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "後藤英夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "猿渡美智子",
+                "stance": "賛成"
+              },
+              {
+                "name": "荒木崇之",
+                "stance": "反対"
+              },
+              {
+                "name": "工藤圭一郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "二ノ文伸元",
+                "stance": "賛成"
+              },
+              {
+                "name": "泉田栄一朗",
+                "stance": "賛成"
+              },
+              {
+                "name": "木下雄二",
+                "stance": "反対"
+              },
+              {
+                "name": "山瀬義也",
+                "stance": "賛成"
+              },
+              {
+                "name": "水上隆光",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "菊池市議会だより Vol.85（令和8年6月1日号）p.2 賛否表",
+          "localUrl": "/sources/kikuchi-shigikai-r8/0e884bf245c8f5b0f97202938b9c0e39.p2.pdf",
+          "originUrl": "https://www.city.kikuchi.lg.jp/dl/0e884bf245c8f5b0f97202938b9c0e39.pdf",
+          "archiveUrl": "https://www.city.kikuchi.lg.jp/dl/0e884bf245c8f5b0f97202938b9c0e39.pdf"
+        }
+      }
     }
   ],
   "432130": [
@@ -82601,7 +83179,13 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "teisu": 14,
       "asOf": "2026-03-25",
       "asOfLabel": "2026年3月25日",
-      "factions": [],
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 14,
+          "isIndependent": true
+        }
+      ],
       "resolution": {
         "billNo": "議案第19号",
         "billName": "令和８年度西之表市一般会計予算",
@@ -82610,8 +83194,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "decidedDateLabel": "令和8年3月25日",
         "result": "原案可決"
       },
-      "sourceTitle": "令和8年度 西之表市議会の構成（会派の記載なし）と当初予算の議決",
-      "membersKnown": false,
+      "sourceTitle": "令和8年度 西之表市議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
       "noFactions": {
         "status": "not-found",
         "checked": [
@@ -82650,7 +83234,94 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "archiveUrl": "https://web.archive.org/web/20261226133419/https://www.city.nishinoomote.lg.jp/material/files/group/46/R81Hkekka.pdf"
       },
       "minutesUrl": null,
-      "newsletterUrl": null
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 10,
+          "反対": 3,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 10,
+              "反対": 3,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "田添辰郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "和田香穂里",
+                "stance": "反対"
+              },
+              {
+                "name": "橋口美幸",
+                "stance": "反対"
+              },
+              {
+                "name": "杉為昭",
+                "stance": "賛成"
+              },
+              {
+                "name": "宇野裕未",
+                "stance": "賛成"
+              },
+              {
+                "name": "丸田健次",
+                "stance": "賛成"
+              },
+              {
+                "name": "濱島明人",
+                "stance": "賛成"
+              },
+              {
+                "name": "小坂圭吾",
+                "stance": "賛成"
+              },
+              {
+                "name": "河本幸男",
+                "stance": "賛成"
+              },
+              {
+                "name": "橋口好文",
+                "stance": "反対"
+              },
+              {
+                "name": "長野広美",
+                "stance": "賛成"
+              },
+              {
+                "name": "遠藤建次郎",
+                "stance": "賛成"
+              },
+              {
+                "name": "松元秀樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "下川和博",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "西之表市議会だより 第148号（令和8年5月11日発行）p.12 審議議案と議員の賛否",
+          "localUrl": "/sources/nishinoomote-shigikai-r8/gikaidayori148.p12,14.pdf",
+          "originUrl": "https://www.city.nishinoomote.lg.jp/material/files/group/46/gikaidayori148.pdf",
+          "archiveUrl": "https://www.city.nishinoomote.lg.jp/material/files/group/46/gikaidayori148.pdf"
+        }
+      }
     }
   ],
   "462144": [
@@ -100188,7 +100859,13 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "teisu": 18,
       "asOf": "2026-03-18",
       "asOfLabel": "2026年3月18日",
-      "factions": [],
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 18,
+          "isIndependent": true
+        }
+      ],
       "resolution": {
         "billNo": "議案第35号",
         "billName": "令和8年度阿見町一般会計予算",
@@ -100197,8 +100874,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "decidedDateLabel": "令和8年3月18日",
         "result": "原案可決"
       },
-      "sourceTitle": "令和8年度 阿見町議会の構成（会派の記載なし）と当初予算の議決",
-      "membersKnown": false,
+      "sourceTitle": "令和8年度 阿見町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
       "noFactions": {
         "status": "not-found",
         "checked": [
@@ -100232,7 +100909,110 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "archiveUrl": "https://warp.ndl.go.jp/20261017/20261017154547/https://www.town.ami.lg.jp/cmsfiles/contents/0000000/307/R08_1st_teirei_gian.pdf"
       },
       "minutesUrl": null,
-      "newsletterUrl": null
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 12,
+          "反対": 5,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 12,
+              "反対": 5,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "筧田聡",
+                "stance": "賛成"
+              },
+              {
+                "name": "前田一輝",
+                "stance": "賛成"
+              },
+              {
+                "name": "小川秀和",
+                "stance": "賛成"
+              },
+              {
+                "name": "紙井和美",
+                "stance": "賛成"
+              },
+              {
+                "name": "武井浩",
+                "stance": "賛成"
+              },
+              {
+                "name": "武藤次男",
+                "stance": "賛成"
+              },
+              {
+                "name": "佐々木芳江",
+                "stance": "賛成"
+              },
+              {
+                "name": "落合剛",
+                "stance": "反対"
+              },
+              {
+                "name": "栗田敏昌",
+                "stance": "賛成"
+              },
+              {
+                "name": "石引大介",
+                "stance": "賛成"
+              },
+              {
+                "name": "倉重千晶",
+                "stance": "賛成"
+              },
+              {
+                "name": "栗原宜行",
+                "stance": "反対"
+              },
+              {
+                "name": "海野隆",
+                "stance": "反対"
+              },
+              {
+                "name": "久保谷充",
+                "stance": "賛成"
+              },
+              {
+                "name": "久保谷実",
+                "stance": "賛成"
+              },
+              {
+                "name": "吉田憲市",
+                "stance": "反対"
+              },
+              {
+                "name": "細田正幸",
+                "stance": "反対"
+              },
+              {
+                "name": "野口雅弘",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "あみ議会だより 第188号（令和8年5月8日発行）p.10 賛否が分かれた議案等",
+          "localUrl": "/sources/ami-chogikai-r8/gikai_188.p6.pdf",
+          "originUrl": "https://www.town.ami.lg.jp/cmsfiles/contents/0000000/243/gikai_188.pdf",
+          "archiveUrl": "https://www.town.ami.lg.jp/cmsfiles/contents/0000000/243/gikai_188.pdf"
+        }
+      }
     }
   ],
   "084476": [
@@ -100378,7 +101158,13 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       "teisu": 12,
       "asOf": "2026-03-17",
       "asOfLabel": "2026年3月17日",
-      "factions": [],
+      "factions": [
+        {
+          "name": "無会派",
+          "seats": 12,
+          "isIndependent": true
+        }
+      ],
       "resolution": {
         "billNo": "議案第２５号",
         "billName": "令和８年度塩谷町一般会計予算について",
@@ -100387,8 +101173,8 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "decidedDateLabel": "令和8年3月17日",
         "result": "原案可決"
       },
-      "sourceTitle": "令和8年度 塩谷町議会の構成（会派の記載なし）と当初予算の議決",
-      "membersKnown": false,
+      "sourceTitle": "令和8年度 塩谷町議会の構成（会派の記載なし・賛否）と当初予算の議決",
+      "membersKnown": true,
       "noFactions": {
         "status": "not-found",
         "checked": [
@@ -100422,7 +101208,89 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
         "archiveUrl": "https://web.archive.org/web/20261231040348/https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/DR_R080317.pdf"
       },
       "minutesUrl": null,
-      "newsletterUrl": null
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "反対",
+          "欠席",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 9,
+          "欠席": 1,
+          "反対": 1,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "無会派",
+            "counts": {
+              "賛成": 9,
+              "欠席": 1,
+              "反対": 1,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "和氣剛",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木達也",
+                "stance": "賛成"
+              },
+              {
+                "name": "水野雅章",
+                "stance": "賛成"
+              },
+              {
+                "name": "五十嵐仁",
+                "stance": "賛成"
+              },
+              {
+                "name": "鈴木惠美",
+                "stance": "賛成"
+              },
+              {
+                "name": "増渕健一",
+                "stance": "欠席"
+              },
+              {
+                "name": "増渕裕",
+                "stance": "賛成"
+              },
+              {
+                "name": "冨田達雄",
+                "stance": "賛成"
+              },
+              {
+                "name": "手塚功一",
+                "stance": "賛成"
+              },
+              {
+                "name": "橋本巖",
+                "stance": "反対"
+              },
+              {
+                "name": "君島勝美",
+                "stance": "賛成"
+              },
+              {
+                "name": "直井美紀男",
+                "stance": "議長"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "しおや議会だより 第126号（令和8年5月発行）p.4 3月定例会議案及び採決結果一覧",
+          "localUrl": "/sources/shioya-chogikai-r8/gikaidayori126.p4.pdf",
+          "originUrl": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/gikaidayori126.pdf",
+          "archiveUrl": "https://www.town.shioya.tochigi.jp/div/gikai/pdf/pdf/gikaidayori126.pdf"
+        }
+      }
     }
   ],
   "094111": [

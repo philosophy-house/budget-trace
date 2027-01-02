@@ -35,6 +35,22 @@
       "bytes": 22035,
       "fetchedAt": "2026-11-03T12:56:05.288Z",
       "fetchedFrom": "https://www.town.taketoyo.lg.jp/gikai/1002799/1004032/index.html"
+    },
+    {
+      "filename": "195all.p5.pdf",
+      "sha256": "149f8960b611a179ccf44eeed0061da3195dbb081cca245ca658dd957138061d",
+      "bytes": 1052555,
+      "fetchedAt": "2027-01-02T05:16:07.791Z",
+      "fetchedFrom": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/006/683/195all.pdf",
+      "excerpt": {
+        "pages": [
+          5
+        ],
+        "originalPages": 9,
+        "originalSha256": "c11e868243d2496962fc16ad266492834433451a09529ac5ba29cfd74c0fe216",
+        "originalBytes": 4880935,
+        "reason": "ほかのページに、新任の副町長の在住地と生年がある。残した p.5（印刷の8・9ページ。賛否の表と一般質問）は、氏名と顔写真が議員だけ（2027-01-02 に画像と文字で確認）"
+      }
     }
   ]
 }

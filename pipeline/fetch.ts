@@ -40,8 +40,12 @@ function uniqueFilename(id: string, url: string, rename: (name: string) => strin
     ? [...parsed.searchParams].find(([key, value]) => value === "" && /^\/[^/\\\x00-\x1f]+\.pdf$/i.test(key))?.[0].slice(1)
     : undefined;
   // 抜粋は「p4」を付けた名前で置くので、衝突もその名前で見る
-  const base = rename(queryPdf ?? (segs[segs.length - 1] || `${id}.bin`));
   const meta = readRawMeta(id);
+  // 例規集（ops-jg.d1-law.com の `SrJbF01/init?jctcd=…&houcd=H…`）は、どの条例も末尾が `init` なので、条例の番号で名付ける（新上五島）。
+  // `init` のまま登録済みの URL（南伊豆・水巻）は、取り直しても名前を変えない
+  const houcd = segs.at(-1) === "init" ? parsed.searchParams.get("houcd") : null;
+  const reiki = houcd && /^H\d{12}$/.test(houcd) && !meta?.files.some((f) => f.filename === "init" && f.fetchedFrom === url) ? `reiki_${houcd}.html` : undefined;
+  const base = rename(queryPdf ?? reiki ?? (segs[segs.length - 1] || `${id}.bin`));
   const clash = meta?.files.find((f) => f.filename === base && f.fetchedFrom !== url);
   if (!clash) return base;
   // ⚠ **「一意になる最短の名前」ではなく「実際に違うセグメント」を採る** — 直上の

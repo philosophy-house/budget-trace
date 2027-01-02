@@ -1,0 +1,50 @@
+{
+  "docType": "council-composition",
+  "sourceId": "shinkamigoto-chogikai-r8",
+  "parser": "council-transcribed",
+  "parserVersion": "0.11.3",
+  "parsedAt": "2027-01-02T05:28:30.731Z",
+  "fiscalYear": "R8",
+  "body": "新上五島町議会",
+  "seats": 14,
+  "asOf": "2026-03-13",
+  "teisu": 14,
+  "factions": [],
+  "noFactions": {
+    "status": "not-found",
+    "checked": [
+      {
+        "kind": "議員名簿",
+        "title": "新上五島町議会議員名簿（令和7年5月1日現在）",
+        "url": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=00239&fileid=00000016&/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF_%EF%BC%A8%EF%BC%B0%E7%94%A8-%E5%86%99%E7%9C%9F%E4%BB%98%EF%BC%88%E7%B7%A8%E9%9B%86%E7%94%A8%EF%BC%89.pdf&disp=inline"
+      },
+      {
+        "kind": "議会だより",
+        "title": "しんかみごとう議会だより 第88号"
+      },
+      {
+        "kind": "議会基本条例",
+        "title": "新上五島町議会基本条例（平成24年条例第20号）",
+        "url": "https://official.shinkamigoto.net/cmd/dlfile.php?entryname=benri&entryid=00591&fileid=00000016&/%E8%AD%B0%E4%BC%9A%E5%9F%BA%E6%9C%AC%E6%9D%A1%E4%BE%8B.pdf&disp=inline"
+      },
+      {
+        "kind": "会議録",
+        "title": "令和8年第1回定例会 会議録（3月3日〜13日）"
+      }
+    ]
+  },
+  "resolution": {
+    "billNo": "議案13",
+    "billName": "令和８年度新上五島町一般会計予算",
+    "sessionLabel": "令和８年 第１回定例会",
+    "decidedDate": "2026-03-13",
+    "decidedDateLabel": "令和8年3月13日",
+    "result": "原案可決",
+    "locator": {
+      "file": "R08.03　令和８年第１回新上五島町議会定例会（副本）R8.3.3-11.p1,7,170.pdf",
+      "page": 7
+    }
+  },
+  "rosterTitle": "令和8年第1回新上五島町議会定例会 会議録 上程案件及び処理結果",
+  "resultTitle": "令和8年第1回新上五島町議会定例会 会議録 上程案件及び処理結果"
+}
