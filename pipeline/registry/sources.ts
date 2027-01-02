@@ -95318,6 +95318,33 @@ export const SOURCES: SourceEntry[] = [
       resolution: {"url": "https://www.city.kasumigaura.lg.jp/data/doc/1774249173_doc_106_0.pdf", "title": "令和8年第1回定例会 会議結果一覧", "billNo": "議案第26号", "billName": "令和8年度かすみがうら市一般会計予算", "sessionLabel": "第1回定例会", "decidedDate": "2026-03-19", "result": "原案可決（賛成多数）"},
     },
   },
+  // 青梅市議会（東京都・132055）。会派名簿は議決の前（2026年1月13日）の更新。表決結果の PDF にも、議員ごとの会派の略称と
+  // 会派別の人数の凡例があり、24人とも名簿と同じ。議長の列は縦に結合されていて予算の行に印字が無い（blank・0.15.0）。
+  // 結果の欄は「原案可決」「全員賛成」が1つのセルに並ぶ
+  {
+    id: "ome-shigikai-r8",
+    title: "令和8年度 青梅市議会の構成（会派別議席数）と当初予算の議決",
+    publisher: "青梅市議会",
+    privateRaw: "会派名簿に、議員の住所・生年月日・メールアドレス・電話番号がある",
+    url: null,
+    urls: ["https://www.city.ome.tokyo.jp/site/gikai/50392.html", "https://www.city.ome.tokyo.jp/uploaded/attachment/78963.pdf", "https://www.city.ome.tokyo.jp/site/gikai/115363.html", "https://www.city.ome.tokyo.jp/site/gikai/50390.html"],
+    landingPage: "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+    kind: "page",
+    fiscalYear: "R8",
+    scope: "青梅市議会（団体コード132055）",
+    license: "本ホームページのご利用は、非営利目的の利用に限定させていただきます。この資料の営利目的による複製、あるいは翻訳、有線送信等、上記以外の著作権法上の利用はできませんのでご注意願います。本ホームページのコンテンツ（テキスト、画像、PDF、その他データ）の著作権は、特別の断りがない限り青梅市に帰属します。",
+    parser: "council-transcribed",
+    parserOptions: {
+      body: "青梅市議会",
+      asOf: "2026-01-13",
+      asOfText: "更新日:2026年1月13日",
+      memberMarker: "(昭和?|平成?)[0-9]+年[0-9]+月[0-9]+日",
+      roster: {"url": "https://www.city.ome.tokyo.jp/site/gikai/50392.html", "title": "会派名簿（2026年1月13日更新）"},
+      factions: [{"name": "自民クラブ", "declared": "11名", "members": ["鴨居たかやす", "寺島和成", "中野芳則", "山田紀之", "山﨑哲男", "阿部悦博", "迫田晃樹", "山田敏夫", "島﨑実", "山﨑勝", "久保富弘"]}, {"name": "公明党", "declared": "5名", "members": ["山内公美子", "鴻井伸二", "野島資雄", "長谷川真弓", "湖城宣子"]}, {"name": "市民フォーラム青梅・都民ファーストの会", "declared": "3名", "members": ["片谷洋夫", "山﨑善信", "目黒えり"]}, {"name": "日本共産党青梅市議団", "declared": "3名", "members": ["藤野ひろえ", "みねざき拓実", "井上たかし"]}, {"name": "立憲民主党", "declared": "1名", "members": ["ぬのや和代"]}, {"name": "日本維新の会", "declared": "1名", "members": ["茂木亮輔"]}],
+      votes: {"url": "https://www.city.ome.tokyo.jp/uploaded/attachment/78963.pdf", "title": "各議員の表決結果（令和7年市議会定例会令和8年2月定例議会）", "basis": "member", "headerBbox": true, "bboxRowTol": 5, "legend": {"○": "賛成", "×": "反対"}, "legendText": "○…賛成 ×…反対", "anchor": "令和8年度青梅市一般会計予算", "symbols": "○○○○○○○○○○○○○○○○○○○○○○○", "columns": [{"label": "中野芳則", "member": "中野芳則"}, {"label": "山田紀之", "member": "山田紀之"}, {"label": "寺島和成", "member": "寺島和成"}, {"label": "茂木亮輔", "member": "茂木亮輔"}, {"label": "井上たかし", "member": "井上たかし"}, {"label": "ぬのや和代", "member": "ぬのや和代"}, {"label": "みねざき拓実", "member": "みねざき拓実"}, {"label": "藤野ひろえ", "member": "藤野ひろえ"}, {"label": "目黒えり", "member": "目黒えり"}, {"label": "山﨑善信", "member": "山﨑善信"}, {"label": "片谷洋夫", "member": "片谷洋夫"}, {"label": "長谷川真弓", "member": "長谷川真弓"}, {"label": "山﨑哲男", "member": "山﨑哲男"}, {"label": "阿部悦博", "member": "阿部悦博"}, {"label": "迫田晃樹", "member": "迫田晃樹"}, {"label": "山田敏夫", "member": "山田敏夫"}, {"label": "島﨑実", "member": "島﨑実"}, {"label": "鴨居たかやす", "member": "鴨居たかやす"}, {"label": "久保富弘", "member": "久保富弘"}, {"label": "湖城宣子", "member": "湖城宣子"}, {"label": "山内公美子", "member": "山内公美子"}, {"label": "鴻井伸二", "member": "鴻井伸二"}, {"label": "野島資雄", "member": "野島資雄"}], "blank": [{"label": "山﨑勝", "stance": "議長", "evidence": "議長 山﨑 勝", "evidenceUrl": "https://www.city.ome.tokyo.jp/site/gikai/50390.html"}]},
+      resolution: {"url": "https://www.city.ome.tokyo.jp/site/gikai/115363.html", "title": "議案審議結果一覧（令和7年市議会定例会令和8年2月定例議会）", "billNo": "議75", "billName": "令和8年度青梅市一般会計予算", "table": "row", "decidedDateText": "8.3.26", "sessionLabel": "令和8年2月定例議会", "decidedDate": "2026-03-26", "result": "原案可決 全員賛成"},
+    },
+  },
   // 東庄町議会（千葉県香取郡・定数14・123498）。docs §6-80。会派は議員名簿（令和７年１２月１日現在）の「会派」欄（公明党1・無所属13）。
   // 今の町のページにあるのは議決の後の版なので、国立国会図書館 WARP の写しを使う。2026-02-05 と 2026-05-08 の収集が同じファイル（sha256 一致）で、議決日の3月13日はその間。
   // 議決の日の会議録の出席議員14人と、名簿の14人が一致する。会議録では起立多数で、議員ごとの賛否の表は見つからない。

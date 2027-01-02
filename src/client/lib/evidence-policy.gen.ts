@@ -72313,6 +72313,30 @@ export const RESTRICTED_EVIDENCE: Record<string, RestrictedEvidenceLink> = {
     "license": "本サイトにお越し頂いた方が、著作権法で認められている「私的使用」または「引用」などの範囲内において、本サイトのコンテンツをダウンロードしたりプリントアウトすることは問題ありませんが、無断で他のホームページや印刷媒体に転載したり、複製、翻訳を行なうなどといった行為は違法となりますのでご遠慮ください。",
     "target": "page"
   },
+  "/sources/ome-shigikai-r8/50392.html": {
+    "mode": "origin",
+    "href": "https://www.city.ome.tokyo.jp/site/gikai/50392.html",
+    "license": "本ホームページのご利用は、非営利目的の利用に限定させていただきます。この資料の営利目的による複製、あるいは翻訳、有線送信等、上記以外の著作権法上の利用はできませんのでご注意願います。本ホームページのコンテンツ（テキスト、画像、PDF、その他データ）の著作権は、特別の断りがない限り青梅市に帰属します。",
+    "target": "page"
+  },
+  "/sources/ome-shigikai-r8/78963.pdf": {
+    "mode": "origin",
+    "href": "https://www.city.ome.tokyo.jp/uploaded/attachment/78963.pdf",
+    "license": "本ホームページのご利用は、非営利目的の利用に限定させていただきます。この資料の営利目的による複製、あるいは翻訳、有線送信等、上記以外の著作権法上の利用はできませんのでご注意願います。本ホームページのコンテンツ（テキスト、画像、PDF、その他データ）の著作権は、特別の断りがない限り青梅市に帰属します。",
+    "target": "file"
+  },
+  "/sources/ome-shigikai-r8/115363.html": {
+    "mode": "origin",
+    "href": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+    "license": "本ホームページのご利用は、非営利目的の利用に限定させていただきます。この資料の営利目的による複製、あるいは翻訳、有線送信等、上記以外の著作権法上の利用はできませんのでご注意願います。本ホームページのコンテンツ（テキスト、画像、PDF、その他データ）の著作権は、特別の断りがない限り青梅市に帰属します。",
+    "target": "page"
+  },
+  "/sources/ome-shigikai-r8/50390.html": {
+    "mode": "origin",
+    "href": "https://www.city.ome.tokyo.jp/site/gikai/50390.html",
+    "license": "本ホームページのご利用は、非営利目的の利用に限定させていただきます。この資料の営利目的による複製、あるいは翻訳、有線送信等、上記以外の著作権法上の利用はできませんのでご注意願います。本ホームページのコンテンツ（テキスト、画像、PDF、その他データ）の著作権は、特別の断りがない限り青梅市に帰属します。",
+    "target": "page"
+  },
   "/sources/tohnosho-chogikai-r8/meibo0712.pdf": {
     "mode": "archive",
     "href": "https://warp.ndl.go.jp/20260508/20260508091930id_/https://www.town.tohnosho.chiba.jp/material/files/group/9/meibo0712.pdf",

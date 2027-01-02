@@ -1,0 +1,33 @@
+{
+  "sourceId": "ome-shigikai-r8",
+  "files": [
+    {
+      "filename": "50392.html",
+      "sha256": "80fd66696609b6ac238d5346f7c5bb9ff4cb4c7c9b13dacba688a286d115af56",
+      "bytes": 33201,
+      "fetchedAt": "2027-01-02T12:06:04.944Z",
+      "fetchedFrom": "https://www.city.ome.tokyo.jp/site/gikai/50392.html"
+    },
+    {
+      "filename": "78963.pdf",
+      "sha256": "54a9f9c270f5809b72998e194012ea77d005d427070343a4b605c622540b6dcb",
+      "bytes": 248426,
+      "fetchedAt": "2027-01-02T12:06:05.631Z",
+      "fetchedFrom": "https://www.city.ome.tokyo.jp/uploaded/attachment/78963.pdf"
+    },
+    {
+      "filename": "115363.html",
+      "sha256": "7f152611a159e21b8d46a54276ea813c624b88284b26666f5be8f7a141f076aa",
+      "bytes": 56402,
+      "fetchedAt": "2027-01-02T12:06:06.131Z",
+      "fetchedFrom": "https://www.city.ome.tokyo.jp/site/gikai/115363.html"
+    },
+    {
+      "filename": "50390.html",
+      "sha256": "f6fcca47a951b82b7655df8acd7aed0cb23ea324aff673a69ff77522e0da4356",
+      "bytes": 15025,
+      "fetchedAt": "2027-01-02T12:06:06.593Z",
+      "fetchedFrom": "https://www.city.ome.tokyo.jp/site/gikai/50390.html"
+    }
+  ]
+}

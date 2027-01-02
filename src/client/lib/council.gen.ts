@@ -21065,6 +21065,235 @@ export const MUNI_COUNCIL_YEARS: Record<string, Council[]> = {
       }
     }
   ],
+  "132055": [
+    {
+      "fy": "R8",
+      "fyLabel": "令和8年度 当初予算",
+      "body": "青梅市議会",
+      "seats": 24,
+      "asOf": "2026-01-13",
+      "asOfLabel": "2026年1月13日",
+      "factions": [
+        {
+          "name": "自民クラブ",
+          "seats": 11,
+          "isIndependent": false
+        },
+        {
+          "name": "公明党",
+          "seats": 5,
+          "isIndependent": false
+        },
+        {
+          "name": "市民フォーラム青梅・都民ファーストの会",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "日本共産党青梅市議団",
+          "seats": 3,
+          "isIndependent": false
+        },
+        {
+          "name": "立憲民主党",
+          "seats": 1,
+          "isIndependent": false
+        },
+        {
+          "name": "日本維新の会",
+          "seats": 1,
+          "isIndependent": false
+        }
+      ],
+      "resolution": {
+        "billNo": "議75",
+        "billName": "令和8年度青梅市一般会計予算",
+        "sessionLabel": "令和8年2月定例議会",
+        "decidedDate": "2026-03-26",
+        "decidedDateLabel": "令和8年3月26日",
+        "result": "原案可決 全員賛成"
+      },
+      "sourceTitle": "令和8年度 青梅市議会の構成（会派別議席数）と当初予算の議決",
+      "roster": {
+        "title": "会派名簿（2026年1月13日更新）",
+        "localUrl": "/sources/ome-shigikai-r8/50392.html",
+        "originUrl": "https://www.city.ome.tokyo.jp/site/gikai/50392.html",
+        "archiveUrl": "https://www.city.ome.tokyo.jp/site/gikai/50392.html"
+      },
+      "result": {
+        "title": "議案審議結果一覧（令和7年市議会定例会令和8年2月定例議会）",
+        "localUrl": "/sources/ome-shigikai-r8/115363.html",
+        "originUrl": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+        "archiveUrl": "https://www.city.ome.tokyo.jp/site/gikai/115363.html"
+      },
+      "minutesUrl": null,
+      "newsletterUrl": null,
+      "votes": {
+        "basis": "member",
+        "stances": [
+          "賛成",
+          "議長"
+        ],
+        "tally": {
+          "賛成": 23,
+          "議長": 1
+        },
+        "byFaction": [
+          {
+            "faction": "自民クラブ",
+            "counts": {
+              "賛成": 10,
+              "議長": 1
+            },
+            "members": [
+              {
+                "name": "中野芳則",
+                "stance": "賛成"
+              },
+              {
+                "name": "山田紀之",
+                "stance": "賛成"
+              },
+              {
+                "name": "寺島和成",
+                "stance": "賛成"
+              },
+              {
+                "name": "山﨑哲男",
+                "stance": "賛成"
+              },
+              {
+                "name": "阿部悦博",
+                "stance": "賛成"
+              },
+              {
+                "name": "迫田晃樹",
+                "stance": "賛成"
+              },
+              {
+                "name": "山田敏夫",
+                "stance": "賛成"
+              },
+              {
+                "name": "島﨑実",
+                "stance": "賛成"
+              },
+              {
+                "name": "鴨居たかやす",
+                "stance": "賛成"
+              },
+              {
+                "name": "久保富弘",
+                "stance": "賛成"
+              },
+              {
+                "name": "山﨑勝",
+                "stance": "議長"
+              }
+            ]
+          },
+          {
+            "faction": "公明党",
+            "counts": {
+              "賛成": 5
+            },
+            "members": [
+              {
+                "name": "長谷川真弓",
+                "stance": "賛成"
+              },
+              {
+                "name": "湖城宣子",
+                "stance": "賛成"
+              },
+              {
+                "name": "山内公美子",
+                "stance": "賛成"
+              },
+              {
+                "name": "鴻井伸二",
+                "stance": "賛成"
+              },
+              {
+                "name": "野島資雄",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "市民フォーラム青梅・都民ファーストの会",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "目黒えり",
+                "stance": "賛成"
+              },
+              {
+                "name": "山﨑善信",
+                "stance": "賛成"
+              },
+              {
+                "name": "片谷洋夫",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "日本共産党青梅市議団",
+            "counts": {
+              "賛成": 3
+            },
+            "members": [
+              {
+                "name": "井上たかし",
+                "stance": "賛成"
+              },
+              {
+                "name": "みねざき拓実",
+                "stance": "賛成"
+              },
+              {
+                "name": "藤野ひろえ",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "立憲民主党",
+            "counts": {
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "ぬのや和代",
+                "stance": "賛成"
+              }
+            ]
+          },
+          {
+            "faction": "日本維新の会",
+            "counts": {
+              "賛成": 1
+            },
+            "members": [
+              {
+                "name": "茂木亮輔",
+                "stance": "賛成"
+              }
+            ]
+          }
+        ],
+        "source": {
+          "title": "各議員の表決結果（令和7年市議会定例会令和8年2月定例議会）",
+          "localUrl": "/sources/ome-shigikai-r8/78963.pdf",
+          "originUrl": "https://www.city.ome.tokyo.jp/uploaded/attachment/78963.pdf",
+          "archiveUrl": "https://www.city.ome.tokyo.jp/uploaded/attachment/78963.pdf"
+        }
+      }
+    }
+  ],
   "132063": [
     {
       "fy": "R8",

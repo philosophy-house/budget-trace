@@ -24,7 +24,7 @@ import { z } from "zod";
 import { readRawMeta } from "../lib/store";
 import type { CouncilCompositionDoc, CouncilFactionFact, SourceEntry } from "../types";
 
-export const PARSER_VERSION = "0.14.0";
+export const PARSER_VERSION = "0.15.0";
 
 /** 名前の字が原典に無くても書ける、会派に属さない議員の呼び名（`nameAbsentReason`） */
 const INDEPENDENT_NAMES = ["無所属", "無所属議員", "無会派", "会派に属さない議員", "会派に所属しない議員", "会派に所属していない議員", "会派を構成しない議員"];
@@ -582,8 +582,11 @@ function bboxHeaderError(path: string, anchorN: string, keys: string[], sym: str
     if (rowTol != null) {
       // 議決結果と、賛成・反対の数の欄（阿見: 「可決」「12」「5」・0.11.3）は余る字に数えない。1番目の記号より左にあり、数は書き写しから数えた数と同じものだけ
       const firstSym = Math.min(...line.slice(end + 1).filter((o) => keys.includes(norm(o.text))).map((o) => o.x0));
-      const rest = line.slice(end + 1).filter((o) => !keys.includes(norm(o.text)) && norm(o.text).length > 0 && !(o.x1 <= firstSym && printed.includes(norm(o.text))));
-      if (rest.length !== blanks) {
+      const lastSym = Math.max(...line.slice(end + 1).filter((o) => keys.includes(norm(o.text))).map((o) => o.x1));
+      // 賛成・反対の数の欄が最後の記号より右にある表（青梅: 「23」「0」）も同じ扱い（0.15.0）
+      const rest = line.slice(end + 1).filter((o) => !keys.includes(norm(o.text)) && norm(o.text).length > 0 && !((o.x1 <= firstSym || o.x0 >= lastSym) && printed.includes(norm(o.text))));
+      // 記号の無い列が縦に結合され、予算の行に何も印字が無い表（青梅の「議長」）は余る字が0個になる。0個なら捨てた字は無い（0.15.0）
+      if (rest.length !== blanks && rest.length !== 0) {
         reason = `座標で読んだ予算の行に、凡例に無い字が ${rest.length} 個あります（${rest.map((o) => o.text).join("")}）。${blanks} 個であること`;
         continue;
       }
